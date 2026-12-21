@@ -42,6 +42,16 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
+            "referenceId": "ref.merleau.fenomenologia.introducao-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.merleau.fenomenologia.corpo",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
             "referenceId": "ref.descartes.meditacoes.m2",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
@@ -71,11 +81,13 @@
             "title": "Ler a fonte: Percepção: Merleau-Ponty",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o prefácio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o prefácio, o primeiro capítulo da Introdução e o capítulo indicado da Parte I sobre o corpo próprio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.merleau.fenomenologia.prefacio"
+              "ref.merleau.fenomenologia.prefacio",
+              "ref.merleau.fenomenologia.introducao-1",
+              "ref.merleau.fenomenologia.corpo"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -108,6 +120,8 @@
             ],
             "referenceIds": [
               "ref.merleau.fenomenologia.prefacio",
+              "ref.merleau.fenomenologia.introducao-1",
+              "ref.merleau.fenomenologia.corpo",
               "ref.descartes.meditacoes.m2"
             ],
             "completionCriteria": "Registro no caderno.",
@@ -140,7 +154,9 @@
               }
             ],
             "referenceIds": [
-              "ref.merleau.fenomenologia.prefacio"
+              "ref.merleau.fenomenologia.prefacio",
+              "ref.merleau.fenomenologia.introducao-1",
+              "ref.merleau.fenomenologia.corpo"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -220,8 +236,8 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.hume.investigacao.4-5",
-            "role": "COMPLEMENTARY",
+            "referenceId": "ref.hume.investigacao.10",
+            "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
           {
@@ -254,11 +270,12 @@
             "title": "Ler a fonte: Testemunho: Hume e Reid",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia a seção indicada de Reid (e, se quiser, a seção X da Investigação de Hume).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia a seção indicada de Reid e a primeira parte da seção X da Investigação de Hume.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.reid.inquiry.6-24"
+              "ref.reid.inquiry.6-24",
+              "ref.hume.investigacao.10"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -291,7 +308,7 @@
             ],
             "referenceIds": [
               "ref.reid.inquiry.6-24",
-              "ref.hume.investigacao.4-5"
+              "ref.hume.investigacao.10"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -323,7 +340,8 @@
               }
             ],
             "referenceIds": [
-              "ref.reid.inquiry.6-24"
+              "ref.reid.inquiry.6-24",
+              "ref.hume.investigacao.10"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",

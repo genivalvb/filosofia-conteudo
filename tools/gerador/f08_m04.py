@@ -19,7 +19,7 @@ Que se pode ter justificação para uma falsidade e que a justificação se tran
  ("caso-gettier","Caso de Gettier","Crença verdadeira e justificada que acerta por sorte.")],
 "- Um relógio parado marca a hora certa duas vezes por dia; quem olha nesse instante acerta (exemplo associado a Russell).",
 ["Qual das premissas de Gettier se poderia recusar?","Acertar por sorte é compatível com saber?"],
-["ref.gettier.jtb.integral"],["ref.platao.teeteto.201-210"],"ref.sep.conhecimento.sel",
+["ref.gettier.jtb.integral"],["ref.platao.teeteto.200-210"],"ref.sep.conhecimento.sel",
 [("Quais são as três condições?","Verdade, crença, justificação."),("O que os casos mostram?","Que não são suficientes.")],
 "Leia o artigo de Gettier.",
 ("LOGIC_EXERCISE","Construir um caso novo","- Invente um caso com a mesma estrutura e mostre onde entra a sorte.",["c05","c13"]),
@@ -40,15 +40,15 @@ Isso explica vários casos em que a verdade não tem relação com a crença. N�
 
 ### Celeiros falsos
 
-Numa região cheia de fachadas de celeiro, alguém vê o único celeiro real. A causa é a certa, mas parece sorte. O caso, discutido por Goldman depois, sugere exigir capacidade de **discriminar** alternativas relevantes.
+Numa região cheia de fachadas de celeiro, alguém vê o único celeiro real. A causa é a certa, mas parece sorte. O caso, atribuído a Carl Ginet e discutido por Goldman em 1976, sugere exigir capacidade de **discriminar** alternativas relevantes.
 """,
 [("condicao-causal","Condição causal","O fato conhecido deve causar, de modo apropriado, a crença."),
  ("alternativas-relevantes","Alternativas relevantes","Saber exige excluir as possibilidades de erro pertinentes na situação.")],
 "- Vejo o vaso porque há um vaso; se há um holograma na frente de um vaso escondido, a cadeia falha.",
 ["O que torna uma cadeia «apropriada»?","O ambiente pode tirar o conhecimento de quem vê certo?"],
-["ref.goldman.causal.integral"],["ref.gettier.jtb.integral"],"ref.sep.conhecimento.sel",
+["ref.goldman.causal.integral","ref.goldman.discrimination.integral"],["ref.gettier.jtb.integral"],"ref.sep.conhecimento.sel",
 [("Que condição Goldman acrescenta ou substitui?","A ligação causal apropriada."),("Que desafio trazem os celeiros?","Causa certa e acerto por sorte.")],
-"Leia o artigo de 1967.",
+"Leia o artigo de 1967 e, no de 1976, o caso dos celeiros e a discussão das alternativas relevantes.",
 ("LOGIC_EXERCISE","Aplicar a condição","- Aplique a condição a um caso de Gettier e ao dos celeiros.",["c05","c09"]),
 [S("A teoria causal exige que:",["o fato de p esteja causalmente ligado à crença de modo apropriado","a crença seja infalível","o sujeito conheça a teoria","p seja uma verdade matemática"],"Goldman 1967.","c09","KNOWLEDGE"),
  S("O caso dos celeiros falsos é um problema porque:",["há ligação causal correta e, ainda assim, o acerto parece sorte","não há celeiro nenhum","o sujeito não vê nada","a crença é falsa"],"Ambiente enganoso.","c05","ARGUMENTATION"),

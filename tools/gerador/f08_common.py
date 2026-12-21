@@ -21,7 +21,7 @@ def unit(mod,u,title,level,objectives,theory,concepts,example,reflection,req,com
         tasks.append(T(uid,4,"RESEARCH","Confrontar sua leitura com um estudo","Leitura de fonte secundária sobre o tema.","Usar a literatura secundária sem substituir a fonte.",
           "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",45,[sec],"Confronto registrado.","Uso crítico de fonte secundária.",["c01","c02"],RS("NOTE"),pre(uid,1,"Pressupõe a leitura.")))
     n=len(tasks)+1
-    tasks.append(T(uid,n,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação da unidade.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",(240 if tt=="ESSAY" else 60) if disc else 30,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe o trabalho anterior.")))
+    tasks.append(T(uid,n,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação da unidade.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",60 if disc else 30,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe o trabalho anterior.")))
     links=[(r,"REQUIRED","INTERMEDIARIA") for r in req]+[(r,"COMPLEMENTARY","INTERMEDIARIA") for r in comp]+([(sec,"COMPLEMENTARY","AVANCADA")] if sec else [])
     unit_=U(mod,u,title,level,objectives,theory,concepts,example,reflection,links,prompts,tasks)
     qs=[]; rub=None

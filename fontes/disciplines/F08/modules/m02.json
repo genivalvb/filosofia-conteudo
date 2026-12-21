@@ -226,7 +226,7 @@
           "Formular o argumento cético contemporâneo.",
           "Identificar o princípio de fechamento."
         ],
-        "theoryMarkdown": "### A primeira meditação\n\nDescartes (F04) usa a dúvida como método: os sentidos enganam às vezes; não há marcas certas que distingam vigília e sonho; um enganador poderoso poderia fazer-me errar até no que parece evidente.\n\n### A forma atual\n\nUma versão contemporânea: (1) não sei que não sou um cérebro numa cuba estimulado artificialmente; (2) se sei que tenho mãos, e sei que isso implica não ser tal cérebro, sei que não sou; logo (3) não sei que tenho mãos.\n\n### O fechamento\n\nA premissa 2 usa o **fechamento** do conhecimento sob implicação conhecida. Respostas podem negar a premissa 1, negar o fechamento ou dizer que o padrão de «saber» muda com o contexto.",
+        "theoryMarkdown": "### A primeira meditação\n\nDescartes (F04) usa a dúvida como método: os sentidos enganam às vezes; não há marcas certas que distingam vigília e sonho; um enganador poderoso poderia fazer-me errar até no que parece evidente.\n\n### A forma atual\n\nUma versão contemporânea: (1) não sei que não sou um cérebro numa cuba estimulado artificialmente; (2) sei que ter mãos implica não ser um cérebro numa cuba; (3) se sei que tenho mãos e sei dessa implicação, sei que não sou tal cérebro; logo (4) não sei que tenho mãos.\n\n### O fechamento\n\nA premissa 3 usa o **fechamento** do conhecimento sob implicação conhecida. Respostas podem negar a premissa 1, negar o fechamento (premissa 3) ou dizer que o padrão de «saber» muda com o contexto.",
         "concepts": [
           {
             "id": "concept.f08.duvida-metodica",
@@ -466,7 +466,7 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.sep.conhecimento.sel",
+            "referenceId": "ref.sep.inducao.sel",
             "role": "COMPLEMENTARY",
             "readingClass": "AVANCADA"
           }
@@ -595,7 +595,7 @@
               }
             ],
             "referenceIds": [
-              "ref.sep.conhecimento.sel"
+              "ref.sep.inducao.sel"
             ],
             "completionCriteria": "Confronto registrado.",
             "expectedOutcome": "Uso crítico de fonte secundária.",

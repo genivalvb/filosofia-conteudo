@@ -42,7 +42,7 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.platao.teeteto.201-210",
+            "referenceId": "ref.platao.teeteto.200-210",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -81,7 +81,7 @@
             "prerequisites": [],
             "referenceIds": [
               "ref.platao.menon.97-98",
-              "ref.platao.teeteto.201-210"
+              "ref.platao.teeteto.200-210"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -114,7 +114,7 @@
             ],
             "referenceIds": [
               "ref.platao.menon.97-98",
-              "ref.platao.teeteto.201-210"
+              "ref.platao.teeteto.200-210"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -147,7 +147,7 @@
             ],
             "referenceIds": [
               "ref.platao.menon.97-98",
-              "ref.platao.teeteto.201-210"
+              "ref.platao.teeteto.200-210"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -259,12 +259,22 @@
         ],
         "referenceLinks": [
           {
-            "referenceId": "ref.aristoteles.metafisica.4-12",
+            "referenceId": "ref.aristoteles.metafisica.4-7",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.sep.conhecimento.sel",
+            "referenceId": "ref.russell.problemas.cap12",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.james.pragmatism.6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.verdade.sel",
             "role": "COMPLEMENTARY",
             "readingClass": "AVANCADA"
           }
@@ -293,11 +303,13 @@
             "title": "Ler a fonte: Verdade: correspondência, coerência, prática",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o trecho da Metafísica IV sobre o verdadeiro e o falso (livro Γ, 7).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o trecho da Metafísica IV sobre o verdadeiro e o falso (Γ 7), o capítulo XII de Os problemas da filosofia, de Russell, e a conferência VI de Pragmatismo, de James.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.aristoteles.metafisica.4-12"
+              "ref.aristoteles.metafisica.4-7",
+              "ref.russell.problemas.cap12",
+              "ref.james.pragmatism.6"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -329,7 +341,9 @@
               }
             ],
             "referenceIds": [
-              "ref.aristoteles.metafisica.4-12"
+              "ref.aristoteles.metafisica.4-7",
+              "ref.russell.problemas.cap12",
+              "ref.james.pragmatism.6"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -361,7 +375,9 @@
               }
             ],
             "referenceIds": [
-              "ref.aristoteles.metafisica.4-12"
+              "ref.aristoteles.metafisica.4-7",
+              "ref.russell.problemas.cap12",
+              "ref.james.pragmatism.6"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -393,7 +409,7 @@
               }
             ],
             "referenceIds": [
-              "ref.sep.conhecimento.sel"
+              "ref.sep.verdade.sel"
             ],
             "completionCriteria": "Confronto registrado.",
             "expectedOutcome": "Uso crítico de fonte secundária.",

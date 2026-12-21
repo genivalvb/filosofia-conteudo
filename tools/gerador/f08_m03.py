@@ -23,10 +23,10 @@ Das poucas crenças infalíveis é difícil reconstruir o mundo; e se as básica
 [("O que é uma crença básica?","Uma justificada sem inferência."),("Qual a diferença entre forte e moderado?","Exigência ou não de infalibilidade.")],
 "Leia o capítulo de Chisholm sobre o diretamente evidente.",
 ("LOGIC_EXERCISE","Construir o argumento do regresso","- Escreva o argumento do regresso em premissas e aponte cada saída.",["c05","c09"]),
-[S("O fundacionismo responde ao regresso afirmando que:",["há crenças justificadas sem apoio inferencial em outras","o regresso infinito justifica","o círculo é a única saída","nenhuma crença é justificada"],"Definição.","c09","KNOWLEDGE"),
- S("Um fundacionismo moderado:",["admite crenças básicas falíveis e revisáveis","exige infalibilidade","dispensa crenças básicas","é o mesmo que coerentismo"],"Versões.","c04","INTERPRETATION"),
+[S("O fundacionismo responde ao regresso afirmando que:",["há crenças justificadas sem apoio inferencial em outras","o regresso infinito justifica","o círculo é a única saída","nenhuma crença é justificada"],"O fundacionismo interrompe o regresso com crenças justificadas sem inferência (seção «O regresso»).","c09","KNOWLEDGE"),
+ S("Um fundacionismo moderado:",["admite crenças básicas falíveis e revisáveis","exige infalibilidade","dispensa crenças básicas","é o mesmo que coerentismo"],"A versão moderada pede justificação não inferencial, sem infalibilidade (seção «Versões»).","c04","INTERPRETATION"),
  V("Restringir as básicas a estados mentais presentes facilita reconstruir o conhecimento do mundo exterior.",False,"Torna a ponte mais difícil.","c05","CRITICAL_ANALYSIS"),
- S("«Se as básicas podem ser falsas, o que as justifica?» Essa pergunta:",["é o desafio a quem abandona a infalibilidade","refuta qualquer lógica","prova o ceticismo sem mais","não tem relação com o fundacionismo"],"Dificuldade.","c13","ARGUMENTATION")])
+ S("«Se as básicas podem ser falsas, o que as justifica?» Essa pergunta:",["é o desafio a quem abandona a infalibilidade","refuta qualquer lógica","prova o ceticismo sem mais","não tem relação com o fundacionismo"],"Sem infalibilidade, resta explicar de onde vem a justificação das básicas (seção «Dificuldade»).","c13","ARGUMENTATION")])
 u2=unit(MOD,2,"Coerentismo",2,
 ["Explicar a justificação por coerência.","Reconstruir a crítica à crença básica.","Examinar o problema do isolamento."],
 r"""
@@ -50,10 +50,10 @@ Um sistema coerente pode estar desligado do mundo, como uma fantasia bem constru
 [("O que justifica, para o coerentista?","A coerência do sistema."),("O que é o isolamento?","Sistema coerente sem ligação com o mundo.")],
 "Leia os capítulos indicados de BonJour.",
 ("COMPARISON","Comparar fundações e coerência","- Compare as duas respostas ao regresso e a principal dificuldade de cada.",["c07","c09"]),
-[S("A objeção do isolamento diz que:",["um sistema pode ser coerente e não dizer nada verdadeiro sobre o mundo","a coerência é impossível","toda crença é básica","o coerentista nega a lógica"],"Objeção clássica.","c05","ARGUMENTATION"),
- S("Para o coerentista, a justificação é sobretudo:",["uma propriedade holística, do sistema","transmitida linearmente de um ponto sem apoio","a utilidade da crença","a autoridade de quem a afirma"],"Holismo.","c04"),
+[S("A objeção do isolamento diz que:",["um sistema pode ser coerente e não dizer nada verdadeiro sobre o mundo","a coerência é impossível","toda crença é básica","o coerentista nega a lógica"],"Coerência interna não garante contato com o mundo (seção «O isolamento»).","c05","ARGUMENTATION"),
+ S("Para o coerentista, a justificação é sobretudo:",["uma propriedade holística, do sistema","transmitida linearmente de um ponto sem apoio","a utilidade da crença","a autoridade de quem a afirma"],"O apoio é mútuo e a justificação pertence ao sistema (seção «A alternativa»).","c04"),
  V("BonJour sustentou a vida toda, sem revisão, a versão coerentista do livro de 1985.",False,"Mais tarde abandonou o coerentismo.","c13","KNOWLEDGE"),
- S("«Ou a experiência tem conteúdo afirmativo e pede justificação, ou não tem e não apoia crença.» Uma resposta fundacionista precisa:",["mostrar que há conteúdo que apoia sem precisar ele mesmo de justificação","negar que haja experiências","aceitar o regresso infinito como prova","dispensar o conceito de apoio"],"Dilema contra o dado.","c13","CRITICAL_ANALYSIS")])
+ S("«Ou a experiência tem conteúdo afirmativo e pede justificação, ou não tem e não apoia crença.» Uma resposta fundacionista precisa:",["mostrar que há conteúdo que apoia sem precisar ele mesmo de justificação","negar que haja experiências","aceitar o regresso infinito como prova","dispensar o conceito de apoio"],"Para sair do dilema é preciso um conteúdo que apoie sem pedir apoio (seção «Contra o dado»; BonJour, cap. 4).","c13","CRITICAL_ANALYSIS")])
 u3=unit(MOD,3,"Confiabilismo",2,
 ["Explicar a tese de Goldman sobre justificação.","Aplicar a noção de processo confiável.","Examinar contraexemplos."],
 r"""
@@ -77,10 +77,10 @@ Um **clarividente** confiável que nada sabe sobre seu poder parece não ter cre
 [("O que torna uma crença justificada?","Ter sido produzida por processo confiável."),("O que é o problema da generalidade?","Saber qual tipo de processo avaliar.")],
 "Leia o artigo de Goldman.",
 ("LOGIC_EXERCISE","Testar com casos","- Aplique a tese ao clarividente e à vítima do enganador e diga o que cada caso pressiona (suficiência ou necessidade).",["c05","c13"]),
-[S("Para Goldman, a justificação depende:",["da confiabilidade do processo que gerou a crença","de o sujeito ter demonstrado a crença","da coerência apenas","da utilidade"],"Tese.","c09","KNOWLEDGE"),
- S("O caso do clarividente pretende mostrar que a confiabilidade:",["não é suficiente para a justificação","não é possível","é a mesma coisa que acesso reflexivo","refuta o fundacionismo"],"Contraexemplo à suficiência.","c05","ARGUMENTATION"),
- S("A vítima do enganador, com experiências como as nossas, pressiona:",["a necessidade da confiabilidade para a justificação","a existência da memória","a definição de verdade","a validade lógica"],"Contraexemplo à necessidade.","c05","ARGUMENTATION"),
- V("No confiabilismo, o sujeito precisa saber que seu processo é confiável para estar justificado.",False,"Externalismo.","c04")])
+[S("Para Goldman, a justificação depende:",["da confiabilidade do processo que gerou a crença","de o sujeito ter demonstrado a crença","da coerência apenas","da utilidade"],"Goldman liga a justificação à confiabilidade do processo (seção «Olhar para o processo»).","c09","KNOWLEDGE"),
+ S("O caso do clarividente pretende mostrar que a confiabilidade:",["não é suficiente para a justificação","não é possível","é a mesma coisa que acesso reflexivo","refuta o fundacionismo"],"O processo é confiável e, mesmo assim, o sujeito parece não ter justificação (seção «Problemas»).","c05","ARGUMENTATION"),
+ S("A vítima do enganador, com experiências como as nossas, pressiona:",["a necessidade da confiabilidade para a justificação","a existência da memória","a definição de verdade","a validade lógica"],"A vítima parece justificada embora seus processos não sejam confiáveis (seção «Problemas»).","c05","ARGUMENTATION"),
+ V("No confiabilismo, o sujeito precisa saber que seu processo é confiável para estar justificado.",False,"A confiabilidade justifica sem que o sujeito precise conhecê-la (seção «Sem acesso»).","c04")])
 u4=unit(MOD,4,"Internalismo, externalismo e virtudes",2,
 ["Distinguir internalismo e externalismo.","Apresentar a proposta de Sosa.","Avaliar o que cada posição capta."],
 r"""
@@ -104,9 +104,9 @@ Cada lado capta uma exigência: responsabilidade pelas próprias razões e conta
 [("Que separa internalismo e externalismo?","A exigência de acesso às razões."),("Que propõe Sosa?","Avaliar pela virtude intelectual.")],
 "Leia o artigo de Sosa.",
 ("REFLECTION","Situar-se no debate","- Diga o que exigiria de uma crença sua para chamá-la justificada e que posição isso aproxima.",["c09","c13"]),
-[S("O externalismo admite que:",["fatores não acessíveis ao sujeito contribuam para justificar","só razões conscientes justifiquem","nenhuma crença seja verdadeira","a justificação dispense a verdade sempre"],"Distinção.","c04","KNOWLEDGE"),
- S("Na proposta das virtudes, avalia-se primeiro:",["a disposição de quem crê, em certo ambiente","a forma silogística da frase","o número de pessoas que concordam","o prazer que a crença dá"],"Sosa.","c09","INTERPRETATION"),
- V("A vítima do enganador é o tipo de caso que costuma favorecer intuições internalistas.",True,"Ela parece razoável apesar de enganada.","c13","CRITICAL_ANALYSIS"),
+[S("O externalismo admite que:",["fatores não acessíveis ao sujeito contribuam para justificar","só razões conscientes justifiquem","nenhuma crença seja verdadeira","a justificação dispense a verdade sempre"],"A diferença está na exigência de acesso (seção «Dentro ou fora»).","c04","KNOWLEDGE"),
+ S("Na proposta das virtudes, avalia-se primeiro:",["a disposição de quem crê, em certo ambiente","a forma silogística da frase","o número de pessoas que concordam","o prazer que a crença dá"],"A avaliação parte da virtude intelectual de quem crê (seção «A jangada e a pirâmide»; Sosa 1980).","c09","INTERPRETATION"),
+ V("A vítima do enganador é o tipo de caso que costuma favorecer intuições internalistas.",True,"A vítima parece razoável apesar de enganada, o que sugere que a justificação depende do que lhe é acessível.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","Defenda uma posição sobre a justificação (fundacionismo, coerentismo, confiabilismo ou virtudes), com argumento explícito, uma objeção forte e resposta.",
    ["Formula a tese com clareza.","Dá argumento com premissas identificáveis.","Apresenta objeção forte.","Responde sem caricaturar."],"rub.argumento",["c05","c09"],("INTELLECTUAL_PRODUCTION","ARGUMENTATION"))])
 module(3,"Justificação","Fundacionismo, coerentismo, confiabilismo, internalismo e virtudes.",[u1,u2,u3,u4])

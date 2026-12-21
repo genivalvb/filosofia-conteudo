@@ -42,7 +42,7 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.platao.teeteto.201-210",
+            "referenceId": "ref.platao.teeteto.200-210",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           },
@@ -113,7 +113,7 @@
             ],
             "referenceIds": [
               "ref.gettier.jtb.integral",
-              "ref.platao.teeteto.201-210"
+              "ref.platao.teeteto.200-210"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -232,7 +232,7 @@
           "Aplicá-la a percepção e memória.",
           "Examinar os celeiros falsos."
         ],
-        "theoryMarkdown": "### A proposta\n\nGoldman (1967) sugere que, para saber empiricamente que p, o **fato** de p deve estar ligado à crença por uma cadeia causal apropriada: percepção, memória ou inferência que reconstrói a cadeia.\n\n### Alcance\n\nIsso explica vários casos em que a verdade não tem relação com a crença. Não se aplica de modo óbvio à matemática.\n\n### Celeiros falsos\n\nNuma região cheia de fachadas de celeiro, alguém vê o único celeiro real. A causa é a certa, mas parece sorte. O caso, discutido por Goldman depois, sugere exigir capacidade de **discriminar** alternativas relevantes.",
+        "theoryMarkdown": "### A proposta\n\nGoldman (1967) sugere que, para saber empiricamente que p, o **fato** de p deve estar ligado à crença por uma cadeia causal apropriada: percepção, memória ou inferência que reconstrói a cadeia.\n\n### Alcance\n\nIsso explica vários casos em que a verdade não tem relação com a crença. Não se aplica de modo óbvio à matemática.\n\n### Celeiros falsos\n\nNuma região cheia de fachadas de celeiro, alguém vê o único celeiro real. A causa é a certa, mas parece sorte. O caso, atribuído a Carl Ginet e discutido por Goldman em 1976, sugere exigir capacidade de **discriminar** alternativas relevantes.",
         "concepts": [
           {
             "id": "concept.f08.condicao-causal",
@@ -253,6 +253,11 @@
         "referenceLinks": [
           {
             "referenceId": "ref.goldman.causal.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.goldman.discrimination.integral",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -291,11 +296,12 @@
             "title": "Ler a fonte: A teoria causal",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o artigo de 1967.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o artigo de 1967 e, no de 1976, o caso dos celeiros e a discussão das alternativas relevantes.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.goldman.causal.integral"
+              "ref.goldman.causal.integral",
+              "ref.goldman.discrimination.integral"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -328,6 +334,7 @@
             ],
             "referenceIds": [
               "ref.goldman.causal.integral",
+              "ref.goldman.discrimination.integral",
               "ref.gettier.jtb.integral"
             ],
             "completionCriteria": "Registro no caderno.",
@@ -360,7 +367,8 @@
               }
             ],
             "referenceIds": [
-              "ref.goldman.causal.integral"
+              "ref.goldman.causal.integral",
+              "ref.goldman.discrimination.integral"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -656,7 +664,7 @@
         "id": "unit.f08.m04.u04",
         "title": "Gettier é inescapável? Ensaio sobre o ceticismo",
         "level": 3,
-        "estimatedMinutes": 695,
+        "estimatedMinutes": 515,
         "learningObjectives": [
           "Reconstruir o argumento de Zagzebski.",
           "Avaliar respostas ao problema.",
@@ -858,7 +866,7 @@
             "description": "Avaliação da unidade.",
             "pedagogicalObjective": "Verificar a compreensão.",
             "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
-            "estimatedMinutes": 240,
+            "estimatedMinutes": 60,
             "prerequisites": [
               {
                 "id": "task.f08.m04.u04.t02",

@@ -40,13 +40,13 @@ Se toda cognição precisasse de outra que a validasse, haveria regresso. A tese
 
 ### Contraste
 
-O Nyāya sustenta a validade **extrínseca**: depende de qualidades que a produzem e pode ser conferida por sucesso na ação.
+A tradição Nyāya posterior sustenta a validade **extrínseca**: depende de qualidades que a produzem e pode ser conferida por sucesso na ação.
 """,
 [("svatah-pramanya","Validade intrínseca","A cognição se apresenta como válida até que algo a derrote."),
  ("badhaka","Cognição que anula","Conhecimento posterior que corrige o anterior.")],
 "- Vejo prata, aproximo-me e vejo madrepérola: a segunda cognição anula a primeira.",
 ["Validade até prova em contrário é credulidade?","A tese responde ao regresso?"],
-["ref.kumarila.slokavarttika.codana"],["ref.nyaya.sutra.1-1","ref.chisholm.theory.fundamentos"],"ref.sep.india.sel",
+["ref.kumarila.slokavarttika.codana"],["ref.nyaya.sutra.1-1","ref.chisholm.theory.fundamentos","ref.sep.india.sel"],"ref.sep.india.sel",
 [("Que é validade intrínseca?","Aceitação até haver derrota."),("Que escola sustenta a extrínseca?","O Nyāya.")],
 "Numa tradução do Ślokavārttika, leia os versos sobre a validade dos meios de conhecimento na seção indicada.",
 ("LOGIC_EXERCISE","Reconstruir o argumento do regresso","- Formule o argumento pela validade intrínseca e uma objeção do Nyāya.",["c05","c09"]),
@@ -67,7 +67,7 @@ Uma razão é boa se (1) está presente no caso em exame, (2) está presente em 
 
 ### Conceitos
 
-Os universais não são coisas: os termos significam por **exclusão** do que não lhes corresponde (*apoha*).
+Os universais não são coisas: os termos significam por **exclusão** do que não lhes corresponde (*apoha*; capítulo 5 do compêndio, fora da leitura desta unidade).
 """,
 [("trairupya","Três marcas da razão","Condições para que um sinal prove uma conclusão."),
  ("apoha","Exclusão (apoha)","Teoria do significado por exclusão do que é outro.")],
@@ -80,7 +80,7 @@ Os universais não são coisas: os termos significam por **exclusão** do que n�
 [S("Para Dignāga, a percepção é:",["livre de construção conceitual","um juízo sobre universais","uma forma de testemunho","sempre inferencial"],"Definição.","c09","KNOWLEDGE"),
  S("«O som é eterno porque é audível», quando nada além do som é audível, falha porque a razão:",["não aparece em nenhum caso semelhante fora do caso em exame","não está no som","está em todos os dessemelhantes","é uma percepção"],"Falta a segunda marca.","c05","ARGUMENTATION"),
  V("A terceira marca exige que a razão esteja ausente dos casos em que a propriedade a provar não ocorre.",True,"Exclusão dos dessemelhantes.","c05","ARGUMENTATION"),
- S("Comparar a percepção sem conceitos com as crenças básicas levanta a questão de:",["como algo não conceitual pode apoiar um juízo","se há montanhas","se o Nyāya admite fumaça","se a lógica é budista"],"Paralelo com o dilema do dado.","c13","CRITICAL_ANALYSIS")])
+ S("Comparar a percepção sem conceitos com as crenças básicas levanta a questão de:",["como algo não conceitual pode apoiar um juízo","se o conteúdo sem conceito pode ser falso como um juízo","se toda inferência dispensa percepção","se os universais são percebidos diretamente"],"Paralelo com o dilema do dado.","c13","CRITICAL_ANALYSIS")])
 u4=unit(MOD,4,"Dharmakīrti: eficácia e vínculo necessário",2,
 ["Explicar o conhecimento como não enganoso e ligado à ação eficaz.","Explicar o vínculo que autoriza a inferência.","Comparar com Hume e Goldman."],
 r"""
@@ -107,7 +107,7 @@ O vínculo causal lembra o problema de Hume, e o critério de eficácia, aspecto
 [S("Para Dharmakīrti, «é árvore porque é śiṃśapā» apoia-se em:",["identidade de natureza","causalidade entre duas coisas separadas","testemunho védico","mero costume"],"Tipos de razão.","c03","KNOWLEDGE"),
  S("A diferença em relação a Hume, sobre fumaça e fogo, é que Dharmakīrti:",["sustenta um vínculo necessário que fundamenta a inferência","nega qualquer inferência","explica tudo pelo costume sem vínculo","só aceita a palavra"],"Comparação.","c07","ARGUMENTATION"),
  V("O critério de eficácia liga o conhecimento ao êxito da ação guiada por ele.",True,"Não engano.","c09","INTERPRETATION"),
- S("Uma objeção ao critério de eficácia é que:",["uma crença falsa pode, por sorte, levar ao fim desejado","a ação não tem fins","a fumaça não existe","a percepção não é uma cognição"],"Ligação com Gettier.","c13","CRITICAL_ANALYSIS"),
+ S("Uma objeção ao critério de eficácia é que:",["uma crença falsa pode, por sorte, levar ao fim desejado","toda ação bem-sucedida exige inferência","a percepção nunca leva à ação","só o que nunca é usado pode ser conhecido"],"Ligação com Gettier.","c13","CRITICAL_ANALYSIS"),
  D("AUTHOR_COMPARISON","Compare uma teoria indiana (Nyāya, Mīmāṃsā, Dignāga ou Dharmakīrti) com uma teoria estudada nos módulos 3 a 5: critério, semelhança, diferença e limite.",
    ["Expõe a teoria indiana com fidelidade.","Expõe a outra teoria com fidelidade.","Compara sob critério explícito.","Indica o limite da comparação."],"rub.comparacao",["c07","c02"],("INTELLECTUAL_PRODUCTION","INTERPRETATION"))])
 module(6,"Epistemologias indiana e budista","Pramāṇa no Nyāya e na Mīmāṃsā; Dignāga e Dharmakīrti.",[u1,u2,u3,u4])

@@ -36,11 +36,11 @@ Descartes (F04) usa a dúvida como método: os sentidos enganam às vezes; não 
 
 ### A forma atual
 
-Uma versão contemporânea: (1) não sei que não sou um cérebro numa cuba estimulado artificialmente; (2) se sei que tenho mãos, e sei que isso implica não ser tal cérebro, sei que não sou; logo (3) não sei que tenho mãos.
+Uma versão contemporânea: (1) não sei que não sou um cérebro numa cuba estimulado artificialmente; (2) sei que ter mãos implica não ser um cérebro numa cuba; (3) se sei que tenho mãos e sei dessa implicação, sei que não sou tal cérebro; logo (4) não sei que tenho mãos.
 
 ### O fechamento
 
-A premissa 2 usa o **fechamento** do conhecimento sob implicação conhecida. Respostas podem negar a premissa 1, negar o fechamento ou dizer que o padrão de «saber» muda com o contexto.
+A premissa 3 usa o **fechamento** do conhecimento sob implicação conhecida. Respostas podem negar a premissa 1, negar o fechamento (premissa 3) ou dizer que o padrão de «saber» muda com o contexto.
 """,
 [("duvida-metodica","Dúvida metódica","Suspender o que admite a menor razão de dúvida, para achar fundamento."),
  ("fechamento","Fechamento epistêmico","Se sei p e sei que p implica q, posso saber q.")],
@@ -51,7 +51,7 @@ A premissa 2 usa o **fechamento** do conhecimento sob implicação conhecida. Re
 "Leia a Meditação Primeira.",
 ("LOGIC_EXERCISE","Avaliar o argumento cético","- Verifique a validade do argumento e diga qual premissa recusaria e a que custo.",["c05","c09"]),
 [S("A dúvida de Descartes difere do pirronismo porque:",["é um passo de método em busca de fundamento","pretende permanecer na suspensão","recusa qualquer argumento","aceita os sentidos como certos"],"Finalidade.","c09","INTERPRETATION"),
- S("O argumento da cuba, na forma dada, é:",["válido, e a disputa recai sobre as premissas","inválido, porque é sobre cérebros","uma indução","uma definição de verdade"],"Modus tollens com fechamento.","c05","ARGUMENTATION"),
+ S("O argumento da cuba, na forma dada, é:",["válido, e a disputa recai sobre as premissas","inválido, porque a conclusão fala de mãos e a premissa 1 não","uma indução","uma definição de verdade"],"Modus tollens com fechamento.","c05","ARGUMENTATION"),
  V("Negar o princípio de fechamento é uma das respostas possíveis ao argumento cético.",True,"Dretske e outros seguiram essa via.","c13","CRITICAL_ANALYSIS"),
  S("O argumento do sonho atinge primeiro:",["a confiança em que percebo agora o que parece estar diante de mim","as verdades de aritmética","a existência do próprio pensamento","a validade do silogismo"],"Med. I.","c03")])
 u3=unit(MOD,3,"Hume e o problema da indução",2,
@@ -77,14 +77,14 @@ A lógica indutiva foi tratada em F07; aqui pergunta-se o que a justificaria.
  ("costume","Costume","Hábito que leva a mente a esperar a conjunção repetida.")],
 "- «O método funcionou até hoje, logo funcionará»: a justificação usa o próprio método.",
 ["A probabilidade resolve o problema?","Descrever um hábito é justificar uma crença?"],
-["ref.hume.investigacao.4-5"],[],"ref.sep.conhecimento.sel",
+["ref.hume.investigacao.4-5"],[],"ref.sep.inducao.sel",
 [("Por que não há demonstração?","O contrário é concebível."),("O que move a inferência?","O costume.")],
 "Leia as seções IV e V da Investigação.",
 ("LOGIC_EXERCISE","Reconstruir o dilema","- Escreva o dilema (demonstração ou experiência) e uma resposta possível a cada ramo.",["c05","c13"]),
 [S("Justificar a indução pelo seu sucesso passado é problemático porque:",["usa a própria indução","o passado não existe","o sucesso é demonstrativo","Hume nega que algo tenha funcionado"],"Circularidade.","c05","ARGUMENTATION"),
  V("Para Hume, a passagem do observado ao não observado é demonstrativa.",False,"O contrário é concebível.","c09"),
  S("Dizer que o costume é o grande guia da vida humana:",["explica como inferimos, sem fornecer demonstração","prova que o futuro repete o passado","nega que as pessoas façam inferências","transforma hábito em relação de ideias"],"Seção V.","c03"),
- S("Uma leitura debatida de Hume pergunta se ele:",["é um cético sobre toda razoabilidade ou redefine o que é crer razoavelmente","escreveu ou não a Investigação","aceitava o silogismo","foi anterior a Aristóteles"],"Controvérsia interpretativa.","c13","CRITICAL_ANALYSIS")])
+ S("Uma leitura debatida de Hume pergunta se ele:",["é um cético sobre toda razoabilidade ou redefine o que é crer razoavelmente","aceitava que a indução é demonstrativa","julgava que o costume é uma relação de ideias","pretendia que deixássemos de inferir"],"Controvérsia interpretativa.","c13","CRITICAL_ANALYSIS")])
 u4=unit(MOD,4,"Moore e Wittgenstein: o que não se põe em dúvida",2,
 ["Reconstruir a prova de Moore.","Explicar a imagem das dobradiças.","Comparar as duas respostas ao cético."],
 r"""

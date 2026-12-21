@@ -302,12 +302,42 @@
       "period": "Período clássico indiano"
     },
     {
+      "id": "book.james.pragmatism",
+      "authors": [
+        "William James"
+      ],
+      "titlePt": "Pragmatismo",
+      "titleOriginal": "Pragmatism",
+      "originalLanguage": "inglês",
+      "originalDate": "1907",
+      "workType": "PALESTRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Pragmatismo",
+      "region": "EUR",
+      "period": "Século XX"
+    },
+    {
+      "id": "book.goldman.discrimination",
+      "authors": [
+        "Alvin I. Goldman"
+      ],
+      "titlePt": "Discriminação e conhecimento perceptivo",
+      "titleOriginal": "Discrimination and Perceptual Knowledge",
+      "originalLanguage": "inglês",
+      "originalDate": "1976",
+      "workType": "ARTIGO",
+      "sourceType": "PRIMARY",
+      "tradition": "Analítica",
+      "region": "EUR",
+      "period": "Século XX"
+    },
+    {
       "id": "book.sep.conhecimento",
       "authors": [
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete A análise do conhecimento",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: knowledge-analysis",
+      "titleOriginal": "The Analysis of Knowledge",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -323,7 +353,7 @@
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete Ceticismo",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: skepticism",
+      "titleOriginal": "Skepticism",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -339,7 +369,7 @@
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete Problemas epistemológicos do testemunho",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: testimony-episprob",
+      "titleOriginal": "Epistemological Problems of Testimony",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -355,7 +385,7 @@
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete Epistemologia na filosofia indiana clássica",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: epistemology-india",
+      "titleOriginal": "Epistemology in Classical Indian Philosophy",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -371,7 +401,7 @@
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete Epistemologia confiabilista",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: reliabilism",
+      "titleOriginal": "Reliabilist Epistemology",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -387,7 +417,7 @@
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete Teorias coerentistas da justificação",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: justep-coherence",
+      "titleOriginal": "Coherentist Theories of Epistemic Justification",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -403,7 +433,7 @@
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete Teorias fundacionistas da justificação",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: justep-foundational",
+      "titleOriginal": "Foundationalist Theories of Epistemic Justification",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -419,7 +449,7 @@
         "Stanford Encyclopedia of Philosophy"
       ],
       "titlePt": "Verbete A ética da crença",
-      "titleOriginal": "Stanford Encyclopedia of Philosophy: ethics-belief",
+      "titleOriginal": "The Ethics of Belief",
       "originalLanguage": "inglês",
       "originalDate": "séc. XXI",
       "workType": "ENCICLOPEDIA",
@@ -428,6 +458,38 @@
       "region": "OUT",
       "period": "Século XXI",
       "notes": "https://plato.stanford.edu/entries/ethics-belief/"
+    },
+    {
+      "id": "book.sep.verdade",
+      "authors": [
+        "Stanford Encyclopedia of Philosophy"
+      ],
+      "titlePt": "Verbete Verdade",
+      "titleOriginal": "Truth",
+      "originalLanguage": "inglês",
+      "originalDate": "séc. XXI",
+      "workType": "ENCICLOPEDIA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia e epistemologia contemporânea",
+      "region": "OUT",
+      "period": "Século XXI",
+      "notes": "https://plato.stanford.edu/entries/truth/"
+    },
+    {
+      "id": "book.sep.inducao",
+      "authors": [
+        "Stanford Encyclopedia of Philosophy"
+      ],
+      "titlePt": "Verbete O problema da indução",
+      "titleOriginal": "The Problem of Induction",
+      "originalLanguage": "inglês",
+      "originalDate": "séc. XXI",
+      "workType": "ENCICLOPEDIA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia e epistemologia contemporânea",
+      "region": "OUT",
+      "period": "Século XXI",
+      "notes": "https://plato.stanford.edu/entries/induction-problem/"
     }
   ],
   "editions": [],
@@ -500,7 +562,7 @@
     {
       "id": "ref.wittgenstein.certeza.dobradicas",
       "bookId": "book.wittgenstein.certeza",
-      "locator": "§§ 94–99 e 341–343",
+      "locator": "§§ 1–6, 94–99, 114–115 e 341–343",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -526,7 +588,7 @@
     {
       "id": "ref.bonjour.structure.regresso",
       "bookId": "book.bonjour.structure",
-      "locator": "capítulo 2 (o regresso e o fundacionismo) e capítulo 5 (coerência)",
+      "locator": "capítulos 2 (regresso), 3 (externalismo; o clarividente), 4 (o dado) e 5 (coerentismo); numeração a conferir no sumário",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -656,7 +718,7 @@
     {
       "id": "ref.fricker.injustice.testemunhal",
       "bookId": "book.fricker.injustice",
-      "locator": "introdução e capítulo 1 (injustiça testemunhal)",
+      "locator": "introdução, capítulos 1 e 4 e o início do capítulo 7 (injustiça hermenêutica)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -669,7 +731,7 @@
     {
       "id": "ref.kripke.naming.apriori",
       "bookId": "book.kripke.naming",
-      "locator": "primeira conferência (a priori, necessidade e o metro padrão)",
+      "locator": "conferência I e trecho final da conferência II (identidade entre nomes)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -709,6 +771,110 @@
       "id": "ref.dharmakirti.nyayabindu.1-2",
       "bookId": "book.dharmakirti.nyayabindu",
       "locator": "capítulos 1 (percepção) e 2 (inferência para si)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.aristoteles.metafisica.4-7",
+      "bookId": "book.aristoteles.metafisica",
+      "locator": "Livro IV (Γ), cap. 7, 1011b23–29",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Paginação Bekker; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.russell.problemas.cap12",
+      "bookId": "book.russell.problemas",
+      "locator": "capítulo XII (verdade e falsidade)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.platao.teeteto.200-210",
+      "bookId": "book.platao.teeteto",
+      "locator": "200d–210d (opinião verdadeira, o jurado e o logos)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Paginação Stephanus",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.hume.investigacao.10",
+      "bookId": "book.hume.investigacao",
+      "locator": "seção X, parte I (testemunho e evidência)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.james.pragmatism.6",
+      "bookId": "book.james.pragmatism",
+      "locator": "conferência VI (a concepção pragmatista da verdade)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.goldman.discrimination.integral",
+      "bookId": "book.goldman.discrimination",
+      "locator": "artigo inteiro (Journal of Philosophy)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.merleau.fenomenologia.introducao-1",
+      "bookId": "book.merleau.fenomenologia",
+      "locator": "Introdução, capítulo I (a sensação)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.merleau.fenomenologia.corpo",
+      "bookId": "book.merleau.fenomenologia",
+      "locator": "Parte I (o corpo), capítulo sobre a espacialidade do corpo próprio",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -812,6 +978,32 @@
     {
       "id": "ref.sep.etica-crenca.sel",
       "bookId": "book.sep.etica-crenca",
+      "locator": "verbete inteiro",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Referência de obra conhecida; URL e conteúdo a conferir",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sep.verdade.sel",
+      "bookId": "book.sep.verdade",
+      "locator": "verbete inteiro",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Referência de obra conhecida; URL e conteúdo a conferir",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F08 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sep.inducao.sel",
+      "bookId": "book.sep.inducao",
       "locator": "verbete inteiro",
       "sourceType": "SECONDARY",
       "verification": {
