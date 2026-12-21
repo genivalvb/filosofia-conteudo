@@ -850,7 +850,7 @@
         {
           "id": "q.f07.m06.u05.004",
           "type": "FALLACY_IDENTIFICATION",
-          "promptMarkdown": "«Jocasta é a mãe de Édipo. Édipo quis casar com Jocasta. Logo, Édipo quis casar com a mãe.» Qual é o problema?",
+          "promptMarkdown": "«Jocasta é a mãe de Édipo. Édipo quis casar com Jocasta. Logo, Édipo quis casar com a mãe (isto é, com alguém que ele sabia ser sua mãe).» Qual é o problema?",
           "options": [
             {
               "id": "a",
@@ -872,7 +872,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "A premissa é verdadeira e o paralelo falha, como em «ladrões são pessoas, mas matar ladrões não é matar pessoas»: o contexto do verbo muda a inferência.",
+          "explanationMarkdown": "Com a conclusão lida *de dicto*, como o enunciado fixa, a premissa é verdadeira e a conclusão é falsa: «querer» depende da descrição. Como em «ladrões são pessoas, mas matar ladrões não é matar pessoas», embora por outro motivo, a forma superficial não garante o paralelo.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],

@@ -255,13 +255,13 @@ r"""
 
 Na lógica proposicional, uma linha da tabela atribui V ou F a cada letra. Na lógica de predicados, o equivalente é uma **interpretação**: um **domínio** (o conjunto de coisas de que se fala), um objeto para cada nome e uma **extensão** (o conjunto dos objetos que têm a propriedade) para cada predicado. ∀x F(x) é verdadeira na interpretação se todo objeto do domínio está na extensão de F; ∃x F(x), se ao menos um está.
 
-Um argumento quantificado é **válido** quando não há interpretação que torne as premissas verdadeiras e a conclusão falsa. Ao contrário da lógica proposicional, não há tabela finita que percorra todas as interpretações; mas para mostrar **invalidade** basta encontrar uma. Exemplo: de ∃x F(x) e ∃x G(x) não se segue ∃x (F(x) ∧ G(x)). Interpretação: domínio {1, 2}, F = {1}, G = {2}. As premissas são verdadeiras e a conclusão é falsa.
+Um argumento quantificado é **válido** quando não há interpretação que torne as premissas verdadeiras e a conclusão falsa. Supomos, como o manual, que o domínio não é vazio. Ao contrário da lógica proposicional, não há tabela finita que percorra todas as interpretações; Alonzo Church e Alan Turing mostraram em 1936 que não existe procedimento mecânico geral que decida a validade na lógica de primeira ordem (embora fragmentos, como o que só usa predicados de um lugar, sejam decidíveis). Mas para mostrar **invalidade** basta encontrar uma. Exemplo: de ∃x F(x) e ∃x G(x) não se segue ∃x (F(x) ∧ G(x)). Interpretação: domínio {1, 2}, F = {1}, G = {2}. As premissas são verdadeiras e a conclusão é falsa.
 
 ### Regras dos quantificadores
 
 - **∀E** (eliminação do universal): de ∀x A(x), conclua A(c) para qualquer nome c.
 - **∃I** (introdução do existencial): de A(c), conclua ∃x A(x).
-- **∀I** (introdução do universal): de A(c), conclua ∀x A(x), **desde que** c não apareça em nenhuma premissa ou suposição ainda aberta. O nome funciona como um objeto «qualquer».
+- **∀I** (introdução do universal): de A(c), conclua ∀x A(x), **desde que** c não apareça em nenhuma premissa ou suposição ainda aberta, nem na própria fórmula ∀x A(x) (todas as ocorrências de c são substituídas por x). O nome funciona como um objeto «qualquer».
 - **∃E** (eliminação do existencial): de ∃x A(x), suponha A(c) com um nome **novo** c; se dessa suposição chegar a uma fórmula B que não contém c, conclua B.
 
 As restrições impedem inferências inválidas. Sem a de ∀I, de «Sócrates é filósofo» se concluiria «todos são filósofos»; sem a de ∃E, de «alguém é filósofo» e «Sócrates é ateniense» se concluiria «algum ateniense é filósofo» por acaso de nomes.
@@ -276,7 +276,7 @@ Com essas regras, Barbara vira uma prova: de ∀x (A(x) → M(x)) e ∀x (C(x) �
  ("regras-quantificadores","Regras dos quantificadores","Introdução e eliminação de ∀ e ∃, com restrições sobre os nomes usados.")],
 r"""
 - **Contraexemplo por interpretação**: «Alguns números são pares; alguns números são ímpares; logo, algum número é par e ímpar.» Domínio {1, 2}: as premissas são verdadeiras e a conclusão é falsa.
-- **Erro de ∀I**: «Este triângulo que desenhei tem os ângulos somando 180°; logo, todo triângulo tem.» Na geometria, a conclusão é legítima só se a prova não usou nada específico do triângulo desenhado: é a mesma ideia da restrição de ∀I.
+- **∀I na geometria**: «Este triângulo que desenhei tem os ângulos somando 180°; logo, todo triângulo tem.» Na geometria, a conclusão é legítima só se a prova não usou nada específico do triângulo desenhado: é a mesma ideia da restrição de ∀I.
 """,
 ["Por que, na lógica de predicados, não há um procedimento de tabela que decida sempre a validade?",
  "Qual é a intuição por trás da restrição de ∀I?",
@@ -284,7 +284,7 @@ r"""
 [("ref.forallx.fol","REQUIRED","INTERMEDIARIA"),("ref.aristoteles.analiticos.a1-7","COMPLEMENTARY","INTERMEDIARIA")],
 [("O que é uma interpretação na lógica de predicados?","Um domínio, objetos para os nomes e extensões para os predicados."),
  ("Como se mostra que um argumento quantificado é inválido?","Com uma interpretação que torna as premissas verdadeiras e a conclusão falsa."),
- ("Qual é a restrição de ∀I?","O nome não pode aparecer em premissa nem em suposição aberta."),
+ ("Qual é a restrição de ∀I?","O nome não pode aparecer em premissa, em suposição aberta nem na fórmula ∀x A(x) obtida."),
  ("Qual é a restrição de ∃E?","O nome da suposição deve ser novo e não aparecer na conclusão.")],
 [T(uid,1,"READING","Estudar interpretações e regras dos quantificadores no manual","Leitura das partes do forall x sobre interpretações e dedução natural na FOL.","Conhecer a semântica e as regras dos quantificadores.",
  "- Estude no manual as seções sobre interpretações e sobre as regras de dedução natural para os quantificadores.\n- No caderno, faça um resumo de leitura com as quatro regras, suas restrições e um exemplo de interpretação.",
@@ -300,7 +300,7 @@ a05=A(uid,"Avaliação — Interpretações e dedução natural na lógica de pr
  SC(uid,1,"Na interpretação com domínio {1, 2, 3}, F = {1, 2} e G = {2, 3}, qual fórmula é verdadeira?",["∀x F(x)","∃x (F(x) ∧ G(x))","∀x (F(x) → G(x))","∃x (¬F(x) ∧ ¬G(x))"],"b","O objeto 2 está nas duas extensões.",["c05"],("ARGUMENTATION",)),
  SC(uid,2,"Qual interpretação mostra que «∃x F(x), ∃x G(x) ⊢ ∃x (F(x) ∧ G(x))» é inválido?",["Domínio {1}, F = {1}, G = {1}","Domínio {1, 2}, F = {1}, G = {2}","Domínio {1, 2}, F = {1, 2}, G = {1, 2}","Domínio {1}, F = {}, G = {}"],"b","Premissas verdadeiras e conclusão falsa.",["c05","c06"],("CRITICAL_ANALYSIS",)),
  TF(uid,3,"Pela regra ∀I, de F(a) pode-se concluir ∀x F(x) mesmo que «a» apareça numa premissa.",False,"A restrição proíbe que o nome apareça em premissa ou suposição aberta.",["c05"],("KNOWLEDGE",)),
- SC(uid,4,"Na regra ∃E, o nome usado na suposição deve ser:",["Qualquer nome já usado","Um nome novo, que não aparece na conclusão obtida","O nome da primeira premissa","Uma variável livre"],"b","Restrição de ∃E.",["c05"],("KNOWLEDGE",)),
- SC(uid,5,"Qual inferência é válida?",["∀y ∃x R(x, y) ⊢ ∃x ∀y R(x, y)","∃x ∀y R(x, y) ⊢ ∀y ∃x R(x, y)","∃x F(x) ⊢ ∀x F(x)","F(a) ⊢ ∀x F(x), com «a» numa premissa"],"b","A recíproca não vale.",["c05","c06"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,4,"No sistema do manual, na regra ∃E, o nome usado na suposição deve ser:",["Qualquer nome já usado","Um nome novo, que não aparece na conclusão obtida","O nome da primeira premissa","Um nome que aparece numa premissa"],"b","Restrição de ∃E.",["c05"],("KNOWLEDGE",)),
+ SC(uid,5,"Qual inferência é válida?",["∀y ∃x R(x, y) ⊢ ∃x ∀y R(x, y)","∃x ∀y R(x, y) ⊢ ∀y ∃x R(x, y)","∃x F(x) ⊢ ∀x F(x)","F(a) ⊢ ∀x F(x), com «a» numa premissa"],"b","Se alguém está na relação R com todos, então todos têm alguém na relação R com eles. A recíproca (a) falha: toda pessoa tem uma mãe, mas não há uma mãe de todas.",["c05","c06"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F07/modules/m03.json',M("f07",3,"Silogística e lógica de predicados elementar","Proposições categóricas, quadrado das oposições, silogismo, a álgebra da lógica e o antilogismo de Christine Ladd-Franklin, e a lógica de predicados com quantificadores, de Aristóteles a Frege, com interpretações e dedução natural para os quantificadores.",[u01,u02,u03,u04,u05]))
 json.dump([a01,a02,a03,a04,a05],open('/home/user/gen/asm_f07_m03.json','w'),ensure_ascii=False)

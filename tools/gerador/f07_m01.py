@@ -219,7 +219,7 @@ Argumentos reais raramente vêm em forma padrão. Têm razões para razões, obj
 - **Premissas ligadas** só apoiam a conclusão **juntas**: se uma cair, a outra não sustenta nada sozinha. «Todo metal conduz eletricidade» e «o cobre é um metal» apoiam juntas «o cobre conduz eletricidade». No mapa, ficam unidas por um traço antes da seta.
 - **Premissas convergentes** apoiam a conclusão **cada uma por si**: «o restaurante é barato» e «o restaurante é perto» dão duas razões independentes para jantar lá. No mapa, cada uma tem a sua seta.
 
-A diferença importa na avaliação. Derrubar uma premissa ligada derruba o argumento; derrubar uma convergente só o enfraquece.
+A diferença importa na avaliação. Derrubar uma premissa ligada derruba esse apoio inteiro; derrubar uma convergente só o enfraquece.
 
 ### Subargumentos, premissas implícitas e objeções
 
@@ -260,9 +260,7 @@ a04=A(uid,"Avaliação — Mapas de argumento",[
  SC(uid,1,"«O restaurante é barato e fica perto; logo, vamos jantar lá.» As duas premissas são:",["Ligadas","Convergentes","Implícitas","Subconclusões"],"b","Cada uma é uma razão independente.",["c05"],("ARGUMENTATION",)),
  SC(uid,2,"«Todo metal conduz eletricidade; o cobre é um metal; logo, o cobre conduz eletricidade.» As premissas são:",["Ligadas","Convergentes","Irrelevantes","Objeções"],"a","Só apoiam a conclusão juntas.",["c05"],("ARGUMENTATION",)),
  TF(uid,3,"Derrubar uma premissa convergente derruba o argumento inteiro.",False,"As outras premissas convergentes continuam apoiando a conclusão; o argumento só fica mais fraco.",["c05","c13"],("CRITICAL_ANALYSIS",)),
- {**SC(uid,4,"Marque o papel de cada afirmação: «Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.»",[],"a","",["c05"]),"type":"ARGUMENT_MAPPING",
-  "options":[{"id":"p1","text":"Choveu a noite toda"},{"id":"p2","text":"O campo está encharcado"},{"id":"p3","text":"O jogo será adiado"}],
-  "answerKey":{"p1":"PREMISSA","p2":"PREMISSA","p3":"CONCLUSAO"},"explanationMarkdown":"«O campo está encharcado» é subconclusão: conclusão do primeiro passo e premissa do segundo. Na marcação por papéis, conta como premissa da conclusão final.","dimensions":["ARGUMENTATION"]},
+ SC(uid,4,"«Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.» Qual é o papel de «o campo está encharcado»?",["Premissa implícita","Subconclusão: conclusão do primeiro passo e premissa do segundo","Conclusão final","Objeção"],"b","O mapa tem dois níveis: 1 → 2 → 3.",["c05"],("ARGUMENTATION",)),
  SC(uid,5,"Quando um texto admite dois mapas fiéis, o princípio de caridade manda escolher:",["O mapa mais simples","O mapa que torna o argumento mais forte, desde que fiel ao texto","O mapa que favorece a nossa opinião","Qualquer um"],"b","Caridade dentro da fidelidade ao texto.",["c13","c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F07/modules/m01.json',M("f07",1,"Argumento, validade, solidez e forma lógica","O que é um argumento, a diferença entre dedução e outras formas de apoio, validade, solidez, o método do contraexemplo, forma lógica e simbolização, com Aristóteles, Lewis Carroll e Frege, e mapas de argumento.",[u01,u02,u03,u04]))
 json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_f07_m01.json','w'),ensure_ascii=False)

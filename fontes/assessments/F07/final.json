@@ -784,29 +784,29 @@
         {
           "id": "q.f07.final.022",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Leibniz (*Monadologia* § 33) chama de verdades de fato aquelas cujo oposto é possível. Ruth Barcan Marcus (1961) sustenta que uma identidade verdadeira entre dois nomes genuínos é:",
+          "promptMarkdown": "Leibniz (*Monadologia* § 33) distingue verdades de razão (o oposto é impossível) e verdades de fato (o oposto é possível). Em qual das duas classes Ruth Barcan Marcus (1961) poria «a = b», verdadeira, com dois nomes genuínos?",
           "options": [
             {
               "id": "a",
-              "text": "Contingente, como as verdades de fato"
+              "text": "Verdades de fato: o oposto seria possível"
             },
             {
               "id": "b",
-              "text": "Necessária"
+              "text": "Entre as verdades cujo oposto é impossível, pois a identidade seria necessária"
             },
             {
               "id": "c",
-              "text": "Sem valor de verdade"
+              "text": "Em nenhuma, porque não teria valor de verdade"
             },
             {
               "id": "d",
-              "text": "Uma verdade de fato por definição"
+              "text": "Depende de quem usa os nomes"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Tese da necessidade da identidade, com os nomes como etiquetas.",
+          "explanationMarkdown": "Para Barcan Marcus, a identidade entre etiquetas é necessária; no vocabulário de Leibniz, seu oposto seria impossível. (A comparação é só de classificação; Leibniz não discute nomes como etiquetas.)",
           "dimensions": [
             "INTERPRETATION"
           ],

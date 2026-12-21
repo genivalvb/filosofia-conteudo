@@ -654,28 +654,30 @@
         },
         {
           "id": "q.f07.m01.u04.004",
-          "type": "ARGUMENT_MAPPING",
-          "promptMarkdown": "Marque o papel de cada afirmação: «Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.»",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.» Qual é o papel de «o campo está encharcado»?",
           "options": [
             {
-              "id": "p1",
-              "text": "Choveu a noite toda"
+              "id": "a",
+              "text": "Premissa implícita"
             },
             {
-              "id": "p2",
-              "text": "O campo está encharcado"
+              "id": "b",
+              "text": "Subconclusão: conclusão do primeiro passo e premissa do segundo"
             },
             {
-              "id": "p3",
-              "text": "O jogo será adiado"
+              "id": "c",
+              "text": "Conclusão final"
+            },
+            {
+              "id": "d",
+              "text": "Objeção"
             }
           ],
-          "answerKey": {
-            "p1": "PREMISSA",
-            "p2": "PREMISSA",
-            "p3": "CONCLUSAO"
-          },
-          "explanationMarkdown": "«O campo está encharcado» é subconclusão: conclusão do primeiro passo e premissa do segundo. Na marcação por papéis, conta como premissa da conclusão final.",
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O mapa tem dois níveis: 1 → 2 → 3.",
           "dimensions": [
             "ARGUMENTATION"
           ],

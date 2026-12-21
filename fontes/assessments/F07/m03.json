@@ -846,7 +846,7 @@
         {
           "id": "q.f07.m03.u05.004",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Na regra ∃E, o nome usado na suposição deve ser:",
+          "promptMarkdown": "No sistema do manual, na regra ∃E, o nome usado na suposição deve ser:",
           "options": [
             {
               "id": "a",
@@ -862,7 +862,7 @@
             },
             {
               "id": "d",
-              "text": "Uma variável livre"
+              "text": "Um nome que aparece numa premissa"
             }
           ],
           "answerKey": [
@@ -904,7 +904,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A recíproca não vale.",
+          "explanationMarkdown": "Se alguém está na relação R com todos, então todos têm alguém na relação R com eles. A recíproca (a) falha: toda pessoa tem uma mãe, mas não há uma mãe de todas.",
           "dimensions": [
             "ARGUMENTATION"
           ],
