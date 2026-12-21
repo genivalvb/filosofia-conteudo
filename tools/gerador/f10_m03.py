@@ -26,7 +26,7 @@ Somar prazeres de pessoas diferentes pode justificar o sacrifício de poucos por
 [S("Para Bentham, a ação é avaliada por sua tendência a:",["aumentar ou diminuir a felicidade dos afetados","seguir a tradição","expressar boa vontade","ser universalizável"],"Cap. 1.","c08"),
  S("A «extensão» de um prazer refere-se a:",["quantas pessoas são por ele afetadas","quanto tempo dura","quão intenso é","quão provável é"],"Cap. 4.","c04"),
  V("O princípio de Bentham considera apenas o prazer de quem age.",False,"Considera todas as partes interessadas.","c08","INTERPRETATION"),
- S("Uma objeção à soma agregada é que ela:",["pode aprovar grande perda para um se o ganho somado dos outros for maior","ignora o número de pessoas","proíbe qualquer sacrifício","só se aplica a quem promete"],"Problema da distribuição.","c13","CRITICAL_ANALYSIS")])
+ S("Uma objeção à soma agregada é que ela:",["pode aprovar grande perda para um se o ganho somado dos outros for maior","ignora o número de pessoas","proíbe qualquer sacrifício","só se aplica a quem promete"],"Problema da distribuição.","c13","CRITICAL_ANALYSIS")],mins=(60,75))
 u2=unit(MOD,2,"Mill: qualidade, prova e justiça",2,
 ["Explicar a distinção de qualidade entre prazeres.","Reconstruir o argumento do cap. 4.","Relacionar justiça e utilidade."],
 r"""
@@ -53,7 +53,7 @@ No cap. 5, o sentimento de justiça se liga a **direitos**, cuja proteção é d
 [S("Mill distingue prazeres superiores pela preferência:",["de quem tem experiência dos dois","da maioria, informada ou não","de quem legisla","do mais intenso"],"Cap. 2.","c08","INTERPRETATION"),
  S("A objeção clássica à passagem de «desejado» a «desejável» é que:",["ser desejado não mostra que algo mereça ser desejado","nada é desejado","desejável significa impossível","a frase é uma tautologia"],"Discussão do cap. 4.","c05","ARGUMENTATION"),
  V("Para Mill, a justiça não tem relação com a utilidade.",False,"O cap. 5 a explica por direitos de grande utilidade.","c08"),
- S("De «a felicidade de cada um é um bem para ele» não se segue sem premissa extra que:",["cada um deva buscar a felicidade de todos","cada um deseje algo","a felicidade exista","haja mais de uma pessoa"],"Passagem do bem próprio ao bem geral.","c13","CRITICAL_ANALYSIS")])
+ S("De «a felicidade de cada um é um bem para ele» não se segue sem premissa extra que:",["cada um deva buscar a felicidade de todos","cada um deseje algo","a felicidade exista","haja mais de uma pessoa"],"Passagem do bem próprio ao bem geral.","c13","CRITICAL_ANALYSIS")],mins=(180,75))
 u3=unit(MOD,3,"Integridade: a crítica de Williams",2,
 ["Reconstruir os casos de George e Jim.","Explicar a objeção da integridade.","Responder em nome do consequencialista."],
 r"""

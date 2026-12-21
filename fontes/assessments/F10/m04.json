@@ -43,7 +43,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Cap. 4.",
+          "explanationMarkdown": "O critério é a rejeição razoável por cada um, não a soma de prazer, o voto ou a preferência.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -79,7 +79,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "É a recusa da agregação.",
+          "explanationMarkdown": "A queixa grave do ferido é comparada com cada queixa pequena, não com a soma delas.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -131,7 +131,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Dificuldade discutida.",
+          "explanationMarkdown": "Para saber se uma rejeição é razoável talvez já seja preciso saber o que é certo.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -185,7 +185,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Moore, cap. 1.",
+          "explanationMarkdown": "Se «é prazeroso, mas é bom?» é pergunta com sentido, Moore conclui que os termos não significam o mesmo.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -221,7 +221,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Mackie, cap. 1.",
+          "explanationMarkdown": "Os juízos visam valores objetivos que, para Mackie, não existem; por isso a pretensão falha.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -255,7 +255,7 @@
           "options": [
             {
               "id": "a",
-              "text": "o prazer não existe"
+              "text": "a identidade entre propriedades tem de ser conhecida a priori"
             },
             {
               "id": "b",
@@ -263,17 +263,17 @@
             },
             {
               "id": "c",
-              "text": "a pergunta nunca faz sentido"
+              "text": "a pergunta só tem sentido para quem já definiu «bom»"
             },
             {
               "id": "d",
-              "text": "Moore não escreveu sobre o bom"
+              "text": "dois termos com sentidos diferentes nunca podem designar o mesmo"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Identidades a posteriori (F08).",
+          "explanationMarkdown": "Uma identidade pode ser verdadeira e, ainda assim, só ser descoberta pela investigação.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -328,7 +328,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Seção III.",
+          "explanationMarkdown": "O rosto não é a fisionomia: é o outro que excede minha ideia e me interpela.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -364,7 +364,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Não é uma troca.",
+          "explanationMarkdown": "Assimetria quer dizer que minha obrigação não espera a do outro.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -378,9 +378,9 @@
         {
           "id": "q.f10.m04.u03.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Levinas funda a obrigação ética num acordo mútuo de interesses.",
-          "answerKey": false,
-          "explanationMarkdown": "A relação precede o acordo.",
+          "promptMarkdown": "Para Levinas, a obrigação para com o outro não depende de um acordo prévio.",
+          "answerKey": true,
+          "explanationMarkdown": "A relação ética precede contratos e reciprocidade.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -402,21 +402,21 @@
             },
             {
               "id": "b",
-              "text": "definir o silogismo"
+              "text": "transformar a assimetria numa troca entre mim e o outro"
             },
             {
               "id": "c",
-              "text": "calcular prazeres puros"
+              "text": "substituir o rosto por uma soma de interesses"
             },
             {
               "id": "d",
-              "text": "provar a existência do mundo"
+              "text": "dispensar comparações, pois a resposta ao primeiro outro basta"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Passagem à justiça.",
+          "explanationMarkdown": "Com vários outros é preciso comparar, e isso introduz a justiça.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],

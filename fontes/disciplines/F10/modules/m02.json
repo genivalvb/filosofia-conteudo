@@ -441,13 +441,13 @@
         "id": "unit.f10.m02.u03",
         "title": "Humanidade, autonomia e o direito de mentir",
         "level": 2,
-        "estimatedMinutes": 320,
+        "estimatedMinutes": 410,
         "learningObjectives": [
           "Enunciar a fórmula da humanidade.",
           "Explicar a autonomia.",
           "Avaliar o caso da mentira ao assassino."
         ],
-        "theoryMarkdown": "### Fim e meio\n\nAge de modo a usar a humanidade, em tua pessoa e na de outros, sempre ao mesmo tempo como **fim** e nunca apenas como meio. Usar alguém como meio não é proibido; usá-lo **apenas** como meio é.\n\n### Autonomia\n\nA vontade é **autônoma** quando se dá a lei que segue; a dignidade, ao contrário do preço, não admite equivalente.\n\n### A mentira\n\nNum ensaio de 1797, Kant sustenta que não é lícito mentir nem ao assassino que procura um amigo. Korsgaard argumenta que a fórmula da universalização, aplicada a quem já age de má-fé, **permite** a mentira, e que as fórmulas exprimem uma teoria ideal que precisa de orientação para situações não ideais.",
+        "theoryMarkdown": "### Fim e meio\n\nAge de modo a usar a humanidade, em tua pessoa e na de outros, sempre ao mesmo tempo como **fim** e nunca apenas como meio. Usar alguém como meio não é proibido; usá-lo **apenas** como meio é.\n\n### Autonomia\n\nA vontade é **autônoma** quando se dá a lei que segue; a dignidade, ao contrário do preço, não admite equivalente.\n\n### A mentira\n\nNum ensaio de 1797, Kant sustenta que não é lícito mentir nem ao assassino que procura um amigo. Korsgaard argumenta que a fórmula da lei universal permite mentir a quem já age de má-fé, ao passo que a fórmula da humanidade o proíbe. Propõe tratar esta como ideal e admitir que, diante do mal, se desça até o limite fixado pela primeira.",
         "concepts": [
           {
             "id": "concept.f10.fim-em-si",
@@ -468,6 +468,11 @@
         "referenceLinks": [
           {
             "referenceId": "ref.kant.fundamentacao.2-humanidade",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.mentir.integral",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -511,11 +516,12 @@
             "title": "Ler a fonte: Humanidade, autonomia e o direito de mentir",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o trecho sobre humanidade e autonomia e o artigo de Korsgaard.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "instructionsMarkdown": "- Leia o trecho sobre humanidade e autonomia, o ensaio de Kant de 1797 e o artigo de Korsgaard.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 210,
             "prerequisites": [],
             "referenceIds": [
               "ref.kant.fundamentacao.2-humanidade",
+              "ref.kant.mentir.integral",
               "ref.korsgaard.lying.integral"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
@@ -549,6 +555,7 @@
             ],
             "referenceIds": [
               "ref.kant.fundamentacao.2-humanidade",
+              "ref.kant.mentir.integral",
               "ref.korsgaard.lying.integral",
               "ref.kant.fundamentacao.2-universal"
             ],
@@ -583,6 +590,7 @@
             ],
             "referenceIds": [
               "ref.kant.fundamentacao.2-humanidade",
+              "ref.kant.mentir.integral",
               "ref.korsgaard.lying.integral"
             ],
             "completionCriteria": "Ficha registrada com localizador.",

@@ -67,20 +67,20 @@ A vontade é **autônoma** quando se dá a lei que segue; a dignidade, ao contr�
 
 ### A mentira
 
-Num ensaio de 1797, Kant sustenta que não é lícito mentir nem ao assassino que procura um amigo. Korsgaard argumenta que a fórmula da universalização, aplicada a quem já age de má-fé, **permite** a mentira, e que as fórmulas exprimem uma teoria ideal que precisa de orientação para situações não ideais.
+Num ensaio de 1797, Kant sustenta que não é lícito mentir nem ao assassino que procura um amigo. Korsgaard argumenta que a fórmula da lei universal permite mentir a quem já age de má-fé, ao passo que a fórmula da humanidade o proíbe. Propõe tratar esta como ideal e admitir que, diante do mal, se desça até o limite fixado pela primeira.
 """,
 [("fim-em-si","Fim em si","O que não pode ser tratado apenas como instrumento."),
  ("autonomia","Autonomia","Vontade que é legisladora da lei a que se submete.")],
 "- Pagar um motorista o usa como meio, mas respeita seu consentimento; enganá-lo para que trabalhe de graça não.",
 ["O que conta como tratar apenas como meio?","É aceitável que uma boa teoria moral proíba essa mentira?"],
-["ref.kant.fundamentacao.2-humanidade","ref.korsgaard.lying.integral"],["ref.kant.fundamentacao.2-universal"],"ref.sep.deontologia.sel",
+["ref.kant.fundamentacao.2-humanidade","ref.kant.mentir.integral","ref.korsgaard.lying.integral"],["ref.kant.fundamentacao.2-universal"],"ref.sep.deontologia.sel",
 [("O que proíbe a fórmula da humanidade?","Usar alguém apenas como meio."),("Que distingue dignidade e preço?","A dignidade não tem equivalente.")],
-"Leia o trecho sobre humanidade e autonomia e o artigo de Korsgaard.",
+"Leia o trecho sobre humanidade e autonomia, o ensaio de Kant de 1797 e o artigo de Korsgaard.",
 ("DEBATE","Debater a mentira ao assassino","- Apresente a posição de Kant, a de Korsgaard e a sua avaliação.",["c12","c13"]),
 [S("A fórmula da humanidade proíbe:",["tratar pessoas apenas como meios","tratar pessoas em algum sentido como meios","qualquer troca de serviços","buscar a própria felicidade"],"A palavra «apenas» é decisiva (Ak. IV 429).","c08","INTERPRETATION"),
  S("Ter dignidade, para Kant, é:",["não admitir equivalente nem troca","ter um preço muito alto","ser admirado por muitos","ser útil a todos"],"Ak. IV 434.","c04"),
  S("A tese de Korsgaard sobre a mentira ao assassino é que:",["a fórmula da lei universal a permite, e a teoria precisa tratar situações não ideais","Kant estava certo em todos os pontos","mentir é sempre um dever","o imperativo categórico não existe"],"Artigo de 1986.","c13","INTERPRETATION"),
- V("Para Kant, a autonomia consiste em fazer o que se deseja no momento.",False,"Consiste em dar-se a lei da razão.","c08")])
+ V("Para Kant, a autonomia consiste em fazer o que se deseja no momento.",False,"Consiste em dar-se a lei da razão.","c08")],mins=(210,75))
 u4=unit(MOD,4,"Deveres em conflito: Ross",2,
 ["Apresentar os deveres prima facie.","Distinguir dever prima facie de dever efetivo.","Comparar com Kant."],
 r"""

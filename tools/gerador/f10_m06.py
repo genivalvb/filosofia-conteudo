@@ -36,7 +36,11 @@ Thomson **concede**, para argumentar, que o feto é uma pessoa, e pergunta se da
 
 ### O violinista
 
-Alguém acorda ligado a um violinista doente que só viverá se ficar conectado por nove meses. Há direito à vida; há dever de ceder o corpo? Para ela, o direito à vida **não** inclui o direito de usar o que é de outro.
+Alguém é sequestrado e acorda ligado a um violinista doente que só viverá se ficar conectado por nove meses. Há direito à vida; há dever de ceder o corpo? Para ela, o direito à vida **não** inclui o direito de usar o que é de outro.
+
+### Uma posição contrária
+
+Don Marquis (1989) argumenta, sem partir do conceito de pessoa, que matar é errado sobretudo por privar a vítima de um **futuro de valor**, e que isso vale para a maioria dos fetos. Críticos discutem a premissa; discute-se também se o argumento responde à questão, posta por Thomson, do uso do corpo de outrem.
 
 ### Limites
 
@@ -46,14 +50,14 @@ O caso se ajusta melhor à concepção não consentida; a autora admite que nem 
  ("concessao-argumentativa","Concessão argumentativa","Aceitar uma premissa do adversário para testar a inferência.")],
 "- Aceitar provisoriamente «o outro tem razão neste ponto» para ver se a conclusão dele realmente segue.",
 ["A analogia vale fora do caso não consentido?","Matar e deixar de sustentar são o mesmo?"],
-["ref.thomson.abortion.integral"],["ref.ross.right.2"],None,
+["ref.thomson.abortion.integral","ref.marquis.abortion.integral"],["ref.ross.right.2"],None,
 [("O que Thomson concede?","Que o feto é pessoa, para argumentar."),("O que contesta?","Que o direito à vida baste para proibir.")],
-"Leia o artigo.",
+"Leia os artigos de Thomson e de Marquis.",
 ("LOGIC_EXERCISE","Avaliar a analogia","- Liste semelhanças e diferenças relevantes entre o caso do violinista e os casos que se pretende iluminar.",["c05","c12"]),
 [S("Thomson começa concedendo que:",["o feto é uma pessoa","o aborto é sempre permitido","não há direito à vida","o violinista não é pessoa"],"Para testar a inferência.","c08","INTERPRETATION"),
  S("O caso do violinista pretende mostrar que o direito à vida:",["não inclui, por si, o direito de usar o corpo de outrem","não existe","só vale para músicos","depende de talento"],"Argumento central.","c05","ARGUMENTATION"),
  V("A autora sustenta que todo aborto, em qualquer circunstância, é permissível.",False,"Ela admite casos em que não seria.","c13","INTERPRETATION"),
- S("Criticar a analogia corretamente é:",["apontar uma diferença relevante entre os casos e mostrar por que muda a conclusão","dizer que o caso é imaginário, e basta","rejeitar a conclusão sem exame","atacar a autora"],"Avaliação de argumento por analogia.","c12","CRITICAL_ANALYSIS")])
+ S("Criticar a analogia corretamente é:",["apontar uma diferença relevante entre os casos e mostrar por que muda a conclusão","dizer que o caso é imaginário, e basta","rejeitar a conclusão sem exame","atacar a autora"],"Avaliação de argumento por analogia.","c12","CRITICAL_ANALYSIS")],mins=(150,75))
 u3=unit(MOD,3,"Responsabilidade pelo futuro: Jonas",3,
 ["Explicar a mudança no alcance do agir.","Enunciar o novo imperativo.","Comparar com éticas do presente."],
 r"""
@@ -80,7 +84,7 @@ Diante de riscos irreversíveis, recomenda dar **primazia ao mau prognóstico**.
 [S("Para Jonas, as éticas tradicionais são insuficientes porque:",["não previram ações de alcance distante e irreversível","negavam qualquer dever","eram todas utilitaristas","não tratavam do próximo"],"Caps. 1–2.","c08","INTERPRETATION"),
  S("A primazia do mau prognóstico aplica-se sobretudo a:",["riscos graves e irreversíveis","qualquer escolha trivial","questões já resolvidas","problemas de lógica"],"Regra de prudência.","c04"),
  V("O imperativo de Jonas diz respeito só aos contemporâneos.",False,"Visa a permanência futura.","c08"),
- S("Uma objeção à primazia do mau prognóstico é que:",["sem limites, ela pode vetar quase toda inovação","é indiferente ao futuro","recusa a prudência","só vale para o passado"],"Problema da paralisia.","c13","CRITICAL_ANALYSIS")])
+ S("Uma objeção à primazia do mau prognóstico é que:",["sem limites, ela pode vetar quase toda inovação","é indiferente ao futuro","recusa a prudência","só vale para o passado"],"Problema da paralisia.","c13","CRITICAL_ANALYSIS")],mins=(180,75))
 u4=unit(MOD,4,"Ensaio: ética e sociedade contemporânea",3,
 ["Formular uma tese sobre um problema atual.","Usar ao menos duas teorias com fidelidade.","Responder a uma objeção forte."],
 r"""

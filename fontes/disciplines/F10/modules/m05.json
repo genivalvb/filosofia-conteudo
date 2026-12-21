@@ -11,13 +11,13 @@
         "id": "unit.f10.m05.u01",
         "title": "Confúcio: ren e li",
         "level": 2,
-        "estimatedMinutes": 320,
+        "estimatedMinutes": 260,
         "learningObjectives": [
           "Explicar ren e li.",
           "Relacionar rito e humanidade.",
           "Examinar a reciprocidade."
         ],
-        "theoryMarkdown": "### Humanidade e rito\n\nNos *Analectos*, **ren** (benevolência, humanidade) é a virtude central; **li** são os ritos e modos de conduta. Vencer a si e voltar aos ritos é ren (12.1).\n\n### Reciprocidade\n\nA palavra que pode guiar a vida toda é *shu*: o que não desejas para ti, não imponhas a outros (15.24). Quem quer firmar-se ajuda outros a firmar-se (6.30).\n\n### Forma e sentido\n\nRito sem humanidade é vazio; humanidade sem forma não se realiza nas relações.",
+        "theoryMarkdown": "### Humanidade e rito\n\nNos *Analectos*, **ren** (benevolência, humanidade) é a virtude central; **li** são os ritos e modos de conduta. Vencer a si e voltar aos ritos é ren (12.1).\n\n### Reciprocidade\n\nA palavra que pode guiar a vida toda é *shu*: o que não desejas para ti, não imponhas a outros (15.24). Quem quer firmar-se ajuda outros a firmar-se (6.30).\n\n### Forma e sentido\n\nRito sem humanidade é vazio (3.3); humanidade sem forma não se realiza nas relações.",
         "concepts": [
           {
             "id": "concept.f10.ren",
@@ -77,7 +77,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia as passagens indicadas.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 60,
             "prerequisites": [],
             "referenceIds": [
               "ref.confucio.analectos.ren-li"
@@ -455,7 +455,7 @@
           "Relacionar ética e cessação do sofrimento.",
           "Comparar com o dever."
         ],
-        "theoryMarkdown": "### A mente vai à frente\n\nOs primeiros versos do *Dhammapada* afirmam que a mente precede os estados: quem fala ou age com mente impura é seguido pelo sofrimento; com mente clara, pela felicidade. O ódio não cessa pelo ódio, mas pelo não ódio.\n\n### O caminho\n\nA conduta faz parte do caminho óctuplo (F02): fala, ação e meio de vida corretos, junto de intenção, esforço e atenção.\n\n### Sem um eu fixo\n\nA doutrina do não eu (F02) levanta a pergunta: quem é responsável? A tradição responde pela continuidade causal.",
+        "theoryMarkdown": "### A mente vai à frente\n\nOs primeiros versos do *Dhammapada* afirmam que a mente precede os estados: quem fala ou age com mente impura é seguido pelo sofrimento; com mente clara, pela felicidade. O ódio não cessa pelo ódio, mas pelo não ódio.\n\nNum discurso do Aṅguttara Nikāya (6.63), o Buda identifica a ação (*kamma*) com a intenção (*cetanā*).\n\n### O caminho\n\nA conduta faz parte do caminho óctuplo (F02): fala, ação e meio de vida corretos, junto de intenção, esforço e atenção.\n\n### Sem um eu fixo\n\nA doutrina do não eu (F02) levanta a pergunta: quem é responsável? A tradição responde pela continuidade causal.",
         "concepts": [
           {
             "id": "concept.f10.intencao-cetana",
@@ -476,6 +476,11 @@
         "referenceLinks": [
           {
             "referenceId": "ref.dhammapada.1-20",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sutta.an6-63.cetana",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -519,11 +524,12 @@
             "title": "Ler a fonte: Ética budista: intenção e sofrimento",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia os versos 1–20 e o discurso SN 56.11.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia os versos 1–20, a passagem sobre a intenção em AN 6.63 e o discurso SN 56.11.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
               "ref.dhammapada.1-20",
+              "ref.sutta.an6-63.cetana",
               "ref.sutta.sn56-11"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
@@ -557,6 +563,7 @@
             ],
             "referenceIds": [
               "ref.dhammapada.1-20",
+              "ref.sutta.an6-63.cetana",
               "ref.sutta.sn56-11",
               "ref.sutta.sn22-59"
             ],
@@ -591,6 +598,7 @@
             ],
             "referenceIds": [
               "ref.dhammapada.1-20",
+              "ref.sutta.an6-63.cetana",
               "ref.sutta.sn56-11"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
@@ -887,7 +895,7 @@
         "id": "unit.f10.m05.u05",
         "title": "Ubuntu: Ramose e Gyekye",
         "level": 2,
-        "estimatedMinutes": 320,
+        "estimatedMinutes": 380,
         "learningObjectives": [
           "Apresentar o ubuntu como ideia ética.",
           "Explicar pessoa e comunidade.",
@@ -958,7 +966,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia os capítulos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 180,
             "prerequisites": [],
             "referenceIds": [
               "ref.ramose.ubuntu.ubuntu",
@@ -1116,7 +1124,7 @@
           "Enunciar o princípio proposto.",
           "Avaliar críticas."
         ],
-        "theoryMarkdown": "### Método\n\nMetz procura, a partir de intuições que julga frequentes em sociedades africanas, um **princípio geral** de ação correta, comparável ao utilitarista ou kantiano, testando candidatos contra elas.\n\n### Proposta\n\nUma ação é certa na medida em que produz **harmonia** e reduz a discórdia; errada na medida em que não desenvolve a comunidade, entendida como identificar-se com os outros e ser solidário com eles.\n\n### Debate\n\nCríticos discutem se a escolha das intuições é representativa e se um princípio único trai o caráter das tradições; Ramose é um crítico da reconstrução analítica.",
+        "theoryMarkdown": "### Método\n\nMetz procura, a partir de intuições que julga frequentes em sociedades africanas, um **princípio geral** de ação correta, comparável ao utilitarista ou kantiano, testando candidatos contra elas.\n\n### Proposta\n\nUma ação é certa na medida em que produz **harmonia** e reduz a discórdia; errada na medida em que não desenvolve a comunidade, entendida como identificar-se com os outros e ser solidário com eles.\n\n### Debate\n\nCríticos discutem se a escolha das intuições é representativa. Há também quem questione, de modo geral, que uma reconstrução por princípio único faça justiça ao pensamento do ubuntu.",
         "concepts": [
           {
             "id": "concept.f10.harmonia",

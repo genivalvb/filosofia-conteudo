@@ -59,11 +59,11 @@ u3=unit(MOD,3,"O retorno das virtudes: Anscombe e Hursthouse",2,
 r"""
 ### Anscombe
 
-Em 1958, Anscombe argumenta que noções como «dever moral» e «obrigação», no sentido usado pela filosofia moderna, herdam uma concepção de **lei divina** que muitos já não aceitam; sem ela, seriam palavras sem base. Recomenda suspender essa ética até haver uma **filosofia da psicologia** adequada e voltar a virtudes como a justiça.
+Em 1958, Anscombe sustenta que não é proveitoso fazer filosofia moral sem antes dispor de uma **filosofia da psicologia** adequada. Sustenta também que «dever» e «obrigação», no sentido especificamente moral, são resíduo de uma concepção de **lei divina** e deveriam ser abandonados, se isso for psicologicamente possível. Daí o interesse por noções como as de virtude e justiça.
 
 ### Hursthouse
 
-Propõe: uma ação é correta se é o que uma pessoa **virtuosa** faria, agindo segundo o seu caráter, nas circunstâncias. As virtudes e os vícios fornecem **regras** («seja honesto», «não seja cruel»). Em dilemas, pode haver ação decidível sem que ela deixe o agente sem pesar.
+Propõe: uma ação é correta se é o que uma pessoa **virtuosa** faria, agindo segundo o seu caráter, nas circunstâncias. As virtudes e os vícios fornecem **regras** («seja honesto», «não seja cruel»). Em dilemas trágicos, mesmo a pessoa virtuosa, escolhendo como deve, pode sair da situação com pesar, sem que se possa dizer simplesmente que a ação foi boa.
 
 ### Objeção
 
@@ -80,7 +80,7 @@ Propõe: uma ação é correta se é o que uma pessoa **virtuosa** faria, agindo
 [S("O argumento de Anscombe sobre «obrigação moral» é que o conceito:",["depende de uma ideia de lei que muitos já não sustentam","é claro e não precisa de análise","foi criado por Aristóteles","é idêntico a utilidade"],"Anscombe liga o sentido especial de «dever» a uma concepção legalista da ética.","c08","INTERPRETATION"),
  S("Para Hursthouse, uma ação é correta quando:",["é o que a pessoa virtuosa faria, conforme o seu caráter, nas circunstâncias","maximiza a soma do prazer","pode ser universalizada","é a que o agente deseja"],"Critério proposto no capítulo sobre ação correta.","c08"),
  V("Hursthouse sustenta que as virtudes e os vícios não podem gerar regra alguma.",False,"Cada virtude e vício gera prescrições, como «seja honesto».","c13","INTERPRETATION"),
- S("Quem responde «as outras teorias também exigem juízo para aplicar regras»:",["rebate a objeção em parte, sem provar que o critério basta","mostra que a objeção é autocontraditória","prova o utilitarismo","abandona as virtudes"],"A resposta reduz a assimetria entre teorias, mas não fecha a questão.","c13","CRITICAL_ANALYSIS")])
+ S("Quem responde «as outras teorias também exigem juízo para aplicar regras»:",["rebate a objeção em parte, sem provar que o critério basta","mostra que a objeção é autocontraditória","prova o utilitarismo","abandona as virtudes"],"A resposta reduz a assimetria entre teorias, mas não fecha a questão.","c13","CRITICAL_ANALYSIS")],mins=(240,75))
 u4=unit(MOD,4,"A ética do cuidado",2,
 ["Apresentar a crítica de Gilligan a um modelo de desenvolvimento moral.","Caracterizar as perspectivas da justiça e do cuidado.","Examinar os limites da distinção."],
 r"""
@@ -102,11 +102,12 @@ Cuidado complementa a justiça ou oferece outro fundamento?
 ["O cuidado pode ser injusto?","A distinção reforça estereótipos?"],
 ["ref.gilligan.voice.1-2"],[],"ref.sep.cuidado.sel",
 [("Que duas perspectivas se distinguem?","Justiça e cuidado."),("Que cautela a autora põe sobre o sexo?","A voz se define pelo tema, não pelo sexo.")],
-"Leia os dois primeiros capítulos.",
+"Leia a introdução e os dois primeiros capítulos.",
 ("REFLECTION","Analisar um caso pelas duas perspectivas","- Descreva um caso sem identificar pessoas e analise-o pelas duas.",["c08","c13"]),
 [S("Gilligan contesta leituras que:",["tratavam respostas voltadas a relações como estágio inferior","recusavam toda regra","negavam o desenvolvimento moral","defendiam o cuidado acima de tudo"],"Cap. 1: o critério adotado rebaixava um modo de pensar.","c08","INTERPRETATION"),
  V("A autora afirma que a voz do cuidado se define exclusivamente pelo sexo de quem fala.",False,"Ela diz distingui-la pelo tema e não pelo gênero.","c13","INTERPRETATION"),
  S("A perspectiva do cuidado dá peso principal a:",["necessidades concretas e à manutenção de relações","cálculo da soma de prazeres","universalização de máximas","o acaso"],"É o foco que a distingue da linguagem de direitos.","c04"),
  D("AUTHOR_COMPARISON","Compare a ética das virtudes (Aristóteles ou Hursthouse) com a perspectiva do cuidado: o que cada uma pergunta diante de um caso, onde convergem, onde divergem e um limite da comparação.",
-   ["Expõe a ética das virtudes com fidelidade.","Expõe o cuidado com fidelidade.","Compara num caso.","Indica um limite."],"rub.comparacao",["c08","c07"],("INTELLECTUAL_PRODUCTION","CRITICAL_ANALYSIS"))])
+   ["Expõe a ética das virtudes com fidelidade.","Expõe o cuidado com fidelidade.","Compara num caso.","Indica um limite."],"rub.comparacao",["c08","c07"],("INTELLECTUAL_PRODUCTION","CRITICAL_ANALYSIS"))],mins=(180,75))
+
 module(1,"Ética das virtudes","Virtude e hábito, sabedoria prática, o retorno das virtudes e o cuidado.",[u1,u2,u3,u4])

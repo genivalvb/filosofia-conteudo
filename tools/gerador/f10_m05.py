@@ -13,7 +13,7 @@ A palavra que pode guiar a vida toda é *shu*: o que não desejas para ti, não 
 
 ### Forma e sentido
 
-Rito sem humanidade é vazio; humanidade sem forma não se realiza nas relações.
+Rito sem humanidade é vazio (3.3); humanidade sem forma não se realiza nas relações.
 """,
 [("ren","Ren","Humanidade, benevolência."),
  ("li","Li","Ritos e formas de conduta que ordenam as relações.")],
@@ -26,7 +26,7 @@ Rito sem humanidade é vazio; humanidade sem forma não se realiza nas relaçõe
 [S("Nos *Analectos*, li designa:",["os ritos e formas de conduta nas relações","o cálculo do prazer","a ciência da natureza","a dúvida"],"12.1.","c04"),
  S("A máxima de 15.24 é formulada:",["negativamente: não impor o que não se deseja","como maximização","como contrato","como mandamento divino"],"Shu.","c08","INTERPRETATION"),
  V("Para a leitura apresentada, rito e humanidade são independentes e um dispensa o outro.",False,"Um dá forma ao outro.","c08","INTERPRETATION"),
- S("Aproximar 15.24 da universalização kantiana exige notar que:",["a máxima parte dos desejos e relações, e Kant de uma lei da razão","são a mesma frase e teoria","Confúcio leu Kant","Kant recusa máximas"],"Semelhança com diferença de fundamento.","c13","CRITICAL_ANALYSIS")])
+ S("Aproximar 15.24 da universalização kantiana exige notar que:",["a máxima parte dos desejos e relações, e Kant de uma lei da razão","são a mesma frase e teoria","Confúcio leu Kant","Kant recusa máximas"],"Semelhança com diferença de fundamento.","c13","CRITICAL_ANALYSIS")],mins=(60,75))
 u2=unit(MOD,2,"Mêncio e Xunzi: natureza e cultivo",2,
 ["Contrastar as teses sobre a natureza humana.","Reconstruir um argumento de cada.","Relacionar com educação."],
 r"""
@@ -61,6 +61,8 @@ r"""
 
 Os primeiros versos do *Dhammapada* afirmam que a mente precede os estados: quem fala ou age com mente impura é seguido pelo sofrimento; com mente clara, pela felicidade. O ódio não cessa pelo ódio, mas pelo não ódio.
 
+Num discurso do Aṅguttara Nikāya (6.63), o Buda identifica a ação (*kamma*) com a intenção (*cetanā*).
+
 ### O caminho
 
 A conduta faz parte do caminho óctuplo (F02): fala, ação e meio de vida corretos, junto de intenção, esforço e atenção.
@@ -73,9 +75,9 @@ A doutrina do não eu (F02) levanta a pergunta: quem é responsável? A tradiç�
  ("nao-odio","Não ódio","Resposta que interrompe o ciclo da hostilidade.")],
 "- Ferir alguém por descuido e ferir com raiva têm pesos diferentes nessa ética.",
 ["Basta a boa intenção?","Responsabilidade sem eu permanente é possível?"],
-["ref.dhammapada.1-20","ref.sutta.sn56-11"],["ref.sutta.sn22-59"],"ref.sep.budista.sel",
+["ref.dhammapada.1-20","ref.sutta.an6-63.cetana","ref.sutta.sn56-11"],["ref.sutta.sn22-59"],"ref.sep.budista.sel",
 [("O que precede os estados, no Dhammapada?","A mente."),("Como cessa o ódio?","Pelo não ódio.")],
-"Leia os versos 1–20 e o discurso SN 56.11.",
+"Leia os versos 1–20, a passagem sobre a intenção em AN 6.63 e o discurso SN 56.11.",
 ("REFLECTION","Examinar intenção e resultado","- Analise um caso em que intenção e resultado divergem.",["c08","c13"]),
 [S("Nos versos iniciais do *Dhammapada*, o que vai à frente é:",["a mente","o rito","o resultado externo","o contrato"],"vv. 1–2.","c08"),
  S("Para interromper a hostilidade, o texto propõe:",["não responder ao ódio com ódio","retribuir na mesma medida","calcular o ganho da vingança","obedecer ao mais forte"],"v. 5.","c08","INTERPRETATION"),
@@ -134,7 +136,7 @@ Não há uma única «ética africana»; são tradições e autores distintos, c
 [S("O ubuntu, como apresentado, sustenta que a humanidade:",["se realiza reconhecendo a humanidade dos outros","é um atributo privado e isolado","depende de riqueza","é só um dado biológico"],"Sentido ético do termo.","c04","INTERPRETATION"),
  S("O comunitarismo moderado de Gyekye:",["afirma a comunidade sem negar escolha e direitos individuais","dissolve o indivíduo","nega qualquer vínculo","é um utilitarismo"],"Posição intermediária.","c08"),
  V("É correto falar de uma única ética africana sem divergências.",False,"Há tradições e autores distintos em debate.","c13","CRITICAL_ANALYSIS"),
- S("Uma objeção a éticas comunitárias que a posição moderada procura responder é:",["o risco de sacrificar o indivíduo dissidente","a impossibilidade de existir comunidade","o excesso de imparcialidade","a falta de ritos"],"Daí a ênfase nos direitos.","c13","ARGUMENTATION")])
+ S("Uma objeção a éticas comunitárias que a posição moderada procura responder é:",["o risco de sacrificar o indivíduo dissidente","a impossibilidade de existir comunidade","o excesso de imparcialidade","a falta de ritos"],"Daí a ênfase nos direitos.","c13","ARGUMENTATION")],mins=(180,75))
 u6=unit(MOD,6,"Metz: uma teoria moral africana",3,
 ["Reconstruir o método de Metz.","Enunciar o princípio proposto.","Avaliar críticas."],
 r"""
@@ -148,7 +150,7 @@ Uma ação é certa na medida em que produz **harmonia** e reduz a discórdia; e
 
 ### Debate
 
-Críticos discutem se a escolha das intuições é representativa e se um princípio único trai o caráter das tradições; Ramose é um crítico da reconstrução analítica.
+Críticos discutem se a escolha das intuições é representativa. Há também quem questione, de modo geral, que uma reconstrução por princípio único faça justiça ao pensamento do ubuntu.
 """,
 [("harmonia","Harmonia","Relação de identificação e solidariedade, na proposta de Metz."),
  ("metodo-intuicoes","Método das intuições","Testar princípios contra juízos considerados.")],

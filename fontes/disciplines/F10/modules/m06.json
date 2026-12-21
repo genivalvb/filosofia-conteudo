@@ -232,13 +232,13 @@
         "id": "unit.f10.m06.u02",
         "title": "Um caso disputado: Thomson sobre o aborto",
         "level": 3,
-        "estimatedMinutes": 275,
+        "estimatedMinutes": 305,
         "learningObjectives": [
           "Reconstruir o argumento do violinista.",
           "Identificar o que ele concede e o que contesta.",
           "Avaliar sem confundir conclusão e argumento."
         ],
-        "theoryMarkdown": "### Estratégia\n\nThomson **concede**, para argumentar, que o feto é uma pessoa, e pergunta se daí segue que o aborto é sempre errado.\n\n### O violinista\n\nAlguém acorda ligado a um violinista doente que só viverá se ficar conectado por nove meses. Há direito à vida; há dever de ceder o corpo? Para ela, o direito à vida **não** inclui o direito de usar o que é de outro.\n\n### Limites\n\nO caso se ajusta melhor à concepção não consentida; a autora admite que nem todo aborto seria permissível. O tema é controverso; aqui se avaliam **argumentos**, sem exigir adesão a nenhuma posição.",
+        "theoryMarkdown": "### Estratégia\n\nThomson **concede**, para argumentar, que o feto é uma pessoa, e pergunta se daí segue que o aborto é sempre errado.\n\n### O violinista\n\nAlguém é sequestrado e acorda ligado a um violinista doente que só viverá se ficar conectado por nove meses. Há direito à vida; há dever de ceder o corpo? Para ela, o direito à vida **não** inclui o direito de usar o que é de outro.\n\n### Uma posição contrária\n\nDon Marquis (1989) argumenta, sem partir do conceito de pessoa, que matar é errado sobretudo por privar a vítima de um **futuro de valor**, e que isso vale para a maioria dos fetos. Críticos discutem a premissa; discute-se também se o argumento responde à questão, posta por Thomson, do uso do corpo de outrem.\n\n### Limites\n\nO caso se ajusta melhor à concepção não consentida; a autora admite que nem todo aborto seria permissível. O tema é controverso; aqui se avaliam **argumentos**, sem exigir adesão a nenhuma posição.",
         "concepts": [
           {
             "id": "concept.f10.direito-vida",
@@ -259,6 +259,11 @@
         "referenceLinks": [
           {
             "referenceId": "ref.thomson.abortion.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.marquis.abortion.integral",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -292,11 +297,12 @@
             "title": "Ler a fonte: Um caso disputado: Thomson sobre o aborto",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o artigo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "instructionsMarkdown": "- Leia os artigos de Thomson e de Marquis.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
             "prerequisites": [],
             "referenceIds": [
-              "ref.thomson.abortion.integral"
+              "ref.thomson.abortion.integral",
+              "ref.marquis.abortion.integral"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -329,6 +335,7 @@
             ],
             "referenceIds": [
               "ref.thomson.abortion.integral",
+              "ref.marquis.abortion.integral",
               "ref.ross.right.2"
             ],
             "completionCriteria": "Registro no caderno.",
@@ -361,7 +368,8 @@
               }
             ],
             "referenceIds": [
-              "ref.thomson.abortion.integral"
+              "ref.thomson.abortion.integral",
+              "ref.marquis.abortion.integral"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -410,7 +418,7 @@
         "id": "unit.f10.m06.u03",
         "title": "Responsabilidade pelo futuro: Jonas",
         "level": 3,
-        "estimatedMinutes": 275,
+        "estimatedMinutes": 335,
         "learningObjectives": [
           "Explicar a mudança no alcance do agir.",
           "Enunciar o novo imperativo.",
@@ -471,7 +479,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia os capítulos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 180,
             "prerequisites": [],
             "referenceIds": [
               "ref.jonas.responsabilidade.1-2"

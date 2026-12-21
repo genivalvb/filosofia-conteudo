@@ -302,6 +302,66 @@
       "period": "Século XX"
     },
     {
+      "id": "book.kant.mentir",
+      "authors": [
+        "Immanuel Kant"
+      ],
+      "titlePt": "Sobre um suposto direito de mentir por amor à humanidade",
+      "titleOriginal": "Über ein vermeintes Recht aus Menschenliebe zu lügen",
+      "originalLanguage": "alemão",
+      "originalDate": "1797",
+      "workType": "ENSAIO",
+      "sourceType": "PRIMARY",
+      "tradition": "Filosofia crítica",
+      "region": "EUR",
+      "period": "Modernidade"
+    },
+    {
+      "id": "book.marquis.abortion",
+      "authors": [
+        "Don Marquis"
+      ],
+      "titlePt": "Por que o aborto é imoral",
+      "titleOriginal": "Why Abortion Is Immoral",
+      "originalLanguage": "inglês",
+      "originalDate": "1989",
+      "workType": "ARTIGO",
+      "sourceType": "PRIMARY",
+      "tradition": "Analítica",
+      "region": "EUR",
+      "period": "Século XX"
+    },
+    {
+      "id": "book.sutta.an6-63",
+      "authors": [
+        "Cânone páli (discurso atribuído ao Buda)"
+      ],
+      "titlePt": "Discurso penetrante (Nibbedhika Sutta)",
+      "titleOriginal": "Nibbedhika Sutta",
+      "originalLanguage": "páli",
+      "originalDate": "transmissão oral; fixação escrita posterior",
+      "workType": "SUTRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Budista (Theravāda)",
+      "region": "IND",
+      "period": "Antiguidade"
+    },
+    {
+      "id": "book.sep.levinas",
+      "authors": [
+        "Stanford Encyclopedia of Philosophy"
+      ],
+      "titlePt": "Verbete Emmanuel Levinas",
+      "titleOriginal": "Emmanuel Levinas",
+      "originalLanguage": "inglês",
+      "originalDate": "séc. XXI",
+      "workType": "ENCICLOPEDIA",
+      "sourceType": "SECONDARY",
+      "tradition": "Obra de referência",
+      "region": "OUT",
+      "period": "Século XXI"
+    },
+    {
       "id": "book.sep.virtudes",
       "authors": [
         "Stanford Encyclopedia of Philosophy"
@@ -611,7 +671,7 @@
     {
       "id": "ref.williams.critique.integridade",
       "bookId": "book.williams.critique",
-      "locator": "seções sobre os casos de George e Jim e sobre a integridade (em Utilitarianism: For and Against)",
+      "locator": "§§ 3 e 5 (casos de George e Jim; integridade; numeração a conferir) (em Utilitarianism: For and Against)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -624,7 +684,7 @@
     {
       "id": "ref.scanlon.owe.4-5",
       "bookId": "book.scanlon.owe",
-      "locator": "capítulo 4, seção 1 (o enunciado da fórmula), e capítulo 5 (a estrutura do contratualismo)",
+      "locator": "capítulo 4, § 1, e capítulo 5, §§ 1 e 9 (numeração a conferir)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -663,7 +723,7 @@
     {
       "id": "ref.levinas.totalidade.rosto",
       "bookId": "book.levinas.totalidade",
-      "locator": "seção III, parte sobre o rosto e a ética",
+      "locator": "Seção III (O rosto e a exterioridade), parte B (O rosto e a ética)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -676,7 +736,7 @@
     {
       "id": "ref.confucio.analectos.ren-li",
       "bookId": "book.confucio.analectos",
-      "locator": "passagens sobre ren e li: 4.15; 6.30; 12.1–3; 15.24",
+      "locator": "passagens sobre ren e li: 3.3; 4.15; 6.30; 12.1–3; 15.24",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -702,7 +762,7 @@
     {
       "id": "ref.ramose.ubuntu.ubuntu",
       "bookId": "book.ramose.ubuntu",
-      "locator": "capítulos sobre a filosofia do ubuntu e sua ética (numeração a conferir)",
+      "locator": "capítulo 3 (a filosofia do ubuntu); numeração e título a conferir no sumário",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -767,7 +827,7 @@
     {
       "id": "ref.jonas.responsabilidade.1-2",
       "bookId": "book.jonas.responsabilidade",
-      "locator": "capítulos 1 e 2 (a natureza alterada do agir humano e o novo imperativo)",
+      "locator": "capítulos 1 e 2 (a natureza alterada do agir humano, o novo imperativo e a heurística do mau prognóstico)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -780,12 +840,64 @@
     {
       "id": "ref.gilligan.voice.1-2",
       "bookId": "book.gilligan.voice",
-      "locator": "capítulos 1 e 2",
+      "locator": "introdução e capítulos 1 e 2",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
         "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F10 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.kant.mentir.integral",
+      "bookId": "book.kant.mentir",
+      "locator": "ensaio inteiro (Ak. VIII 423–430)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F10 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.marquis.abortion.integral",
+      "bookId": "book.marquis.abortion",
+      "locator": "artigo inteiro (Journal of Philosophy 86, n. 4, p. 183–202)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F10 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sutta.an6-63.cetana",
+      "bookId": "book.sutta.an6-63",
+      "locator": "AN 6.63, passagem sobre a intenção como kamma",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F10 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sep.levinas.sel",
+      "bookId": "book.sep.levinas",
+      "locator": "verbete inteiro",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "URL https://plato.stanford.edu/entries/levinas/ de memória; a conferir",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F10 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }

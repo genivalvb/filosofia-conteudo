@@ -43,7 +43,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Cap. 1.",
+          "explanationMarkdown": "O princípio julga pela tendência a aumentar ou diminuir a felicidade, não por tradição ou motivo.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -79,7 +79,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Cap. 4.",
+          "explanationMarkdown": "Extensão é o número de pessoas afetadas; duração, certeza e intensidade são outras dimensões.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -93,9 +93,9 @@
         {
           "id": "q.f10.m03.u01.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "O princípio de Bentham considera apenas o prazer de quem age.",
-          "answerKey": false,
-          "explanationMarkdown": "Considera todas as partes interessadas.",
+          "promptMarkdown": "O princípio de Bentham leva em conta a felicidade de todas as partes cujo interesse está em questão.",
+          "answerKey": true,
+          "explanationMarkdown": "Não se limita a quem age (cap. 1).",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -131,7 +131,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Problema da distribuição.",
+          "explanationMarkdown": "A soma não olha como ganhos e perdas se distribuem entre as pessoas.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -185,7 +185,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Cap. 2.",
+          "explanationMarkdown": "Só quem conhece os dois prazeres está em condição de compará-los (cap. 2).",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -203,15 +203,15 @@
           "options": [
             {
               "id": "a",
-              "text": "a frase é uma tautologia"
+              "text": "o que as pessoas desejam nunca é a felicidade"
             },
             {
               "id": "b",
-              "text": "desejável significa impossível"
+              "text": "«desejável» só pode significar «intensamente prazeroso»"
             },
             {
               "id": "c",
-              "text": "nada é desejado"
+              "text": "apenas o desejo da maioria pode provar alguma coisa"
             },
             {
               "id": "d",
@@ -221,7 +221,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Discussão do cap. 4.",
+          "explanationMarkdown": "Que algo seja desejado é um fato; que mereça ser desejado é o que se precisa mostrar.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -342,9 +342,9 @@
         {
           "id": "q.f10.m03.u03.002",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Williams conclui que é evidente que Jim nunca deve atirar.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele até admite que talvez deva, mas nega que a resposta seja óbvia pelo cálculo.",
+          "promptMarkdown": "Williams admite que, no caso de Jim, a resposta utilitarista provavelmente é correta, mas nega que seja obviamente correta.",
+          "answerKey": true,
+          "explanationMarkdown": "O alvo é o modo como o cálculo descarta a relação do agente com o que faz.",
           "dimensions": [
             "INTERPRETATION"
           ],

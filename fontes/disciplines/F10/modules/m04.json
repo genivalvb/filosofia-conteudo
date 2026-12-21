@@ -11,13 +11,13 @@
         "id": "unit.f10.m04.u01",
         "title": "Scanlon: o que devemos uns aos outros",
         "level": 3,
-        "estimatedMinutes": 320,
+        "estimatedMinutes": 350,
         "learningObjectives": [
           "Enunciar a fórmula contratualista.",
           "Explicar a rejeição razoável.",
           "Contrastar com a soma utilitarista."
         ],
-        "theoryMarkdown": "### A fórmula\n\nUm ato é errado se sua realização seria proibida por qualquer conjunto de princípios para a regulação geral da conduta que ninguém poderia **rejeitar razoavelmente** como base de acordo informado e não forçado.\n\n### Razões individuais\n\nAs objeções a um princípio são as de **cada pessoa**: não se somam os pequenos incômodos de muitos contra o dano grave de um.\n\n### Questão\n\nO que torna uma rejeição razoável sem pressupor já o que é certo? E os que não podem participar do acordo?",
+        "theoryMarkdown": "### A fórmula\n\nUm ato é errado se sua realização seria proibida por qualquer conjunto de princípios para a regulação geral da conduta que ninguém poderia **rejeitar razoavelmente** como base de acordo informado e não forçado.\n\n### Razões individuais\n\nAs objeções a um princípio são as de **cada pessoa**: não se somam os pequenos incômodos de muitos contra o dano grave de um. Isso não torna o número sempre irrelevante: entre danos de gravidade comparável, Scanlon argumenta que se pode salvar o grupo maior.\n\n### Questão\n\nO que torna uma rejeição razoável sem pressupor já o que é certo? E os que não podem participar do acordo?",
         "concepts": [
           {
             "id": "concept.f10.rejeicao-razoavel",
@@ -61,7 +61,7 @@
           {
             "id": "rp.f10.m04.u01.02",
             "promptMarkdown": "As queixas se somam?",
-            "answerHintMarkdown": "Não; comparam-se as de indivíduos."
+            "answerHintMarkdown": "Queixas menores não se somam contra uma grave; entre queixas comparáveis, o número pode desempatar."
           }
         ],
         "assessmentIds": [
@@ -77,7 +77,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia os trechos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 150,
             "prerequisites": [],
             "referenceIds": [
               "ref.scanlon.owe.4-5"
@@ -226,13 +226,13 @@
         "id": "unit.f10.m04.u02",
         "title": "Metaética: Moore e Mackie",
         "level": 3,
-        "estimatedMinutes": 320,
+        "estimatedMinutes": 350,
         "learningObjectives": [
           "Explicar o argumento da questão aberta.",
           "Expor a teoria do erro.",
           "Distinguir metaética de ética normativa."
         ],
-        "theoryMarkdown": "### Outra pergunta\n\nA **metaética** pergunta o que são os juízos morais: descrevem algo? Podem ser verdadeiros?\n\n### Moore\n\n«Bom» seria simples e indefinível. A quem o define como «prazeroso», pode-se perguntar com sentido: «isto é prazeroso, mas é bom?». Definir o bom por uma propriedade natural seria a **falácia naturalista**.\n\n### Mackie\n\nOs juízos morais pretendem afirmar valores **objetivos**; não há tais valores; logo são todos falsos (**teoria do erro**). Apoia-se na **relatividade** dos costumes e na **estranheza** de propriedades que, por si, obrigariam.",
+        "theoryMarkdown": "### Outra pergunta\n\nA **metaética** pergunta o que são os juízos morais: descrevem algo? Podem ser verdadeiros?\n\n### Moore\n\n«Bom» seria simples e indefinível. A quem o define como «prazeroso», pode-se perguntar com sentido: «isto é prazeroso, mas é bom?». Definir o bom por uma propriedade natural seria a **falácia naturalista**.\n\n### Uma réplica\n\nPode-se responder que a questão aberta mostra, no máximo, que «bom» e «prazeroso» não são sinônimos. Como em identidades descobertas pela experiência (água e H₂O, exemplo ligado a Kripke), dois termos poderiam designar a mesma propriedade sem que isso fosse evidente a priori. Discute-se se a analogia vale para a ética.\n\n### Mackie\n\nOs juízos morais pretendem afirmar valores **objetivos**; não há tais valores; logo são todos falsos (**teoria do erro**). Apoia-se na **relatividade** dos costumes e na **estranheza** de propriedades que, por si, obrigariam.",
         "concepts": [
           {
             "id": "concept.f10.questao-aberta",
@@ -297,7 +297,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia os parágrafos indicados de Moore e o capítulo 1 de Mackie.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 150,
             "prerequisites": [],
             "referenceIds": [
               "ref.moore.principia.1",
@@ -449,7 +449,7 @@
         "id": "unit.f10.m04.u03",
         "title": "Levinas: o rosto e a responsabilidade",
         "level": 3,
-        "estimatedMinutes": 350,
+        "estimatedMinutes": 380,
         "learningObjectives": [
           "Situar a ética como relação com o outro.",
           "Explicar a noção de rosto.",
@@ -485,7 +485,7 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.sep.metaetica.sel",
+            "referenceId": "ref.sep.levinas.sel",
             "role": "COMPLEMENTARY",
             "readingClass": "AVANCADA"
           }
@@ -515,7 +515,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia a parte indicada da seção III.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 150,
             "prerequisites": [],
             "referenceIds": [
               "ref.levinas.totalidade.rosto"
@@ -615,7 +615,7 @@
               }
             ],
             "referenceIds": [
-              "ref.sep.metaetica.sel"
+              "ref.sep.levinas.sel"
             ],
             "completionCriteria": "Confronto registrado.",
             "expectedOutcome": "Uso crítico de fonte secundária.",

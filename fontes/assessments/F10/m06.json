@@ -43,7 +43,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Formulação central.",
+          "explanationMarkdown": "É a premissa que liga a maldade do sofrimento ao dever de agir.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -79,7 +79,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Artigo.",
+          "explanationMarkdown": "A omissão alheia não torna o mal menos evitável por mim.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -131,7 +131,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Ônus do argumento.",
+          "explanationMarkdown": "É preciso dizer por que a proximidade pesa sem reduzir a zero o dever com os distantes.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -185,7 +185,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Para testar a inferência.",
+          "explanationMarkdown": "Ela aceita a premissa do adversário para examinar se a conclusão se segue.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -207,21 +207,21 @@
             },
             {
               "id": "b",
-              "text": "não existe"
+              "text": "é perdido por quem depende de outra pessoa para viver"
             },
             {
               "id": "c",
-              "text": "só vale para músicos"
+              "text": "é sempre menos forte que qualquer direito sobre o próprio corpo"
             },
             {
               "id": "d",
-              "text": "depende de talento"
+              "text": "obriga qualquer um a fornecer o necessário à sobrevivência do titular"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Argumento central.",
+          "explanationMarkdown": "Mesmo concedido o direito à vida, falta mostrar que ele inclui o uso do corpo de outra pessoa.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -235,9 +235,9 @@
         {
           "id": "q.f10.m06.u02.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A autora sustenta que todo aborto, em qualquer circunstância, é permissível.",
-          "answerKey": false,
-          "explanationMarkdown": "Ela admite casos em que não seria.",
+          "promptMarkdown": "Thomson admite que, em alguns casos, o aborto não seria permissível.",
+          "answerKey": true,
+          "explanationMarkdown": "Seu argumento não sustenta uma permissão irrestrita.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -327,7 +327,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Caps. 1–2.",
+          "explanationMarkdown": "Elas foram pensadas para o próximo e o presente, não para efeitos remotos e irreversíveis.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -363,7 +363,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Regra de prudência.",
+          "explanationMarkdown": "A regra vale para apostas em que o dano possível é grave e não se pode desfazer.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -377,9 +377,9 @@
         {
           "id": "q.f10.m06.u03.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "O imperativo de Jonas diz respeito só aos contemporâneos.",
-          "answerKey": false,
-          "explanationMarkdown": "Visa a permanência futura.",
+          "promptMarkdown": "O imperativo de Jonas alcança quem ainda não nasceu.",
+          "answerKey": true,
+          "explanationMarkdown": "Visa à permanência futura de uma vida autenticamente humana.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -415,7 +415,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Problema da paralisia.",
+          "explanationMarkdown": "Quase toda inovação admite um cenário ruim; sem limite, a regra vetaria quase tudo.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -470,7 +470,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Regra de neutralidade.",
+          "explanationMarkdown": "Avaliam-se as razões apresentadas, não a posição defendida.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -506,7 +506,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Método.",
+          "explanationMarkdown": "A objeção deve ser reconstruída de modo que o adversário a reconheça como sua.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -522,7 +522,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Uma tese examinável deve permitir que se indiquem razões contra ela.",
           "answerKey": true,
-          "explanationMarkdown": "Do contrário não há debate.",
+          "explanationMarkdown": "Uma tese contra a qual nada se pode alegar não entra em debate.",
           "dimensions": [
             "ARGUMENTATION"
           ],
