@@ -1,0 +1,730 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f04.m04",
+    "title": "Iluminismo e seus críticos",
+    "description": "Du Châtelet, Rousseau e Wollstonecraft, com ensaio.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f04.m04.u01",
+        "title": "Du Châtelet: hipóteses e razão suficiente",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Situar Émilie du Châtelet e as *Instituições de física*.",
+          "Explicar o uso de hipóteses na investigação.",
+          "Relacionar razão suficiente e física."
+        ],
+        "theoryMarkdown": "### A autora\n\n**Émilie du Châtelet** (1706–1749), matemática e filósofa natural francesa, publicou em 1740 as *Instituições de física* e traduziu os *Principia* de Newton para o francês.\n\n### Método\n\nContra quem rejeitava toda hipótese, sustenta que hipóteses são necessárias para descobrir causas, desde que se possam confrontar com as observações e sejam abandonadas quando contrariadas. Combina elementos de Leibniz (razão suficiente) com a física newtoniana.\n\n### Leitura\n\nPor muito tempo foi lembrada por sua relação com Voltaire; a pesquisa recente a lê como autora por direito próprio.",
+        "concepts": [
+          {
+            "id": "concept.f04.hipotese",
+            "term": "Hipótese",
+            "definitionMarkdown": "Suposição que explica fenômenos e pode ser confirmada ou rejeitada pela observação."
+          },
+          {
+            "id": "concept.f04.razao-suficiente-fisica",
+            "term": "Razão suficiente na física",
+            "definitionMarkdown": "Exigência de que os efeitos naturais tenham causa inteligível."
+          }
+        ],
+        "examplesMarkdown": "- Supor uma causa, deduzir uma consequência, procurar um caso que a desminta: o ciclo que ela descreve.",
+        "reflectionQuestions": [
+          "Uma hipótese que nunca pode ser desmentida serve à ciência?",
+          "A metafísica pode guiar a física?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.chatelet.institutions.pref-4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.leibniz.monadologia.31-90",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m04.u01.01",
+            "promptMarkdown": "Que obra Du Châtelet publicou em 1740?",
+            "answerHintMarkdown": "Instituições de física."
+          },
+          {
+            "id": "rp.f04.m04.u01.02",
+            "promptMarkdown": "Quando se deve abandonar uma hipótese?",
+            "answerHintMarkdown": "Quando é contrariada pela observação."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Du Châtelet: hipóteses e razão suficiente",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prefácio e o capítulo 4 das Instituições.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.chatelet.institutions.pref-4"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Formular e testar uma hipótese",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule uma hipótese sobre um fato cotidiano e diga o que a desmentiria.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.chatelet.institutions.pref-4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c11"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.chatelet.institutions.pref-4"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m04.u02",
+        "title": "Rousseau: a origem da desigualdade",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Distinguir desigualdade natural e moral.",
+          "Explicar o papel da hipótese do estado de natureza.",
+          "Avaliar a crítica ao progresso."
+        ],
+        "theoryMarkdown": "### A questão\n\nO *Discurso sobre a desigualdade* (1755) responde a uma pergunta da Academia de Dijon. **Jean-Jacques Rousseau** (1712–1778) distingue a desigualdade **natural** (idade, saúde, força) da **moral ou política**, estabelecida por convenção.\n\n### Estado de natureza\n\nÉ um raciocínio hipotético, não uma história documentada. O ser humano natural tem **amor de si** e **piedade**; é perfectível. Com a vida em sociedade, o **amor-próprio** compara e rivaliza.\n\n### Propriedade\n\nA segunda parte começa com o primeiro que cercou um terreno, disse «isto é meu» e achou gente bastante simples para acreditar: fundador da sociedade civil. A crítica não é um programa de retorno à floresta.",
+        "concepts": [
+          {
+            "id": "concept.f04.amor-de-si",
+            "term": "Amor de si e amor-próprio",
+            "definitionMarkdown": "Cuidado natural consigo, e desejo de se comparar e ser preferido."
+          },
+          {
+            "id": "concept.f04.perfectibilidade",
+            "term": "Perfectibilidade",
+            "definitionMarkdown": "Capacidade de desenvolver faculdades, para o bem e para o mal."
+          },
+          {
+            "id": "concept.f04.desigualdade-moral",
+            "term": "Desigualdade moral",
+            "definitionMarkdown": "A estabelecida por convenção, distinta da natural."
+          }
+        ],
+        "examplesMarkdown": "- Ser mais alto é desigualdade natural; ter mais direito de voto seria moral.",
+        "reflectionQuestions": [
+          "Uma hipótese sobre a origem pode criticar o presente?",
+          "O que Rousseau tira de Locke e o que recusa?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.rousseau.desigualdade.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.locke.governo.2-9",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m04.u02.01",
+            "promptMarkdown": "Quais são as duas desigualdades?",
+            "answerHintMarkdown": "Natural e moral ou política."
+          },
+          {
+            "id": "rp.f04.m04.u02.02",
+            "promptMarkdown": "O que distingue amor de si de amor-próprio?",
+            "answerHintMarkdown": "O segundo é comparativo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Rousseau: a origem da desigualdade",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prefácio e as duas partes do Discurso.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.rousseau.desigualdade.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Locke e Rousseau",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare o estado de natureza e a propriedade nos dois.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.rousseau.desigualdade.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.rousseau.desigualdade.1-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m04.u03",
+        "title": "Rousseau: a vontade geral",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar o problema do contrato social.",
+          "Distinguir vontade geral e vontade de todos.",
+          "Discutir a tensão entre liberdade e obediência."
+        ],
+        "theoryMarkdown": "### O problema\n\nComo encontrar uma forma de associação que defenda cada um com a força comum e na qual cada um, unindo-se a todos, obedeça apenas a si mesmo e permaneça tão livre quanto antes (I, 6)?\n\n### Vontade geral\n\nA resposta é a alienação de cada um à comunidade sob a direção da **vontade geral**, que visa o bem comum e não se confunde com a **vontade de todos**, soma de interesses particulares (II, 3). A soberania é do povo e não se representa nem se divide (II, 1–2).\n\n### A frase difícil\n\nQuem recusar obedecer à vontade geral será constrangido por todo o corpo: será **forçado a ser livre** (I, 7). Uns leem aí o germe do autoritarismo; outros, a tese de que a lei protege cada um contra a dependência pessoal.",
+        "concepts": [
+          {
+            "id": "concept.f04.vontade-geral",
+            "term": "Vontade geral",
+            "definitionMarkdown": "A que visa o bem comum do corpo político."
+          },
+          {
+            "id": "concept.f04.soberania-popular",
+            "term": "Soberania popular",
+            "definitionMarkdown": "Poder legislativo do povo, inalienável e indivisível."
+          }
+        ],
+        "examplesMarkdown": "- Uma assembleia em que cada grupo vota só no próprio benefício expressa a vontade de todos, não a geral.",
+        "reflectionQuestions": [
+          "Como saber qual é a vontade geral?",
+          "Pode-se ser forçado a ser livre?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.rousseau.contrato.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.rousseau.desigualdade.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m04.u03.01",
+            "promptMarkdown": "Que distingue vontade geral e de todos?",
+            "answerHintMarkdown": "A primeira visa o bem comum; a segunda soma interesses."
+          },
+          {
+            "id": "rp.f04.m04.u03.02",
+            "promptMarkdown": "Onde está a soberania?",
+            "answerHintMarkdown": "No povo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Rousseau: a vontade geral",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o livro I, capítulos 1 a 8, e o livro II, capítulos 1 a 4.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.rousseau.contrato.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u03.t02",
+            "type": "DEBATE",
+            "title": "Debater «forçado a ser livre»",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Defenda as duas leituras e escolha.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.rousseau.contrato.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.rousseau.contrato.1-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m04.u04",
+        "title": "Wollstonecraft: razão, virtude e educação (ensaio)",
+        "level": 2,
+        "estimatedMinutes": 380,
+        "learningObjectives": [
+          "Reconstruir o argumento de Wollstonecraft por uma mesma virtude.",
+          "Examinar sua resposta a Rousseau.",
+          "Escrever um ensaio com tese própria sobre o Iluminismo."
+        ],
+        "theoryMarkdown": "### A obra\n\n**Mary Wollstonecraft** (1759–1797) publicou em 1792 a *Vindication of the Rights of Woman*.\n\n### O argumento\n\nSe a razão é o que distingue o ser humano e a virtude depende da razão, então não há virtude própria de mulheres separada da dos homens; uma educação que as prepara só para agradar impede a virtude. A independência e a instrução são condições de deveres bem cumpridos.\n\n### Contra Rousseau\n\nCritica o *Emílio*, que educaria Sofia para agradar o homem. Critica também costumes e hierarquias herdadas.\n\n### Ambivalências\n\nDirige-se sobretudo às mulheres das classes médias e fala a linguagem moral e religiosa de sua época; ler com atenção a isso evita tanto a canonização quanto o anacronismo.\n\n### O ensaio\n\nAo final do módulo, o ensaio pergunta se o ideal de razão universal do século XVIII se cumpre ou se contradiz.",
+        "concepts": [
+          {
+            "id": "concept.f04.virtude-unica",
+            "term": "Mesma virtude",
+            "definitionMarkdown": "Tese de que a virtude tem um só padrão para homens e mulheres."
+          },
+          {
+            "id": "concept.f04.educacao-agradar",
+            "term": "Educação para agradar",
+            "definitionMarkdown": "Formação que Wollstonecraft julga incompatível com a razão."
+          }
+        ],
+        "examplesMarkdown": "- Se honestidade exige julgar por si, quem só aprendeu a agradar não pode ser plenamente honesto: o tipo de passo que ela dá.",
+        "reflectionQuestions": [
+          "A razão universal inclui quem na prática se exclui?",
+          "Um argumento pode ser universal e situado?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.wollstonecraft.vindication.intro-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.astell.proposal.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.esclarecimento.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m04.u04.01",
+            "promptMarkdown": "O que Wollstonecraft sustenta sobre a virtude?",
+            "answerHintMarkdown": "Há um só padrão, fundado na razão."
+          },
+          {
+            "id": "rp.f04.m04.u04.02",
+            "promptMarkdown": "Qual autor ela critica sobre a educação de Sofia?",
+            "answerHintMarkdown": "Rousseau."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m04.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m04.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Wollstonecraft: razão, virtude e educação (ensaio)",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a introdução e os capítulos 1 e 2.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.wollstonecraft.vindication.intro-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u04.t02",
+            "type": "ESSAY",
+            "title": "Planejar o ensaio sobre o Iluminismo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva a tese, o plano, os trechos que usará e a objeção principal.\n- Registre no caderno.",
+            "estimatedMinutes": 120,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.wollstonecraft.vindication.intro-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c11"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.wollstonecraft.vindication.intro-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m04.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f04.m04.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m04.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f04",
+  "assessments": [
+    {
+      "id": "asmt.f04.m06.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m06.u01"
+      },
+      "title": "Avaliação — Kant: o projeto crítico",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m06.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um juízo sintético:",
+          "options": [
+            {
+              "id": "a",
+              "text": "acrescenta ao conceito do sujeito algo que ele não contém"
+            },
+            {
+              "id": "b",
+              "text": "é sempre a posteriori"
+            },
+            {
+              "id": "c",
+              "text": "é sempre falso"
+            },
+            {
+              "id": "d",
+              "text": "apenas explicita o conceito"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Introdução à CRP.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A analogia com Copérnico indica que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a Terra é o centro"
+            },
+            {
+              "id": "b",
+              "text": "os objetos, enquanto conhecidos, se regulam pelas formas do conhecer"
+            },
+            {
+              "id": "c",
+              "text": "a ciência dispensa o sujeito"
+            },
+            {
+              "id": "d",
+              "text": "a metafísica é impossível em todo sentido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prefácio B.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Kant, todo juízo a priori é analítico.",
+          "answerKey": false,
+          "explanationMarkdown": "Há sintéticos a priori.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O problema da metafísica, segundo o prefácio, é que ela:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não tem perguntas"
+            },
+            {
+              "id": "b",
+              "text": "depende da astronomia"
+            },
+            {
+              "id": "c",
+              "text": "não encontrou o caminho seguro de uma ciência"
+            },
+            {
+              "id": "d",
+              "text": "é idêntica à física"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Prefácio B.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m06.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m06.u02"
+      },
+      "title": "Avaliação — Kant: espaço, tempo e fenômeno",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m06.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Espaço e tempo, na Estética, são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "substâncias infinitas"
+            },
+            {
+              "id": "b",
+              "text": "conceitos empíricos tirados da experiência"
+            },
+            {
+              "id": "c",
+              "text": "formas da intuição sensível"
+            },
+            {
+              "id": "d",
+              "text": "propriedades das coisas em si"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "B 37–53.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Coisa em si» designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que se pensa à parte das condições da sensibilidade e não se conhece"
+            },
+            {
+              "id": "b",
+              "text": "o fenômeno visto com atenção"
+            },
+            {
+              "id": "c",
+              "text": "uma ideia de Berkeley"
+            },
+            {
+              "id": "d",
+              "text": "um átomo material"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Distinção central.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A leitura dos «dois aspectos» é a única aceita.",
+          "answerKey": false,
+          "explanationMarkdown": "Há controvérsia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A matemática vale a priori para a experiência porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "vem da coisa em si"
+            },
+            {
+              "id": "b",
+              "text": "foi abstraída de muitos objetos"
+            },
+            {
+              "id": "c",
+              "text": "trata das formas sob as quais tudo nos aparece"
+            },
+            {
+              "id": "d",
+              "text": "é convenção arbitrária"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Estética.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m06.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m06.u03"
+      },
+      "title": "Avaliação — Kant: a causalidade em resposta a Hume",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m06.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No exemplo do barco, a ordem das percepções:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é arbitrária como na casa"
+            },
+            {
+              "id": "b",
+              "text": "não existe"
+            },
+            {
+              "id": "c",
+              "text": "depende da minha vontade"
+            },
+            {
+              "id": "d",
+              "text": "é necessária, não posso invertê-la"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "B 237–238.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo o argumento, a causalidade é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "condição de distinguir sucessão objetiva de sucessão subjetiva"
+            },
+            {
+              "id": "b",
+              "text": "um hábito adquirido"
+            },
+            {
+              "id": "c",
+              "text": "uma inferência da observação repetida"
+            },
+            {
+              "id": "d",
+              "text": "uma propriedade das coisas em si"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Segunda analogia.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Kant, o princípio causal vale também para coisas em si.",
+          "answerKey": false,
+          "explanationMarkdown": "Vale para a experiência possível.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção é que o argumento:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pressupõe a experiência objetiva que um cético poderia questionar"
+            },
+            {
+              "id": "b",
+              "text": "não menciona percepções"
+            },
+            {
+              "id": "c",
+              "text": "nega a sucessão temporal"
+            },
+            {
+              "id": "d",
+              "text": "é apenas indutivo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Crítica discutida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u03.005",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Hume e Kant sobre a causalidade: o problema, a resposta de cada um e o que a resposta de Kant pressupõe.",
+          "expectedPoints": [
+            "Expõe Hume.",
+            "Expõe Kant com o exemplo.",
+            "Compara sob critério.",
+            "Discute o pressuposto."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m06.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m06.u04"
+      },
+      "title": "Avaliação — Kant: as antinomias e os limites da razão",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m06.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na solução kantiana, nas antinomias matemáticas:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ambas são verdadeiras"
+            },
+            {
+              "id": "b",
+              "text": "tese e antítese são falsas"
+            },
+            {
+              "id": "c",
+              "text": "só a antítese é verdadeira"
+            },
+            {
+              "id": "d",
+              "text": "só a tese é verdadeira"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Solução das antinomias.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A terceira antinomia opõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Deus e matéria"
+            },
+            {
+              "id": "b",
+              "text": "espaço e tempo"
+            },
+            {
+              "id": "c",
+              "text": "fenômeno e sensação"
+            },
+            {
+              "id": "d",
+              "text": "liberdade e causalidade natural como única"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "B 472–479.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A solução crítica prova teoricamente que somos livres.",
+          "answerKey": false,
+          "explanationMarkdown": "Permite pensar a liberdade, não conhecê-la.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A origem da antinomia é a razão tomar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o mundo como totalidade dada"
+            },
+            {
+              "id": "b",
+              "text": "a matemática como arbitrária"
+            },
+            {
+              "id": "c",
+              "text": "a sensação como único juiz"
+            },
+            {
+              "id": "d",
+              "text": "a linguagem como fenômeno"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Diagnóstico crítico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

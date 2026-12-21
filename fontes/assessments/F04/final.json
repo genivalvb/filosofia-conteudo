@@ -1,0 +1,877 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f04",
+  "assessments": [
+    {
+      "id": "asmt.f04.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f04"
+      },
+      "title": "Avaliação final — Filosofia Moderna",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina, cobrindo os seis módulos. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva a interpretação de texto; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Bacon, os ídolos do teatro são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sistemas filosóficos recebidos"
+            },
+            {
+              "id": "b",
+              "text": "tendências da espécie"
+            },
+            {
+              "id": "c",
+              "text": "enganos das palavras"
+            },
+            {
+              "id": "d",
+              "text": "ilusões dos sentidos individuais"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "I, 44.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Galileu sustenta que o livro do universo está escrito:",
+          "options": [
+            {
+              "id": "a",
+              "text": "em linguagem matemática"
+            },
+            {
+              "id": "b",
+              "text": "em grego"
+            },
+            {
+              "id": "c",
+              "text": "em símbolos místicos"
+            },
+            {
+              "id": "d",
+              "text": "nos textos de Aristóteles"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "§ 6.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Cavendish defende que a matéria:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não existe"
+            },
+            {
+              "id": "b",
+              "text": "é só extensão"
+            },
+            {
+              "id": "c",
+              "text": "se move por si"
+            },
+            {
+              "id": "d",
+              "text": "é puramente passiva"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Observations.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na controvérsia de Valladolid, Las Casas sustentou que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a guerra é o meio de evangelizar"
+            },
+            {
+              "id": "b",
+              "text": "a servidão natural os atinge"
+            },
+            {
+              "id": "c",
+              "text": "a fé se propõe por persuasão"
+            },
+            {
+              "id": "d",
+              "text": "os índios não têm governo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "1550–1551.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O cogito estabelece que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "existo como coisa que pensa enquanto penso"
+            },
+            {
+              "id": "b",
+              "text": "os sentidos são seguros"
+            },
+            {
+              "id": "c",
+              "text": "Deus não engana"
+            },
+            {
+              "id": "d",
+              "text": "os corpos existem"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Meditação II.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção de Elisabeth a Descartes diz respeito:",
+          "options": [
+            {
+              "id": "a",
+              "text": "à interação entre alma imaterial e corpo"
+            },
+            {
+              "id": "b",
+              "text": "à existência do mundo externo"
+            },
+            {
+              "id": "c",
+              "text": "à substância única"
+            },
+            {
+              "id": "d",
+              "text": "à teoria das cores"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "1643.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Spinoza, há:",
+          "options": [
+            {
+              "id": "a",
+              "text": "infinitas substâncias sem janelas"
+            },
+            {
+              "id": "b",
+              "text": "nenhuma substância"
+            },
+            {
+              "id": "c",
+              "text": "uma só substância"
+            },
+            {
+              "id": "d",
+              "text": "duas substâncias criadas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ética I, 14.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A harmonia preestabelecida serve a Leibniz para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "fundar a indução"
+            },
+            {
+              "id": "b",
+              "text": "explicar o acordo sem causalidade entre substâncias"
+            },
+            {
+              "id": "c",
+              "text": "provar o materialismo"
+            },
+            {
+              "id": "d",
+              "text": "negar Deus"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Monadologia.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Locke, as ideias vêm:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só da razão pura"
+            },
+            {
+              "id": "b",
+              "text": "da autoridade"
+            },
+            {
+              "id": "c",
+              "text": "de princípios inatos"
+            },
+            {
+              "id": "d",
+              "text": "da experiência: sensação e reflexão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "II, 1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Astell atribui a inferioridade intelectual imputada às mulheres principalmente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "à natureza da alma"
+            },
+            {
+              "id": "b",
+              "text": "à lei divina"
+            },
+            {
+              "id": "c",
+              "text": "ao clima"
+            },
+            {
+              "id": "d",
+              "text": "à educação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Proposta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Berkeley nega:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a substância material não percebida"
+            },
+            {
+              "id": "b",
+              "text": "a existência de Deus"
+            },
+            {
+              "id": "c",
+              "text": "as ideias dos sentidos"
+            },
+            {
+              "id": "d",
+              "text": "os espíritos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Princípios.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A origem da ideia de conexão necessária, para Hume, está:",
+          "options": [
+            {
+              "id": "a",
+              "text": "numa demonstração"
+            },
+            {
+              "id": "b",
+              "text": "na percepção de um poder"
+            },
+            {
+              "id": "c",
+              "text": "no hábito e no sentimento da mente"
+            },
+            {
+              "id": "d",
+              "text": "na definição"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Seção VII.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A passagem do «é» ao «deve» é levantada por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Du Châtelet"
+            },
+            {
+              "id": "b",
+              "text": "Spinoza"
+            },
+            {
+              "id": "c",
+              "text": "Hume"
+            },
+            {
+              "id": "d",
+              "text": "Wang Yangming"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Tratado III.1.1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Du Châtelet defende que as hipóteses:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são dogmas"
+            },
+            {
+              "id": "b",
+              "text": "são sempre ilegítimas"
+            },
+            {
+              "id": "c",
+              "text": "são necessárias e se testam pela observação"
+            },
+            {
+              "id": "d",
+              "text": "dispensam a experiência"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Instituições, cap. 4.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vontade geral, para Rousseau, visa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o interesse do mais forte"
+            },
+            {
+              "id": "b",
+              "text": "o bem comum"
+            },
+            {
+              "id": "c",
+              "text": "a soma dos apetites"
+            },
+            {
+              "id": "d",
+              "text": "a glória do príncipe"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Contrato II, 3.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Wollstonecraft sustenta que a virtude:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é só obediência"
+            },
+            {
+              "id": "b",
+              "text": "dispensa instrução"
+            },
+            {
+              "id": "c",
+              "text": "difere por sexo"
+            },
+            {
+              "id": "d",
+              "text": "tem um só padrão, fundado na razão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Caps. 1–2.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Wang Yangming, conhecer genuinamente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "exige só leitura"
+            },
+            {
+              "id": "b",
+              "text": "é impossível"
+            },
+            {
+              "id": "c",
+              "text": "precede e dispensa agir"
+            },
+            {
+              "id": "d",
+              "text": "já inclui agir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Chuanxi lu.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A primazia da existência é tese de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Locke"
+            },
+            {
+              "id": "b",
+              "text": "Berkeley"
+            },
+            {
+              "id": "c",
+              "text": "Suhrawardī"
+            },
+            {
+              "id": "d",
+              "text": "Mullā Ṣadrā"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Asfār.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A autoria da Hatata é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "debatida"
+            },
+            {
+              "id": "b",
+              "text": "incontestada"
+            },
+            {
+              "id": "c",
+              "text": "de Kant"
+            },
+            {
+              "id": "d",
+              "text": "de Sor Juana"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Historiografia.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sor Juana argumenta que o estudo profano:",
+          "options": [
+            {
+              "id": "a",
+              "text": "deve ser proibido"
+            },
+            {
+              "id": "b",
+              "text": "prepara a teologia"
+            },
+            {
+              "id": "c",
+              "text": "só cabe aos homens"
+            },
+            {
+              "id": "d",
+              "text": "é irrelevante"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Resposta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.021",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Kant, espaço e tempo são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "formas da intuição sensível"
+            },
+            {
+              "id": "b",
+              "text": "conceitos empíricos"
+            },
+            {
+              "id": "c",
+              "text": "substâncias"
+            },
+            {
+              "id": "d",
+              "text": "coisas em si"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Estética.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.022",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A segunda analogia trata da:",
+          "options": [
+            {
+              "id": "a",
+              "text": "origem das ideias"
+            },
+            {
+              "id": "b",
+              "text": "liberdade moral"
+            },
+            {
+              "id": "c",
+              "text": "causalidade como condição da sucessão objetiva"
+            },
+            {
+              "id": "d",
+              "text": "existência de Deus"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "B 232–256.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.023",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nas antinomias dinâmicas, tese e antítese:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são sempre falsas"
+            },
+            {
+              "id": "b",
+              "text": "são idênticas"
+            },
+            {
+              "id": "c",
+              "text": "podem ser ambas verdadeiras em sentidos diferentes"
+            },
+            {
+              "id": "d",
+              "text": "são empiricamente testáveis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Solução.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 23,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.final.024",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Meditações* II (o eu pensante).\n- (b) *Ética* I, apêndice (causas finais).\n- (c) *Investigação* VII (conexão necessária).\n- (d) *Discurso sobre a desigualdade*, início da parte II.\n- (e) *Chuanxi lu*, sobre conhecer e agir.\n- (f) *Crítica da razão pura*, prefácio B (a analogia com Copérnico).",
+          "expectedPoints": [
+            "Reconstrói com fidelidade.",
+            "Situa na obra.",
+            "Apresenta uma leitura debatida sem tratá-la como consenso.",
+            "Usa localizadores e distingue texto de interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Qualquer leitura fundamentada pode obter o nível máximo.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 24,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

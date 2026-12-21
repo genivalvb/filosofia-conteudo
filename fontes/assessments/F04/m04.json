@@ -1,0 +1,548 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f04",
+  "assessments": [
+    {
+      "id": "asmt.f04.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m04.u01"
+      },
+      "title": "Avaliação — Du Châtelet: hipóteses e razão suficiente",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Du Châtelet, as hipóteses:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são artigos de fé"
+            },
+            {
+              "id": "b",
+              "text": "devem ser banidas da física"
+            },
+            {
+              "id": "c",
+              "text": "são úteis à descoberta e devem ser confrontadas com observações"
+            },
+            {
+              "id": "d",
+              "text": "valem sem exame"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cap. 4.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Seu trabalho combina:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ceticismo pirrônico e teologia"
+            },
+            {
+              "id": "b",
+              "text": "empirismo de Berkeley e moísmo"
+            },
+            {
+              "id": "c",
+              "text": "lógica estoica e alquimia"
+            },
+            {
+              "id": "d",
+              "text": "razão suficiente leibniziana e física newtoniana"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Instituições.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Du Châtelet traduziu os Principia de Newton para o francês.",
+          "answerKey": true,
+          "explanationMarkdown": "Tradução publicada postumamente.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ler Du Châtelet só como companheira de Voltaire:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o consenso atual"
+            },
+            {
+              "id": "b",
+              "text": "apaga a sua produção própria"
+            },
+            {
+              "id": "c",
+              "text": "é exigido pelas fontes"
+            },
+            {
+              "id": "d",
+              "text": "explica sua física"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Crítica historiográfica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m04.u02"
+      },
+      "title": "Avaliação — Rousseau: a origem da desigualdade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m04.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Rousseau, o estado de natureza é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma lei civil"
+            },
+            {
+              "id": "b",
+              "text": "um raciocínio hipotético para julgar o presente"
+            },
+            {
+              "id": "c",
+              "text": "um registro histórico comprovado"
+            },
+            {
+              "id": "d",
+              "text": "o paraíso a restaurar pela força"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prefácio e exórdio.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O sentimento que modera o amor de si na condição natural é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a cobiça"
+            },
+            {
+              "id": "b",
+              "text": "a piedade"
+            },
+            {
+              "id": "c",
+              "text": "a inveja"
+            },
+            {
+              "id": "d",
+              "text": "o amor-próprio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Parte I.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A desigualdade de força física é, para Rousseau, desigualdade moral.",
+          "answerKey": false,
+          "explanationMarkdown": "É natural.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A cena do cercamento ilustra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a criação do mundo"
+            },
+            {
+              "id": "b",
+              "text": "a instituição da propriedade como fundação da sociedade civil"
+            },
+            {
+              "id": "c",
+              "text": "a origem da linguagem"
+            },
+            {
+              "id": "d",
+              "text": "o direito divino dos reis"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Parte II.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m04.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m04.u03"
+      },
+      "title": "Avaliação — Rousseau: a vontade geral",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m04.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vontade geral difere da vontade de todos porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é a opinião da maioria em qualquer assunto"
+            },
+            {
+              "id": "b",
+              "text": "visa o bem comum e não a soma de interesses privados"
+            },
+            {
+              "id": "c",
+              "text": "é a vontade de um partido"
+            },
+            {
+              "id": "d",
+              "text": "pertence ao rei"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "II, 3.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Rousseau, a soberania:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pode ser vendida a um príncipe"
+            },
+            {
+              "id": "b",
+              "text": "é inalienável e indivisível"
+            },
+            {
+              "id": "c",
+              "text": "pertence aos juízes"
+            },
+            {
+              "id": "d",
+              "text": "se divide em três pessoas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "II, 1–2.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A leitura de «forçado a ser livre» é unânime.",
+          "answerKey": false,
+          "explanationMarkdown": "É disputada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O problema do contrato, em I, 6, é associar-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "abrindo mão da liberdade em troca de riqueza"
+            },
+            {
+              "id": "b",
+              "text": "sem passar a obedecer a outra pessoa"
+            },
+            {
+              "id": "c",
+              "text": "apenas por parentesco"
+            },
+            {
+              "id": "d",
+              "text": "sem nenhuma lei"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "I, 6.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m04.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m04.u04"
+      },
+      "title": "Avaliação — Wollstonecraft: razão, virtude e educação (ensaio)",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m04.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Wollstonecraft, a virtude das mulheres:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é a mesma que a dos homens, pois ambas dependem da razão"
+            },
+            {
+              "id": "b",
+              "text": "é inferior por natureza"
+            },
+            {
+              "id": "c",
+              "text": "não depende de razão"
+            },
+            {
+              "id": "d",
+              "text": "é apenas agradar"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Caps. 1–2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sua crítica a Rousseau concentra-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "na educação proposta para Sofia no Emílio"
+            },
+            {
+              "id": "b",
+              "text": "no Contrato social"
+            },
+            {
+              "id": "c",
+              "text": "na teoria da música"
+            },
+            {
+              "id": "d",
+              "text": "na botânica"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cap. 2 e outros.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u04.003",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): o ideal iluminista de uma razão comum a todos cumpre-se ou contradiz-se? Use ao menos dois autores do módulo, defenda uma tese própria e responda à objeção mais forte.",
+          "expectedPoints": [
+            "Formula o problema.",
+            "Usa dois autores com fidelidade e localizadores.",
+            "Defende uma tese com argumentos.",
+            "Responde a uma objeção."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "INTERPRETATION",
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

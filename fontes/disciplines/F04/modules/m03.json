@@ -1,0 +1,1129 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f04.m03",
+    "title": "Empirismo",
+    "description": "Locke, Astell, Berkeley e Hume.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f04.m03.u01",
+        "title": "Locke: a origem das ideias",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar a recusa das ideias inatas e a imagem do papel em branco.",
+          "Distinguir sensação e reflexão.",
+          "Distinguir qualidades primárias e secundárias."
+        ],
+        "theoryMarkdown": "### Contra o inatismo\n\n**John Locke** (1632–1704), no *Ensaio sobre o entendimento humano* (1689, datado de 1690), recusa que haja princípios gravados na mente desde o nascimento: se houvesse, crianças e todos os povos os reconheceriam. F01 apresentou o livro.\n\n### Experiência\n\nSuponha a mente como papel em branco (II, 1, 2). De onde vêm as ideias? Da **experiência**, com duas fontes: a **sensação**, das coisas externas, e a **reflexão**, das operações da própria mente. Ideias simples são recebidas; as complexas são compostas pela mente.\n\n### Qualidades\n\nPrimárias (solidez, extensão, figura, movimento) estão nos corpos e nossas ideias se assemelham a elas; secundárias (cores, sons, sabores) são nos corpos **poderes** de produzir em nós sensações por meio das primárias (II, 8).",
+        "concepts": [
+          {
+            "id": "concept.f04.tabula",
+            "term": "Mente como papel em branco",
+            "definitionMarkdown": "Imagem de Locke para a mente antes da experiência (II, 1, 2)."
+          },
+          {
+            "id": "concept.f04.sensacao-reflexao",
+            "term": "Sensação e reflexão",
+            "definitionMarkdown": "As duas fontes das ideias."
+          },
+          {
+            "id": "concept.f04.primarias-secundarias",
+            "term": "Qualidades primárias e secundárias",
+            "definitionMarkdown": "Semelhantes às ideias, ou poderes de produzir sensações."
+          }
+        ],
+        "examplesMarkdown": "- A mesma água parece quente a uma mão e fria a outra: Locke usa o caso para mostrar que a qualidade sentida depende do estado de quem sente.",
+        "reflectionQuestions": [
+          "O que Locke precisa supor para recusar o inatismo?",
+          "Como saber que uma ideia se assemelha à coisa?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.locke.ensaio.2-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.galileu.ensaiador.6-48",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m03.u01.01",
+            "promptMarkdown": "Quais são as duas fontes das ideias?",
+            "answerHintMarkdown": "Sensação e reflexão."
+          },
+          {
+            "id": "rp.f04.m03.u01.02",
+            "promptMarkdown": "O que são qualidades secundárias nos corpos?",
+            "answerHintMarkdown": "Poderes de produzir sensações."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Locke: a origem das ideias",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o livro II, capítulos 1 e 8.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.locke.ensaio.2-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Classificar qualidades",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Classifique seis propriedades de um objeto e justifique cada escolha.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.locke.ensaio.2-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.locke.ensaio.2-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m03.u02",
+        "title": "Locke: propriedade e governo",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar o estado de natureza e a lei natural.",
+          "Reconstruir o argumento da apropriação pelo trabalho.",
+          "Discutir os limites do governo."
+        ],
+        "theoryMarkdown": "### Estado de natureza\n\nNo *Segundo tratado*, o estado de natureza é de liberdade e igualdade, regido por uma lei natural que proíbe prejudicar outrem na vida, liberdade ou bens (cap. 2). Não é licença.\n\n### Propriedade\n\nA terra é comum, mas cada um tem a propriedade de sua pessoa e do trabalho do seu corpo; ao misturar o trabalho com algo, apropria-se dele, desde que sobre o bastante e igualmente bom para os outros e nada se deixe estragar (cap. 5). O dinheiro, que não se estraga, permite acumular, o que abre disputas sobre a compatibilidade com aquelas condições.\n\n### Fim do governo\n\nUnem-se em sociedade para preservar a propriedade em sentido amplo (cap. 9). O poder é confiado e pode ser resistido quando trai o seu fim.\n\n### Tensões\n\nA teoria foi usada para justificar a apropriação de terras na América; a relação de Locke com o comércio de escravos é objeto de estudo e controvérsia.",
+        "concepts": [
+          {
+            "id": "concept.f04.estado-natureza",
+            "term": "Estado de natureza",
+            "definitionMarkdown": "Condição sem governo comum, sob a lei natural."
+          },
+          {
+            "id": "concept.f04.apropriacao",
+            "term": "Apropriação pelo trabalho",
+            "definitionMarkdown": "Misturar o trabalho com o comum torna próprio, sob condições."
+          }
+        ],
+        "examplesMarkdown": "- Colher frutos de uma mata comum torna-os seus: o exemplo mostra o argumento e a pergunta sobre o que sobra para os outros.",
+        "reflectionQuestions": [
+          "A condição de deixar o bastante pode ser satisfeita hoje?",
+          "Que distingue liberdade de licença?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.locke.governo.2-9",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.tomas.st.1-2-94",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m03.u02.01",
+            "promptMarkdown": "Que lei rege o estado de natureza?",
+            "answerHintMarkdown": "A lei natural, que proíbe prejudicar outrem."
+          },
+          {
+            "id": "rp.f04.m03.u02.02",
+            "promptMarkdown": "Quais são as condições da apropriação?",
+            "answerHintMarkdown": "Deixar o bastante e não desperdiçar."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Locke: propriedade e governo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 2, 5 e 9 do Segundo tratado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.locke.governo.2-9"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u02.t02",
+            "type": "DEBATE",
+            "title": "Debater a apropriação",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Defenda e critique o argumento do trabalho; aplique as condições a um caso atual.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.locke.governo.2-9"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.locke.governo.2-9"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m03.u03",
+        "title": "Astell: por que educar as mulheres",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Situar Mary Astell e a sua proposta.",
+          "Reconstruir o argumento contra atribuir à natureza o efeito da falta de instrução.",
+          "Relacionar sua posição com as de Descartes e Locke."
+        ],
+        "theoryMarkdown": "### Uma proposta\n\n**Mary Astell** (1666–1731) publicou em 1694 *A Serious Proposal to the Ladies*, propondo um retiro onde mulheres pudessem estudar e cultivar a virtude.\n\n### O argumento\n\nA incapacidade atribuída às mulheres é, em grande parte, efeito da educação que recebem: se todas têm uma alma racional, têm o dever de cultivá-la. Astell usa ideias cartesianas sobre método e sobre o bom uso da razão.\n\n### Astell e Locke\n\nEla criticou em outras obras posições associadas a Locke, entre elas a assimetria de um contrato político que não se estende ao casamento; a famosa pergunta sobre por que, se todos os homens nascem livres, as mulheres nasceriam escravas está no prefácio de *Some Reflections upon Marriage* (edição de 1706), que não é leitura desta unidade. Quanto a sua posição é «feminista» no sentido atual é discutido: ela defende a educação e também posições políticas tories.",
+        "concepts": [
+          {
+            "id": "concept.f04.alma-racional",
+            "term": "Alma racional",
+            "definitionMarkdown": "Capacidade comum que, para Astell, funda o dever de cultivo intelectual."
+          },
+          {
+            "id": "concept.f04.educacao-natureza",
+            "term": "Natureza e educação",
+            "definitionMarkdown": "Distinção entre capacidade e efeito da instrução recebida."
+          }
+        ],
+        "examplesMarkdown": "- Christine de Pizan (F03) já distinguia natureza e instrução: compare as duas.",
+        "reflectionQuestions": [
+          "A educação pode criar o que se toma por natureza?",
+          "Um argumento religioso e um racional podem apoiar a mesma conclusão?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.astell.proposal.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.pizan.cidade.1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.discurso.2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.broad.women.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m03.u03.01",
+            "promptMarkdown": "O que propõe Astell?",
+            "answerHintMarkdown": "Um retiro de estudo para mulheres."
+          },
+          {
+            "id": "rp.f04.m03.u03.02",
+            "promptMarkdown": "Qual é o argumento central?",
+            "answerHintMarkdown": "A incapacidade atribuída vem em grande parte da educação."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Astell: por que educar as mulheres",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a parte I da Proposta.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.astell.proposal.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Astell e Pizan",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare como cada uma responde à tese da inferioridade intelectual.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.astell.proposal.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.astell.proposal.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.broad.women.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m03.u04",
+        "title": "Berkeley: ser é ser percebido",
+        "level": 2,
+        "estimatedMinutes": 305,
+        "learningObjectives": [
+          "Reconstruir o argumento contra a matéria.",
+          "Entender o papel de Deus no sistema.",
+          "Responder a objeções comuns."
+        ],
+        "theoryMarkdown": "### A tese\n\n**George Berkeley** (1685–1753), bispo anglicano irlandês, sustenta nos *Princípios* (1710) que o ser das coisas sensíveis consiste em serem percebidas (§ 3). O que percebemos são ideias; uma ideia só pode assemelhar-se a outra ideia (§ 8).\n\n### Contra a matéria\n\nA matéria como substância que não percebe, mas sustenta qualidades, é uma noção sem sentido ou contraditória (§§ 9, 17). A distinção entre primárias e secundárias não ajuda: figura e extensão são também relativas a quem percebe.\n\n### Realidade\n\nBerkeley não diz que o mundo é ilusão: as ideias dos sentidos são fortes, ordenadas e não dependem da minha vontade; vêm de um espírito, Deus (§§ 29–33).\n\n### Objeções\n\nA anedota de Samuel Johnson chutando uma pedra não refuta a tese, pois a resistência da pedra é também percebida.",
+        "concepts": [
+          {
+            "id": "concept.f04.esse-percipi",
+            "term": "Ser é ser percebido",
+            "definitionMarkdown": "O ser das coisas sensíveis consiste em serem percebidas (§ 3)."
+          },
+          {
+            "id": "concept.f04.imaterialismo",
+            "term": "Imaterialismo",
+            "definitionMarkdown": "Recusa da substância material, mantendo espíritos e ideias."
+          }
+        ],
+        "examplesMarkdown": "- A mesa no quarto vazio: para Berkeley ela existe se percebida por alguém ou na mente de Deus; a discussão sobre a segunda cláusula está no texto.",
+        "reflectionQuestions": [
+          "Que significa existir sem ser percebido?",
+          "A ordem da natureza exige um autor?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.berkeley.principios.1-33",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.locke.ensaio.2-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m03.u04.01",
+            "promptMarkdown": "Qual é a fórmula de Berkeley?",
+            "answerHintMarkdown": "Ser é ser percebido (para as coisas sensíveis)."
+          },
+          {
+            "id": "rp.f04.m03.u04.02",
+            "promptMarkdown": "De onde vêm as ideias dos sentidos?",
+            "answerHintMarkdown": "De Deus."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m03.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m03.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Berkeley: ser é ser percebido",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os §§ 1 a 33 da parte I.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.berkeley.principios.1-33"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento contra a matéria",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Forma padrão e a premissa mais disputável.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.berkeley.principios.1-33"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.berkeley.principios.1-33"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m03.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m03.u05",
+        "title": "Hume: ideias e conexão necessária",
+        "level": 2,
+        "estimatedMinutes": 305,
+        "learningObjectives": [
+          "Distinguir impressões e ideias.",
+          "Explicar o princípio da cópia.",
+          "Reconstruir a análise da conexão necessária."
+        ],
+        "theoryMarkdown": "### Impressões e ideias\n\n**David Hume** (1711–1776), na *Investigação sobre o entendimento humano* (1748), divide as percepções em **impressões**, vivas, e **ideias**, cópias mais fracas (seção II). Se um termo não remete a nenhuma impressão, convém suspeitar dele. As ideias associam-se por semelhança, contiguidade e causa e efeito (seção III).\n\n### Conexão necessária\n\nOnde está a impressão de que um evento **tem de** seguir outro? Vemos sucessão e repetição; não vemos um poder que ligue. Depois de muitas repetições, a mente passa, por **hábito**, de um a outro, e a impressão dessa determinação é a origem da ideia de necessidade (seção VII). As seções IV–V, sobre a indução, foram vistas em F01.\n\n### Interpretações\n\nPara uns, Hume nega que haja causas na natureza; para outros (o «novo Hume»), só que as conheçamos. A disputa segue aberta.",
+        "concepts": [
+          {
+            "id": "concept.f04.impressao-ideia",
+            "term": "Impressão e ideia",
+            "definitionMarkdown": "Percepção viva e sua cópia."
+          },
+          {
+            "id": "concept.f04.habito",
+            "term": "Hábito (costume)",
+            "definitionMarkdown": "Disposição adquirida pela repetição que leva a mente a inferir."
+          },
+          {
+            "id": "concept.f04.conexao-necessaria",
+            "term": "Conexão necessária",
+            "definitionMarkdown": "Ideia cuja origem Hume busca no sentimento de determinação da mente."
+          }
+        ],
+        "examplesMarkdown": "- A bola que bate em outra: vemos a primeira mover-se, tocar, a segunda mover-se; nenhuma «força» aparece como impressão separada.",
+        "reflectionQuestions": [
+          "O princípio da cópia é verdadeiro?",
+          "Se a necessidade está na mente, a ciência perde algo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.investigacao.2-3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.7",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ghazali.tahafut.17",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m03.u05.01",
+            "promptMarkdown": "O que são ideias para Hume?",
+            "answerHintMarkdown": "Cópias mais fracas de impressões."
+          },
+          {
+            "id": "rp.f04.m03.u05.02",
+            "promptMarkdown": "De onde vem a ideia de conexão necessária?",
+            "answerHintMarkdown": "Do hábito que a repetição produz."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m03.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m03.u05.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Hume: ideias e conexão necessária",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções II, III e VII da Investigação.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.investigacao.2-3",
+              "ref.hume.investigacao.7"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u05.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Hume e al-Ghazālī",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare as críticas à necessidade causal e o que cada um põe no lugar (F03).\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.2-3",
+              "ref.hume.investigacao.7"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u05.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.2-3",
+              "ref.hume.investigacao.7"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m03.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m03.u06",
+        "title": "Hume: o eu, o ser e o dever",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Expor a teoria do eu como feixe.",
+          "Explicar o problema do é e do deve.",
+          "Comparar com o não-eu budista sem forçar a semelhança."
+        ],
+        "theoryMarkdown": "### O eu\n\nNo *Tratado* (I, 4, 6), Hume diz que, ao olhar para dentro, sempre tropeça em alguma percepção particular e nunca apanha um eu sem percepção: somos um feixe de percepções em fluxo. A identidade é atribuída pela imaginação a partir de semelhança e causalidade. No apêndice da obra, confessa insatisfação com a própria explicação.\n\n### Do é ao deve\n\nEm III, 1, 1, observa que muitos autores passam de proposições com «é» a proposições com «deve» sem explicar a nova relação. Se isso é uma proibição lógica ou um pedido de justificação é debatido.\n\n### Uma comparação\n\nA análise lembra a doutrina budista do não-eu (F02), mas os fins diferem: a budista se liga à libertação do sofrimento; a de Hume, à ciência da natureza humana. Há discussões sobre possíveis contatos históricos, sem conclusão.",
+        "concepts": [
+          {
+            "id": "concept.f04.feixe",
+            "term": "Teoria do feixe",
+            "definitionMarkdown": "O eu como coleção de percepções, sem substância subjacente."
+          },
+          {
+            "id": "concept.f04.is-ought",
+            "term": "Passagem do é ao deve",
+            "definitionMarkdown": "Questão sobre como derivar prescrições de descrições."
+          }
+        ],
+        "examplesMarkdown": "- «Ele é seu irmão; logo, você deve ajudá-lo»: falta explicitar a premissa que liga os dois.",
+        "reflectionQuestions": [
+          "O eu que procura não encontrar um eu é quem?",
+          "A premissa que falta pode ser moral?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.tratado.1-4-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m03.u06.01",
+            "promptMarkdown": "O que Hume encontra ao olhar para dentro?",
+            "answerHintMarkdown": "Sempre alguma percepção particular."
+          },
+          {
+            "id": "rp.f04.m03.u06.02",
+            "promptMarkdown": "Que observação faz em III.1.1?",
+            "answerHintMarkdown": "A passagem de é a deve sem justificativa."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m03.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m03.u06.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Hume: o eu, o ser e o dever",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o Tratado I, 4, 6 e III, 1, 1.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u06.t02",
+            "type": "REFLECTION",
+            "title": "Procurar o eu",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Faça o experimento de introspecção e compare com o relato de Hume.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u06.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m03.u06.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m03.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m03.u06"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

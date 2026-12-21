@@ -1,0 +1,705 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f04",
+  "assessments": [
+    {
+      "id": "asmt.f04.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m01.u01"
+      },
+      "title": "Avaliação — Bacon: os ídolos e o método",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os enganos que nascem do uso das palavras são, para Bacon, ídolos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "do teatro"
+            },
+            {
+              "id": "b",
+              "text": "do foro"
+            },
+            {
+              "id": "c",
+              "text": "da caverna"
+            },
+            {
+              "id": "d",
+              "text": "da tribo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "I, 43 e 59–60.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Supor na natureza mais regularidade do que há é exemplo de ídolo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "da tribo"
+            },
+            {
+              "id": "b",
+              "text": "do teatro"
+            },
+            {
+              "id": "c",
+              "text": "do foro"
+            },
+            {
+              "id": "d",
+              "text": "da caverna"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "I, 45.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A indução que Bacon propõe difere da enumeração simples porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa a experiência"
+            },
+            {
+              "id": "b",
+              "text": "parte de definições evidentes e deduz delas"
+            },
+            {
+              "id": "c",
+              "text": "procede por comparação de casos e exclusão, subindo gradualmente"
+            },
+            {
+              "id": "d",
+              "text": "conta casos favoráveis até que sejam muitos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Método das tabelas e exclusões.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Bacon, os sistemas filosóficos recebidos pertencem aos ídolos do teatro.",
+          "answerKey": true,
+          "explanationMarkdown": "I, 44 e 61.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m01.u02"
+      },
+      "title": "Avaliação — Galileu: o livro da natureza",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No § 6 de *O ensaiador*, o universo é comparado a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um livro escrito em caracteres matemáticos"
+            },
+            {
+              "id": "b",
+              "text": "um relógio sem relojoeiro"
+            },
+            {
+              "id": "c",
+              "text": "um animal dotado de alma"
+            },
+            {
+              "id": "d",
+              "text": "um teatro de sombras"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "§ 6.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Galileu, as cócegas:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são uma qualidade da pena"
+            },
+            {
+              "id": "b",
+              "text": "existem em quem sente, não na pena"
+            },
+            {
+              "id": "c",
+              "text": "são ilusão sem causa física"
+            },
+            {
+              "id": "d",
+              "text": "são idênticas à figura da pena"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "§ 48.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Galileu inclui a figura e o movimento entre o que não se separa da noção de corpo.",
+          "answerKey": true,
+          "explanationMarkdown": "§ 48.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A passagem do livro da natureza se dirige sobretudo contra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o estudo da geometria"
+            },
+            {
+              "id": "b",
+              "text": "a busca da verdade na autoridade de um autor"
+            },
+            {
+              "id": "c",
+              "text": "o uso de instrumentos"
+            },
+            {
+              "id": "d",
+              "text": "a observação do céu"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Contexto polêmico do § 6.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m01.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m01.u03"
+      },
+      "title": "Avaliação — Cavendish: matéria que percebe e limites do experimento",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m01.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A reserva de Cavendish ao microscópio é que ele:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é proibido pela religião"
+            },
+            {
+              "id": "b",
+              "text": "mostra demasiadas causas"
+            },
+            {
+              "id": "c",
+              "text": "pode deformar e não mostra as causas internas"
+            },
+            {
+              "id": "d",
+              "text": "só serve para o céu"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Observations.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Contra o mecanicismo, Cavendish sustenta que a matéria:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se move por si e percebe"
+            },
+            {
+              "id": "b",
+              "text": "é pura extensão sem atividade"
+            },
+            {
+              "id": "c",
+              "text": "é inerte e movida só por choques"
+            },
+            {
+              "id": "d",
+              "text": "não existe"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Tese central de sua filosofia natural.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Cavendish recusa toda observação sensível como fonte de conhecimento.",
+          "answerKey": false,
+          "explanationMarkdown": "Recusa a suficiência da arte instrumental, não toda observação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Chamar sua posição de «panpsiquismo» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "identificar uma tese que ela combateu expressamente"
+            },
+            {
+              "id": "b",
+              "text": "impossível, pois nega a percepção na matéria"
+            },
+            {
+              "id": "c",
+              "text": "aplicar um rótulo posterior, que pede cautela"
+            },
+            {
+              "id": "d",
+              "text": "usar o termo que ela mesma cunhou"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cautela terminológica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m01.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m01.u04"
+      },
+      "title": "Avaliação — Las Casas: a denúncia e a humanidade dos povos da América",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m01.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A *Brevíssima relação* é principalmente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um relato de um conquistador em defesa própria"
+            },
+            {
+              "id": "b",
+              "text": "um tratado de lógica"
+            },
+            {
+              "id": "c",
+              "text": "um comentário a Aristóteles"
+            },
+            {
+              "id": "d",
+              "text": "um texto de denúncia dirigido ao poder real"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Gênero e destinatário.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma tese pressuposta pela denúncia é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a guerra dispensa injúria prévia"
+            },
+            {
+              "id": "b",
+              "text": "toda conquista é permitida com autorização real"
+            },
+            {
+              "id": "c",
+              "text": "a fé não se impõe pela força"
+            },
+            {
+              "id": "d",
+              "text": "os povos americanos não são racionais"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Base jurídico-moral.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Ler a obra como denúncia implica negar a violência que ela descreve.",
+          "answerKey": false,
+          "explanationMarkdown": "Pede crítica das cifras, não negação dos fatos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre a escravização de africanos, Las Casas:",
+          "options": [
+            {
+              "id": "a",
+              "text": "chegou a admiti-la e depois rejeitou-a"
+            },
+            {
+              "id": "b",
+              "text": "sempre a defendeu"
+            },
+            {
+              "id": "c",
+              "text": "foi o primeiro a condená-la, sem jamais tê-la admitido"
+            },
+            {
+              "id": "d",
+              "text": "nunca tratou do assunto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ponto que complica o retrato.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m01.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m01.u05"
+      },
+      "title": "Avaliação — Valladolid: Sepúlveda e Las Casas sobre a guerra",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m01.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sepúlveda apoia parte de sua argumentação em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a liberdade de consciência"
+            },
+            {
+              "id": "b",
+              "text": "o ceticismo pirrônico"
+            },
+            {
+              "id": "c",
+              "text": "uma leitura da servidão natural em Aristóteles"
+            },
+            {
+              "id": "d",
+              "text": "o contrato social"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "*Política* I.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Contra a guerra para salvar vítimas de sacrifícios, Las Casas alega que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o rei não pode fazer guerra alguma"
+            },
+            {
+              "id": "b",
+              "text": "não existe inocente"
+            },
+            {
+              "id": "c",
+              "text": "sacrifícios são permitidos pela lei natural"
+            },
+            {
+              "id": "d",
+              "text": "ela causaria males maiores que os evitados"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Argumento da proporção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A junta de Valladolid proferiu uma sentença final clara a favor de Las Casas.",
+          "answerKey": false,
+          "explanationMarkdown": "Não houve decisão conclusiva.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m01.u05.004",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete o argumento de Sepúlveda pela justiça da guerra e a resposta de Las Casas a uma de suas causas. Indique o pressuposto que ambos partilham, se houver, e o que é interpretação sua.",
+          "expectedPoints": [
+            "Reconstrói ao menos duas causas alegadas por Sepúlveda.",
+            "Reconstrói a resposta de Las Casas a uma delas.",
+            "Identifica um pressuposto partilhado ou argumenta que não há.",
+            "Distingue texto e interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

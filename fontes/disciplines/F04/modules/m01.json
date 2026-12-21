@@ -1,0 +1,938 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f04.m01",
+    "title": "Renascimento, revolução científica e método",
+    "description": "Bacon, Galileu e Cavendish sobre o método e a natureza; Las Casas, Sepúlveda e a controvérsia de Valladolid.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f04.m01.u01",
+        "title": "Bacon: os ídolos e o método",
+        "level": 1,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Situar a crítica de Bacon à filosofia das escolas.",
+          "Distinguir os quatro tipos de ídolos.",
+          "Avaliar a proposta de uma indução metódica."
+        ],
+        "theoryMarkdown": "### Periodização\n\n«Filosofia moderna» é um rótulo europeu para os séculos XVI a XVIII. Ele não descreve do mesmo modo a China dos Ming, o Irã safávida ou a Etiópia do século XVII, estudados no módulo m05.\n\n### O programa\n\n**Francis Bacon** (1561–1626), jurista e estadista inglês, publicou em 1620 o *Novum Organum*, cujo título responde ao *Organon* de Aristóteles. Sustenta que o saber herdado multiplica disputas sem aumentar o poder humano sobre a natureza e que conhecer exige obedecer à natureza para dominá-la (I, 1–3).\n\n### Os ídolos\n\nAntes do método é preciso limpar o entendimento das ilusões que o ocupam (I, 38–68):\n\n- **ídolos da tribo**: tendências próprias da espécie, como supor mais ordem do que há e dar mais peso aos casos que confirmam;\n- **ídolos da caverna**: vieses do indivíduo, por temperamento e educação;\n- **ídolos do foro** (ou do mercado): enganos vindos das palavras e do comércio entre as pessoas;\n- **ídolos do teatro**: sistemas filosóficos recebidos como peças encenadas.\n\n### O método\n\nBacon propõe recolher e organizar observações e experimentos, comparar casos em que um fenômeno ocorre, não ocorre e varia, e subir gradualmente a axiomas. Não é a simples enumeração, que um único caso contrário derruba. Discute-se quanto o procedimento basta e que papel deixa a hipóteses.",
+        "concepts": [
+          {
+            "id": "concept.f04.idolos",
+            "term": "Ídolos",
+            "definitionMarkdown": "Fontes sistemáticas de erro que ocupam o entendimento (*Novum Organum* I, 38–68)."
+          },
+          {
+            "id": "concept.f04.inducao-baconiana",
+            "term": "Indução metódica",
+            "definitionMarkdown": "Ascensão gradual a axiomas por tabelas e exclusões, distinta da enumeração simples."
+          }
+        ],
+        "examplesMarkdown": "- Lembrar os acertos de um horóscopo e esquecer os erros é um caso do que Bacon põe entre os ídolos da tribo.",
+        "reflectionQuestions": [
+          "Há um ídolo que você reconhece no seu próprio raciocínio?",
+          "É possível observar sem nenhuma hipótese?",
+          "Saber é poder em que sentido?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.bacon.novum.1-38",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m01.u01.01",
+            "promptMarkdown": "Quais são os quatro ídolos?",
+            "answerHintMarkdown": "Tribo, caverna, foro e teatro."
+          },
+          {
+            "id": "rp.f04.m01.u01.02",
+            "promptMarkdown": "Que obra o título Novum Organum pretende substituir?",
+            "answerHintMarkdown": "O Organon de Aristóteles."
+          },
+          {
+            "id": "rp.f04.m01.u01.03",
+            "promptMarkdown": "Por que a enumeração simples não basta?",
+            "answerHintMarkdown": "Um caso contrário a derruba."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Bacon: os ídolos e o método",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os aforismos 1 a 3 e 38 a 68 do livro I.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.bacon.novum.1-38"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Identificar ídolos em exemplos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Para cada tipo de ídolo, dê um exemplo atual e diga como se poderia corrigi-lo.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bacon.novum.1-38"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bacon.novum.1-38"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m01.u02",
+        "title": "Galileu: o livro da natureza",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar a tese de que a natureza está escrita em linguagem matemática.",
+          "Distinguir qualidades que pertencem aos corpos das que dependem de quem sente.",
+          "Discutir a relação entre matemática e experiência."
+        ],
+        "theoryMarkdown": "### A polêmica\n\n*O ensaiador* (1623) é uma obra polêmica de **Galileu Galilei** (1564–1642) sobre os cometas. Nela estão duas passagens célebres para a filosofia.\n\n### O livro da natureza\n\nContra quem busca a verdade na autoridade de um autor, Galileu diz que a filosofia está escrita no grande livro do universo, que só se entende aprendendo a língua em que foi escrito: a matemática, cujos caracteres são triângulos, círculos e outras figuras (§ 6).\n\n### Qualidades\n\nNo § 48, distingue o que não se pode separar da noção de um corpo (figura, tamanho, lugar, movimento, número) do que, como sabores, odores e cócegas, existe em quem sente: retirado o animal, restariam só nomes para essas qualidades. A distinção reaparece em Descartes e em Locke, com o vocabulário de qualidades **primárias** e **secundárias**.\n\n### Questões\n\nSe a natureza é matemática, o que é a experiência para Galileu: ponto de partida, teste ou ilustração? Historiadores divergem sobre o peso dos experimentos e das idealizações (planos sem atrito) no seu trabalho.",
+        "concepts": [
+          {
+            "id": "concept.f04.linguagem-matematica",
+            "term": "Linguagem matemática da natureza",
+            "definitionMarkdown": "Tese de que o universo só se entende por meio de relações matemáticas."
+          },
+          {
+            "id": "concept.f04.qualidades-sensiveis",
+            "term": "Qualidades sensíveis",
+            "definitionMarkdown": "Cores, sabores e odores como dependentes de quem sente, segundo *O ensaiador* § 48."
+          }
+        ],
+        "examplesMarkdown": "- A pena faz cócegas, mas as cócegas não estão na pena: o exemplo é do próprio Galileu.",
+        "reflectionQuestions": [
+          "O que se perde ao descrever o mundo só por quantidades?",
+          "Uma idealização que não existe pode explicar o que existe?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.galileu.ensaiador.6-48",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.bacon.novum.1-38",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m01.u02.01",
+            "promptMarkdown": "Em que língua está escrito o livro do universo?",
+            "answerHintMarkdown": "Na linguagem matemática."
+          },
+          {
+            "id": "rp.f04.m01.u02.02",
+            "promptMarkdown": "Que qualidades dependem de quem sente?",
+            "answerHintMarkdown": "Sabores, odores, cores, cócegas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Galileu: o livro da natureza",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o § 6 e o § 48 de O ensaiador.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.galileu.ensaiador.6-48"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Galileu e Bacon",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare o papel da matemática e da observação em Bacon e em Galileu.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.galileu.ensaiador.6-48"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.galileu.ensaiador.6-48"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m01.u03",
+        "title": "Cavendish: matéria que percebe e limites do experimento",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Situar Margaret Cavendish na filosofia natural do século XVII.",
+          "Explicar as suas reservas ao microscópio e à filosofia experimental.",
+          "Apresentar a tese de que a matéria é automotora e capaz de percepção."
+        ],
+        "theoryMarkdown": "### Uma autora na filosofia natural\n\n**Margaret Cavendish** (1623–1673), duquesa de Newcastle, publicou obras de filosofia natural em seu próprio nome, algo raro para uma mulher. Em 1666 saíram as *Observations upon Experimental Philosophy*, que discutem, entre outros, o programa experimental da época e a micrografia.\n\n### Contra o excesso de confiança nos instrumentos\n\nCavendish sustenta que o microscópio pode deformar, mostra superfícies e não as causas internas, e não substitui o raciocínio. Não recusa toda observação: recusa que a arte instrumental dê, sozinha, o conhecimento da natureza.\n\n### A matéria\n\nContra o mecanismo, defende que a natureza é material, mas que a matéria **se move por si** e tem, em graus diversos, percepção e razão. Não precisa, assim, de um espírito imaterial para explicar a ordem, nem de puros choques entre partes inertes.\n\n### Como ler\n\nSua posição é às vezes aproximada de um vitalismo materialista ou de um panpsiquismo; são rótulos posteriores, úteis com cautela.",
+        "concepts": [
+          {
+            "id": "concept.f04.mecanicismo",
+            "term": "Mecanicismo",
+            "definitionMarkdown": "Explicação da natureza por figura, tamanho e movimento de partes."
+          },
+          {
+            "id": "concept.f04.materia-automotora",
+            "term": "Matéria automotora",
+            "definitionMarkdown": "Tese de Cavendish de que a matéria se move por si e percebe."
+          }
+        ],
+        "examplesMarkdown": "- Uma imagem ampliada de um piolho mostra pelos e articulações, mas não diz por que o animal se move: é o tipo de limite que ela aponta.",
+        "reflectionQuestions": [
+          "Um instrumento pode enganar de um modo que o olho não engana?",
+          "Atribuir percepção à matéria explica ou apenas renomeia?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.cavendish.observations.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.bacon.novum.1-38",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.broad.women.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m01.u03.01",
+            "promptMarkdown": "O que Cavendish objeta ao microscópio?",
+            "answerHintMarkdown": "Pode deformar e não revela as causas internas."
+          },
+          {
+            "id": "rp.f04.m01.u03.02",
+            "promptMarkdown": "Que tese defende sobre a matéria?",
+            "answerHintMarkdown": "Move-se por si e tem percepção."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m01.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m01.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Cavendish: matéria que percebe e limites do experimento",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções iniciais indicadas das Observações.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.cavendish.observations.sel"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u03.t02",
+            "type": "DEBATE",
+            "title": "Debater o valor dos instrumentos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o melhor argumento de um experimentalista contra Cavendish e a resposta dela.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.cavendish.observations.sel"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.cavendish.observations.sel"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.broad.women.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m01.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m01.u04",
+        "title": "Las Casas: a denúncia e a humanidade dos povos da América",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Situar a *Brevíssima relação* na conquista da América.",
+          "Identificar os argumentos implícitos na denúncia.",
+          "Distinguir denúncia, testemunho e tratado filosófico."
+        ],
+        "theoryMarkdown": "### O contexto\n\nA conquista da América pôs em questão o direito de guerra, de domínio e de evangelização. **Bartolomé de las Casas** (1484–1566), dominicano e bispo de Chiapas, que antes tinha sido ele próprio colono com indígenas encomendados, dedicou a vida a combater a violência contra eles.\n\n### A denúncia\n\nA *Brevíssima relação da destruição das Índias*, publicada em 1552, descreve região após região matanças e escravização. É um texto de denúncia dirigido ao poder real: seus números e cenas servem a um fim e não devem ser lidos como estatística neutra, o que não autoriza negar a violência que documenta.\n\n### O que há de filosófico\n\nA denúncia pressupõe teses: os povos americanos são seres racionais, com sociedades próprias; a fé não se impõe pela força; uma guerra sem injúria prévia é injusta. Essas teses se apoiam na tradição escolástica do direito natural (F03). Las Casas também chegou a admitir, e depois rejeitou com arrependimento, o uso de africanos escravizados, o que complica qualquer retrato simples.",
+        "concepts": [
+          {
+            "id": "concept.f04.guerra-justa",
+            "term": "Guerra justa",
+            "definitionMarkdown": "Doutrina das condições em que a guerra seria moralmente permitida."
+          },
+          {
+            "id": "concept.f04.denuncia",
+            "term": "Texto de denúncia",
+            "definitionMarkdown": "Escrito que visa mover um destinatário a agir, e que se lê levando em conta esse fim."
+          }
+        ],
+        "examplesMarkdown": "- Perguntar «quem escreve, para quem e para quê» muda o que se pode extrair de um número citado.",
+        "reflectionQuestions": [
+          "Um texto interessado pode ser verdadeiro?",
+          "Que ideia de humanidade a denúncia pressupõe?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.lascasas.relacao.prologo",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.tomas.st.1-2-94",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m01.u04.01",
+            "promptMarkdown": "Em que ano foi publicada a Brevíssima relação?",
+            "answerHintMarkdown": "1552."
+          },
+          {
+            "id": "rp.f04.m01.u04.02",
+            "promptMarkdown": "Que tese sobre a evangelização a denúncia pressupõe?",
+            "answerHintMarkdown": "A fé não se impõe pela força."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m01.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m01.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Las Casas: a denúncia e a humanidade dos povos da América",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prólogo e a primeira parte da Brevíssima relação.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.lascasas.relacao.prologo"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u04.t02",
+            "type": "REFLECTION",
+            "title": "Refletir sobre testemunho e prova",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva meia página sobre como avaliar o testemunho de um autor engajado.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.lascasas.relacao.prologo"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.lascasas.relacao.prologo"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m01.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m01.u05",
+        "title": "Valladolid: Sepúlveda e Las Casas sobre a guerra",
+        "level": 2,
+        "estimatedMinutes": 305,
+        "learningObjectives": [
+          "Reconstruir os argumentos de Sepúlveda pela justiça da guerra.",
+          "Reconstruir as respostas de Las Casas.",
+          "Avaliar os argumentos sem projetar o desfecho sobre o debate."
+        ],
+        "theoryMarkdown": "### O debate\n\nEm 1550–1551, em Valladolid, uma junta convocada por Carlos V ouviu **Juan Ginés de Sepúlveda** (c. 1490–1573), humanista e tradutor de Aristóteles, e Las Casas. Não houve um duelo presencial contínuo nem uma sentença conclusiva.\n\n### Sepúlveda\n\nNo *Democrates alter*, apresenta causas pelas quais a guerra contra os índios seria justa: a sua condição que ele julga de «barbárie», que os faria servos por natureza (apoiando-se numa leitura de *Política* I); a punição de idolatria e de pecados contra a lei natural; a proteção de vítimas de sacrifícios; a preparação para a pregação da fé.\n\n### Las Casas\n\nResponde que «bárbaro» tem vários sentidos e que os povos americanos têm governo, leis e artes; que não cabe ao rei punir quem não é seu súdito na fé; que a guerra para salvar inocentes causaria males maiores; que a fé se propõe por persuasão.\n\n### Avaliar\n\nÉ possível achar os argumentos de Las Casas mais fortes e ainda perguntar quais pressupostos partilhava com o adversário, como o direito de evangelizar.",
+        "concepts": [
+          {
+            "id": "concept.f04.servidao-natural",
+            "term": "Servidão natural",
+            "definitionMarkdown": "Tese aristotélica de que há quem seja servo por natureza, invocada por Sepúlveda."
+          },
+          {
+            "id": "concept.f04.barbaro",
+            "term": "Sentidos de «bárbaro»",
+            "definitionMarkdown": "Distinção usada por Las Casas para negar que o rótulo justifique a sujeição."
+          }
+        ],
+        "examplesMarkdown": "- O argumento da proteção de inocentes reaparece em debates atuais sobre intervenção armada, o que convida a examiná-lo com cuidado.",
+        "reflectionQuestions": [
+          "Proteger inocentes justifica uma guerra? Em que condições?",
+          "Que pressuposto os dois partilham?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sepulveda.democrates.causas",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.lascasas.relacao.prologo",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m01.u05.01",
+            "promptMarkdown": "Quando foi a junta de Valladolid?",
+            "answerHintMarkdown": "1550–1551."
+          },
+          {
+            "id": "rp.f04.m01.u05.02",
+            "promptMarkdown": "Cite duas causas de guerra alegadas por Sepúlveda.",
+            "answerHintMarkdown": "Barbárie/servidão natural e punição de pecados contra a lei natural."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m01.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m01.u05.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Valladolid: Sepúlveda e Las Casas sobre a guerra",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a exposição das causas de guerra no Democrates segundo e releia o prólogo de Las Casas.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sepulveda.democrates.causas",
+              "ref.lascasas.relacao.prologo"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u05.t02",
+            "type": "DEBATE",
+            "title": "Montar o debate de Valladolid",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule cada causa de Sepúlveda como argumento e dê a resposta de Las Casas.\n- Diga qual premissa é mais vulnerável.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sepulveda.democrates.causas",
+              "ref.lascasas.relacao.prologo"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u05.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sepulveda.democrates.causas",
+              "ref.lascasas.relacao.prologo"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m01.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f04.m01.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m01.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

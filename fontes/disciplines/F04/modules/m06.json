@@ -1,0 +1,733 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f04.m06",
+    "title": "Kant e a filosofia crítica",
+    "description": "O projeto crítico, a Estética, a segunda analogia e as antinomias.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f04.m06.u01",
+        "title": "Kant: o projeto crítico",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar o «sono dogmático» e o problema da metafísica.",
+          "Distinguir juízos analíticos e sintéticos, a priori e a posteriori.",
+          "Entender a virada copernicana."
+        ],
+        "theoryMarkdown": "### O problema\n\n**Immanuel Kant** (1724–1804) conta nos *Prolegômenos* que a lembrança de Hume o despertou do **sono dogmático**. A metafísica, ao contrário da matemática e da física, não entrara no caminho seguro de uma ciência.\n\n### Juízos\n\n**Analítico**: o predicado está contido no conceito do sujeito; **sintético**: acrescenta. **A priori**: independente da experiência; **a posteriori**: dela. A questão da *Crítica* é: como são possíveis juízos **sintéticos a priori**?\n\n### A virada\n\nNo prefácio da segunda edição (1787), Kant propõe supor que os objetos se regulem pelo nosso conhecimento, como Copérnico inverteu a relação entre observador e astros. Conhecemos das coisas a priori aquilo que nós mesmos pomos nelas.",
+        "concepts": [
+          {
+            "id": "concept.f04.sintetico-priori",
+            "term": "Juízo sintético a priori",
+            "definitionMarkdown": "Amplia o conhecimento sem depender da experiência."
+          },
+          {
+            "id": "concept.f04.virada-copernicana",
+            "term": "Virada copernicana",
+            "definitionMarkdown": "Hipótese de que os objetos se regulam pelas formas do nosso conhecer."
+          }
+        ],
+        "examplesMarkdown": "- «Todo corpo é extenso» é analítico; «todo efeito tem uma causa» é, para Kant, sintético a priori.",
+        "reflectionQuestions": [
+          "A distinção analítico/sintético é nítida?",
+          "O que se perde com a virada?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kant.crp.prefacio-b",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.prolegomenos.prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.7",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m06.u01.01",
+            "promptMarkdown": "Que autor despertou Kant do sono dogmático?",
+            "answerHintMarkdown": "Hume."
+          },
+          {
+            "id": "rp.f04.m06.u01.02",
+            "promptMarkdown": "Qual é a pergunta central da Crítica?",
+            "answerHintMarkdown": "Como são possíveis juízos sintéticos a priori."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m06.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kant: o projeto crítico",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prefácio B e o prefácio e os §§ 1 a 5 dos Prolegômenos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kant.crp.prefacio-b",
+              "ref.kant.prolegomenos.prefacio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Classificar juízos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Classifique oito juízos nas duas distinções e justifique os difíceis.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.prefacio-b",
+              "ref.kant.prolegomenos.prefacio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.prefacio-b",
+              "ref.kant.prolegomenos.prefacio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m06.u02",
+        "title": "Kant: espaço, tempo e fenômeno",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar a estética transcendental.",
+          "Distinguir fenômeno e coisa em si.",
+          "Avaliar leituras da distinção."
+        ],
+        "theoryMarkdown": "### Intuição\n\nEspaço e tempo não são coisas nem relações entre coisas em si: são **formas da intuição sensível**. Por isso a geometria e a aritmética valem a priori para tudo o que nos pode aparecer.\n\n### Fenômeno e coisa em si\n\nConhecemos **fenômenos**, as coisas como aparecem sob nossas formas; das **coisas em si**, podemos pensar, não conhecer. Kant chama sua posição de idealismo transcendental, unido a um realismo empírico.\n\n### Duas leituras\n\nPara a leitura dos «dois mundos», há dois conjuntos de objetos; para a dos «dois aspectos», um só conjunto considerado de dois modos. A controvérsia é viva.",
+        "concepts": [
+          {
+            "id": "concept.f04.formas-intuicao",
+            "term": "Formas da intuição",
+            "definitionMarkdown": "Espaço e tempo como condições da sensibilidade."
+          },
+          {
+            "id": "concept.f04.fenomeno-coisa",
+            "term": "Fenômeno e coisa em si",
+            "definitionMarkdown": "O que aparece sob nossas formas e o que se pensa à parte delas."
+          }
+        ],
+        "examplesMarkdown": "- Óculos de lentes coloridas são uma imagem comum e imperfeita: as formas de Kant não são um filtro que se possa retirar.",
+        "reflectionQuestions": [
+          "Podemos pensar o que não podemos conhecer?",
+          "Qual leitura faz mais sentido do texto?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kant.crp.estetica",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.berkeley.principios.1-33",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m06.u02.01",
+            "promptMarkdown": "O que são espaço e tempo?",
+            "answerHintMarkdown": "Formas da intuição sensível."
+          },
+          {
+            "id": "rp.f04.m06.u02.02",
+            "promptMarkdown": "Conhecemos coisas em si?",
+            "answerHintMarkdown": "Não; apenas fenômenos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kant: espaço, tempo e fenômeno",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a Introdução e a Estética transcendental.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kant.crp.estetica"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u02.t02",
+            "type": "DEBATE",
+            "title": "Debater Kant e Berkeley",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Kant recusa que seu idealismo seja o de Berkeley. Defenda e conteste a recusa.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.estetica"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c07"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.estetica"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m06.u03",
+        "title": "Kant: a causalidade em resposta a Hume",
+        "level": 2,
+        "estimatedMinutes": 305,
+        "learningObjectives": [
+          "Situar a segunda analogia.",
+          "Reconstruir o argumento da ordem objetiva.",
+          "Comparar com Hume."
+        ],
+        "theoryMarkdown": "### O problema\n\nPara Hume, a necessidade causal é sentimento da mente. Kant quer mostrar que a causalidade é condição da própria experiência de uma sucessão **objetiva**.\n\n### O argumento\n\nAo ver uma casa, a ordem das minhas percepções é arbitrária: posso começar pelo telhado ou pelo chão. Ao ver um barco que desce o rio, não: a ordem é necessária. Distinguir uma sucessão dos objetos de uma sucessão só das percepções exige pensar o evento como determinado por uma **regra**: a causalidade (B 232–256).\n\n### Alcance\n\nO princípio vale para a experiência possível, não para coisas em si. Se isso responde a Hume ou assume o que ele questiona é debatido.",
+        "concepts": [
+          {
+            "id": "concept.f04.analogia-segunda",
+            "term": "Segunda analogia",
+            "definitionMarkdown": "Toda mudança acontece segundo a lei da conexão de causa e efeito."
+          },
+          {
+            "id": "concept.f04.ordem-objetiva",
+            "term": "Ordem objetiva",
+            "definitionMarkdown": "Sucessão que não depende da ordem arbitrária das percepções."
+          }
+        ],
+        "examplesMarkdown": "- A casa e o barco: o exemplo é de Kant.",
+        "reflectionQuestions": [
+          "O argumento prova causas particulares ou só o princípio?",
+          "Hume aceitaria a premissa de que há experiência objetiva?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kant.crp.analogia",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.7",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m06.u03.01",
+            "promptMarkdown": "Que exemplos usa Kant?",
+            "answerHintMarkdown": "A casa e o barco que desce o rio."
+          },
+          {
+            "id": "rp.f04.m06.u03.02",
+            "promptMarkdown": "O que a causalidade torna possível?",
+            "answerHintMarkdown": "A experiência de uma sucessão objetiva."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kant: a causalidade em resposta a Hume",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a segunda analogia.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kant.crp.analogia"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a segunda analogia",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Forma padrão; indique a premissa que Hume contestaria.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.analogia"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.analogia"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m06.u04",
+        "title": "Kant: as antinomias e os limites da razão",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar o que é uma antinomia.",
+          "Apresentar a primeira e a terceira antinomias.",
+          "Entender a solução crítica."
+        ],
+        "theoryMarkdown": "### A razão contra si\n\nQuando a razão busca o incondicionado, cai em **antinomias**: teses opostas com provas aparentemente boas. A primeira: o mundo tem começo no tempo e limite no espaço, ou é infinito. A terceira: há, além da causalidade natural, uma causalidade por liberdade, ou tudo ocorre segundo leis naturais.\n\n### Solução\n\nA distinção entre fenômeno e coisa em si desfaz o conflito: nas primeiras antinomias (matemáticas), tese e antítese são falsas; nas últimas (dinâmicas), ambas podem ser verdadeiras, em sentidos diferentes. Abre-se espaço para pensar a liberdade, sem conhecê-la: tema da moral (F10).",
+        "concepts": [
+          {
+            "id": "concept.f04.antinomia",
+            "term": "Antinomia",
+            "definitionMarkdown": "Conflito entre teses opostas, cada uma com prova aparente."
+          },
+          {
+            "id": "concept.f04.incondicionado",
+            "term": "Incondicionado",
+            "definitionMarkdown": "Totalidade das condições que a razão busca."
+          }
+        ],
+        "examplesMarkdown": "- «O mundo começou» e «o mundo sempre existiu» parecem esgotar as opções: a crítica nega que o mundo como totalidade seja um objeto dado.",
+        "reflectionQuestions": [
+          "Uma disputa sem solução empírica é sem sentido?",
+          "A solução salva a liberdade ou só a adia?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kant.crp.antinomias",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.maimonides.guia.2-13",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ghazali.tahafut.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m06.u04.01",
+            "promptMarkdown": "O que é antinomia?",
+            "answerHintMarkdown": "Conflito de teses com provas aparentes."
+          },
+          {
+            "id": "rp.f04.m06.u04.02",
+            "promptMarkdown": "Como resolve a terceira?",
+            "answerHintMarkdown": "Liberdade e natureza podem valer em sentidos diferentes."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m06.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m06.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kant: as antinomias e os limites da razão",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a primeira e a terceira antinomias.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kant.crp.antinomias"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u04.t02",
+            "type": "COMPARISON",
+            "title": "Comparar com o debate medieval",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare a primeira antinomia com o debate sobre a eternidade do mundo (F03).\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.antinomias"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.crp.antinomias"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m06.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m06.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m06.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

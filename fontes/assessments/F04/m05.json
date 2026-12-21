@@ -1,0 +1,588 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f04",
+  "assessments": [
+    {
+      "id": "asmt.f04.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u01"
+      },
+      "title": "Avaliação — Wang Yangming: conhecer e agir",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Wang Yangming, o princípio:",
+          "options": [
+            {
+              "id": "a",
+              "text": "está no coração-mente"
+            },
+            {
+              "id": "b",
+              "text": "não existe"
+            },
+            {
+              "id": "c",
+              "text": "está só nos objetos externos"
+            },
+            {
+              "id": "d",
+              "text": "é revelado apenas aos reis"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Tese central.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A unidade de conhecer e agir implica que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "agir dispensa conhecer"
+            },
+            {
+              "id": "b",
+              "text": "só se aprende em livros"
+            },
+            {
+              "id": "c",
+              "text": "o conhecimento vem depois e independe da ação"
+            },
+            {
+              "id": "d",
+              "text": "quem não pratica ainda não conhece plenamente"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "*Chuanxi lu*, parte I.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Wang rompe com toda a tradição confuciana.",
+          "answerKey": false,
+          "explanationMarkdown": "Reforma-a por dentro.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma dificuldade posta ao liangzhi é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "provar que o bambu existe"
+            },
+            {
+              "id": "b",
+              "text": "conciliá-lo com o contrato social"
+            },
+            {
+              "id": "c",
+              "text": "distinguir o conhecimento inato de inclinações pessoais"
+            },
+            {
+              "id": "d",
+              "text": "negar que haja mestres"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Crítica posterior.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u01.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete a unidade de conhecer e agir: exemplos, o que ela recusa e uma dificuldade.",
+          "expectedPoints": [
+            "Explica a tese com um exemplo.",
+            "Indica o que recusa (saber separado da prática).",
+            "Examina uma dificuldade, como a fraqueza da vontade.",
+            "Distingue texto e interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u02"
+      },
+      "title": "Avaliação — Mullā Ṣadrā: a primazia da existência",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Mullā Ṣadrā, o real primariamente é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a opinião"
+            },
+            {
+              "id": "b",
+              "text": "a matéria inerte"
+            },
+            {
+              "id": "c",
+              "text": "a essência"
+            },
+            {
+              "id": "d",
+              "text": "a existência"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Aṣālat al-wujūd.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A gradação da existência significa que o ser:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é equívoco sem relação"
+            },
+            {
+              "id": "b",
+              "text": "é uma soma de essências"
+            },
+            {
+              "id": "c",
+              "text": "se dá em graus de intensidade"
+            },
+            {
+              "id": "d",
+              "text": "não admite diferença alguma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Tashkīk.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sua posição se opõe sobretudo à de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Locke, sobre propriedade"
+            },
+            {
+              "id": "b",
+              "text": "Suhrawardī, sobre a existência como consideração da mente"
+            },
+            {
+              "id": "c",
+              "text": "Zhu Xi, sobre li e qi"
+            },
+            {
+              "id": "d",
+              "text": "Aristóteles, sobre silogismos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Debate iraniano.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "É correto, sem ressalvas, chamar Ṣadrā de existencialista no sentido do século XX.",
+          "answerKey": false,
+          "explanationMarkdown": "Anacronismo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u03"
+      },
+      "title": "Avaliação — Zera Yacob: a razão diante das crenças",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A disputa de autoria da *Hatata* envolve:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Giusto d'Urbino como possível autor"
+            },
+            {
+              "id": "b",
+              "text": "Mullā Ṣadrā"
+            },
+            {
+              "id": "c",
+              "text": "um autor grego antigo"
+            },
+            {
+              "id": "d",
+              "text": "Santo Anselmo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Debate historiográfico.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Diante de revelações rivais, o texto propõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "decidir por maioria"
+            },
+            {
+              "id": "b",
+              "text": "examinar pela razão"
+            },
+            {
+              "id": "c",
+              "text": "seguir a mais antiga sem exame"
+            },
+            {
+              "id": "d",
+              "text": "rejeitar todo Criador"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Argumento central.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A autoria da obra está resolvida de modo consensual.",
+          "answerKey": false,
+          "explanationMarkdown": "Segue disputada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Separar o mérito dos argumentos da autoria permite:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensar a leitura"
+            },
+            {
+              "id": "b",
+              "text": "concluir que o texto é falso"
+            },
+            {
+              "id": "c",
+              "text": "ignorar toda pesquisa histórica"
+            },
+            {
+              "id": "d",
+              "text": "avaliar o raciocínio sem fingir certeza histórica"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m05.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u04"
+      },
+      "title": "Avaliação — Sor Juana: o direito de saber",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A carta que provocou a *Resposta* estava assinada com:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o nome do rei"
+            },
+            {
+              "id": "b",
+              "text": "o nome de Descartes"
+            },
+            {
+              "id": "c",
+              "text": "o nome de um inquisidor de Roma"
+            },
+            {
+              "id": "d",
+              "text": "um pseudônimo feminino que ocultava o bispo de Puebla"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Contexto.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ela justifica as ciências profanas porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "substituem a teologia"
+            },
+            {
+              "id": "b",
+              "text": "não têm relação com o saber sagrado"
+            },
+            {
+              "id": "c",
+              "text": "são proibidas e por isso atraentes"
+            },
+            {
+              "id": "d",
+              "text": "preparam a compreensão da teologia"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Argumento central.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A linguagem de obediência do texto exclui que ele argumente contra a censura.",
+          "answerKey": false,
+          "explanationMarkdown": "Pode ser estratégia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u04.004",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Sor Juana e Wang Yangming ou Mullā Ṣadrā sobre a relação entre saber e modo de vida. Indique critério, semelhança, diferença e limite da comparação.",
+          "expectedPoints": [
+            "Expõe o primeiro autor com fidelidade.",
+            "Expõe o segundo com fidelidade.",
+            "Compara sob critério explícito.",
+            "Diz o limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

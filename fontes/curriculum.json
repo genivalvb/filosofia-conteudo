@@ -4,7 +4,7 @@
   "course": {
     "id": "course.jornada",
     "title": "Filosofia — Jornada do Pensamento",
-    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02 e F03).",
+    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03 e F04).",
     "disclaimer": "Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."
   },
   "axes": [
@@ -17,7 +17,8 @@
       "disciplineIds": [
         "disc.f01",
         "disc.f02",
-        "disc.f03"
+        "disc.f03",
+        "disc.f04"
       ],
       "reviewStatus": "IN_REVIEW"
     },
@@ -161,9 +162,24 @@
     "disc.f01",
     "disc.f07",
     "disc.f02",
-    "disc.f03"
+    "disc.f03",
+    "disc.f04"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f04.from-f02",
+      "subjectId": "disc.f04",
+      "requiresId": "disc.f02",
+      "strength": "STRONG",
+      "rationale": "Rupturas modernas pressupõem a tradição antiga (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f04.from-f03",
+      "subjectId": "disc.f04",
+      "requiresId": "disc.f03",
+      "strength": "RECOMMENDED",
+      "rationale": "Rupturas modernas pressupõem a escolástica e os debates medievais (CURRICULUM §4)."
+    },
     {
       "id": "prq.f07.from-f01",
       "subjectId": "disc.f07",
