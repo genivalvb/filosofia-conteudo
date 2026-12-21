@@ -2,9 +2,9 @@ from common import *
 dump('manifest.json',{
  "fileType":"manifest","schemaVersion":1,"packageId":"br.jornada.filosofia.curriculo",
  "packageVersion":"0.4.0-f03","curriculumVersion":"0.1","previousCurriculumVersion":None,"previousPackageVersion":None,
- "releaseChannel":"preview","title":"Filosofia — Jornada do Pensamento: lotes 1 a 4 (F01, F07 e F02 aprovadas pela banca; F03 em revisão)",
+ "releaseChannel":"preview","title":"Filosofia — Jornada do Pensamento: lotes 1 a 4 (F01, F07, F02 e F03 aprovadas pela banca)",
  "language":"pt-BR","createdAt":"2026-12-21T12:00:00Z","minAppVersionCode":1,
- "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"WBS 5: F01 (lote 1) e F07 Lógica e Argumentação (lote 2) aprovadas pela banca e, parcialmente, pelo responsável; F02 Filosofia Antiga (lote 3) aprovada pela banca e, parcialmente, pelo responsável; F03 Filosofia Medieval (lote 4) em revisão. Não é o currículo 1.0.",
+ "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"WBS 5: F01 (lote 1) e F07 Lógica e Argumentação (lote 2) aprovadas pela banca e, parcialmente, pelo responsável; F02 Filosofia Antiga (lote 3) aprovada pela banca e, parcialmente, pelo responsável; F03 Filosofia Medieval (lote 4) aprovada pela banca (pareceres R1, R2 e conferência), aguardando o responsável. Não é o currículo 1.0.",
  "contentLicense":"Texto didático original do projeto; obras citadas pertencem aos seus titulares","retiredIds":[],"files":[],"signature":None})
 comps=[
 ("c01","Compreender a história da Filosofia","Situar autores, obras e problemas no seu contexto histórico e reconhecer continuidades e rupturas entre períodos.","KNOWLEDGE"),

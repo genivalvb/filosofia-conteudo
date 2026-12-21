@@ -15,5 +15,6 @@ def ver(source,rid=None):
     elif LOTE=="F07" and rid in ("ref.mozi.canones.sel","ref.gangesa.joia.vyapti"): who+="; pareceres F07 R1/R2 do philosophy-reviewer (2026-12-21): não promovível; numeração ou seções e tradução de referência a conferir em edição antes do pacote stable"
     elif LOTE=="F07": who+="; localizador conferido pelo philosophy-reviewer nos pareceres F07 R1/R2 (2026-12-21), só com os arquivos do lote, sem edição nem catálogo: promovível a VERIFIED após conferência em fonte autorizada"
     elif LOTE=="F02": who+="; localizador conferido pelo philosophy-reviewer nos pareceres F02 R1/R2 e na conferência (2026-12-21), só com os arquivos do lote, sem edição; secundárias novas conferidas em catálogos pela web pelo autor do lote: promovível a VERIFIED após conferência em fonte autorizada"
+    elif LOTE=="F03": who+="; pareceres F03 R1/R2 e conferência do philosophy-reviewer (2026-12-21), só com os arquivos do lote, sem edição nem catálogo: conferência em fonte autorizada pendente antes de VERIFIED"
     else: who+="; conferência pelo revisor independente pendente"
     return {"status":"PARTIAL","method":"outro","source":source,"checkedAt":"2026-12-21","checkedBy":who}

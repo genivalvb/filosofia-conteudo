@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F03 aprovada pela banca (R1, R2 e conferência, 2026-12-21)
 from helpers import *
 import json, hashlib
 def shuffle(q):

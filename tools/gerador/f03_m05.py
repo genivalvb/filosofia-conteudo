@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F03 aprovada pela banca (R1, R2 e conferência, 2026-12-21)
 from helpers import *
 from f03_common import READ, AV, INT, P1
 import json
@@ -134,7 +134,7 @@ a03=A(uid,"Avaliação — Neoconfucionismo",[
 # ---------- u04
 uid=MOD+".u04"
 u04=U(MOD,4,"Zhang Zai: a Inscrição do Ocidente",2,
-["Situar Zhang Zai entre os mestres do neoconfucionismo Song.","Interpretar a *Inscrição do Ocidente* e a sua imagem do parentesco universal.","Explicar a resposta «o princípio é um, suas manifestações são muitas» à objeção de que isso seria o amor indistinto moísta."],
+["Situar Zhang Zai entre os mestres do neoconfucionismo Song.","Interpretar a *Inscrição do Ocidente* e a sua imagem do parentesco universal.","Explicar a resposta «o princípio é um, suas manifestações são distintas» à objeção de que isso seria o amor indistinto moísta."],
 r"""
 ### Zhang Zai
 
