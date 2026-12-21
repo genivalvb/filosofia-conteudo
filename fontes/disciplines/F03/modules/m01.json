@@ -1,0 +1,996 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f03.m01",
+    "title": "Patrística e Agostinho; Boécio",
+    "description": "Agostinho e os platônicos, o mal como privação, o tempo e o argumento da verdade imutável; Boécio e o problema da presciência e da liberdade.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f03.m01.u01",
+        "title": "Agostinho: os platônicos e o mal como privação",
+        "level": 1,
+        "estimatedMinutes": 310,
+        "learningObjectives": [
+          "Situar Agostinho entre a filosofia antiga e o cristianismo latino, e o seu afastamento do maniqueísmo.",
+          "Explicar a leitura dos «livros dos platônicos» e a ascensão interior em *Confissões* VII.",
+          "Reconstruir o argumento de que o mal não é substância, mas privação de bem (VII.12–16)."
+        ],
+        "theoryMarkdown": "### Uma nota de periodização\n\nChamamos de «Filosofia Medieval» o pensamento produzido, grosso modo, entre os séculos IV e XV. O rótulo vem da historiografia europeia e organiza mal outras tradições: no mundo islâmico, na Índia e na China, os séculos estudados nesta disciplina não são uma «Idade Média» entre duas épocas de esplendor. Usamos o nome por convenção e indicamos, em cada módulo, as periodizações próprias de cada tradição.\n\n### Agostinho\n\n**Agostinho** (354–430), nascido em Tagaste, no norte da África romana, foi professor de retórica em Cartago, Roma e Milão e depois bispo de Hipona. Antes da conversão ao cristianismo, foi por cerca de nove anos ouvinte dos **maniqueus**, para quem o mundo resulta da luta entre dois princípios, um bom e outro mau. As *Confissões*, escritas por volta de 397–400, narram esse percurso em forma de prece.\n\n### Os livros dos platônicos\n\nNo Livro VII, Agostinho conta que leu certos «livros dos platônicos», traduzidos para o latim (VII.9). A identificação exata (textos de Plotino, de Porfírio ou de ambos) é debatida. Neles, diz, encontrou a ideia de uma realidade imaterial e imutável, mas não a encarnação. Seguindo esse conselho, voltou-se para dentro de si e, acima da própria mente, viu uma «luz imutável» (VII.10): uma ascensão interior de inspiração neoplatônica.\n\n### O mal como privação\n\nO problema que o prendia ao maniqueísmo era: de onde vem o mal? A resposta de VII.12–16 tem a forma de um argumento:\n\n1. Tudo o que existe, enquanto existe, é bom (criado por um Deus bom).\n2. A corrupção prejudica algo; e só pode prejudicar o que tem algum bem a perder.\n3. Se algo perdesse todo o bem, deixaria de existir.\n4. Logo, o mal não é uma substância, mas **privação** de bem.\n\nO mal moral, por sua vez, é a perversidade da vontade que se desvia do bem superior para os bens inferiores (VII.16). A tese do mal como privação tem raízes em Plotino e seria retomada por muitos autores medievais, cristãos, judeus e muçulmanos (Maimônides a usa no m03).\n\n### Questões abertas\n\nCríticos perguntam se a dor de um animal é «só» ausência. A tese também depende de premissas sobre a criação que o argumento não prova: ela explica o que é o mal, mas não responde por si só por que um Deus bom o permitiria.",
+        "concepts": [
+          {
+            "id": "concept.f03.maniqueismo",
+            "term": "Maniqueísmo",
+            "definitionMarkdown": "Doutrina que explica o mundo pela luta entre dois princípios, um bom e outro mau."
+          },
+          {
+            "id": "concept.f03.privatio",
+            "term": "Mal como privação",
+            "definitionMarkdown": "Tese de que o mal não é substância, mas falta de um bem devido (*Confissões* VII.12)."
+          },
+          {
+            "id": "concept.f03.ascensao-interior",
+            "term": "Ascensão interior",
+            "definitionMarkdown": "Movimento de voltar-se para dentro e, acima da mente, buscar o imutável (*Confissões* VII.10)."
+          },
+          {
+            "id": "concept.f03.periodizacao-medieval",
+            "term": "Periodização «medieval»",
+            "definitionMarkdown": "Rótulo da historiografia europeia, usado por convenção, que não organiza bem outras tradições."
+          }
+        ],
+        "examplesMarkdown": "- A cegueira como privação: não é uma coisa que se acrescenta ao olho, mas a falta da visão que ele deveria ter. Uma pedra não é cega. O exemplo ajuda a ver a ideia de «bem devido».\n- A ferrugem só ataca o ferro porque há ferro para atacar; se o corroesse inteiramente, não haveria mais ferro nem ferrugem do ferro. Agostinho usa um raciocínio desse tipo.",
+        "reflectionQuestions": [
+          "A dor é uma ausência? Que exemplo poria a tese em dificuldade?",
+          "A tese do mal como privação depende de premissas religiosas? Quais?",
+          "Que diferença há entre explicar o que é o mal e justificar a sua existência?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.agostinho.confissoes.7",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.plotino.1-6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m01.u01.01",
+            "promptMarkdown": "Que doutrina Agostinho abandona ao tratar do mal?",
+            "answerHintMarkdown": "O maniqueísmo, com seus dois princípios."
+          },
+          {
+            "id": "rp.f03.m01.u01.02",
+            "promptMarkdown": "Que livros Agostinho diz ter lido em Confissões VII.9?",
+            "answerHintMarkdown": "«Livros dos platônicos» traduzidos para o latim."
+          },
+          {
+            "id": "rp.f03.m01.u01.03",
+            "promptMarkdown": "O que é o mal, segundo Confissões VII.12?",
+            "answerHintMarkdown": "Privação de bem, não substância."
+          },
+          {
+            "id": "rp.f03.m01.u01.04",
+            "promptMarkdown": "O que é o mal moral, segundo VII.16?",
+            "answerHintMarkdown": "A perversidade da vontade que se desvia do bem superior."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler Confissões VII, caps. 9–16",
+            "description": "Leitura dos capítulos sobre os platônicos e o mal.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia *Confissões* VII.9–16.\n- No caderno, faça um resumo de leitura com o que Agostinho encontra nos platônicos, a ascensão e o argumento sobre o mal.",
+            "estimatedMinutes": 75,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.agostinho.confissoes.7"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento do mal como privação",
+            "description": "Reconstrução de VII.12–13.",
+            "pedagogicalObjective": "Analisar um argumento metafísico.",
+            "instructionsMarkdown": "- Reconstrua o argumento em forma padrão e indique quais premissas dependem da doutrina da criação.\n- Proponha um contraexemplo e uma resposta possível de Agostinho.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.confissoes.7"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u01.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Agostinho e Plotino sobre a ascensão",
+            "description": "Comparação entre Confissões VII.10 e Enéadas I.6.",
+            "pedagogicalObjective": "Reconhecer a recepção do neoplatonismo.",
+            "instructionsMarkdown": "- Compare a ascensão interior de *Confissões* VII.10 com a subida da alma em *Enéadas* I.6 (F02): o que é igual e o que Agostinho diz faltar nos platônicos.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.confissoes.7",
+              "ref.plotino.1-6"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre autores.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u01.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.confissoes.7"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u01.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a compreensão e a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m01.u02",
+        "title": "Agostinho: o que é o tempo?",
+        "level": 1,
+        "estimatedMinutes": 265,
+        "learningObjectives": [
+          "Explicar a resposta de Agostinho à pergunta sobre o que Deus fazia antes de criar (*Confissões* XI.12–13).",
+          "Reconstruir as dificuldades sobre a existência do passado, do presente e do futuro (XI.14–20).",
+          "Interpretar a tese do tempo como «distensão da alma» (XI.26–28)."
+        ],
+        "theoryMarkdown": "### Antes do tempo?\n\nO Livro XI das *Confissões* começa por um comentário ao Gênesis e enfrenta uma objeção: o que Deus fazia antes de criar o céu e a terra? Agostinho recusa a resposta jocosa («preparava o inferno para quem pergunta essas coisas», XI.12) e responde que a pergunta não tem sentido: o tempo foi criado com o mundo, e não havia «antes» antes do tempo (XI.13).\n\n### O que é o tempo?\n\nSegue a frase famosa: «Que é, pois, o tempo? Se ninguém me pergunta, sei; se quero explicá-lo a quem pergunta, não sei» (XI.14). O passado já não é; o futuro ainda não é; e o presente, se fosse sempre presente, não seria tempo, mas eternidade. Como, então, medimos tempos longos e curtos?\n\n### Três presentes\n\nAgostinho propõe que talvez fosse mais exato dizer que há três tempos: o **presente do passado**, que é a memória; o **presente do presente**, que é a atenção; e o **presente do futuro**, que é a expectativa (XI.20). Eles estão na alma.\n\n### Distensão da alma\n\nMedimos o tempo na mente: o que medimos é a impressão que as coisas deixam ao passar (XI.27). Ao recitar um salmo conhecido, a expectativa se estende sobre o todo; à medida que avanço, o que passa vai para a memória; a atenção atravessa o presente (XI.28). Daí a definição tentativa do tempo como **distensão da alma** (distentio animi, XI.26).\n\n### Leituras\n\nDiscute-se se Agostinho defende que o tempo é apenas subjetivo ou que apenas a **medida** do tempo depende da alma. A passagem foi retomada por Husserl e por muitos debates sobre a experiência do tempo.",
+        "concepts": [
+          {
+            "id": "concept.f03.tempo-criado",
+            "term": "Tempo criado com o mundo",
+            "definitionMarkdown": "Tese de que não havia «antes» antes da criação (*Confissões* XI.13)."
+          },
+          {
+            "id": "concept.f03.tres-presentes",
+            "term": "Três presentes",
+            "definitionMarkdown": "Memória, atenção e expectativa como presentes do passado, do presente e do futuro (XI.20)."
+          },
+          {
+            "id": "concept.f03.distentio",
+            "term": "Distentio animi",
+            "definitionMarkdown": "Definição tentativa do tempo como distensão da alma (XI.26)."
+          }
+        ],
+        "examplesMarkdown": "- Ouvir uma melodia: a nota que soa agora só faz sentido porque lembramos das anteriores e esperamos as próximas. É a experiência que o exemplo do salmo descreve.\n- Medir um silêncio: não medimos algo que existe agora, mas o intervalo guardado na memória.",
+        "reflectionQuestions": [
+          "É possível perguntar o que havia antes do tempo?",
+          "Se o tempo está na alma, como pode haver tempo sem ninguém para medi-lo?",
+          "A análise de Agostinho descreve bem a experiência de esperar?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.agostinho.confissoes.11",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m01.u02.01",
+            "promptMarkdown": "Por que, para Agostinho, não faz sentido perguntar o que Deus fazia antes da criação?",
+            "answerHintMarkdown": "Porque o tempo foi criado com o mundo."
+          },
+          {
+            "id": "rp.f03.m01.u02.02",
+            "promptMarkdown": "Quais são os três presentes?",
+            "answerHintMarkdown": "Memória, atenção e expectativa."
+          },
+          {
+            "id": "rp.f03.m01.u02.03",
+            "promptMarkdown": "Como Agostinho define, tentativamente, o tempo?",
+            "answerHintMarkdown": "Como distensão da alma (distentio animi)."
+          },
+          {
+            "id": "rp.f03.m01.u02.04",
+            "promptMarkdown": "Que exemplo ilustra a medida do tempo na alma?",
+            "answerHintMarkdown": "A recitação de um salmo conhecido."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler Confissões XI, caps. 12–28",
+            "description": "Leitura da investigação sobre o tempo.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia *Confissões* XI.12–28.\n- No caderno, faça um resumo de leitura com as dificuldades e as respostas de Agostinho.",
+            "estimatedMinutes": 75,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.agostinho.confissoes.11"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u02.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Estudar os três presentes",
+            "description": "Estudo conceitual com exemplos próprios.",
+            "pedagogicalObjective": "Dominar as noções centrais.",
+            "instructionsMarkdown": "- Explique os três presentes e a distensão da alma com um exemplo seu (uma música, uma conversa, uma espera).\n- Registre no caderno como nota.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.confissoes.11"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio dos conceitos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u02.t03",
+            "type": "REFLECTION",
+            "title": "Refletir sobre a experiência do tempo",
+            "description": "Reflexão sobre XI.14–28.",
+            "pedagogicalObjective": "Testar a análise com a própria experiência.",
+            "instructionsMarkdown": "- Escreva meia página sobre se a análise de Agostinho descreve a sua experiência de esperar ou de lembrar, e onde ela falha.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe o estudo."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.confissoes.11"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Reflexão fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u02.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.confissoes.11"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u02.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão do texto.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o estudo."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m01.u03",
+        "title": "Agostinho: livre-arbítrio, certeza e verdade",
+        "level": 1,
+        "estimatedMinutes": 240,
+        "learningObjectives": [
+          "Apresentar o problema de *O livre-arbítrio*: Deus é autor do mal? (I.1).",
+          "Reconstruir o argumento que parte da certeza de existir (II.3).",
+          "Explicar o argumento da verdade imutável, comum a todas as mentes e superior a elas (II.8–15)."
+        ],
+        "theoryMarkdown": "### O diálogo\n\n*O livre-arbítrio* é um diálogo entre Agostinho e Evódio, escrito entre 388 e 395. Começa com a pergunta de Evódio: Deus não é o autor do mal? (I.1). A resposta do Livro I é que o mal moral vem da vontade livre; mas então, pergunta Evódio no Livro II, por que Deus deu uma vontade capaz de pecar?\n\n### Da certeza de existir\n\nAntes de responder, Agostinho propõe mostrar que Deus existe. Começa pelo mais evidente: «Você existe? Ou teme enganar-se?». Se você não existisse, não poderia enganar-se (II.3). Quem duvida, existe; quem existe e vive e entende tem três graus: ser, viver e entender, e entender é o mais alto, pois o inclui os outros.\n\n### A verdade acima da mente\n\nOs sentidos são privados: o que eu vejo não é o que você vê do mesmo modo. Mas há coisas que todos os que raciocinam veem igualmente e que não mudam: as verdades dos números (sete mais três são dez) e as regras da sabedoria (II.8–12). Essa verdade não é propriedade de uma mente; é comum a todas e as julga, em vez de ser julgada por elas; logo, é superior à mente humana. Se houver algo ainda superior, isso é Deus; se não houver, a própria verdade é Deus (II.15).\n\n### Comparação e leituras\n\nO argumento da certeza de existir costuma ser comparado ao «penso, logo existo» de Descartes (F01, F04), mas tem outro papel: não é fundamento de todo o saber, e sim primeiro degrau de uma ascensão à verdade. Discute-se se a passagem da verdade imutável para Deus é válida e se as verdades matemáticas precisam ser algo existente acima das mentes.",
+        "concepts": [
+          {
+            "id": "concept.f03.livre-arbitrio",
+            "term": "Livre-arbítrio",
+            "definitionMarkdown": "Capacidade de escolha da vontade, que Agostinho considera um bem, embora possa ser mal usado."
+          },
+          {
+            "id": "concept.f03.si-fallor",
+            "term": "Certeza de existir",
+            "definitionMarkdown": "Argumento de que quem se engana existe (*O livre-arbítrio* II.3)."
+          },
+          {
+            "id": "concept.f03.verdade-imutavel",
+            "term": "Verdade imutável",
+            "definitionMarkdown": "Verdade comum a todas as mentes, que as julga e não é julgada por elas (II.8–15)."
+          }
+        ],
+        "examplesMarkdown": "- Sete mais três são dez para qualquer pessoa, em qualquer época; o vermelho que vejo pode não ser exatamente o que você vê. O contraste entre o privado e o comum é a base de II.8.\n- O argumento de II.3 é aplicado à dúvida: ao duvidar se existo, já existo como quem duvida.",
+        "reflectionQuestions": [
+          "A certeza de existir de Agostinho é a mesma de Descartes?",
+          "Verdades matemáticas precisam de um lugar onde existir?",
+          "Por que a verdade comum seria «superior» à mente?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.agostinho.livre-arbitrio.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m01.u03.01",
+            "promptMarkdown": "Que pergunta abre O livre-arbítrio?",
+            "answerHintMarkdown": "Se Deus é o autor do mal."
+          },
+          {
+            "id": "rp.f03.m01.u03.02",
+            "promptMarkdown": "Por que quem se engana existe?",
+            "answerHintMarkdown": "Porque, se não existisse, não poderia enganar-se."
+          },
+          {
+            "id": "rp.f03.m01.u03.03",
+            "promptMarkdown": "Quais são os três graus de II.3?",
+            "answerHintMarkdown": "Ser, viver e entender."
+          },
+          {
+            "id": "rp.f03.m01.u03.04",
+            "promptMarkdown": "Que exemplo de verdade comum Agostinho usa?",
+            "answerHintMarkdown": "As verdades dos números, como sete mais três são dez."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m01.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m01.u03.t01",
+            "type": "READING",
+            "title": "Ler O livre-arbítrio I.1 e II.3–15",
+            "description": "Leitura das passagens indicadas.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia I.1 e II.3–15.\n- No caderno, faça um resumo de leitura com os passos do argumento.",
+            "estimatedMinutes": 75,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.agostinho.livre-arbitrio.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento da verdade imutável",
+            "description": "Reconstrução de II.8–15.",
+            "pedagogicalObjective": "Analisar um argumento sobre Deus e a verdade.",
+            "instructionsMarkdown": "- Reconstrua o argumento em passos numerados, da certeza de existir até a conclusão de II.15.\n- Indique o passo mais discutível e uma objeção a ele.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.livre-arbitrio.1-2"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u03.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Agostinho e Descartes",
+            "description": "Comparação entre II.3 e a dúvida cartesiana.",
+            "pedagogicalObjective": "Comparar o papel de um argumento em dois autores.",
+            "instructionsMarkdown": "- Compare o argumento de II.3 com a dúvida da primeira Meditação de Descartes (F01): o que cada um quer provar e que lugar a certeza de existir ocupa.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.livre-arbitrio.1-2",
+              "ref.descartes.meditacoes.m1"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre autores.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u03.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.agostinho.livre-arbitrio.1-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão do argumento.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m01.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m01.u04",
+        "title": "Boécio: presciência, liberdade e eternidade",
+        "level": 1,
+        "estimatedMinutes": 255,
+        "learningObjectives": [
+          "Situar Boécio e a *Consolação da filosofia*.",
+          "Expor o problema da presciência divina e da liberdade (V, prosa 3).",
+          "Explicar a solução pela eternidade e pela distinção entre necessidade simples e condicional (V, prosas 4–6)."
+        ],
+        "theoryMarkdown": "### Boécio\n\n**Boécio** (c. 475/480–c. 524), aristocrata romano a serviço do rei ostrogodo Teodorico, traduziu e comentou obras de lógica de Aristóteles e Porfírio, transmitindo-as ao Ocidente latino. Acusado de traição, escreveu na prisão, antes de ser executado, a *Consolação da filosofia*, em que a Filosofia, personificada como uma mulher, conversa com ele em prosa e verso.\n\n### O problema\n\nNo Livro V, prosa 3, Boécio formula a dificuldade: se Deus sabe de antemão, sem erro, tudo o que acontecerá, então o que ele sabe acontecerá necessariamente; nesse caso, não há liberdade, e prêmios e castigos seriam injustos, e a prece, inútil.\n\n### O conhecimento segundo quem conhece\n\nA Filosofia responde com um princípio (prosa 4): tudo o que é conhecido é compreendido não segundo a natureza da coisa, mas segundo a capacidade de quem conhece. Os sentidos, a imaginação, a razão e a inteligência conhecem o mesmo homem de modos diferentes.\n\n### Eternidade\n\nA natureza de Deus é eterna, e a **eternidade** é «a posse inteira, simultânea e perfeita de uma vida sem fim» (prosa 6). Deus não prevê, como quem olha para o futuro: vê tudo num presente eterno. Seu conhecimento é antes uma «providência» (ver diante) do que uma «previdência».\n\n### Duas necessidades\n\nA Filosofia distingue a **necessidade simples** (todo homem é mortal; o sol nasce) da **necessidade condicional**: se vejo alguém caminhando, é necessário que caminhe enquanto o vejo, mas isso não torna o caminhar necessário por natureza (prosa 6). O conhecimento divino dos atos livres impõe apenas necessidade condicional.\n\n### Leituras\n\nA solução influenciou toda a discussão medieval e é ainda debatida em filosofia da religião: alguns julgam que ela resolve o problema; outros, que a noção de um presente eterno é obscura ou que a necessidade condicional não basta.",
+        "concepts": [
+          {
+            "id": "concept.f03.presciencia",
+            "term": "Presciência divina",
+            "definitionMarkdown": "Conhecimento prévio e infalível do futuro atribuído a Deus; origem do problema de V.3."
+          },
+          {
+            "id": "concept.f03.eternidade-boecio",
+            "term": "Eternidade (Boécio)",
+            "definitionMarkdown": "Posse inteira, simultânea e perfeita de uma vida sem fim (V, prosa 6)."
+          },
+          {
+            "id": "concept.f03.necessidade-condicional",
+            "term": "Necessidade simples e condicional",
+            "definitionMarkdown": "A primeira vem da natureza da coisa; a segunda, de uma condição acrescentada (V, prosa 6)."
+          },
+          {
+            "id": "concept.f03.principio-cognoscente",
+            "term": "Princípio do conhecimento segundo quem conhece",
+            "definitionMarkdown": "O conhecido é compreendido segundo a capacidade do cognoscente (V, prosa 4)."
+          }
+        ],
+        "examplesMarkdown": "- Ver alguém atravessando a rua: enquanto vejo, é necessário que a pessoa esteja atravessando, mas o meu ver não a obriga a atravessar. É o exemplo da necessidade condicional.\n- Do alto de uma torre, vê-se de uma vez toda a estrada, com os que vêm e os que vão. A imagem é usada por leitores posteriores para explicar o presente eterno.",
+        "reflectionQuestions": [
+          "O presente eterno é uma noção compreensível?",
+          "A necessidade condicional preserva a liberdade?",
+          "O princípio de que se conhece segundo a capacidade de quem conhece é plausível?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.boecio.consolacao.5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.interpretacao.7-9",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m01.u04.01",
+            "promptMarkdown": "Como Boécio formula o problema em V.3?",
+            "answerHintMarkdown": "Se Deus sabe tudo de antemão sem erro, o que ele sabe acontece necessariamente, e não há liberdade."
+          },
+          {
+            "id": "rp.f03.m01.u04.02",
+            "promptMarkdown": "Qual é a definição de eternidade em V.6?",
+            "answerHintMarkdown": "Posse inteira, simultânea e perfeita de uma vida sem fim."
+          },
+          {
+            "id": "rp.f03.m01.u04.03",
+            "promptMarkdown": "Que exemplo ilustra a necessidade condicional?",
+            "answerHintMarkdown": "O de alguém que caminha enquanto o vejo."
+          },
+          {
+            "id": "rp.f03.m01.u04.04",
+            "promptMarkdown": "Qual é o princípio de V.4?",
+            "answerHintMarkdown": "O conhecido é compreendido segundo a capacidade de quem conhece."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m01.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m01.u04.t01",
+            "type": "READING",
+            "title": "Ler a Consolação, V, prosas 3–6",
+            "description": "Leitura das prosas indicadas.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o Livro V, prosas 3 a 6.\n- No caderno, faça um resumo de leitura com o problema e os passos da solução.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.boecio.consolacao.5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o problema e a solução",
+            "description": "Reconstrução de V.3 e V.6.",
+            "pedagogicalObjective": "Analisar um argumento clássico.",
+            "instructionsMarkdown": "- Reconstrua o argumento de V.3 em forma padrão e identifique a premissa que a distinção entre necessidade simples e condicional ataca.\n- Relacione com a confusão modal discutida a propósito de *Da interpretação* 9 (F07).\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.boecio.consolacao.5",
+              "ref.aristoteles.interpretacao.7-9"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento modal.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u04.t03",
+            "type": "REFLECTION",
+            "title": "Refletir sobre a solução",
+            "description": "Reflexão sobre a eternidade e a liberdade.",
+            "pedagogicalObjective": "Avaliar a solução com razões próprias.",
+            "instructionsMarkdown": "- Escreva meia página dizendo se a solução de Boécio convence você e por quê.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [
+              "ref.boecio.consolacao.5"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Reflexão fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u04.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.boecio.consolacao.5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m01.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m01.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m01.u04"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

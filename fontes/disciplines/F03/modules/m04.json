@@ -1,0 +1,1723 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f03.m04",
+    "title": "Escolástica latina",
+    "description": "Anselmo e Gaunilo; Heloísa e Abelardo; Hildegarda; Tomás de Aquino; Escoto e Ockham; a lógica da suposição e das consequências.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f03.m04.u01",
+        "title": "Anselmo e Gaunilo: o argumento do Proslógio",
+        "level": 2,
+        "estimatedMinutes": 265,
+        "learningObjectives": [
+          "Reconstruir o argumento de *Proslógio* 2.",
+          "Distinguir o argumento do capítulo 2 do argumento do capítulo 3.",
+          "Avaliar a objeção da ilha perdida e a resposta possível."
+        ],
+        "theoryMarkdown": "### Anselmo\n\n**Anselmo** (1033–1109), nascido em Aosta, foi abade de Bec, na Normandia, e arcebispo de Cantuária. No *Proslógio*, escrito como oração, procura um único argumento, a partir da fórmula «fé em busca de entendimento».\n\n### O argumento do capítulo 2\n\nDeus é «aquilo maior do que o qual nada se pode pensar». O insensato dos Salmos, que diz que Deus não existe, entende essa expressão; logo, o que ela designa existe ao menos no seu entendimento. Mas, se existisse só no entendimento, seria possível pensar algo maior: o mesmo existindo também na realidade. Haveria então algo maior do que aquilo maior do que o qual nada se pode pensar, o que é contraditório. Portanto, existe também na realidade. É uma **redução ao absurdo**.\n\n### Capítulos 3 e 4\n\nO capítulo 3 acrescenta que tal ser não pode sequer ser pensado como não existente. O capítulo 4 responde como o insensato pôde dizer o que não pode ser pensado: pode pensar as palavras sem compreender a coisa.\n\n### Gaunilo\n\n**Gaunilo**, monge de Marmoutiers, escreveu «em favor do insensato». Seu exemplo mais famoso: pode-se entender a descrição de uma ilha mais excelente que qualquer outra, e por raciocínio igual concluiríamos que ela existe. Como não aceitamos isso, o argumento prova demais. Anselmo responde que o seu raciocínio só vale para aquilo maior do que o qual nada se pode pensar, e não para algo que é o maior de um gênero.\n\n### Depois\n\nTomás de Aquino recusou a versão do argumento (u04); Descartes propôs outra; Kant a criticou sob o nome de «argumento ontológico», negando que existência seja um predicado real. O nome não é de Anselmo.",
+        "concepts": [
+          {
+            "id": "concept.f03.argumento-proslogion",
+            "term": "Argumento do Proslógio",
+            "definitionMarkdown": "Redução ao absurdo a partir de «aquilo maior do que o qual nada se pode pensar»."
+          },
+          {
+            "id": "concept.f03.reducao-absurdo",
+            "term": "Redução ao absurdo",
+            "definitionMarkdown": "Prova que mostra que a negação da conclusão leva a contradição."
+          },
+          {
+            "id": "concept.f03.ilha-perdida",
+            "term": "Ilha perdida",
+            "definitionMarkdown": "Paródia de Gaunilo para mostrar que o argumento prova demais."
+          }
+        ],
+        "examplesMarkdown": "- Forma da redução: suponha o contrário; derive uma contradição com o que já foi aceito; rejeite a suposição.\n- A paródia é uma técnica de refutação: constrói um argumento da mesma forma com conclusão inaceitável, sem dizer ainda qual premissa falha.",
+        "reflectionQuestions": [
+          "A existência torna algo «maior»?",
+          "A paródia de Gaunilo atinge a mesma forma de argumento?",
+          "Um argumento escrito como oração pretende convencer quem não crê?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.anselmo.proslogion.2-4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.gaunilo.insipiente.6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m04.u01.01",
+            "promptMarkdown": "Que fórmula Anselmo usa para designar Deus?",
+            "answerHintMarkdown": "Aquilo maior do que o qual nada se pode pensar."
+          },
+          {
+            "id": "rp.f03.m04.u01.02",
+            "promptMarkdown": "Qual é a forma lógica do capítulo 2?",
+            "answerHintMarkdown": "Uma redução ao absurdo."
+          },
+          {
+            "id": "rp.f03.m04.u01.03",
+            "promptMarkdown": "O que o capítulo 3 acrescenta?",
+            "answerHintMarkdown": "Que tal ser não pode ser pensado como não existente."
+          },
+          {
+            "id": "rp.f03.m04.u01.04",
+            "promptMarkdown": "Qual é o exemplo de Gaunilo?",
+            "answerHintMarkdown": "A ilha perdida, mais excelente que todas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler Proslógio 2–4 e Gaunilo § 6",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia Proslógio 2 a 4 e o § 6 da resposta de Gaunilo.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.anselmo.proslogion.2-4",
+              "ref.gaunilo.insipiente.6"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento e a paródia",
+            "description": "Reconstrução em forma padrão.",
+            "pedagogicalObjective": "Analisar um argumento e uma refutação por paralelo.",
+            "instructionsMarkdown": "- Reconstrua o argumento do capítulo 2 em forma padrão.\n- Escreva a paródia da ilha na mesma forma e aponte onde as duas diferem, se diferem.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.anselmo.proslogion.2-4",
+              "ref.gaunilo.insipiente.6"
+            ],
+            "completionCriteria": "Dois argumentos reconstruídos.",
+            "expectedOutcome": "Análise de forma lógica.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u01.t04",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.anselmo.proslogion.2-4",
+              "ref.gaunilo.insipiente.6"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u01.t05",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u01.t03",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m04.u02",
+        "title": "Heloísa e Abelardo: intenção e consentimento",
+        "level": 2,
+        "estimatedMinutes": 300,
+        "learningObjectives": [
+          "Apresentar o problema da intenção na correspondência e na *Ética*.",
+          "Distinguir vício, vontade, consentimento e pecado em Abelardo.",
+          "Avaliar a tese de que o mérito está na intenção."
+        ],
+        "theoryMarkdown": "### Duas pessoas, dois gêneros de texto\n\n**Pedro Abelardo** (1079–1142), lógico célebre nas escolas de Paris, e **Heloísa** (c. 1100–c. 1164), depois abadessa do Paracleto, mantiveram uma relação amorosa de consequências trágicas, narrada por ele na *Historia calamitatum*. A autenticidade da correspondência foi debatida; hoje a maioria dos estudiosos a aceita, mas a questão não é unânime.\n\n### Heloísa\n\nNa sua primeira carta, Heloísa afirma ter amado Abelardo por ele mesmo, e não pelo casamento ou pelos bens. Sustenta que a culpa se mede pela disposição de quem age e não pelo que resultou do ato, e aplica isso a si: fez o que trouxe dano, mas sem a intenção de prejudicá-lo. A carta é um documento filosófico e também literário, e há leituras que veem nela uma ética do amor desinteressado.\n\n### Abelardo\n\nEm *Conhece-te a ti mesmo*, Abelardo distingue:\n\n- o **vício**, inclinação para o mal, que não é ainda pecado;\n- a **vontade** ou desejo, que também pode ocorrer sem culpa;\n- o **consentimento** ao que se sabe não dever fazer, e nisso consiste o pecado.\n\nAs obras exteriores, por si, não acrescentam culpa. Uma consequência polêmica: quem persegue um justo julgando, sem culpa, que agrada a Deus não peca no sentido próprio. Teses de Abelardo foram condenadas no concílio de Sens (1140 ou 1141, a data é discutida).\n\n### Objeções\n\nSe só o consentimento conta, o dano causado deixa de importar? E quem julga a intenção, se ela não é visível? Abelardo separa o juízo de Deus, que vê as intenções, do juízo humano, que pune atos por utilidade pública.",
+        "concepts": [
+          {
+            "id": "concept.f03.consentimento",
+            "term": "Consentimento",
+            "definitionMarkdown": "Adesão deliberada ao que se sabe não dever fazer; para Abelardo, o pecado."
+          },
+          {
+            "id": "concept.f03.vicio-vontade",
+            "term": "Vício e vontade",
+            "definitionMarkdown": "Inclinação e desejo, que ainda não são pecado."
+          },
+          {
+            "id": "concept.f03.etica-intencao",
+            "term": "Ética da intenção",
+            "definitionMarkdown": "Tese de que o valor moral do ato depende da intenção do agente."
+          }
+        ],
+        "examplesMarkdown": "- Sentir raiva (inclinação), desejar bater (vontade), decidir bater (consentimento).\n- Um motorista cuidadoso causa um acidente inevitável: houve dano sem culpa. O caso mostra o apelo e o limite da tese.",
+        "reflectionQuestions": [
+          "O resultado de um ato pode agravar a culpa?",
+          "É possível consentir sem querer?",
+          "Uma carta pessoal pode ser um texto filosófico?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.heloisa.cartas.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.abelardo.etica.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m04.u02.01",
+            "promptMarkdown": "Como Heloísa mede a culpa?",
+            "answerHintMarkdown": "Pela disposição de quem age, não pelo resultado."
+          },
+          {
+            "id": "rp.f03.m04.u02.02",
+            "promptMarkdown": "O que é o pecado para Abelardo?",
+            "answerHintMarkdown": "O consentimento ao que não se deve fazer."
+          },
+          {
+            "id": "rp.f03.m04.u02.03",
+            "promptMarkdown": "O vício é pecado?",
+            "answerHintMarkdown": "Não; é uma inclinação."
+          },
+          {
+            "id": "rp.f03.m04.u02.04",
+            "promptMarkdown": "Como Abelardo separa juízo divino e humano?",
+            "answerHintMarkdown": "Deus vê a intenção; o juízo humano pune atos por utilidade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a carta 2 e o início da Ética",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a primeira carta de Heloísa e as seções iniciais de Conhece-te a ti mesmo.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 75,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.heloisa.cartas.2",
+              "ref.abelardo.etica.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Heloísa e Abelardo",
+            "description": "Comparação sobre intenção.",
+            "pedagogicalObjective": "Reconhecer convergências e diferenças entre dois textos de gêneros diferentes.",
+            "instructionsMarkdown": "- Compare o que cada texto diz sobre intenção, ação e culpa, levando em conta o gênero de cada um.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heloisa.cartas.2",
+              "ref.abelardo.etica.1"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação atenta ao gênero.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar a tese em um caso",
+            "description": "Aplicação a um caso moral.",
+            "pedagogicalObjective": "Testar uma teoria ética em um caso.",
+            "instructionsMarkdown": "- Construa um caso em que intenção e resultado divergem muito.\n- Diga o que a tese de Abelardo conclui e se você aceita.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.abelardo.etica.1"
+            ],
+            "completionCriteria": "Caso analisado.",
+            "expectedOutcome": "Teste de teoria por caso.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c05"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u02.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heloisa.cartas.2",
+              "ref.abelardo.etica.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u02.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c13"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m04.u03",
+        "title": "Hildegarda de Bingen: visão, saber e autoridade",
+        "level": 1,
+        "estimatedMinutes": 200,
+        "learningObjectives": [
+          "Situar Hildegarda e o *Scivias*.",
+          "Explicar como a declaração inicial funda a autoridade de quem escreve.",
+          "Discutir se e em que sentido um texto visionário é filosófico."
+        ],
+        "theoryMarkdown": "### Hildegarda\n\n**Hildegarda de Bingen** (1098–1179), monja beneditina e fundadora de mosteiros no vale do Reno, escreveu obras de visões, textos sobre a natureza e a medicina e compôs música. O *Scivias* («Conhece os caminhos») foi redigido entre cerca de 1141 e 1151, com a ajuda de colaboradores.\n\n### A declaração inicial\n\nNa abertura, ela narra que, já adulta, recebeu a ordem de dizer e escrever o que via e ouvia. Apresenta-se como frágil e sem instrução escolar formal e, ao mesmo tempo, como alguém a quem foi dado compreender as Escrituras. Essa combinação de humildade e autoridade é um modo de falar publicamente num tempo em que as mulheres não ensinavam nas escolas.\n\n### Saber e visão\n\nO livro organiza visões seguidas de explicações que tratam da criação, do ser humano, da história e da salvação. Seu modo de conhecer não é o da disputa escolástica. Se isso é filosofia é questão aberta: alguns a incluem pela cosmologia, pela antropologia e pela reflexão sobre o conhecimento; outros a situam na teologia e na espiritualidade. O currículo a apresenta para discutir justamente os limites do que se chama filosofia e quem podia produzi-la.",
+        "concepts": [
+          {
+            "id": "concept.f03.visao-conhecimento",
+            "term": "Visão como via de saber",
+            "definitionMarkdown": "Pretensão de conhecimento recebido em visão, apresentada com explicação."
+          },
+          {
+            "id": "concept.f03.autoridade-autora",
+            "term": "Autoridade de quem escreve",
+            "definitionMarkdown": "Modos pelos quais um texto justifica por que deve ser ouvido."
+          }
+        ],
+        "examplesMarkdown": "- Comparar três modos de justificar o que se diz: a demonstração (Tomás), o testemunho (Saadia) e a visão (Hildegarda).",
+        "reflectionQuestions": [
+          "O que distingue um texto filosófico de um visionário?",
+          "A declaração de fraqueza diminui ou aumenta a autoridade da autora?",
+          "Que exclusões definiram quem podia filosofar?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hildegarda.scivias.decl",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m04.u03.01",
+            "promptMarkdown": "Quando foi redigido o Scivias?",
+            "answerHintMarkdown": "Entre cerca de 1141 e 1151."
+          },
+          {
+            "id": "rp.f03.m04.u03.02",
+            "promptMarkdown": "O que a declaração inicial narra?",
+            "answerHintMarkdown": "A ordem de dizer e escrever o que via e ouvia."
+          },
+          {
+            "id": "rp.f03.m04.u03.03",
+            "promptMarkdown": "Que tensão aparece na autoapresentação?",
+            "answerHintMarkdown": "Humildade e reivindicação de compreensão."
+          },
+          {
+            "id": "rp.f03.m04.u03.04",
+            "promptMarkdown": "Por que o caso é debatido como filosofia?",
+            "answerHintMarkdown": "Porque o modo de conhecer não é o da argumentação escolástica."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler a declaração inicial e a visão I.1",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a declaração inicial e a primeira visão do livro I.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hildegarda.scivias.decl"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u03.t02",
+            "type": "RESEARCH",
+            "title": "Pesquisar o lugar das mulheres nas escolas",
+            "description": "Pesquisa curta.",
+            "pedagogicalObjective": "Situar a autoria feminina no século XII.",
+            "instructionsMarkdown": "- A partir da fonte secundária indicada ou de outra que você avalie, registre quem tinha acesso às escolas e que vias de autoria restavam às mulheres.\n- Separe o que a fonte afirma do que você infere.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Pesquisa registrada.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u03.t03",
+            "type": "REFLECTION",
+            "title": "Refletir sobre os limites da filosofia",
+            "description": "Reflexão.",
+            "pedagogicalObjective": "Explicitar o próprio critério de filosofia.",
+            "instructionsMarkdown": "- Diga se o *Scivias* é filosofia, com que critério, e que consequência o critério tem para outros autores do currículo.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hildegarda.scivias.decl"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Critério explícito e aplicado.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c15"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u03.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hildegarda.scivias.decl"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 20,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u03.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c01"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m04.u04",
+        "title": "Tomás de Aquino: a existência de Deus e as cinco vias",
+        "level": 2,
+        "estimatedMinutes": 330,
+        "learningObjectives": [
+          "Situar Tomás e o método do artigo escolástico.",
+          "Explicar por que a existência de Deus não é evidente para nós e como pode ser demonstrada.",
+          "Reconstruir ao menos duas das cinco vias e uma objeção."
+        ],
+        "theoryMarkdown": "### Tomás e o artigo\n\n**Tomás de Aquino** (1225–1274), frade dominicano, ensinou em Paris e na Itália. A *Suma teológica* é composta de questões divididas em artigos com a mesma forma: **objeções**, um argumento «em contrário», a **resposta** do autor e as **soluções** das objeções. Ler um artigo é reconstruir essa disputa; a resposta sozinha não basta.\n\n### Evidência e demonstração (I, q. 2, a. 1–2)\n\nA proposição «Deus existe» é evidente em si, mas não para nós, que não conhecemos a essência divina; por isso Tomás recusa que se possa partir da noção de Deus para concluir a sua existência. Ela pode, porém, ser demonstrada **a posteriori**, dos efeitos para a causa.\n\n### As cinco vias (a. 3)\n\n1. do **movimento** (o que se move é movido por outro) a um primeiro motor;\n2. da **causa eficiente** a uma causa primeira;\n3. do **possível e necessário** a um ser necessário por si;\n4. dos **graus** de perfeição a um máximo;\n5. do **governo** das coisas (o que não conhece age em vista de um fim) a uma inteligência que ordena.\n\nA primeira via não supõe um começo no tempo: trata de uma série de motores ordenados simultaneamente, como a mão que move o bastão que move a pedra. Tomás julga que o começo do mundo é artigo de fé, não demonstrável (I, q. 46).\n\n### Dívidas e disputas\n\nAs vias retomam Aristóteles, Ibn Sīnā e Maimônides, entre outros. Há debate sobre o que cada uma prova, já que o passo final («e a isto todos chamam Deus») é completado pelas questões seguintes.",
+        "concepts": [
+          {
+            "id": "concept.f03.artigo-escolastico",
+            "term": "Artigo escolástico",
+            "definitionMarkdown": "Objeções, argumento em contrário, resposta e soluções."
+          },
+          {
+            "id": "concept.f03.a-posteriori",
+            "term": "Demonstração a posteriori",
+            "definitionMarkdown": "Que vai dos efeitos à causa."
+          },
+          {
+            "id": "concept.f03.serie-ordenada",
+            "term": "Série ordenada por si",
+            "definitionMarkdown": "Causas em que as posteriores só causam enquanto a anterior causa."
+          }
+        ],
+        "examplesMarkdown": "- Mão, bastão e pedra: se a mão para, a pedra para. Uma série de pais e filhos é diferente, porque o filho gera sem que o pai esteja agindo.",
+        "reflectionQuestions": [
+          "Por que Tomás recusa o argumento a partir da noção?",
+          "A primeira via depende da física aristotélica?",
+          "O que falta a uma via para concluir o Deus de uma religião?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tomas.st.1-2-3",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.avicena.ilahiyyat.1-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m04.u04.01",
+            "promptMarkdown": "Que partes tem um artigo?",
+            "answerHintMarkdown": "Objeções, argumento em contrário, resposta e soluções."
+          },
+          {
+            "id": "rp.f03.m04.u04.02",
+            "promptMarkdown": "«Deus existe» é evidente para nós?",
+            "answerHintMarkdown": "Não, embora seja evidente em si."
+          },
+          {
+            "id": "rp.f03.m04.u04.03",
+            "promptMarkdown": "O que é demonstração a posteriori?",
+            "answerHintMarkdown": "A que vai dos efeitos à causa."
+          },
+          {
+            "id": "rp.f03.m04.u04.04",
+            "promptMarkdown": "Cite as cinco vias.",
+            "answerHintMarkdown": "Movimento, causa eficiente, possível e necessário, graus, governo das coisas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m04.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m04.u04.t01",
+            "type": "READING",
+            "title": "Ler Suma I, q. 2",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os três artigos da questão 2, com objeções e respostas.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 80,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir duas vias",
+            "description": "Reconstrução em forma padrão.",
+            "pedagogicalObjective": "Analisar argumentos cosmológicos.",
+            "instructionsMarkdown": "- Reconstrua duas das cinco vias em forma padrão.\n- Para cada uma, indique a premissa mais discutível.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Duas vias reconstruídas.",
+            "expectedOutcome": "Análise de argumentos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u04.t03",
+            "type": "COMPARISON",
+            "title": "Comparar a terceira via e Ibn Sīnā",
+            "description": "Comparação sobre o necessário e o possível.",
+            "pedagogicalObjective": "Reconhecer transmissão e transformação de argumentos.",
+            "instructionsMarkdown": "- Compare a terceira via com a distinção de Ibn Sīnā estudada no módulo m02.\n- Indique o que muda e o que não se pode afirmar sobre a dependência.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-3",
+              "ref.avicena.ilahiyyat.1-5"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u04.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u04.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m04.u04"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m04.u05",
+        "title": "Tomás de Aquino: a lei natural",
+        "level": 2,
+        "estimatedMinutes": 235,
+        "learningObjectives": [
+          "Explicar o primeiro preceito da razão prática.",
+          "Relacionar os preceitos com as inclinações naturais.",
+          "Discutir a passagem da natureza ao dever."
+        ],
+        "theoryMarkdown": "### A lei natural (I-II, q. 94, a. 2)\n\nPara Tomás, assim como a razão teórica parte de um princípio indemonstrável (o de não contradição), a razão prática parte de um primeiro preceito: **o bem deve ser feito e buscado, e o mal, evitado**. Os demais preceitos se fundam nele.\n\nAquilo que a razão apreende como bem segue a ordem das **inclinações naturais**:\n\n1. a conservação do próprio ser, comum a todas as substâncias;\n2. o que é comum aos animais, como a união dos sexos e a educação dos filhos;\n3. o que é próprio de um ser racional, como conhecer a verdade sobre Deus e viver em sociedade.\n\nA lei natural participa da **lei eterna** e é o critério das leis humanas.\n\n### Problemas\n\nUm crítico pergunta se não se passa indevidamente do que é (temos inclinações) ao que deve ser (elas devem ser seguidas). Intérpretes respondem de modos diferentes: uns sustentam que os bens são apreendidos diretamente pela razão prática, sem dedução a partir de fatos; outros, que a ética depende de uma concepção da natureza humana. A aplicação a casos particulares admite variação (a. 4), o que impede ler os preceitos como um código completo.",
+        "concepts": [
+          {
+            "id": "concept.f03.lei-natural",
+            "term": "Lei natural",
+            "definitionMarkdown": "Participação da criatura racional na lei eterna."
+          },
+          {
+            "id": "concept.f03.primeiro-preceito",
+            "term": "Primeiro preceito",
+            "definitionMarkdown": "O bem deve ser feito e buscado, e o mal, evitado."
+          },
+          {
+            "id": "concept.f03.inclinacoes",
+            "term": "Inclinações naturais",
+            "definitionMarkdown": "Tendências que a razão apreende como orientadas a bens."
+          }
+        ],
+        "examplesMarkdown": "- A mesma regra geral («devolva o que recebeu em depósito») admite exceção quando o depositante quer a arma para fazer mal: os casos particulares variam.",
+        "reflectionQuestions": [
+          "Do fato de haver uma inclinação segue um dever?",
+          "O primeiro preceito é informativo?",
+          "Leis humanas injustas obrigam?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tomas.st.1-2-94",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m04.u05.01",
+            "promptMarkdown": "Qual é o primeiro preceito?",
+            "answerHintMarkdown": "Fazer e buscar o bem, evitar o mal."
+          },
+          {
+            "id": "rp.f03.m04.u05.02",
+            "promptMarkdown": "Quais são os três níveis de inclinação?",
+            "answerHintMarkdown": "Conservação, o comum aos animais e o próprio do ser racional."
+          },
+          {
+            "id": "rp.f03.m04.u05.03",
+            "promptMarkdown": "A que se compara o primeiro preceito?",
+            "answerHintMarkdown": "Ao princípio de não contradição na razão teórica."
+          },
+          {
+            "id": "rp.f03.m04.u05.04",
+            "promptMarkdown": "Que objeção usa o par ser e dever?",
+            "answerHintMarkdown": "A de que não se deduz dever de um fato."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m04.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m04.u05.t01",
+            "type": "READING",
+            "title": "Ler Suma I-II, q. 94, a. 2",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo 2 da questão 94, com as objeções.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tomas.st.1-2-94"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u05.t02",
+            "type": "DEBATE",
+            "title": "Debater a passagem do ser ao dever",
+            "description": "Debate escrito.",
+            "pedagogicalObjective": "Examinar uma objeção e uma resposta.",
+            "instructionsMarkdown": "- Escreva a objeção da passagem do ser ao dever e a melhor resposta que conseguir a partir do texto.\n- Diga qual prevalece.\n- Registre no caderno como discordância.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-94"
+            ],
+            "completionCriteria": "Debate registrado.",
+            "expectedOutcome": "Exame de objeção.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u05.t03",
+            "type": "CONCEPT_STUDY",
+            "title": "Aplicar os preceitos a um caso",
+            "description": "Aplicação prática.",
+            "pedagogicalObjective": "Ver o alcance e o limite de preceitos gerais.",
+            "instructionsMarkdown": "- Escolha um dilema atual e diga o que os preceitos permitem e o que não permitem concluir.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-94"
+            ],
+            "completionCriteria": "Aplicação registrada.",
+            "expectedOutcome": "Distinção entre princípio e aplicação.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c15"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u05.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-94"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u05.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m04.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m04.u06",
+        "title": "Escoto e Ockham: ser, indivíduo e universal",
+        "level": 3,
+        "estimatedMinutes": 260,
+        "learningObjectives": [
+          "Explicar a univocidade do conceito de ente em Escoto.",
+          "Apresentar o problema da individuação.",
+          "Expor a tese de Ockham de que os universais são signos."
+        ],
+        "theoryMarkdown": "### Duns Escoto\n\n**João Duns Escoto** (c. 1266–1308), franciscano, ensinou em Oxford e Paris. Contra a posição de que os predicados se dizem de Deus e das criaturas apenas por analogia, sustenta que há um conceito de **ente unívoco**, com um mesmo sentido em ambos os casos, sem o qual não se poderia inferir nada sobre Deus a partir das criaturas (*Ordinatio* I, d. 3).\n\nSobre a **individuação**, pergunta o que faz deste ser humano este, e não outro da mesma natureza. Recusa que seja a matéria ou a quantidade e postula uma realidade positiva própria do indivíduo, que a tradição chamou **haecceidade**, distinta da natureza comum só formalmente.\n\n### Guilherme de Ockham\n\n**Ockham** (c. 1287–1347), também franciscano, sustenta na *Suma de lógica* (I, 14–17) que nada existente fora da mente é universal: universal é um **signo**, antes de tudo um conceito, predicável de muitos. Tudo o que existe é singular, e não há necessidade de explicar como uma natureza comum se individua.\n\nO princípio de economia, conhecido como «navalha de Ockham», recomenda não postular entidades sem necessidade; a formulação popular não é uma citação literal dele.\n\n### O que está em disputa\n\nTrata-se de saber o que no mundo torna verdadeiras as proposições gerais: uma natureza comum, uma semelhança entre singulares ou outra coisa. Chamar Ockham de «nominalista» é usual, mas há quem prefira «conceitualista».",
+        "concepts": [
+          {
+            "id": "concept.f03.univocidade",
+            "term": "Univocidade",
+            "definitionMarkdown": "Um mesmo conceito, com o mesmo sentido, aplicado a Deus e às criaturas."
+          },
+          {
+            "id": "concept.f03.haecceidade",
+            "term": "Haecceidade",
+            "definitionMarkdown": "O que faz de um indivíduo este indivíduo, segundo a tradição escotista."
+          },
+          {
+            "id": "concept.f03.universal-signo",
+            "term": "Universal como signo",
+            "definitionMarkdown": "Universal é o que se predica de muitos, e é um signo, não uma coisa."
+          }
+        ],
+        "examplesMarkdown": "- Duas folhas quase idênticas: o que faz serem duas? Matéria, lugar, uma propriedade própria, ou nada além de serem duas coisas singulares.",
+        "reflectionQuestions": [
+          "Se o conceito de ente é unívoco, Deus e as criaturas estão no mesmo plano?",
+          "Precisamos de algo além do singular para explicar que dois singulares se parecem?",
+          "A economia é um critério de verdade?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.escoto.ordinatio.1-3",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.escoto.ordinatio.2-3",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.ockham.summa.1-14",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m04.u06.01",
+            "promptMarkdown": "O que Escoto chama de conceito unívoco de ente?",
+            "answerHintMarkdown": "Um conceito com o mesmo sentido para Deus e criaturas."
+          },
+          {
+            "id": "rp.f03.m04.u06.02",
+            "promptMarkdown": "Que problema a haecceidade responde?",
+            "answerHintMarkdown": "O da individuação."
+          },
+          {
+            "id": "rp.f03.m04.u06.03",
+            "promptMarkdown": "O que é o universal para Ockham?",
+            "answerHintMarkdown": "Um signo predicável de muitos."
+          },
+          {
+            "id": "rp.f03.m04.u06.04",
+            "promptMarkdown": "Existe universal fora da mente para Ockham?",
+            "answerHintMarkdown": "Não."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m04.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m04.u06.t01",
+            "type": "READING",
+            "title": "Ler Ockham I.14–17 e trecho de Escoto",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia Suma de lógica I.14 a 17 e a primeira questão indicada da Ordinatio.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ockham.summa.1-14",
+              "ref.escoto.ordinatio.1-3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u06.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Escoto e Ockham",
+            "description": "Comparação sobre o comum e o singular.",
+            "pedagogicalObjective": "Comparar duas soluções a um problema.",
+            "instructionsMarkdown": "- Compare o que cada um põe na realidade para explicar o que é comum e o que é individual.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.escoto.ordinatio.2-3",
+              "ref.ockham.summa.1-14"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação de ontologias.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u06.t04",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.escoto.ordinatio.1-3",
+              "ref.ockham.summa.1-14"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u06.t05",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u06.t03",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m04.u06"
+            },
+            "competencyIds": [
+              "comp.c04"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m04.u07",
+        "title": "A lógica escolástica: suposição e consequências",
+        "level": 3,
+        "estimatedMinutes": 245,
+        "learningObjectives": [
+          "Distinguir suposição pessoal, simples e material.",
+          "Identificar falácias que resultam da troca de suposição.",
+          "Explicar a noção de consequência e a divisão entre simples e *ut nunc*."
+        ],
+        "theoryMarkdown": "### A lógica nas escolas\n\nOs lógicos latinos herdaram a lógica de Aristóteles (via Boécio e, depois, pelas traduções dos séculos XII e XIII) e criaram teorias próprias: das **propriedades dos termos**, das **consequências**, dos sofismas e das disputas de obrigação.\n\n### Suposição (Ockham, I.63–64)\n\nA **suposição** é o estar por algo que um termo tem numa proposição:\n\n- **pessoal**: o termo está pelas coisas que significa («um homem corre»);\n- **simples**: está pelo conceito («homem é uma espécie»);\n- **material**: está pela palavra falada ou escrita («homem é um dissílabo»).\n\nA divisão permite desfazer argumentos aparentes: «homem é espécie; Sócrates é homem; logo, Sócrates é espécie» falha porque «homem» tem suposição diferente nas duas premissas. Os escolásticos de outras orientações davam a suposição simples um referente diferente, conforme sua posição sobre os universais.\n\n### Consequências (III-3)\n\nUma **consequência** é a relação entre antecedente e consequente. Ockham distingue, entre outras, a consequência **simples**, em que em tempo algum o antecedente pode ser verdadeiro sem o consequente, e a **ut nunc**, em que isso vale para o momento presente mas não para sempre; e a **formal**, que vale em virtude de uma estrutura, da **material**, que vale só em razão dos termos (por exemplo, do impossível segue qualquer coisa).\n\n### Relação com o restante do currículo\n\nA F07 apresentou a lógica proposicional e de predicados atual. Compare sem supor que os escolásticos antecipavam exatamente os conceitos modernos: os critérios e as linguagens são diferentes.",
+        "concepts": [
+          {
+            "id": "concept.f03.suposicao",
+            "term": "Suposição",
+            "definitionMarkdown": "O estar por algo de um termo numa proposição: pessoal, simples ou material."
+          },
+          {
+            "id": "concept.f03.consequencia",
+            "term": "Consequência",
+            "definitionMarkdown": "Relação entre antecedente e consequente."
+          },
+          {
+            "id": "concept.f03.ut-nunc",
+            "term": "Consequência *ut nunc*",
+            "definitionMarkdown": "Válida para o momento presente, não para todo tempo."
+          }
+        ],
+        "examplesMarkdown": "- «Rato é uma palavra de quatro letras; o rato roeu a roupa; logo, uma palavra de quatro letras roeu a roupa»: troca de suposição material por pessoal.\n- «Todo animal corre; logo, Sócrates corre»: vale enquanto Sócrates for um animal (*ut nunc*), não em todo tempo.",
+        "reflectionQuestions": [
+          "A teoria da suposição é semântica ou lógica?",
+          "Do impossível segue qualquer coisa: isso é aceitável?",
+          "O que a lógica atual perde e ganha em relação à escolástica?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.ockham.summa.1-63",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.ockham.summa.3-3-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.aristoteles.analiticos.a1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m04.u07.01",
+            "promptMarkdown": "O que é suposição?",
+            "answerHintMarkdown": "O estar por algo de um termo numa proposição."
+          },
+          {
+            "id": "rp.f03.m04.u07.02",
+            "promptMarkdown": "Dê um exemplo de suposição material.",
+            "answerHintMarkdown": "«Homem é um dissílabo»."
+          },
+          {
+            "id": "rp.f03.m04.u07.03",
+            "promptMarkdown": "O que é consequência ut nunc?",
+            "answerHintMarkdown": "A que vale para o momento presente, não para sempre."
+          },
+          {
+            "id": "rp.f03.m04.u07.04",
+            "promptMarkdown": "Por que o silogismo sobre espécie falha?",
+            "answerHintMarkdown": "Porque o termo muda de suposição."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m04.u07"
+        ],
+        "sequence": 7,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m04.u07.t01",
+            "type": "READING",
+            "title": "Ler Suma de lógica I.63–64 e III-3, cap. 1",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos sobre suposição e sobre as divisões das consequências.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ockham.summa.1-63",
+              "ref.ockham.summa.3-3-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u07.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Classificar suposições e desfazer sofismas",
+            "description": "Exercício de semântica dos termos.",
+            "pedagogicalObjective": "Aplicar a teoria da suposição.",
+            "instructionsMarkdown": "- Escreva seis proposições, duas de cada tipo de suposição.\n- Construa dois sofismas por troca de suposição e explique o erro.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u07.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ockham.summa.1-63"
+            ],
+            "completionCriteria": "Exercício registrado.",
+            "expectedOutcome": "Aplicação da teoria.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u07.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar consequências",
+            "description": "Exercício sobre consequências.",
+            "pedagogicalObjective": "Distinguir validade em todo tempo e validade presente.",
+            "instructionsMarkdown": "- Dê três consequências simples e três *ut nunc*.\n- Compare a consequência simples com a validade estudada em F07.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u07.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ockham.summa.3-3-1",
+              "ref.aristoteles.analiticos.a1"
+            ],
+            "completionCriteria": "Exercício registrado.",
+            "expectedOutcome": "Comparação de noções de validade.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c07"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u07.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u07.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ockham.summa.1-63"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m04.u07.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f03.m04.u07.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m04.u07"
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

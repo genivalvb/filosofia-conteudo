@@ -1,0 +1,731 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f03",
+  "assessments": [
+    {
+      "id": "asmt.f03.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m01.u01"
+      },
+      "title": "Avaliação — Agostinho: o mal como privação",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para os maniqueus, o mal:",
+          "options": [
+            {
+              "id": "a",
+              "text": "É um princípio real em luta com o bem"
+            },
+            {
+              "id": "b",
+              "text": "Não existe"
+            },
+            {
+              "id": "c",
+              "text": "É ilusão dos sentidos"
+            },
+            {
+              "id": "d",
+              "text": "É privação de bem"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Dois princípios.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre os «livros dos platônicos» lidos por Agostinho, é correto dizer que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Foram compostos pelo próprio Agostinho"
+            },
+            {
+              "id": "b",
+              "text": "Eram diálogos de Platão em grego"
+            },
+            {
+              "id": "c",
+              "text": "Eram escritos de Aristóteles"
+            },
+            {
+              "id": "d",
+              "text": "A identificação exata é debatida; textos de Plotino ou Porfírio são as hipóteses usuais"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "VII.9; questão debatida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No argumento de VII.12, por que algo que perdesse todo o bem deixaria de existir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque seria destruído por Deus"
+            },
+            {
+              "id": "b",
+              "text": "Porque o mal é mais forte que o bem"
+            },
+            {
+              "id": "c",
+              "text": "Porque tudo o que existe, enquanto existe, é bom; sem bem algum não restaria ser"
+            },
+            {
+              "id": "d",
+              "text": "Porque a matéria é má"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Premissa da convertibilidade entre ser e bem.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A tese do mal como privação, por si só, responde à pergunta de por que um Deus bom permitiria o mal.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela diz o que o mal é; a justificação exige outros argumentos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u01.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete *Confissões* VII.12–16: por que Agostinho conclui que o mal não é substância, e como distingue o mal em geral do mal moral? Use os localizadores e indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Reconstrói o argumento de que tudo o que existe é bom e de que a corrupção só atinge o que tem bem.",
+            "Explica a conclusão: o mal como privação.",
+            "Apresenta a noção de mal moral como desvio da vontade (VII.16).",
+            "Usa localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura do texto, não a adesão a qualquer posição religiosa.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m01.u02"
+      },
+      "title": "Avaliação — Agostinho: o tempo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "À pergunta sobre o que Deus fazia antes da criação, Agostinho responde que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Deus criava outros mundos"
+            },
+            {
+              "id": "b",
+              "text": "Deus descansava"
+            },
+            {
+              "id": "c",
+              "text": "Preparava o inferno para os curiosos"
+            },
+            {
+              "id": "d",
+              "text": "Não havia «antes», pois o tempo foi criado com o mundo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "XI.13; ele recusa a resposta jocosa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u02.002",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada «presente» à faculdade correspondente.",
+          "options": [
+            {
+              "id": "p1",
+              "text": "Presente do passado"
+            },
+            {
+              "id": "p2",
+              "text": "Presente do presente"
+            },
+            {
+              "id": "p3",
+              "text": "Presente do futuro"
+            },
+            {
+              "id": "f1",
+              "text": "Memória"
+            },
+            {
+              "id": "f2",
+              "text": "Atenção"
+            },
+            {
+              "id": "f3",
+              "text": "Expectativa"
+            }
+          ],
+          "answerKey": {
+            "p1": "f1",
+            "p2": "f2",
+            "p3": "f3"
+          },
+          "explanationMarkdown": "XI.20.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo XI.14, se o presente fosse sempre presente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Não seria tempo, mas eternidade"
+            },
+            {
+              "id": "b",
+              "text": "Seria mensurável"
+            },
+            {
+              "id": "c",
+              "text": "Seria o passado"
+            },
+            {
+              "id": "d",
+              "text": "Seria o futuro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Dificuldade sobre o ser do presente.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há consenso de que Agostinho defende que o tempo é inteiramente subjetivo.",
+          "answerKey": false,
+          "explanationMarkdown": "Discute-se se é o tempo ou a sua medida que depende da alma.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do salmo mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O tempo é uma coisa física"
+            },
+            {
+              "id": "b",
+              "text": "A música é eterna"
+            },
+            {
+              "id": "c",
+              "text": "Não se pode medir o tempo"
+            },
+            {
+              "id": "d",
+              "text": "Expectativa, atenção e memória se distribuem ao longo da recitação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "XI.28.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m01.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m01.u03"
+      },
+      "title": "Avaliação — O livre-arbítrio",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m01.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O diálogo *O livre-arbítrio* começa com a pergunta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Se a alma é imortal"
+            },
+            {
+              "id": "b",
+              "text": "Se Deus é o autor do mal"
+            },
+            {
+              "id": "c",
+              "text": "Se o mundo é eterno"
+            },
+            {
+              "id": "d",
+              "text": "O que é o tempo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "I.1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ponto de partida do Livro II é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quem se engana existe"
+            },
+            {
+              "id": "b",
+              "text": "O mundo é eterno"
+            },
+            {
+              "id": "c",
+              "text": "A fé dispensa a razão"
+            },
+            {
+              "id": "d",
+              "text": "Os sentidos são infalíveis"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "II.3.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u03.003",
+          "type": "ORDERING",
+          "promptMarkdown": "Ordene os graus de II.3, do inferior ao superior.",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Ser"
+            },
+            {
+              "id": "o2",
+              "text": "Viver"
+            },
+            {
+              "id": "o3",
+              "text": "Entender"
+            }
+          ],
+          "answerKey": [
+            "o1",
+            "o2",
+            "o3"
+          ],
+          "explanationMarkdown": "Entender inclui os outros graus.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A verdade dos números é dita superior à mente porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "É comum a todas as mentes e as julga, sem ser julgada por elas"
+            },
+            {
+              "id": "b",
+              "text": "É inventada por cada mente"
+            },
+            {
+              "id": "c",
+              "text": "É percebida pelos sentidos"
+            },
+            {
+              "id": "d",
+              "text": "Muda com o tempo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "II.8–12.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à conclusão de II.15 afirma que verdades matemáticas podem ser necessárias sem serem algo existente acima das mentes. Essa objeção ataca:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A distinção entre ser e viver"
+            },
+            {
+              "id": "b",
+              "text": "A certeza de existir"
+            },
+            {
+              "id": "c",
+              "text": "A passagem da imutabilidade da verdade para a existência de algo superior à mente"
+            },
+            {
+              "id": "d",
+              "text": "A pergunta de Evódio"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Passo discutido do argumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m01.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m01.u04"
+      },
+      "title": "Avaliação — Boécio",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m01.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo V, prosa 3, se Deus prevê tudo sem erro, parece que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tudo é acaso"
+            },
+            {
+              "id": "b",
+              "text": "Tudo acontece necessariamente, e prêmios e castigos seriam injustos"
+            },
+            {
+              "id": "c",
+              "text": "Deus não existe"
+            },
+            {
+              "id": "d",
+              "text": "O passado muda"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Formulação do problema.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u04.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para a Filosofia, o conhecido é compreendido segundo a natureza da coisa, e não segundo a capacidade de quem conhece.",
+          "answerKey": false,
+          "explanationMarkdown": "É o contrário (V, prosa 4).",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Se vejo alguém caminhando, é necessário que caminhe enquanto o vejo» é exemplo de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Necessidade simples"
+            },
+            {
+              "id": "b",
+              "text": "Necessidade condicional"
+            },
+            {
+              "id": "c",
+              "text": "Acaso"
+            },
+            {
+              "id": "d",
+              "text": "Impossibilidade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "V, prosa 6.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A *Consolação da filosofia* foi escrita:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Num mosteiro, depois da conversão"
+            },
+            {
+              "id": "b",
+              "text": "Como comentário a Aristóteles"
+            },
+            {
+              "id": "c",
+              "text": "Na prisão, antes da execução de Boécio"
+            },
+            {
+              "id": "d",
+              "text": "Em Atenas, na Academia"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "c. 524.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m01.u04.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete a solução de Boécio em *Consolação* V, prosas 4–6: como o princípio do conhecimento segundo quem conhece, a definição de eternidade e a distinção entre necessidade simples e condicional se combinam para responder ao problema de V.3? Use os localizadores e indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Apresenta o problema de V.3.",
+            "Explica o princípio de V.4 e a definição de eternidade.",
+            "Explica a distinção entre necessidade simples e condicional e como ela responde ao problema.",
+            "Usa localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura do texto, não a adesão a qualquer posição religiosa.",
+          "dimensions": [
+            "INTERPRETATION",
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1103 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f03",
+  "assessments": [
+    {
+      "id": "asmt.f03.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m02.u01"
+      },
+      "title": "Avaliação — Falsafa, kalām e al-Fārābī",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O movimento de tradução abássida verteu para o árabe principalmente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Só textos persas de poesia"
+            },
+            {
+              "id": "b",
+              "text": "Textos latinos de Agostinho"
+            },
+            {
+              "id": "c",
+              "text": "Obras gregas de filosofia e ciência, muitas vezes via siríaco"
+            },
+            {
+              "id": "d",
+              "text": "Textos chineses"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Séculos VIII–X.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u01.002",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada termo à sua descrição.",
+          "options": [
+            {
+              "id": "t1",
+              "text": "Falsafa"
+            },
+            {
+              "id": "t2",
+              "text": "Kalām"
+            },
+            {
+              "id": "t3",
+              "text": "Ashʿaritas"
+            },
+            {
+              "id": "d1",
+              "text": "Filosofia de matriz grega"
+            },
+            {
+              "id": "d2",
+              "text": "Teologia racional"
+            },
+            {
+              "id": "d3",
+              "text": "Escola que atribui só a Deus a causalidade verdadeira"
+            }
+          ],
+          "answerKey": {
+            "t1": "d1",
+            "t2": "d2",
+            "t3": "d3"
+          },
+          "explanationMarkdown": "Contexto do módulo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na analogia de al-Fārābī, a cidade virtuosa é como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um mercado livre"
+            },
+            {
+              "id": "b",
+              "text": "Um corpo saudável cujos órgãos cooperam sob o coração"
+            },
+            {
+              "id": "c",
+              "text": "Um navio sem piloto"
+            },
+            {
+              "id": "d",
+              "text": "Uma caverna"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Analogia central.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A cidade que conhece a felicidade, mas age como as ignorantes, é a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Perversa"
+            },
+            {
+              "id": "b",
+              "text": "Necessária"
+            },
+            {
+              "id": "c",
+              "text": "Extraviada"
+            },
+            {
+              "id": "d",
+              "text": "Virtuosa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Tipologia das cidades opostas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma diferença entre al-Fārābī e a *República* de Platão é que al-Fārābī:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Não fala de felicidade"
+            },
+            {
+              "id": "b",
+              "text": "Insere a cidade num quadro cosmológico neoplatônico e aristotélico, com o intelecto agente"
+            },
+            {
+              "id": "c",
+              "text": "Defende a democracia ateniense"
+            },
+            {
+              "id": "d",
+              "text": "Recusa a ideia de um governante excelente"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Recepção com transformação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m02.u02"
+      },
+      "title": "Avaliação — O debate de Bagdá",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O relato do debate de 932 que conhecemos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Está em al-Tawḥīdī, escrito décadas depois, e favorece al-Sīrāfī"
+            },
+            {
+              "id": "b",
+              "text": "É uma ata oficial da corte"
+            },
+            {
+              "id": "c",
+              "text": "Foi escrito por Mattā"
+            },
+            {
+              "id": "d",
+              "text": "Foi escrito por Aristóteles"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Fonte com perspectiva própria.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Mattā, a lógica trata:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dos significados comuns a todos os povos"
+            },
+            {
+              "id": "b",
+              "text": "Das palavras do grego"
+            },
+            {
+              "id": "c",
+              "text": "Da retórica política"
+            },
+            {
+              "id": "d",
+              "text": "Da gramática árabe"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A lógica como balança dos significados.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta de al-Sīrāfī sobre a partícula «wa» pretende mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mattā não sabe árabe algum"
+            },
+            {
+              "id": "b",
+              "text": "A lógica é inútil para os gregos"
+            },
+            {
+              "id": "c",
+              "text": "Quem quer ensinar lógica em árabe precisa dominar a gramática árabe"
+            },
+            {
+              "id": "d",
+              "text": "A partícula é inútil"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Estratégia argumentativa do gramático.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "al-Fārābī propôs que a lógica dá regras dos inteligíveis, comuns a todas as línguas, e a gramática, regras das expressões de uma língua.",
+          "answerKey": true,
+          "explanationMarkdown": "Resposta posterior ao debate.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u02.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete o debate entre Mattā e al-Sīrāfī: reconstrua a posição de cada um sobre a relação entre lógica e língua, explique a imagem da balança e a objeção de al-Sīrāfī a ela, e diga como o caráter do relato de al-Tawḥīdī afeta a leitura. Indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Reconstrói a posição de Mattā (lógica dos significados universais).",
+            "Reconstrói a posição de al-Sīrāfī (lógica como gramática do grego).",
+            "Explica a imagem da balança e a objeção a ela.",
+            "Considera o caráter parcial do relato e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Qualquer leitura fundamentada pode obter o nível máximo; não se pede adesão a nenhum dos lados.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m02.u03"
+      },
+      "title": "Avaliação — Ibn Sīnā",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No experimento do homem suspenso, o homem é imaginado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dormindo"
+            },
+            {
+              "id": "b",
+              "text": "Lembrando-se de todas as sensações passadas"
+            },
+            {
+              "id": "c",
+              "text": "Criado de uma vez, sem nenhuma sensação, com os membros afastados"
+            },
+            {
+              "id": "d",
+              "text": "Doente"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "*Sobre a alma* I.1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A conclusão que Ibn Sīnā tira do experimento é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nada existe"
+            },
+            {
+              "id": "b",
+              "text": "Aquilo cuja existência o homem afirma não é o corpo nem uma parte dele"
+            },
+            {
+              "id": "c",
+              "text": "Os sentidos são infalíveis"
+            },
+            {
+              "id": "d",
+              "text": "O corpo é a alma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Passo central.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O possível por si:",
+          "options": [
+            {
+              "id": "a",
+              "text": "É uma noção contraditória"
+            },
+            {
+              "id": "b",
+              "text": "Pode existir ou não, e se existe, existe por outro"
+            },
+            {
+              "id": "c",
+              "text": "Não pode existir"
+            },
+            {
+              "id": "d",
+              "text": "Existe por si, sem causa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Metafísica* I.6–7.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há consenso de que o homem suspenso é uma demonstração rigorosa da imaterialidade da alma.",
+          "answerKey": false,
+          "explanationMarkdown": "Uns o leem como prova; outros, como alerta para a consciência de si.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u03.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete o experimento do homem suspenso (*Sobre a alma* I.1): descreva as condições impostas, reconstrua a conclusão e discuta se ele funciona como prova ou como alerta. Use os localizadores e indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Descreve as condições do experimento.",
+            "Reconstrói a conclusão (a existência afirmada não é a do corpo).",
+            "Discute as duas leituras (prova ou alerta) com apoio no texto.",
+            "Usa localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Qualquer leitura fundamentada pode obter o nível máximo.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m02.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m02.u04"
+      },
+      "title": "Avaliação — al-Ghazālī",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m02.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Libertador do erro*, a crise cética é resolvida:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pela leitura de Aristóteles"
+            },
+            {
+              "id": "b",
+              "text": "Por uma luz que Deus lançou no peito, segundo o relato"
+            },
+            {
+              "id": "c",
+              "text": "Por uma demonstração geométrica"
+            },
+            {
+              "id": "d",
+              "text": "Pela confiança nos sentidos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Não por argumento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u04.002",
+          "type": "MULTIPLE_CHOICE",
+          "promptMarkdown": "Quais teses al-Ghazālī considera incompatíveis com a religião? (marque todas)",
+          "options": [
+            {
+              "id": "a",
+              "text": "A existência de Deus"
+            },
+            {
+              "id": "b",
+              "text": "A eternidade do mundo"
+            },
+            {
+              "id": "c",
+              "text": "A negação da ressurreição corporal"
+            },
+            {
+              "id": "d",
+              "text": "Deus só conhecer os universais"
+            }
+          ],
+          "answerKey": [
+            "b",
+            "c",
+            "d"
+          ],
+          "explanationMarkdown": "As três teses da conclusão da *Incoerência*.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo a 17.ª questão, a observação mostra que a queima do algodão:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Acontece pelo contato com o fogo"
+            },
+            {
+              "id": "b",
+              "text": "Acontece com o contato, sem mostrar necessidade"
+            },
+            {
+              "id": "c",
+              "text": "Nunca acontece"
+            },
+            {
+              "id": "d",
+              "text": "É causada pelo algodão"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Com, não por.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resposta à objeção do livro que vira menino é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "É logicamente impossível"
+            },
+            {
+              "id": "b",
+              "text": "Isso acontece com frequência"
+            },
+            {
+              "id": "c",
+              "text": "Os livros são seres vivos"
+            },
+            {
+              "id": "d",
+              "text": "Deus cria em nós o conhecimento de que não fará tais coisas, embora sejam possíveis"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Possível, mas não esperado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica de al-Ghazālī à causalidade é muitas vezes comparada à de Hume. Uma diferença é que al-Ghazālī:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Não discute a observação"
+            },
+            {
+              "id": "b",
+              "text": "Nega qualquer regularidade"
+            },
+            {
+              "id": "c",
+              "text": "Defende a necessidade causal"
+            },
+            {
+              "id": "d",
+              "text": "Atribui a regularidade ao costume de Deus, enquanto Hume a explica pelo hábito da mente"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Comparação usual, com a diferença indicada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m02.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m02.u05"
+      },
+      "title": "Avaliação — Ibn Rushd",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m02.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O *Discurso decisivo* tem a forma de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um diálogo platônico"
+            },
+            {
+              "id": "b",
+              "text": "Um parecer jurídico sobre o estudo da filosofia"
+            },
+            {
+              "id": "c",
+              "text": "Uma autobiografia"
+            },
+            {
+              "id": "d",
+              "text": "Um comentário a Aristóteles"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pergunta pelo estatuto legal da filosofia.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando a demonstração contraria o sentido aparente do texto revelado, Ibn Rushd propõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Abandonar o texto"
+            },
+            {
+              "id": "b",
+              "text": "Abandonar a demonstração"
+            },
+            {
+              "id": "c",
+              "text": "Interpretar o texto (taʾwīl), sem divulgar a interpretação a todos"
+            },
+            {
+              "id": "d",
+              "text": "Suspender o juízo para sempre"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "«A verdade não contraria a verdade».",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A tese da «dupla verdade» corresponde ao que Ibn Rushd defende no *Discurso decisivo*.",
+          "answerKey": false,
+          "explanationMarkdown": "Foi atribuída a averroístas latinos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u05.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Ibn Rushd, negar as causas é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uma tese de Aristóteles"
+            },
+            {
+              "id": "b",
+              "text": "Negar o intelecto, pois conhecer é conhecer as causas"
+            },
+            {
+              "id": "c",
+              "text": "Irrelevante para a ciência"
+            },
+            {
+              "id": "d",
+              "text": "Uma forma de piedade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Resposta à 17.ª questão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u05.005",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare as posições de al-Ghazālī (*Incoerência*, 17.ª questão) e de Ibn Rushd (resposta na *Incoerência da Incoerência*) sobre a causalidade. O que cada um entende por causa? O que diz a observação? Que papel tem Deus em cada posição? Justifique com os textos.",
+          "expectedPoints": [
+            "Apresenta com fidelidade a posição de al-Ghazālī (com, não por; costume divino).",
+            "Apresenta com fidelidade a resposta de Ibn Rushd (naturezas, intelecto).",
+            "Identifica o problema comum e as diferenças relevantes, inclusive sobre o papel de Deus.",
+            "Usa localizadores e descreve cada posição nos seus termos."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Qualquer conclusão fundamentada pode obter o nível máximo; não se pede adesão a nenhuma das posições nem a qualquer crença religiosa.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m02.u06",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m02.u06"
+      },
+      "title": "Avaliação — Suhrawardī",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m02.u06.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Suhrawardī, a luz não precisa de definição porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Foi definida por Aristóteles"
+            },
+            {
+              "id": "b",
+              "text": "É material"
+            },
+            {
+              "id": "c",
+              "text": "É evidente por si e torna as outras coisas evidentes"
+            },
+            {
+              "id": "d",
+              "text": "É inexistente"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Metafísica da luz.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u06.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O dilema contra as definições essenciais diz que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Definições são sempre falsas"
+            },
+            {
+              "id": "b",
+              "text": "Só a matemática define"
+            },
+            {
+              "id": "c",
+              "text": "Toda definição é circular"
+            },
+            {
+              "id": "d",
+              "text": "Sem conhecer a essência não se sabe quais diferenças são essenciais; conhecendo-a, a definição nada ensina"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Crítica à lógica peripatética.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u06.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O conhecimento por presença é exemplificado sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pela definição por gênero e diferença"
+            },
+            {
+              "id": "b",
+              "text": "Pelo conhecimento de objetos distantes"
+            },
+            {
+              "id": "c",
+              "text": "Pelo conhecimento que temos de nós mesmos"
+            },
+            {
+              "id": "d",
+              "text": "Pela demonstração geométrica"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O si presente a si.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u06.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Suhrawardī, a escuridão é algo positivo, oposto à luz.",
+          "answerKey": false,
+          "explanationMarkdown": "É ausência de luz.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m02.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre a existência, Suhrawardī diverge da leitura usual de Ibn Sīnā porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nega que haja essências"
+            },
+            {
+              "id": "b",
+              "text": "Diz que só a existência é real"
+            },
+            {
+              "id": "c",
+              "text": "Não discute a questão"
+            },
+            {
+              "id": "d",
+              "text": "Considera a existência uma consideração da mente, não algo real acrescentado às essências"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Debate posterior sobre a primazia da essência ou da existência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

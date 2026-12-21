@@ -1,0 +1,1526 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f03.m02",
+    "title": "Filosofia no mundo islâmico",
+    "description": "Falsafa e kalām; al-Fārābī e a cidade virtuosa; o debate de Bagdá sobre lógica e gramática; Ibn Sīnā e o homem suspenso; al-Ghazālī e a crítica à causalidade; Ibn Rushd e o *Discurso decisivo*; Suhrawardī e a filosofia da iluminação.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f03.m02.u01",
+        "title": "Falsafa e kalām; al-Fārābī e a cidade virtuosa",
+        "level": 2,
+        "estimatedMinutes": 235,
+        "learningObjectives": [
+          "Situar a filosofia no mundo islâmico: o movimento de tradução, a falsafa e o kalām.",
+          "Explicar a analogia entre a cidade virtuosa e o corpo saudável em al-Fārābī.",
+          "Distinguir a cidade virtuosa das cidades opostas e compará-la com a *República* de Platão."
+        ],
+        "theoryMarkdown": "### Periodização e contexto\n\nOs séculos estudados neste módulo (IX a XII) não são, para a história do mundo islâmico, uma «Idade Média»: correspondem ao califado abássida, com centro em Bagdá, e aos reinos de al-Andalus, períodos de grande produção científica e filosófica. Entre os séculos VIII e X, um **movimento de tradução** verteu para o árabe, muitas vezes via siríaco, obras de Aristóteles, Platão (em parte), Galeno, Euclides e dos neoplatônicos. Os tradutores eram muitas vezes cristãos.\n\nDois tipos de reflexão conviviam e disputavam:\n\n- o **kalām**, teologia racional que defendia teses religiosas com argumentos; suas escolas principais foram os **muʿtazilitas**, que davam grande peso à razão e à justiça divina, e os **ashʿaritas**, que sustentavam, entre outras teses, que só Deus é causa verdadeira;\n- a **falsafa**, filosofia de matriz grega, praticada por autores como al-Kindī, al-Fārābī, Ibn Sīnā e Ibn Rushd.\n\n### al-Fārābī\n\n**Abū Naṣr al-Fārābī** (c. 870–950), chamado pela tradição de «Segundo Mestre» (depois de Aristóteles), escreveu sobre lógica, música, metafísica e política. Nas *Opiniões dos habitantes da cidade virtuosa*, os capítulos finais tratam da comunidade política.\n\n### A cidade virtuosa\n\nOs seres humanos precisam associar-se para obter o que necessitam e para alcançar a **felicidade** (saʿāda). A **cidade virtuosa** é aquela em que as pessoas cooperam para alcançá-la. Ela é como um corpo saudável, em que os órgãos cooperam sob o coração; o primeiro governante corresponde ao coração e deve ter as melhores qualidades de inteligência e caráter, ligando-se ao intelecto agente. As leituras divergem sobre quanto al-Fārābī identifica esse governante ao filósofo e ao profeta.\n\n### Cidades opostas\n\nÀs virtuosas se opõem as cidades **ignorantes**, que não conhecem a felicidade e buscam riqueza, prazer ou honra; as **perversas**, que a conhecem mas agem como as ignorantes; e as **extraviadas**, que têm uma imagem falsa dela. A semelhança com a *República* de Platão é evidente e reconhecida pelo próprio contexto da obra, mas al-Fārābī trabalha num quadro cosmológico neoplatônico e aristotélico próprio.",
+        "concepts": [
+          {
+            "id": "concept.f03.falsafa",
+            "term": "Falsafa",
+            "definitionMarkdown": "Filosofia de matriz grega no mundo islâmico."
+          },
+          {
+            "id": "concept.f03.kalam",
+            "term": "Kalām",
+            "definitionMarkdown": "Teologia racional islâmica; escolas muʿtazilita e ashʿarita."
+          },
+          {
+            "id": "concept.f03.cidade-virtuosa",
+            "term": "Cidade virtuosa",
+            "definitionMarkdown": "Comunidade cujos membros cooperam para alcançar a felicidade (al-Fārābī)."
+          },
+          {
+            "id": "concept.f03.cidades-opostas",
+            "term": "Cidades opostas",
+            "definitionMarkdown": "Ignorantes, perversas e extraviadas, segundo al-Fārābī."
+          }
+        ],
+        "examplesMarkdown": "- O corpo saudável: cada órgão tem uma função e depende do coração. A analogia lembra a cidade de Platão e o corpo político de autores posteriores.\n- Uma cidade que busca só riqueza ou só prazer seria, para al-Fārābī, uma cidade ignorante, mesmo que próspera.",
+        "reflectionQuestions": [
+          "A analogia entre cidade e corpo é um argumento ou uma imagem?",
+          "Que diferença há entre a cidade perversa e a extraviada?",
+          "Por que a tradução de textos gregos foi tão importante para a filosofia no mundo islâmico?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.farabi.cidade.15-18",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.republica.4",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.adamson.islamico.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m02.u01.01",
+            "promptMarkdown": "O que é o kalām?",
+            "answerHintMarkdown": "A teologia racional islâmica, com escolas como a muʿtazilita e a ashʿarita."
+          },
+          {
+            "id": "rp.f03.m02.u01.02",
+            "promptMarkdown": "Por que al-Fārābī é chamado de «Segundo Mestre»?",
+            "answerHintMarkdown": "Por ser considerado o maior lógico e filósofo depois de Aristóteles."
+          },
+          {
+            "id": "rp.f03.m02.u01.03",
+            "promptMarkdown": "A que corresponde o primeiro governante na analogia do corpo?",
+            "answerHintMarkdown": "Ao coração."
+          },
+          {
+            "id": "rp.f03.m02.u01.04",
+            "promptMarkdown": "Quais são as cidades opostas à virtuosa?",
+            "answerHintMarkdown": "Ignorantes, perversas e extraviadas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a Cidade virtuosa, capítulos políticos",
+            "description": "Leitura dos capítulos sobre a comunidade política.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos finais da obra, sobre a associação humana e as cidades.\n- No caderno, faça um resumo de leitura com a analogia do corpo e os tipos de cidade.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.farabi.cidade.15-18"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u01.t02",
+            "type": "RESEARCH",
+            "title": "Pesquisar o movimento de tradução",
+            "description": "Leitura secundária sobre o contexto.",
+            "pedagogicalObjective": "Situar a falsafa e o kalām.",
+            "instructionsMarkdown": "- No livro de Adamson, localize os capítulos sobre o movimento de tradução e sobre al-Fārābī e resuma em meia página o contexto.\n- Indique o que é dado histórico e o que é interpretação do autor.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.adamson.islamico.integral"
+            ],
+            "completionCriteria": "Pesquisa registrada.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u01.t03",
+            "type": "COMPARISON",
+            "title": "Comparar al-Fārābī e Platão",
+            "description": "Comparação entre a cidade virtuosa e a República.",
+            "pedagogicalObjective": "Reconhecer a recepção de Platão.",
+            "instructionsMarkdown": "- Compare a cidade virtuosa com a cidade justa da *República* (F02): o papel do governante, a analogia com a alma ou o corpo e o fim da cidade.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.farabi.cidade.15-18",
+              "ref.platao.republica.4"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u01.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.farabi.cidade.15-18"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u01.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m02.u02",
+        "title": "Lógica e gramática: o debate de Bagdá",
+        "level": 2,
+        "estimatedMinutes": 300,
+        "learningObjectives": [
+          "Situar o debate de 932 entre o lógico Abū Bishr Mattā e o gramático al-Sīrāfī.",
+          "Reconstruir os argumentos de cada lado sobre a universalidade da lógica.",
+          "Relacionar o debate com a lógica aristotélica estudada em F07."
+        ],
+        "theoryMarkdown": "### O debate\n\nEm 932, na corte do vizir Ibn al-Furāt, em Bagdá, o lógico **Abū Bishr Mattā ibn Yūnus** (m. 940), cristão nestoriano e tradutor de Aristóteles, debateu com o gramático **Abū Saʿīd al-Sīrāfī** (m. 979). O relato que temos está no *Livro do deleite e da convivência* de **al-Tawḥīdī** (oitava noite), escrito décadas depois, e favorece claramente al-Sīrāfī; até que ponto reproduz as falas reais é discutido.\n\n### Mattā: a lógica como balança\n\nPara Mattā, a lógica é um instrumento que permite distinguir o discurso correto do incorreto e o argumento válido do inválido, como uma balança distingue o mais pesado do mais leve. Ela trata dos **significados**, que são os mesmos para todos os povos, e não das palavras de uma língua.\n\n### al-Sīrāfī: lógica é gramática grega\n\nal-Sīrāfī responde que não há significados separados da língua em que se exprimem; a lógica de Aristóteles foi formulada em grego e é, no fundo, uma gramática do grego. Quem quer raciocinar bem em árabe deve conhecer a gramática árabe. Para mostrar que Mattā não domina a língua em que pretende ensinar lógica, pergunta-lhe pelos usos da partícula «wa» («e»), que Mattā não sabe explicar. A balança, diz ainda, informa o peso, mas não diz o que é a coisa pesada.\n\n### Depois do debate\n\nPouco depois, al-Fārābī (u01) propôs uma divisão de tarefas: a gramática dá as regras das expressões de uma língua; a lógica, as regras dos inteligíveis, comuns a todas as línguas. A questão de se há pensamento independente da língua, e se a lógica é universal, reaparece na filosofia contemporânea.\n\n### Por que importa\n\nO debate é um dos documentos mais ricos sobre a recepção da lógica grega fora da Grécia e responde, em parte, à pendência da F07 sobre a história da lógica no mundo islâmico (DECISIONS P-12).",
+        "concepts": [
+          {
+            "id": "concept.f03.debate-bagda",
+            "term": "Debate de Bagdá (932)",
+            "definitionMarkdown": "Discussão entre Mattā e al-Sīrāfī sobre a lógica e a gramática."
+          },
+          {
+            "id": "concept.f03.logica-balanca",
+            "term": "Lógica como balança",
+            "definitionMarkdown": "Imagem de Mattā para a lógica como instrumento de distinguir o correto do incorreto."
+          },
+          {
+            "id": "concept.f03.significado-lingua",
+            "term": "Significado e língua",
+            "definitionMarkdown": "Questão de se os significados existem independentemente da língua em que se exprimem."
+          }
+        ],
+        "examplesMarkdown": "- Traduzir um silogismo do grego para o árabe ou para o português: a validade se mantém? A pergunta resume a disputa.\n- Os usos do «e» em português: «João e Maria se casaram» (com quem?) e «João e Maria são altos». A mesma partícula tem funções diferentes, o que dá força à objeção de al-Sīrāfī.",
+        "reflectionQuestions": [
+          "A validade de um argumento depende da língua em que ele é formulado?",
+          "A imagem da balança é adequada para a lógica?",
+          "Um relato que favorece um dos lados pode ser usado como fonte sobre o debate?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tawhidi.imta.8",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.analiticos.a1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.adamson.islamico.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m02.u02.01",
+            "promptMarkdown": "Quem debateu em Bagdá em 932?",
+            "answerHintMarkdown": "O lógico Abū Bishr Mattā e o gramático al-Sīrāfī."
+          },
+          {
+            "id": "rp.f03.m02.u02.02",
+            "promptMarkdown": "Que imagem Mattā usa para a lógica?",
+            "answerHintMarkdown": "A de uma balança."
+          },
+          {
+            "id": "rp.f03.m02.u02.03",
+            "promptMarkdown": "Qual é a tese central de al-Sīrāfī?",
+            "answerHintMarkdown": "Que a lógica de Aristóteles é, no fundo, uma gramática do grego."
+          },
+          {
+            "id": "rp.f03.m02.u02.04",
+            "promptMarkdown": "Qual foi a resposta posterior de al-Fārābī?",
+            "answerHintMarkdown": "A gramática dá regras das expressões de uma língua; a lógica, dos inteligíveis comuns a todas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler o relato do debate (oitava noite)",
+            "description": "Leitura do debate em al-Tawḥīdī.",
+            "pedagogicalObjective": "Conhecer a fonte.",
+            "instructionsMarkdown": "- Leia o relato do debate numa tradução.\n- No caderno, faça um resumo de leitura com os argumentos de cada lado.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tawhidi.imta.8"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u02.t02",
+            "type": "DEBATE",
+            "title": "Defender cada lado do debate",
+            "description": "Debate escrito.",
+            "pedagogicalObjective": "Exercitar a caridade intelectual.",
+            "instructionsMarkdown": "- Escreva o melhor argumento que conseguir para Mattā e o melhor para al-Sīrāfī, cada um com uma objeção ao outro.\n- Diga qual lhe parece mais forte e por quê.\n- Registre no caderno como discordância.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tawhidi.imta.8"
+            ],
+            "completionCriteria": "Debate registrado.",
+            "expectedOutcome": "Exame de posições rivais.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar a validade em várias línguas",
+            "description": "Exercício sobre forma lógica e língua.",
+            "pedagogicalObjective": "Relacionar o debate com a lógica de F07.",
+            "instructionsMarkdown": "- Escolha um silogismo de F07 e formule-o em português, em linguagem simbólica e, se souber, em outra língua.\n- Diga o que muda e o que permanece, e se isso favorece Mattā ou al-Sīrāfī.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.analiticos.a1"
+            ],
+            "completionCriteria": "Exercício registrado.",
+            "expectedOutcome": "Aplicação da lógica a um debate histórico.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c07"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u02.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tawhidi.imta.8"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u02.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.adamson.islamico.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o debate."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c05"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m02.u03",
+        "title": "Ibn Sīnā: o homem suspenso e o ser necessário",
+        "level": 2,
+        "estimatedMinutes": 315,
+        "learningObjectives": [
+          "Reconstruir o experimento do «homem suspenso» (*Sobre a alma* I.1).",
+          "Explicar as noções primeiras e a distinção entre o necessário e o possível por si (*Metafísica* I.5–7).",
+          "Discutir leituras rivais do experimento e da distinção entre essência e existência."
+        ],
+        "theoryMarkdown": "### Ibn Sīnā\n\n**Abū ʿAlī ibn Sīnā** (c. 980–1037), conhecido no Ocidente latino como **Avicena**, médico e filósofo persa, escreveu em árabe o *Livro da cura* (*Kitāb al-Shifāʾ*), uma enciclopédia de lógica, física, matemática e metafísica, e o *Cânone da medicina*. A sua influência foi enorme tanto no mundo islâmico quanto, por traduções latinas, na escolástica.\n\n### O homem suspenso\n\nEm *Sobre a alma* I.1, Ibn Sīnā pede que imaginemos um ser humano criado de uma só vez, adulto e perfeito, com a vista velada, suspenso no ar ou no vazio, sem sentir o ar, com os membros afastados de modo que não se toquem. Esse homem não afirmaria a existência de nenhum dos seus membros, nem de órgãos internos, nem de nada exterior; mas **afirmaria a própria existência**. Logo, aquilo cuja existência ele afirma não é o corpo nem uma parte dele. O experimento é retomado em V.7.\n\nAs leituras divergem: para uns, é uma prova de que a alma é imaterial; para outros, um alerta (um meio de chamar a atenção para a consciência de si), não uma demonstração. A comparação com o «penso, logo existo» de Descartes é frequente, mas também discutida.\n\n### O necessário e o possível\n\nNa *Metafísica* do *Livro da cura* (I.5), Ibn Sīnā diz que as noções de «existente», «coisa» e «necessário» são impressas na alma de modo primeiro, sem precisar de definição. Em I.6–7, distingue:\n\n- o **necessário por si**, que não pode não existir e não tem causa;\n- o **possível por si**, que, considerado em si mesmo, tanto pode existir quanto não existir e, se existe, existe por outro (é «necessário por outro»).\n\nUma cadeia de possíveis não pode explicar-se a si mesma; daí a conclusão de que há um necessário por si. Ibn Sīnā distingue também a **essência** de uma coisa (o que ela é) da sua **existência**: nos seres possíveis, existir não pertence à essência. Como entender essa distinção (se a existência é algo «acrescentado» à essência, como diriam leitores latinos) é debatido.",
+        "concepts": [
+          {
+            "id": "concept.f03.homem-suspenso",
+            "term": "Homem suspenso",
+            "definitionMarkdown": "Experimento de Ibn Sīnā em que alguém privado de toda sensação ainda afirma a própria existência (*Sobre a alma* I.1)."
+          },
+          {
+            "id": "concept.f03.necessario-possivel",
+            "term": "Necessário e possível por si",
+            "definitionMarkdown": "O necessário por si não tem causa; o possível por si existe por outro (*Metafísica* I.6–7)."
+          },
+          {
+            "id": "concept.f03.essencia-existencia",
+            "term": "Essência e existência",
+            "definitionMarkdown": "Distinção entre o que algo é e o fato de existir; nos possíveis, existir não pertence à essência."
+          },
+          {
+            "id": "concept.f03.nocoes-primeiras",
+            "term": "Noções primeiras",
+            "definitionMarkdown": "«Existente», «coisa» e «necessário», impressas na alma sem definição (*Metafísica* I.5)."
+          }
+        ],
+        "examplesMarkdown": "- Imagine flutuar num tanque de privação sensorial: você continua sabendo que existe? O exemplo moderno ajuda a pensar o experimento, mas Ibn Sīnā exclui também a memória de sensações.\n- Um unicórnio: sabemos o que é (essência) sem saber se existe. Para Ibn Sīnā, o mesmo vale para todo ser possível.",
+        "reflectionQuestions": [
+          "O experimento prova que a alma é imaterial ou apenas que posso pensar em mim sem pensar no corpo?",
+          "Por que uma cadeia de seres possíveis não se explicaria a si mesma?",
+          "A distinção entre essência e existência é real ou só conceitual?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.avicena.nafs.1-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.avicena.ilahiyyat.1-5",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.adamson.islamico.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m02.u03.01",
+            "promptMarkdown": "O que o homem suspenso afirmaria?",
+            "answerHintMarkdown": "A própria existência, sem afirmar a de nenhum membro."
+          },
+          {
+            "id": "rp.f03.m02.u03.02",
+            "promptMarkdown": "Quais são as noções primeiras de Metafísica I.5?",
+            "answerHintMarkdown": "Existente, coisa e necessário."
+          },
+          {
+            "id": "rp.f03.m02.u03.03",
+            "promptMarkdown": "O que é o possível por si?",
+            "answerHintMarkdown": "O que, em si, pode existir ou não, e existe por outro."
+          },
+          {
+            "id": "rp.f03.m02.u03.04",
+            "promptMarkdown": "O que distingue os seres possíveis quanto à existência?",
+            "answerHintMarkdown": "Neles, existir não pertence à essência."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m02.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m02.u03.t01",
+            "type": "READING",
+            "title": "Ler Sobre a alma I.1 e Metafísica I.5–7",
+            "description": "Leitura das passagens indicadas.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia o experimento em *Sobre a alma* I.1 e a *Metafísica* I.5–7.\n- No caderno, faça um resumo de leitura com o experimento e a distinção entre necessário e possível.",
+            "estimatedMinutes": 75,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.avicena.nafs.1-1",
+              "ref.avicena.ilahiyyat.1-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento do homem suspenso",
+            "description": "Reconstrução e avaliação.",
+            "pedagogicalObjective": "Analisar um experimento de pensamento.",
+            "instructionsMarkdown": "- Reconstrua o argumento em forma padrão.\n- Indique a premissa que exige que «poder afirmar X sem Y» implique «X não é Y» e avalie-a.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.avicena.nafs.1-1"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u03.t03",
+            "type": "CONCEPT_STUDY",
+            "title": "Estudar necessário, possível, essência e existência",
+            "description": "Estudo conceitual.",
+            "pedagogicalObjective": "Dominar o vocabulário metafísico de Ibn Sīnā.",
+            "instructionsMarkdown": "- Defina com as suas palavras necessário por si, possível por si e necessário por outro, com um exemplo.\n- Explique a distinção entre essência e existência.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.avicena.ilahiyyat.1-5"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio dos conceitos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c10"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u03.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.avicena.nafs.1-1",
+              "ref.avicena.ilahiyyat.1-5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u03.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.adamson.islamico.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m02.u03"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c05"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m02.u04",
+        "title": "al-Ghazālī: a crise cética e a crítica aos filósofos",
+        "level": 2,
+        "estimatedMinutes": 230,
+        "learningObjectives": [
+          "Interpretar a crise cética narrada no *Libertador do erro*.",
+          "Expor as teses dos filósofos que al-Ghazālī considera incompatíveis com a religião (*Incoerência*).",
+          "Reconstruir a crítica à causalidade necessária na décima sétima questão."
+        ],
+        "theoryMarkdown": "### al-Ghazālī\n\n**Abū Ḥāmid al-Ghazālī** (1058–1111), jurista e teólogo ashʿarita, professor em Bagdá, abandonou o cargo numa crise pessoal e viveu anos como asceta sufi. O *Libertador do erro*, escrito no fim da vida, narra esse percurso; a sua historicidade como autobiografia é discutida, pois o texto tem também intenção apologética.\n\n### A crise cética\n\nNo *Libertador*, al-Ghazālī conta que buscou o conhecimento certo, aquele que não deixa lugar à dúvida. Os sentidos se mostraram enganadores: a sombra parece parada e se move; uma estrela parece do tamanho de uma moeda e é maior que a Terra. A razão corrige os sentidos; mas quem garante a razão? Talvez haja uma instância superior que a desminta, como a vigília desmente o sonho. A crise, diz, não foi resolvida por argumento, mas por uma luz que Deus lançou no seu peito.\n\n### A incoerência dos filósofos\n\nNa *Incoerência dos filósofos*, al-Ghazālī examina vinte teses de al-Fārābī e Ibn Sīnā. Em três delas, diz, os filósofos se afastam da religião: a **eternidade do mundo**, a tese de que Deus só conhece os **universais**, e a negação da **ressurreição corporal**. Nas outras, aponta erros ou demonstrações insuficientes. Ele declara que não pretende defender uma doutrina própria, mas mostrar que as demonstrações dos filósofos não são demonstrações.\n\n### A causalidade (17.ª questão)\n\nA ligação entre o que se costuma chamar causa e o que se costuma chamar efeito não é necessária. Quando o algodão encosta no fogo, observamos que ele queima; mas a observação mostra que a queima acontece **com** o contato, não **pelo** contato. Quem queima o algodão é Deus, diretamente ou por anjos; a regularidade vem do **costume** (ʿāda) que Deus segue, não de uma necessidade nas coisas. Ao objetor que diz que, então, um livro deixado em casa poderia ter virado um menino, al-Ghazālī responde que Deus cria em nós o conhecimento de que não fará essas coisas, embora sejam possíveis.\n\n### Leituras\n\nA semelhança com a crítica de Hume à conexão necessária (F04) é frequentemente notada, com a diferença de que al-Ghazālī põe a causalidade em Deus. Discute-se também se ele defende o ocasionalismo ashʿarita ou deixa aberta a possibilidade de causas secundárias.",
+        "concepts": [
+          {
+            "id": "concept.f03.crise-cetica",
+            "term": "Crise cética (al-Ghazālī)",
+            "definitionMarkdown": "Dúvida sobre os sentidos e a razão narrada no *Libertador do erro*."
+          },
+          {
+            "id": "concept.f03.tres-teses",
+            "term": "Três teses condenadas",
+            "definitionMarkdown": "Eternidade do mundo, Deus conhecendo só universais e negação da ressurreição corporal."
+          },
+          {
+            "id": "concept.f03.ada",
+            "term": "Costume (ʿāda)",
+            "definitionMarkdown": "Regularidade com que Deus cria os efeitos, sem necessidade nas coisas (17.ª questão)."
+          },
+          {
+            "id": "concept.f03.ocasionalismo",
+            "term": "Ocasionalismo",
+            "definitionMarkdown": "Tese de que só Deus é causa verdadeira; as «causas» naturais são ocasiões."
+          }
+        ],
+        "examplesMarkdown": "- Acender a luz: apertamos o interruptor e a lâmpada acende sempre. Vemos a sucessão, não a necessidade. É a observação de al-Ghazālī, aplicada a um caso moderno.\n- A estrela do tamanho de uma moeda: a correção dos sentidos pela razão (a astronomia) mostra que os sentidos enganam, mas levanta a pergunta sobre quem corrige a razão.",
+        "reflectionQuestions": [
+          "Observamos a necessidade causal ou só a regularidade?",
+          "A crise cética de al-Ghazālī pode ser resolvida por argumento?",
+          "Negar a necessidade causal ameaça a ciência?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.ghazali.munqidh.inicio",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.ghazali.tahafut.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.ghazali.tahafut.17",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m02.u04.01",
+            "promptMarkdown": "Que exemplos mostram, no Libertador, que os sentidos enganam?",
+            "answerHintMarkdown": "A sombra que parece parada e a estrela que parece do tamanho de uma moeda."
+          },
+          {
+            "id": "rp.f03.m02.u04.02",
+            "promptMarkdown": "Em que três teses os filósofos se afastam da religião, segundo al-Ghazālī?",
+            "answerHintMarkdown": "Eternidade do mundo, Deus só conhecer universais e negação da ressurreição corporal."
+          },
+          {
+            "id": "rp.f03.m02.u04.03",
+            "promptMarkdown": "O que a observação mostra sobre o algodão e o fogo?",
+            "answerHintMarkdown": "Que a queima acontece com o contato, não que acontece pelo contato."
+          },
+          {
+            "id": "rp.f03.m02.u04.04",
+            "promptMarkdown": "De onde vem a regularidade, segundo a 17.ª questão?",
+            "answerHintMarkdown": "Do costume que Deus segue, não de uma necessidade nas coisas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m02.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m02.u04.t01",
+            "type": "READING",
+            "title": "Ler o Libertador (início) e a Incoerência (17.ª questão)",
+            "description": "Leitura das passagens indicadas.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia as seções iniciais do *Libertador do erro* e a décima sétima questão da *Incoerência*; percorra também a primeira questão.\n- No caderno, faça um resumo de leitura com a crise cética e a crítica à causalidade.",
+            "estimatedMinutes": 80,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ghazali.munqidh.inicio",
+              "ref.ghazali.tahafut.17",
+              "ref.ghazali.tahafut.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c09"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a crítica à causalidade",
+            "description": "Reconstrução da 17.ª questão.",
+            "pedagogicalObjective": "Analisar um argumento sobre a causalidade.",
+            "instructionsMarkdown": "- Reconstrua o argumento de que a observação não mostra conexão necessária.\n- Reconstrua a objeção do livro que vira menino e a resposta de al-Ghazālī.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ghazali.tahafut.17"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u04.t03",
+            "type": "REFLECTION",
+            "title": "Refletir sobre a certeza",
+            "description": "Reflexão sobre a crise do Libertador.",
+            "pedagogicalObjective": "Relacionar a crise com a própria experiência de conhecimento.",
+            "instructionsMarkdown": "- Escreva meia página sobre o que conta, para você, como conhecimento certo e se a dúvida de al-Ghazālī sobre a razão pode ser respondida.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ghazali.munqidh.inicio"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Reflexão fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c09"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u04.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ghazali.munqidh.inicio",
+              "ref.ghazali.tahafut.17"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m02.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m02.u05",
+        "title": "Ibn Rushd: filosofia, lei religiosa e causalidade",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Reconstruir o argumento do *Discurso decisivo* de que a lei religiosa recomenda a filosofia.",
+          "Explicar a doutrina da interpretação (taʾwīl) e dos três tipos de argumento.",
+          "Comparar a resposta de Ibn Rushd a al-Ghazālī sobre a causalidade (*Incoerência da Incoerência*)."
+        ],
+        "theoryMarkdown": "### Ibn Rushd\n\n**Abū l-Walīd ibn Rushd** (1126–1198), **Averróis** para os latinos, nasceu em Córdoba, foi juiz e médico e escreveu os comentários a Aristóteles que lhe valeram, no Ocidente latino, o nome de «o Comentador». A sua obra teve recepção limitada no mundo islâmico posterior e enorme influência entre judeus e cristãos.\n\n### O Discurso decisivo\n\nO *Discurso decisivo* tem a forma de um parecer jurídico: o estudo da filosofia é permitido, proibido ou obrigatório pela lei religiosa (sharīʿa)? Ibn Rushd argumenta:\n\n1. A lei manda refletir sobre os seres como sinais do Criador (cita versos do Corão que convidam a «refletir»).\n2. A melhor forma de refletir é a **demonstração**, que é o que a filosofia ensina.\n3. Logo, para quem é capaz, o estudo da filosofia é recomendado ou obrigatório.\n\nE se a demonstração contrariar o sentido aparente do texto revelado? «A verdade não contraria a verdade»: nesse caso, o texto deve ser **interpretado** (taʾwīl). Mas a interpretação não deve ser divulgada a todos. Há três tipos de pessoas e de argumentos: os **demonstrativos**, os **dialéticos** e os **retóricos**; a lei fala a todos, cada um a seu modo.\n\n### A resposta a al-Ghazālī\n\nNa *Incoerência da Incoerência*, Ibn Rushd responde ponto por ponto. Sobre a causalidade, diz que negar as causas é negar o próprio **intelecto**: conhecer algo é conhecer as suas causas, e as coisas têm naturezas que determinam as suas ações. Se o fogo não tivesse uma natureza que queima, não seria fogo. A ordem regular do mundo é, para ele, sinal de sabedoria divina, não ameaça a ela.\n\n### Leituras\n\nA tese da «dupla verdade» (algo seria verdadeiro em filosofia e falso em teologia) foi atribuída a averroístas latinos, mas não corresponde ao que Ibn Rushd defende no *Discurso decisivo*. Discute-se também se a hierarquia dos três tipos de pessoas é elitista ou pedagógica.",
+        "concepts": [
+          {
+            "id": "concept.f03.tawil",
+            "term": "Taʾwīl (interpretação)",
+            "definitionMarkdown": "Leitura não literal do texto revelado quando o sentido aparente contraria a demonstração."
+          },
+          {
+            "id": "concept.f03.tres-argumentos",
+            "term": "Demonstrativo, dialético, retórico",
+            "definitionMarkdown": "Três tipos de argumento e de público, segundo o *Discurso decisivo*."
+          },
+          {
+            "id": "concept.f03.verdade-nao-contraria",
+            "term": "«A verdade não contraria a verdade»",
+            "definitionMarkdown": "Princípio de acordo entre demonstração e revelação em Ibn Rushd."
+          },
+          {
+            "id": "concept.f03.dupla-verdade",
+            "term": "Dupla verdade",
+            "definitionMarkdown": "Tese atribuída a averroístas latinos, que não corresponde à posição de Ibn Rushd."
+          }
+        ],
+        "examplesMarkdown": "- Se uma pesquisa científica bem feita contraria a leitura literal de um texto, há várias saídas: rejeitar a pesquisa, rejeitar o texto ou reinterpretá-lo. Ibn Rushd propõe a terceira, com regras.\n- Negar a natureza do fogo é como dizer que conhecemos a água sem saber que ela molha: para Ibn Rushd, o conhecimento é conhecimento das naturezas e causas.",
+        "reflectionQuestions": [
+          "A analogia entre reflexão sobre os seres e demonstração filosófica é convincente?",
+          "A divisão em três tipos de pessoas é compatível com o acesso de todos ao conhecimento?",
+          "Quem tem razão sobre a causalidade, al-Ghazālī ou Ibn Rushd?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.averroes.fasl.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.averroes.tahafut.17",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.ghazali.tahafut.17",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m02.u05.01",
+            "promptMarkdown": "Que pergunta o Discurso decisivo responde?",
+            "answerHintMarkdown": "Se o estudo da filosofia é permitido, proibido ou obrigatório pela lei religiosa."
+          },
+          {
+            "id": "rp.f03.m02.u05.02",
+            "promptMarkdown": "O que fazer quando a demonstração contraria o sentido aparente do texto?",
+            "answerHintMarkdown": "Interpretar o texto (taʾwīl)."
+          },
+          {
+            "id": "rp.f03.m02.u05.03",
+            "promptMarkdown": "Quais são os três tipos de argumento?",
+            "answerHintMarkdown": "Demonstrativo, dialético e retórico."
+          },
+          {
+            "id": "rp.f03.m02.u05.04",
+            "promptMarkdown": "O que significa negar as causas, para Ibn Rushd?",
+            "answerHintMarkdown": "Negar o próprio intelecto."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m02.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m02.u05.t01",
+            "type": "READING",
+            "title": "Ler o Discurso decisivo e a resposta sobre a causalidade",
+            "description": "Leitura das obras indicadas.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia o *Discurso decisivo* e a resposta à décima sétima questão na *Incoerência da Incoerência*.\n- No caderno, faça um resumo de leitura com o argumento do parecer e a resposta sobre a causalidade.",
+            "estimatedMinutes": 80,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.averroes.fasl.integral",
+              "ref.averroes.tahafut.17"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u05.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento do Discurso decisivo",
+            "description": "Reconstrução em forma padrão.",
+            "pedagogicalObjective": "Analisar a estrutura de um parecer filosófico.",
+            "instructionsMarkdown": "- Reconstrua o argumento principal e a regra da interpretação.\n- Indique a premissa mais discutível.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.averroes.fasl.integral"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u05.t03",
+            "type": "COMPARISON",
+            "title": "Comparar al-Ghazālī e Ibn Rushd sobre a causalidade",
+            "description": "Comparação entre as duas posições.",
+            "pedagogicalObjective": "Preparar a comparação avaliada.",
+            "instructionsMarkdown": "- Compare a 17.ª questão de al-Ghazālī e a resposta de Ibn Rushd: o que cada um entende por causa, o que diz a observação e que papel tem Deus.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ghazali.tahafut.17",
+              "ref.averroes.tahafut.17"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre autores.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u05.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.averroes.fasl.integral",
+              "ref.averroes.tahafut.17"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com comparação.",
+            "pedagogicalObjective": "Verificar a compreensão e a comparação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u05.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de comparação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m02.u05"
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c10"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m02.u06",
+        "title": "Suhrawardī e a filosofia da iluminação",
+        "level": 2,
+        "estimatedMinutes": 270,
+        "learningObjectives": [
+          "Situar Suhrawardī e a escola iluminacionista (ishrāq).",
+          "Explicar a crítica às definições peripatéticas e o conhecimento por presença.",
+          "Explicar a metafísica da luz e comparar a sua posição sobre a existência com a de Ibn Sīnā."
+        ],
+        "theoryMarkdown": "### Suhrawardī\n\n**Shihāb al-Dīn Yaḥyā al-Suhrawardī** (1154–1191), persa, foi executado em Alepo em circunstâncias políticas e religiosas discutidas. A sua *Filosofia da iluminação* (*Ḥikmat al-ishrāq*, 1186) fundou uma tradição que teve longa vida, sobretudo na Pérsia. Ele se apresentava como herdeiro de uma sabedoria antiga, grega e persa, que teria sido esquecida pelos peripatéticos.\n\n### Crítica às definições\n\nA primeira parte da obra critica a lógica peripatética. Para Ibn Sīnā e os aristotélicos, definir é dar o gênero e a diferença essencial. Suhrawardī objeta que, se não conhecemos a essência, não podemos saber quais diferenças são essenciais; e, se já a conhecemos, a definição nada ensina. As definições essenciais são, portanto, impossíveis ou inúteis.\n\n### Conhecimento por presença\n\nHá, porém, um conhecimento que não passa por definições nem por representações: o que temos de **nós mesmos**. Ninguém se conhece por uma imagem de si; o si está **presente** a si mesmo. A tradição posterior chamou isso de conhecimento por presença (ʿilm ḥuḍūrī), em oposição ao conhecimento por representação.\n\n### A luz\n\nNa segunda parte, a realidade é descrita como **luz**. A luz é o que é evidente por si e torna as outras coisas evidentes; por isso não precisa de definição. Há graus de luz, até a **Luz das Luzes**; e há a escuridão, que não é algo positivo, mas ausência de luz. Os seres se distinguem por maior ou menor intensidade de luz, não por essências diferentes.\n\n### Existência\n\nContra a leitura de Ibn Sīnā, Suhrawardī sustenta que a **existência** é uma consideração da mente, não algo real acrescentado às essências. O debate sobre a primazia da essência ou da existência marcaria a filosofia islâmica posterior (por exemplo, em Mullā Ṣadrā, séc. XVII, que defenderia a primazia da existência).",
+        "concepts": [
+          {
+            "id": "concept.f03.ishraq",
+            "term": "Ishrāq (iluminação)",
+            "definitionMarkdown": "Escola fundada por Suhrawardī, que descreve a realidade como graus de luz."
+          },
+          {
+            "id": "concept.f03.ilm-huduri",
+            "term": "Conhecimento por presença",
+            "definitionMarkdown": "Conhecimento de si sem representação; o si está presente a si."
+          },
+          {
+            "id": "concept.f03.luz-das-luzes",
+            "term": "Luz das Luzes",
+            "definitionMarkdown": "Grau supremo de luz na metafísica de Suhrawardī."
+          },
+          {
+            "id": "concept.f03.critica-definicao",
+            "term": "Crítica à definição essencial",
+            "definitionMarkdown": "Se não conhecemos a essência, não sabemos quais diferenças são essenciais; se a conhecemos, a definição nada ensina."
+          }
+        ],
+        "examplesMarkdown": "- A dor de cabeça: sei que tenho dor sem precisar de uma imagem da dor. É um exemplo de conhecimento por presença, segundo leitores contemporâneos de Suhrawardī.\n- Definir «vermelho» a quem nunca viu cores: a definição não ajuda. O exemplo ilustra a crítica às definições.",
+        "reflectionQuestions": [
+          "A crítica às definições essenciais é decisiva?",
+          "Conhecer-se é um conhecimento diferente de conhecer coisas?",
+          "Que vantagem tem descrever a realidade por graus de uma só luz?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.suhrawardi.ishraq.2-1",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.avicena.ilahiyyat.1-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.adamson.islamico.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m02.u06.01",
+            "promptMarkdown": "Quando foi escrita a Filosofia da iluminação?",
+            "answerHintMarkdown": "Em 1186."
+          },
+          {
+            "id": "rp.f03.m02.u06.02",
+            "promptMarkdown": "Qual é o dilema de Suhrawardī contra as definições essenciais?",
+            "answerHintMarkdown": "Sem conhecer a essência, não se sabe quais diferenças são essenciais; conhecendo-a, a definição nada ensina."
+          },
+          {
+            "id": "rp.f03.m02.u06.03",
+            "promptMarkdown": "O que é o conhecimento por presença?",
+            "answerHintMarkdown": "Conhecimento de si sem representação."
+          },
+          {
+            "id": "rp.f03.m02.u06.04",
+            "promptMarkdown": "Como Suhrawardī entende a existência?",
+            "answerHintMarkdown": "Como consideração da mente, não algo real acrescentado às essências."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m02.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m02.u06.t01",
+            "type": "READING",
+            "title": "Ler a Filosofia da iluminação, Parte II, primeiro discurso",
+            "description": "Leitura da metafísica da luz.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o primeiro discurso da Parte II numa tradução e, de modo corrido, a crítica às definições na Parte I.\n- No caderno, faça um resumo de leitura com a noção de luz e a crítica às definições.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.suhrawardi.ishraq.2-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u06.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o dilema das definições",
+            "description": "Reconstrução do argumento.",
+            "pedagogicalObjective": "Analisar uma crítica à lógica peripatética.",
+            "instructionsMarkdown": "- Reconstrua o dilema em forma padrão e avalie se há uma terceira opção (conhecer parcialmente a essência).\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.suhrawardi.ishraq.2-1"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u06.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Suhrawardī e Ibn Sīnā sobre a existência",
+            "description": "Comparação sobre essência e existência.",
+            "pedagogicalObjective": "Comparar dois autores da mesma tradição.",
+            "instructionsMarkdown": "- Compare a distinção entre essência e existência em Ibn Sīnā (u03) com a posição de Suhrawardī.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.suhrawardi.ishraq.2-1",
+              "ref.avicena.ilahiyyat.1-5"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre autores.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u06.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.suhrawardi.ishraq.2-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u06.t06",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.adamson.islamico.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m02.u06.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m02.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m02.u06"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 6,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f03",
+  "assessments": [
+    {
+      "id": "asmt.f03.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m03.u01"
+      },
+      "title": "Avaliação — Saadia Gaon",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O *Livro das crenças e opiniões* foi escrito originalmente em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hebraico bíblico"
+            },
+            {
+              "id": "b",
+              "text": "Grego"
+            },
+            {
+              "id": "c",
+              "text": "Judeo-árabe"
+            },
+            {
+              "id": "d",
+              "text": "Latim"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Árabe em caracteres hebraicos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u01.002",
+          "type": "MULTIPLE_CHOICE",
+          "promptMarkdown": "Quais das seguintes são fontes do conhecimento no tratado introdutório? Marque todas as corretas.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tradição confiável"
+            },
+            {
+              "id": "b",
+              "text": "Percepção dos sentidos"
+            },
+            {
+              "id": "c",
+              "text": "Sorte"
+            },
+            {
+              "id": "d",
+              "text": "Inferência necessária"
+            }
+          ],
+          "answerKey": [
+            "a",
+            "b",
+            "d"
+          ],
+          "explanationMarkdown": "São quatro, com a razão imediata.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Concluir que há fogo ao ver fumaça é, para Saadia, exemplo de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tradição"
+            },
+            {
+              "id": "b",
+              "text": "Percepção direta do fogo"
+            },
+            {
+              "id": "c",
+              "text": "Inferência necessária"
+            },
+            {
+              "id": "d",
+              "text": "Revelação"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Conhecimento inferido.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Saadia, a revelação é útil mesmo quando a razão pode alcançar a verdade porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A revelação proíbe investigar"
+            },
+            {
+              "id": "b",
+              "text": "A investigação é longa e nem todos a completam, e a revelação dá a verdade desde o início"
+            },
+            {
+              "id": "c",
+              "text": "A razão só trata de números"
+            },
+            {
+              "id": "d",
+              "text": "A razão é sempre enganosa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Argumento do tratado introdutório.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u01.005",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Saadia, o testemunho transmitido dispensa todo exame da fonte.",
+          "answerKey": false,
+          "explanationMarkdown": "A tradição precisa ser confiável.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m03.u02"
+      },
+      "title": "Avaliação — Maimônides: atributos",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento de Maimônides contra os atributos essenciais parte da tese de que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Deus não existe"
+            },
+            {
+              "id": "b",
+              "text": "A linguagem é impossível"
+            },
+            {
+              "id": "c",
+              "text": "Só os profetas pensam"
+            },
+            {
+              "id": "d",
+              "text": "Deus é uno sem nenhuma composição"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "I.50–53.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que Deus é misericordioso, como atributo de ação, significa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Que Deus sente uma emoção como a nossa"
+            },
+            {
+              "id": "b",
+              "text": "Que a misericórdia é parte da essência divina"
+            },
+            {
+              "id": "c",
+              "text": "Nada"
+            },
+            {
+              "id": "d",
+              "text": "Que há efeitos semelhantes aos que a misericórdia produziria"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "I.54.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do navio serve para mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Só a percepção conhece"
+            },
+            {
+              "id": "b",
+              "text": "A navegação é um saber divino"
+            },
+            {
+              "id": "c",
+              "text": "Negações são sempre falsas"
+            },
+            {
+              "id": "d",
+              "text": "A sucessão de negações aproxima de uma apreensão do objeto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "I.60.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O Guia declara expor todas as posições do autor de modo direto e sem reservas.",
+          "answerKey": false,
+          "explanationMarkdown": "O autor adverte o leitor de que o livro não entrega tudo de imediato.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u02.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete a doutrina dos atributos em *Guia* I.50–60: por que os atributos essenciais afirmativos são recusados, o que os atributos de ação e os negativos permitem dizer, e que dificuldade você vê na posição. Use os localizadores e indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Explica a recusa pela unidade sem composição.",
+            "Distingue atributos de ação e negativos.",
+            "Apresenta uma dificuldade e a examina.",
+            "Usa localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a qualquer posição religiosa.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m03.u03"
+      },
+      "title": "Avaliação — Criação, eternidade e mal",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre a eternidade do mundo, Maimônides sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Aristóteles a demonstrou"
+            },
+            {
+              "id": "b",
+              "text": "Ela é artigo da Lei"
+            },
+            {
+              "id": "c",
+              "text": "Ela não foi demonstrada"
+            },
+            {
+              "id": "d",
+              "text": "Não merece discussão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "II.15.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O menino criado na ilha ilustra o erro de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Aceitar testemunhos"
+            },
+            {
+              "id": "b",
+              "text": "Negar a existência do próprio corpo"
+            },
+            {
+              "id": "c",
+              "text": "Inferir a origem de algo a partir de suas propriedades depois de formado"
+            },
+            {
+              "id": "d",
+              "text": "Confiar nos sentidos sobre cores"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "II.17.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Maimônides, passagens sobre a criação jamais poderiam receber leitura figurada, mesmo diante de uma demonstração contrária.",
+          "answerKey": false,
+          "explanationMarkdown": "II.25 admite a leitura figurada caso houvesse demonstração.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Entre os três tipos de mal de III.12, os mais numerosos, segundo ele, são os que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vêm dos astros"
+            },
+            {
+              "id": "b",
+              "text": "Vêm diretamente de Deus"
+            },
+            {
+              "id": "c",
+              "text": "Vêm dos animais"
+            },
+            {
+              "id": "d",
+              "text": "Cada um causa a si mesmo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "III.12.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Chamar o mal de privação significa que ele é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uma substância rival de Deus"
+            },
+            {
+              "id": "b",
+              "text": "Sempre um castigo"
+            },
+            {
+              "id": "c",
+              "text": "Uma ilusão sem efeito"
+            },
+            {
+              "id": "d",
+              "text": "A falta de um bem"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "III.10.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

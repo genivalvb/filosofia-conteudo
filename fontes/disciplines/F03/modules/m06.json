@@ -1,0 +1,690 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f03.m06",
+    "title": "Problemas transversais e ensaio",
+    "description": "Os universais; fé e razão, com ensaio; Christine de Pizan e a refutação da autoridade.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f03.m06.u01",
+        "title": "Problema: os universais",
+        "level": 3,
+        "estimatedMinutes": 270,
+        "learningObjectives": [
+          "Formular as três perguntas de Porfírio como Boécio as transmite.",
+          "Mapear as principais respostas medievais.",
+          "Construir um argumento a favor de uma posição e enfrentar uma objeção."
+        ],
+        "theoryMarkdown": "### As perguntas\n\nNa *Isagoge*, Porfírio menciona e deixa de lado três questões sobre gêneros e espécies, que Boécio comenta: (1) eles subsistem na realidade ou só nos conceitos? (2) se subsistem, são corpóreos ou incorpóreos? (3) estão separados das coisas sensíveis ou nelas?\n\n### Um mapa de respostas\n\n- **realismo forte**: há naturezas universais independentes da mente;\n- **realismo moderado** (associado a Tomás, seguindo Ibn Sīnā): a natureza existe nas coisas individualizada e, universalmente, só no intelecto;\n- **posição de Escoto**: natureza comum com unidade menor que a numérica, contraída por uma diferença individual (m04);\n- **conceitualismo ou nominalismo** (Abelardo, Ockham): universal é o que se predica, palavra ou conceito.\n\nOs rótulos são posteriores ou simplificadores e não dão conta de cada autor. Há debates paralelos em outras tradições, como a disputa entre a escola Nyāya, que admite universais reais, e os lógicos budistas, que os recusam (a tratar na F08).\n\n### Como avaliar\n\nCada posição paga um preço: o realista deve dizer onde e como existe o universal; o nominalista, por que coisas distintas recebem com razão o mesmo nome.",
+        "concepts": [
+          {
+            "id": "concept.f03.universal",
+            "term": "Universal",
+            "definitionMarkdown": "O que se diz ou está em muitos."
+          },
+          {
+            "id": "concept.f03.realismo-nominalismo",
+            "term": "Realismo e nominalismo",
+            "definitionMarkdown": "Famílias de resposta sobre a existência do universal fora da mente e da linguagem."
+          }
+        ],
+        "examplesMarkdown": "- Três maçãs vermelhas: há uma vermelhidão comum, três vermelhidões semelhantes, ou apenas três coisas a que se aplica «vermelho»?",
+        "reflectionQuestions": [
+          "O problema é sobre as coisas, sobre os conceitos ou sobre as palavras?",
+          "A semelhança explica o universal ou o pressupõe?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.boecio.isagoge.1-10",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.ockham.summa.1-14",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m06.u01.01",
+            "promptMarkdown": "Quais são as três perguntas?",
+            "answerHintMarkdown": "Se subsistem, se são corpóreos, se estão separados das coisas."
+          },
+          {
+            "id": "rp.f03.m06.u01.02",
+            "promptMarkdown": "O que é realismo moderado?",
+            "answerHintMarkdown": "A natureza existe individualizada nas coisas e como universal no intelecto."
+          },
+          {
+            "id": "rp.f03.m06.u01.03",
+            "promptMarkdown": "Que preço paga o nominalista?",
+            "answerHintMarkdown": "Explicar por que o mesmo nome vale para coisas distintas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m06.u01.t01",
+            "type": "READING",
+            "title": "Reler Boécio sobre os universais",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos indicados do comentário à Isagoge e reveja Ockham I.14–17.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.boecio.isagoge.1-10"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u01.t02",
+            "type": "DEBATE",
+            "title": "Montar o debate dos universais",
+            "description": "Debate entre posições.",
+            "pedagogicalObjective": "Confrontar posições com objeções.",
+            "instructionsMarkdown": "- Escreva uma fala para um realista, uma para um nominalista e uma réplica de cada.\n- Diga qual preço teórico lhe parece menor.\n- Registre no caderno como discordância.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.boecio.isagoge.1-10",
+              "ref.ockham.summa.1-14"
+            ],
+            "completionCriteria": "Debate registrado.",
+            "expectedOutcome": "Confronto de posições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u01.t04",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.boecio.isagoge.1-10",
+              "ref.ockham.summa.1-14"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u01.t05",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u01.t03",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c05"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m06.u02",
+        "title": "Problema: fé e razão (ensaio)",
+        "level": 3,
+        "estimatedMinutes": 460,
+        "learningObjectives": [
+          "Comparar três modos de relacionar demonstração e revelação.",
+          "Distinguir o que cada autor atribui à razão.",
+          "Escrever um ensaio com tese própria sobre o problema."
+        ],
+        "theoryMarkdown": "### Um problema partilhado\n\nJudeus, cristãos e muçulmanos herdaram a filosofia grega e textos tidos por revelados. Perguntaram o que fazer quando parecem divergir.\n\n- **Ibn Rushd** (*Discurso decisivo*): a lei manda estudar os seres pela razão; a verdade não contradiz a verdade; onde o sentido aparente contraria uma demonstração, interpreta-se o texto, e há modos de ensinar diferentes para públicos diferentes.\n- **al-Ghazālī** (*Incoerência*): os filósofos não demonstraram várias teses que dizem demonstrar; a crítica usa a própria lógica.\n- **Tomás de Aquino** (*Suma contra os gentios* I, 3–8): há verdades sobre Deus acessíveis à razão e verdades que a excedem; como ambas vêm de Deus, não podem opor-se, e o argumento racional contrário à fé falha em algum ponto.\n\n### Cuidados\n\nNão reduzir a uma fila «racionalista → fideísta»: al-Ghazālī argumenta com rigor, e Tomás não submete a demonstração a um voto de autoridade no plano da filosofia. A tese de uma «dupla verdade», atribuída a leitores latinos de Averróis, não é a posição do *Discurso decisivo*.\n\nA questão pode ser posta sem pressupor crença: que autoridade, se alguma, pode limitar uma conclusão bem argumentada?",
+        "concepts": [
+          {
+            "id": "concept.f03.acordo-razao-fe",
+            "term": "Acordo entre razão e revelação",
+            "definitionMarkdown": "Tese de que verdades de fontes distintas não se opõem."
+          },
+          {
+            "id": "concept.f03.interpretacao-figurada",
+            "term": "Interpretação figurada",
+            "definitionMarkdown": "Leitura não literal de um texto quando o sentido aparente contraria uma demonstração."
+          },
+          {
+            "id": "concept.f03.dupla-verdade-latina",
+            "term": "Dupla verdade (leitura latina)",
+            "definitionMarkdown": "Tese de que algo pode ser verdadeiro em filosofia e falso em teologia; atribuição debatida."
+          }
+        ],
+        "examplesMarkdown": "- Forma do problema: (1) o texto T parece afirmar p; (2) há argumento para não p. Saídas: reinterpretar T, recusar uma premissa, suspender o juízo ou recusar a autoridade de T.",
+        "reflectionQuestions": [
+          "A garantia de que não há conflito é um argumento ou um pressuposto?",
+          "Quem decide que algo foi demonstrado?",
+          "Há analogias atuais, sem religião, para o problema?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.averroes.fasl.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.tomas.scg.1-3",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.ghazali.tahafut.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.adamson.islamico.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m06.u02.01",
+            "promptMarkdown": "O que Ibn Rushd faz quando o sentido aparente contraria uma demonstração?",
+            "answerHintMarkdown": "Interpreta o texto."
+          },
+          {
+            "id": "rp.f03.m06.u02.02",
+            "promptMarkdown": "Como Tomás distingue as verdades sobre Deus?",
+            "answerHintMarkdown": "Acessíveis à razão e acima dela."
+          },
+          {
+            "id": "rp.f03.m06.u02.03",
+            "promptMarkdown": "O Discurso decisivo defende a dupla verdade?",
+            "answerHintMarkdown": "Não."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler o Discurso decisivo e Contra os gentios I.3–8",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o Discurso decisivo inteiro e os capítulos indicados de Tomás.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 110,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.averroes.fasl.integral",
+              "ref.tomas.scg.1-3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u02.t02",
+            "type": "ESSAY",
+            "title": "Planejar o ensaio sobre fé e razão",
+            "description": "Plano do ensaio.",
+            "pedagogicalObjective": "Preparar um ensaio com tese, estrutura e fontes.",
+            "instructionsMarkdown": "- Escreva no caderno o plano: tese em uma frase, passos do argumento, trechos de pelo menos dois autores com localizadores e a objeção principal.\n- Registre no caderno como ideia própria.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.averroes.fasl.integral",
+              "ref.tomas.scg.1-3"
+            ],
+            "completionCriteria": "Plano registrado.",
+            "expectedOutcome": "Planejamento de ensaio.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c07"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u02.t04",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.averroes.fasl.integral",
+              "ref.tomas.scg.1-3"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u02.t05",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.adamson.islamico.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u02.t03",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 200,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "O ensaio parte do plano."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c07",
+              "comp.c10"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m06.u03",
+        "title": "Christine de Pizan: a cidade das damas",
+        "level": 2,
+        "estimatedMinutes": 270,
+        "learningObjectives": [
+          "Situar Christine de Pizan e a obra.",
+          "Reconstruir a refutação do argumento pela autoridade contra as mulheres.",
+          "Construir um argumento contra uma generalização."
+        ],
+        "theoryMarkdown": "### A autora\n\n**Christine de Pizan** (c. 1364–c. 1430), nascida em Veneza e criada na corte francesa, ficou viúva jovem e sustentou a família escrevendo. *O livro da cidade das damas* (c. 1404–1405) é escrito em francês.\n\n### A cena inicial\n\nA narradora lê um autor que fala mal das mulheres e, diante de tantos sábios que dizem o mesmo, passa a duvidar da própria experiência. Aparecem três damas, **Razão**, **Retidão** e **Justiça**, que a ajudam a construir uma cidade para as mulheres virtuosas.\n\n### O método\n\nRazão propõe que a autoridade não dispensa o exame: os filósofos se contradizem e podem errar; o que os textos afirmam deve ser confrontado com o que se sabe e observa. A obra responde a generalizações com **contraexemplos** e com a distinção entre a natureza e a falta de instrução: se as meninas fossem ensinadas como os meninos, argumenta-se, aprenderiam as ciências (I, 27).\n\n### Leituras\n\nMuitos veem na obra um texto fundador do pensamento sobre a igualdade; outros advertem que chamá-lo de «feminista» projeta categorias posteriores, já que a autora mantém papéis sociais da sua época. As duas observações podem ser verdadeiras.",
+        "concepts": [
+          {
+            "id": "concept.f03.contraexemplo",
+            "term": "Contraexemplo",
+            "definitionMarkdown": "Caso que refuta uma afirmação universal."
+          },
+          {
+            "id": "concept.f03.natureza-educacao",
+            "term": "Natureza e instrução",
+            "definitionMarkdown": "Distinção entre o que alguém é capaz por natureza e o que não aprendeu por falta de ensino."
+          },
+          {
+            "id": "concept.f03.exame-autoridade",
+            "term": "Exame da autoridade",
+            "definitionMarkdown": "Recusa de aceitar uma tese só pela fama de quem a afirmou."
+          }
+        ],
+        "examplesMarkdown": "- «Todas as pessoas do grupo G carecem da capacidade C.» Basta um caso de alguém de G com C para refutar a forma universal; resta a versão «em geral», que pede outro tipo de evidência.",
+        "reflectionQuestions": [
+          "Um contraexemplo refuta uma generalização estatística?",
+          "Em que casos a autoridade é boa razão?",
+          "É anacrônico chamar um texto de 1405 de feminista?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.pizan.cidade.1-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.marenbon.medieval.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m06.u03.01",
+            "promptMarkdown": "Quais são as três damas?",
+            "answerHintMarkdown": "Razão, Retidão e Justiça."
+          },
+          {
+            "id": "rp.f03.m06.u03.02",
+            "promptMarkdown": "Que dúvida abre o livro?",
+            "answerHintMarkdown": "Se os autores que difamam as mulheres teriam razão contra a experiência da narradora."
+          },
+          {
+            "id": "rp.f03.m06.u03.03",
+            "promptMarkdown": "Que distinção responde à suposta inferioridade?",
+            "answerHintMarkdown": "A entre natureza e falta de instrução."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler o início do livro I",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1 a 10 do livro I e, se possível, o capítulo 27.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.pizan.cidade.1-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Analisar a refutação da autoridade",
+            "description": "Reconstrução de um argumento.",
+            "pedagogicalObjective": "Distinguir bom e mau argumento de autoridade.",
+            "instructionsMarkdown": "- Reconstrua o argumento que leva a narradora à dúvida e a resposta de Razão.\n- Diga em que condições apelar a uma autoridade é razoável.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.pizan.cidade.1-1"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Avaliação do argumento de autoridade.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u03.t04",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.pizan.cidade.1-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u03.t05",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marenbon.medieval.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m06.u03.t03",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 65,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f03.m05",
+    "title": "Filosofia indiana e neoconfuciana",
+    "description": "Śaṅkara e a superposição; Rāmānuja e a crítica à ignorância; li, qi e a investigação das coisas.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f03.m05.u01",
+        "title": "Śaṅkara: superposição e não dualidade",
+        "level": 2,
+        "estimatedMinutes": 200,
+        "learningObjectives": [
+          "Situar o Advaita Vedānta e o comentário aos *Brahmasūtras*.",
+          "Explicar a noção de superposição (*adhyāsa*).",
+          "Reconstruir o papel do conhecimento na libertação."
+        ],
+        "theoryMarkdown": "### Periodização\n\nA divisão europeia em «Antiguidade» e «Idade Média» não se aplica sem mais à Índia; o que reúne este módulo com os anteriores é a contemporaneidade aproximada, não uma história comum.\n\n### O Vedānta\n\nO **Vedānta** interpreta as *Upaniṣads* (F01), a *Bhagavadgītā* e os **Brahmasūtras**, aforismos muito concisos que pedem comentário. **Śaṅkara** (séc. VIII ou VIII–IX, datas discutidas) é o principal autor da escola **Advaita**, «não dual».\n\n### A superposição\n\nA introdução do seu comentário começa pelo problema da **adhyāsa**: confundimos sujeito e objeto, atribuindo ao si mesmo o que é do corpo e da mente («sou magro», «sou cego») e ao corpo o que é do si. A superposição é explicada como a apresentação, em algo, de outra coisa antes percebida, como a madrepérola que parece prata. Ela é a condição de toda a vida comum, inclusive do uso dos meios de conhecimento.\n\n### Brahman e o si\n\nA tese central é que o si (*ātman*) não é diferente de **Brahman**, a realidade única, consciência sem partes. A libertação não é produzida por uma ação: é o conhecimento que remove a ignorância (*avidyā*). Em 1.1.1, o desejo de conhecer Brahman supõe disposições prévias, como o discernimento entre o permanente e o impermanente e o desapego.\n\nA tradição posterior distingue níveis de realidade (o ilusório, o empírico e o absoluto) para explicar como o mundo pode não ser nem real em sentido último nem um puro nada.",
+        "concepts": [
+          {
+            "id": "concept.f03.advaita",
+            "term": "Advaita",
+            "definitionMarkdown": "Não dualidade: o si não é diferente de Brahman."
+          },
+          {
+            "id": "concept.f03.adhyasa",
+            "term": "Adhyāsa",
+            "definitionMarkdown": "Superposição: atribuir a uma coisa as propriedades de outra."
+          },
+          {
+            "id": "concept.f03.avidya",
+            "term": "Avidyā",
+            "definitionMarkdown": "Ignorância que sustenta a superposição e que o conhecimento remove."
+          }
+        ],
+        "examplesMarkdown": "- A madrepérola vista como prata: há algo real (a concha) e algo atribuído (a prata). Depois do exame, a prata não é «destruída»: reconhece-se que nunca esteve ali.",
+        "reflectionQuestions": [
+          "Quem é o sujeito da ignorância?",
+          "É possível usar a razão para mostrar os limites da razão comum?",
+          "Que tipo de conhecimento poderia libertar sem agir?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sankara.bsbh.intro",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.upanisad.chandogya.6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m05.u01.01",
+            "promptMarkdown": "O que é adhyāsa?",
+            "answerHintMarkdown": "A superposição das propriedades de uma coisa em outra."
+          },
+          {
+            "id": "rp.f03.m05.u01.02",
+            "promptMarkdown": "Que exemplo ilustra a superposição?",
+            "answerHintMarkdown": "A madrepérola que parece prata."
+          },
+          {
+            "id": "rp.f03.m05.u01.03",
+            "promptMarkdown": "Qual é a relação entre ātman e Brahman no Advaita?",
+            "answerHintMarkdown": "Não são diferentes."
+          },
+          {
+            "id": "rp.f03.m05.u01.04",
+            "promptMarkdown": "O que remove a avidyā?",
+            "answerHintMarkdown": "O conhecimento."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler a introdução do comentário de Śaṅkara",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a introdução sobre a superposição e o comentário ao sūtra 1.1.1.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sankara.bsbh.intro"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Estudar a superposição",
+            "description": "Estudo conceitual com exemplos.",
+            "pedagogicalObjective": "Distinguir erro perceptivo e erro sobre si.",
+            "instructionsMarkdown": "- Explique a superposição com um exemplo perceptivo e um exemplo sobre si mesmo.\n- Diga o que os dois casos têm em comum e o que não têm.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sankara.bsbh.intro"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio do conceito.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u01.t04",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sankara.bsbh.intro"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u01.t03",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m05.u02",
+        "title": "Rāmānuja contra a doutrina da ignorância",
+        "level": 3,
+        "estimatedMinutes": 290,
+        "learningObjectives": [
+          "Explicar a não dualidade qualificada de Rāmānuja.",
+          "Reconstruir duas objeções à doutrina da *avidyā*.",
+          "Comparar Śaṅkara e Rāmānuja sobre o si e o mundo."
+        ],
+        "theoryMarkdown": "### Rāmānuja\n\n**Rāmānuja** (datas tradicionais 1017–1137, debatidas), teólogo e filósofo da tradição vaiṣṇava do sul da Índia, comenta os mesmos *Brahmasūtras* no *Śrībhāṣya* e funda a leitura **Viśiṣṭādvaita**, «não dualidade do qualificado»: há uma só realidade, Brahman, mas Brahman é qualificado pelas almas e pela matéria, que são reais e dependem dele como o corpo depende da alma.\n\n### Objeções à ignorância\n\nNo longo comentário a 1.1.1, ataca a doutrina advaita. Entre as objeções que a tradição posterior agrupou como sete «impossibilidades»:\n\n- **onde reside a ignorância?** Não em Brahman, que é puro conhecimento; não na alma individual, que o Advaita diz ser produto dela;\n- **como ela encobre?** Encobrir uma consciência que se manifesta por si seria destruí-la;\n- **qual é a sua natureza?** Chamá-la nem real nem irreal a torna ininteligível.\n\nSustenta também que todo conhecimento tem um objeto distinguido por propriedades, de modo que não haveria consciência sem nenhuma diferença.\n\n### Balanço\n\nOs advaitins responderam, e o debate atravessou séculos. Não há vencedor consensual; o que se pode avaliar é a força de cada objeção e de cada resposta.",
+        "concepts": [
+          {
+            "id": "concept.f03.visistadvaita",
+            "term": "Viśiṣṭādvaita",
+            "definitionMarkdown": "Não dualidade do qualificado: Brahman é uno, com almas e matéria reais."
+          },
+          {
+            "id": "concept.f03.corpo-alma",
+            "term": "Relação corpo e alma",
+            "definitionMarkdown": "Analogia para a dependência das almas e da matéria em relação a Brahman."
+          },
+          {
+            "id": "concept.f03.locus-ignorancia",
+            "term": "Sede da ignorância",
+            "definitionMarkdown": "Problema de saber a quem pertence a avidyā."
+          }
+        ],
+        "examplesMarkdown": "- Um organismo é um, com partes e propriedades distintas: a unidade não exige que as diferenças sejam ilusórias.",
+        "reflectionQuestions": [
+          "A objeção sobre a sede da ignorância tem resposta?",
+          "Uma unidade com diferenças reais é ainda não dualidade?",
+          "Todo conhecimento tem de distinguir o seu objeto?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.ramanuja.sribhasya.1-1-1",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.sankara.bsbh.intro",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m05.u02.01",
+            "promptMarkdown": "Como Rāmānuja chama sua posição?",
+            "answerHintMarkdown": "Não dualidade do qualificado (Viśiṣṭādvaita)."
+          },
+          {
+            "id": "rp.f03.m05.u02.02",
+            "promptMarkdown": "Que analogia explica a dependência do mundo?",
+            "answerHintMarkdown": "A do corpo em relação à alma."
+          },
+          {
+            "id": "rp.f03.m05.u02.03",
+            "promptMarkdown": "Enuncie a objeção da sede da ignorância.",
+            "answerHintMarkdown": "Não pode residir em Brahman nem na alma que é produto dela."
+          },
+          {
+            "id": "rp.f03.m05.u02.04",
+            "promptMarkdown": "O que ele diz sobre a consciência sem diferença?",
+            "answerHintMarkdown": "Que não há; todo conhecimento distingue o objeto."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler trechos do Śrībhāṣya sobre a ignorância",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia, no comentário a 1.1.1, a crítica à doutrina da ignorância.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ramanuja.sribhasya.1-1-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u02.t02",
+            "type": "DEBATE",
+            "title": "Responder pelo Advaita",
+            "description": "Debate escrito.",
+            "pedagogicalObjective": "Exercitar a caridade interpretativa.",
+            "instructionsMarkdown": "- Escolha uma objeção de Rāmānuja e escreva a melhor resposta advaita que conseguir.\n- Diga se ela basta.\n- Registre no caderno como discordância.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ramanuja.sribhasya.1-1-1",
+              "ref.sankara.bsbh.intro"
+            ],
+            "completionCriteria": "Debate registrado.",
+            "expectedOutcome": "Exame de objeção e resposta.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u02.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Śaṅkara e Rāmānuja",
+            "description": "Comparação sobre si, mundo e Brahman.",
+            "pedagogicalObjective": "Comparar duas leituras dos mesmos textos.",
+            "instructionsMarkdown": "- Compare as duas posições quanto ao si, ao mundo, à ignorância e à libertação.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sankara.bsbh.intro",
+              "ref.ramanuja.sribhasya.1-1-1"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação fiel aos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u02.t05",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ramanuja.sribhasya.1-1-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u02.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c07"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f03.m05.u03",
+        "title": "Neoconfucionismo: li, qi e a investigação das coisas",
+        "level": 2,
+        "estimatedMinutes": 265,
+        "learningObjectives": [
+          "Situar o neoconfucionismo da dinastia Song e o *Jinsilu*.",
+          "Distinguir *li* (princípio) e *qi* (força vital).",
+          "Explicar a «investigação das coisas» como caminho de formação."
+        ],
+        "theoryMarkdown": "### A retomada confuciana\n\nNa dinastia **Song** (960–1279), pensadores confucianos reformularam a tradição (F01) em diálogo e disputa com o budismo e o daoísmo. **Zhu Xi** (1130–1200) e **Lü Zuqian** organizaram em 1175 as *Reflexões sobre coisas à mão* (*Jinsilu*), antologia em 14 capítulos de Zhou Dunyi, Zhang Zai e dos irmãos Cheng Hao e Cheng Yi. Os textos do *Jinsilu* são desses mestres; a síntese própria de Zhu Xi aparece sobretudo em outras obras e conversas.\n\n### Li e qi\n\n**Li** (理), traduzido como princípio ou padrão, é a ordem que faz cada coisa ser o que é; **qi** (氣), força ou matéria-energia, é aquilo de que as coisas são feitas e que se condensa e dispersa. Na síntese associada a Zhu Xi, não há li sem qi nem qi sem li, e discute-se se o li tem prioridade lógica.\n\n### Investigar as coisas\n\nA fórmula «investigar as coisas» (格物, *gewu*), do *Grande aprendizado*, é entendida como estudo exaustivo do princípio nas coisas, nos textos clássicos e nas relações humanas. Não é ciência experimental no sentido moderno: é formação moral e intelectual gradual.\n\n### Comparar com cuidado\n\nAproximar li de «forma» e qi de «matéria» (Aristóteles, F02) ajuda no primeiro contato e pode enganar: o li é também norma do agir e o qi é dinâmico, não um substrato passivo.",
+        "concepts": [
+          {
+            "id": "concept.f03.li",
+            "term": "Li (princípio)",
+            "definitionMarkdown": "Ordem ou padrão que faz cada coisa ser o que é e orienta a conduta."
+          },
+          {
+            "id": "concept.f03.qi",
+            "term": "Qi",
+            "definitionMarkdown": "Força ou matéria-energia de que as coisas são constituídas."
+          },
+          {
+            "id": "concept.f03.gewu",
+            "term": "Investigação das coisas",
+            "definitionMarkdown": "Estudo exaustivo do princípio como caminho de formação."
+          }
+        ],
+        "examplesMarkdown": "- Um barco anda na água e não na terra: há um padrão que diz como usá-lo. O exemplo sugere como li é descritivo e normativo.",
+        "reflectionQuestions": [
+          "O li descreve como as coisas são ou como devem ser?",
+          "Estudar um objeto pode tornar alguém melhor?",
+          "Que se perde ao traduzir li por «forma»?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.jinsilu.1-3",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.confucio.analectos.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.vannorden.retomar.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f03.m05.u03.01",
+            "promptMarkdown": "Quem organizou o Jinsilu e quando?",
+            "answerHintMarkdown": "Zhu Xi e Lü Zuqian, em 1175."
+          },
+          {
+            "id": "rp.f03.m05.u03.02",
+            "promptMarkdown": "O que são li e qi?",
+            "answerHintMarkdown": "Princípio ou padrão; força ou matéria-energia."
+          },
+          {
+            "id": "rp.f03.m05.u03.03",
+            "promptMarkdown": "O que é gewu?",
+            "answerHintMarkdown": "A investigação das coisas, estudo do princípio."
+          },
+          {
+            "id": "rp.f03.m05.u03.04",
+            "promptMarkdown": "Por que a comparação com forma e matéria pode enganar?",
+            "answerHintMarkdown": "Li é também norma e qi é dinâmico."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f03.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f03.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler os capítulos 1 e 3 do Jinsilu",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1 e 3 numa tradução.\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",
+            "estimatedMinutes": 100,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.jinsilu.1-3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c10"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar li e qi com forma e matéria",
+            "description": "Comparação entre tradições com atenção aos limites.",
+            "pedagogicalObjective": "Comparar sem reduzir um vocabulário ao outro.",
+            "instructionsMarkdown": "- Aponte duas semelhanças e duas diferenças entre li/qi e forma/matéria em Aristóteles.\n- Diga o que a comparação esconde.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.jinsilu.1-3",
+              "ref.aristoteles.analiticos.a1"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação crítica.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u03.t04",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando o texto do comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.jinsilu.1-3"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u03.t05",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.vannorden.retomar.integral"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f03.m05.u03.t03",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f03.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a atividade anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f03.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

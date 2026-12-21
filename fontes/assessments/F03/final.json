@@ -1,0 +1,778 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f03",
+  "assessments": [
+    {
+      "id": "asmt.f03.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f03"
+      },
+      "title": "Avaliação final — Filosofia Medieval",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina, cobrindo os seis módulos. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva a interpretação de texto; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *Confissões* VII, o mal é explicado como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ilusão dos sentidos"
+            },
+            {
+              "id": "b",
+              "text": "Privação do bem"
+            },
+            {
+              "id": "c",
+              "text": "Obra dos astros"
+            },
+            {
+              "id": "d",
+              "text": "Uma substância contrária a Deus"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Caps. 12–16.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *Confissões* XI, a medida do tempo é ligada:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ao movimento do sol apenas"
+            },
+            {
+              "id": "b",
+              "text": "À linguagem"
+            },
+            {
+              "id": "c",
+              "text": "À vontade dos anjos"
+            },
+            {
+              "id": "d",
+              "text": "A uma distensão da alma: memória, atenção e expectativa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Caps. 20–28.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Boécio, a eternidade é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A memória de Deus"
+            },
+            {
+              "id": "b",
+              "text": "A posse inteira, simultânea e perfeita de uma vida sem fim"
+            },
+            {
+              "id": "c",
+              "text": "Um tempo sem começo nem fim"
+            },
+            {
+              "id": "d",
+              "text": "O instante presente dos humanos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Consolação* V, prosa 6.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No debate de Bagdá, al-Sīrāfī sustenta que a lógica de Aristóteles:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Não tem premissas"
+            },
+            {
+              "id": "b",
+              "text": "É uma balança universal"
+            },
+            {
+              "id": "c",
+              "text": "É, no fundo, uma gramática do grego"
+            },
+            {
+              "id": "d",
+              "text": "Foi revelada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Relato de al-Tawḥīdī.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O homem suspenso de Ibn Sīnā pretende mostrar que alguém sem nenhuma sensação:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Deixaria de existir"
+            },
+            {
+              "id": "b",
+              "text": "Não saberia nada"
+            },
+            {
+              "id": "c",
+              "text": "Afirmaria a própria existência sem afirmar a do corpo"
+            },
+            {
+              "id": "d",
+              "text": "Afirmaria a existência do mundo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "*Sobre a alma* I.1.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na décima sétima questão, al-Ghazālī sustenta que a ligação entre fogo e algodão queimado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "É necessária por si"
+            },
+            {
+              "id": "b",
+              "text": "É impossível"
+            },
+            {
+              "id": "c",
+              "text": "Não é necessária: a observação mostra concomitância, não causalidade necessária"
+            },
+            {
+              "id": "d",
+              "text": "É conhecida por definição"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "*Incoerência*, q. 17.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ibn Rushd, no *Discurso decisivo*, sustenta que a verdade:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Só vem dos sentidos"
+            },
+            {
+              "id": "b",
+              "text": "É dupla"
+            },
+            {
+              "id": "c",
+              "text": "Não contradiz a verdade"
+            },
+            {
+              "id": "d",
+              "text": "Não pode ser ensinada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Acordo entre demonstração e lei.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Maimônides, a descrição mais adequada da essência divina procede:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Por atributos afirmativos essenciais"
+            },
+            {
+              "id": "b",
+              "text": "Por imagens corporais"
+            },
+            {
+              "id": "c",
+              "text": "Por definição de gênero e diferença"
+            },
+            {
+              "id": "d",
+              "text": "Por negações"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "*Guia* I.58–60.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção de Gaunilo à prova de Anselmo usa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um homem no ar"
+            },
+            {
+              "id": "b",
+              "text": "Uma ilha mais excelente que todas"
+            },
+            {
+              "id": "c",
+              "text": "O algodão e o fogo"
+            },
+            {
+              "id": "d",
+              "text": "O navio desconhecido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Pro insipiente* § 6.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Abelardo, o pecado está:",
+          "options": [
+            {
+              "id": "a",
+              "text": "No costume"
+            },
+            {
+              "id": "b",
+              "text": "No dano causado"
+            },
+            {
+              "id": "c",
+              "text": "Na inclinação"
+            },
+            {
+              "id": "d",
+              "text": "No consentimento"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "*Conhece-te a ti mesmo*, I.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A primeira via de Tomás parte:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do movimento"
+            },
+            {
+              "id": "b",
+              "text": "Da consciência moral"
+            },
+            {
+              "id": "c",
+              "text": "Da revelação"
+            },
+            {
+              "id": "d",
+              "text": "Da definição de Deus"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Suma I, q. 2, a. 3.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em «homem é uma espécie», segundo Ockham, o termo «homem» tem suposição:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Material"
+            },
+            {
+              "id": "b",
+              "text": "Imprópria"
+            },
+            {
+              "id": "c",
+              "text": "Pessoal"
+            },
+            {
+              "id": "d",
+              "text": "Simples"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "*Suma de lógica* I.64.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Śaṅkara, a ignorância se manifesta sobretudo como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Excesso de lógica"
+            },
+            {
+              "id": "b",
+              "text": "Falta de ritual"
+            },
+            {
+              "id": "c",
+              "text": "Superposição do não si sobre o si e inversamente"
+            },
+            {
+              "id": "d",
+              "text": "Esquecimento das castas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Introdução do *Brahmasūtrabhāṣya*.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Rāmānuja sustenta que o mundo e as almas:",
+          "options": [
+            {
+              "id": "a",
+              "text": "São ilusão"
+            },
+            {
+              "id": "b",
+              "text": "São reais e qualificam Brahman"
+            },
+            {
+              "id": "c",
+              "text": "Precedem Brahman"
+            },
+            {
+              "id": "d",
+              "text": "São um só agregado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Viśiṣṭādvaita.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No vocabulário neoconfuciano, o padrão que faz cada coisa ser o que é chama-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ren"
+            },
+            {
+              "id": "b",
+              "text": "Li"
+            },
+            {
+              "id": "c",
+              "text": "Wu wei"
+            },
+            {
+              "id": "d",
+              "text": "Qi"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Par li–qi.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual agrupamento está correto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "al-Fārābī e Saadia: escolástica latina"
+            },
+            {
+              "id": "b",
+              "text": "Zhu Xi: Vedānta"
+            },
+            {
+              "id": "c",
+              "text": "Ibn Sīnā e Ibn Rushd: falsafa; Anselmo e Tomás: escolástica latina"
+            },
+            {
+              "id": "d",
+              "text": "Śaṅkara: neoconfucionismo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Tradições do módulo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre o começo temporal do mundo, Maimônides e Tomás convergem em que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O mundo é eterno"
+            },
+            {
+              "id": "b",
+              "text": "A questão é sem sentido"
+            },
+            {
+              "id": "c",
+              "text": "A razão não o demonstra de modo decisivo"
+            },
+            {
+              "id": "d",
+              "text": "A razão o demonstra"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "*Guia* II e Suma I, q. 46.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Christine de Pizan responde à difamação das mulheres sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Silenciando"
+            },
+            {
+              "id": "b",
+              "text": "Examinando a autoridade, apresentando exemplos e distinguindo natureza e instrução"
+            },
+            {
+              "id": "c",
+              "text": "Apelando só à fé"
+            },
+            {
+              "id": "d",
+              "text": "Recusando todo argumento"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Cidade das damas*, I.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A noção de ente unívoco é defendida por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gaunilo"
+            },
+            {
+              "id": "b",
+              "text": "Duns Escoto"
+            },
+            {
+              "id": "c",
+              "text": "Heloísa"
+            },
+            {
+              "id": "d",
+              "text": "Suhrawardī"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Ordinatio* I, d. 3.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um critério prudente para afirmar influência de um autor sobre outro é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Haver evidência de acesso ao texto, citação ou transmissão"
+            },
+            {
+              "id": "b",
+              "text": "Bastar a semelhança das teses"
+            },
+            {
+              "id": "c",
+              "text": "Serem da mesma religião"
+            },
+            {
+              "id": "d",
+              "text": "Terem vivido em séculos diferentes"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Comparar não é o mesmo que demonstrar dependência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.021",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Confissões* XI, caps. 14–20 (o que é o tempo).\n- (b) Ibn Sīnā, *Sobre a alma* I.1 (o homem suspenso).\n- (c) Suma I-II, q. 94, a. 2 (o primeiro preceito).\n- (d) Śaṅkara, introdução (a superposição).",
+          "expectedPoints": [
+            "Reconstrói com fidelidade o que a passagem afirma.",
+            "Situa a passagem no argumento da obra.",
+            "Apresenta uma leitura debatida sem tratá-la como consenso.",
+            "Usa localizadores e distingue texto de interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Qualquer leitura fundamentada pode obter o nível máximo; não se avalia adesão a doutrinas.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

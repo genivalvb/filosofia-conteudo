@@ -1,0 +1,441 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f03",
+  "assessments": [
+    {
+      "id": "asmt.f03.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m05.u01"
+      },
+      "title": "Avaliação — Śaṅkara",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A superposição (adhyāsa) consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Atribuir a uma coisa as propriedades de outra"
+            },
+            {
+              "id": "b",
+              "text": "Recitar os Vedas"
+            },
+            {
+              "id": "c",
+              "text": "Negar a percepção"
+            },
+            {
+              "id": "d",
+              "text": "Somar dois conhecimentos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Introdução do comentário.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Advaita, o si (ātman):",
+          "options": [
+            {
+              "id": "a",
+              "text": "É o corpo"
+            },
+            {
+              "id": "b",
+              "text": "É uma parte separada de Brahman"
+            },
+            {
+              "id": "c",
+              "text": "Não existe"
+            },
+            {
+              "id": "d",
+              "text": "Não é diferente de Brahman"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Tese central.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A libertação é obtida, segundo Śaṅkara, principalmente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Por decreto"
+            },
+            {
+              "id": "b",
+              "text": "Pelo conhecimento que remove a ignorância"
+            },
+            {
+              "id": "c",
+              "text": "Pelo prazer"
+            },
+            {
+              "id": "d",
+              "text": "Como produto de rituais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O conhecimento não produz; remove.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Śaṅkara considera a superposição irrelevante para a vida cotidiana.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela é condição da vida comum.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m05.u02"
+      },
+      "title": "Avaliação — Rāmānuja e Śaṅkara",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Rāmānuja, as almas e a matéria são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Independentes de Brahman"
+            },
+            {
+              "id": "b",
+              "text": "Ilusões"
+            },
+            {
+              "id": "c",
+              "text": "Idênticas entre si"
+            },
+            {
+              "id": "d",
+              "text": "Reais e dependentes de Brahman"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Viśiṣṭādvaita.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção da sede da ignorância pergunta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quantas espécies tem"
+            },
+            {
+              "id": "b",
+              "text": "A quem ela pertence"
+            },
+            {
+              "id": "c",
+              "text": "Se é boa"
+            },
+            {
+              "id": "d",
+              "text": "Quando ela começou"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Āśraya.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Contra uma consciência sem diferenças, Rāmānuja sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A percepção é sempre falsa"
+            },
+            {
+              "id": "b",
+              "text": "Não há conhecimento"
+            },
+            {
+              "id": "c",
+              "text": "Só a tradição conhece"
+            },
+            {
+              "id": "d",
+              "text": "Todo conhecimento distingue o seu objeto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Epistemologia do qualificado.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u02.004",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Śaṅkara e Rāmānuja sobre a relação entre Brahman, o si e o mundo. Trate do papel da ignorância, apresente uma objeção de um ao outro e a resposta possível, e indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Expõe a não dualidade de Śaṅkara com a superposição.",
+            "Expõe a não dualidade qualificada e a dependência corpo–alma.",
+            "Apresenta uma objeção e uma resposta.",
+            "Compara sob critérios explícitos e marca a interpretação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Não se pede escolher uma escola; avalia-se a fidelidade e o raciocínio.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m05.u03"
+      },
+      "title": "Avaliação — Neoconfucionismo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O *Jinsilu* é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um texto da dinastia Han"
+            },
+            {
+              "id": "b",
+              "text": "Um tratado sistemático escrito só por Zhu Xi"
+            },
+            {
+              "id": "c",
+              "text": "Uma antologia de mestres Song organizada por Zhu Xi e Lü Zuqian"
+            },
+            {
+              "id": "d",
+              "text": "Um diálogo budista"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "1175.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qi designa principalmente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A norma moral apenas"
+            },
+            {
+              "id": "b",
+              "text": "A prece"
+            },
+            {
+              "id": "c",
+              "text": "A força ou matéria-energia de que as coisas são feitas"
+            },
+            {
+              "id": "d",
+              "text": "O soberano"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Par li–qi.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Investigar as coisas» é, neste contexto:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Estudo do princípio como formação moral e intelectual"
+            },
+            {
+              "id": "b",
+              "text": "Experimentação de laboratório"
+            },
+            {
+              "id": "c",
+              "text": "Adivinhação"
+            },
+            {
+              "id": "d",
+              "text": "Recusa do estudo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Gewu.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m05.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Li equivale exatamente à «forma» aristotélica.",
+          "answerKey": false,
+          "explanationMarkdown": "A comparação é limitada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

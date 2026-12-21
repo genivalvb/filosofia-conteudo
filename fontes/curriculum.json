@@ -4,7 +4,7 @@
   "course": {
     "id": "course.jornada",
     "title": "Filosofia — Jornada do Pensamento",
-    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07 e F02).",
+    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02 e F03).",
     "disclaimer": "Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."
   },
   "axes": [
@@ -16,7 +16,8 @@
       "sequence": 1,
       "disciplineIds": [
         "disc.f01",
-        "disc.f02"
+        "disc.f02",
+        "disc.f03"
       ],
       "reviewStatus": "IN_REVIEW"
     },
@@ -159,7 +160,8 @@
   "recommendedSequence": [
     "disc.f01",
     "disc.f07",
-    "disc.f02"
+    "disc.f02",
+    "disc.f03"
   ],
   "prerequisites": [
     {
@@ -175,6 +177,13 @@
       "requiresId": "disc.f01",
       "strength": "STRONG",
       "rationale": "F01 apresenta a leitura de textos filosóficos e o primeiro contato com Platão, Confúcio, as Upaniṣads e a Nyāya, retomados em F02 (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f03.from-f02",
+      "subjectId": "disc.f03",
+      "requiresId": "disc.f02",
+      "strength": "STRONG",
+      "rationale": "A filosofia medieval retoma e transforma Platão, Aristóteles, o estoicismo e o neoplatonismo (CURRICULUM §4)."
     }
   ]
 }

@@ -1,0 +1,1114 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f03",
+  "assessments": [
+    {
+      "id": "asmt.f03.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m04.u01"
+      },
+      "title": "Avaliação — Anselmo e Gaunilo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento do capítulo 2 procede por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Analogia"
+            },
+            {
+              "id": "b",
+              "text": "Redução ao absurdo"
+            },
+            {
+              "id": "c",
+              "text": "Indução"
+            },
+            {
+              "id": "d",
+              "text": "Autoridade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Supõe que exista só no entendimento e deriva contradição.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u01.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Gaunilo, com a ilha perdida, indica qual premissa do argumento é falsa.",
+          "answerKey": false,
+          "explanationMarkdown": "A paródia mostra que algo falha, sem identificar a premissa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resposta de Anselmo à ilha é que o raciocínio:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Só vale para aquilo maior do que o qual nada se pode pensar"
+            },
+            {
+              "id": "b",
+              "text": "Depende da fé apenas"
+            },
+            {
+              "id": "c",
+              "text": "Vale para qualquer coisa muito boa"
+            },
+            {
+              "id": "d",
+              "text": "Não é um argumento"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Restrição do alcance.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O nome «argumento ontológico» vem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "De Gaunilo"
+            },
+            {
+              "id": "b",
+              "text": "Do próprio Anselmo"
+            },
+            {
+              "id": "c",
+              "text": "Da crítica de Kant"
+            },
+            {
+              "id": "d",
+              "text": "Dos Salmos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É posterior.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u01.005",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Construa a melhor versão que puder do argumento de *Proslógio* 2 em forma padrão, apresente a objeção mais forte que conhecer (a de Gaunilo, a de Tomás ou outra) e diga se o argumento sobrevive a ela. Justifique.",
+          "expectedPoints": [
+            "Apresenta premissas e conclusão explícitas.",
+            "Reconstrói a redução ao absurdo.",
+            "Formula uma objeção dirigida a uma premissa ou à forma.",
+            "Dá um veredito justificado."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Qualquer veredito justificado pode obter o nível máximo; não se avalia posição religiosa.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m04.u02"
+      },
+      "title": "Avaliação — Heloísa e Abelardo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m04.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Abelardo, o pecado consiste propriamente em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Consentir no que se sabe não dever fazer"
+            },
+            {
+              "id": "b",
+              "text": "Causar qualquer dano"
+            },
+            {
+              "id": "c",
+              "text": "Ter desejos"
+            },
+            {
+              "id": "d",
+              "text": "Ter inclinações"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ética, livro I.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Heloísa sustenta que a culpa se mede:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pelo costume"
+            },
+            {
+              "id": "b",
+              "text": "Pela disposição de quem age"
+            },
+            {
+              "id": "c",
+              "text": "Pelo castigo recebido"
+            },
+            {
+              "id": "d",
+              "text": "Pelo resultado do ato"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Carta 2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A autenticidade da correspondência nunca foi posta em dúvida.",
+          "answerKey": false,
+          "explanationMarkdown": "Foi debatida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à ética da intenção é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Parece deixar o dano causado sem peso moral"
+            },
+            {
+              "id": "b",
+              "text": "Ela só trata de leis civis"
+            },
+            {
+              "id": "c",
+              "text": "Ela ignora qualquer estado mental"
+            },
+            {
+              "id": "d",
+              "text": "Ela nega a existência de vícios"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Objeção do resultado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u02.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete a tese de que o valor do ato está na intenção, a partir da carta 2 de Heloísa e da *Ética* de Abelardo: formule a tese, mostre como cada texto a apresenta, discuta uma objeção e indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Formula a tese com distinção entre inclinação, vontade e consentimento.",
+            "Trata os dois textos e respeita o gênero de cada um.",
+            "Examina uma objeção.",
+            "Usa localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o argumento, não um juízo sobre a vida dos autores.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m04.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m04.u03"
+      },
+      "title": "Avaliação — Hildegarda",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m04.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O *Scivias* apresenta seu saber principalmente como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Resultado de experimento"
+            },
+            {
+              "id": "b",
+              "text": "Visões acompanhadas de explicação"
+            },
+            {
+              "id": "c",
+              "text": "Disputa entre mestres"
+            },
+            {
+              "id": "d",
+              "text": "Comentário a Aristóteles"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Estrutura da obra.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A declaração inicial combina:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Humildade e reivindicação de autoridade"
+            },
+            {
+              "id": "b",
+              "text": "Ceticismo e ironia"
+            },
+            {
+              "id": "c",
+              "text": "Anonimato e sátira"
+            },
+            {
+              "id": "d",
+              "text": "Lógica e matemática"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Autoapresentação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há consenso de que o *Scivias* é um tratado filosófico.",
+          "answerKey": false,
+          "explanationMarkdown": "É questão aberta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m04.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m04.u04"
+      },
+      "title": "Avaliação — As cinco vias",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m04.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Tomás, «Deus existe» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Evidente para todos"
+            },
+            {
+              "id": "b",
+              "text": "Indemonstrável"
+            },
+            {
+              "id": "c",
+              "text": "Evidente em si, mas não para nós"
+            },
+            {
+              "id": "d",
+              "text": "Contraditório"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "I, q. 2, a. 1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "As vias são demonstrações:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Por revelação"
+            },
+            {
+              "id": "b",
+              "text": "Por analogia apenas"
+            },
+            {
+              "id": "c",
+              "text": "A posteriori, dos efeitos"
+            },
+            {
+              "id": "d",
+              "text": "A priori, da definição"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "a. 2.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A série mão–bastão–pedra ilustra causas em que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "As posteriores só causam enquanto a primeira causa"
+            },
+            {
+              "id": "b",
+              "text": "Há começo no tempo provado"
+            },
+            {
+              "id": "c",
+              "text": "Não há ordem"
+            },
+            {
+              "id": "d",
+              "text": "Cada uma age independentemente"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Série ordenada por si.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Tomás, o começo temporal do mundo é demonstrável pela razão.",
+          "answerKey": false,
+          "explanationMarkdown": "É artigo de fé (I, q. 46).",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u04.005",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha uma das cinco vias, reconstrua-a em forma padrão, apresente uma objeção a uma premissa e avalie se há resposta disponível no quadro de Tomás.",
+          "expectedPoints": [
+            "Premissas e conclusão explícitas.",
+            "Distingue validade e verdade das premissas.",
+            "Formula uma objeção precisa.",
+            "Examina uma resposta e conclui."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio; concluir a favor ou contra é igualmente aceito.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m04.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m04.u05"
+      },
+      "title": "Avaliação — Lei natural",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m04.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O primeiro preceito da razão prática é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O bem deve ser feito e buscado, e o mal, evitado"
+            },
+            {
+              "id": "b",
+              "text": "Obedecer a qualquer lei"
+            },
+            {
+              "id": "c",
+              "text": "Conhecer as ciências"
+            },
+            {
+              "id": "d",
+              "text": "Buscar o prazer"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "a. 2.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A conservação do próprio ser é inclinação:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Só dos animais"
+            },
+            {
+              "id": "b",
+              "text": "Só humana"
+            },
+            {
+              "id": "c",
+              "text": "Comum a todas as substâncias"
+            },
+            {
+              "id": "d",
+              "text": "Só dos sábios"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Primeiro nível.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u05.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Viver em sociedade pertence ao nível:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Comum a todas as coisas"
+            },
+            {
+              "id": "b",
+              "text": "Próprio do ser racional"
+            },
+            {
+              "id": "c",
+              "text": "Das leis civis apenas"
+            },
+            {
+              "id": "d",
+              "text": "Puramente sensível"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Terceiro nível.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u05.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Tomás, os preceitos gerais resolvem todos os casos particulares sem variação.",
+          "answerKey": false,
+          "explanationMarkdown": "A aplicação varia (a. 4).",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m04.u06",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m04.u06"
+      },
+      "title": "Avaliação — Escoto e Ockham",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m04.u06.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Escoto, o conceito de ente aplicado a Deus e às criaturas é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Equívoco"
+            },
+            {
+              "id": "b",
+              "text": "Unívoco"
+            },
+            {
+              "id": "c",
+              "text": "Apenas metafórico"
+            },
+            {
+              "id": "d",
+              "text": "Vazio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ordinatio I, d. 3.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u06.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A haecceidade pretende explicar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O movimento"
+            },
+            {
+              "id": "b",
+              "text": "O que faz deste indivíduo este"
+            },
+            {
+              "id": "c",
+              "text": "A salvação"
+            },
+            {
+              "id": "d",
+              "text": "A validade dos silogismos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Individuação.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u06.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Ockham, um universal é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um signo predicável de muitos"
+            },
+            {
+              "id": "b",
+              "text": "Uma forma separada"
+            },
+            {
+              "id": "c",
+              "text": "Um nome sem qualquer significado"
+            },
+            {
+              "id": "d",
+              "text": "Uma coisa real fora da mente"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "I.14–15.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u06.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A formulação popular da «navalha» é citação literal de Ockham.",
+          "answerKey": false,
+          "explanationMarkdown": "Não é.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção que um realista faria a Ockham é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Não há singulares"
+            },
+            {
+              "id": "b",
+              "text": "A lógica é impossível"
+            },
+            {
+              "id": "c",
+              "text": "Signos não existem"
+            },
+            {
+              "id": "d",
+              "text": "A semelhança entre singulares pede um fundamento comum"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Problema clássico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f03.m04.u07",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f03.m04.u07"
+      },
+      "title": "Avaliação — Lógica escolástica",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f03.m04.u07.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em «homem é um dissílabo», o termo «homem» tem suposição:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nenhuma"
+            },
+            {
+              "id": "b",
+              "text": "Simples"
+            },
+            {
+              "id": "c",
+              "text": "Material"
+            },
+            {
+              "id": "d",
+              "text": "Pessoal"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Está pela palavra.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u07.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em «um homem corre», a suposição é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Material"
+            },
+            {
+              "id": "b",
+              "text": "Pessoal"
+            },
+            {
+              "id": "c",
+              "text": "Simples"
+            },
+            {
+              "id": "d",
+              "text": "Imprópria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Está pelas coisas significadas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u07.003",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Homem é espécie; Sócrates é homem; logo, Sócrates é espécie.» O erro é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Falsa causa"
+            },
+            {
+              "id": "b",
+              "text": "Petição de princípio"
+            },
+            {
+              "id": "c",
+              "text": "Afirmação do consequente"
+            },
+            {
+              "id": "d",
+              "text": "Mudança de suposição do termo «homem»"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Na primeira premissa, suposição simples; na segunda, pessoal.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u07.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma consequência é simples, para Ockham, quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Em tempo algum o antecedente pode ser verdadeiro sem o consequente"
+            },
+            {
+              "id": "b",
+              "text": "É fácil de entender"
+            },
+            {
+              "id": "c",
+              "text": "Tem uma só premissa"
+            },
+            {
+              "id": "d",
+              "text": "Vale só agora"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "III-3.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u07.005",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma consequência *ut nunc* vale em todo tempo.",
+          "answerKey": false,
+          "explanationMarkdown": "Vale para o momento presente.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
