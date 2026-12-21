@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f01",
+  "assessments": [
+    {
+      "id": "asmt.f01.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f01.m02.u01"
+      },
+      "title": "Avaliação — O mapa da filosofia",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f01.m02.u01.001",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada pergunta à área em que ela se situa principalmente.",
+          "options": [
+            {
+              "id": "m1",
+              "text": "O que justifica uma crença?"
+            },
+            {
+              "id": "m2",
+              "text": "O que faz uma pessoa ser a mesma ao longo do tempo?"
+            },
+            {
+              "id": "m3",
+              "text": "Por que obedecer ao Estado?"
+            },
+            {
+              "id": "m4",
+              "text": "Quando uma conclusão se segue das premissas?"
+            },
+            {
+              "id": "x1",
+              "text": "Epistemologia"
+            },
+            {
+              "id": "x2",
+              "text": "Metafísica"
+            },
+            {
+              "id": "x3",
+              "text": "Filosofia política"
+            },
+            {
+              "id": "x4",
+              "text": "Lógica"
+            }
+          ],
+          "answerKey": {
+            "m1": "x1",
+            "m2": "x2",
+            "m3": "x3",
+            "m4": "x4"
+          },
+          "explanationMarkdown": "Justificação é tema da epistemologia; identidade pessoal, da metafísica; legitimidade do poder, da filosofia política; consequência lógica, da lógica.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No cap. I de Russell, o que mostra o exame da cor da mesa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Que a mesa não existe"
+            },
+            {
+              "id": "b",
+              "text": "Que a cor percebida varia com a luz e o ponto de vista, o que levanta a distinção entre aparência e realidade"
+            },
+            {
+              "id": "c",
+              "text": "Que a cor real é sempre marrom"
+            },
+            {
+              "id": "d",
+              "text": "Que os sentidos nunca enganam"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Russell usa a variação da cor percebida para introduzir a distinção entre aparência e realidade, sem concluir que a mesa não existe.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para o texto desta unidade, a divisão da filosofia em áreas é uma fronteira natural que separa problemas sem relação entre si.",
+          "answerKey": false,
+          "explanationMarkdown": "A divisão é uma convenção; os problemas se cruzam, como mostra o exemplo da mesa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Dado sensorial», em Russell, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um objeto físico independente"
+            },
+            {
+              "id": "b",
+              "text": "Aquilo que é imediatamente conhecido na sensação, como uma cor ou uma dureza"
+            },
+            {
+              "id": "c",
+              "text": "Uma crença justificada"
+            },
+            {
+              "id": "d",
+              "text": "Um conceito matemático"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a definição do cap. I.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta «uma máquina que conversa como uma pessoa pensa?» envolve principalmente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Só estética"
+            },
+            {
+              "id": "b",
+              "text": "Filosofia da mente e epistemologia, entre outras"
+            },
+            {
+              "id": "c",
+              "text": "Só lógica formal"
+            },
+            {
+              "id": "d",
+              "text": "Só história da filosofia"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pergunta o que é pensar (filosofia da mente) e como saberíamos (epistemologia); questões éticas também podem surgir.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f01.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f01.m02.u02"
+      },
+      "title": "Avaliação — Métodos da filosofia",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f01.m02.u02.001",
+          "type": "ORDERING",
+          "promptMarkdown": "Ordene as etapas da dúvida na *Primeira Meditação*.",
+          "options": [
+            {
+              "id": "s",
+              "text": "Os sentidos às vezes enganam"
+            },
+            {
+              "id": "d",
+              "text": "Não há sinais seguros que distingam vigília e sonho"
+            },
+            {
+              "id": "g",
+              "text": "Hipótese de um Deus enganador ou de um gênio maligno"
+            }
+          ],
+          "answerKey": [
+            "s",
+            "d",
+            "g"
+          ],
+          "explanationMarkdown": "Descartes avança dos sentidos ao sonho e, para atingir até as verdades simples, à hipótese do enganador (AT VII 18–22).",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual a função do gênio maligno no texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "É uma crença religiosa de Descartes"
+            },
+            {
+              "id": "b",
+              "text": "É uma hipótese usada para testar o que resiste à dúvida"
+            },
+            {
+              "id": "c",
+              "text": "É uma prova da existência do mundo"
+            },
+            {
+              "id": "d",
+              "text": "É uma crítica a Aristóteles"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É um experimento mental a serviço do método.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Mentir é dizer algo falso.» Qual contraexemplo mostra que a definição é insuficiente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quem diz a verdade para enganar"
+            },
+            {
+              "id": "b",
+              "text": "Quem diz algo falso acreditando que é verdade"
+            },
+            {
+              "id": "c",
+              "text": "Quem fica em silêncio"
+            },
+            {
+              "id": "d",
+              "text": "Quem repete um provérbio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Quem afirma algo falso por engano não mente; a definição precisa incluir a crença e a intenção.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O texto da unidade apresenta a argumentação como o único método legítimo da filosofia.",
+          "answerKey": false,
+          "explanationMarkdown": "O texto apresenta vários procedimentos sem hierarquia e diz que o método é ele mesmo objeto de debate.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na *Primeira Meditação*, por que Descartes ataca os fundamentos das opiniões em vez de examiná-las uma a uma?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque não tinha tempo"
+            },
+            {
+              "id": "b",
+              "text": "Porque, abalados os fundamentos, cai tudo o que se apoia neles"
+            },
+            {
+              "id": "c",
+              "text": "Porque as opiniões eram todas falsas"
+            },
+            {
+              "id": "d",
+              "text": "Porque assim mandava a escolástica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a estratégia anunciada no início do texto (AT VII 18).",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f01.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f01.m02.u03"
+      },
+      "title": "Avaliação — Pensar por si mesmo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f01.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Kant, a menoridade é culpa do próprio sujeito quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ele não tem entendimento"
+            },
+            {
+              "id": "b",
+              "text": "A causa é falta de decisão e de coragem de usar o próprio entendimento"
+            },
+            {
+              "id": "c",
+              "text": "Ele é jovem"
+            },
+            {
+              "id": "d",
+              "text": "Ele obedece às leis"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a definição do início do texto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No vocabulário de Kant, um professor que publica um artigo criticando uma lei, como estudioso diante do público leitor, faz:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uso privado da razão"
+            },
+            {
+              "id": "b",
+              "text": "Uso público da razão"
+            },
+            {
+              "id": "c",
+              "text": "Uso ilegítimo da razão"
+            },
+            {
+              "id": "d",
+              "text": "Uso religioso da razão"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Uso público é o do estudioso diante do público leitor; para Kant, deve ser livre.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Segundo o texto, uma revolução pode derrubar um despotismo sem reformar o modo de pensar.",
+          "answerKey": true,
+          "explanationMarkdown": "Kant diz que ela pode apenas trocar velhos preconceitos por novos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual afirmação descreve a filosofia da religião como apresentada na unidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ela parte da tese de que Deus existe"
+            },
+            {
+              "id": "b",
+              "text": "Ela parte da tese de que Deus não existe"
+            },
+            {
+              "id": "c",
+              "text": "Ela examina argumentos e conceitos religiosos sem pressupor resposta"
+            },
+            {
+              "id": "d",
+              "text": "Ela substitui a teologia"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A filosofia da religião avalia raciocínios em qualquer direção.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "*Sapere aude*, lema que Kant toma de Horácio, significa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Obedece e cala"
+            },
+            {
+              "id": "b",
+              "text": "Ousa saber"
+            },
+            {
+              "id": "c",
+              "text": "Conhece-te a ti mesmo"
+            },
+            {
+              "id": "d",
+              "text": "Duvida de tudo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Kant o glosa como «tem coragem de te servir do teu próprio entendimento».",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f01",
+  "assessments": [
+    {
+      "id": "asmt.f01.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f01"
+      },
+      "title": "Avaliação final — Introdução à Filosofia",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Avaliação final da disciplina, só com questões objetivas, cobrindo os quatro módulos. Mínimo de 70% para aprovação; tentativas ilimitadas.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f01.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que texto Sócrates afirma que a vida sem exame não é digna de ser vivida?",
+          "options": [
+            {
+              "id": "a",
+              "text": "*Eutífron*"
+            },
+            {
+              "id": "b",
+              "text": "*Apologia de Sócrates*"
+            },
+            {
+              "id": "c",
+              "text": "*Teeteto*"
+            },
+            {
+              "id": "d",
+              "text": "*Metafísica*"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Apologia* 38a.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual destas perguntas é conceitual?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quantos habitantes tem o Brasil?"
+            },
+            {
+              "id": "b",
+              "text": "O que é uma pessoa?"
+            },
+            {
+              "id": "c",
+              "text": "Qual é a capital da Índia?"
+            },
+            {
+              "id": "d",
+              "text": "Quanto custa um livro?"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pergunta pelo sentido de um conceito e pelos critérios para aplicá-lo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O dilema de Eutífron pergunta se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os deuses existem"
+            },
+            {
+              "id": "b",
+              "text": "O piedoso é amado pelos deuses porque é piedoso, ou é piedoso porque é amado"
+            },
+            {
+              "id": "c",
+              "text": "Sócrates é culpado"
+            },
+            {
+              "id": "d",
+              "text": "A filosofia nasceu na Grécia"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Eutífron* 10a.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na *Primeira Meditação*, o gênio maligno é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uma crença de Descartes"
+            },
+            {
+              "id": "b",
+              "text": "Uma hipótese para testar o que resiste à dúvida"
+            },
+            {
+              "id": "c",
+              "text": "Um personagem de Platão"
+            },
+            {
+              "id": "d",
+              "text": "Uma divindade grega"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É um experimento mental a serviço da dúvida metódica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Kant, esclarecimento é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A obediência às autoridades"
+            },
+            {
+              "id": "b",
+              "text": "A saída da menoridade da qual o próprio sujeito é culpado"
+            },
+            {
+              "id": "c",
+              "text": "O estudo das ciências naturais"
+            },
+            {
+              "id": "d",
+              "text": "A rejeição da religião"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Definição do início do texto de 1784.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual autora comparou a filosofia ao encanamento de uma casa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sor Juana Inés de la Cruz"
+            },
+            {
+              "id": "b",
+              "text": "Mary Midgley"
+            },
+            {
+              "id": "c",
+              "text": "Simone de Beauvoir"
+            },
+            {
+              "id": "d",
+              "text": "Hannah Arendt"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Mary Midgley, «Philosophical Plumbing» (1992).",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na *Resposta* (1691), Sor Juana Inés de la Cruz defende principalmente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O fim dos estudos para as mulheres"
+            },
+            {
+              "id": "b",
+              "text": "O direito das mulheres ao estudo e ao exercício do entendimento"
+            },
+            {
+              "id": "c",
+              "text": "A superioridade da ciência sobre a poesia"
+            },
+            {
+              "id": "d",
+              "text": "A vida monástica sem estudos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o eixo da carta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«*Metafísica* 982b12» é uma referência pela paginação de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Stephanus"
+            },
+            {
+              "id": "b",
+              "text": "Bekker"
+            },
+            {
+              "id": "c",
+              "text": "Adam e Tannery"
+            },
+            {
+              "id": "d",
+              "text": "Akademie-Ausgabe"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Aristóteles é citado pela paginação de Bekker.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No fichamento, a opinião de quem anota deve aparecer:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Misturada à paráfrase"
+            },
+            {
+              "id": "b",
+              "text": "Marcada como comentário, separada de citação e paráfrase"
+            },
+            {
+              "id": "c",
+              "text": "Entre aspas"
+            },
+            {
+              "id": "d",
+              "text": "Omitida"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Separar as três partes evita plágio involuntário.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual argumento Diógenes Laércio usa para sustentar a origem grega da filosofia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os gregos escreveram mais livros"
+            },
+            {
+              "id": "b",
+              "text": "O próprio nome «filosofia» recusaria tradução"
+            },
+            {
+              "id": "c",
+              "text": "Os bárbaros não tinham sábios"
+            },
+            {
+              "id": "d",
+              "text": "Pitágoras era egípcio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prólogo, §§ 3–4.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *Analectos* 2.17, saber é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Decorar os clássicos"
+            },
+            {
+              "id": "b",
+              "text": "Tomar o que se sabe como sabido e o que não se sabe como não sabido"
+            },
+            {
+              "id": "c",
+              "text": "Obedecer aos ritos"
+            },
+            {
+              "id": "d",
+              "text": "Vencer debates"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Resposta de Confúcio a Zilu.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No diálogo do *Zhuangzi* sobre os peixes, quem objeta «você não é peixe; como sabe que os peixes estão alegres?»",
+          "options": [
+            {
+              "id": "a",
+              "text": "Confúcio"
+            },
+            {
+              "id": "b",
+              "text": "Huizi"
+            },
+            {
+              "id": "c",
+              "text": "Mêncio"
+            },
+            {
+              "id": "d",
+              "text": "Laozi"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Huizi (Hui Shi), amigo de Zhuangzi.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.013",
+          "type": "MULTIPLE_CHOICE",
+          "promptMarkdown": "Quais são *pramāṇa* no *Nyāya-sūtra*? (marque todas as corretas)",
+          "options": [
+            {
+              "id": "a",
+              "text": "Percepção"
+            },
+            {
+              "id": "b",
+              "text": "Comparação (analogia)"
+            },
+            {
+              "id": "c",
+              "text": "Testemunho"
+            },
+            {
+              "id": "d",
+              "text": "Intuição mística"
+            }
+          ],
+          "answerKey": [
+            "a",
+            "b",
+            "c"
+          ],
+          "explanationMarkdown": "Percepção, inferência, comparação e testemunho.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A fórmula *tat tvam asi* aparece em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "*Nyāya-sūtra* 1.1.3"
+            },
+            {
+              "id": "b",
+              "text": "*Chāndogya Upaniṣad*, Livro 6"
+            },
+            {
+              "id": "c",
+              "text": "*Analectos* 15.24"
+            },
+            {
+              "id": "d",
+              "text": "*Zhuangzi*, cap. 17"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o refrão do diálogo entre Uddālaka e Śvetaketu.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Hountondji critica a etnofilosofia principalmente porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ela é escrita em francês"
+            },
+            {
+              "id": "b",
+              "text": "Trata a filosofia como visão de mundo coletiva e implícita, misturando antropologia e filosofia"
+            },
+            {
+              "id": "c",
+              "text": "Ela rejeita a tradição"
+            },
+            {
+              "id": "d",
+              "text": "Ela é ateia"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Para Hountondji, filosofia é discurso explícito de autores que discutem entre si.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O sábio filósofo, na distinção de Odera Oruka, é aquele que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Transmite a sabedoria aceita"
+            },
+            {
+              "id": "b",
+              "text": "Examina criticamente as crenças aceitas e as julga pela razão"
+            },
+            {
+              "id": "c",
+              "text": "Tem diploma universitário"
+            },
+            {
+              "id": "d",
+              "text": "Escreve tratados"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O sábio popular transmite; o sábio filósofo examina.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.017",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Segundo Russell, quando um campo de perguntas passa a admitir respostas seguras, ele tende a se separar da filosofia e virar ciência.",
+          "answerKey": true,
+          "explanationMarkdown": "Cap. XV de *Os problemas da filosofia*.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.final.018",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O princípio de caridade manda atribuir ao autor a melhor tese possível, mesmo que o texto não a permita.",
+          "answerKey": false,
+          "explanationMarkdown": "A caridade escolhe a leitura mais forte entre as que o texto permite.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

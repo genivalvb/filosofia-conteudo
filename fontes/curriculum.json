@@ -1,0 +1,151 @@
+{
+  "fileType": "curriculum",
+  "curriculumVersion": "0.1",
+  "course": {
+    "id": "course.jornada",
+    "title": "Filosofia — Jornada do Pensamento",
+    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém apenas o lote piloto (F01), em revisão.",
+    "disclaimer": "Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."
+  },
+  "axes": [
+    {
+      "id": "axis.i",
+      "code": "I",
+      "title": "Fundamentos históricos",
+      "description": "A história da filosofia como história de problemas, autores e tradições, das origens à modernidade.",
+      "sequence": 1,
+      "disciplineIds": [
+        "disc.f01"
+      ],
+      "reviewStatus": "IN_REVIEW"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "comp.c01",
+      "code": "C01",
+      "title": "Compreender a história da Filosofia",
+      "description": "Situar autores, obras e problemas no seu contexto histórico e reconhecer continuidades e rupturas entre períodos.",
+      "primaryDimension": "KNOWLEDGE"
+    },
+    {
+      "id": "comp.c02",
+      "code": "C02",
+      "title": "Identificar períodos e escolas filosóficas",
+      "description": "Reconhecer períodos, escolas e tradições, inclusive fora da Europa, e o que as caracteriza.",
+      "primaryDimension": "KNOWLEDGE"
+    },
+    {
+      "id": "comp.c03",
+      "code": "C03",
+      "title": "Interpretar obras fundamentais",
+      "description": "Ler textos filosóficos primários e reconstruir seu sentido, sua estrutura e seus argumentos com fidelidade.",
+      "primaryDimension": "INTERPRETATION"
+    },
+    {
+      "id": "comp.c04",
+      "code": "C04",
+      "title": "Compreender conceitos filosóficos complexos",
+      "description": "Definir, distinguir e aplicar conceitos centrais das diferentes áreas da filosofia.",
+      "primaryDimension": "KNOWLEDGE"
+    },
+    {
+      "id": "comp.c05",
+      "code": "C05",
+      "title": "Construir argumentos logicamente consistentes",
+      "description": "Formular argumentos com premissas explícitas, conclusão clara e ligação lógica entre elas.",
+      "primaryDimension": "ARGUMENTATION"
+    },
+    {
+      "id": "comp.c06",
+      "code": "C06",
+      "title": "Identificar falácias e contradições",
+      "description": "Reconhecer erros de raciocínio, ambiguidades e incoerências em argumentos próprios e alheios.",
+      "primaryDimension": "CRITICAL_ANALYSIS"
+    },
+    {
+      "id": "comp.c07",
+      "code": "C07",
+      "title": "Comparar sistemas filosóficos",
+      "description": "Comparar posições, autores e tradições sobre um mesmo problema, apontando semelhanças e diferenças relevantes.",
+      "primaryDimension": "CRITICAL_ANALYSIS"
+    },
+    {
+      "id": "comp.c08",
+      "code": "C08",
+      "title": "Analisar problemas éticos, políticos e metafísicos",
+      "description": "Examinar problemas centrais dessas áreas e as principais respostas oferecidas a eles.",
+      "primaryDimension": "CRITICAL_ANALYSIS"
+    },
+    {
+      "id": "comp.c09",
+      "code": "C09",
+      "title": "Examinar concepções de conhecimento",
+      "description": "Analisar teorias sobre o que é conhecer, justificar e duvidar.",
+      "primaryDimension": "INTERPRETATION"
+    },
+    {
+      "id": "comp.c10",
+      "code": "C10",
+      "title": "Compreender perspectivas sobre religião e ciência",
+      "description": "Compreender, sem pressupor resposta correta, as principais posições filosóficas sobre religião e sobre ciência.",
+      "primaryDimension": "INTERPRETATION"
+    },
+    {
+      "id": "comp.c11",
+      "code": "C11",
+      "title": "Formular hipóteses e teses",
+      "description": "Delimitar um problema e enunciar uma tese própria, com escopo definido.",
+      "primaryDimension": "INTELLECTUAL_PRODUCTION"
+    },
+    {
+      "id": "comp.c12",
+      "code": "C12",
+      "title": "Defender posições racionalmente",
+      "description": "Sustentar uma posição com razões, sem recorrer a autoridade ou retórica no lugar de argumento.",
+      "primaryDimension": "ARGUMENTATION"
+    },
+    {
+      "id": "comp.c13",
+      "code": "C13",
+      "title": "Considerar objeções",
+      "description": "Formular a objeção mais forte à própria posição e responder a ela.",
+      "primaryDimension": "CRITICAL_ANALYSIS"
+    },
+    {
+      "id": "comp.c14",
+      "code": "C14",
+      "title": "Produzir ensaios filosóficos",
+      "description": "Escrever ensaios com problema, tese, argumentação, objeções e referências.",
+      "primaryDimension": "INTELLECTUAL_PRODUCTION"
+    },
+    {
+      "id": "comp.c15",
+      "code": "C15",
+      "title": "Desenvolver pensamento independente e fundamentado",
+      "description": "Pensar por conta própria a partir das fontes, com rigor e honestidade intelectual.",
+      "primaryDimension": "INTELLECTUAL_PRODUCTION"
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "title": "Compreensão",
+      "description": "Conhecer períodos, autores, conceitos e obras."
+    },
+    {
+      "level": 2,
+      "title": "Análise",
+      "description": "Comparar posições, reconstruir e criticar argumentos."
+    },
+    {
+      "level": 3,
+      "title": "Produção intelectual",
+      "description": "Formular e defender teses próprias, enfrentando objeções."
+    }
+  ],
+  "recommendedSequence": [
+    "disc.f01"
+  ],
+  "prerequisites": []
+}

@@ -1,0 +1,564 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f01.m03",
+    "title": "Como ler, resumir e anotar um texto filosófico",
+    "description": "Leitura em camadas, localizadores canônicos, reconstrução de argumentos com caridade, formas de registro e honestidade intelectual, a partir do *Eutífron* de Platão e das cartas de Sêneca.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f01.m03.u01",
+        "title": "Ler um texto filosófico: problema, tese e argumento",
+        "level": 1,
+        "estimatedMinutes": 250,
+        "learningObjectives": [
+          "Aplicar um roteiro de leitura em camadas a um texto filosófico.",
+          "Identificar no *Eutífron* o problema, as definições propostas e as razões para rejeitá-las.",
+          "Usar localizadores canônicos (Stephanus, Bekker, AT, Akademie) para citar textos clássicos."
+        ],
+        "theoryMarkdown": "### Ler devagar, ler várias vezes\n\nTextos filosóficos raramente se entregam numa primeira leitura. Não é defeito de quem lê: são textos que argumentam, retomam objeções, usam termos em sentido técnico e muitas vezes respondem a outros textos que não citam. Por isso vale ler em **camadas**:\n\n1. **Leitura de reconhecimento**: de uma vez, sem parar, para saber do que se trata, quem fala (num diálogo, há personagens) e como o texto está dividido.\n2. **Leitura analítica**: devagar, perguntando em cada parte: qual é o **problema** (a pergunta que move o texto)? Qual é a **tese** (a resposta proposta)? Quais são as **razões** (os argumentos)? Que **objeções** aparecem e como são respondidas?\n3. **Leitura crítica**: só depois de reconstruir o texto com fidelidade, perguntar se os argumentos funcionam, o que pressupõem e o que deixam de fora.\n\nUm erro comum é pular para a terceira camada: discordar (ou concordar) antes de ter entendido. Outro é confundir as vozes. Num diálogo de Platão, nem tudo o que um personagem diz é tese de Platão; às vezes uma definição é proposta justamente para ser refutada.\n\n### Localizadores canônicos\n\nTextos clássicos são citados por sistemas de numeração que não dependem da edição. Assim, «*Eutífron* 10a» indica o mesmo lugar em qualquer tradução que traga a margem.\n\n- **Platão**: paginação de Stephanus (edição de Henri Estienne, 1578), número da página e letra da seção: *Apologia* 21d.\n- **Aristóteles**: paginação de Bekker (edição de 1831), página, coluna e linha: *Metafísica* 982b12.\n- **Descartes**: edição de Adam e Tannery (AT), volume e página: AT VII 22.\n- **Kant**: edição da Academia (Akademie-Ausgabe, AA), volume e página; a *Crítica da razão pura* usa A e B para a primeira e a segunda edição.\n- Muitos textos antigos e de outras tradições usam livro, capítulo e verso: *Analectos* 2.17; *Chāndogya Upaniṣad* 6.8.7.\n\nAo fazer anotações, registre sempre o localizador. É o que permite voltar ao texto e o que permite a outra pessoa conferir o que você afirma.\n\n### O *Eutífron* como exercício\n\nO *Eutífron* é um diálogo curto, situado pouco antes do julgamento de Sócrates. Eutífron vai processar o próprio pai, que deixou morrer um trabalhador que havia matado um escravo, e está seguro de que isso é piedoso. Sócrates, acusado de impiedade, pede-lhe então que diga **o que é o piedoso**, uma única característica que faça de todas as coisas piedosas piedosas.\n\nO diálogo é uma sequência de definições propostas e examinadas. Eutífron primeiro dá um exemplo (o que ele está fazendo) em vez de uma definição; depois propõe que piedoso é o que é caro aos deuses; corrigido, propõe que é o que **todos** os deuses amam; mais adiante, que é uma parte do justo, ligada ao cuidado com os deuses, e por fim que é uma espécie de comércio de pedidos e oferendas. Cada definição esbarra numa dificuldade, e o diálogo termina sem resposta, com Eutífron saindo apressado. Esse final em aporia é típico de vários diálogos curtos de Platão.\n\nLer o *Eutífron* com o roteiro acima é um bom treino: o problema está explícito (o que é o piedoso?), as teses são numeradas pelo próprio movimento do diálogo, e as razões contra cada uma são localizáveis.",
+        "concepts": [
+          {
+            "id": "concept.f01.leitura-em-camadas",
+            "term": "Leitura em camadas",
+            "definitionMarkdown": "Roteiro de leitura em três passagens: reconhecimento, análise (problema, tese, razões, objeções) e crítica."
+          },
+          {
+            "id": "concept.f01.localizador-canonico",
+            "term": "Localizador canônico",
+            "definitionMarkdown": "Sistema de referência independente da edição (Stephanus, Bekker, AT, Akademie, livro e capítulo) usado para citar textos clássicos."
+          },
+          {
+            "id": "concept.f01.definicao-exemplo",
+            "term": "Definição e exemplo",
+            "definitionMarkdown": "Distinção socrática: um exemplo mostra um caso; uma definição diz o que torna todos os casos daquilo o que são."
+          }
+        ],
+        "examplesMarkdown": "- «Coragem é não fugir da batalha» (exemplo de um caso) versus «coragem é a disposição de enfrentar o perigo quando há razão para isso» (proposta de definição). A segunda pode ser testada com contraexemplos; a primeira nem chega a responder à pergunta.\n- Citar «Platão disse que piedoso é o que os deuses amam» é um erro de leitura: no *Eutífron*, quem propõe isso é Eutífron, e Sócrates o refuta.",
+        "reflectionQuestions": [
+          "Que diferença faz, para a sua leitura, saber que o *Eutífron* se passa pouco antes do julgamento de Sócrates?",
+          "Por que um exemplo não basta como resposta à pergunta «o que é X?»",
+          "Qual das camadas de leitura você costuma pular?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.eutifron.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.platao.apologia.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f01.m03.u01.01",
+            "promptMarkdown": "Quais são as três camadas de leitura propostas?",
+            "answerHintMarkdown": "Reconhecimento, análise (problema, tese, razões, objeções) e crítica."
+          },
+          {
+            "id": "rp.f01.m03.u01.02",
+            "promptMarkdown": "O que indica «*Metafísica* 982b12»?",
+            "answerHintMarkdown": "Paginação de Bekker: página 982, coluna b, linha 12."
+          },
+          {
+            "id": "rp.f01.m03.u01.03",
+            "promptMarkdown": "Qual é a pergunta que move o *Eutífron*?",
+            "answerHintMarkdown": "O que é o piedoso, a característica que torna piedosas todas as coisas piedosas."
+          },
+          {
+            "id": "rp.f01.m03.u01.04",
+            "promptMarkdown": "Por que a primeira resposta de Eutífron não satisfaz Sócrates?",
+            "answerHintMarkdown": "Porque é um exemplo, não uma definição."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f01.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f01.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler o Eutífron em duas camadas",
+            "description": "Leitura integral do *Eutífron* (2a–16a), primeiro de reconhecimento e depois analítica.",
+            "pedagogicalObjective": "Aplicar o roteiro de leitura em camadas a um diálogo completo.",
+            "instructionsMarkdown": "- Primeira leitura: de uma vez, anotando só quem fala e onde muda o assunto.\n- Segunda leitura: devagar, marcando cada definição proposta e o localizador onde aparece.\n- No caderno, faça um resumo de leitura com a situação inicial, as definições e o final.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.eutifron.integral"
+            ],
+            "completionCriteria": "Resumo de leitura com a situação, as definições com localizadores e o final.",
+            "expectedOutcome": "Visão estruturada do diálogo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u01.t02",
+            "type": "INTERPRETATION",
+            "title": "Montar a tabela de definições",
+            "description": "Quadro das definições de piedoso e das objeções a cada uma.",
+            "pedagogicalObjective": "Separar tese e razões contra a tese em cada etapa de um diálogo.",
+            "instructionsMarkdown": "- Para cada definição de piedoso proposta por Eutífron, registre: a formulação, o localizador, a objeção de Sócrates e se Eutífron a aceita.\n- Registre no caderno como nota (lista com um item por definição).",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f01.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Depende da leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.eutifron.integral"
+            ],
+            "completionCriteria": "Nota com todas as definições, localizadores e objeções.",
+            "expectedOutcome": "Mapa das teses e objeções do diálogo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u01.t03",
+            "type": "CONCEPT_STUDY",
+            "title": "Praticar localizadores canônicos",
+            "description": "Exercício de citação com localizadores.",
+            "pedagogicalObjective": "Fixar os sistemas de localização usados no curso.",
+            "instructionsMarkdown": "- Escreva cinco citações curtas (paráfrases bastam) dos textos já lidos na disciplina, cada uma com o localizador canônico correto.\n- Explique, para uma delas, como encontrá-la numa tradução diferente da sua.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 30,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.apologia.integral"
+            ],
+            "completionCriteria": "Nota com cinco paráfrases localizadas e a explicação.",
+            "expectedOutcome": "Uso correto dos localizadores canônicos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação com questões objetivas e interpretação de texto.",
+            "pedagogicalObjective": "Verificar a leitura do *Eutífron* e o uso de localizadores.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f01.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação usa a tabela de definições."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de leitura estruturada.",
+            "completionRequires": {
+              "assessmentId": "asmt.f01.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f01.m03.u02",
+        "title": "Reconstruir argumentos com caridade: o dilema de Eutífron",
+        "level": 1,
+        "estimatedMinutes": 200,
+        "learningObjectives": [
+          "Reconstruir um argumento em forma padrão, com premissas explícitas e implícitas.",
+          "Aplicar o princípio de caridade interpretativa.",
+          "Reconstruir o chamado dilema de Eutífron (10a) e reconhecer que suas respostas são debatidas."
+        ],
+        "theoryMarkdown": "### Reconstruir antes de avaliar\n\nReconstruir um argumento é reescrevê-lo de modo que suas partes fiquem visíveis: as **premissas** numeradas, uma por linha, e a **conclusão** depois delas. Num texto real, os argumentos vêm misturados com exemplos, digressões e retórica; algumas premissas nem são ditas, porque o autor as considera óbvias. Essas são as **premissas implícitas**, e explicitá-las é parte do trabalho.\n\nA reconstrução é uma tarefa de interpretação, não de avaliação. Você ainda não está perguntando se o argumento é bom, mas o que ele diz. Por isso vale o **princípio de caridade**: entre as leituras possíveis de um texto, prefira a que torna o argumento mais forte e mais coerente com o resto do que o autor sustenta, desde que o texto a permita. A caridade não é gentileza; é condição de uma crítica que valha a pena. Refutar uma versão fraca de um argumento (o chamado «espantalho») não mostra nada sobre a versão forte.\n\n### Um roteiro\n\n1. Encontre a **conclusão**: o que o trecho quer estabelecer? Indicadores como «logo», «portanto», «segue-se que» ajudam.\n2. Encontre as **razões** dadas para ela: indicadores como «porque», «pois», «dado que».\n3. Escreva tudo em frases completas e independentes do contexto.\n4. Pergunte: a conclusão se segue dessas razões? Se faltar um passo, acrescente a **premissa implícita** mais plausível que o autor aceitaria.\n5. Confira com o texto: a reconstrução diz algo que o autor não diria? Se sim, ajuste.\n\n### O dilema de Eutífron\n\nEm *Eutífron* 10a, depois que Eutífron propõe que o piedoso é aquilo que todos os deuses amam, Sócrates faz a pergunta que ficou famosa: **o piedoso é amado pelos deuses porque é piedoso, ou é piedoso porque é amado pelos deuses?** Eutífron aceita a primeira alternativa. Sócrates então argumenta, numa passagem difícil (10a–11b), que, se os deuses amam o piedoso **porque** ele é piedoso, ser amado pelos deuses não pode ser aquilo que o torna piedoso; é apenas algo que lhe acontece. A definição teria indicado uma propriedade do piedoso, mas não a sua essência.\n\nUma reconstrução simplificada:\n\n1. Se ser piedoso fosse o mesmo que ser amado pelos deuses, o piedoso seria piedoso porque é amado.\n2. Mas (como Eutífron admitiu) os deuses amam o piedoso porque ele é piedoso.\n3. Não pode valer, ao mesmo tempo, que X é amado porque é piedoso e que X é piedoso porque é amado (premissa implícita: a relação de explicação não é circular).\n4. Logo, ser piedoso não é o mesmo que ser amado pelos deuses.\n\nEssa estrutura, generalizada, é chamada de **dilema de Eutífron** e reaparece na filosofia da religião e na ética: os valores dependem de uma vontade (divina, ou de qualquer autoridade), ou essa vontade reconhece valores que existem independentemente dela? Há respostas para os dois lados e posições que recusam o dilema (por exemplo, as que identificam o bem com a natureza de Deus, e não com sua vontade). Essas respostas são estudadas na Filosofia da Religião e na Ética; aqui o objetivo é só reconstruir com fidelidade.",
+        "concepts": [
+          {
+            "id": "concept.f01.premissa-implicita",
+            "term": "Premissa implícita",
+            "definitionMarkdown": "Premissa não dita no texto, mas necessária para a conclusão se seguir e que o autor plausivelmente aceitaria."
+          },
+          {
+            "id": "concept.f01.principio-caridade",
+            "term": "Princípio de caridade",
+            "definitionMarkdown": "Regra de interpretação: entre as leituras que o texto permite, preferir a que torna o argumento mais forte e coerente."
+          },
+          {
+            "id": "concept.f01.espantalho",
+            "term": "Falácia do espantalho",
+            "definitionMarkdown": "Atacar uma versão enfraquecida de um argumento no lugar do argumento real."
+          },
+          {
+            "id": "concept.f01.dilema-eutifron",
+            "term": "Dilema de Eutífron",
+            "definitionMarkdown": "Pergunta de *Eutífron* 10a: o piedoso é amado pelos deuses porque é piedoso, ou é piedoso porque é amado? Generalizada, pergunta se valores dependem de uma vontade."
+          }
+        ],
+        "examplesMarkdown": "- Texto: «Não devemos confiar nesse estudo, pois foi financiado por uma empresa interessada no resultado.» Premissa implícita: estudos financiados por partes interessadas tendem a ser enviesados. Explicitá-la permite discuti-la (às vezes é verdadeira, às vezes não).\n- Leitura não caridosa: «Kant diz que devemos obedecer a qualquer ordem.» Leitura caridosa: Kant distingue o uso privado, que pode ser limitado, do uso público, que deve ser livre.",
+        "reflectionQuestions": [
+          "Lembre uma discussão em que alguém atacou um espantalho da sua posição. Como seria a versão forte?",
+          "A estrutura do dilema de Eutífron se aplica a regras de uma empresa ou de uma família? Como?",
+          "A caridade interpretativa tem limite? Quando uma leitura deixa de ser caridosa e passa a ser infiel ao texto?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.eutifron.10a",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.eutifron.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f01.m03.u02.01",
+            "promptMarkdown": "O que é uma premissa implícita?",
+            "answerHintMarkdown": "Premissa não dita, necessária para a conclusão se seguir, que o autor plausivelmente aceitaria."
+          },
+          {
+            "id": "rp.f01.m03.u02.02",
+            "promptMarkdown": "Formule o dilema de Eutífron.",
+            "answerHintMarkdown": "O piedoso é amado pelos deuses porque é piedoso, ou é piedoso porque é amado? (10a)"
+          },
+          {
+            "id": "rp.f01.m03.u02.03",
+            "promptMarkdown": "Por que a caridade interpretativa é condição de uma boa crítica?",
+            "answerHintMarkdown": "Porque refutar uma versão fraca (espantalho) nada mostra sobre a versão forte."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f01.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f01.m03.u02.t01",
+            "type": "READING",
+            "title": "Reler Eutífron 9e–11b",
+            "description": "Leitura atenta da passagem do dilema.",
+            "pedagogicalObjective": "Ler devagar uma passagem argumentativa difícil.",
+            "instructionsMarkdown": "- Releia 9e–11b, duas vezes.\n- No caderno, faça um resumo de leitura marcando a pergunta de 10a, a resposta de Eutífron e cada passo de Sócrates até 11b.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.eutifron.10a"
+            ],
+            "completionCriteria": "Resumo de leitura com a pergunta, a resposta e os passos.",
+            "expectedOutcome": "Leitura detalhada da passagem.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento de Sócrates",
+            "description": "Reconstrução em forma padrão de 10a–11b.",
+            "pedagogicalObjective": "Aplicar o roteiro de reconstrução com premissas implícitas.",
+            "instructionsMarkdown": "- Reconstrua o argumento com suas palavras, em premissas numeradas e conclusão.\n- Marque qual premissa é implícita.\n- Compare com a reconstrução do texto da unidade: o que a sua acrescenta ou corrige?\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f01.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Depende da releitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.eutifron.10a"
+            ],
+            "completionCriteria": "Argumento registrado com premissas, premissa implícita marcada e comparação.",
+            "expectedOutcome": "Reconstrução fiel e explícita.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Encontrar premissas implícitas",
+            "description": "Exercício com argumentos do cotidiano.",
+            "pedagogicalObjective": "Treinar a identificação de premissas implícitas e de espantalhos.",
+            "instructionsMarkdown": "- Recolha três argumentos curtos de jornais, redes sociais ou conversas.\n- Para cada um, escreva a conclusão, as premissas explícitas e a premissa implícita mais plausível.\n- Para um deles, escreva uma versão espantalho e a versão caridosa.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Nota com os três argumentos analisados e o par espantalho/caridosa.",
+            "expectedOutcome": "Domínio prático da reconstrução.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação com questões objetivas e interpretação de texto.",
+            "pedagogicalObjective": "Verificar a capacidade de reconstruir argumentos com caridade.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f01.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de reconstrução de argumentos.",
+            "completionRequires": {
+              "assessmentId": "asmt.f01.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f01.m03.u03",
+        "title": "Resumo, fichamento e caderno filosófico",
+        "level": 1,
+        "estimatedMinutes": 160,
+        "learningObjectives": [
+          "Distinguir resumo, fichamento (citação, paráfrase, comentário) e mapa de argumento.",
+          "Explicar o conselho de Sêneca sobre ler poucos autores a fundo e transformar o que se lê.",
+          "Aplicar regras de honestidade intelectual: distinguir citação, paráfrase e ideia própria, sempre com a fonte."
+        ],
+        "theoryMarkdown": "### Por que anotar\n\nQuem lê filosofia sem escrever esquece depressa e, pior, tende a confundir o que leu com o que pensou. Anotar é uma forma de pensar com o texto: obriga a decidir o que é central, a reformular com as próprias palavras e a perceber o que não se entendeu. O caderno deste aplicativo existe para isso.\n\n### Três formas de registro\n\n- **Resumo**: reconstrói, com suas palavras e de forma bem mais curta, o problema, a tese e os argumentos de um texto, na ordem do texto ou na ordem lógica. Um bom resumo não traz opinião; pode ser conferido por quem leu o original.\n- **Fichamento**: registra trechos específicos com o localizador e separa, de modo visível, três coisas: a **citação** (as palavras do autor, entre aspas), a **paráfrase** (a ideia do autor com suas palavras) e o **comentário** (o que você pensa sobre ela). Misturar as três é a origem da maioria dos plágios involuntários.\n- **Mapa de argumento**: apresenta premissas e conclusão, com setas ou numeração, como você fez nas unidades anteriores.\n\n### Sêneca: poucos livros, bem digeridos\n\nO filósofo estoico Sêneca, nas *Cartas a Lucílio* (século I), dá dois conselhos que continuam atuais. Na carta 2, adverte contra ler muitos autores e livros de toda espécie de modo dispersivo: quem está em toda parte não está em lugar nenhum, e o alimento que não se fixa não nutre. É melhor demorar-se em poucos autores e, de cada leitura, retirar uma ideia para meditar no dia.\n\nNa carta 84, compara a leitura ao trabalho das abelhas, que recolhem o néctar de muitas flores e o transformam em mel. Quem lê deve separar o que recolheu e depois, pelo próprio esforço, fundi-lo num produto que seja seu, de modo que se veja de onde veio sem que seja mera cópia. A imagem corrige a primeira carta: não se trata de ler pouco por ler pouco, mas de transformar o que se lê.\n\nO historiador Pierre Hadot, cuja obra está entre as leituras complementares, insistiu que na Antiguidade a filosofia era antes de tudo um **modo de vida**, e que práticas como a releitura, a anotação e a meditação diária faziam parte dela. O caderno filosófico continua essa tradição, sem precisar aderir às doutrinas estoicas.\n\n### Honestidade intelectual\n\nAlgumas regras simples valem para todo o curso:\n\n1. Toda citação literal vai entre aspas, com autor, obra e localizador.\n2. Paráfrase também tem fonte: reformular não torna a ideia sua.\n3. Sua opinião aparece marcada como sua («penso que», «a meu ver», ou uma seção «comentário»).\n4. Citações de obras protegidas por direito autoral devem ser curtas; o resto é paráfrase.\n5. Quando não tiver certeza da fonte, diga que não tem certeza em vez de inventar.\n\nSeguir essas regras não é formalidade: é o que permite que outra pessoa confira o que você diz, que é a base de qualquer discussão filosófica.",
+        "concepts": [
+          {
+            "id": "concept.f01.resumo",
+            "term": "Resumo",
+            "definitionMarkdown": "Reconstrução breve, com as próprias palavras, do problema, da tese e dos argumentos de um texto, sem opinião."
+          },
+          {
+            "id": "concept.f01.fichamento",
+            "term": "Fichamento",
+            "definitionMarkdown": "Registro de trechos com localizador que separa citação, paráfrase e comentário."
+          },
+          {
+            "id": "concept.f01.parafrase",
+            "term": "Paráfrase",
+            "definitionMarkdown": "Ideia de um autor reformulada com as próprias palavras; continua exigindo a indicação da fonte."
+          },
+          {
+            "id": "concept.f01.honestidade-intelectual",
+            "term": "Honestidade intelectual",
+            "definitionMarkdown": "Conjunto de práticas que permite conferir o que se afirma: indicar fontes, marcar citações e opiniões, admitir incerteza."
+          }
+        ],
+        "examplesMarkdown": "Um fichamento de *Apologia* 38a poderia ser:\n\n- **Citação** (curta, de tradução de domínio público ou com indicação da tradução): a vida sem exame não é digna de ser vivida (38a).\n- **Paráfrase**: para Sócrates, uma vida em que não se examinam as próprias opiniões e escolhas perde aquilo que a torna propriamente humana.\n- **Comentário**: a frase parece exigente demais para quem vive em condições duras; seria possível uma vida boa sem exame filosófico? Retomar na unidade sobre o valor da filosofia.",
+        "reflectionQuestions": [
+          "Qual das três formas de registro você mais usa? Qual menos?",
+          "O conselho da carta 2 (ler poucos autores) combina com um curso de filosofia que apresenta muitos autores? Como conciliar?",
+          "Já confundiu, numa anotação sua, uma ideia sua com a de um autor? Como evitar?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.seneca.cartas.2-84",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.hadot.filosofia-antiga.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f01.m03.u03.01",
+            "promptMarkdown": "Qual a diferença entre resumo e fichamento?",
+            "answerHintMarkdown": "Resumo reconstrói o texto todo sem opinião; fichamento registra trechos com localizador e separa citação, paráfrase e comentário."
+          },
+          {
+            "id": "rp.f01.m03.u03.02",
+            "promptMarkdown": "Que imagem Sêneca usa na carta 84?",
+            "answerHintMarkdown": "A das abelhas que recolhem néctar de muitas flores e o transformam em mel."
+          },
+          {
+            "id": "rp.f01.m03.u03.03",
+            "promptMarkdown": "Paráfrase precisa de fonte? Por quê?",
+            "answerHintMarkdown": "Sim: reformular não torna a ideia sua."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f01.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f01.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler as cartas 2 e 84 de Sêneca",
+            "description": "Leitura das *Cartas a Lucílio* 2 e 84.",
+            "pedagogicalObjective": "Conhecer uma reflexão antiga sobre como ler.",
+            "instructionsMarkdown": "- Leia as cartas 2 e 84.\n- No caderno, faça um resumo de leitura de cada uma (até 150 palavras cada), sem opinião.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.seneca.cartas.2-84"
+            ],
+            "completionCriteria": "Dois resumos de leitura registrados.",
+            "expectedOutcome": "Resumos fiéis das duas cartas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u03.t02",
+            "type": "SUMMARY",
+            "title": "Fazer um fichamento completo",
+            "description": "Fichamento de uma passagem já lida na disciplina.",
+            "pedagogicalObjective": "Praticar a separação entre citação, paráfrase e comentário.",
+            "instructionsMarkdown": "- Escolha uma passagem de um texto já lido (*Apologia*, *Teeteto*, Russell, Kant ou Sêneca).\n- Faça um fichamento com as três partes visivelmente separadas e o localizador.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f01.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Usa a leitura de Sêneca como modelo."
+              }
+            ],
+            "referenceIds": [
+              "ref.seneca.cartas.2-84"
+            ],
+            "completionCriteria": "Fichamento registrado com citação, paráfrase, comentário e localizador.",
+            "expectedOutcome": "Fichamento que outra pessoa poderia conferir.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u03.t03",
+            "type": "REVIEW",
+            "title": "Revisar o caderno da disciplina",
+            "description": "Revisão das anotações feitas até aqui.",
+            "pedagogicalObjective": "Aplicar as regras de honestidade intelectual às próprias anotações.",
+            "instructionsMarkdown": "- Releia as anotações que você fez nesta disciplina.\n- Verifique se cada citação tem aspas e localizador, se as paráfrases têm fonte e se as opiniões estão marcadas.\n- Corrija o que for preciso e registre no caderno uma reflexão sobre o que mudou (até 200 palavras).",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Anotações revisadas e reflexão registrada.",
+            "expectedOutcome": "Caderno conforme às regras de honestidade intelectual.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f01.m03.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação com questões objetivas e interpretação de texto.",
+            "pedagogicalObjective": "Verificar a compreensão das formas de registro e das regras de honestidade.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f01.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio das práticas de registro.",
+            "completionRequires": {
+              "assessmentId": "asmt.f01.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}
