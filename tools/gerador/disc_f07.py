@@ -43,6 +43,4 @@ fin=A(uid,"Avaliação final — Lógica e Argumentação",[
   "rub.argumento","Qualquer tese e qualquer posição podem obter o nível máximo; avalia-se o raciocínio, não a conclusão.",["c05","c13","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],
  kind="MIXED",rubric="rub.argumento",instr="Avaliação final da disciplina, cobrindo os sete módulos. Responda primeiro às questões objetivas (mínimo de 70%). A última questão, de construção de argumento, substitui o ensaio em F07; depois do envio, os pontos esperados e a rubrica aparecem para a sua autoavaliação.",scope=("DISCIPLINE","disc.f07"))
 dump('assessments/F07/final.json',{"fileType":"assessments","disciplineId":"disc.f07","assessments":[fin]})
-dump('curation.json',{"fileType":"curation","comparativeUnits":["unit.f07.m06.u06"],
- "femaleAuthoredBooks":["book.midgley.encanamento","book.sorjuana.resposta","book.ladd-franklin.algebra","book.stebbing.pensar","book.barcan.modalidades"],
- "notes":"Lotes F01 e F07. Nenhuma unidade de F01 é marcada comparativa (D-4 só se aplica a F07–F13). Em F07, a unidade f07.m06.u06 compara a inferência nyāya e o silogismo aristotélico (IND + EUR); o módulo m06 tem três unidades indianas e duas chinesas além da comparativa."})
+# curation.json: escrito por disc_f02.py (lista unificada dos lotes)

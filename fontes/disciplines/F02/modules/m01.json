@@ -1,0 +1,803 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f02.m01",
+    "title": "Pré-socráticos e a pergunta pela physis",
+    "description": "Os milésios, Xenófanes e Heráclito, Parmênides e Zenão, e as respostas pluralistas e atomistas, com atenção às fontes (fragmentos e testemunhos).",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f02.m01.u01",
+        "title": "Os milésios e a pergunta pela physis",
+        "level": 1,
+        "estimatedMinutes": 160,
+        "learningObjectives": [
+          "Explicar o que significa perguntar pela physis e pela arkhé.",
+          "Distinguir fragmentos e testemunhos como fontes dos pré-socráticos.",
+          "Apresentar as respostas de Tales, Anaximandro e Anaxímenes.",
+          "Interpretar o fragmento B1 de Anaximandro."
+        ],
+        "theoryMarkdown": "### Como conhecemos os pré-socráticos\n\nDos primeiros filósofos gregos não restou nenhuma obra inteira. Conhecemos o que pensaram por **fragmentos** (frases citadas por autores posteriores, supostamente com as próprias palavras) e por **testemunhos** (relatos e resumos de outros autores, como Aristóteles, Teofrasto e Simplício). Na coletânea de Diels e Kranz, os testemunhos recebem a letra A e os fragmentos a letra B: «DK 12 B1» é o fragmento 1 de Anaximandro. Os testemunhos interpretam enquanto relatam: Aristóteles, por exemplo, lê os antigos à luz da sua própria teoria das causas.\n\n### A pergunta\n\nOs pensadores de Mileto, na Jônia, no século VI a.C., perguntaram pela **physis**, a natureza das coisas, e pela **arkhé**, o princípio de onde tudo vem e para onde tudo volta. O que os torna importantes não é tanto a resposta, mas a forma da pergunta: uma explicação geral do mundo por algo que está no próprio mundo, e não pelas ações de deuses com nome e história.\n\n### Três respostas\n\n- **Tales** teria dito que o princípio é a **água**. Aristóteles (*Metafísica* I, 3) diz que ele talvez tenha chegado a isso vendo que o alimento de todas as coisas é úmido e que as sementes têm natureza úmida, mas apresenta isso como conjectura.\n- **Anaximandro** propôs como princípio o **ápeiron**, o ilimitado ou indeterminado, de onde nascem os opostos (quente e frio, seco e úmido). No único fragmento que restou (B1), as coisas «pagam umas às outras pena e reparação pela injustiça, segundo a ordem do tempo»: a linguagem jurídica sugere um equilíbrio entre os opostos. Quanto do fragmento é de Anaximandro, e quanto é paráfrase de Simplício, é discutido.\n- **Anaxímenes** voltou a um elemento determinado, o **ar**, e explicou as outras coisas por **rarefação** e **condensação**: um mecanismo único para a diversidade.\n\n### Mito e razão\n\nA narrativa escolar de uma passagem do «mito ao logos» é hoje vista com cautela: os milésios ainda falam de divino, e os poetas já faziam perguntas gerais. Mas há algo novo na exigência de explicar por princípios gerais e na disposição de discutir as teorias uns dos outros.",
+        "concepts": [
+          {
+            "id": "concept.f02.physis",
+            "term": "Physis",
+            "definitionMarkdown": "A natureza das coisas, objeto da investigação dos primeiros filósofos."
+          },
+          {
+            "id": "concept.f02.arkhe",
+            "term": "Arkhé",
+            "definitionMarkdown": "O princípio de onde as coisas vêm e para onde retornam."
+          },
+          {
+            "id": "concept.f02.fragmento-testemunho",
+            "term": "Fragmento e testemunho",
+            "definitionMarkdown": "Citação supostamente literal (B) e relato ou resumo de outro autor (A), na numeração DK."
+          },
+          {
+            "id": "concept.f02.apeiron",
+            "term": "Ápeiron",
+            "definitionMarkdown": "O ilimitado ou indeterminado, princípio segundo Anaximandro."
+          },
+          {
+            "id": "concept.f02.rarefacao-condensacao",
+            "term": "Rarefação e condensação",
+            "definitionMarkdown": "Mecanismo pelo qual, segundo Anaxímenes, o ar se transforma nas outras coisas."
+          }
+        ],
+        "examplesMarkdown": "- Ler «DK 22 B30» é ler o fragmento 30 de Heráclito (autor 22 na coletânea). Ler «DK 11 A12» é ler um testemunho sobre Tales.\n- Anaxímenes observava que o ar soprado com os lábios apertados sai frio e com a boca aberta sai quente: um exemplo antigo de argumento por experiência cotidiana (o relato vem de testemunhos posteriores).",
+        "reflectionQuestions": [
+          "O que muda quando se explica o mundo por um princípio impessoal, e não por deuses com história?",
+          "Por que o ápeiron, sendo indeterminado, seria melhor candidato a princípio do que a água?",
+          "Que cuidados exige ler um filósofo apenas pelo relato de outro?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.metafisica.a3",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.dk.milesios",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.krs.presocraticos",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m01.u01.01",
+            "promptMarkdown": "O que é a arkhé?",
+            "answerHintMarkdown": "O princípio de onde as coisas vêm e para onde retornam."
+          },
+          {
+            "id": "rp.f02.m01.u01.02",
+            "promptMarkdown": "O que distingue fragmento de testemunho?",
+            "answerHintMarkdown": "O fragmento é citação supostamente literal; o testemunho é relato de outro autor."
+          },
+          {
+            "id": "rp.f02.m01.u01.03",
+            "promptMarkdown": "Qual é o princípio segundo Anaximandro?",
+            "answerHintMarkdown": "O ápeiron, o ilimitado ou indeterminado."
+          },
+          {
+            "id": "rp.f02.m01.u01.04",
+            "promptMarkdown": "Como Anaxímenes explica a diversidade?",
+            "answerHintMarkdown": "Por rarefação e condensação do ar."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler Metafísica I, 3 e os testemunhos dos milésios",
+            "description": "Leitura de Aristóteles sobre os primeiros filósofos e dos textos DK 11–13.",
+            "pedagogicalObjective": "Conhecer as fontes sobre os milésios.",
+            "instructionsMarkdown": "- Leia *Metafísica* I, 3 (a parte sobre Tales e os primeiros filósofos) e os testemunhos e o fragmento B1 de Anaximandro numa tradução com a numeração DK.\n- No caderno, faça um resumo de leitura: a tese de cada milésio e a fonte em que ela aparece.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.metafisica.a3",
+              "ref.dk.milesios"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento das teses e das fontes.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c03"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u01.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar o fragmento de Anaximandro",
+            "description": "Interpretação do fragmento B1.",
+            "pedagogicalObjective": "Exercitar a leitura cuidadosa de um fragmento.",
+            "instructionsMarkdown": "- Escreva de meia a uma página sobre o fragmento B1: que imagem ele usa, que relação sugere entre os opostos e o que se perde por não termos o contexto.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.dk.milesios"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Leitura atenta de um fragmento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u01.t03",
+            "type": "REFLECTION",
+            "title": "Mito e razão",
+            "description": "Reflexão sobre a narrativa «do mito ao logos».",
+            "pedagogicalObjective": "Avaliar criticamente uma narrativa historiográfica.",
+            "instructionsMarkdown": "- Compare a explicação de um fenômeno natural num mito que você conheça com a de um milésio.\n- Diga o que há de novo nos milésios e por que a narrativa «do mito ao logos» exige cautela.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 35,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.krs.presocraticos"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Olhar crítico sobre a historiografia.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar o conhecimento dos milésios e das fontes.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio do conteúdo.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c01"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m01.u02",
+        "title": "Xenófanes e Heráclito: crítica dos deuses, logos e mudança",
+        "level": 1,
+        "estimatedMinutes": 170,
+        "learningObjectives": [
+          "Apresentar a crítica de Xenófanes ao antropomorfismo dos deuses.",
+          "Interpretar fragmentos de Heráclito sobre o logos, o fogo e a unidade dos opostos.",
+          "Discutir o problema de autenticidade do fragmento do rio (B12 e B91)."
+        ],
+        "theoryMarkdown": "### Xenófanes\n\nXenófanes de Cólofon critica a imagem dos deuses nos poetas. Homero e Hesíodo, diz ele (B11), atribuíram aos deuses tudo o que entre os humanos é vergonhoso: roubo, adultério, engano. E observa (B15, B16) que os etíopes fazem deuses de nariz chato e pele escura, e os trácios deuses de olhos azuis e cabelos ruivos; se bois e cavalos tivessem mãos, desenhariam deuses com forma de bois e cavalos. A crítica não é ateísmo: Xenófanes propõe um deus único e diferente dos mortais. O ponto filosófico é mostrar como projetamos nossas características no que concebemos.\n\n### Heráclito: o logos\n\nHeráclito de Éfeso escreve em frases densas, que já na Antiguidade lhe valeram o apelido de «obscuro». No fragmento B1, ele diz que os homens não compreendem o **logos** que ele expõe, embora todas as coisas aconteçam segundo ele. Em B50: «ouvindo não a mim, mas ao logos, é sábio concordar que todas as coisas são uma». *Logos* pode significar palavra, discurso, razão, medida, proporção; a tradução é parte da interpretação.\n\n### Fogo, guerra e unidade dos opostos\n\nO cosmos, diz B30, não foi feito por deus nem por homem: sempre foi, é e será **fogo** sempre vivo, que se acende e se apaga com medida. Em B53, a **guerra** é pai de todas as coisas. Os opostos (dia e noite, caminho para cima e para baixo) formam uma unidade em tensão: a estabilidade do mundo é a de um equilíbrio de forças.\n\n### O rio\n\nDois fragmentos falam do rio. B12: sobre os que entram nos mesmos rios, correm águas sempre diferentes. B91, transmitido por Plutarco: não se pode entrar duas vezes no mesmo rio. A primeira formulação sugere que o rio é **o mesmo** justamente porque as águas mudam; a segunda, que nada permanece. Muitos estudiosos consideram B12 mais próximo das palavras de Heráclito e B91 uma paráfrase posterior, influenciada pela leitura de Platão (no *Crátilo*) de que para Heráclito «tudo flui». A questão continua debatida.",
+        "concepts": [
+          {
+            "id": "concept.f02.antropomorfismo",
+            "term": "Antropomorfismo",
+            "definitionMarkdown": "Atribuição de forma e características humanas ao divino, criticada por Xenófanes."
+          },
+          {
+            "id": "concept.f02.logos-heraclito",
+            "term": "Logos (Heráclito)",
+            "definitionMarkdown": "Palavra, discurso, razão ou medida segundo a qual as coisas acontecem; a tradução é discutida."
+          },
+          {
+            "id": "concept.f02.unidade-opostos",
+            "term": "Unidade dos opostos",
+            "definitionMarkdown": "Tese de que os opostos formam uma unidade em tensão."
+          },
+          {
+            "id": "concept.f02.fogo-sempre-vivo",
+            "term": "Fogo sempre vivo",
+            "definitionMarkdown": "Imagem de B30 para o cosmos, que se acende e se apaga com medida."
+          }
+        ],
+        "examplesMarkdown": "- O argumento de Xenófanes em forma padrão: (1) cada povo imagina deuses parecidos consigo; (2) se as imagens dos deuses fossem conhecimento, não variariam assim com quem as faz; logo, (3) essas imagens dizem mais sobre quem as faz do que sobre os deuses. Avalie a premissa 2.\n- O caminho que sobe a montanha é o mesmo que desce (cf. B60): um exemplo heraclitiano de opostos que são o mesmo sob aspectos diferentes.",
+        "reflectionQuestions": [
+          "A crítica de Xenófanes vale para outras representações (de nações, de grupos)? Em que medida?",
+          "O rio de B12 é o mesmo rio? O que faz algo continuar o mesmo enquanto muda?",
+          "Por que a tradução de logos já é uma interpretação?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.dk.xenofanes-heraclito",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.krs.presocraticos",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m01.u02.01",
+            "promptMarkdown": "O que Xenófanes critica nos poetas?",
+            "answerHintMarkdown": "A atribuição de vícios e de forma humana aos deuses."
+          },
+          {
+            "id": "rp.f02.m01.u02.02",
+            "promptMarkdown": "O que diz o fragmento B30 de Heráclito?",
+            "answerHintMarkdown": "O cosmos é fogo sempre vivo, que se acende e se apaga com medida."
+          },
+          {
+            "id": "rp.f02.m01.u02.03",
+            "promptMarkdown": "Qual é a diferença entre B12 e B91?",
+            "answerHintMarkdown": "B12: o rio é o mesmo com águas diferentes; B91: não se entra duas vezes no mesmo rio."
+          },
+          {
+            "id": "rp.f02.m01.u02.04",
+            "promptMarkdown": "Que sentidos pode ter logos?",
+            "answerHintMarkdown": "Palavra, discurso, razão, medida, proporção."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler os fragmentos de Xenófanes e Heráclito",
+            "description": "Leitura dos fragmentos indicados.",
+            "pedagogicalObjective": "Conhecer os textos na numeração DK.",
+            "instructionsMarkdown": "- Leia DK 21 B11, B15, B16 e DK 22 B1, B12, B30, B50, B53, B91.\n- No caderno, faça um resumo de leitura com uma frase sua para cada fragmento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dk.xenofanes-heraclito"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Familiaridade com os fragmentos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u02.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar B12 e B91",
+            "description": "Comparação das duas formulações do rio.",
+            "pedagogicalObjective": "Exercitar a leitura crítica de fontes.",
+            "instructionsMarkdown": "- Compare B12 e B91: o que cada um afirma, que imagem de Heráclito cada um sugere e por que muitos estudiosos preferem B12.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.dk.xenofanes-heraclito",
+              "ref.krs.presocraticos"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Sensibilidade a problemas de transmissão.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento de Xenófanes",
+            "description": "Reconstrução em forma padrão.",
+            "pedagogicalObjective": "Aplicar a reconstrução de argumentos a um fragmento.",
+            "instructionsMarkdown": "- Reconstrua o argumento de B15–B16 em forma padrão, com a premissa implícita.\n- Avalie a premissa mais discutível.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 35,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dk.xenofanes-heraclito"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Uso das ferramentas da F07 num texto antigo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a interpretação dos fragmentos.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação de fragmentos.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m01.u03",
+        "title": "Parmênides e Zenão: o ser e os paradoxos do movimento",
+        "level": 2,
+        "estimatedMinutes": 190,
+        "learningObjectives": [
+          "Apresentar os dois caminhos do poema de Parmênides (B2, B6, B7).",
+          "Reconstruir os sinais do que é no fragmento B8.",
+          "Expor os paradoxos de Zenão e o que eles pretendiam mostrar."
+        ],
+        "theoryMarkdown": "### O poema\n\nParmênides de Eleia escreveu em versos. Uma deusa apresenta ao jovem narrador dois **caminhos de investigação** (B2): o de que «é, e não é possível não ser», caminho da persuasão que acompanha a verdade, e o de que «não é, e é necessário não ser», que é inteiramente impensável, pois não se pode conhecer nem dizer o que não é. Em B6 e B7 aparece ainda um caminho dos mortais «de duas cabeças», que misturam ser e não ser e se deixam guiar pelo hábito dos sentidos.\n\n### Os sinais do que é\n\nEm B8, a deusa deduz os **sinais** do que é: é ingênito e imperecível (de onde viria? do que não é, que não pode ser pensado?), uno, contínuo, imóvel e completo. O argumento parte só da impossibilidade do não ser e chega a negar o nascimento, a morte, a mudança e a pluralidade. É um dos primeiros textos em que uma conclusão surpreendente é tirada por argumento, contra a evidência dos sentidos.\n\nO que Parmênides quer dizer com «é» (existir? ser algo? ser verdadeiro?) e qual é o sujeito do verbo são questões muito discutidas. O fragmento B3 («pois o mesmo é pensar e ser») tem várias traduções e leituras.\n\n### Zenão\n\nZenão de Eleia defende Parmênides atacando os adversários: se admitirem pluralidade e movimento, cairão em absurdos. Os paradoxos do movimento chegaram até nós pela *Física* de Aristóteles (VI, 9):\n\n- **Dicotomia**: para percorrer uma distância é preciso primeiro percorrer a metade, e antes a metade da metade, e assim sem fim; o movimento nunca começaria.\n- **Aquiles**: o mais rápido nunca alcança o mais lento que partiu na frente, porque precisa primeiro chegar aonde o outro estava, e o outro já avançou.\n- **Flecha**: em cada instante, a flecha em voo ocupa um espaço igual a si e está em repouso; logo, está sempre em repouso.\n\nA matemática das séries infinitas convergentes mostra que uma soma de infinitos termos pode ser finita, o que responde a parte do problema. Se isso dissolve os paradoxos ou apenas os reformula (como se completa uma infinidade de tarefas?) ainda é discutido em filosofia.",
+        "concepts": [
+          {
+            "id": "concept.f02.dois-caminhos",
+            "term": "Dois caminhos",
+            "definitionMarkdown": "Em Parmênides, o caminho do «é» e o do «não é», este impensável."
+          },
+          {
+            "id": "concept.f02.sinais-do-ser",
+            "term": "Sinais do que é",
+            "definitionMarkdown": "Atributos deduzidos em B8: ingênito, imperecível, uno, contínuo, imóvel, completo."
+          },
+          {
+            "id": "concept.f02.reductio-zenao",
+            "term": "Argumento de Zenão",
+            "definitionMarkdown": "Mostrar que a hipótese do adversário (pluralidade, movimento) leva a absurdos."
+          },
+          {
+            "id": "concept.f02.dicotomia",
+            "term": "Dicotomia",
+            "definitionMarkdown": "Paradoxo segundo o qual, para percorrer uma distância, é preciso percorrer infinitas metades."
+          }
+        ],
+        "examplesMarkdown": "- O argumento de B8 contra o nascimento, em forma padrão: (1) se o que é nasceu, nasceu do que é ou do que não é; (2) não nasceu do que é (já seria); (3) não nasceu do que não é (o que não é não pode ser pensado nem dito); logo, (4) o que é não nasceu.\n- Aquiles com números: se Aquiles corre a 10 m/s e a tartaruga a 1 m/s com 10 m de vantagem, a soma 10 + 1 + 0,1 + ... metros converge para 11,1... m, alcançados em pouco mais de 1,1 s.",
+        "reflectionQuestions": [
+          "Que premissa do argumento de B8 contra o nascimento você atacaria?",
+          "A soma de uma série infinita resolve o paradoxo de Aquiles?",
+          "O que Parmênides mostra sobre a relação entre razão e sentidos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.dk.parmenides-zenao",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.krs.presocraticos",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m01.u03.01",
+            "promptMarkdown": "Quais são os dois caminhos de B2?",
+            "answerHintMarkdown": "O de que é e não pode não ser, e o de que não é."
+          },
+          {
+            "id": "rp.f02.m01.u03.02",
+            "promptMarkdown": "Por que o caminho do «não é» é rejeitado?",
+            "answerHintMarkdown": "Porque não se pode conhecer nem dizer o que não é."
+          },
+          {
+            "id": "rp.f02.m01.u03.03",
+            "promptMarkdown": "Cite três sinais do que é em B8.",
+            "answerHintMarkdown": "Por exemplo: ingênito, imperecível, imóvel."
+          },
+          {
+            "id": "rp.f02.m01.u03.04",
+            "promptMarkdown": "O que pretendem os paradoxos de Zenão?",
+            "answerHintMarkdown": "Mostrar que admitir pluralidade e movimento leva a absurdos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m01.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m01.u03.t01",
+            "type": "READING",
+            "title": "Ler Parmênides e os testemunhos sobre Zenão",
+            "description": "Leitura de DK 28 B2–B8 e DK 29.",
+            "pedagogicalObjective": "Conhecer os textos eleatas.",
+            "instructionsMarkdown": "- Leia os fragmentos B2, B3, B6, B7 e B8 de Parmênides e os testemunhos sobre os paradoxos de Zenão.\n- No caderno, faça um resumo de leitura com o percurso do argumento de B8.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dk.parmenides-zenao"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos eleatas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir os argumentos de B8",
+            "description": "Reconstrução de dois argumentos.",
+            "pedagogicalObjective": "Aplicar a reconstrução lógica a Parmênides.",
+            "instructionsMarkdown": "- Reconstrua em forma padrão o argumento contra o nascimento e o argumento contra a divisibilidade.\n- Diga qual premissa cada um usa a partir de B2.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.dk.parmenides-zenao"
+            ],
+            "completionCriteria": "Dois argumentos reconstruídos.",
+            "expectedOutcome": "Domínio da estrutura argumentativa.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u03.t03",
+            "type": "REFLECTION",
+            "title": "Avaliar um paradoxo de Zenão",
+            "description": "Reflexão sobre a dicotomia ou Aquiles.",
+            "pedagogicalObjective": "Pensar criticamente sobre os paradoxos.",
+            "instructionsMarkdown": "- Escolha um paradoxo, reconstrua-o e discuta se a resposta matemática pelas séries convergentes o resolve.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dk.parmenides-zenao"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Discussão crítica de um paradoxo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos eleatas.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m01.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m01.u04",
+        "title": "Pluralistas e atomistas: respostas a Parmênides",
+        "level": 2,
+        "estimatedMinutes": 180,
+        "learningObjectives": [
+          "Apresentar as quatro raízes e as forças de Empédocles (B17).",
+          "Explicar o papel do nous em Anaxágoras (B12).",
+          "Expor o atomismo de Leucipo e Demócrito e o debate entre razão e sentidos (B9, B125)."
+        ],
+        "theoryMarkdown": "### Salvar o mundo dos sentidos\n\nDepois de Parmênides, vários pensadores aceitam que nada nasce do nada nem desaparece no nada, mas tentam salvar a mudança e a pluralidade. A estratégia comum é dizer que o que muda são **combinações** de coisas que, elas mesmas, não nascem nem perecem.\n\n### Empédocles\n\nEmpédocles de Agrigento fala de quatro **raízes** (terra, água, ar e fogo) e de duas forças, **Amor** e **Discórdia**, que as unem e separam em ciclos (B17). Nascimento e morte são só mistura e separação.\n\n### Anaxágoras\n\nAnaxágoras de Clazômenas diz que «em tudo há uma porção de tudo» e que o **nous** (intelecto) é ilimitado, autônomo, não misturado com nada, e pôs em ordem todas as coisas (B12). Sócrates, no *Fédon* de Platão, conta que ficou decepcionado ao ler Anaxágoras: esperava que o nous explicasse por que é melhor que as coisas sejam como são, e encontrou explicações por ar, éter e água.\n\n### Os atomistas\n\nLeucipo e Demócrito de Abdera propõem que só há **átomos** (indivisíveis) e **vazio**. Os átomos diferem em forma, ordem e posição, e combinam-se de infinitas maneiras. Contra Parmênides, admitem que o vazio (o «não ser») existe. Em B9, Demócrito diz que doce, amargo, quente, frio e cor são «por convenção»; na realidade, átomos e vazio. Mas em B125 ele faz os sentidos responderem à mente: «Mente miserável, tiras de nós as tuas provas e queres nos derrubar? A nossa queda é a tua ruína.» O conhecimento das coisas invisíveis depende do que os sentidos mostram, e o próprio Demócrito reconhece a tensão.",
+        "concepts": [
+          {
+            "id": "concept.f02.quatro-raizes",
+            "term": "Quatro raízes",
+            "definitionMarkdown": "Terra, água, ar e fogo, que se misturam e separam em Empédocles."
+          },
+          {
+            "id": "concept.f02.amor-discordia",
+            "term": "Amor e Discórdia",
+            "definitionMarkdown": "Forças que unem e separam as raízes em Empédocles."
+          },
+          {
+            "id": "concept.f02.nous",
+            "term": "Nous",
+            "definitionMarkdown": "Intelecto que, segundo Anaxágoras, pôs em ordem todas as coisas."
+          },
+          {
+            "id": "concept.f02.atomos-vazio",
+            "term": "Átomos e vazio",
+            "definitionMarkdown": "Princípios do atomismo: corpos indivisíveis e o espaço vazio em que se movem."
+          },
+          {
+            "id": "concept.f02.por-convencao",
+            "term": "Por convenção",
+            "definitionMarkdown": "Em Demócrito, o estatuto das qualidades sensíveis, contraposto ao que é na realidade."
+          }
+        ],
+        "examplesMarkdown": "- Hoje dizemos que a cor depende da luz refletida e do olho. Há semelhança com B9, mas também diferença: o átomo da física moderna é divisível, e a ciência atual não se apoia nos argumentos de Demócrito.\n- O diálogo de B125 é um exemplo antigo do problema de como a razão pode corrigir os sentidos se depende deles.",
+        "reflectionQuestions": [
+          "Os pluralistas resolvem o problema de Parmênides ou apenas o contornam?",
+          "Por que Sócrates se decepciona com Anaxágoras?",
+          "O dilema de B125 continua atual na ciência?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.dk.pluralistas",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.fedon.96-99",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.krs.presocraticos",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m01.u04.01",
+            "promptMarkdown": "Quais são as raízes e as forças de Empédocles?",
+            "answerHintMarkdown": "Terra, água, ar e fogo; Amor e Discórdia."
+          },
+          {
+            "id": "rp.f02.m01.u04.02",
+            "promptMarkdown": "O que é o nous em Anaxágoras?",
+            "answerHintMarkdown": "Intelecto não misturado que pôs em ordem todas as coisas."
+          },
+          {
+            "id": "rp.f02.m01.u04.03",
+            "promptMarkdown": "O que diz B9 de Demócrito?",
+            "answerHintMarkdown": "Qualidades sensíveis são por convenção; na realidade, átomos e vazio."
+          },
+          {
+            "id": "rp.f02.m01.u04.04",
+            "promptMarkdown": "Que tensão B125 expressa?",
+            "answerHintMarkdown": "A razão depende dos sentidos que pretende corrigir."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m01.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m01.u04.t01",
+            "type": "READING",
+            "title": "Ler os fragmentos dos pluralistas e atomistas",
+            "description": "Leitura de DK 31 B17, 59 B12, 68 B9 e B125.",
+            "pedagogicalObjective": "Conhecer os textos.",
+            "instructionsMarkdown": "- Leia os fragmentos indicados.\n- No caderno, faça um resumo de leitura: como cada autor responde à tese de que nada nasce do nada.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dk.pluralistas"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento das respostas a Parmênides.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c03"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u04.t02",
+            "type": "COMPARISON",
+            "title": "Comparar as respostas a Parmênides",
+            "description": "Quadro comparativo.",
+            "pedagogicalObjective": "Comparar sistemas a partir de um mesmo problema.",
+            "instructionsMarkdown": "- Compare Empédocles, Anaxágoras e os atomistas: o que não nasce nem perece, o que explica a mudança e o que cada um concede a Parmênides.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.dk.pluralistas"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre sistemas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Interpretar B9 e B125",
+            "description": "Interpretação do diálogo entre razão e sentidos.",
+            "pedagogicalObjective": "Ler fragmentos em conjunto.",
+            "instructionsMarkdown": "- Explique como B9 e B125 se relacionam e se há contradição em Demócrito.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 35,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dk.pluralistas"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Leitura conjunta de fragmentos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c09"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m01.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a compreensão dos pluralistas.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m01.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m01.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

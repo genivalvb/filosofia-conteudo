@@ -1,0 +1,1195 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f02.m06",
+    "title": "Aristóteles",
+    "description": "Substância, natureza e as quatro causas; o princípio de não contradição e o motor imóvel; a alma como forma do corpo; felicidade e virtude na *Ética a Nicômaco*; o animal político; e a crítica às Formas, com ensaio comparativo entre Platão e Aristóteles.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f02.m06.u01",
+        "title": "Substância, natureza e as quatro causas",
+        "level": 2,
+        "estimatedMinutes": 255,
+        "learningObjectives": [
+          "Situar Aristóteles e o caráter dos textos que nos chegaram.",
+          "Distinguir substância primeira e segunda (*Categorias* 5).",
+          "Explicar a noção de natureza e as quatro causas (*Física* II.1–3)."
+        ],
+        "theoryMarkdown": "### Aristóteles e os seus textos\n\nAristóteles (384–322 a.C.), nascido em Estagira, estudou na Academia de Platão por cerca de vinte anos e depois fundou a sua própria escola em Atenas, o Liceu. Os diálogos que publicou se perderam quase inteiramente; o que lemos são, em grande parte, textos ligados ao ensino, organizados por editores antigos. Por isso o estilo é denso e há repetições e tensões entre os tratados.\n\n### Substância primeira e segunda\n\nNas *Categorias* (cap. 5), **substância** (ousía) primeira é o indivíduo: este homem, este cavalo. Ela não é dita de um sujeito nem está num sujeito (2a11–14). Substâncias segundas são as espécies e os gêneros a que os indivíduos pertencem (homem, animal). Tudo o mais (qualidades, quantidades, relações) é dito das substâncias primeiras ou está nelas; por isso, se elas não existissem, nada mais existiria (2b5–6). É uma inversão em relação a Platão: o mais real é o indivíduo, não a Forma.\n\n### Natureza\n\nNa *Física* II.1, as coisas **por natureza** (animais, plantas, os elementos) têm em si mesmas um princípio de movimento e de repouso; os artefatos não (192b13–23). Se uma cama de madeira enterrada brotasse, o que nasceria seria madeira, não cama: a natureza da cama é a da madeira (193a12–17, em discussão com Antifonte).\n\n### As quatro causas\n\nEm II.3 (194b23–195a3), Aristóteles distingue quatro sentidos de «causa» (aitía), isto é, quatro respostas à pergunta «por quê?»:\n\n- **Material** (de que é feito?): o bronze da estátua.\n- **Formal** (o que é?): a forma, a definição da essência.\n- **Eficiente** (de onde vem a mudança?): o pai em relação ao filho; quem deliberou.\n- **Final** (para quê?): a saúde, em vista da qual se caminha.\n\nNo livro I da *Metafísica* (cap. 3), estudado no m01, Aristóteles relê os pré-socráticos como descobridores parciais dessas causas.",
+        "concepts": [
+          {
+            "id": "concept.f02.ousia",
+            "term": "Ousía (substância)",
+            "definitionMarkdown": "O que é em sentido primeiro; nas *Categorias*, o indivíduo (substância primeira)."
+          },
+          {
+            "id": "concept.f02.substancia-segunda",
+            "term": "Substância segunda",
+            "definitionMarkdown": "Espécies e gêneros das substâncias primeiras (*Categorias* 5)."
+          },
+          {
+            "id": "concept.f02.physis-aristoteles",
+            "term": "Natureza (phýsis) em Aristóteles",
+            "definitionMarkdown": "Princípio interno de movimento e repouso (*Física* II.1)."
+          },
+          {
+            "id": "concept.f02.quatro-causas",
+            "term": "Quatro causas",
+            "definitionMarkdown": "Material, formal, eficiente e final: quatro respostas à pergunta «por quê?» (*Física* II.3)."
+          }
+        ],
+        "examplesMarkdown": "- As quatro causas de uma casa: tijolos e madeira (material), a planta da casa (formal), o construtor (eficiente), abrigar pessoas (final).\n- A cama que brotasse: plante um galho de uma árvore e nasce uma árvore; plante uma mesa e, se algo brotar, será madeira. O exemplo distingue natureza e arte.",
+        "reflectionQuestions": [
+          "Por que o indivíduo seria mais real que a espécie?",
+          "A causa final faz sentido para seres naturais sem intenção?",
+          "As quatro causas respondem à mesma pergunta?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.categorias.5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.fisica.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.metafisica.a3",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m06.u01.01",
+            "promptMarkdown": "O que é substância primeira nas Categorias?",
+            "answerHintMarkdown": "O indivíduo, que não é dito de um sujeito nem está num sujeito."
+          },
+          {
+            "id": "rp.f02.m06.u01.02",
+            "promptMarkdown": "O que é a natureza, segundo Física II.1?",
+            "answerHintMarkdown": "Um princípio interno de movimento e repouso."
+          },
+          {
+            "id": "rp.f02.m06.u01.03",
+            "promptMarkdown": "Quais são as quatro causas?",
+            "answerHintMarkdown": "Material, formal, eficiente e final."
+          },
+          {
+            "id": "rp.f02.m06.u01.04",
+            "promptMarkdown": "Que exemplo ilustra a causa final em Física II.3?",
+            "answerHintMarkdown": "A saúde, em vista da qual se caminha."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m06.u01.t01",
+            "type": "READING",
+            "title": "Ler Categorias 5 e Física II.1–3",
+            "description": "Leitura dos textos sobre substância, natureza e causas.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia *Categorias* 5 e *Física* II.1–3 numa tradução com a paginação de Bekker.\n- No caderno, faça um resumo de leitura com as distinções principais.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5",
+              "ref.aristoteles.fisica.2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Estudar substância e as quatro causas",
+            "description": "Estudo conceitual com exemplos próprios.",
+            "pedagogicalObjective": "Dominar o vocabulário de Aristóteles.",
+            "instructionsMarkdown": "- Defina substância primeira e segunda e dê dois exemplos de cada.\n- Aplique as quatro causas a um ser natural e a um artefato à sua escolha.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5",
+              "ref.aristoteles.fisica.2"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio dos conceitos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u01.t03",
+            "type": "COMPARISON",
+            "title": "Comparar substância e Forma",
+            "description": "Comparação entre Aristóteles e Platão.",
+            "pedagogicalObjective": "Preparar o ensaio do módulo.",
+            "instructionsMarkdown": "- Compare o que é mais real para Platão (Formas, m05) e para Aristóteles nas *Categorias*.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5",
+              "ref.platao.fedon.72-84"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre autores.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos conceitos.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o estudo."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m06.u02",
+        "title": "Metafísica: o princípio de não contradição e o motor imóvel",
+        "level": 2,
+        "estimatedMinutes": 315,
+        "learningObjectives": [
+          "Enunciar o princípio de não contradição e explicar por que ele não pode ser demonstrado diretamente (Γ3–4).",
+          "Reconstruir a demonstração refutativa contra quem nega o princípio.",
+          "Explicar o argumento do motor imóvel e a noção de pensamento que pensa a si mesmo (Λ6–9)."
+        ],
+        "theoryMarkdown": "### O princípio mais firme\n\nNo livro IV (Γ) da *Metafísica*, Aristóteles estuda o ser enquanto ser e os primeiros princípios. O mais firme de todos é o **princípio de não contradição**: é impossível que o mesmo atributo pertença e não pertença ao mesmo sujeito, ao mesmo tempo e sob o mesmo aspecto (Γ3, 1005b19–20). Ninguém pode realmente crer que a mesma coisa é e não é, embora alguns digam que Heráclito o dizia (1005b23–25).\n\n### Sem demonstração direta\n\nExigir demonstração de tudo é falta de educação: haveria regresso ao infinito (Γ4, 1006a5–12). Mas é possível uma **demonstração refutativa**: basta que o adversário diga algo significativo. Se diz «homem» e quer dizer algo determinado, já exclui que «homem» signifique também «não homem»; se não diz nada, é como uma planta, e não há discussão (1006a11–28). O argumento não prova o princípio a partir de premissas mais básicas; mostra que quem o nega o pressupõe ao falar.\n\n### O motor imóvel\n\nNo livro XII (Λ), Aristóteles argumenta que, se o movimento e o tempo são eternos, deve haver uma substância eterna e imóvel que é causa do movimento (Λ6, 1071b4–11). Ela deve ser **ato** sem potência, pois, se pudesse não agir, o movimento poderia cessar (1071b12–22). Como move sem ser movida? Como move o objeto do desejo e do pensamento: **move como o que é amado** (Λ7, 1072b3). A sua atividade é o pensamento, e, como pensa o que há de melhor, pensa a si mesma: é **pensamento do pensamento** (Λ9, 1074b34–35). Em Λ8, Aristóteles chega a estimar o número de motores imóveis com base na astronomia de Eudoxo e Calipo.\n\n### Leituras\n\nA relação entre o motor imóvel e o deus das religiões é discutida: Aristóteles o chama «deus» (Λ7, 1072b25–30), mas ele não cria o mundo nem conhece os indivíduos, segundo a leitura mais comum.",
+        "concepts": [
+          {
+            "id": "concept.f02.pnc",
+            "term": "Princípio de não contradição",
+            "definitionMarkdown": "O mesmo atributo não pode pertencer e não pertencer ao mesmo sujeito, ao mesmo tempo e sob o mesmo aspecto (Γ3, 1005b19–20)."
+          },
+          {
+            "id": "concept.f02.refutativa",
+            "term": "Demonstração refutativa",
+            "definitionMarkdown": "Argumento que mostra que quem nega um princípio o pressupõe ao dizer algo significativo (Γ4)."
+          },
+          {
+            "id": "concept.f02.motor-imovel",
+            "term": "Motor imóvel",
+            "definitionMarkdown": "Substância eterna, ato sem potência, que move como objeto de amor (Λ6–7)."
+          },
+          {
+            "id": "concept.f02.ato-potencia",
+            "term": "Ato e potência",
+            "definitionMarkdown": "Ser em efetividade e ser em capacidade; o motor imóvel é ato puro."
+          }
+        ],
+        "examplesMarkdown": "- Uma pessoa que diz «não aceito o princípio de não contradição» e, perguntada se então também o aceita, responde «não!» já está usando a diferença entre sim e não.\n- «Move como o que é amado»: um objeto desejado põe alguém em movimento sem se mover. Aristóteles aplica a imagem ao céu.",
+        "reflectionQuestions": [
+          "A demonstração refutativa é circular?",
+          "Por que o primeiro motor não pode ter potência?",
+          "Que tipo de deus é o motor imóvel?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.metafisica.4-12",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.dk.xenofanes-heraclito",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m06.u02.01",
+            "promptMarkdown": "Como se enuncia o princípio de não contradição?",
+            "answerHintMarkdown": "O mesmo atributo não pode pertencer e não pertencer ao mesmo sujeito, ao mesmo tempo e sob o mesmo aspecto."
+          },
+          {
+            "id": "rp.f02.m06.u02.02",
+            "promptMarkdown": "Por que o princípio não pode ser demonstrado diretamente?",
+            "answerHintMarkdown": "Porque exigir demonstração de tudo leva a um regresso ao infinito."
+          },
+          {
+            "id": "rp.f02.m06.u02.03",
+            "promptMarkdown": "Como o motor imóvel move?",
+            "answerHintMarkdown": "Como o que é amado, objeto de desejo."
+          },
+          {
+            "id": "rp.f02.m06.u02.04",
+            "promptMarkdown": "Qual é a atividade do motor imóvel?",
+            "answerHintMarkdown": "O pensamento que pensa a si mesmo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler Metafísica Γ3–4 e Λ6–9",
+            "description": "Leitura das passagens sobre a não contradição e o motor imóvel.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia Γ3–4 (até 1007b, se o tempo permitir) e Λ6–9.\n- No caderno, faça um resumo de leitura com o enunciado do princípio, a estratégia refutativa e os passos do argumento do motor imóvel.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.metafisica.4-12"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a demonstração refutativa",
+            "description": "Reconstrução de Γ4, 1006a11–28.",
+            "pedagogicalObjective": "Analisar um argumento sobre os primeiros princípios.",
+            "instructionsMarkdown": "- Reconstrua a demonstração refutativa em passos numerados.\n- Diga se ela é circular e por quê.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.metafisica.4-12"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u02.t03",
+            "type": "CONCEPT_STUDY",
+            "title": "Estudar ato e potência no motor imóvel",
+            "description": "Estudo de Λ6–7.",
+            "pedagogicalObjective": "Compreender por que o primeiro motor é ato puro.",
+            "instructionsMarkdown": "- Explique com as suas palavras ato e potência e por que o primeiro motor não pode ter potência.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.metafisica.4-12"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio dos conceitos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c10"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m06.u03",
+        "title": "Sobre a alma: a alma como forma do corpo vivo",
+        "level": 2,
+        "estimatedMinutes": 215,
+        "learningObjectives": [
+          "Explicar a definição da alma como primeira atualidade de um corpo natural orgânico (*De anima* II.1).",
+          "Interpretar os exemplos da cera e do olho.",
+          "Distinguir as capacidades da alma (nutritiva, perceptiva, intelectiva) e a dúvida sobre o intelecto (II.2)."
+        ],
+        "theoryMarkdown": "### A definição\n\nEm *De anima* II.1, Aristóteles aplica à alma a distinção entre matéria e forma. O corpo vivo é como a matéria; a **alma** é a forma, a **primeira atualidade** (entelékheia) de um corpo natural que tem a vida em potência, isto é, de um corpo **orgânico** (412a19–28, 412b4–6). «Primeira» porque é como o saber que se possui, mesmo quando não se está exercendo, e não como o ato de exercer (412a22–27).\n\n### A cera e o olho\n\nPor isso, diz Aristóteles, não é preciso perguntar se alma e corpo são uma só coisa, assim como não se pergunta se a cera e a figura impressa nela são uma só coisa (412b6–9). E: se o olho fosse um animal, a visão seria a sua alma; sem a visão, o olho só seria olho por homonímia, como um olho de pedra ou pintado (412b18–22).\n\n### Capacidades\n\nEm II.2, viver se diz de vários modos: pensar, perceber, mover-se, nutrir-se. As plantas têm só a capacidade **nutritiva**; os animais têm também a **perceptiva**; os humanos, também a **intelectiva** (413a20–b13). Sobre o intelecto e a capacidade de teorizar, porém, nada está ainda claro: parece ser outro gênero de alma, e talvez só ele possa existir separado (413b24–27).\n\n### Comparação\n\nA posição se distancia tanto do *Fédon* (a alma como algo semelhante ao divino, separável do corpo) quanto de um materialismo que identificasse a alma com uma parte do corpo. Até que ponto o intelecto separável reintroduz um dualismo é uma das questões mais debatidas da interpretação de Aristóteles.",
+        "concepts": [
+          {
+            "id": "concept.f02.psyche-aristoteles",
+            "term": "Alma (psykhḗ) em Aristóteles",
+            "definitionMarkdown": "Primeira atualidade de um corpo natural orgânico (*De anima* II.1)."
+          },
+          {
+            "id": "concept.f02.entelecheia",
+            "term": "Entelékheia (atualidade)",
+            "definitionMarkdown": "Estado de realização; a alma é a primeira atualidade, como um saber possuído."
+          },
+          {
+            "id": "concept.f02.homonimia",
+            "term": "Homonímia",
+            "definitionMarkdown": "Uso do mesmo nome para coisas de definições diferentes, como o olho vivo e o olho de pedra."
+          },
+          {
+            "id": "concept.f02.capacidades-alma",
+            "term": "Capacidades da alma",
+            "definitionMarkdown": "Nutritiva, perceptiva e intelectiva (*De anima* II.2)."
+          }
+        ],
+        "examplesMarkdown": "- O olho de uma estátua e o olho de um animal: o mesmo nome, mas só o segundo vê. Um machado que não cortasse mais seria machado só de nome.\n- A cera e a figura: perguntar se a alma está «dentro» do corpo é como perguntar onde está o formato de uma moeda.",
+        "reflectionQuestions": [
+          "A alma como forma do corpo é compatível com a sobrevivência da alma?",
+          "Por que o intelecto seria diferente das outras capacidades?",
+          "A comparação com a cera resolve o problema da relação entre alma e corpo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.de-anima.2",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.platao.fedon.72-84",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m06.u03.01",
+            "promptMarkdown": "Como Aristóteles define a alma?",
+            "answerHintMarkdown": "Como primeira atualidade de um corpo natural orgânico."
+          },
+          {
+            "id": "rp.f02.m06.u03.02",
+            "promptMarkdown": "Que exemplo mostra que não se deve perguntar se alma e corpo são um?",
+            "answerHintMarkdown": "O da cera e da figura nela impressa."
+          },
+          {
+            "id": "rp.f02.m06.u03.03",
+            "promptMarkdown": "Se o olho fosse um animal, o que seria a sua alma?",
+            "answerHintMarkdown": "A visão."
+          },
+          {
+            "id": "rp.f02.m06.u03.04",
+            "promptMarkdown": "Que capacidade da alma Aristóteles diz não estar clara?",
+            "answerHintMarkdown": "O intelecto, que talvez possa existir separado."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler De anima II.1–2",
+            "description": "Leitura da definição da alma.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia *De anima* II.1–2.\n- No caderno, faça um resumo de leitura com a definição, os exemplos e as capacidades.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.de-anima.2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u03.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar os exemplos da cera e do olho",
+            "description": "Interpretação de 412b6–22.",
+            "pedagogicalObjective": "Ler com cuidado dois exemplos centrais.",
+            "instructionsMarkdown": "- Explique em meia página o que cada exemplo pretende mostrar e onde cada um poderia falhar.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.de-anima.2"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u03.t03",
+            "type": "COMPARISON",
+            "title": "Comparar o Fédon e o De anima",
+            "description": "Comparação entre duas concepções da alma.",
+            "pedagogicalObjective": "Preparar o ensaio do módulo.",
+            "instructionsMarkdown": "- Compare a alma no *Fédon* (78b–84b) e no *De anima* II.1–2: o que é a alma, a sua relação com o corpo e a possibilidade de separação.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.de-anima.2",
+              "ref.platao.fedon.72-84"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre autores.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão do texto.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m06.u04",
+        "title": "Ética a Nicômaco: felicidade, função e virtude",
+        "level": 2,
+        "estimatedMinutes": 290,
+        "learningObjectives": [
+          "Reconstruir o argumento da função (*EN* I.7).",
+          "Explicar como a virtude moral se adquire pelo hábito (II.1–2).",
+          "Interpretar a definição de virtude como disposição de escolha na mediania relativa a nós (II.5–6)."
+        ],
+        "theoryMarkdown": "### O bem humano\n\nEm *EN* I.7, Aristóteles busca o bem supremo: algo completo, escolhido por si mesmo, e autossuficiente. Todos concordam em chamá-lo **felicidade** (eudaimonía), mas divergem sobre o que ela é.\n\n### O argumento da função\n\nPara dizer o que é a felicidade, Aristóteles pergunta pela **função** (érgon) do ser humano (1097b22–1098a20). O flautista e o escultor têm funções, e o bem deles está nelas; o olho e a mão também. A vida nutritiva é comum às plantas; a perceptiva, aos animais. Resta a vida ativa da parte que tem razão. Logo, a função humana é atividade da alma segundo a razão; e o bem humano é **atividade da alma segundo a virtude** e, se há várias virtudes, segundo a melhor e mais completa, **numa vida completa**: uma andorinha só não faz verão, nem um só dia (1098a16–20).\n\n### O hábito\n\nEm II.1, a virtude intelectual nasce sobretudo do ensino; a virtude moral, do **hábito** (éthos). Não somos virtuosos por natureza nem contra a natureza: temos a aptidão, que o hábito aperfeiçoa. Tornamo-nos justos praticando atos justos, como nos tornamos construtores construindo e citaristas tocando cítara (1103a14–b2). Excesso e falta destroem a virtude, como destroem a força e a saúde (II.2).\n\n### A mediania\n\nA virtude não é paixão nem capacidade, mas **disposição** (héxis) (II.5). É uma disposição de escolha que consiste numa **mediania relativa a nós**, determinada pela razão, como a determinaria a pessoa prudente (phrónimos) (II.6, 1106b36–1107a2). A mediania não é aritmética: a quantidade certa de alimento para o atleta Mílon não é a mesma que para um iniciante (1106b1–7). A coragem está entre a temeridade e a covardia. Mas nem toda ação admite mediania: adultério, roubo e homicídio são maus em si (1107a8–17).\n\n### Questões abertas\n\nO argumento da função é discutido: por que o bem de algo estaria na sua função, e por que a função humana seria só o que é exclusivo dos humanos?",
+        "concepts": [
+          {
+            "id": "concept.f02.eudaimonia",
+            "term": "Eudaimonía",
+            "definitionMarkdown": "Felicidade ou florescimento, bem supremo humano (*EN* I.7)."
+          },
+          {
+            "id": "concept.f02.ergon",
+            "term": "Érgon (função)",
+            "definitionMarkdown": "Atividade própria de algo; base do argumento de I.7."
+          },
+          {
+            "id": "concept.f02.hexis",
+            "term": "Héxis (disposição)",
+            "definitionMarkdown": "Estado estável adquirido; gênero da virtude (*EN* II.5)."
+          },
+          {
+            "id": "concept.f02.mediania",
+            "term": "Mediania relativa a nós",
+            "definitionMarkdown": "Ponto entre excesso e falta, determinado pela razão como o faria o prudente (II.6)."
+          },
+          {
+            "id": "concept.f02.phronimos",
+            "term": "Phrónimos (prudente)",
+            "definitionMarkdown": "Pessoa de sabedoria prática, padrão da mediania."
+          }
+        ],
+        "examplesMarkdown": "- A mediania de Mílon: a porção certa para um atleta de luta não é a mesma para quem começa a treinar. A mediania é relativa à pessoa e à situação, não um meio-termo fixo.\n- Aprender uma língua ou um instrumento: ninguém aprende só lendo as regras. Aristóteles compara a virtude a essas aprendizagens práticas.",
+        "reflectionQuestions": [
+          "O argumento da função supõe que os humanos têm uma finalidade natural. Isso é aceitável?",
+          "A mediania dá um critério de ação ou apenas descreve o virtuoso?",
+          "Se a virtude se adquire pelo hábito, que papel resta à escolha?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.etica.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.republica.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m06.u04.01",
+            "promptMarkdown": "Que três critérios o bem supremo deve satisfazer?",
+            "answerHintMarkdown": "Ser completo, escolhido por si e autossuficiente."
+          },
+          {
+            "id": "rp.f02.m06.u04.02",
+            "promptMarkdown": "Qual é a conclusão do argumento da função?",
+            "answerHintMarkdown": "O bem humano é atividade da alma segundo a virtude, numa vida completa."
+          },
+          {
+            "id": "rp.f02.m06.u04.03",
+            "promptMarkdown": "Como se adquire a virtude moral?",
+            "answerHintMarkdown": "Pelo hábito, praticando atos virtuosos."
+          },
+          {
+            "id": "rp.f02.m06.u04.04",
+            "promptMarkdown": "Que ações não admitem mediania?",
+            "answerHintMarkdown": "Adultério, roubo e homicídio, entre outras."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m06.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m06.u04.t01",
+            "type": "READING",
+            "title": "Ler EN I.7 e II.1–6",
+            "description": "Leitura das passagens sobre função e virtude.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia *EN* I.7 e II.1–6.\n- No caderno, faça um resumo de leitura com o argumento da função e a definição de virtude.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.etica.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c08"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento da função",
+            "description": "Reconstrução de 1097b22–1098a20.",
+            "pedagogicalObjective": "Analisar um argumento ético central.",
+            "instructionsMarkdown": "- Reconstrua o argumento em forma padrão e identifique as premissas implícitas.\n- Formule a objeção que lhe parecer mais forte.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.etica.1-2"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento ético.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u04.t03",
+            "type": "CONCEPT_STUDY",
+            "title": "Aplicar a mediania",
+            "description": "Estudo da mediania com exemplos.",
+            "pedagogicalObjective": "Compreender a mediania relativa a nós.",
+            "instructionsMarkdown": "- Escolha duas virtudes de *EN* II e descreva excesso, falta e mediania em situações concretas.\n- Explique por que a mediania não é aritmética.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.etica.1-2"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio do conceito.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c08"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com construção de argumento.",
+            "pedagogicalObjective": "Verificar a compreensão e a argumentação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de argumentação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m06.u04"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m06.u05",
+        "title": "Política I: o animal político",
+        "level": 2,
+        "estimatedMinutes": 250,
+        "learningObjectives": [
+          "Reconstruir o argumento de que a cidade existe por natureza (*Política* I.2).",
+          "Explicar a tese do ser humano como animal político e o papel da fala (lógos).",
+          "Situar criticamente as teses de Aristóteles sobre a escravidão e as mulheres no mesmo livro, e compará-lo com o pensamento confuciano sobre família e governo."
+        ],
+        "theoryMarkdown": "### Da casa à cidade\n\nEm *Política* I.2, Aristóteles descreve a formação da cidade (pólis). A primeira comunidade é a **casa**, para as necessidades diárias; várias casas formam a **aldeia**; várias aldeias formam a **cidade**, que atinge a autossuficiência. Ela nasce para viver, mas existe para **viver bem** (1252b27–30). Como as primeiras comunidades são naturais, a cidade também é natural: é o seu fim.\n\n### O animal político\n\nPor isso o ser humano é por natureza um **animal político** (1253a2–3). Quem não vive numa cidade por natureza, e não por acaso, ou é inferior ou superior ao humano: um animal ou um deus (1253a3–4, 1253a27–29). A razão de ser mais político que as abelhas é a **fala** (lógos): a voz indica prazer e dor, comum aos animais; a fala exprime o útil e o nocivo, o justo e o injusto, e é a comunhão nessas coisas que faz a casa e a cidade (1253a9–18). A cidade é anterior por natureza ao indivíduo, como o todo à parte: uma mão separada do corpo só é mão por homonímia (1253a18–25).\n\n### O que o mesmo livro defende\n\nNo mesmo livro I, Aristóteles defende que há escravos **por natureza** (caps. 4–7) e que o homem deve governar a mulher (caps. 12–13). Essas teses foram criticadas já na Antiguidade (o próprio Aristóteles registra que alguns consideravam a escravidão contra a natureza, I.3, 1253b20–23) e hoje são amplamente rejeitadas. Estudá-las faz parte de ler Aristóteles com fidelidade: é preciso entender os seus argumentos e examinar se os outros conceitos da *Política* dependem delas.\n\n### Uma comparação\n\nOs *Analectos* também pensam o governo a partir das relações familiares e das práticas comuns. Em 2.3, governar pelos ritos e pela virtude é preferível a governar por leis e punições; em 13.18, Confúcio diz que, entre os seus, o pai encobre o filho e o filho encobre o pai, e que a retidão está nisso. Os dois pensamentos ligam a vida boa à vida em comum, mas divergem sobre a relação entre família e comunidade política.",
+        "concepts": [
+          {
+            "id": "concept.f02.polis",
+            "term": "Pólis",
+            "definitionMarkdown": "Cidade, comunidade autossuficiente que existe em vista do viver bem (*Política* I.2)."
+          },
+          {
+            "id": "concept.f02.animal-politico",
+            "term": "Animal político",
+            "definitionMarkdown": "Tese de que o ser humano é por natureza destinado a viver na cidade (1253a2–3)."
+          },
+          {
+            "id": "concept.f02.logos-politico",
+            "term": "Lógos e voz",
+            "definitionMarkdown": "A fala exprime o útil e o justo; a voz, só prazer e dor (1253a9–18)."
+          },
+          {
+            "id": "concept.f02.anterioridade-cidade",
+            "term": "Anterioridade da cidade",
+            "definitionMarkdown": "A cidade é anterior por natureza ao indivíduo, como o todo à parte (1253a18–25)."
+          }
+        ],
+        "examplesMarkdown": "- A mão separada: uma mão de estátua ou de um corpo morto não faz o que uma mão faz. Aristóteles usa a imagem para dizer que o indivíduo fora da cidade não realiza a sua natureza.\n- Abelhas e humanos: ambos vivem em grupo, mas só os humanos discutem o que é justo. É essa diferença que Aristóteles quer destacar.",
+        "reflectionQuestions": [
+          "O que significa dizer que a cidade é anterior ao indivíduo?",
+          "As teses sobre a escravidão natural comprometem o resto da *Política*?",
+          "Família e cidade: onde começa a vida política, para Aristóteles e para Confúcio?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.politica.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.confucio.analectos.f02",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m06.u05.01",
+            "promptMarkdown": "Em que ordem se formam as comunidades, segundo Política I.2?",
+            "answerHintMarkdown": "Casa, aldeia, cidade."
+          },
+          {
+            "id": "rp.f02.m06.u05.02",
+            "promptMarkdown": "Para que existe a cidade?",
+            "answerHintMarkdown": "Para viver bem, embora nasça para viver."
+          },
+          {
+            "id": "rp.f02.m06.u05.03",
+            "promptMarkdown": "Por que o ser humano é mais político que as abelhas?",
+            "answerHintMarkdown": "Porque tem a fala (lógos), que exprime o justo e o injusto."
+          },
+          {
+            "id": "rp.f02.m06.u05.04",
+            "promptMarkdown": "Que teses do livro I são hoje amplamente rejeitadas?",
+            "answerHintMarkdown": "A escravidão por natureza e o governo do homem sobre a mulher."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m06.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m06.u05.t01",
+            "type": "READING",
+            "title": "Ler Política I.2",
+            "description": "Leitura do capítulo sobre a cidade e o animal político.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia *Política* I.2 e, de modo corrido, o restante do livro I.\n- No caderno, faça um resumo de leitura com a formação da cidade, a tese do animal político e o argumento da anterioridade.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.politica.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c08"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u05.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento da naturalidade da cidade",
+            "description": "Reconstrução de I.2.",
+            "pedagogicalObjective": "Analisar um argumento político.",
+            "instructionsMarkdown": "- Reconstrua em forma padrão o argumento de que a cidade existe por natureza.\n- Indique a premissa mais discutível.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.politica.1"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento político.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u05.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Aristóteles e Confúcio",
+            "description": "Comparação sobre família e comunidade política.",
+            "pedagogicalObjective": "Comparar tradições sobre a vida em comum.",
+            "instructionsMarkdown": "- Compare *Política* I.2 com *Analectos* 2.3 e 13.18: o que fundamenta a ordem política em cada texto e como cada um trata a relação entre família e comunidade.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.politica.1",
+              "ref.confucio.analectos.f02"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com comparação.",
+            "pedagogicalObjective": "Verificar a compreensão e a comparação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u05.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de comparação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m06.u05"
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m06.u06",
+        "title": "Aristóteles crítico de Platão (com ensaio)",
+        "level": 2,
+        "estimatedMinutes": 330,
+        "learningObjectives": [
+          "Reconstruir objeções de Aristóteles à teoria das Formas (*Metafísica* A9; *EN* I.6).",
+          "Avaliar se as objeções atingem as teses dos diálogos estudados no m05.",
+          "Escrever um ensaio comparativo entre Platão e Aristóteles."
+        ],
+        "theoryMarkdown": "### Um discípulo crítico\n\nAristóteles foi aluno da Academia e conhecia a teoria das Formas por dentro; muitas de suas críticas visam versões discutidas na escola, não necessariamente as dos diálogos. Na *Ética a Nicômaco*, antes de criticar a Forma do Bem, ele diz que a tarefa é penosa porque foram amigos seus que introduziram as Formas, mas que, sendo ambos caros, a verdade e os amigos, é dever honrar mais a verdade (*EN* I.6, 1096a11–17).\n\n### Metafísica A9\n\nEntre as objeções de *Metafísica* I (A), cap. 9:\n\n- As Formas não ajudam a explicar o **movimento** e a geração das coisas sensíveis: não são causa de nenhuma mudança (991a8–11).\n- Dizer que as Formas são **modelos** e que as coisas participam delas é usar palavras vazias e metáforas poéticas (991a20–22).\n- Se as Formas são a substância das coisas, como podem estar **separadas** delas (991b1–3)?\n- Alguns argumentos a favor das Formas levariam ao «**terceiro homem**» (990b15–17): se o que há de comum entre os homens exige uma Forma do Homem, o que há de comum entre os homens e a Forma exigiria outra, ao infinito. O próprio Platão discute uma objeção desse tipo no *Parmênides*.\n\n### EN I.6\n\nContra uma Forma única do Bem, Aristóteles argumenta que «bem» se diz em tantos sentidos quanto «ser» (na substância, na qualidade, na quantidade, no tempo oportuno) e que, por isso, não pode ser algo comum e único (1096a23–29). E, mesmo que houvesse um Bem separado, ele não seria algo que se pode realizar ou adquirir pela ação, que é o que a ética busca (1096b31–35).\n\n### O ensaio\n\nO ensaio deste módulo pede uma comparação entre Platão e Aristóteles num dos temas estudados: o que é mais real (Formas ou substâncias), a alma ou o bem humano. Não se espera que você declare um vencedor: espera-se uma comparação fiel aos textos, uma tese própria e a resposta a uma objeção.",
+        "concepts": [
+          {
+            "id": "concept.f02.terceiro-homem",
+            "term": "Terceiro homem",
+            "definitionMarkdown": "Objeção de regresso contra as Formas: o comum entre a Forma e os particulares exigiria nova Forma, ao infinito."
+          },
+          {
+            "id": "concept.f02.separacao",
+            "term": "Separação das Formas",
+            "definitionMarkdown": "Tese de que as Formas existem à parte das coisas sensíveis; criticada em *Metafísica* A9."
+          },
+          {
+            "id": "concept.f02.bem-multiplos-sentidos",
+            "term": "Bem em múltiplos sentidos",
+            "definitionMarkdown": "Tese de *EN* I.6 de que «bem» se diz de muitos modos, como «ser»."
+          }
+        ],
+        "examplesMarkdown": "- A *Escola de Atenas* de Rafael mostra Platão apontando para cima e Aristóteles com a mão estendida para baixo. A imagem é uma leitura renascentista, útil para lembrar o contraste, mas simplificadora.\n- O terceiro homem em formato de lista: homens reais → Forma do Homem → nova Forma que cobre os dois → e assim por diante.",
+        "reflectionQuestions": [
+          "As objeções de Aristóteles atingem as teses do *Fédon* e da *República*?",
+          "«Bem» tem um sentido único? Que diferença isso faz para a ética?",
+          "Em que pontos Aristóteles continua platônico?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.metafisica.a9",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.aristoteles.etica.1-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.republica.6-7",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.platao.fedon.72-84",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m06.u06.01",
+            "promptMarkdown": "Por que, segundo A9, as Formas não explicam o mundo sensível?",
+            "answerHintMarkdown": "Porque não são causa de movimento nem de geração."
+          },
+          {
+            "id": "rp.f02.m06.u06.02",
+            "promptMarkdown": "O que é o argumento do terceiro homem?",
+            "answerHintMarkdown": "Um regresso: o comum entre os homens e a Forma exigiria outra Forma, ao infinito."
+          },
+          {
+            "id": "rp.f02.m06.u06.03",
+            "promptMarkdown": "Que argumento de EN I.6 vai contra uma Forma única do Bem?",
+            "answerHintMarkdown": "«Bem» se diz em tantos sentidos quanto «ser»."
+          },
+          {
+            "id": "rp.f02.m06.u06.04",
+            "promptMarkdown": "Por que, mesmo existindo, o Bem separado não serviria à ética?",
+            "answerHintMarkdown": "Porque não pode ser realizado nem adquirido pela ação."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m06.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m06.u06.t01",
+            "type": "READING",
+            "title": "Ler Metafísica A9 e EN I.6",
+            "description": "Leitura das críticas às Formas.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia *Metafísica* I (A), cap. 9, e *EN* I.6.\n- No caderno, faça um resumo de leitura com cada objeção e o seu localizador.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.metafisica.a9",
+              "ref.aristoteles.etica.1-6"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c07"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u06.t02",
+            "type": "ESSAY",
+            "title": "Planejar o ensaio Platão × Aristóteles",
+            "description": "Plano do ensaio comparativo.",
+            "pedagogicalObjective": "Preparar um ensaio com tese, estrutura e fontes.",
+            "instructionsMarkdown": "- Escolha um tema (realidade das Formas ou das substâncias; a alma; o bem humano).\n- Escreva no caderno o plano: a tese em uma frase, os passos do argumento, os trechos de Platão e de Aristóteles que usará com localizadores, e a objeção principal que responderá.\n- Registre no caderno como ideia própria.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.metafisica.a9",
+              "ref.aristoteles.etica.1-6"
+            ],
+            "completionCriteria": "Plano registrado.",
+            "expectedOutcome": "Planejamento de um ensaio.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c07"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m06.u06.t03",
+            "type": "ASSESSMENT",
+            "title": "Escrever o ensaio e fazer a avaliação",
+            "description": "Avaliação com ensaio de 1.000 a 1.500 palavras.",
+            "pedagogicalObjective": "Produzir um ensaio comparativo e avaliá-lo pela rubrica.",
+            "instructionsMarkdown": "- Faça as questões objetivas e escreva o ensaio a partir do seu plano.\n- Depois do envio, faça a autoavaliação com a rubrica de ensaio.",
+            "estimatedMinutes": 180,
+            "prerequisites": [
+              {
+                "id": "task.f02.m06.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "O ensaio parte do plano."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação e ensaio enviados.",
+            "expectedOutcome": "Ensaio comparativo avaliado pela rubrica.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m06.u06"
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

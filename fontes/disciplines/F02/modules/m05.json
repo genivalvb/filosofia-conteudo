@@ -1,0 +1,1350 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f02.m05",
+    "title": "Platão",
+    "description": "O *Mênon* e a anamnese, os argumentos do *Fédon*, a lição de Diotima no *Banquete*, as partes da alma e as imagens do Sol, da Linha e da Caverna na *República*, e o exame do conhecimento no *Teeteto*.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f02.m05.u01",
+        "title": "Mênon: o paradoxo da investigação e a anamnese",
+        "level": 2,
+        "estimatedMinutes": 300,
+        "learningObjectives": [
+          "Reconstruir o paradoxo de Mênon (80d–e) e a resposta de Sócrates pela anamnese (81a–86c).",
+          "Interpretar o exame do escravo sobre a duplicação do quadrado (82b–85b).",
+          "Distinguir o que Sócrates afirma com segurança do que apresenta como relato ou esperança (86b–c)."
+        ],
+        "theoryMarkdown": "### A pergunta de Mênon\n\nO *Mênon* começa de modo abrupto: Mênon pergunta se a virtude (aretḗ) pode ser ensinada, se vem da prática ou da natureza (70a). Sócrates responde que não pode saber como a virtude é sem saber **o que ela é** (71b). Mênon oferece uma lista (a virtude do homem, da mulher, da criança, do escravo) e ouve que pediram uma virtude e ele trouxe um enxame (72a). As definições seguintes (capacidade de governar; desejar coisas belas e ser capaz de obtê-las) também são refutadas.\n\n### O torpedo e o paradoxo\n\nIrritado, Mênon compara Sócrates à raia-torpedo, que entorpece quem a toca (80a–b). E propõe um paradoxo (80d): como você vai procurar o que não conhece de modo algum? E, se o encontrar, como saberá que é isso? Sócrates reformula o argumento como um dilema (80e): não se pode investigar o que se sabe, porque não há necessidade; nem o que não se sabe, porque não se sabe o que procurar.\n\n### A anamnese\n\nSócrates responde com o que diz ter ouvido de sacerdotes e sacerdotisas e de poetas como Píndaro (81a–b): a alma é imortal, nasceu muitas vezes e já viu todas as coisas; por isso, o que chamamos **aprender** é **recordar** (anámnēsis, 81d).\n\n### O escravo e o quadrado\n\nPara mostrar isso, Sócrates interroga um jovem escravo de Mênon que nunca estudou geometria (82b–85b). Dado um quadrado de lado 2 (área 4), qual é o lado do quadrado de área 8? O jovem diz primeiro que é o dobro do lado (mas isso dá área 16), depois que é 3 (área 9). Chega à perplexidade (aporía), e Sócrates observa que entorpecê-lo não lhe fez mal: agora ele sabe que não sabe e desejará procurar (84a–c). Por fim, guiado por perguntas, o jovem reconhece que o quadrado construído sobre a **diagonal** do quadrado original tem a área procurada. Sócrates conclui que as opiniões verdadeiras estavam nele e foram despertadas como num sonho; interrogado muitas vezes, ele chegaria ao conhecimento (85c–d).\n\n### O que Sócrates garante\n\nSócrates diz que não sustentaria com segurança todos os pontos do relato, mas lutaria pela tese de que seremos melhores se acreditarmos que é preciso procurar o que não sabemos (86b–c). Se as perguntas de Sócrates «ensinam» ao escravo, apesar da insistência em que não, é uma objeção antiga e discutida.",
+        "concepts": [
+          {
+            "id": "concept.f02.arete",
+            "term": "Aretḗ (virtude, excelência)",
+            "definitionMarkdown": "Excelência própria de algo ou de alguém; no *Mênon*, objeto da pergunta pelo que é."
+          },
+          {
+            "id": "concept.f02.paradoxo-menon",
+            "term": "Paradoxo de Mênon",
+            "definitionMarkdown": "Dilema segundo o qual não se pode investigar nem o que se sabe nem o que não se sabe (80d–e)."
+          },
+          {
+            "id": "concept.f02.anamnese",
+            "term": "Anámnēsis (recordação)",
+            "definitionMarkdown": "Tese de que aprender é recordar o que a alma já conhecia (81d)."
+          },
+          {
+            "id": "concept.f02.aporia",
+            "term": "Aporía",
+            "definitionMarkdown": "Perplexidade de quem descobre que não sabe; no *Mênon*, etapa útil da investigação (84a–c)."
+          }
+        ],
+        "examplesMarkdown": "- Uma conta para acompanhar o diálogo: o quadrado original tem área 4; dobrar o lado dá 16; lado 3 dá 9; o quadrado sobre a diagonal tem área 8, porque contém quatro metades de quadrados de área 4.\n- O paradoxo em situações comuns: alguém procura uma palavra «na ponta da língua». Não a sabe, mas reconhece-a quando aparece. O exemplo ajuda a pensar se há graus entre saber e não saber.",
+        "reflectionQuestions": [
+          "O paradoxo de Mênon é um sofisma ou aponta um problema real sobre o conhecimento?",
+          "As perguntas de Sócrates ao escravo são neutras?",
+          "Por que a perplexidade seria um ganho?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.menon.70-86",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.apologia.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m05.u01.01",
+            "promptMarkdown": "O que Mênon pergunta no início do diálogo?",
+            "answerHintMarkdown": "Se a virtude pode ser ensinada, vem da prática ou da natureza."
+          },
+          {
+            "id": "rp.f02.m05.u01.02",
+            "promptMarkdown": "Como Sócrates formula o dilema da investigação?",
+            "answerHintMarkdown": "Não se investiga o que se sabe (não há necessidade) nem o que não se sabe (não se sabe o que procurar)."
+          },
+          {
+            "id": "rp.f02.m05.u01.03",
+            "promptMarkdown": "O que é a anamnese?",
+            "answerHintMarkdown": "A tese de que aprender é recordar o que a alma já viu."
+          },
+          {
+            "id": "rp.f02.m05.u01.04",
+            "promptMarkdown": "Sobre que linha se constrói o quadrado de área dobrada?",
+            "answerHintMarkdown": "Sobre a diagonal do quadrado original."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler o Mênon, 70a–86c",
+            "description": "Leitura do diálogo até o fim do exame do escravo.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia 70a–86c numa tradução com a paginação de Stephanus.\n- No caderno, faça um resumo de leitura com as definições de virtude, o paradoxo, a anamnese e as etapas do exame do escravo.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.menon.70-86"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do diálogo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u01.t02",
+            "type": "INTERPRETATION",
+            "title": "Acompanhar o exame do escravo",
+            "description": "Interpretação de 82b–85b.",
+            "pedagogicalObjective": "Ler com cuidado a demonstração e o papel das perguntas.",
+            "instructionsMarkdown": "- Desenhe as figuras do exame e anote, para cada etapa, a resposta do jovem e a pergunta de Sócrates que a provoca.\n- Avalie em meia página se alguma pergunta já contém a resposta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.menon.70-86"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada da demonstração.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u01.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o paradoxo e a resposta",
+            "description": "Reconstrução do dilema de 80e e da resposta pela anamnese.",
+            "pedagogicalObjective": "Analisar um argumento clássico sobre o conhecimento.",
+            "instructionsMarkdown": "- Reconstrua o dilema em forma padrão.\n- Indique qual premissa a anamnese rejeita (há um terceiro estado entre saber e não saber?).\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.menon.70-86"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise do paradoxo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com construção de argumento.",
+            "pedagogicalObjective": "Verificar a compreensão e a argumentação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u01.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de argumentação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m05.u02",
+        "title": "Fédon: recordação, afinidade e a alma",
+        "level": 2,
+        "estimatedMinutes": 290,
+        "learningObjectives": [
+          "Reconstruir o argumento da recordação (72e–77a) a partir do exemplo do Igual.",
+          "Reconstruir o argumento da afinidade (78b–84b) e avaliar a sua força.",
+          "Relacionar a teoria das Formas à tese sobre a alma e situar as objeções de Símias e Cebes."
+        ],
+        "theoryMarkdown": "### O cenário\n\nO *Fédon* narra a última conversa de Sócrates antes de beber o veneno. Diante dos amigos, ele defende que o filósofo não deve temer a morte e oferece argumentos para a imortalidade da alma. É um diálogo do período médio, e é discutido quanto das teses pertence a Sócrates e quanto a Platão.\n\n### A recordação e o Igual\n\nCebes lembra a tese de que aprender é recordar (72e–73a). Sócrates a desenvolve: quem vê a lira do amado lembra-se do amado (73d). Vemos paus e pedras **iguais**, mas eles às vezes parecem iguais a um e não a outro; já **o Igual mesmo** nunca parece desigual (74b–c). Logo, o Igual mesmo não é idêntico às coisas iguais, e os iguais sensíveis «ficam aquém» dele (74d–75a). Para julgar que ficam aquém, precisamos já conhecer o Igual; como usamos os sentidos desde o nascimento, esse conhecimento foi adquirido antes. Se existem o Belo, o Bom e as outras Formas, a alma existiu antes de nascer (76d–e). Símias e Cebes observam que isso prova a preexistência, não a sobrevivência depois da morte (77b–c).\n\n### A afinidade\n\nO argumento seguinte (78b–80b) distingue dois tipos de coisas. O composto pode dissolver-se; o não composto, se existe, permanece. As Formas são sempre as mesmas e invisíveis; as coisas sensíveis mudam e são visíveis. O corpo se parece mais com o visível e mutável; a alma, com o invisível e imutável. Quando usa o corpo, a alma é arrastada para o que muda; quando investiga por si mesma, vai para o puro e o eterno (79c–d). A natureza manda que a alma governe e o corpo sirva, e governar é próprio do divino (80a). Por isso a filosofia bem praticada é um **exercício de morrer** (80e–81a): separar quanto possível a alma do corpo. O texto fala do corpo como prisão e diz que cada prazer e cada dor **pregam** a alma ao corpo (83d).\n\n### Uma prova provável\n\nO argumento da afinidade conclui que a alma é «semelhante» ao imutável, o que não equivale a provar que é imortal. Logo depois (85e–88b), Símias objeta que a alma poderia ser como a afinação de uma lira, que se desfaz com o instrumento, e Cebes, que ela poderia durar mais que muitos corpos e ainda assim perecer, como um tecelão que gastou muitos mantos. O próprio diálogo, portanto, mostra que os argumentos estão sujeitos a objeção.",
+        "concepts": [
+          {
+            "id": "concept.f02.forma",
+            "term": "Forma (eîdos, idéa)",
+            "definitionMarkdown": "Aquilo que algo é em si mesmo, invisível e imutável, como o Igual mesmo ou o Belo mesmo."
+          },
+          {
+            "id": "concept.f02.igual-mesmo",
+            "term": "O Igual mesmo",
+            "definitionMarkdown": "Forma que as coisas iguais sensíveis imitam e da qual «ficam aquém» (*Fédon* 74d–75a)."
+          },
+          {
+            "id": "concept.f02.afinidade",
+            "term": "Argumento da afinidade",
+            "definitionMarkdown": "Argumento de que a alma se parece com o invisível e imutável (*Fédon* 78b–80b)."
+          },
+          {
+            "id": "concept.f02.exercicio-morrer",
+            "term": "Exercício de morrer",
+            "definitionMarkdown": "Imagem da filosofia como separação da alma em relação ao corpo (*Fédon* 80e–81a)."
+          }
+        ],
+        "examplesMarkdown": "- Dois traços desenhados com régua «iguais» nunca são exatamente iguais, mas sabemos o que seria a igualdade exata. O exemplo moderno ajuda a ver a intuição do argumento, sem substituir o texto.\n- A objeção de Símias reaparece em debates atuais: uma propriedade que depende da organização do corpo pode deixar de existir quando ele se desfaz.",
+        "reflectionQuestions": [
+          "O argumento da recordação depende de que premissa sobre a percepção?",
+          "Semelhança com o imutável basta para concluir imortalidade?",
+          "Que imagem do corpo o *Fédon* propõe? Ela é compatível com outros textos de Platão?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.fedon.72-84",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.fedon.85-88",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.fedon.96-99",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.menon.70-86",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m05.u02.01",
+            "promptMarkdown": "Que exemplo sustenta o argumento da recordação?",
+            "answerHintMarkdown": "As coisas iguais sensíveis e o Igual mesmo."
+          },
+          {
+            "id": "rp.f02.m05.u02.02",
+            "promptMarkdown": "O que Símias e Cebes dizem que o argumento da recordação prova?",
+            "answerHintMarkdown": "A preexistência da alma, não a sobrevivência à morte."
+          },
+          {
+            "id": "rp.f02.m05.u02.03",
+            "promptMarkdown": "Com que se parece a alma, no argumento da afinidade?",
+            "answerHintMarkdown": "Com o invisível, imutável e divino."
+          },
+          {
+            "id": "rp.f02.m05.u02.04",
+            "promptMarkdown": "Qual é a objeção de Símias?",
+            "answerHintMarkdown": "A alma poderia ser como a afinação de uma lira, que se desfaz com o instrumento."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler o Fédon, 72e–84b",
+            "description": "Leitura dos argumentos da recordação e da afinidade.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia 72e–84b, e de modo corrido 85e–88b (objeções de Símias e Cebes).\n- No caderno, faça um resumo de leitura com os passos dos dois argumentos.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.fedon.72-84",
+              "ref.platao.fedon.85-88"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do diálogo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u02.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Estudar a noção de Forma no Fédon",
+            "description": "Estudo do Igual mesmo e das coisas iguais.",
+            "pedagogicalObjective": "Compreender a distinção entre Forma e sensível.",
+            "instructionsMarkdown": "- Defina com as suas palavras Forma, participação e «ficar aquém», citando 74a–75b.\n- Compare com o uso da anamnese no *Mênon*.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.fedon.72-84",
+              "ref.platao.menon.70-86"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio do conceito.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir e avaliar o argumento da afinidade",
+            "description": "Reconstrução de 78b–80b.",
+            "pedagogicalObjective": "Avaliar a força de um argumento por analogia.",
+            "instructionsMarkdown": "- Reconstrua o argumento em forma padrão.\n- Diga se a conclusão é dedutiva ou provável e use a objeção de Símias ou de Cebes para testá-lo.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.fedon.72-84",
+              "ref.platao.fedon.85-88"
+            ],
+            "completionCriteria": "Argumento reconstruído e avaliado.",
+            "expectedOutcome": "Avaliação de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u02.t04",
+            "type": "REFLECTION",
+            "title": "Refletir sobre a filosofia como exercício de morrer",
+            "description": "Reflexão sobre 80e–84b.",
+            "pedagogicalObjective": "Relacionar uma tese do texto com a própria compreensão da filosofia.",
+            "instructionsMarkdown": "- Escreva meia página sobre o que significa, no texto, praticar a filosofia como separação da alma em relação ao corpo, e se essa imagem convence você.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.fedon.72-84"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Reflexão fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos argumentos.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u02.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m05.u03",
+        "title": "Banquete: Diotima e a ascensão ao Belo",
+        "level": 2,
+        "estimatedMinutes": 260,
+        "learningObjectives": [
+          "Interpretar a lição de Diotima sobre Eros como intermediário (201d–204c).",
+          "Explicar a tese de que o amor é desejo de possuir o bem para sempre e de gerar no belo (206a–209e).",
+          "Interpretar a «escada» do amor e a descrição do Belo mesmo (210a–212a)."
+        ],
+        "theoryMarkdown": "### O discurso de Sócrates\n\nNo *Banquete*, cada conviva faz um elogio a Eros. Sócrates diz que só repetirá o que aprendeu de **Diotima**, mulher de Mantineia, que teria adiado uma peste em Atenas por dez anos (201d). Se Diotima existiu ou é uma criação de Platão é discutido; a maioria dos intérpretes a trata como personagem literária, mas a questão permanece aberta.\n\n### Eros intermediário\n\nDiotima mostra que Eros não é belo nem bom, porque deseja o belo e o bom, e só se deseja o que falta; mas também não é feio nem mau. Assim como a opinião correta está entre o saber e a ignorância (202a), Eros está entre o mortal e o imortal: é um grande **dáimōn**, que faz a mediação entre deuses e humanos (202d–203a). Filho de Póros (Recurso) e Pênia (Pobreza), é carente e engenhoso ao mesmo tempo (203b–e). Por isso Eros é **filósofo**: está entre a sabedoria e a ignorância (204a–b).\n\n### Gerar no belo\n\nO amor é desejo de que o bem seja **nosso para sempre** (206a). Como os mortais não duram, buscam a imortalidade gerando **no belo**, segundo o corpo e segundo a alma (206b–e). Uns geram filhos; outros, que estão grávidos na alma, geram sabedoria e virtude: poemas como os de Homero e Hesíodo, leis como as de Licurgo e de Sólon (209a–e).\n\n### A escada\n\nNos «mistérios superiores» (210a–212a), Diotima descreve uma ascensão: amar um corpo belo; perceber que a beleza de todos os corpos é uma só; valorizar mais a beleza das almas; depois a das práticas e leis, a dos conhecimentos, até contemplar o «vasto mar do belo». Por fim, de repente, avista-se o **Belo mesmo** (210e), que sempre é, não nasce nem perece, não cresce nem diminui, não é belo sob um aspecto e feio sob outro (211a), mas é «ele mesmo, por si mesmo, consigo mesmo» (211b). Quem chega a contemplá-lo gera não imagens de virtude, mas virtude verdadeira (212a).\n\n### Leituras\n\nDiscute-se se a escada exige abandonar os amores anteriores ou se os integra, e qual o lugar do amor por pessoas singulares nessa ascensão. Há leituras que veem na escada um modelo de educação; outras, uma desvalorização do indivíduo amado.",
+        "concepts": [
+          {
+            "id": "concept.f02.eros",
+            "term": "Eros",
+            "definitionMarkdown": "No *Banquete*, desejo do belo e do bom; para Diotima, um dáimōn intermediário."
+          },
+          {
+            "id": "concept.f02.daimon",
+            "term": "Dáimōn",
+            "definitionMarkdown": "Ser intermediário entre deuses e humanos (*Banquete* 202d–203a)."
+          },
+          {
+            "id": "concept.f02.gerar-belo",
+            "term": "Gerar no belo",
+            "definitionMarkdown": "Forma pela qual os mortais buscam a imortalidade, no corpo e na alma (206b–209e)."
+          },
+          {
+            "id": "concept.f02.belo-mesmo",
+            "term": "O Belo mesmo",
+            "definitionMarkdown": "Forma do belo, eterna e não relativa, que culmina a escada do amor (210e–211b)."
+          }
+        ],
+        "examplesMarkdown": "- «Só se deseja o que falta»: quem diz desejar a saúde que já tem, segundo Sócrates (200b–e, logo antes de Diotima), deseja continuar a tê-la no futuro. O exemplo prepara a tese de 206a.\n- A escada vai do particular ao geral: da beleza de um rosto à de uma lei justa e à de uma demonstração matemática.",
+        "reflectionQuestions": [
+          "Por que Eros seria filósofo?",
+          "A ascensão ao Belo desvaloriza o amor por pessoas singulares?",
+          "Que sentido tem dizer que leis e poemas são «filhos»?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.banquete.201-212",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.fedon.72-84",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m05.u03.01",
+            "promptMarkdown": "Quem é Diotima, segundo o Banquete?",
+            "answerHintMarkdown": "Uma mulher de Mantineia que teria ensinado a Sócrates sobre Eros."
+          },
+          {
+            "id": "rp.f02.m05.u03.02",
+            "promptMarkdown": "Por que Eros é intermediário?",
+            "answerHintMarkdown": "Porque deseja o belo e o bom que lhe faltam; está entre mortal e imortal, entre sabedoria e ignorância."
+          },
+          {
+            "id": "rp.f02.m05.u03.03",
+            "promptMarkdown": "O que é o amor, segundo 206a?",
+            "answerHintMarkdown": "Desejo de que o bem seja nosso para sempre."
+          },
+          {
+            "id": "rp.f02.m05.u03.04",
+            "promptMarkdown": "Como é descrito o Belo mesmo?",
+            "answerHintMarkdown": "Eterno, sem nascer nem perecer, não relativo, «ele mesmo, por si mesmo»."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler o Banquete, 201d–212c",
+            "description": "Leitura da lição de Diotima.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia 201d–212c.\n- No caderno, faça um resumo de leitura com as teses sobre Eros, a geração no belo e os degraus da escada.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.banquete.201-212"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u03.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar a escada do amor",
+            "description": "Interpretação de 210a–212a.",
+            "pedagogicalObjective": "Ler com cuidado a ascensão e as suas etapas.",
+            "instructionsMarkdown": "- Liste os degraus da escada com os localizadores e explique a passagem de um para o outro.\n- Diga em meia página se, a seu ver, o texto integra ou abandona os amores anteriores, indicando o que é interpretação sua.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.banquete.201-212"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u03.t03",
+            "type": "COMPARISON",
+            "title": "Comparar o Banquete e o Fédon",
+            "description": "Comparação entre duas vias para as Formas.",
+            "pedagogicalObjective": "Comparar textos do mesmo autor.",
+            "instructionsMarkdown": "- Compare o papel do corpo e do desejo no *Fédon* (79c–84b) e no *Banquete* (210a–212a): o que cada texto pede que se faça com eles para chegar às Formas?\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.banquete.201-212",
+              "ref.platao.fedon.72-84"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre diálogos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m05.u04",
+        "title": "República IV: as três partes da alma",
+        "level": 2,
+        "estimatedMinutes": 260,
+        "learningObjectives": [
+          "Reconstruir o argumento da divisão da alma a partir do princípio dos opostos (436b).",
+          "Interpretar os exemplos do sedento que não bebe, de Leôncio e de Ulisses (439c–441c).",
+          "Explicar a analogia entre a cidade e a alma."
+        ],
+        "theoryMarkdown": "### Da cidade à alma\n\nNa *República*, Sócrates procura a justiça primeiro na cidade, onde estaria «em letras maiores», e depois na alma (434d–435c). A cidade justa tem três grupos: governantes, auxiliares (guardiões) e produtores. A pergunta é se a alma também tem três partes.\n\n### O princípio dos opostos\n\nO argumento parte de um princípio (436b): a mesma coisa não fará nem sofrerá opostos na mesma parte de si, em relação à mesma coisa, ao mesmo tempo. Sócrates examina contraexemplos aparentes (o pião que gira parado) e os afasta, distinguindo aspectos (436c–e).\n\n### Três exemplos\n\n1. **O sedento que não bebe** (439c–d). A sede, como tal, é desejo de bebida. Mas há quem tenha sede e se recuse a beber. Há nele algo que manda beber e algo que proíbe. Pelo princípio, são partes distintas: a **parte racional** (logistikón), que calcula, e a **parte apetitiva** (epithymētikón).\n2. **Leôncio** (439e–440a). Subindo do Pireu, Leôncio vê cadáveres junto ao carrasco; deseja olhar e ao mesmo tempo se indigna. Por fim corre até eles: «Olhem, desgraçados, saciem-se do belo espetáculo!». A raiva contra o próprio desejo mostra uma terceira parte, a **irascível** (thymoeidés), distinta do apetite.\n3. **Ulisses** (441b). As crianças têm ímpeto desde que nascem, mas algumas nunca chegam à razão. E Homero mostra Ulisses que «bateu no peito e repreendeu o coração» (*Odisseia* XX 17): a razão repreende o ímpeto. Logo, a parte irascível também é distinta da racional.\n\nSócrates conclui que as mesmas três partes estão na cidade e na alma (441c). Na sequência (441d–444a), define a justiça na alma como cada parte fazendo o que lhe cabe, sob o governo da razão.\n\n### Questões abertas\n\nDiscute-se se as «partes» são entidades separadas, funções ou tipos de motivação, e se a analogia entre cidade e alma é um argumento ou um recurso de exposição.",
+        "concepts": [
+          {
+            "id": "concept.f02.principio-opostos",
+            "term": "Princípio dos opostos",
+            "definitionMarkdown": "A mesma coisa não faz nem sofre opostos na mesma parte, em relação à mesma coisa, ao mesmo tempo (*República* 436b)."
+          },
+          {
+            "id": "concept.f02.logistikon",
+            "term": "Parte racional (logistikón)",
+            "definitionMarkdown": "A parte da alma que calcula e deve governar."
+          },
+          {
+            "id": "concept.f02.thymoeides",
+            "term": "Parte irascível (thymoeidés)",
+            "definitionMarkdown": "A parte do ímpeto, da honra e da indignação; aliada natural da razão."
+          },
+          {
+            "id": "concept.f02.epithymetikon",
+            "term": "Parte apetitiva (epithymētikón)",
+            "definitionMarkdown": "A parte dos desejos de comida, bebida e outros prazeres."
+          }
+        ],
+        "examplesMarkdown": "- Alguém com sede diante de um copo de água que sabe estar contaminada: deseja beber e se recusa. O exemplo moderno tem a mesma estrutura do de 439c.\n- Indignação consigo mesmo depois de ceder a uma vontade que se reprova: a experiência que o caso de Leôncio descreve.",
+        "reflectionQuestions": [
+          "O princípio dos opostos é verdadeiro? Há contraexemplos melhores que o pião?",
+          "A indignação de Leôncio mostra uma terceira parte ou um conflito entre dois desejos?",
+          "A analogia entre cidade e alma é um argumento?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.republica.4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.republica.4-441-444",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.republica.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m05.u04.01",
+            "promptMarkdown": "O que diz o princípio dos opostos?",
+            "answerHintMarkdown": "A mesma coisa não faz nem sofre opostos na mesma parte, em relação à mesma coisa, ao mesmo tempo."
+          },
+          {
+            "id": "rp.f02.m05.u04.02",
+            "promptMarkdown": "Que partes o caso do sedento que não bebe distingue?",
+            "answerHintMarkdown": "A racional e a apetitiva."
+          },
+          {
+            "id": "rp.f02.m05.u04.03",
+            "promptMarkdown": "Que parte o caso de Leôncio revela?",
+            "answerHintMarkdown": "A irascível (thymoeidés), distinta do apetite."
+          },
+          {
+            "id": "rp.f02.m05.u04.04",
+            "promptMarkdown": "Que verso de Homero distingue razão e ímpeto?",
+            "answerHintMarkdown": "Ulisses «bateu no peito e repreendeu o coração» (*Odisseia* XX 17)."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m05.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m05.u04.t01",
+            "type": "READING",
+            "title": "Ler a República IV, 434d–441c",
+            "description": "Leitura do argumento das três partes.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia 434d–441c e, de modo corrido, 441d–444a.\n- No caderno, faça um resumo de leitura com o princípio e os três exemplos.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.republica.4",
+              "ref.platao.republica.4-441-444"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento da divisão",
+            "description": "Reconstrução a partir do princípio dos opostos.",
+            "pedagogicalObjective": "Analisar a estrutura do argumento.",
+            "instructionsMarkdown": "- Reconstrua em forma padrão o argumento que separa razão e apetite (436b, 439c–d).\n- Indique a premissa mais vulnerável e uma objeção a ela.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.republica.4"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Interpretar o caso de Leôncio",
+            "description": "Interpretação de 439e–440a.",
+            "pedagogicalObjective": "Ler com cuidado um exemplo decisivo.",
+            "instructionsMarkdown": "- Explique em meia página por que Sócrates usa Leôncio para separar o ímpeto do apetite, e não da razão.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.republica.4"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u04.t04",
+            "type": "REFLECTION",
+            "title": "Refletir sobre conflitos internos",
+            "description": "Reflexão a partir da divisão da alma.",
+            "pedagogicalObjective": "Testar a teoria com a própria experiência.",
+            "instructionsMarkdown": "- Descreva um conflito interno (sem dados pessoais sensíveis) e diga se a divisão em três partes o descreve bem ou se outra descrição seria melhor.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.republica.4"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Reflexão fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c04"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão do argumento.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m05.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m05.u05",
+        "title": "República VI–VII: o Sol, a Linha e a Caverna",
+        "level": 2,
+        "estimatedMinutes": 390,
+        "learningObjectives": [
+          "Interpretar a analogia do Sol e a tese do Bem «além do ser» (506d–509b).",
+          "Explicar as quatro seções da Linha dividida e os estados correspondentes (509d–511e).",
+          "Interpretar a alegoria da Caverna e a concepção de educação que dela decorre (514a–518b)."
+        ],
+        "theoryMarkdown": "### O Bem e o Sol\n\nPressionado a dizer o que é o Bem, Sócrates recusa e oferece só «o filho do Bem» (506d–e). O **Sol** é para o visível o que o **Bem** é para o inteligível: a vista precisa de luz, e o sol é a causa da luz, da visibilidade e também da geração e do crescimento das coisas. Assim, o Bem dá às coisas conhecidas a verdade e à alma o poder de conhecer; e as coisas conhecidas recebem dele o ser, embora o Bem não seja ser, mas esteja **além do ser** em dignidade e poder (509b). O sentido dessa última frase é um dos mais discutidos de Platão.\n\n### A Linha\n\nSócrates propõe uma linha dividida em duas seções desiguais, cada uma de novo dividida na mesma proporção (509d–511e):\n\n1. **Visível, seção inferior**: imagens (sombras, reflexos). Estado: imaginação (eikasía).\n2. **Visível, seção superior**: animais, plantas, artefatos. Estado: crença (pístis).\n3. **Inteligível, seção inferior**: objetos matemáticos, tratados a partir de hipóteses e com figuras visíveis. Estado: pensamento (diánoia).\n4. **Inteligível, seção superior**: as Formas, até o princípio não hipotético. Estado: inteligência (nóēsis), pela dialética.\n\n### A Caverna\n\nNo início do livro VII (514a–517a), Sócrates descreve prisioneiros acorrentados desde a infância, que só veem sombras projetadas na parede por objetos carregados diante de um fogo, atrás de um muro. Um deles é solto, forçado a se voltar, ofuscado pelo fogo, arrastado para fora; vê primeiro sombras e reflexos na água, depois as coisas, o céu à noite e por fim o sol. Se voltar à caverna, os olhos, acostumados à luz, não enxergarão nas sombras; os outros rirão dele e, se ele tentasse soltá-los, poderiam matá-lo (517a), alusão que muitos leitores relacionam à morte de Sócrates.\n\n### Educação como conversão\n\nSócrates relaciona a imagem com a Linha e o Sol (517b–c) e conclui que a educação não é pôr a vista em olhos cegos; é **voltar** a alma inteira, do que muda para o que é (518b–d). A correspondência exata entre as etapas da Caverna e as seções da Linha é discutida.",
+        "concepts": [
+          {
+            "id": "concept.f02.bem",
+            "term": "O Bem",
+            "definitionMarkdown": "Na *República*, princípio que dá verdade e ser ao inteligível e está «além do ser» (509b)."
+          },
+          {
+            "id": "concept.f02.linha",
+            "term": "Linha dividida",
+            "definitionMarkdown": "Esquema de quatro seções de objetos e estados da alma (509d–511e)."
+          },
+          {
+            "id": "concept.f02.dialetica",
+            "term": "Dialética",
+            "definitionMarkdown": "Método que sobe das hipóteses ao princípio não hipotético, usando só Formas (511b–c)."
+          },
+          {
+            "id": "concept.f02.caverna",
+            "term": "Alegoria da Caverna",
+            "definitionMarkdown": "Imagem da condição humana e da educação como libertação e conversão (514a–518b)."
+          },
+          {
+            "id": "concept.f02.periagoge",
+            "term": "Conversão (periagōgḗ)",
+            "definitionMarkdown": "Voltar a alma inteira do que muda para o que é (518c–d)."
+          }
+        ],
+        "examplesMarkdown": "- A Linha aplicada à geometria: um desenho de triângulo no quadro é objeto visível; o geômetra raciocina sobre o triângulo mesmo, a partir de definições aceitas como hipóteses (diánoia).\n- A Caverna costuma ser aplicada a situações modernas (propaganda, telas, opinião pública). Essas aplicações são leituras do leitor; o texto fala da educação filosófica e da relação com as Formas.",
+        "reflectionQuestions": [
+          "O que pode significar que o Bem está «além do ser»?",
+          "Por que a matemática ocupa uma seção inferior à dialética?",
+          "O retorno à caverna é um dever? O que o texto diz e o que você pensa?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.republica.6-7",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.platao.republica.7-518-521",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.platao.apologia.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.hadot.filosofia-antiga.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m05.u05.01",
+            "promptMarkdown": "O que o Sol é para o visível, segundo a analogia?",
+            "answerHintMarkdown": "O que o Bem é para o inteligível."
+          },
+          {
+            "id": "rp.f02.m05.u05.02",
+            "promptMarkdown": "Quais são os quatro estados da Linha?",
+            "answerHintMarkdown": "Imaginação, crença, pensamento e inteligência."
+          },
+          {
+            "id": "rp.f02.m05.u05.03",
+            "promptMarkdown": "Por que o liberto que volta à caverna é ridicularizado?",
+            "answerHintMarkdown": "Porque, acostumado à luz, não enxerga nas sombras."
+          },
+          {
+            "id": "rp.f02.m05.u05.04",
+            "promptMarkdown": "O que é a educação, segundo 518b–d?",
+            "answerHintMarkdown": "Voltar a alma inteira do que muda para o que é."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m05.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m05.u05.t01",
+            "type": "READING",
+            "title": "Ler a República, 506d–518b",
+            "description": "Leitura do Sol, da Linha e da Caverna.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia 506d–518b e, de modo corrido, 518b–521b.\n- No caderno, faça um resumo de leitura com as três imagens e o que cada uma ilustra.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.republica.6-7",
+              "ref.platao.republica.7-518-521"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u05.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Desenhar a Linha dividida",
+            "description": "Estudo das quatro seções.",
+            "pedagogicalObjective": "Compreender a estrutura de objetos e estados.",
+            "instructionsMarkdown": "- Desenhe a Linha com as proporções e escreva em cada seção o objeto, o estado e um exemplo seu.\n- Explique a diferença entre diánoia e nóēsis com 510b–511d.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.republica.6-7"
+            ],
+            "completionCriteria": "Estudo registrado.",
+            "expectedOutcome": "Domínio da estrutura da Linha.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u05.t03",
+            "type": "INTERPRETATION",
+            "title": "Relacionar a Caverna, a Linha e o Sol",
+            "description": "Interpretação de 514a–518b.",
+            "pedagogicalObjective": "Ler as imagens em conjunto.",
+            "instructionsMarkdown": "- Faça uma tabela que relacione as etapas da Caverna com as seções da Linha e diga onde a correspondência parece forçada.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe o desenho da Linha."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.republica.6-7"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c07"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u05.t04",
+            "type": "RESEARCH",
+            "title": "Pesquisar a filosofia como conversão",
+            "description": "Leitura secundária sobre educação e conversão em Platão.",
+            "pedagogicalObjective": "Relacionar o texto a uma interpretação secundária.",
+            "instructionsMarkdown": "- Na obra de Hadot sobre a filosofia antiga, localize a discussão de Platão e resuma em meia página como ele entende a filosofia como modo de vida e conversão.\n- Compare com 518b–d e indique, com localizadores, o que é do texto e o que é do intérprete.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u05.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [
+              "ref.hadot.filosofia-antiga.integral",
+              "ref.platao.republica.7-518-521"
+            ],
+            "completionCriteria": "Pesquisa registrada.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u05.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u05.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m05.u05"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m05.u06",
+        "title": "Teeteto: conhecimento, percepção e lógos",
+        "level": 2,
+        "estimatedMinutes": 255,
+        "learningObjectives": [
+          "Explicar a primeira definição de Teeteto (conhecimento é percepção) e a sua ligação com Protágoras (151d–152c).",
+          "Reconstruir o «sonho» de Sócrates e a objeção das letras e da sílaba (201c–206b).",
+          "Avaliar os três sentidos de lógos e o desfecho aporético (206c–210b)."
+        ],
+        "theoryMarkdown": "### Primeira definição\n\nNo *Teeteto*, Sócrates se apresenta como parteiro: não gera saber, ajuda os outros a darem à luz e examina se o que nasceu é viável (148e–151d). Teeteto propõe que **conhecimento é percepção** (151e). Sócrates liga a tese à de Protágoras, para quem o homem é a medida de todas as coisas (152a): o mesmo vento é frio para um e não para outro (152b). Grande parte do diálogo examina e refuta essa definição.\n\n### Opinião verdadeira com explicação\n\nDepois de recusar também que conhecimento seja opinião verdadeira, Teeteto propõe que conhecimento é **opinião verdadeira acompanhada de lógos** (explicação, definição, conta) (201c–d). Sócrates conta um «sonho» (201d–202c): os elementos primeiros não têm explicação, só nome; os compostos (como sílabas feitas de letras) podem ser explicados pela combinação dos nomes. Os elementos seriam percebidos, mas não conhecidos; as sílabas, conhecidas.\n\n### A objeção das letras\n\nSócrates objeta (202e–206b): ou a sílaba é a soma das letras, e então conhecê-la é conhecer as letras, que seriam incognoscíveis; ou é um todo novo, sem partes, e então será tão sem explicação quanto um elemento. Em qualquer caso, não pode ser que o composto seja cognoscível e os elementos não. A experiência de aprender a ler sugere, ao contrário, que conhecemos melhor as letras.\n\n### Três sentidos de lógos\n\nPor fim, examinam-se três sentidos de lógos (206c–210a):\n\n1. Exprimir o pensamento em palavras. Todos que não são mudos o fazem; não distingue conhecimento de opinião verdadeira.\n2. Enumerar os elementos. Quem diz que um carro tem rodas, eixo e caixa tem opinião verdadeira; quem enumera as cem peças (como diz Hesíodo) tem lógos. Mas alguém pode enumerar corretamente por acaso.\n3. Indicar a marca que distingue a coisa de todas as outras. Mas, se a opinião verdadeira sobre Teeteto já precisa incluir o que o distingue, acrescentar a marca nada acrescenta; e se lógos for **conhecer** a diferença, a definição se torna circular (209a–210a).\n\nO diálogo termina em aporia (210a–b). Sócrates diz que Teeteto ao menos sabe agora que não sabe, e sai para responder à acusação de Meleto (210d). Discute-se se a aporia é real ou se Platão pressupõe as Formas, que não aparecem nesta parte do diálogo.",
+        "concepts": [
+          {
+            "id": "concept.f02.conhecimento-percepcao",
+            "term": "Conhecimento como percepção",
+            "definitionMarkdown": "Primeira definição de Teeteto, ligada à tese do homem-medida de Protágoras (151e–152c)."
+          },
+          {
+            "id": "concept.f02.logos-teeteto",
+            "term": "Lógos (explicação)",
+            "definitionMarkdown": "O que se acrescentaria à opinião verdadeira para torná-la conhecimento (201c–d)."
+          },
+          {
+            "id": "concept.f02.sonho-socrates",
+            "term": "Sonho de Sócrates",
+            "definitionMarkdown": "Teoria de que os elementos não têm explicação e os compostos têm (201d–202c)."
+          },
+          {
+            "id": "concept.f02.maieutica",
+            "term": "Maiêutica",
+            "definitionMarkdown": "Imagem de Sócrates como parteiro, que ajuda os outros a dar à luz ideias e as examina (148e–151d)."
+          }
+        ],
+        "examplesMarkdown": "- O carro de Hesíodo: saber que um carro tem rodas é diferente de saber enumerar as peças. Hoje poderíamos dizer o mesmo de quem sabe que um computador tem processador e memória e de quem sabe montá-lo.\n- O terceiro sentido em situações comuns: reconhecer um amigo numa multidão exige já saber o que o distingue. O que se ganha ao «acrescentar» a marca?",
+        "reflectionQuestions": [
+          "A objeção das letras é decisiva contra o sonho de Sócrates?",
+          "Por que o terceiro sentido de lógos leva a um círculo?",
+          "Um diálogo que termina em aporia fracassou?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.teeteto.148-151",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.platao.teeteto.151-152",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.teeteto.201-210",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.samkhyakarika.1-21",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m05.u06.01",
+            "promptMarkdown": "Qual é a primeira definição de Teeteto?",
+            "answerHintMarkdown": "Conhecimento é percepção."
+          },
+          {
+            "id": "rp.f02.m05.u06.02",
+            "promptMarkdown": "A que tese Sócrates liga essa definição?",
+            "answerHintMarkdown": "À de Protágoras: o homem é a medida de todas as coisas."
+          },
+          {
+            "id": "rp.f02.m05.u06.03",
+            "promptMarkdown": "Qual é a última definição examinada?",
+            "answerHintMarkdown": "Opinião verdadeira acompanhada de lógos."
+          },
+          {
+            "id": "rp.f02.m05.u06.04",
+            "promptMarkdown": "Por que o terceiro sentido de lógos é circular?",
+            "answerHintMarkdown": "Porque exigiria conhecer a diferença, e é o conhecimento que se quer definir."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m05.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m05.u06.t01",
+            "type": "READING",
+            "title": "Ler o Teeteto, 148e–152c e 201c–210d",
+            "description": "Leitura das passagens indicadas.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia 148e–152c e 201c–210d.\n- No caderno, faça um resumo de leitura com as definições, o sonho, a objeção das letras e os três sentidos de lógos.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.teeteto.148-151",
+              "ref.platao.teeteto.151-152",
+              "ref.platao.teeteto.201-210"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c09"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u06.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a objeção das letras e o círculo final",
+            "description": "Reconstrução de 202e–206b e 209a–210a.",
+            "pedagogicalObjective": "Analisar dois argumentos sobre o conhecimento.",
+            "instructionsMarkdown": "- Reconstrua em forma padrão o dilema da sílaba e o argumento do círculo do terceiro sentido de lógos.\n- Avalie a premissa mais discutível de cada um.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.teeteto.201-210"
+            ],
+            "completionCriteria": "Argumentos reconstruídos.",
+            "expectedOutcome": "Análise de argumentos epistemológicos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u06.t03",
+            "type": "COMPARISON",
+            "title": "Comparar o Teeteto e o Sāṃkhya sobre a percepção",
+            "description": "Comparação entre duas tradições sobre a percepção como fonte de conhecimento.",
+            "pedagogicalObjective": "Comparar tradições sobre um mesmo problema.",
+            "instructionsMarkdown": "- Compare o lugar da percepção no *Teeteto* (151e–152c) e na *Sāṃkhyakārikā* (estrofe 4, meios de conhecimento): o que cada texto pede para que haja conhecimento?\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.teeteto.151-152",
+              "ref.samkhyakarika.1-21"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m05.u06.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos argumentos.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f02.m05.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m05.u06"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c09"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

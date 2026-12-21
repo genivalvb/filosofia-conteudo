@@ -1,0 +1,986 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f02.m03",
+    "title": "Pensamento clássico chinês",
+    "description": "Confúcio, Mozi, o debate entre Mêncio e Xunzi sobre a natureza humana, o *Daodejing* e o *Zhuangzi*, e o legismo de Han Fei, em grande parte contemporâneos da filosofia grega clássica.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f02.m03.u01",
+        "title": "Confúcio: humanidade, ritual e governo pela virtude",
+        "level": 2,
+        "estimatedMinutes": 170,
+        "learningObjectives": [
+          "Explicar as noções de ren (humanidade), li (ritual) e junzi (pessoa exemplar) nos *Analectos*.",
+          "Interpretar a tese do governo pela virtude e pelos ritos (2.1, 2.3) e a retificação dos nomes (13.3).",
+          "Discutir o caso do pai que furta uma ovelha (13.18) como problema de lealdade familiar e justiça pública."
+        ],
+        "theoryMarkdown": "### Um texto de conversas\n\nOs *Analectos* (*Lunyu*) reúnem falas atribuídas a Confúcio (Kongzi, tradicionalmente 551–479 a.C.) e a discípulos, compiladas por gerações posteriores; quanto reflete o Confúcio histórico e quando cada parte foi composta são questões discutidas. O texto não argumenta como um tratado: oferece respostas curtas, muitas vezes diferentes conforme o interlocutor.\n\n### Ren, li e junzi\n\n- **Ren**, traduzido por humanidade, benevolência ou bondade autoritativa, é a virtude central. Em 12.1, Confúcio diz a Yan Hui que ren é «vencer a si mesmo e retornar ao ritual»; em 12.2, a Zhonggong, entre outras coisas, que é não impor aos outros o que não se deseja para si.\n- **Li**, o ritual, abrange cerimônias religiosas, etiqueta e formas de respeito na família e na vida pública. Para Confúcio, os ritos educam o sentimento e dão forma às relações.\n- O **junzi**, a pessoa exemplar (literalmente «filho de senhor»), é definido pela virtude, não pelo nascimento: uma mudança de sentido que o próprio texto promove.\n\n### Governar pela virtude\n\nEm 2.1, quem governa pela virtude é como a estrela polar, que fica no seu lugar enquanto as outras giram ao redor. Em 2.3: se o povo for conduzido por ordens e mantido em linha por castigos, evitará as punições, mas sem senso de vergonha; se for conduzido pela virtude e mantido em linha pelos ritos, terá vergonha e se corrigirá. Em 13.3, governar começa por **retificar os nomes**: se os nomes não correspondem às coisas, a linguagem falha, os ritos e a música não florescem e os castigos não são justos.\n\n### Um caso difícil\n\nEm 13.18, o duque de She conta que na sua terra há um homem tão íntegro que, quando o pai furtou uma ovelha, testemunhou contra ele. Confúcio responde que na sua terra os íntegros são diferentes: o pai encobre o filho, o filho encobre o pai, e a integridade está nisso. A passagem é discutida até hoje: defesa de uma ética de relações próximas, conflito com a imparcialidade da lei, ou observação sobre o que a lei pode exigir das famílias.",
+        "concepts": [
+          {
+            "id": "concept.f02.ren",
+            "term": "Ren",
+            "definitionMarkdown": "Humanidade ou benevolência, a virtude central dos *Analectos*."
+          },
+          {
+            "id": "concept.f02.li",
+            "term": "Li",
+            "definitionMarkdown": "Ritual: cerimônias, etiqueta e formas de respeito que educam o sentimento."
+          },
+          {
+            "id": "concept.f02.junzi",
+            "term": "Junzi",
+            "definitionMarkdown": "Pessoa exemplar, definida pela virtude e não pelo nascimento."
+          },
+          {
+            "id": "concept.f02.retificacao-nomes",
+            "term": "Retificação dos nomes",
+            "definitionMarkdown": "Fazer os nomes corresponderem às coisas e às funções, condição do bom governo (13.3)."
+          }
+        ],
+        "examplesMarkdown": "- 2.3 aplicado hoje: uma escola que só multa os alunos por atraso pode reduzir os atrasos sem criar respeito pelo horário; uma que cultiva o hábito e o exemplo busca outra coisa. A comparação é nossa, não do texto.\n- Retificar os nomes: chamar de «consulta pública» uma reunião em que nada pode ser mudado é um uso que Confúcio criticaria.",
+        "reflectionQuestions": [
+          "Governar pela virtude é uma alternativa à lei ou um complemento dela?",
+          "Como você responderia ao caso de 13.18? Que valores estão em conflito?",
+          "O ritual educa ou apenas conforma?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.confucio.analectos.f02",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.vannorden.retomar.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m03.u01.01",
+            "promptMarkdown": "O que é ren?",
+            "answerHintMarkdown": "A virtude da humanidade ou benevolência."
+          },
+          {
+            "id": "rp.f02.m03.u01.02",
+            "promptMarkdown": "O que diz 2.3 sobre leis e castigos?",
+            "answerHintMarkdown": "Evitam as punições, mas sem senso de vergonha; a virtude e os ritos geram vergonha e correção."
+          },
+          {
+            "id": "rp.f02.m03.u01.03",
+            "promptMarkdown": "O que é a retificação dos nomes?",
+            "answerHintMarkdown": "Fazer os nomes corresponderem às coisas e funções."
+          },
+          {
+            "id": "rp.f02.m03.u01.04",
+            "promptMarkdown": "Como se define o junzi?",
+            "answerHintMarkdown": "Pela virtude, não pelo nascimento."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler passagens dos Analectos",
+            "description": "Leitura de 2.1, 2.3, 4.15, 12.1, 13.3 e 13.18.",
+            "pedagogicalObjective": "Conhecer as noções centrais na fonte.",
+            "instructionsMarkdown": "- Leia as passagens indicadas.\n- No caderno, faça um resumo de leitura com uma frase sua para cada passagem e as noções que ela usa.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.confucio.analectos.f02"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento das noções confucianas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u01.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar 2.3 e 13.3",
+            "description": "Interpretação da teoria do governo.",
+            "pedagogicalObjective": "Ler duas passagens em conjunto.",
+            "instructionsMarkdown": "- Explique em uma página como 2.3 e 13.3 se relacionam numa teoria do governo.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.confucio.analectos.f02"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Leitura sistemática de passagens curtas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u01.t03",
+            "type": "REFLECTION",
+            "title": "Discutir o caso de 13.18",
+            "description": "Reflexão sobre lealdade familiar e justiça.",
+            "pedagogicalObjective": "Examinar um caso moral difícil.",
+            "instructionsMarkdown": "- Apresente duas leituras de 13.18 e diga qual lhe parece mais forte e por quê.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.confucio.analectos.f02"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Exame imparcial de um caso difícil.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar as noções confucianas.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m03.u02",
+        "title": "Mozi e o cuidado inclusivo",
+        "level": 2,
+        "estimatedMinutes": 165,
+        "learningObjectives": [
+          "Reconstruir o argumento moísta de que a desordem nasce da parcialidade (*Mozi* 14–16).",
+          "Explicar o critério do benefício e a proposta do cuidado inclusivo (jian ai).",
+          "Comparar a crítica moísta ao confucionismo com a resposta confuciana."
+        ],
+        "theoryMarkdown": "### Contra a parcialidade\n\nA escola moísta, fundada por Mo Di no século V a.C., foi a principal rival dos confucianos durante séculos. Nos capítulos 14 a 16 do *Mozi*, que chegaram até nós em três versões, o argumento começa como o de um médico: para curar a desordem do mundo, é preciso saber a sua causa. Ladrões roubam outras casas porque amam a sua e não a dos outros; senhores atacam outros Estados porque amam o seu e não os outros. A causa da desordem é a **parcialidade** (bie).\n\n### Cuidado inclusivo\n\nA solução é substituir a parcialidade pelo **cuidado inclusivo** (jian ai, às vezes traduzido por «amor universal»): considerar os outros Estados como o próprio, as outras famílias como a própria. O critério para avaliar doutrinas e práticas é o **benefício** (li 利) para o mundo: o que traz ordem, riqueza e população. Os moístas defendem também a frugalidade e criticam os ritos fúnebres prolongados e a música caríssima dos nobres, que gastam o que o povo precisa.\n\n### Objeções e respostas\n\nO próprio texto discute objeções: o cuidado inclusivo seria impossível ou contrário à piedade filial. A resposta (no cap. 16) é que um filho que quer o bem dos pais deve desejar que os outros também cuidem dos seus pais, e isso se consegue cuidando dos pais dos outros. Os confucianos responderam que o cuidado deve ter graus, começando pela família: Mêncio acusa os moístas de, ao não reconhecer pai, comportarem-se como animais. Se jian ai exige igual intensidade de afeto ou só igual consideração é questão de interpretação.",
+        "concepts": [
+          {
+            "id": "concept.f02.bie",
+            "term": "Parcialidade (bie)",
+            "definitionMarkdown": "Distinção entre os próprios e os outros, apontada pelos moístas como causa da desordem."
+          },
+          {
+            "id": "concept.f02.jian-ai",
+            "term": "Cuidado inclusivo (jian ai)",
+            "definitionMarkdown": "Considerar os outros como a si mesmo e aos seus, proposta central do moísmo."
+          },
+          {
+            "id": "concept.f02.li-beneficio",
+            "term": "Benefício (li 利)",
+            "definitionMarkdown": "Critério moísta de avaliação: o que traz ordem, riqueza e população ao mundo."
+          },
+          {
+            "id": "concept.f02.frugalidade",
+            "term": "Frugalidade",
+            "definitionMarkdown": "Crítica moísta ao gasto com ritos fúnebres e música dos nobres."
+          }
+        ],
+        "examplesMarkdown": "- Políticas públicas que tratam com o mesmo peso os interesses de pessoas desconhecidas e conhecidas lembram o cuidado inclusivo; a resposta confuciana lembra os deveres especiais que temos com família e amigos. O paralelo é nosso.\n- O argumento médico em forma padrão: (1) para curar a desordem, é preciso conhecer a causa; (2) a causa é a parcialidade; (3) a parcialidade se cura com o cuidado inclusivo; logo, (4) deve-se praticar o cuidado inclusivo.",
+        "reflectionQuestions": [
+          "Temos deveres especiais para com a família? Como eles se conciliam com a imparcialidade?",
+          "O benefício é um bom critério para avaliar ritos e costumes?",
+          "A resposta moísta à objeção da piedade filial é convincente?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mozi.14-16",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.vannorden.retomar.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m03.u02.01",
+            "promptMarkdown": "Qual é a causa da desordem segundo os capítulos 14–16?",
+            "answerHintMarkdown": "A parcialidade."
+          },
+          {
+            "id": "rp.f02.m03.u02.02",
+            "promptMarkdown": "O que é jian ai?",
+            "answerHintMarkdown": "Cuidado inclusivo: considerar os outros como os seus."
+          },
+          {
+            "id": "rp.f02.m03.u02.03",
+            "promptMarkdown": "Qual é o critério moísta de avaliação?",
+            "answerHintMarkdown": "O benefício para o mundo."
+          },
+          {
+            "id": "rp.f02.m03.u02.04",
+            "promptMarkdown": "Como os moístas respondem à objeção da piedade filial?",
+            "answerHintMarkdown": "Quem quer o bem dos pais deve cuidar dos pais dos outros para que cuidem dos seus."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler Mozi 14–16",
+            "description": "Leitura das três versões sobre o cuidado inclusivo.",
+            "pedagogicalObjective": "Conhecer o argumento moísta.",
+            "instructionsMarkdown": "- Leia ao menos duas das três versões (caps. 14, 15 e 16).\n- No caderno, faça um resumo de leitura com o argumento e as objeções discutidas.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mozi.14-16"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento do cuidado inclusivo",
+            "description": "Reconstrução e avaliação.",
+            "pedagogicalObjective": "Aplicar a reconstrução a um texto chinês clássico.",
+            "instructionsMarkdown": "- Reconstrua o argumento em forma padrão e avalie a premissa causal (a desordem vem só da parcialidade?).\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mozi.14-16"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de um argumento moísta.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u02.t03",
+            "type": "COMPARISON",
+            "title": "Comparar moístas e confucianos",
+            "description": "Comparação sobre a parcialidade.",
+            "pedagogicalObjective": "Comparar duas escolas sobre o mesmo problema.",
+            "instructionsMarkdown": "- Compare a posição moísta e a confuciana sobre os deveres especiais com a família, com base nesta unidade e na anterior.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mozi.14-16",
+              "ref.confucio.analectos.f02"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre escolas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão do moísmo.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m03.u03",
+        "title": "A natureza humana: Mêncio e Xunzi",
+        "level": 2,
+        "estimatedMinutes": 370,
+        "learningObjectives": [
+          "Explicar os quatro brotos de Mêncio (2A6) e o debate com Gaozi (6A1–6A6).",
+          "Explicar a tese de Xunzi de que a natureza humana é má e de que o bem é obra do esforço (cap. 23).",
+          "Escrever um ensaio que compare as duas posições com fidelidade aos textos."
+        ],
+        "theoryMarkdown": "### Mêncio: os quatro brotos\n\nMêncio (Mengzi, século IV a.C.) defende que a natureza humana é **boa**. Em 2A6, pede que imaginemos alguém que, de repente, vê uma criança prestes a cair num poço: sentirá alarme e compaixão, não para ganhar o favor dos pais nem fama, nem por não suportar os gritos. Todos têm um coração que não suporta o sofrimento dos outros. Daí os **quatro brotos**: a compaixão é o broto da humanidade (ren); a vergonha, da retidão (yi); a deferência, do ritual (li); o senso de certo e errado, da sabedoria (zhi). Os brotos precisam ser cultivados, como plantas.\n\n### O debate com Gaozi\n\nNo livro 6A, Gaozi compara a natureza a madeira de salgueiro, da qual se fazem taças: a moral seria imposta à natureza. Mêncio responde que, nesse caso, fazer alguém moral seria violentá-lo. Gaozi compara a natureza à água que corre para leste ou oeste conforme se abre a passagem; Mêncio replica que a água não tem preferência entre leste e oeste, mas tem entre cima e baixo, e a natureza humana tende ao bem como a água para baixo (6A2). Se alguém faz o mal, não é culpa da sua natureza.\n\n### Xunzi: o bem é obra humana\n\nXunzi (século III a.C.), também confuciano, responde explicitamente a Mêncio no capítulo 23: **a natureza humana é má**, e o bem é resultado do **esforço deliberado** (wei, «artifício»). Desde o nascimento, os humanos amam o lucro e têm desejos dos sentidos; seguir a natureza leva a disputa e desordem. Como a madeira torta precisa da prensa para ficar reta, as pessoas precisam de mestres, ritos e regras criados pelos sábios. Xunzi acusa Mêncio de não distinguir o que é natural do que é adquirido.\n\n### Mais perto do que parece?\n\nOs dois concordam sobre a importância da educação, dos ritos e dos mestres. A diferença está em onde o bem tem a sua fonte: em brotos naturais que se desenvolvem ou numa forma imposta a uma matéria resistente. Se Xunzi entende «natureza» no mesmo sentido que Mêncio é discutido pelos intérpretes.",
+        "concepts": [
+          {
+            "id": "concept.f02.quatro-brotos",
+            "term": "Quatro brotos",
+            "definitionMarkdown": "Compaixão, vergonha, deferência e senso de certo e errado, inícios das virtudes em Mêncio (2A6)."
+          },
+          {
+            "id": "concept.f02.xing",
+            "term": "Natureza (xing)",
+            "definitionMarkdown": "O que é inato no ser humano, objeto do debate entre Mêncio, Gaozi e Xunzi."
+          },
+          {
+            "id": "concept.f02.wei",
+            "term": "Esforço deliberado (wei)",
+            "definitionMarkdown": "Em Xunzi, o artifício humano que produz o bem a partir de uma natureza má."
+          },
+          {
+            "id": "concept.f02.cultivo",
+            "term": "Cultivo",
+            "definitionMarkdown": "Desenvolvimento das disposições morais pela prática e pela educação."
+          }
+        ],
+        "examplesMarkdown": "- A criança no poço é um experimento mental: Mêncio não pergunta o que a pessoa fará, mas o que sentirá de imediato.\n- A prensa que endireita a madeira (Xunzi) e a planta que cresce (Mêncio): duas metáforas de educação que você pode reconhecer em debates pedagógicos atuais.",
+        "reflectionQuestions": [
+          "A reação imediata diante da criança no poço prova que a natureza humana é boa?",
+          "Se a natureza humana é má, de onde vem o desejo dos sábios de criar os ritos? É uma objeção clássica a Xunzi.",
+          "As duas posições têm consequências diferentes para a educação?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mengzi.2a6-6a",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.xunzi.23",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.vannorden.retomar.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m03.u03.01",
+            "promptMarkdown": "Quais são os quatro brotos de Mêncio?",
+            "answerHintMarkdown": "Compaixão, vergonha, deferência e senso de certo e errado."
+          },
+          {
+            "id": "rp.f02.m03.u03.02",
+            "promptMarkdown": "O que mostra o exemplo da criança no poço?",
+            "answerHintMarkdown": "Que todos têm um coração que não suporta o sofrimento dos outros."
+          },
+          {
+            "id": "rp.f02.m03.u03.03",
+            "promptMarkdown": "Qual é a tese de Xunzi no cap. 23?",
+            "answerHintMarkdown": "A natureza humana é má; o bem é obra do esforço deliberado."
+          },
+          {
+            "id": "rp.f02.m03.u03.04",
+            "promptMarkdown": "Que imagem Xunzi usa para a educação?",
+            "answerHintMarkdown": "A prensa que endireita a madeira torta."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler Mêncio 2A6 e 6A1–6A6",
+            "description": "Leitura do argumento dos brotos e do debate com Gaozi.",
+            "pedagogicalObjective": "Conhecer a posição de Mêncio.",
+            "instructionsMarkdown": "- Leia as passagens indicadas.\n- No caderno, faça um resumo de leitura com o exemplo da criança, os quatro brotos e as analogias do debate com Gaozi.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mengzi.2a6-6a"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento da posição de Mêncio.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u03.t02",
+            "type": "READING",
+            "title": "Ler Xunzi, cap. 23",
+            "description": "Leitura de «A natureza humana é má».",
+            "pedagogicalObjective": "Conhecer a posição de Xunzi e a sua crítica a Mêncio.",
+            "instructionsMarkdown": "- Leia o capítulo 23.\n- No caderno, faça um resumo de leitura com a tese, os argumentos e as críticas a Mêncio.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.xunzi.23"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento da posição de Xunzi.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u03.t03",
+            "type": "ESSAY",
+            "title": "Planejar o ensaio comparativo",
+            "description": "Plano do ensaio sobre a natureza humana.",
+            "pedagogicalObjective": "Preparar um ensaio com tese, estrutura e fontes.",
+            "instructionsMarkdown": "- Escreva no caderno o plano do ensaio: a tese (uma frase), os passos do argumento, os trechos de Mêncio e de Xunzi que usará com localizadores, e a objeção principal que responderá.\n- Registre no caderno como ideia própria.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe as duas leituras."
+              }
+            ],
+            "referenceIds": [
+              "ref.mengzi.2a6-6a",
+              "ref.xunzi.23"
+            ],
+            "completionCriteria": "Plano registrado.",
+            "expectedOutcome": "Planejamento de um ensaio.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c07"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Escrever o ensaio e fazer a avaliação",
+            "description": "Avaliação com ensaio de 1.000 a 1.500 palavras.",
+            "pedagogicalObjective": "Produzir um ensaio comparativo e avaliá-lo pela rubrica.",
+            "instructionsMarkdown": "- Faça as questões objetivas e escreva o ensaio a partir do seu plano.\n- Depois do envio, faça a autoavaliação com a rubrica de ensaio.",
+            "estimatedMinutes": 180,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u03.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "O ensaio parte do plano."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação e ensaio enviados.",
+            "expectedOutcome": "Ensaio comparativo avaliado pela rubrica.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m03.u04",
+        "title": "Daodejing e Zhuangzi: o dao, a não ação e a perspectiva",
+        "level": 2,
+        "estimatedMinutes": 205,
+        "learningObjectives": [
+          "Interpretar passagens do *Daodejing* sobre o dao inominável, os opostos, o vazio e a não ação (wuwei).",
+          "Apresentar a crítica de Zhuangzi às pretensões de certeza e a sua defesa da espontaneidade.",
+          "Discutir os problemas de autoria e datação dos textos daoístas."
+        ],
+        "theoryMarkdown": "### O Daodejing\n\nO *Daodejing* é tradicionalmente atribuído a Laozi, figura sobre cuja existência histórica pouco se sabe. Manuscritos descobertos em Mawangdui (século II a.C.) e Guodian (por volta de 300 a.C.) mostram que o texto circulou em versões diferentes da recebida, com 81 capítulos. O capítulo 1 começa: o dao que pode ser dito não é o dao constante; o nome que pode ser nomeado não é o nome constante. O **dao** (caminho) é a fonte de todas as coisas e escapa às nossas distinções.\n\n- Os opostos geram-se uns aos outros (cap. 2): reconhecer o belo como belo já cria o feio; difícil e fácil, longo e curto completam-se.\n- O vazio é útil (cap. 11): trinta raios convergem no cubo da roda, mas é o vazio do centro que a faz útil; o mesmo vale para o pote e a casa.\n- O dao segue o que é espontâneo, **ziran**, «assim por si mesmo» (cap. 25), e não faz nada, mas nada deixa de ser feito (cap. 37). A **não ação** (wuwei) não é inércia: é agir sem forçar, sem impor planos artificiais, também no governo.\n\n### Zhuangzi\n\nO *Zhuangzi* reúne textos atribuídos a Zhuangzi (século IV a.C.) nos sete «capítulos internos» e textos posteriores de vários autores. O capítulo 1 abre com a imagem do grande pássaro Peng, que voa milhares de li, e das pequenas criaturas que riem dele: cada perspectiva mede o mundo pelo próprio tamanho. No capítulo 2 («Qiwulun», sobre igualar as coisas), Zhuangzi mostra que confucianos e moístas afirmam o que o outro nega, e cada um julga a partir do seu ponto de vista. O capítulo termina com o sonho da borboleta: Zhuangzi não sabe se é Zhuangzi que sonhou ser borboleta ou a borboleta que sonha ser Zhuangzi.\n\nSe Zhuangzi é cético, relativista ou defensor de uma forma de sabedoria prática que se liberta das disputas é uma das questões mais discutidas pelos intérpretes.",
+        "concepts": [
+          {
+            "id": "concept.f02.dao",
+            "term": "Dao",
+            "definitionMarkdown": "Caminho; fonte de todas as coisas, que escapa às nossas distinções (*Daodejing* 1)."
+          },
+          {
+            "id": "concept.f02.wuwei",
+            "term": "Não ação (wuwei)",
+            "definitionMarkdown": "Agir sem forçar nem impor planos artificiais; não é inércia."
+          },
+          {
+            "id": "concept.f02.ziran",
+            "term": "Ziran",
+            "definitionMarkdown": "Espontaneidade, o que é «assim por si mesmo», seguido pelo dao (cap. 25)."
+          },
+          {
+            "id": "concept.f02.qiwulun",
+            "term": "Qiwulun",
+            "definitionMarkdown": "Capítulo 2 do *Zhuangzi*, sobre igualar as coisas e as opiniões."
+          }
+        ],
+        "examplesMarkdown": "- A roda, o pote e a casa (cap. 11) mostram que o que «não é» também tem função: um argumento por exemplos concretos.\n- Um professor que intervém só quando necessário e deixa o aluno descobrir pode ser uma imagem do wuwei; um governo que multiplica leis, segundo o *Daodejing*, multiplica os infratores (cap. 57, fora do trecho indicado).",
+        "reflectionQuestions": [
+          "Um texto que diz que o dao não pode ser dito pode ensinar algo sobre o dao?",
+          "O sonho da borboleta é um argumento cético? Compare com a dúvida de Descartes, lida em F01.",
+          "A não ação é uma boa política?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.daodejing.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.zhuangzi.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m03.u04.01",
+            "promptMarkdown": "O que diz o início do cap. 1 do Daodejing?",
+            "answerHintMarkdown": "O dao que pode ser dito não é o dao constante."
+          },
+          {
+            "id": "rp.f02.m03.u04.02",
+            "promptMarkdown": "O que é wuwei?",
+            "answerHintMarkdown": "Agir sem forçar; não ação que não é inércia."
+          },
+          {
+            "id": "rp.f02.m03.u04.03",
+            "promptMarkdown": "Qual é a lição do cap. 11?",
+            "answerHintMarkdown": "O vazio é útil: o cubo da roda, o pote, a casa."
+          },
+          {
+            "id": "rp.f02.m03.u04.04",
+            "promptMarkdown": "O que questiona o sonho da borboleta?",
+            "answerHintMarkdown": "Se é Zhuangzi que sonha ser borboleta ou a borboleta que sonha ser Zhuangzi."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m03.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m03.u04.t01",
+            "type": "READING",
+            "title": "Ler o Daodejing (seleção)",
+            "description": "Leitura dos caps. 1, 2, 11, 25 e 37.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos indicados, se possível em duas traduções diferentes.\n- No caderno, faça um resumo de leitura e anote onde as traduções divergem.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.daodejing.sel"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto e da variação das traduções.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u04.t02",
+            "type": "READING",
+            "title": "Ler o Zhuangzi, caps. 1 e 2",
+            "description": "Leitura dos dois primeiros capítulos internos.",
+            "pedagogicalObjective": "Conhecer Zhuangzi na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1 e 2.\n- No caderno, faça um resumo de leitura com as imagens principais e o que cada uma sugere.",
+            "estimatedMinutes": 80,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.zhuangzi.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos capítulos internos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Interpretar o Qiwulun",
+            "description": "Interpretação do capítulo 2.",
+            "pedagogicalObjective": "Discutir leituras rivais de Zhuangzi.",
+            "instructionsMarkdown": "- Apresente duas leituras do capítulo 2 (por exemplo, cética e de sabedoria prática), com trechos que apoiam cada uma.\n- Diga qual lhe parece mais fiel.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.zhuangzi.1-2"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada de um texto difícil.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos textos daoístas.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u04.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m03.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m03.u05",
+        "title": "Han Feizi e o governo pela lei",
+        "level": 2,
+        "estimatedMinutes": 220,
+        "learningObjectives": [
+          "Apresentar a síntese legista de lei (fa), técnica (shu) e posição (shi).",
+          "Interpretar a crítica de Han Fei aos que imitam os antigos (cap. 49).",
+          "Comparar o governo pela lei de Han Fei com o governo pela virtude de Confúcio."
+        ],
+        "theoryMarkdown": "### Contexto\n\nHan Fei (século III a.C.), segundo a tradição aluno de Xunzi, escreveu no fim do período dos Reinos Combatentes, pouco antes da unificação da China pelo Estado de Qin, que adotou políticas legistas. O *Han Feizi* reúne 55 capítulos, nem todos do mesmo autor.\n\n### Lei, técnica e posição\n\nA tradição atribui a Han Fei a síntese de três ideias de pensadores anteriores: a **lei** (fa), pública, clara e aplicada igualmente com recompensas e castigos; a **técnica** (shu), os métodos pelos quais o governante controla os ministros, comparando o que eles prometem com o que fazem; e a **posição** (shi), a autoridade que vem do cargo, e não das qualidades pessoais de quem o ocupa. O capítulo 5 descreve o governante que se mantém vazio e quieto, sem revelar preferências que os ministros possam explorar.\n\n### Contra a imitação dos antigos\n\nNo capítulo 49 («Os cinco parasitas»), Han Fei conta a história do lavrador de Song que viu uma lebre bater num toco e morrer, e passou a esperar junto ao toco em vez de arar. Quem quer governar o presente com os métodos dos antigos reis faz o mesmo: as circunstâncias mudaram, a população cresceu e os bens são escassos. O capítulo critica cinco tipos de pessoas que enfraquecem o Estado, entre elas os letrados que elogiam os antigos (os confucianos) e os oradores.\n\n### Virtude ou lei?\n\nHan Fei não confia na virtude dos governantes nem dos governados: um sistema bom funciona com pessoas comuns. Para os confucianos, ao contrário, o exemplo moral e os ritos formam pessoas que não precisam ser vigiadas (lembre *Analectos* 2.3). O debate entre governo pelas pessoas e governo pelas regras atravessa a história do pensamento político, em muitas tradições.",
+        "concepts": [
+          {
+            "id": "concept.f02.fa",
+            "term": "Lei (fa)",
+            "definitionMarkdown": "Norma pública e clara, aplicada igualmente com recompensas e castigos."
+          },
+          {
+            "id": "concept.f02.shu",
+            "term": "Técnica (shu)",
+            "definitionMarkdown": "Métodos do governante para controlar os ministros comparando promessas e resultados."
+          },
+          {
+            "id": "concept.f02.shi",
+            "term": "Posição (shi)",
+            "definitionMarkdown": "Autoridade que vem do cargo, não das qualidades pessoais."
+          },
+          {
+            "id": "concept.f02.lebre-toco",
+            "term": "A lebre e o toco",
+            "definitionMarkdown": "Parábola de Han Fei contra quem governa o presente com os métodos dos antigos."
+          }
+        ],
+        "examplesMarkdown": "- O lavrador de Song: alguém que repete uma estratégia que deu certo uma vez por acaso, como se fosse regra.\n- Um sistema de avaliação que compara o que um gestor prometeu com o que entregou lembra a técnica (shu); a comparação é nossa.",
+        "reflectionQuestions": [
+          "Um sistema de regras pode dispensar a virtude das pessoas?",
+          "A parábola da lebre e do toco é um argumento contra toda tradição ou só contra a imitação cega?",
+          "Que riscos tem um governo baseado só em recompensas e castigos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hanfeizi.5-49",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.confucio.analectos.f02",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m03.u05.01",
+            "promptMarkdown": "Quais são os três elementos da síntese legista?",
+            "answerHintMarkdown": "Lei (fa), técnica (shu) e posição (shi)."
+          },
+          {
+            "id": "rp.f02.m03.u05.02",
+            "promptMarkdown": "O que ensina a parábola da lebre e do toco?",
+            "answerHintMarkdown": "Não se deve governar o presente com os métodos dos antigos."
+          },
+          {
+            "id": "rp.f02.m03.u05.03",
+            "promptMarkdown": "Por que Han Fei não confia na virtude?",
+            "answerHintMarkdown": "Um bom sistema deve funcionar com pessoas comuns."
+          },
+          {
+            "id": "rp.f02.m03.u05.04",
+            "promptMarkdown": "Que Estado adotou políticas legistas?",
+            "answerHintMarkdown": "Qin, que unificou a China."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m03.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m03.u05.t01",
+            "type": "READING",
+            "title": "Ler Han Feizi, caps. 5 e 49",
+            "description": "Leitura dos capítulos indicados.",
+            "pedagogicalObjective": "Conhecer o legismo na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 5 e 49.\n- No caderno, faça um resumo de leitura com a parábola da lebre e os cinco parasitas.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hanfeizi.5-49"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do legismo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u05.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Confúcio e Han Fei",
+            "description": "Comparação sobre virtude e lei.",
+            "pedagogicalObjective": "Comparar duas teorias do governo.",
+            "instructionsMarkdown": "- Compare *Analectos* 2.3 com os caps. 5 e 49 de Han Fei: concepção da natureza humana, meios de governo e papel da tradição.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hanfeizi.5-49",
+              "ref.confucio.analectos.f02"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre escolas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u05.t03",
+            "type": "REFLECTION",
+            "title": "Regras ou pessoas",
+            "description": "Reflexão sobre o debate em instituições atuais.",
+            "pedagogicalObjective": "Aplicar o debate a um caso atual.",
+            "instructionsMarkdown": "- Escolha uma instituição (escola, empresa, clube) e discuta se ela deve confiar mais em regras ou no caráter das pessoas.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 35,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Aplicação de categorias clássicas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m03.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com comparação.",
+            "pedagogicalObjective": "Verificar a compreensão e a comparação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f02.m03.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de comparação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m03.u05"
+            },
+            "competencyIds": [
+              "comp.c07"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

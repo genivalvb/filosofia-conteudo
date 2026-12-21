@@ -1,0 +1,906 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f02",
+  "assessments": [
+    {
+      "id": "asmt.f02.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m03.u01"
+      },
+      "title": "Avaliação — Confúcio",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m03.u01.001",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada noção ao seu sentido.",
+          "options": [
+            {
+              "id": "n1",
+              "text": "Ren"
+            },
+            {
+              "id": "n2",
+              "text": "Li"
+            },
+            {
+              "id": "n3",
+              "text": "Junzi"
+            },
+            {
+              "id": "x1",
+              "text": "Humanidade, benevolência"
+            },
+            {
+              "id": "x2",
+              "text": "Ritual"
+            },
+            {
+              "id": "x3",
+              "text": "Pessoa exemplar"
+            }
+          ],
+          "answerKey": {
+            "n1": "x1",
+            "n2": "x2",
+            "n3": "x3"
+          },
+          "explanationMarkdown": "Noções centrais dos *Analectos*.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo 2.3, governar por ordens e castigos leva o povo a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ter vergonha e se corrigir"
+            },
+            {
+              "id": "b",
+              "text": "Evitar as punições sem senso de vergonha"
+            },
+            {
+              "id": "c",
+              "text": "Revoltar-se"
+            },
+            {
+              "id": "d",
+              "text": "Estudar os ritos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A virtude e os ritos geram vergonha e correção.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A retificação dos nomes (13.3) é condição de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uma boa poesia"
+            },
+            {
+              "id": "b",
+              "text": "Linguagem eficaz, ritos, música e castigos justos"
+            },
+            {
+              "id": "c",
+              "text": "Riqueza do Estado"
+            },
+            {
+              "id": "d",
+              "text": "Vitória na guerra"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A cadeia de 13.3.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há consenso de que os *Analectos* reproduzem fielmente as palavras do Confúcio histórico.",
+          "answerKey": false,
+          "explanationMarkdown": "São uma compilação posterior; autoria e datação de partes são discutidas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em 13.18, Confúcio afirma que, na sua terra, os íntegros:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Denunciam os pais"
+            },
+            {
+              "id": "b",
+              "text": "Encobrem-se mutuamente pai e filho"
+            },
+            {
+              "id": "c",
+              "text": "Fogem da justiça"
+            },
+            {
+              "id": "d",
+              "text": "Pagam a ovelha"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A passagem é objeto de leituras divergentes.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m03.u02"
+      },
+      "title": "Avaliação — Mozi",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo os capítulos 14–16, a desordem do mundo nasce:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Da falta de ritos"
+            },
+            {
+              "id": "b",
+              "text": "Da parcialidade"
+            },
+            {
+              "id": "c",
+              "text": "Da pobreza"
+            },
+            {
+              "id": "d",
+              "text": "Da vontade do céu"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ladrões e senhores amam o seu e não o dos outros.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O critério moísta para avaliar doutrinas é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A tradição dos antigos reis apenas"
+            },
+            {
+              "id": "b",
+              "text": "O benefício para o mundo"
+            },
+            {
+              "id": "c",
+              "text": "A beleza dos ritos"
+            },
+            {
+              "id": "d",
+              "text": "A opinião dos sábios"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ordem, riqueza e população.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os moístas defendiam ritos fúnebres prolongados e música elaborada.",
+          "answerKey": false,
+          "explanationMarkdown": "Criticavam esses gastos em nome da frugalidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual objeção ao cuidado inclusivo o cap. 16 discute?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Que é contrário à piedade filial"
+            },
+            {
+              "id": "b",
+              "text": "Que é contrário à lógica"
+            },
+            {
+              "id": "c",
+              "text": "Que ofende os deuses"
+            },
+            {
+              "id": "d",
+              "text": "Que é caro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "E responde que cuidar dos pais dos outros favorece os próprios.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica confuciana ao jian ai insiste que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O cuidado deve ter graus, começando pela família"
+            },
+            {
+              "id": "b",
+              "text": "Ninguém deve cuidar de ninguém"
+            },
+            {
+              "id": "c",
+              "text": "O benefício é o único critério"
+            },
+            {
+              "id": "d",
+              "text": "Os ritos devem ser abolidos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Mêncio é especialmente duro com os moístas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m03.u03"
+      },
+      "title": "Avaliação — Mêncio e Xunzi (com ensaio)",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Depois escreva o ensaio, a partir do plano que você fez; os pontos esperados e a rubrica aparecem depois do envio, para a autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No exemplo da criança à beira do poço (2A6), a compaixão que sentimos não vem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "De um coração que não suporta o sofrimento alheio"
+            },
+            {
+              "id": "b",
+              "text": "Do desejo de ganhar o favor dos pais ou fama"
+            },
+            {
+              "id": "c",
+              "text": "De uma reação imediata"
+            },
+            {
+              "id": "d",
+              "text": "De algo comum a todos os humanos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Mêncio exclui explicitamente esses motivos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u03.002",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada broto à virtude que ele inicia, segundo Mêncio.",
+          "options": [
+            {
+              "id": "b1",
+              "text": "Compaixão"
+            },
+            {
+              "id": "b2",
+              "text": "Vergonha"
+            },
+            {
+              "id": "b3",
+              "text": "Deferência"
+            },
+            {
+              "id": "b4",
+              "text": "Senso de certo e errado"
+            },
+            {
+              "id": "v1",
+              "text": "Humanidade (ren)"
+            },
+            {
+              "id": "v2",
+              "text": "Retidão (yi)"
+            },
+            {
+              "id": "v3",
+              "text": "Ritual (li)"
+            },
+            {
+              "id": "v4",
+              "text": "Sabedoria (zhi)"
+            }
+          ],
+          "answerKey": {
+            "b1": "v1",
+            "b2": "v2",
+            "b3": "v3",
+            "b4": "v4"
+          },
+          "explanationMarkdown": "2A6.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na resposta à analogia da água (6A2), Mêncio argumenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A água não tem direção"
+            },
+            {
+              "id": "b",
+              "text": "A água tende para baixo como a natureza tende ao bem"
+            },
+            {
+              "id": "c",
+              "text": "A água corre para leste ou oeste conforme a passagem"
+            },
+            {
+              "id": "d",
+              "text": "A natureza é como madeira"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Não há preferência entre leste e oeste, mas há entre cima e baixo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Xunzi (cap. 23), o bem humano resulta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Da natureza"
+            },
+            {
+              "id": "b",
+              "text": "Do esforço deliberado (wei), com mestres e ritos"
+            },
+            {
+              "id": "c",
+              "text": "Do acaso"
+            },
+            {
+              "id": "d",
+              "text": "Da vontade do céu"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A natureza é má; o bem é artifício.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u03.005",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): a natureza humana é boa, má ou nenhuma das duas? Compare as posições de Mêncio (2A6, 6A1–6A6) e de Xunzi (cap. 23), defenda uma tese própria e responda à objeção mais forte contra ela.",
+          "expectedPoints": [
+            "Apresenta com fidelidade as posições de Mêncio e de Xunzi, com localizadores.",
+            "Identifica o que os dois compartilham (importância da educação e dos ritos) e onde divergem (fonte do bem; sentido de «natureza»).",
+            "Defende uma tese própria explícita, com argumentos.",
+            "Apresenta e responde à objeção mais forte.",
+            "Escreve com clareza, sem atribuir aos autores teses que os textos não sustentam."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Qualquer tese pode obter o nível máximo; avalia-se a fidelidade aos textos e a argumentação.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "INTERPRETATION",
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c07",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m03.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m03.u04"
+      },
+      "title": "Avaliação — Daodejing e Zhuangzi",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m03.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O cap. 11 do *Daodejing* ilustra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O vazio é útil"
+            },
+            {
+              "id": "b",
+              "text": "O dao pode ser nomeado"
+            },
+            {
+              "id": "c",
+              "text": "O governo deve ter muitas leis"
+            },
+            {
+              "id": "d",
+              "text": "Os opostos não se relacionam"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Roda, pote e casa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Wuwei significa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inércia total"
+            },
+            {
+              "id": "b",
+              "text": "Agir sem forçar nem impor planos artificiais"
+            },
+            {
+              "id": "c",
+              "text": "Agir sempre com esforço máximo"
+            },
+            {
+              "id": "d",
+              "text": "Recusar governar"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Não ação não é inércia.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os manuscritos de Guodian e Mawangdui mostram que o *Daodejing* circulou em versões diferentes da recebida.",
+          "answerKey": true,
+          "explanationMarkdown": "Por isso autoria e datação são discutidas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No cap. 2 do *Zhuangzi*, a disputa entre confucianos e moístas é apresentada como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vencida pelos confucianos"
+            },
+            {
+              "id": "b",
+              "text": "Um caso em que cada um julga a partir do seu ponto de vista"
+            },
+            {
+              "id": "c",
+              "text": "Resolvida pela lógica"
+            },
+            {
+              "id": "d",
+              "text": "Sem importância"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Cada escola afirma o que a outra nega.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre a interpretação de Zhuangzi, é correto dizer que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Há consenso de que ele é relativista"
+            },
+            {
+              "id": "b",
+              "text": "Há leituras céticas, relativistas e de sabedoria prática em debate"
+            },
+            {
+              "id": "c",
+              "text": "Ele é um lógico moísta"
+            },
+            {
+              "id": "d",
+              "text": "Ele defende os ritos confucianos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A questão é discutida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m03.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m03.u05"
+      },
+      "title": "Avaliação — Han Feizi",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m03.u05.001",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada noção legista ao seu sentido.",
+          "options": [
+            {
+              "id": "n1",
+              "text": "Fa"
+            },
+            {
+              "id": "n2",
+              "text": "Shu"
+            },
+            {
+              "id": "n3",
+              "text": "Shi"
+            },
+            {
+              "id": "x1",
+              "text": "Lei pública com recompensas e castigos"
+            },
+            {
+              "id": "x2",
+              "text": "Técnicas de controle dos ministros"
+            },
+            {
+              "id": "x3",
+              "text": "Autoridade do cargo"
+            }
+          ],
+          "answerKey": {
+            "n1": "x1",
+            "n2": "x2",
+            "n3": "x3"
+          },
+          "explanationMarkdown": "A síntese atribuída a Han Fei.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A parábola do lavrador de Song (cap. 49) critica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quem trabalha demais"
+            },
+            {
+              "id": "b",
+              "text": "Quem governa o presente com os métodos dos antigos"
+            },
+            {
+              "id": "c",
+              "text": "Os caçadores"
+            },
+            {
+              "id": "d",
+              "text": "Os legistas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "As circunstâncias mudaram.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Han Fei, um bom sistema de governo depende da virtude excepcional do governante.",
+          "answerKey": false,
+          "explanationMarkdown": "Deve funcionar com pessoas comuns, pela lei, técnica e posição.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u05.004",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a concepção de governo de Confúcio (*Analectos* 2.1, 2.3, 13.3) com a de Han Fei (caps. 5 e 49). Trate da natureza humana pressuposta, dos meios de governo e do papel da tradição, e avalie uma força e uma fraqueza de cada posição.",
+          "expectedPoints": [
+            "Apresenta com fidelidade a posição de Confúcio, com localizadores.",
+            "Apresenta com fidelidade a posição de Han Fei (fa, shu, shi; crítica aos antigos).",
+            "Compara os três aspectos pedidos.",
+            "Avalia com argumentos uma força e uma fraqueza de cada posição, sem tomar uma como medida da outra."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Qualquer avaliação pode obter o nível máximo; avalia-se a fidelidade e a argumentação.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c03",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

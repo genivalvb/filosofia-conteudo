@@ -1,0 +1,588 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f02.m02",
+    "title": "Sofistas e Sócrates",
+    "description": "Os sofistas e o debate entre convenção e natureza, Protágoras e Górgias, o problema socrático e o exame no *Laques*, e o desafio de Trasímaco no Livro I da *República*.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f02.m02.u01",
+        "title": "Os sofistas: Protágoras e Górgias",
+        "level": 1,
+        "estimatedMinutes": 190,
+        "learningObjectives": [
+          "Situar os sofistas na Atenas do século V a.C. e o debate entre nomos e physis.",
+          "Interpretar o fragmento do homem-medida (DK 80 B1) e a leitura de Platão no *Teeteto*.",
+          "Reconstruir o argumento do *Elogio de Helena* de Górgias.",
+          "Avaliar a imagem negativa dos sofistas transmitida por Platão."
+        ],
+        "theoryMarkdown": "### Professores itinerantes\n\nOs **sofistas** eram professores que viajavam pelas cidades gregas e cobravam para ensinar, sobretudo a arte de falar e argumentar, essencial numa democracia de assembleias e tribunais como Atenas. A imagem de que seriam vendedores de truques vem em grande parte de Platão, adversário deles; os historiadores hoje distinguem a polêmica platônica do que se pode reconstruir do pensamento de cada um. Uma questão central da época é a oposição entre **nomos** (lei, convenção, costume) e **physis** (natureza): as normas morais e políticas são naturais ou convencionais?\n\n### Protágoras\n\nProtágoras de Abdera abre um livro com a frase (B1): «De todas as coisas o homem é a medida, das que são, que são, das que não são, que não são». No *Teeteto* (151e–152c), Platão a interpreta assim: as coisas são para cada um como lhe aparecem; se o mesmo vento parece frio a um e não a outro, é frio para um e não para o outro. Se «o homem» é cada indivíduo, uma comunidade ou a humanidade, e se Protágoras defendia um relativismo amplo, são questões em aberto. Em B4, ele diz que sobre os deuses não pode saber nem se existem nem se não existem, por causa da obscuridade do assunto e da brevidade da vida.\n\n### Górgias e o poder do discurso\n\nNo *Elogio de Helena* (B11), Górgias defende Helena de Troia, culpada pela tradição. Ela partiu para Troia por uma de quatro causas: pela vontade dos deuses, do acaso e da necessidade; raptada à força; persuadida pelo discurso; ou tomada pelo amor. Em cada caso, não é culpada. O trecho mais célebre trata do **discurso**, «um grande senhor» que, com corpo mínimo, realiza feitos divinos, e cujo efeito na alma se compara ao dos remédios no corpo. O próprio Górgias chama o texto de um «jogo»: é uma demonstração de técnica e, ao mesmo tempo, uma reflexão sobre a persuasão.",
+        "concepts": [
+          {
+            "id": "concept.f02.sofistas",
+            "term": "Sofistas",
+            "definitionMarkdown": "Professores itinerantes do século V a.C. que ensinavam sobretudo retórica e argumentação."
+          },
+          {
+            "id": "concept.f02.nomos-physis",
+            "term": "Nomos e physis",
+            "definitionMarkdown": "Oposição entre convenção (lei, costume) e natureza no debate do século V a.C."
+          },
+          {
+            "id": "concept.f02.homem-medida",
+            "term": "Homem-medida",
+            "definitionMarkdown": "Tese de Protágoras (B1) de que o homem é a medida de todas as coisas."
+          },
+          {
+            "id": "concept.f02.poder-discurso",
+            "term": "Poder do discurso",
+            "definitionMarkdown": "Tese de Górgias, no *Elogio de Helena*, sobre o efeito da palavra na alma."
+          }
+        ],
+        "examplesMarkdown": "- O mesmo vento é frio para quem chega do sol e agradável para quem sai de um forno. Para Protágoras, segundo o *Teeteto*, não há um fato além das duas aparências.\n- A estrutura do *Elogio* é a de um argumento por casos: «P ou Q ou R ou S; se P, não culpada; se Q, não culpada; ...; logo, não culpada». O argumento é válido; a discussão está nas premissas.",
+        "reflectionQuestions": [
+          "Se o homem é a medida, um juízo pode ser mais verdadeiro que outro? Qual a resposta de Platão no *Teeteto*?",
+          "O argumento de Górgias isenta de responsabilidade quem foi persuadido? Até onde?",
+          "Por que a imagem dos sofistas que herdamos pode ser injusta?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.dk.sofistas",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.platao.teeteto.151-152",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m02.u01.01",
+            "promptMarkdown": "O que diz o fragmento B1 de Protágoras?",
+            "answerHintMarkdown": "De todas as coisas o homem é a medida, das que são, que são, das que não são, que não são."
+          },
+          {
+            "id": "rp.f02.m02.u01.02",
+            "promptMarkdown": "Como o *Teeteto* interpreta o homem-medida?",
+            "answerHintMarkdown": "As coisas são para cada um como lhe aparecem."
+          },
+          {
+            "id": "rp.f02.m02.u01.03",
+            "promptMarkdown": "Quais são as quatro causas possíveis no *Elogio de Helena*?",
+            "answerHintMarkdown": "Deuses e necessidade, força, discurso, amor."
+          },
+          {
+            "id": "rp.f02.m02.u01.04",
+            "promptMarkdown": "O que é a oposição nomos e physis?",
+            "answerHintMarkdown": "Convenção versus natureza."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler Protágoras, Górgias e o Teeteto",
+            "description": "Leitura de DK 80 B1, B4, DK 82 B11 e Teeteto 151d–152c.",
+            "pedagogicalObjective": "Conhecer os textos dos sofistas e a leitura platônica.",
+            "instructionsMarkdown": "- Leia os fragmentos de Protágoras, o *Elogio de Helena* e o trecho do *Teeteto*.\n- No caderno, faça um resumo de leitura: a tese de Protágoras, como Platão a lê e a estrutura do *Elogio*.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dk.sofistas",
+              "ref.platao.teeteto.151-152"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento das fontes.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o Elogio de Helena",
+            "description": "Reconstrução do argumento por casos.",
+            "pedagogicalObjective": "Aplicar a reconstrução a um texto retórico.",
+            "instructionsMarkdown": "- Reconstrua o argumento do *Elogio* em forma padrão.\n- Diga se é válido e qual premissa é a mais vulnerável (por exemplo, a do discurso ou a do amor).\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.dk.sofistas"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de um argumento retórico.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u01.t03",
+            "type": "REFLECTION",
+            "title": "Nomos ou physis",
+            "description": "Reflexão sobre convenção e natureza.",
+            "pedagogicalObjective": "Relacionar o debate antigo com questões atuais.",
+            "instructionsMarkdown": "- Escolha uma norma (moral, jurídica ou de etiqueta) e discuta se ela é natural ou convencional, usando os termos do debate antigo.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 35,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Uso de categorias antigas em casos atuais.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c01"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a compreensão dos sofistas.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m02.u02",
+        "title": "Sócrates e o exame: o Laques",
+        "level": 1,
+        "estimatedMinutes": 200,
+        "learningObjectives": [
+          "Apresentar o problema socrático (como conhecemos Sócrates).",
+          "Descrever a estrutura do exame socrático (elenchos) a partir do *Laques*.",
+          "Reconstruir as definições de coragem propostas e as refutações."
+        ],
+        "theoryMarkdown": "### O problema socrático\n\nSócrates não escreveu nada. Conhecemos as suas ideias por autores que o retrataram de modos diferentes: Platão, Xenofonte, a comédia de Aristófanes (*As nuvens*) e testemunhos posteriores. Que parte do Sócrates de Platão é histórica é o chamado **problema socrático**; muitos estudiosos tomam os diálogos curtos e aporéticos de Platão como os mais próximos do Sócrates histórico, mas essa hipótese é discutida.\n\n### A pergunta «o que é?»\n\nNos diálogos socráticos, Sócrates pergunta por **definições**: o que é a coragem, a piedade, a virtude. Não quer exemplos, mas o que todos os casos têm em comum. O interlocutor propõe uma definição; Sócrates obtém dele concordância com outras afirmações; mostra que, juntas, elas contradizem a definição. Esse exame é chamado **elenchos** (refutação). Termina muitas vezes em **aporia**: ninguém sabe o que pensava saber.\n\n### O Laques\n\nNo *Laques*, dois pais perguntam se os filhos devem aprender a lutar de armadura. A conversa leva à pergunta: o que é a **coragem**?\n\n- Laques diz primeiro que é corajoso quem permanece em seu posto e enfrenta o inimigo (190e). Sócrates lembra que há coragem também em quem combate recuando, como os cavaleiros citas, e em quem enfrenta doenças, pobreza e paixões: Laques deu um exemplo, não uma definição.\n- Laques propõe então uma **firmeza da alma** (192b–c). Mas firmeza insensata pode ser nociva, e a coragem é algo belo; a firmeza deveria então ser sensata. Mas quem persiste sabendo que vai ganhar parece menos corajoso do que quem persiste sem esse saber, e a definição se embaraça.\n- Nícias propõe que a coragem é um **conhecimento** do que é temível e do que inspira confiança (194e–195a). Sócrates argumenta que o temível são males futuros, e o conhecimento de bens e males não se limita ao futuro; a coragem seria então o conhecimento de todos os bens e males, isto é, a virtude inteira, e não uma parte dela (198a–199e). O diálogo acaba em aporia.",
+        "concepts": [
+          {
+            "id": "concept.f02.problema-socratico",
+            "term": "Problema socrático",
+            "definitionMarkdown": "Dificuldade de saber o que pensava o Sócrates histórico, que nada escreveu."
+          },
+          {
+            "id": "concept.f02.elenchos",
+            "term": "Elenchos",
+            "definitionMarkdown": "Exame em que Sócrates mostra que as afirmações do interlocutor, juntas, contradizem a definição proposta."
+          },
+          {
+            "id": "concept.f02.definicao-socratica",
+            "term": "Definição socrática",
+            "definitionMarkdown": "Resposta à pergunta «o que é X?» que diga o que todos os casos de X têm em comum."
+          },
+          {
+            "id": "concept.f02.aporia-socratica",
+            "term": "Aporia",
+            "definitionMarkdown": "Impasse a que chega o exame quando nenhuma definição resiste."
+          }
+        ],
+        "examplesMarkdown": "- Pergunte «o que é um bom professor?» e receba «aquele que explica bem matemática». É um exemplo, não uma definição: um bom professor de piano também é bom professor.\n- Uma pessoa que mergulha num poço sabendo nadar muito bem parece menos corajosa do que quem mergulha sem saber, mas não parece mais sensata. É o tipo de dificuldade que embaraça Laques.",
+        "reflectionQuestions": [
+          "Por que um exemplo não basta como definição?",
+          "A aporia é um fracasso ou um resultado?",
+          "A coragem é um conhecimento? Que objeção você faria a Nícias?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.laques.190-199",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.platao.apologia.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m02.u02.01",
+            "promptMarkdown": "O que é o problema socrático?",
+            "answerHintMarkdown": "A dificuldade de reconstruir o Sócrates histórico a partir de fontes diversas."
+          },
+          {
+            "id": "rp.f02.m02.u02.02",
+            "promptMarkdown": "O que é o elenchos?",
+            "answerHintMarkdown": "Exame que mostra que as afirmações do interlocutor contradizem a sua definição."
+          },
+          {
+            "id": "rp.f02.m02.u02.03",
+            "promptMarkdown": "Qual é a primeira definição de coragem de Laques?",
+            "answerHintMarkdown": "Permanecer no posto e enfrentar o inimigo."
+          },
+          {
+            "id": "rp.f02.m02.u02.04",
+            "promptMarkdown": "Por que a definição de Nícias falha, segundo Sócrates?",
+            "answerHintMarkdown": "Ela se torna conhecimento de todos os bens e males, a virtude inteira."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler o Laques 190e–199e",
+            "description": "Leitura da discussão sobre a coragem.",
+            "pedagogicalObjective": "Conhecer o método socrático na fonte.",
+            "instructionsMarkdown": "- Leia o trecho indicado.\n- No caderno, faça um resumo de leitura com cada definição e a objeção que a derruba.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.laques.190-199"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do diálogo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Mapear um elenchos",
+            "description": "Reconstrução da refutação de Nícias.",
+            "pedagogicalObjective": "Mostrar a estrutura do exame socrático.",
+            "instructionsMarkdown": "- Reconstrua a refutação da definição de Nícias como uma lista de afirmações aceitas e a contradição que elas produzem com a definição.\n- Diga qual premissa Nícias poderia ter rejeitado.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.laques.190-199"
+            ],
+            "completionCriteria": "Refutação reconstruída.",
+            "expectedOutcome": "Domínio da estrutura do elenchos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u02.t03",
+            "type": "DEBATE",
+            "title": "Praticar o exame",
+            "description": "Exame socrático de uma definição.",
+            "pedagogicalObjective": "Exercitar a pergunta «o que é?».",
+            "instructionsMarkdown": "- Escolha um conceito (amizade, justiça, inteligência) e escreva um diálogo curto em que uma definição é proposta e examinada por contraexemplos.\n- Registre no caderno como ideia própria.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Diálogo registrado.",
+            "expectedOutcome": "Uso ativo do método.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a compreensão do método socrático.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m02.u03",
+        "title": "Trasímaco e a pergunta pela justiça",
+        "level": 1,
+        "estimatedMinutes": 240,
+        "learningObjectives": [
+          "Reconstruir a tese de Trasímaco no Livro I da *República* (justiça como vantagem do mais forte).",
+          "Apresentar as respostas de Sócrates (o governante enquanto tal; o argumento da função).",
+          "Construir um argumento sobre se a justiça vale a pena por si mesma."
+        ],
+        "theoryMarkdown": "### A tese\n\nNo Livro I da *República*, depois que as definições tradicionais de justiça são examinadas, Trasímaco irrompe na conversa: a justiça é **o que é vantajoso para o mais forte** (338c). Cada governo faz as leis para a sua própria vantagem e chama de justo obedecer a elas; logo, em toda parte, o justo é a vantagem de quem governa.\n\n### Primeira resposta\n\nSócrates pergunta se os governantes podem errar sobre a sua vantagem. Se podem, às vezes ordenam o que os prejudica, e obedecer seria fazer o contrário da vantagem do mais forte. Trasímaco responde que o governante, **enquanto governante**, no sentido estrito, não erra. Sócrates explora essa noção estrita: o médico, enquanto médico, visa o bem do doente; o piloto, o dos navegantes; toda arte visa o bem do seu objeto, e não o de quem a exerce (341c–342e). O governante enquanto tal visaria o bem dos governados.\n\n### Contra-ataque e argumento da função\n\nTrasímaco replica com o pastor, que cuida das ovelhas para engordá-las em proveito próprio ou do dono (343b), e muda o foco: a **injustiça completa** é mais vantajosa que a justiça, e quem a pratica em grande escala, como o tirano, é chamado feliz (344a–c). No fim do Livro I (352d–354a), Sócrates usa um argumento da **função** (ergon): cada coisa tem uma função e uma virtude que a faz cumpri-la bem; a função da alma inclui viver, e a sua virtude é a justiça; logo, a alma justa vive bem, e quem vive bem é feliz.\n\n### Um final insatisfatório\n\nO próprio Sócrates diz que a conversa terminou sem saber o que é a justiça. Nos livros seguintes, Gláucon e Adimanto pedem que ele mostre que a justiça vale a pena **por si mesma**, e não só pelas suas consequências; a resposta ocupa o resto da *República*.",
+        "concepts": [
+          {
+            "id": "concept.f02.justica-trasimaco",
+            "term": "Justiça segundo Trasímaco",
+            "definitionMarkdown": "O que é vantajoso para o mais forte (*República* I, 338c)."
+          },
+          {
+            "id": "concept.f02.sentido-estrito",
+            "term": "Governante em sentido estrito",
+            "definitionMarkdown": "Noção de Trasímaco do governante enquanto tal, que não erra sobre a sua vantagem."
+          },
+          {
+            "id": "concept.f02.argumento-arte",
+            "term": "Argumento das artes",
+            "definitionMarkdown": "Toda arte visa o bem do seu objeto, não o de quem a exerce (341c–342e)."
+          },
+          {
+            "id": "concept.f02.argumento-funcao",
+            "term": "Argumento da função",
+            "definitionMarkdown": "Cada coisa tem uma função e uma virtude; a virtude da alma, a justiça, faz viver bem (352d–354a)."
+          }
+        ],
+        "examplesMarkdown": "- A objeção do erro, em forma padrão: (1) justo é obedecer às leis; (2) justo é o vantajoso para o governante; (3) os governantes às vezes fazem leis que os prejudicam; logo, (4) às vezes é justo fazer o que não é vantajoso para o governante, o que contradiz (2).\n- O pastor de Trasímaco tem paralelos modernos: uma empresa que cuida dos clientes para lucrar. Cuidar do objeto e visar o próprio ganho podem coincidir?",
+        "reflectionQuestions": [
+          "A tese de Trasímaco é uma definição de justiça ou uma denúncia de como a justiça funciona?",
+          "O argumento das artes é convincente? O pastor é um bom contraexemplo?",
+          "Por que o argumento da função deixa o próprio Sócrates insatisfeito?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.republica.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m02.u03.01",
+            "promptMarkdown": "Qual é a tese de Trasímaco?",
+            "answerHintMarkdown": "A justiça é o vantajoso para o mais forte."
+          },
+          {
+            "id": "rp.f02.m02.u03.02",
+            "promptMarkdown": "Qual é a objeção do erro?",
+            "answerHintMarkdown": "Se o governante erra, obedecer às leis pode ir contra a sua vantagem."
+          },
+          {
+            "id": "rp.f02.m02.u03.03",
+            "promptMarkdown": "O que diz o argumento das artes?",
+            "answerHintMarkdown": "Toda arte visa o bem do seu objeto, não o de quem a exerce."
+          },
+          {
+            "id": "rp.f02.m02.u03.04",
+            "promptMarkdown": "Qual exemplo Trasímaco opõe a Sócrates?",
+            "answerHintMarkdown": "O pastor, que cuida das ovelhas em proveito próprio."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m02.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m02.u03.t01",
+            "type": "READING",
+            "title": "Ler República I, 336b–354c",
+            "description": "Leitura da discussão com Trasímaco.",
+            "pedagogicalObjective": "Conhecer o debate na fonte.",
+            "instructionsMarkdown": "- Leia o trecho indicado.\n- No caderno, faça um resumo de leitura com a tese de Trasímaco, as respostas de Sócrates e as réplicas.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.republica.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do debate.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir dois argumentos",
+            "description": "Reconstrução da objeção do erro e do argumento da função.",
+            "pedagogicalObjective": "Aplicar a reconstrução lógica a Platão.",
+            "instructionsMarkdown": "- Reconstrua em forma padrão a objeção do erro e o argumento da função.\n- Para cada um, indique a premissa mais vulnerável.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.republica.1"
+            ],
+            "completionCriteria": "Dois argumentos reconstruídos.",
+            "expectedOutcome": "Análise de argumentos platônicos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u03.t03",
+            "type": "DEBATE",
+            "title": "Defender Trasímaco",
+            "description": "Exercício de caridade com a posição derrotada.",
+            "pedagogicalObjective": "Apresentar com força a posição adversária.",
+            "instructionsMarkdown": "- Escreva a melhor defesa possível da posição de Trasímaco contra o argumento das artes, como se você fosse ele.\n- Registre no caderno como discordância.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.republica.1"
+            ],
+            "completionCriteria": "Defesa registrada.",
+            "expectedOutcome": "Capacidade de fortalecer a posição contrária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m02.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a compreensão do debate e a construção de argumento.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f02.m02.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão e argumentação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m02.u03"
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

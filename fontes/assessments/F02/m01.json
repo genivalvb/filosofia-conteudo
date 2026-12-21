@@ -1,0 +1,712 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f02",
+  "assessments": [
+    {
+      "id": "asmt.f02.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m01.u01"
+      },
+      "title": "Avaliação — Os milésios",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m01.u01.001",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada pensador ao seu princípio.",
+          "options": [
+            {
+              "id": "p1",
+              "text": "Tales"
+            },
+            {
+              "id": "p2",
+              "text": "Anaximandro"
+            },
+            {
+              "id": "p3",
+              "text": "Anaxímenes"
+            },
+            {
+              "id": "x1",
+              "text": "Água"
+            },
+            {
+              "id": "x2",
+              "text": "Ápeiron"
+            },
+            {
+              "id": "x3",
+              "text": "Ar"
+            }
+          ],
+          "answerKey": {
+            "p1": "x1",
+            "p2": "x2",
+            "p3": "x3"
+          },
+          "explanationMarkdown": "Segundo os testemunhos, sobretudo Aristóteles e Teofrasto.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«DK 12 B1» indica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um testemunho sobre Anaximandro"
+            },
+            {
+              "id": "b",
+              "text": "O fragmento 1 de Anaximandro"
+            },
+            {
+              "id": "c",
+              "text": "A página 12 de Diels"
+            },
+            {
+              "id": "d",
+              "text": "O primeiro livro de Anaximandro"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "B = fragmento; 12 = Anaximandro.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que é preciso cautela ao ler Aristóteles sobre Tales?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque Aristóteles odiava Tales"
+            },
+            {
+              "id": "b",
+              "text": "Porque Aristóteles relata e interpreta à luz da sua teoria das causas, e ele mesmo apresenta a razão de Tales como conjectura"
+            },
+            {
+              "id": "c",
+              "text": "Porque Tales escreveu em outra língua"
+            },
+            {
+              "id": "d",
+              "text": "Não é preciso cautela"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É um testemunho, não um fragmento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "No fragmento B1, Anaximandro usa uma linguagem de justiça e reparação para falar da relação entre as coisas.",
+          "answerKey": true,
+          "explanationMarkdown": "«Pagam umas às outras pena e reparação pela injustiça».",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que há de novo na pergunta dos milésios, segundo a unidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rejeitam qualquer ideia de divino"
+            },
+            {
+              "id": "b",
+              "text": "Buscam explicar o mundo por princípios gerais presentes nele e discutem as teorias uns dos outros"
+            },
+            {
+              "id": "c",
+              "text": "Fazem experimentos de laboratório"
+            },
+            {
+              "id": "d",
+              "text": "Escrevem tratados completos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A narrativa «do mito ao logos» é tratada com cautela.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m01.u02"
+      },
+      "title": "Avaliação — Xenófanes e Heráclito",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão de interpretação, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em B15–B16, Xenófanes argumenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os deuses não existem"
+            },
+            {
+              "id": "b",
+              "text": "Cada povo imagina deuses semelhantes a si, o que mostra a projeção humana nessas imagens"
+            },
+            {
+              "id": "c",
+              "text": "Os etíopes são mais religiosos"
+            },
+            {
+              "id": "d",
+              "text": "Os animais têm deuses"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Crítica do antropomorfismo, não ateísmo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo B30, o cosmos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Foi criado por um deus"
+            },
+            {
+              "id": "b",
+              "text": "É fogo sempre vivo que se acende e se apaga com medida"
+            },
+            {
+              "id": "c",
+              "text": "É feito de átomos"
+            },
+            {
+              "id": "d",
+              "text": "É ilusão"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Nem deus nem homem o fez.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há consenso de que «não se pode entrar duas vezes no mesmo rio» (B91) são as palavras exatas de Heráclito.",
+          "answerKey": false,
+          "explanationMarkdown": "Muitos estudiosos consideram B12 mais próximo do original e B91 uma paráfrase; a questão é debatida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em B50, Heráclito pede que se ouça:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A ele mesmo"
+            },
+            {
+              "id": "b",
+              "text": "O logos"
+            },
+            {
+              "id": "c",
+              "text": "Os poetas"
+            },
+            {
+              "id": "d",
+              "text": "Os deuses de Homero"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "«Ouvindo não a mim, mas ao logos».",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u02.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Com base nos fragmentos B12, B30 e B53, explique em que sentido Heráclito pode afirmar ao mesmo tempo que tudo muda e que há uma ordem estável no mundo. Use ao menos dois localizadores.",
+          "expectedPoints": [
+            "Explica a imagem do rio de B12 (mesmo rio, águas diferentes).",
+            "Relaciona o fogo de B30 à mudança com medida.",
+            "Interpreta a guerra de B53 como tensão entre opostos que gera ordem.",
+            "Usa ao menos dois localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura dos fragmentos, não a adesão às teses de Heráclito.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m01.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m01.u03"
+      },
+      "title": "Avaliação — Parmênides e Zenão",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m01.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em B2, o caminho do «não é» é rejeitado porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "É longo demais"
+            },
+            {
+              "id": "b",
+              "text": "Não se pode conhecer nem dizer o que não é"
+            },
+            {
+              "id": "c",
+              "text": "Contradiz os sentidos"
+            },
+            {
+              "id": "d",
+              "text": "Os deuses o proíbem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É inteiramente impensável.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u03.002",
+          "type": "MULTIPLE_CHOICE",
+          "promptMarkdown": "Quais são sinais do que é em B8? (marque todas)",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ingênito"
+            },
+            {
+              "id": "b",
+              "text": "Imóvel"
+            },
+            {
+              "id": "c",
+              "text": "Múltiplo"
+            },
+            {
+              "id": "d",
+              "text": "Contínuo"
+            }
+          ],
+          "answerKey": [
+            "a",
+            "b",
+            "d"
+          ],
+          "explanationMarkdown": "O que é é uno, não múltiplo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por onde conhecemos os paradoxos de Zenão do movimento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Por um livro completo de Zenão"
+            },
+            {
+              "id": "b",
+              "text": "Principalmente pela Física de Aristóteles (VI, 9)"
+            },
+            {
+              "id": "c",
+              "text": "Por Platão, na República"
+            },
+            {
+              "id": "d",
+              "text": "Por Diógenes Laércio apenas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Testemunhos, sobretudo aristotélicos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O objetivo dos paradoxos, segundo a unidade, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Provar que o movimento é rápido"
+            },
+            {
+              "id": "b",
+              "text": "Mostrar que a hipótese da pluralidade e do movimento leva a absurdos"
+            },
+            {
+              "id": "c",
+              "text": "Ensinar matemática"
+            },
+            {
+              "id": "d",
+              "text": "Defender os sentidos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Defesa indireta de Parmênides.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u03.005",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há uma única tradução aceita do fragmento B3 («o mesmo é pensar e ser»).",
+          "answerKey": false,
+          "explanationMarkdown": "O fragmento tem várias traduções e leituras.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m01.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m01.u04"
+      },
+      "title": "Avaliação — Pluralistas e atomistas",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão de interpretação, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m01.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que os pluralistas concedem a Parmênides?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Que o movimento é ilusão"
+            },
+            {
+              "id": "b",
+              "text": "Que nada nasce do nada nem desaparece no nada"
+            },
+            {
+              "id": "c",
+              "text": "Que só há um ser"
+            },
+            {
+              "id": "d",
+              "text": "Nada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A mudança vira combinação do que não nasce.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo B12, o nous de Anaxágoras é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Misturado a todas as coisas"
+            },
+            {
+              "id": "b",
+              "text": "Não misturado e pôs em ordem todas as coisas"
+            },
+            {
+              "id": "c",
+              "text": "Uma das quatro raízes"
+            },
+            {
+              "id": "d",
+              "text": "O vazio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ilimitado, autônomo, não misturado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os atomistas, contra Parmênides, admitem a existência do vazio.",
+          "answerKey": true,
+          "explanationMarkdown": "Átomos e vazio.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Fédon*, Sócrates se decepciona com Anaxágoras porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ele nega o nous"
+            },
+            {
+              "id": "b",
+              "text": "Ele não usa o nous para explicar por que é melhor que as coisas sejam como são"
+            },
+            {
+              "id": "c",
+              "text": "Ele era ateniense"
+            },
+            {
+              "id": "d",
+              "text": "Ele escreveu em versos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Esperava explicações pelo melhor.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m01.u04.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Explique a tensão entre os fragmentos B9 e B125 de Demócrito e proponha uma leitura que a torne coerente, indicando o que nela é interpretação sua.",
+          "expectedPoints": [
+            "Apresenta o conteúdo de B9 (convenção × átomos e vazio).",
+            "Apresenta a objeção dos sentidos em B125.",
+            "Propõe uma leitura coerente, apoiada no texto.",
+            "Marca o que é interpretação e usa os localizadores."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Qualquer leitura fundamentada pode obter o nível máximo.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

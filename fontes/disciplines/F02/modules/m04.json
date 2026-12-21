@@ -1,0 +1,819 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f02.m04",
+    "title": "Pensamento clássico indiano",
+    "description": "As Upaniṣads (Yājñavalkya, Maitreyī e Gārgī), o primeiro discurso do Buda e a doutrina do não-eu, o *Dhammapada* e as *Therīgāthā*, e o Sāṃkhya entre as primeiras escolas darśana.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f02.m04.u01",
+        "title": "Upaniṣads: Yājñavalkya, Maitreyī e Gārgī",
+        "level": 2,
+        "estimatedMinutes": 170,
+        "learningObjectives": [
+          "Situar as Upaniṣads na tradição védica e indicar as dificuldades de datação.",
+          "Interpretar o diálogo de Yājñavalkya e Maitreyī sobre o ātman (*Bṛhadāraṇyaka* 2.4).",
+          "Interpretar as perguntas de Gārgī (3.6 e 3.8) e a noção do imperecível."
+        ],
+        "theoryMarkdown": "### Os textos\n\nAs **Upaniṣads** são textos da fase final da literatura védica, compostos ao longo de séculos por autores anônimos. A *Bṛhadāraṇyaka* e a *Chāndogya* (lida em F01) estão entre as mais antigas e costumam ser situadas antes do surgimento do budismo, mas as datas são incertas. Nelas, a reflexão desloca-se do ritual para a pergunta pelo **ātman** (o si, o eu) e pelo **brahman** (o fundamento de tudo).\n\n### Maitreyī\n\nEm 2.4, o sábio Yājñavalkya vai deixar a vida doméstica e propõe dividir os bens entre as suas duas esposas. Maitreyī pergunta se, possuindo a terra inteira cheia de riquezas, ela seria imortal. Não, responde ele: a vida dela seria como a dos ricos. «Que farei com o que não me torna imortal?», diz ela, e pede o conhecimento dele. Yājñavalkya ensina que não é por amor ao marido que o marido é querido, mas por amor ao **si**; o si deve ser visto, ouvido, refletido e meditado. Quando há dualidade, um vê o outro; mas quando tudo se tornou o si, com que se veria o quê? E como se conheceria **o conhecedor**?\n\n### Gārgī\n\nNo livro 3, num debate na corte do rei Janaka, Gārgī Vācaknavī interroga Yājñavalkya. Em 3.6, ela pergunta sobre o que a água está tecida, depois o vento, e assim sucessivamente, até que ele a adverte: não pergunte demais, ou a sua cabeça vai estourar. Em 3.8, ela volta com duas perguntas que compara a flechas: sobre o que está tecido o que está acima do céu e abaixo da terra, o passado, o presente e o futuro? No espaço, responde ele; e o espaço está tecido no **imperecível** (akṣara), que os brâmanes descrevem por negações: nem grosso nem fino, nem curto nem longo. Gārgī reconhece então que ninguém o vencerá no debate.\n\n### Duas vozes femininas\n\nMaitreyī e Gārgī são personagens de um texto escrito por homens, e é discutido quanto refletem mulheres reais. Ainda assim, o texto as apresenta como interlocutoras que fazem as perguntas decisivas, e elas são lembradas na tradição indiana como exemplos de mulheres filósofas.",
+        "concepts": [
+          {
+            "id": "concept.f02.atman",
+            "term": "Ātman",
+            "definitionMarkdown": "O si ou eu, objeto central da investigação das Upaniṣads."
+          },
+          {
+            "id": "concept.f02.brahman",
+            "term": "Brahman",
+            "definitionMarkdown": "O fundamento de tudo, nas Upaniṣads."
+          },
+          {
+            "id": "concept.f02.akshara",
+            "term": "Akṣara (imperecível)",
+            "definitionMarkdown": "Aquilo em que o espaço está tecido, descrito por negações (*Bṛhadāraṇyaka* 3.8)."
+          },
+          {
+            "id": "concept.f02.conhecedor",
+            "term": "O conhecedor",
+            "definitionMarkdown": "O sujeito do conhecimento, que não pode ser conhecido como objeto (2.4)."
+          }
+        ],
+        "examplesMarkdown": "- «Como se conheceria o conhecedor?»: o olho que vê tudo não vê a si mesmo diretamente. A imagem é muitas vezes usada para explicar a passagem.\n- A série de Gārgī (água, vento, céu...) tem a forma de uma pergunta pelo fundamento último que gera um regresso. Compare com a pergunta pela arkhé dos milésios (m01).",
+        "reflectionQuestions": [
+          "Por que Maitreyī recusa a riqueza? Que concepção de valor está em jogo?",
+          "Faz sentido dizer que o sujeito do conhecimento não pode ser conhecido como objeto?",
+          "O que se ganha e o que se perde ao descrever o fundamento só por negações?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.brhadaranyaka.2-4-3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.upanisad.chandogya.6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m04.u01.01",
+            "promptMarkdown": "O que Maitreyī pergunta a Yājñavalkya?",
+            "answerHintMarkdown": "Se a riqueza a tornaria imortal."
+          },
+          {
+            "id": "rp.f02.m04.u01.02",
+            "promptMarkdown": "Por que, segundo Yājñavalkya, o marido é querido?",
+            "answerHintMarkdown": "Por amor ao si (ātman)."
+          },
+          {
+            "id": "rp.f02.m04.u01.03",
+            "promptMarkdown": "Em que está tecido o espaço, segundo 3.8?",
+            "answerHintMarkdown": "No imperecível (akṣara)."
+          },
+          {
+            "id": "rp.f02.m04.u01.04",
+            "promptMarkdown": "Como o imperecível é descrito?",
+            "answerHintMarkdown": "Por negações: nem grosso nem fino, nem curto nem longo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler Bṛhadāraṇyaka 2.4, 3.6 e 3.8",
+            "description": "Leitura dos diálogos com Maitreyī e Gārgī.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia as seções indicadas numa tradução com numeração.\n- No caderno, faça um resumo de leitura com as perguntas e respostas principais.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.brhadaranyaka.2-4-3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos diálogos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u01.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar «como se conheceria o conhecedor?»",
+            "description": "Interpretação de 2.4.",
+            "pedagogicalObjective": "Ler com cuidado uma passagem difícil.",
+            "instructionsMarkdown": "- Explique em uma página o argumento sobre a dualidade e o conhecedor no fim de 2.4.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.brhadaranyaka.2-4-3"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u01.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Gārgī e os milésios",
+            "description": "Comparação entre perguntas pelo fundamento.",
+            "pedagogicalObjective": "Comparar tradições sobre um mesmo tipo de pergunta.",
+            "instructionsMarkdown": "- Compare a série de perguntas de Gārgī com a busca da arkhé dos milésios (m01): o que se pergunta, que tipo de resposta é aceita e onde a pergunta para.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.brhadaranyaka.2-4-3",
+              "ref.dk.milesios"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos textos.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m04.u02",
+        "title": "O Buda: as Quatro Nobres Verdades e o não-eu",
+        "level": 2,
+        "estimatedMinutes": 210,
+        "learningObjectives": [
+          "Expor as Quatro Nobres Verdades e o caminho do meio (*Saṃyutta Nikāya* 56.11).",
+          "Reconstruir o argumento do não-eu a partir dos cinco agregados (SN 22.59).",
+          "Comparar o ātman das Upaniṣads com a doutrina do não-eu."
+        ],
+        "theoryMarkdown": "### O primeiro discurso\n\nSegundo a tradição, o primeiro discurso do Buda, Siddhattha Gotama (séculos VI–V a.C., datas debatidas), foi feito em Sarnath, perto de Benares. Ele está conservado no cânone páli, transmitido oralmente por séculos antes de ser escrito. O discurso começa com o **caminho do meio**, que evita os dois extremos: a busca dos prazeres dos sentidos e a mortificação de si. Seguem as **Quatro Nobres Verdades**:\n\n1. O **sofrimento** (dukkha): nascimento, velhice, doença, morte, união com o que não se quer, separação do que se quer, não obter o que se deseja.\n2. A **origem** do sofrimento: a sede (taṇhā), o desejo que leva a renascer.\n3. A **cessação** do sofrimento: o desaparecimento completo dessa sede.\n4. O **caminho** que leva à cessação: o Nobre Caminho Óctuplo (entendimento correto, intenção correta, fala correta, ação correta, meio de vida correto, esforço correto, atenção correta, concentração correta).\n\n### O não-eu\n\nNo *Anattalakkhaṇa Sutta* (SN 22.59), o Buda examina os cinco **agregados** (khandha) que compõem uma pessoa: forma material, sensação, percepção, formações mentais e consciência. Se a forma fosse o eu, não levaria à aflição, e poderíamos dizer «que a minha forma seja assim, que não seja assim». Como isso não acontece, a forma não é o eu; o mesmo vale para os outros agregados. Além disso, cada um é impermanente; o que é impermanente é insatisfatório; e o que é impermanente e insatisfatório não é adequado considerar «isto é meu, isto sou eu, isto é o meu eu».\n\n### Ātman e anattā\n\nA doutrina do **não-eu** (anattā) é muitas vezes lida como resposta às concepções do ātman das Upaniṣads. Se o Buda nega qualquer eu, ou só nega que algum dos agregados seja um eu permanente, é discutido tanto na tradição budista quanto entre os estudiosos modernos.",
+        "concepts": [
+          {
+            "id": "concept.f02.dukkha",
+            "term": "Dukkha",
+            "definitionMarkdown": "Sofrimento ou insatisfatoriedade, objeto da primeira nobre verdade."
+          },
+          {
+            "id": "concept.f02.tanha",
+            "term": "Taṇhā",
+            "definitionMarkdown": "Sede ou desejo, origem do sofrimento."
+          },
+          {
+            "id": "concept.f02.caminho-meio",
+            "term": "Caminho do meio",
+            "definitionMarkdown": "Via que evita os prazeres dos sentidos e a mortificação de si."
+          },
+          {
+            "id": "concept.f02.khandha",
+            "term": "Cinco agregados",
+            "definitionMarkdown": "Forma material, sensação, percepção, formações mentais e consciência."
+          },
+          {
+            "id": "concept.f02.anatta",
+            "term": "Anattā (não-eu)",
+            "definitionMarkdown": "Doutrina de que nenhum dos agregados é um eu permanente."
+          }
+        ],
+        "examplesMarkdown": "- O argumento do controle, em forma padrão: (1) se X fosse o eu, eu poderia determinar como X é; (2) não posso determinar como a minha forma é (ela adoece, envelhece); logo, (3) a forma não é o eu. Avalie a premissa 1.\n- O argumento da impermanência: (1) o que é impermanente é insatisfatório; (2) o que é impermanente e insatisfatório não deve ser considerado «meu eu»; (3) cada agregado é impermanente; logo, (4) nenhum agregado deve ser considerado «meu eu».",
+        "reflectionQuestions": [
+          "A premissa do controle é plausível? Há algo em mim que eu controle inteiramente?",
+          "Negar que algum agregado seja um eu é o mesmo que negar qualquer eu?",
+          "Por que o desejo seria a origem do sofrimento?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sutta.sn56-11",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sutta.sn22-59",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.brhadaranyaka.2-4-3",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m04.u02.01",
+            "promptMarkdown": "Quais são as Quatro Nobres Verdades?",
+            "answerHintMarkdown": "Sofrimento, origem, cessação e caminho."
+          },
+          {
+            "id": "rp.f02.m04.u02.02",
+            "promptMarkdown": "Quais são os dois extremos evitados pelo caminho do meio?",
+            "answerHintMarkdown": "Busca dos prazeres dos sentidos e mortificação de si."
+          },
+          {
+            "id": "rp.f02.m04.u02.03",
+            "promptMarkdown": "Quais são os cinco agregados?",
+            "answerHintMarkdown": "Forma material, sensação, percepção, formações mentais e consciência."
+          },
+          {
+            "id": "rp.f02.m04.u02.04",
+            "promptMarkdown": "Por que a forma não é o eu, segundo SN 22.59?",
+            "answerHintMarkdown": "Porque, se fosse, não levaria à aflição e poderíamos controlá-la."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler SN 56.11 e SN 22.59",
+            "description": "Leitura dos dois discursos.",
+            "pedagogicalObjective": "Conhecer os ensinamentos na fonte.",
+            "instructionsMarkdown": "- Leia os dois discursos numa tradução com a numeração do cânone.\n- No caderno, faça um resumo de leitura com as Quatro Verdades e os passos do argumento do não-eu.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sutta.sn56-11",
+              "ref.sutta.sn22-59"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos discursos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir os argumentos do não-eu",
+            "description": "Reconstrução dos argumentos do controle e da impermanência.",
+            "pedagogicalObjective": "Aplicar a reconstrução lógica a um texto budista.",
+            "instructionsMarkdown": "- Reconstrua os dois argumentos em forma padrão e avalie a premissa mais discutível de cada um.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sutta.sn22-59"
+            ],
+            "completionCriteria": "Argumentos reconstruídos.",
+            "expectedOutcome": "Análise de argumentos budistas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u02.t03",
+            "type": "COMPARISON",
+            "title": "Comparar ātman e anattā",
+            "description": "Comparação com Bṛhadāraṇyaka 2.4.",
+            "pedagogicalObjective": "Preparar a comparação avaliada.",
+            "instructionsMarkdown": "- Compare o que Yājñavalkya diz do si em 2.4 com o que SN 22.59 diz dos agregados: o que cada texto afirma ou nega, e se há contradição direta.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sutta.sn22-59",
+              "ref.brhadaranyaka.2-4-3"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições indianas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com comparação.",
+            "pedagogicalObjective": "Verificar a compreensão e a comparação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u02.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de comparação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m04.u03",
+        "title": "Dhammapada e Therīgāthā: ética e vozes das monjas",
+        "level": 2,
+        "estimatedMinutes": 135,
+        "learningObjectives": [
+          "Interpretar os versos iniciais do *Dhammapada* sobre a mente e o ódio.",
+          "Conhecer as *Therīgāthā*, coletânea de poemas atribuídos a monjas budistas antigas.",
+          "Distinguir o texto canônico das histórias que a tradição comentarial acrescentou."
+        ],
+        "theoryMarkdown": "### O Dhammapada\n\nO *Dhammapada* reúne 423 versos em 26 capítulos. O primeiro («Os pares») começa: a mente precede os estados; se alguém fala ou age com mente impura, o sofrimento o segue como a roda segue a pata do boi; se age com mente pura, a felicidade o segue como a sombra (vv. 1–2). O verso 5 diz que o ódio nunca se apazigua pelo ódio neste mundo, mas pelo não ódio: esta é uma lei antiga. Os versos 19–20 contrastam quem recita muito sem praticar com quem recita pouco e vive o ensinamento.\n\n### As Therīgāthā\n\nAs *Therīgāthā* («versos das monjas anciãs») são uma coletânea de poemas atribuídos a monjas (therī) da primeira comunidade budista. Estão entre as mais antigas coletâneas de poesia atribuída a mulheres. A atribuição de cada poema é tradicional e não pode ser confirmada; os poemas falam de perda, de libertação e da vida na comunidade.\n\n- No poema atribuído a **Paṭācārā**, a monja conta que, depois de lavar os pés e observar a água que escorria, foi ao seu quarto com uma lâmpada; quando puxou o pavio e a chama se apagou, a sua mente se libertou. A imagem da chama que se apaga é a do nibbāna.\n- O poema atribuído a **Kisāgotamī** fala da perda dos filhos e do valor da boa amizade espiritual. A conhecida história da semente de mostarda (o Buda pede que ela traga uma semente de uma casa onde ninguém tenha morrido) vem dos comentários posteriores, não do poema.\n\n### Por que ler as monjas\n\nAs *Therīgāthā* mostram que a libertação era apresentada como acessível às mulheres e preservam vozes que a história da filosofia raramente escuta. Também mostram como a filosofia budista se expressa em poesia, não só em discursos argumentativos.",
+        "concepts": [
+          {
+            "id": "concept.f02.dhammapada",
+            "term": "Dhammapada",
+            "definitionMarkdown": "Coletânea de 423 versos do cânone páli sobre a ética e o caminho."
+          },
+          {
+            "id": "concept.f02.therigatha",
+            "term": "Therīgāthā",
+            "definitionMarkdown": "Poemas atribuídos a monjas da primeira comunidade budista."
+          },
+          {
+            "id": "concept.f02.nibbana",
+            "term": "Nibbāna",
+            "definitionMarkdown": "Extinção do desejo e do sofrimento; imagem da chama que se apaga."
+          },
+          {
+            "id": "concept.f02.comentario",
+            "term": "Tradição comentarial",
+            "definitionMarkdown": "Narrativas e explicações acrescentadas aos textos canônicos por comentadores posteriores."
+          }
+        ],
+        "examplesMarkdown": "- O verso 5 em situações cotidianas: responder a uma ofensa com outra ofensa prolonga o conflito. Não é o mesmo que tolerar injustiça; o verso fala do estado da mente.\n- Distinguir texto e comentário: o poema de Kisāgotamī e a história da semente de mostarda pertencem a camadas diferentes da tradição.",
+        "reflectionQuestions": [
+          "O que significa dizer que a mente «precede» os estados?",
+          "Por que a poesia pode ser um meio de filosofia?",
+          "Que cuidados devemos ter com atribuições tradicionais de autoria?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.dhammapada.1-20",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.therigatha.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m04.u03.01",
+            "promptMarkdown": "O que diz o verso 5 do Dhammapada?",
+            "answerHintMarkdown": "O ódio não se apazigua pelo ódio, mas pelo não ódio."
+          },
+          {
+            "id": "rp.f02.m04.u03.02",
+            "promptMarkdown": "O que são as Therīgāthā?",
+            "answerHintMarkdown": "Poemas atribuídos a monjas da primeira comunidade budista."
+          },
+          {
+            "id": "rp.f02.m04.u03.03",
+            "promptMarkdown": "Que imagem aparece no poema de Paṭācārā?",
+            "answerHintMarkdown": "A chama da lâmpada que se apaga, imagem do nibbāna."
+          },
+          {
+            "id": "rp.f02.m04.u03.04",
+            "promptMarkdown": "De onde vem a história da semente de mostarda?",
+            "answerHintMarkdown": "Dos comentários posteriores, não do poema."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler o Dhammapada, vv. 1–20",
+            "description": "Leitura do primeiro capítulo.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os versos 1 a 20.\n- No caderno, faça um resumo de leitura com os pares de versos e o que cada par contrasta.",
+            "estimatedMinutes": 35,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dhammapada.1-20"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos versos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u03.t02",
+            "type": "READING",
+            "title": "Ler poemas das Therīgāthā",
+            "description": "Leitura dos poemas de Paṭācārā e Kisāgotamī.",
+            "pedagogicalObjective": "Conhecer as vozes das monjas.",
+            "instructionsMarkdown": "- Leia os poemas atribuídos a Paṭācārā e a Kisāgotamī numa tradução.\n- No caderno, faça um resumo de leitura com as imagens e o que dizem sobre a libertação.",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.therigatha.sel"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento das Therīgāthā.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Interpretar a imagem da chama",
+            "description": "Interpretação do poema de Paṭācārā.",
+            "pedagogicalObjective": "Ler filosofia em forma poética.",
+            "instructionsMarkdown": "- Explique em meia página a imagem da lâmpada que se apaga e relacione-a com a terceira nobre verdade.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.therigatha.sel",
+              "ref.sutta.sn56-11"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação de poesia filosófica.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos textos.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u03.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m04.u04",
+        "title": "As primeiras escolas darśana: o Sāṃkhya",
+        "level": 2,
+        "estimatedMinutes": 170,
+        "learningObjectives": [
+          "Apresentar a noção de darśana e as escolas clássicas indianas.",
+          "Explicar o dualismo de puruṣa e prakṛti e as três qualidades (guṇa) na *Sāṃkhyakārikā*.",
+          "Reconstruir o argumento da preexistência do efeito na causa (satkāryavāda)."
+        ],
+        "theoryMarkdown": "### As darśanas\n\n**Darśana** («visão») designa as escolas filosóficas clássicas da Índia. A doxografia tradicional lista seis escolas que aceitam a autoridade dos Vedas (Nyāya, Vaiśeṣika, Sāṃkhya, Yoga, Mīmāṃsā e Vedānta) e escolas que não a aceitam (budistas, jainas e o materialismo Cārvāka). A Nyāya foi estudada em F07; aqui estudamos o Sāṃkhya, uma das mais antigas.\n\n### A Sāṃkhyakārikā\n\nA *Sāṃkhyakārikā* de Īśvarakṛṣṇa, em 72 estrofes, geralmente datada dos séculos IV–V d.C., é o texto mais antigo conservado da escola, que é bem anterior a ele. Começa pelo **sofrimento** em três formas (estrofe 1) e propõe o conhecimento discriminativo como saída. Aceita três meios de conhecimento: percepção, inferência e testemunho confiável (estrofe 4).\n\n### Satkāryavāda\n\nNa estrofe 9, o texto argumenta que o **efeito preexiste na causa**: o que não existe não pode ser produzido; cada efeito exige uma causa material apropriada; nem tudo nasce de tudo; só o que é capaz produz o que pode produzir; e o efeito tem a natureza da causa. O óleo já está no gergelim; o oleiro não cria o pote do nada.\n\n### Puruṣa e prakṛti\n\nO mundo se explica por dois princípios. A **prakṛti** (natureza material primordial) é composta de três **guṇa** (qualidades): sattva (leveza, clareza), rajas (atividade) e tamas (inércia, peso). Quando o equilíbrio delas se rompe, a prakṛti se desenvolve em tudo o que existe, inclusive o intelecto e o ego. O **puruṣa** (consciência) é puro testemunho, inativo, e há muitos puruṣa, um para cada ser (estrofe 18). A união dos dois, diz a estrofe 21, é como a do coxo e do cego: um enxerga, o outro anda.\n\n### Uma comparação\n\nO Sāṃkhya separa consciência e matéria de modo que alguns comparam com dualismos ocidentais, como o de Descartes, mas há diferenças importantes: para o Sāṃkhya, o intelecto e o ego pertencem à matéria, e não à consciência.",
+        "concepts": [
+          {
+            "id": "concept.f02.darsana",
+            "term": "Darśana",
+            "definitionMarkdown": "«Visão»; nome das escolas filosóficas clássicas da Índia."
+          },
+          {
+            "id": "concept.f02.purusha",
+            "term": "Puruṣa",
+            "definitionMarkdown": "Consciência pura, testemunha inativa, uma para cada ser."
+          },
+          {
+            "id": "concept.f02.prakriti",
+            "term": "Prakṛti",
+            "definitionMarkdown": "Natureza material primordial, da qual se desenvolve tudo o que existe, inclusive o intelecto."
+          },
+          {
+            "id": "concept.f02.gunas",
+            "term": "Guṇa",
+            "definitionMarkdown": "As três qualidades da prakṛti: sattva, rajas e tamas."
+          },
+          {
+            "id": "concept.f02.satkaryavada",
+            "term": "Satkāryavāda",
+            "definitionMarkdown": "Tese de que o efeito preexiste na causa material."
+          }
+        ],
+        "examplesMarkdown": "- O gergelim e o óleo: para o Sāṃkhya, extrair o óleo não cria algo novo, torna manifesto o que estava latente. Compare com a tese de Parmênides de que nada nasce do nada (m01).\n- O coxo e o cego: dois incapazes de agir sozinhos que, juntos, atravessam a floresta. A imagem quer explicar como uma consciência inativa e uma matéria inconsciente produzem a experiência.",
+        "reflectionQuestions": [
+          "O satkāryavāda é convincente? Que objeção você faria?",
+          "Por que o Sāṃkhya coloca o intelecto do lado da matéria?",
+          "Em que o dualismo do Sāṃkhya difere de um dualismo entre mente e corpo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.samkhyakarika.1-21",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.nyaya.sutra.1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m04.u04.01",
+            "promptMarkdown": "O que significa darśana?",
+            "answerHintMarkdown": "«Visão»; escola filosófica clássica indiana."
+          },
+          {
+            "id": "rp.f02.m04.u04.02",
+            "promptMarkdown": "O que é o satkāryavāda?",
+            "answerHintMarkdown": "A tese de que o efeito preexiste na causa."
+          },
+          {
+            "id": "rp.f02.m04.u04.03",
+            "promptMarkdown": "Quais são as três guṇa?",
+            "answerHintMarkdown": "Sattva, rajas e tamas."
+          },
+          {
+            "id": "rp.f02.m04.u04.04",
+            "promptMarkdown": "Que imagem a estrofe 21 usa para a união de puruṣa e prakṛti?",
+            "answerHintMarkdown": "A do coxo e do cego."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m04.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m04.u04.t01",
+            "type": "READING",
+            "title": "Ler a Sāṃkhyakārikā, estrofes 1–21",
+            "description": "Leitura das estrofes iniciais.",
+            "pedagogicalObjective": "Conhecer o Sāṃkhya na fonte.",
+            "instructionsMarkdown": "- Leia as estrofes 1 a 21.\n- No caderno, faça um resumo de leitura com os meios de conhecimento, o satkāryavāda e os dois princípios.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.samkhyakarika.1-21"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o satkāryavāda",
+            "description": "Reconstrução dos argumentos da estrofe 9.",
+            "pedagogicalObjective": "Analisar um argumento da tradição indiana.",
+            "instructionsMarkdown": "- Reconstrua em forma padrão ao menos dois dos cinco argumentos da estrofe 9.\n- Proponha uma objeção (por exemplo, a novidade real de propriedades) e uma resposta possível do Sāṃkhya.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.samkhyakarika.1-21"
+            ],
+            "completionCriteria": "Argumentos reconstruídos.",
+            "expectedOutcome": "Análise de argumentos indianos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u04.t03",
+            "type": "COMPARISON",
+            "title": "Comparar o Sāṃkhya e Parmênides",
+            "description": "Comparação sobre o nascimento a partir do nada.",
+            "pedagogicalObjective": "Comparar tradições sobre um mesmo princípio.",
+            "instructionsMarkdown": "- Compare o satkāryavāda com a tese de Parmênides de que nada nasce do que não é: premissas, conclusões e como cada um explica a mudança.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.samkhyakarika.1-21",
+              "ref.dk.parmenides-zenao"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m04.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão do Sāṃkhya.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 25,
+            "prerequisites": [
+              {
+                "id": "task.f02.m04.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m04.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

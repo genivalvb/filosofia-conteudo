@@ -1,0 +1,1046 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f02.m07",
+    "title": "Filosofias helenísticas e neoplatonismo",
+    "description": "Epicuro e a morte, as partes da filosofia e a lógica proposicional estoica, a ética de Epicteto, o ceticismo pirrônico de Sexto Empírico e Plotino.",
+    "sequence": 7,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f02.m07.u01",
+        "title": "Epicuro: prazer, desejos e a morte",
+        "level": 2,
+        "estimatedMinutes": 220,
+        "learningObjectives": [
+          "Situar as escolas helenísticas e a filosofia como cuidado da vida.",
+          "Explicar a classificação dos desejos e a concepção de prazer na *Carta a Meneceu*.",
+          "Reconstruir e avaliar o argumento de que a morte não é nada para nós."
+        ],
+        "theoryMarkdown": "### O período helenístico\n\nDepois da morte de Alexandre (323 a.C.), surgem em Atenas novas escolas: o Jardim de **Epicuro** (341–270 a.C.), o Pórtico dos estoicos e, mais tarde, a retomada do ceticismo. Embora divirjam, elas compartilham a ideia de que a filosofia é um modo de viver e um remédio para as perturbações da alma.\n\n### A carta\n\nA *Carta a Meneceu* foi conservada por Diógenes Laércio (Livro X, 122–135). Ela começa dizendo que nunca é cedo nem tarde para filosofar, pois nunca é cedo nem tarde para cuidar da saúde da alma (122). Os deuses existem, imortais e bem-aventurados, mas não como a multidão os imagina (123–124).\n\n### A morte\n\n«Acostuma-te a pensar que a morte não é nada para nós»: todo bem e todo mal estão na sensação, e a morte é a privação da sensação (124). Assim, a morte não diz respeito nem aos vivos nem aos mortos: quando nós somos, a morte não é; quando a morte é, nós não somos (125). Temer a morte pela dor que causará quando vier é tolice: o que não perturba quando está presente aflige em vão quando esperado.\n\n### Desejos e prazer\n\nEntre os desejos, uns são **naturais e necessários** (para a felicidade, para o bem-estar do corpo, para a vida), outros **naturais apenas**, outros **vazios** (127). O **prazer** é princípio e fim da vida feliz (128), mas não os prazeres dos devassos: é a ausência de dor no corpo (aponía) e de perturbação na alma (ataraxía) (131). Por isso nem todo prazer deve ser escolhido, e o cálculo de vantagens e desvantagens cabe à **prudência**, maior bem e origem das demais virtudes (132). A fórmula do «quádruplo remédio» (os deuses não são de temer, a morte não é de temer, o bem é fácil de obter, o mal é fácil de suportar) é um resumo posterior da tradição epicurista, não uma frase da carta.",
+        "concepts": [
+          {
+            "id": "concept.f02.ataraxia",
+            "term": "Ataraxía",
+            "definitionMarkdown": "Ausência de perturbação na alma; com a aponía, o prazer epicurista (*Carta a Meneceu* 131)."
+          },
+          {
+            "id": "concept.f02.aponia",
+            "term": "Aponía",
+            "definitionMarkdown": "Ausência de dor no corpo."
+          },
+          {
+            "id": "concept.f02.desejos-epicuro",
+            "term": "Classificação dos desejos",
+            "definitionMarkdown": "Naturais e necessários, naturais apenas e vazios (*Carta a Meneceu* 127)."
+          },
+          {
+            "id": "concept.f02.morte-nada",
+            "term": "A morte não é nada para nós",
+            "definitionMarkdown": "Tese de que a morte, privação da sensação, não é bem nem mal para quem morre (124–125)."
+          }
+        ],
+        "examplesMarkdown": "- Desejos: beber água quando se tem sede é natural e necessário; preferir um vinho caro é natural, mas não necessário; desejar fama ilimitada é vazio.\n- O argumento da simetria, atribuído a Lucrécio, compara o tempo depois da morte com o tempo antes do nascimento. Ele é um desenvolvimento da tradição epicurista, não está na carta.",
+        "reflectionQuestions": [
+          "O argumento de 124–125 mostra que é irracional temer a morte?",
+          "Ausência de dor e de perturbação é o mesmo que felicidade?",
+          "Por que a prudência seria maior que a própria filosofia (132)?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.epicuro.meneceu",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.hadot.filosofia-antiga.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m07.u01.01",
+            "promptMarkdown": "Por que, segundo Epicuro, a morte não é nada para nós?",
+            "answerHintMarkdown": "Porque todo bem e mal está na sensação, e a morte é privação da sensação."
+          },
+          {
+            "id": "rp.f02.m07.u01.02",
+            "promptMarkdown": "Quais são os três tipos de desejo?",
+            "answerHintMarkdown": "Naturais e necessários, naturais apenas e vazios."
+          },
+          {
+            "id": "rp.f02.m07.u01.03",
+            "promptMarkdown": "O que é o prazer para Epicuro?",
+            "answerHintMarkdown": "Ausência de dor no corpo e de perturbação na alma."
+          },
+          {
+            "id": "rp.f02.m07.u01.04",
+            "promptMarkdown": "O «quádruplo remédio» está na Carta a Meneceu?",
+            "answerHintMarkdown": "Não; é um resumo posterior da tradição epicurista."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m07.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m07.u01.t01",
+            "type": "READING",
+            "title": "Ler a Carta a Meneceu",
+            "description": "Leitura integral da carta.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a carta (Diógenes Laércio X, 122–135).\n- No caderno, faça um resumo de leitura com as teses sobre os deuses, a morte, os desejos e o prazer.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.epicuro.meneceu"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento sobre a morte",
+            "description": "Reconstrução de 124–125.",
+            "pedagogicalObjective": "Analisar um argumento clássico.",
+            "instructionsMarkdown": "- Reconstrua o argumento em forma padrão.\n- Avalie a premissa de que todo bem e todo mal estão na sensação, com um contraexemplo possível.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.epicuro.meneceu"
+            ],
+            "completionCriteria": "Argumento reconstruído.",
+            "expectedOutcome": "Análise de argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u01.t03",
+            "type": "REFLECTION",
+            "title": "Classificar os próprios desejos",
+            "description": "Reflexão a partir de 127–132.",
+            "pedagogicalObjective": "Aplicar a classificação dos desejos.",
+            "instructionsMarkdown": "- Liste alguns desejos comuns (sem dados pessoais sensíveis) e classifique-os segundo Epicuro.\n- Diga se a classificação ajuda a decidir o que fazer.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.epicuro.meneceu"
+            ],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Reflexão fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c08"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com construção de argumento.",
+            "pedagogicalObjective": "Verificar a compreensão e a argumentação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de argumentação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m07.u01"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m07.u02",
+        "title": "Estoicismo: as partes da filosofia e a lógica",
+        "level": 2,
+        "estimatedMinutes": 205,
+        "learningObjectives": [
+          "Expor a divisão estoica da filosofia em lógica, física e ética e as imagens que a ilustram (Diógenes Laércio VII 39–41).",
+          "Reconhecer os cinco indemonstráveis de Crisipo (VII 79–81).",
+          "Distinguir a lógica proposicional estoica da silogística de termos de Aristóteles."
+        ],
+        "theoryMarkdown": "### O Pórtico\n\nO estoicismo nasce com **Zenão de Cítio** (c. 334–262 a.C.), que ensinava no Pórtico Pintado (Stoá Poikílē) de Atenas. **Crisipo** (c. 280–206 a.C.) sistematizou a doutrina. Das obras dos primeiros estoicos restam só fragmentos e relatos, como os de Diógenes Laércio, que é uma fonte tardia (séc. III d.C.) e deve ser lida com cuidado.\n\n### Três partes\n\nSegundo Diógenes Laércio (VII 39–41), os estoicos dividiam a filosofia em **física**, **ética** e **lógica**, e as comparavam a um animal (a lógica são os ossos e os nervos; a ética, as carnes; a física, a alma), a um ovo (a lógica é a casca; a ética, a clara; a física, a gema) e a um campo fértil (a lógica é a cerca; a ética, o fruto; a física, a terra ou as árvores). Havia divergência entre eles sobre a ordem de ensino, e alguns diziam que as partes estavam misturadas.\n\nNa física, os estoicos sustentavam que só os corpos existem propriamente e que o mundo é penetrado por uma razão (lógos) divina, que alguns identificavam com o destino. Esses temas reaparecem na ética (próxima unidade).\n\n### A lógica de Crisipo\n\nA lógica estoica trata de **proposições** inteiras ligadas por conectivos («se», «e», «ou»), enquanto a silogística de Aristóteles (estudada em F07) trata de relações entre **termos** («todo A é B»). Diógenes Laércio (VII 79–81) relata cinco esquemas de argumento que não precisam de demonstração, os **indemonstráveis**:\n\n1. Se o primeiro, o segundo; o primeiro; logo, o segundo.\n2. Se o primeiro, o segundo; não o segundo; logo, não o primeiro.\n3. Não ao mesmo tempo o primeiro e o segundo; o primeiro; logo, não o segundo.\n4. Ou o primeiro ou o segundo; o primeiro; logo, não o segundo.\n5. Ou o primeiro ou o segundo; não o primeiro; logo, o segundo.\n\nO exemplo clássico é «se é dia, há luz; é dia; logo, há luz». Em 4 e 5, o «ou» é exclusivo. Os dois primeiros correspondem ao que hoje se chama modus ponens e modus tollens. A avaliação da lógica estoica como antecessora da lógica proposicional moderna é dos séculos XIX e XX; por muito tempo ela foi conhecida só por relatos hostis ou indiretos.",
+        "concepts": [
+          {
+            "id": "concept.f02.tres-partes",
+            "term": "Três partes da filosofia",
+            "definitionMarkdown": "Lógica, física e ética, na divisão estoica (Diógenes Laércio VII 39–41)."
+          },
+          {
+            "id": "concept.f02.indemonstraveis",
+            "term": "Indemonstráveis",
+            "definitionMarkdown": "Cinco esquemas de argumento que, para os estoicos, não precisam de demonstração (VII 79–81)."
+          },
+          {
+            "id": "concept.f02.logica-proposicional",
+            "term": "Lógica proposicional",
+            "definitionMarkdown": "Lógica das proposições inteiras e dos conectivos; os estoicos a desenvolveram na Antiguidade."
+          },
+          {
+            "id": "concept.f02.logos-estoico",
+            "term": "Lógos estoico",
+            "definitionMarkdown": "Razão divina que penetra o mundo, na física estoica."
+          }
+        ],
+        "examplesMarkdown": "- Indemonstrável 3: «não é ao mesmo tempo dia e noite; é dia; logo, não é noite».\n- Indemonstrável 5: «ou é dia ou é noite; não é dia; logo, é noite». O uso do «ou» exclusivo é essencial: com o «ou» inclusivo, o 4.º esquema deixaria de ser válido.",
+        "reflectionQuestions": [
+          "Por que a lógica seria a «cerca» do campo da filosofia?",
+          "Que vantagem a lógica de proposições tem sobre a de termos? E desvantagem?",
+          "Por que esses esquemas dispensariam demonstração?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.diogenes.vidas.7-39",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.diogenes.vidas.7-79",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m07.u02.01",
+            "promptMarkdown": "Quais são as três partes da filosofia para os estoicos?",
+            "answerHintMarkdown": "Lógica, física e ética."
+          },
+          {
+            "id": "rp.f02.m07.u02.02",
+            "promptMarkdown": "Na imagem do ovo, o que é a lógica?",
+            "answerHintMarkdown": "A casca."
+          },
+          {
+            "id": "rp.f02.m07.u02.03",
+            "promptMarkdown": "Qual é o primeiro indemonstrável?",
+            "answerHintMarkdown": "Se o primeiro, o segundo; o primeiro; logo, o segundo."
+          },
+          {
+            "id": "rp.f02.m07.u02.04",
+            "promptMarkdown": "Em que a lógica estoica difere da silogística?",
+            "answerHintMarkdown": "Trata de proposições e conectivos, não de relações entre termos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m07.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m07.u02.t01",
+            "type": "READING",
+            "title": "Ler Diógenes Laércio VII 39–41 e 79–81",
+            "description": "Leitura dos relatos sobre as partes da filosofia e os indemonstráveis.",
+            "pedagogicalObjective": "Conhecer as fontes.",
+            "instructionsMarkdown": "- Leia os parágrafos indicados.\n- No caderno, faça um resumo de leitura com as três imagens e os cinco esquemas.",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.diogenes.vidas.7-39",
+              "ref.diogenes.vidas.7-79"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento das fontes.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Exercitar os indemonstráveis",
+            "description": "Exercícios de reconhecimento e formalização.",
+            "pedagogicalObjective": "Aplicar a lógica proposicional estoica.",
+            "instructionsMarkdown": "- Escreva dois exemplos seus para cada indemonstrável.\n- Formalize cada esquema com letras (p, q) e conectivos e verifique por tabela de verdade que é válido.\n- Mostre por que o 4.º deixa de ser válido com o «ou» inclusivo.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.diogenes.vidas.7-79"
+            ],
+            "completionCriteria": "Exercícios registrados.",
+            "expectedOutcome": "Domínio dos esquemas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u02.t03",
+            "type": "COMPARISON",
+            "title": "Comparar a lógica estoica e a silogística",
+            "description": "Comparação entre lógica de proposições e de termos.",
+            "pedagogicalObjective": "Comparar duas lógicas antigas.",
+            "instructionsMarkdown": "- Escolha um argumento que se formule melhor na silogística e outro que se formule melhor nos indemonstráveis, e explique por quê.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe os exercícios."
+              }
+            ],
+            "referenceIds": [
+              "ref.diogenes.vidas.7-79"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre sistemas lógicos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c05"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar o reconhecimento dos esquemas.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe os exercícios."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m07.u02"
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m07.u03",
+        "title": "Estoicismo: Epicteto e o que depende de nós",
+        "level": 2,
+        "estimatedMinutes": 235,
+        "learningObjectives": [
+          "Explicar a distinção entre o que depende e o que não depende de nós (*Manual* 1).",
+          "Interpretar a tese de que nos perturbam os juízos, não as coisas (*Manual* 5) e a aceitação dos acontecimentos (*Manual* 8).",
+          "Comparar a ética de Epicteto com o diagnóstico budista do sofrimento."
+        ],
+        "theoryMarkdown": "### Epicteto\n\n**Epicteto** (c. 50–c. 135 d.C.) nasceu escravo, estudou com o estoico Musônio Rufo e, depois de liberto, ensinou em Nicópolis, no Épiro. Não escreveu: o *Manual* (Encheirídion) e as *Diatribes* foram registrados por seu aluno Arriano.\n\n### O que depende de nós\n\nO *Manual* começa (cap. 1): das coisas, umas dependem de nós, outras não. Dependem de nós o juízo, o impulso, o desejo, a aversão: em suma, as nossas próprias ações. Não dependem de nós o corpo, os bens, a reputação, os cargos. As primeiras são por natureza livres; as segundas, fracas, servis, alheias. Quem toma o alheio por próprio será impedido, se lamentará e culpará deuses e homens.\n\n### Os juízos\n\nNo cap. 5: não são as coisas que perturbam as pessoas, mas os **juízos** sobre as coisas. A morte não é terrível, pois do contrário também teria parecido assim a Sócrates; terrível é o juízo de que a morte é terrível. Quando estamos perturbados, devemos culpar os nossos juízos, não os outros.\n\n### Querer o que acontece\n\nNo cap. 8: não procure que os acontecimentos aconteçam como você quer, mas queira que aconteçam como acontecem, e a sua vida fluirá bem. A frase supõe a física estoica: o curso do mundo é ordenado pela razão (lógos), e concordar com ele é viver segundo a natureza.\n\n### Leituras\n\nCríticos antigos e modernos perguntam se a distinção não leva à passividade política e se uma pessoa escravizada deveria aceitar a escravidão. Defensores lembram que, para os estoicos, as próprias ações (inclusive a de agir contra a injustiça) dependem de nós. A questão permanece debatida.",
+        "concepts": [
+          {
+            "id": "concept.f02.eph-hemin",
+            "term": "O que depende de nós",
+            "definitionMarkdown": "Juízo, impulso, desejo e aversão: as nossas próprias ações (*Manual* 1)."
+          },
+          {
+            "id": "concept.f02.juizos",
+            "term": "Juízos (dógmata)",
+            "definitionMarkdown": "Opiniões sobre as coisas que, segundo Epicteto, são a fonte da perturbação (*Manual* 5)."
+          },
+          {
+            "id": "concept.f02.viver-natureza",
+            "term": "Viver segundo a natureza",
+            "definitionMarkdown": "Ideal estoico de concordar com a ordem racional do mundo."
+          }
+        ],
+        "examplesMarkdown": "- Um voo atrasado: o atraso não depende de nós; o juízo «é uma catástrofe» e o que fazemos com o tempo dependem.\n- A morte segundo Sócrates: Epicteto usa o comportamento de Sócrates no *Fédon* como evidência de que a morte não é terrível por si mesma.",
+        "reflectionQuestions": [
+          "A distinção entre o que depende e o que não depende de nós é nítida?",
+          "Aceitar o que acontece é o mesmo que resignar-se?",
+          "Os juízos são mesmo a única fonte da perturbação?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.epicteto.manual.1-8",
+            "role": "REQUIRED",
+            "readingClass": "INTRODUTORIA"
+          },
+          {
+            "referenceId": "ref.sutta.sn56-11",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m07.u03.01",
+            "promptMarkdown": "O que depende de nós, segundo Manual 1?",
+            "answerHintMarkdown": "Juízo, impulso, desejo e aversão: as nossas próprias ações."
+          },
+          {
+            "id": "rp.f02.m07.u03.02",
+            "promptMarkdown": "O que perturba as pessoas, segundo Manual 5?",
+            "answerHintMarkdown": "Os juízos sobre as coisas, não as coisas."
+          },
+          {
+            "id": "rp.f02.m07.u03.03",
+            "promptMarkdown": "Que exemplo Epicteto usa para mostrar que a morte não é terrível?",
+            "answerHintMarkdown": "Sócrates, para quem a morte não pareceu terrível."
+          },
+          {
+            "id": "rp.f02.m07.u03.04",
+            "promptMarkdown": "O que aconselha Manual 8?",
+            "answerHintMarkdown": "Querer que os acontecimentos aconteçam como acontecem."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m07.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m07.u03.t01",
+            "type": "READING",
+            "title": "Ler o Manual, caps. 1, 5 e 8",
+            "description": "Leitura dos capítulos indicados.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1, 5 e 8 e, de modo corrido, os capítulos 1 a 10.\n- No caderno, faça um resumo de leitura com as três teses.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.epicteto.manual.1-8"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c08"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u03.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar «não as coisas, mas os juízos»",
+            "description": "Interpretação de *Manual* 5.",
+            "pedagogicalObjective": "Ler com cuidado uma tese central.",
+            "instructionsMarkdown": "- Explique em meia página a tese do cap. 5 e o papel do exemplo de Sócrates.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.epicteto.manual.1-8"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u03.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Epicteto e as Quatro Nobres Verdades",
+            "description": "Comparação entre o estoicismo e o budismo sobre a perturbação.",
+            "pedagogicalObjective": "Comparar tradições sobre o sofrimento e a sua origem.",
+            "instructionsMarkdown": "- Compare *Manual* 1, 5 e 8 com SN 56.11: o que causa a perturbação ou o sofrimento, e qual é o remédio em cada texto.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.epicteto.manual.1-8",
+              "ref.sutta.sn56-11"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u03.t04",
+            "type": "DEBATE",
+            "title": "Debater o risco de passividade",
+            "description": "Debate escrito sobre a crítica à ética de Epicteto.",
+            "pedagogicalObjective": "Examinar uma objeção e as respostas.",
+            "instructionsMarkdown": "- Escreva a objeção de que a distinção do cap. 1 leva à passividade diante da injustiça e a melhor resposta estoica que você conseguir formular.\n- Diga qual das duas lhe parece mais forte.\n- Registre no caderno como discordância.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [
+              "ref.epicteto.manual.1-8"
+            ],
+            "completionCriteria": "Debate registrado.",
+            "expectedOutcome": "Exame de objeção e resposta.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c12"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com comparação.",
+            "pedagogicalObjective": "Verificar a compreensão e a comparação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u03.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de comparação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m07.u03"
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m07.u04",
+        "title": "Ceticismo pirrônico: Sexto Empírico",
+        "level": 2,
+        "estimatedMinutes": 215,
+        "learningObjectives": [
+          "Explicar a classificação de Sexto dos filósofos (dogmáticos, acadêmicos e céticos) e a definição de ceticismo (*HP* I 1–10).",
+          "Explicar a relação entre equipolência, suspensão do juízo e tranquilidade.",
+          "Reconstruir os cinco modos de Agripa (I 164–177) e compará-los com o capítulo 2 do *Zhuangzi*."
+        ],
+        "theoryMarkdown": "### Sexto Empírico\n\n**Sexto Empírico** (séc. II–III d.C., datação aproximada), médico, é a principal fonte do ceticismo pirrônico, que se reportava a **Pirro de Élis** (c. 360–270 a.C.). As *Hipotiposes pirrônicas* (*Esboços do pirronismo*) apresentam o ceticismo como uma prática, não como uma doutrina.\n\n### Três tipos de filósofos\n\nQuem investiga, diz Sexto, ou encontra o que procura, ou nega que se possa encontrar, ou continua procurando (I 1–4). Os **dogmáticos** (como Aristóteles e os estoicos) dizem ter encontrado; os **acadêmicos** dizem que não se pode apreender; os **céticos** continuam investigando.\n\n### Equipolência e suspensão\n\nO ceticismo é a capacidade de opor aparências e pensamentos de todas as maneiras, de modo que, pela **equipolência** (isosthéneia) dos argumentos opostos, chegamos à **suspensão do juízo** (epokhḗ) e, depois, à **tranquilidade** (ataraxía) (I 8–10). Sexto conta que o pintor Apeles, não conseguindo pintar a espuma de um cavalo, atirou a esponja contra o quadro, e a marca da esponja produziu a espuma (I 28–29): a tranquilidade veio por acaso, depois da suspensão, não como resultado de encontrar a verdade.\n\n### Como vive o cético\n\nO cético não fica paralisado: vive seguindo as **aparências**, sem afirmar que são verdadeiras, guiado pela natureza, pela necessidade das afecções, pelas leis e costumes e pelas artes (I 21–24).\n\n### Os cinco modos de Agripa\n\nSexto apresenta cinco modos atribuídos a Agripa (I 164–177): **desacordo** (sobre qualquer questão há divergência sem solução), **regresso ao infinito** (toda prova exige outra prova), **relatividade** (algo aparece de certo modo em relação a quem julga e ao que o acompanha), **hipótese** (o dogmático parte de algo sem prova) e **círculo** (o que deveria provar precisa ser provado pelo que se quer provar). Os modos formam um sistema: diante de qualquer tese, o dogmático cai em regresso, em hipótese ou em círculo. O problema reaparece na epistemologia moderna como trilema da justificação.\n\n### Uma comparação\n\nNo capítulo 2 do *Zhuangzi* (estudado no m03), as disputas entre confucianos e moístas mostram que cada um afirma o que o outro nega, e o texto pergunta quem poderia arbitrar. O texto chinês e Sexto se aproximam no uso do desacordo, mas se o *Zhuangzi* é cético, e em que sentido, é discutido.",
+        "concepts": [
+          {
+            "id": "concept.f02.isostheneia",
+            "term": "Isosthéneia (equipolência)",
+            "definitionMarkdown": "Igual força de argumentos opostos."
+          },
+          {
+            "id": "concept.f02.epoche",
+            "term": "Epokhḗ (suspensão do juízo)",
+            "definitionMarkdown": "Estado em que não se afirma nem se nega (*HP* I 8–10)."
+          },
+          {
+            "id": "concept.f02.modos-agripa",
+            "term": "Cinco modos de Agripa",
+            "definitionMarkdown": "Desacordo, regresso ao infinito, relatividade, hipótese e círculo (*HP* I 164–177)."
+          },
+          {
+            "id": "concept.f02.aparencias",
+            "term": "Viver segundo as aparências",
+            "definitionMarkdown": "Critério prático do cético, sem afirmar a verdade do que aparece (I 21–24)."
+          }
+        ],
+        "examplesMarkdown": "- Regresso: «por que você acredita nisso?» — «por causa disso» — «e por que acredita nisso?»... Em algum momento ou se para sem razão (hipótese), ou se volta ao começo (círculo), ou não se para (regresso).\n- Apeles e a esponja: a tranquilidade aparece quando se desiste de forçar o resultado, não quando se o obtém.",
+        "reflectionQuestions": [
+          "O ceticismo pirrônico é coerente consigo mesmo?",
+          "Viver segundo as aparências basta para agir?",
+          "Os modos de Agripa têm resposta?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sexto.hp.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.zhuangzi.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m07.u04.01",
+            "promptMarkdown": "Quais são os três tipos de filósofos segundo Sexto?",
+            "answerHintMarkdown": "Dogmáticos, acadêmicos e céticos."
+          },
+          {
+            "id": "rp.f02.m07.u04.02",
+            "promptMarkdown": "O que leva à suspensão do juízo?",
+            "answerHintMarkdown": "A equipolência dos argumentos opostos."
+          },
+          {
+            "id": "rp.f02.m07.u04.03",
+            "promptMarkdown": "O que ilustra a história de Apeles?",
+            "answerHintMarkdown": "Que a tranquilidade vem por acaso depois da suspensão."
+          },
+          {
+            "id": "rp.f02.m07.u04.04",
+            "promptMarkdown": "Quais são os cinco modos de Agripa?",
+            "answerHintMarkdown": "Desacordo, regresso ao infinito, relatividade, hipótese e círculo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m07.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m07.u04.t01",
+            "type": "READING",
+            "title": "Ler as Hipotiposes I 1–30 e 164–177",
+            "description": "Leitura das passagens indicadas.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia *HP* I 1–30 e 164–177.\n- No caderno, faça um resumo de leitura com a definição de ceticismo, o modo de vida e os cinco modos.",
+            "estimatedMinutes": 75,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sexto.hp.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c09"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Aplicar os modos de Agripa",
+            "description": "Aplicação dos modos a uma tese.",
+            "pedagogicalObjective": "Testar o trilema da justificação.",
+            "instructionsMarkdown": "- Escolha uma tese comum (por exemplo, «a Terra gira em torno do Sol») e simule a cadeia de justificações até cair em regresso, hipótese ou círculo.\n- Diga se há saída e qual.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sexto.hp.1"
+            ],
+            "completionCriteria": "Exercício registrado.",
+            "expectedOutcome": "Análise de justificação.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u04.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Sexto e o Zhuangzi",
+            "description": "Comparação sobre o desacordo e a suspensão.",
+            "pedagogicalObjective": "Comparar tradições sobre o ceticismo.",
+            "instructionsMarkdown": "- Compare o modo do desacordo em Sexto com a discussão das disputas no cap. 2 do *Zhuangzi*: de onde parte cada um e aonde quer chegar.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sexto.hp.1",
+              "ref.zhuangzi.1-2"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão do ceticismo.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o exercício."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m07.u04"
+            },
+            "competencyIds": [
+              "comp.c09"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f02.m07.u05",
+        "title": "Plotino: o Belo e o Uno",
+        "level": 2,
+        "estimatedMinutes": 245,
+        "learningObjectives": [
+          "Situar o neoplatonismo e as *Enéadas*.",
+          "Interpretar a crítica à beleza como simetria e o retorno da alma ao Belo (*Enéadas* I.6).",
+          "Explicar as três hipóstases (Uno, Intelecto, Alma) em *Enéadas* V.1 e compará-las com o *Banquete*."
+        ],
+        "theoryMarkdown": "### Plotino\n\n**Plotino** (c. 204/5–270 d.C.), nascido no Egito segundo a tradição, estudou em Alexandria com Amônio Sacas e ensinou em Roma. Os seus tratados foram organizados por seu aluno **Porfírio** em seis grupos de nove, as *Enéadas*. Plotino se via como intérprete de Platão; a palavra «neoplatonismo» é uma classificação moderna.\n\n### Sobre o belo (I.6)\n\nO tratado I.6, provavelmente o primeiro que Plotino escreveu, começa criticando a tese corrente de que a beleza é **simetria** das partes: se fosse, as coisas simples (uma cor, a luz, o ouro, um relâmpago) não seriam belas, e são (I.6.1). As coisas são belas por participarem de uma **forma** (I.6.2). E há belezas mais altas, das ações, das ciências e das virtudes. Para vê-las, a alma precisa purificar-se: o tratado convida a uma «fuga» para a pátria, como a de Ulisses (I.6.8), e a esculpir a própria estátua, tirando o supérfluo até brilhar a virtude (I.6.9). Pois nunca um olho viu o sol sem tornar-se semelhante ao sol, nem uma alma veria o belo sem tornar-se bela (I.6.9).\n\n### As três hipóstases (V.1)\n\nEm V.1, Plotino pergunta por que as almas esqueceram o seu pai, o deus: por **audácia** (tólma), pelo desejo de pertencer a si mesmas, afastaram-se e passaram a admirar as coisas daqui (V.1.1). Para fazê-las voltar, ele expõe três realidades primeiras (hipóstases): o **Uno**, princípio além do ser e do pensamento; o **Intelecto** (noûs), que contém as Formas e pensa a si mesmo; e a **Alma**, que anima e ordena o mundo sensível. Plotino sustenta que essa doutrina não é nova, mas já estava em Platão (V.1.8).\n\n### Uma herança\n\nA relação entre o Uno e o Bem «além do ser» da *República* (509b) e entre a subida de I.6 e a escada de Diotima é explícita nos textos de Plotino. Quanto ele interpreta Platão fielmente e quanto o transforma é uma questão debatida.",
+        "concepts": [
+          {
+            "id": "concept.f02.uno",
+            "term": "O Uno",
+            "definitionMarkdown": "Primeiro princípio de Plotino, além do ser e do pensamento."
+          },
+          {
+            "id": "concept.f02.nous-plotino",
+            "term": "Intelecto (noûs)",
+            "definitionMarkdown": "Segunda hipóstase, que contém as Formas e pensa a si mesma."
+          },
+          {
+            "id": "concept.f02.alma-mundo",
+            "term": "Alma",
+            "definitionMarkdown": "Terceira hipóstase, que anima e ordena o mundo sensível."
+          },
+          {
+            "id": "concept.f02.tolma",
+            "term": "Tólma (audácia)",
+            "definitionMarkdown": "Desejo da alma de pertencer a si mesma, causa do afastamento (V.1.1)."
+          }
+        ],
+        "examplesMarkdown": "- A objeção à simetria em termos atuais: uma única nota musical ou uma cor intensa podem parecer belas sem ter partes proporcionais.\n- «Esculpir a própria estátua»: imagem de um trabalho de si sobre si, que Hadot relaciona com os exercícios espirituais da filosofia antiga.",
+        "reflectionQuestions": [
+          "A crítica à simetria é convincente?",
+          "O que significa tornar-se belo para ver o belo?",
+          "Plotino interpreta ou transforma Platão?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.plotino.1-6",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.plotino.5-1",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.platao.banquete.201-212",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hadot.filosofia-antiga.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f02.m07.u05.01",
+            "promptMarkdown": "Por que, para Plotino, a beleza não é só simetria?",
+            "answerHintMarkdown": "Porque coisas simples (uma cor, a luz, o ouro) seriam excluídas, e são belas."
+          },
+          {
+            "id": "rp.f02.m07.u05.02",
+            "promptMarkdown": "Que imagem I.6.9 usa para o trabalho sobre si?",
+            "answerHintMarkdown": "Esculpir a própria estátua."
+          },
+          {
+            "id": "rp.f02.m07.u05.03",
+            "promptMarkdown": "Quais são as três hipóstases?",
+            "answerHintMarkdown": "O Uno, o Intelecto e a Alma."
+          },
+          {
+            "id": "rp.f02.m07.u05.04",
+            "promptMarkdown": "Por que as almas esqueceram o pai, segundo V.1.1?",
+            "answerHintMarkdown": "Por audácia (tólma), desejo de pertencer a si mesmas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f02.m07.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f02.m07.u05.t01",
+            "type": "READING",
+            "title": "Ler as Enéadas I.6 e V.1",
+            "description": "Leitura dos tratados indicados.",
+            "pedagogicalObjective": "Conhecer os textos na fonte.",
+            "instructionsMarkdown": "- Leia I.6 integralmente e V.1, caps. 1–7.\n- No caderno, faça um resumo de leitura com a crítica à simetria, a subida da alma e as três hipóstases.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.plotino.1-6",
+              "ref.plotino.5-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento dos textos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u05.t02",
+            "type": "INTERPRETATION",
+            "title": "Interpretar o argumento contra a simetria",
+            "description": "Interpretação de I.6.1–2.",
+            "pedagogicalObjective": "Ler com cuidado um argumento estético.",
+            "instructionsMarkdown": "- Reconstrua o argumento contra a simetria e explique a alternativa da participação na forma.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.plotino.1-6"
+            ],
+            "completionCriteria": "Interpretação registrada.",
+            "expectedOutcome": "Interpretação fundamentada.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u05.t03",
+            "type": "COMPARISON",
+            "title": "Comparar Plotino e Diotima",
+            "description": "Comparação entre a subida de I.6 e a escada do *Banquete*.",
+            "pedagogicalObjective": "Comparar um autor com a sua fonte.",
+            "instructionsMarkdown": "- Compare a subida ao Belo em I.6 com a escada de *Banquete* 210a–212a: etapas, papel do corpo e o que se encontra no fim.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.plotino.1-6",
+              "ref.platao.banquete.201-212"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação entre autores.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f02.m07.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista com interpretação de texto.",
+            "pedagogicalObjective": "Verificar a interpretação.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f02.m07.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a interpretação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de interpretação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f02.m07.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

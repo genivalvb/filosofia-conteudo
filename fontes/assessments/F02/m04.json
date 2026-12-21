@@ -1,0 +1,725 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f02",
+  "assessments": [
+    {
+      "id": "asmt.f02.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m04.u01"
+      },
+      "title": "Avaliação — Upaniṣads",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Maitreyī recusa a parte dos bens?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque prefere a vida doméstica"
+            },
+            {
+              "id": "b",
+              "text": "Porque a riqueza não a tornaria imortal"
+            },
+            {
+              "id": "c",
+              "text": "Porque Yājñavalkya é pobre"
+            },
+            {
+              "id": "d",
+              "text": "Porque Kātyāyanī ficaria com tudo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "«Que farei com o que não me torna imortal?»",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Yājñavalkya (2.4), o marido é querido:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Por amor ao marido"
+            },
+            {
+              "id": "b",
+              "text": "Por amor ao si (ātman)"
+            },
+            {
+              "id": "c",
+              "text": "Por dever ritual"
+            },
+            {
+              "id": "d",
+              "text": "Por interesse econômico"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O argumento conduz ao si.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Em 3.8, o imperecível é descrito por negações.",
+          "answerKey": true,
+          "explanationMarkdown": "Nem grosso nem fino, nem curto nem longo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre a datação das Upaniṣads antigas, é correto dizer que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "São todas do século I d.C."
+            },
+            {
+              "id": "b",
+              "text": "Costumam ser situadas antes do budismo, mas as datas são incertas"
+            },
+            {
+              "id": "c",
+              "text": "Têm data exata conhecida"
+            },
+            {
+              "id": "d",
+              "text": "Foram escritas por Yājñavalkya"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Textos anônimos de datação debatida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta «como se conheceria o conhecedor?» aponta para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A impossibilidade de qualquer conhecimento"
+            },
+            {
+              "id": "b",
+              "text": "A ideia de que o sujeito do conhecimento não é conhecido como um objeto entre outros"
+            },
+            {
+              "id": "c",
+              "text": "A ignorância de Maitreyī"
+            },
+            {
+              "id": "d",
+              "text": "Um erro de tradução"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Interpretação usual da passagem.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m04.u02"
+      },
+      "title": "Avaliação — Quatro Verdades e não-eu",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m04.u02.001",
+          "type": "ORDERING",
+          "promptMarkdown": "Ordene as Quatro Nobres Verdades.",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Sofrimento"
+            },
+            {
+              "id": "o2",
+              "text": "Origem do sofrimento"
+            },
+            {
+              "id": "o3",
+              "text": "Cessação do sofrimento"
+            },
+            {
+              "id": "o4",
+              "text": "Caminho para a cessação"
+            }
+          ],
+          "answerKey": [
+            "o1",
+            "o2",
+            "o3",
+            "o4"
+          ],
+          "explanationMarkdown": "Ordem de SN 56.11.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo SN 56.11, a origem do sofrimento é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O destino"
+            },
+            {
+              "id": "b",
+              "text": "A sede (taṇhā)"
+            },
+            {
+              "id": "c",
+              "text": "Os deuses"
+            },
+            {
+              "id": "d",
+              "text": "A ignorância dos ritos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Segunda verdade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No argumento do controle (SN 22.59), se a forma fosse o eu:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ela seria eterna"
+            },
+            {
+              "id": "b",
+              "text": "Não levaria à aflição, e poderíamos dizer «que seja assim»"
+            },
+            {
+              "id": "c",
+              "text": "Não existiria"
+            },
+            {
+              "id": "d",
+              "text": "Seria consciência"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Como não é assim, a forma não é o eu.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há consenso de que o Buda negou a existência de qualquer eu em qualquer sentido.",
+          "answerKey": false,
+          "explanationMarkdown": "É discutido se nega todo eu ou só que algum agregado seja um eu permanente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u02.005",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a concepção do si em *Bṛhadāraṇyaka* 2.4 com a doutrina do não-eu em SN 22.59. O que cada texto afirma ou nega? Há contradição direta entre eles? Justifique com os textos.",
+          "expectedPoints": [
+            "Apresenta com fidelidade o ensinamento de Yājñavalkya sobre o si.",
+            "Apresenta com fidelidade o argumento dos agregados e da impermanência.",
+            "Discute se há contradição direta, considerando que SN 22.59 examina os agregados.",
+            "Usa localizadores e descreve cada tradição nos seus termos."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Qualquer conclusão fundamentada pode obter o nível máximo; não se pede adesão a nenhuma das doutrinas.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m04.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m04.u03"
+      },
+      "title": "Avaliação — Dhammapada e Therīgāthā",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m04.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo os versos 1–2 do *Dhammapada*:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os estados precedem a mente"
+            },
+            {
+              "id": "b",
+              "text": "A mente precede os estados; mente impura leva ao sofrimento, pura à felicidade"
+            },
+            {
+              "id": "c",
+              "text": "A felicidade depende da riqueza"
+            },
+            {
+              "id": "d",
+              "text": "O sofrimento é aleatório"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Imagens da roda e da sombra.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u03.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O verso 5 diz que o ódio se apazigua pelo não ódio.",
+          "answerKey": true,
+          "explanationMarkdown": "«Esta é uma lei antiga.»",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "As *Therīgāthā* são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Discursos do Buda aos reis"
+            },
+            {
+              "id": "b",
+              "text": "Poemas atribuídos a monjas da primeira comunidade budista"
+            },
+            {
+              "id": "c",
+              "text": "Comentários medievais"
+            },
+            {
+              "id": "d",
+              "text": "Hinos védicos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Atribuição tradicional.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A história da semente de mostarda associada a Kisāgotamī:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Está no poema dela nas Therīgāthā"
+            },
+            {
+              "id": "b",
+              "text": "Vem dos comentários posteriores"
+            },
+            {
+              "id": "c",
+              "text": "Foi inventada no século XX"
+            },
+            {
+              "id": "d",
+              "text": "Está no Dhammapada, v. 5"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Texto e comentário são camadas diferentes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No poema de Paṭācārā, a chama que se apaga simboliza:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A morte física"
+            },
+            {
+              "id": "b",
+              "text": "A libertação da mente (nibbāna)"
+            },
+            {
+              "id": "c",
+              "text": "O fim do mundo"
+            },
+            {
+              "id": "d",
+              "text": "O fracasso"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Imagem do nibbāna.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m04.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m04.u04"
+      },
+      "title": "Avaliação — O Sāṃkhya",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m04.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O satkāryavāda afirma que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O efeito é inteiramente novo"
+            },
+            {
+              "id": "b",
+              "text": "O efeito preexiste na causa material"
+            },
+            {
+              "id": "c",
+              "text": "Não há causas"
+            },
+            {
+              "id": "d",
+              "text": "A causa é sempre divina"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Estrofe 9.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u04.002",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada guṇa à sua característica.",
+          "options": [
+            {
+              "id": "g1",
+              "text": "Sattva"
+            },
+            {
+              "id": "g2",
+              "text": "Rajas"
+            },
+            {
+              "id": "g3",
+              "text": "Tamas"
+            },
+            {
+              "id": "x1",
+              "text": "Leveza, clareza"
+            },
+            {
+              "id": "x2",
+              "text": "Atividade"
+            },
+            {
+              "id": "x3",
+              "text": "Inércia, peso"
+            }
+          ],
+          "answerKey": {
+            "g1": "x1",
+            "g2": "x2",
+            "g3": "x3"
+          },
+          "explanationMarkdown": "As três qualidades da prakṛti.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Sāṃkhya, o intelecto e o ego pertencem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ao puruṣa"
+            },
+            {
+              "id": "b",
+              "text": "À prakṛti"
+            },
+            {
+              "id": "c",
+              "text": "A nenhum dos dois"
+            },
+            {
+              "id": "d",
+              "text": "Aos deuses"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Diferença importante em relação a dualismos de mente e corpo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para o Sāṃkhya, há um único puruṣa para todos os seres.",
+          "answerKey": false,
+          "explanationMarkdown": "Há muitos puruṣa (estrofe 18).",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«O óleo já está no gergelim» ilustra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O satkāryavāda"
+            },
+            {
+              "id": "b",
+              "text": "A doutrina do não-eu"
+            },
+            {
+              "id": "c",
+              "text": "O caminho do meio"
+            },
+            {
+              "id": "d",
+              "text": "A teoria das Formas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O efeito latente na causa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

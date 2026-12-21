@@ -1,0 +1,846 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f02",
+  "assessments": [
+    {
+      "id": "asmt.f02.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f02"
+      },
+      "title": "Avaliação final — Filosofia Antiga",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina, cobrindo os sete módulos. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva a interpretação de texto; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Aristóteles (*Metafísica* A3), Tales dizia que o princípio de todas as coisas é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O ar"
+            },
+            {
+              "id": "b",
+              "text": "A água"
+            },
+            {
+              "id": "c",
+              "text": "O ápeiron"
+            },
+            {
+              "id": "d",
+              "text": "O fogo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Testemunho aristotélico.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O fragmento B12 de Heráclito (o rio) é usado para pensar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A imobilidade do ser"
+            },
+            {
+              "id": "b",
+              "text": "A permanência na mudança"
+            },
+            {
+              "id": "c",
+              "text": "A existência do vazio"
+            },
+            {
+              "id": "d",
+              "text": "A teoria das Formas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Mesmo rio, águas diferentes.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento de Parmênides (DK 28 B8) conclui que o que é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nasce e perece"
+            },
+            {
+              "id": "b",
+              "text": "Não nasce nem perece"
+            },
+            {
+              "id": "c",
+              "text": "É feito de átomos"
+            },
+            {
+              "id": "d",
+              "text": "É água"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Nada vem do que não é.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A tese de Protágoras que Platão discute no *Teeteto* é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nada existe"
+            },
+            {
+              "id": "b",
+              "text": "O homem é a medida de todas as coisas"
+            },
+            {
+              "id": "c",
+              "text": "A virtude é conhecimento"
+            },
+            {
+              "id": "d",
+              "text": "Tudo é água"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "DK 80 B1; *Teeteto* 152a.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Laques*, o exame da coragem termina:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Com a definição de Laques aceita"
+            },
+            {
+              "id": "b",
+              "text": "Sem definição aceita por todos (aporia)"
+            },
+            {
+              "id": "c",
+              "text": "Com a definição de Trasímaco"
+            },
+            {
+              "id": "d",
+              "text": "Com uma lei da cidade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Diálogo aporético.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Mêncio e Xunzi divergem sobretudo quanto:",
+          "options": [
+            {
+              "id": "a",
+              "text": "À importância dos ritos"
+            },
+            {
+              "id": "b",
+              "text": "À fonte do bem: a natureza humana ou o esforço deliberado"
+            },
+            {
+              "id": "c",
+              "text": "À existência do céu"
+            },
+            {
+              "id": "d",
+              "text": "À língua chinesa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ambos valorizam a educação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento moísta do amor imparcial (Mozi, caps. 14–16) parte de que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A desordem nasce de não amar os outros como a si mesmo"
+            },
+            {
+              "id": "b",
+              "text": "Os ritos devem ser ampliados"
+            },
+            {
+              "id": "c",
+              "text": "A natureza humana é boa"
+            },
+            {
+              "id": "d",
+              "text": "O governo deve usar só punições"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Diagnóstico da desordem.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Han Feizi, o governante deve se apoiar sobretudo em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ritos e exemplo moral"
+            },
+            {
+              "id": "b",
+              "text": "Leis públicas, técnicas de controle e recompensas e punições"
+            },
+            {
+              "id": "c",
+              "text": "Meditação"
+            },
+            {
+              "id": "d",
+              "text": "Amor imparcial"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Legismo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Anattalakkhaṇa Sutta* (SN 22.59), os cinco agregados não são o eu porque, entre outras razões:",
+          "options": [
+            {
+              "id": "a",
+              "text": "São eternos"
+            },
+            {
+              "id": "b",
+              "text": "São impermanentes e não estão sob o nosso controle"
+            },
+            {
+              "id": "c",
+              "text": "Pertencem aos deuses"
+            },
+            {
+              "id": "d",
+              "text": "São Formas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Argumentos do controle e da impermanência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Sāṃkhya, o satkāryavāda afirma que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O efeito preexiste na causa material"
+            },
+            {
+              "id": "b",
+              "text": "Não há causalidade"
+            },
+            {
+              "id": "c",
+              "text": "O puruṣa é ativo"
+            },
+            {
+              "id": "d",
+              "text": "Há um único puruṣa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "*Sāṃkhyakārikā* 9.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O paradoxo de Mênon (80d–e) afirma que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A virtude não existe"
+            },
+            {
+              "id": "b",
+              "text": "Não se pode investigar nem o que se sabe nem o que não se sabe"
+            },
+            {
+              "id": "c",
+              "text": "Tudo é recordação"
+            },
+            {
+              "id": "d",
+              "text": "O escravo sabe geometria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Dilema da investigação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Fédon*, o argumento da recordação parte da comparação entre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O corpo e a lira"
+            },
+            {
+              "id": "b",
+              "text": "As coisas iguais sensíveis e o Igual mesmo"
+            },
+            {
+              "id": "c",
+              "text": "O sol e o bem"
+            },
+            {
+              "id": "d",
+              "text": "O coxo e o cego"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "74a–75b.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na Linha dividida, o estado que corresponde aos objetos matemáticos tratados a partir de hipóteses é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Imaginação"
+            },
+            {
+              "id": "b",
+              "text": "Crença"
+            },
+            {
+              "id": "c",
+              "text": "Pensamento (diánoia)"
+            },
+            {
+              "id": "d",
+              "text": "Inteligência (nóēsis)"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "510b–511d.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *Categorias* 5, substância primeira é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A espécie"
+            },
+            {
+              "id": "b",
+              "text": "O indivíduo"
+            },
+            {
+              "id": "c",
+              "text": "A Forma separada"
+            },
+            {
+              "id": "d",
+              "text": "A qualidade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "2a11–14.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *De anima* II.1, a alma é definida como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um corpo sutil"
+            },
+            {
+              "id": "b",
+              "text": "Primeira atualidade de um corpo natural orgânico"
+            },
+            {
+              "id": "c",
+              "text": "Harmonia dos elementos"
+            },
+            {
+              "id": "d",
+              "text": "Forma separada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "412a19–b6.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No argumento da função (*EN* I.7), o bem humano é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Prazer"
+            },
+            {
+              "id": "b",
+              "text": "Honra"
+            },
+            {
+              "id": "c",
+              "text": "Atividade da alma segundo a virtude, numa vida completa"
+            },
+            {
+              "id": "d",
+              "text": "Riqueza"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "1098a16–20.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma diferença central entre Platão (*Fédon*) e Aristóteles (*De anima*) sobre a alma é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Só Platão admite alma"
+            },
+            {
+              "id": "b",
+              "text": "Platão a aproxima do invisível e separável; Aristóteles a define como forma do corpo"
+            },
+            {
+              "id": "c",
+              "text": "Só Aristóteles admite imortalidade"
+            },
+            {
+              "id": "d",
+              "text": "Não há diferença"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Contraste estudado no m06.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Epicuro, a morte não é nada para nós porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A alma é imortal"
+            },
+            {
+              "id": "b",
+              "text": "Todo bem e todo mal estão na sensação, e a morte é privação da sensação"
+            },
+            {
+              "id": "c",
+              "text": "Os deuses nos protegem"
+            },
+            {
+              "id": "d",
+              "text": "A vida é dor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Carta a Meneceu* 124–125.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Ou é dia ou é noite; não é dia; logo, é noite» é um exemplo do:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Primeiro indemonstrável"
+            },
+            {
+              "id": "b",
+              "text": "Segundo indemonstrável"
+            },
+            {
+              "id": "c",
+              "text": "Quarto indemonstrável"
+            },
+            {
+              "id": "d",
+              "text": "Quinto indemonstrável"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Diógenes Laércio VII 81.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Epicteto (*Manual* 5), o que perturba as pessoas é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "As coisas"
+            },
+            {
+              "id": "b",
+              "text": "Os juízos sobre as coisas"
+            },
+            {
+              "id": "c",
+              "text": "Os deuses"
+            },
+            {
+              "id": "d",
+              "text": "O destino"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Exemplo da morte.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.021",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Sexto Empírico, a suspensão do juízo resulta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Da revelação"
+            },
+            {
+              "id": "b",
+              "text": "Da equipolência dos argumentos opostos"
+            },
+            {
+              "id": "c",
+              "text": "Da prova de que nada se sabe"
+            },
+            {
+              "id": "d",
+              "text": "Do medo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*HP* I 8–10.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.022",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "As três hipóstases de Plotino são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Água, ar e fogo"
+            },
+            {
+              "id": "b",
+              "text": "O Uno, o Intelecto e a Alma"
+            },
+            {
+              "id": "c",
+              "text": "Razão, ímpeto e apetite"
+            },
+            {
+              "id": "d",
+              "text": "Puruṣa, prakṛti e guṇa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Enéadas* V.1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.023",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Escolha uma das passagens abaixo e interprete-a: reconstrua o que o texto afirma, situe a passagem na obra e indique uma leitura debatida dela, marcando o que é interpretação sua.\n\n- (a) *República* 509b (o Bem «além do ser»).\n- (b) *Zhuangzi*, cap. 2 (o sonho da borboleta).\n- (c) SN 22.59 (o argumento do controle).\n- (d) *Metafísica* Λ7, 1072b3 («move como o que é amado»).",
+          "expectedPoints": [
+            "Reconstrui com fidelidade o que a passagem afirma.",
+            "Situa a passagem no argumento da obra.",
+            "Apresenta uma leitura debatida da passagem, sem apresentá-la como consenso.",
+            "Usa localizadores e distingue texto de interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Qualquer leitura fundamentada pode obter o nível máximo; avalia-se a interpretação, não a adesão às doutrinas.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 23,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

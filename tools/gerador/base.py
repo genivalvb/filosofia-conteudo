@@ -1,10 +1,10 @@
 from common import *
 dump('manifest.json',{
  "fileType":"manifest","schemaVersion":1,"packageId":"br.jornada.filosofia.curriculo",
- "packageVersion":"0.2.0-f07","curriculumVersion":"0.1","previousCurriculumVersion":None,"previousPackageVersion":None,
- "releaseChannel":"preview","title":"Filosofia — Jornada do Pensamento: lotes 1 e 2 (F01 e F07 aprovadas pela banca)",
+ "packageVersion":"0.3.0-f02","curriculumVersion":"0.1","previousCurriculumVersion":None,"previousPackageVersion":None,
+ "releaseChannel":"preview","title":"Filosofia — Jornada do Pensamento: lotes 1 a 3 (F01 e F07 aprovadas; F02 em revisão)",
  "language":"pt-BR","createdAt":"2026-12-21T12:00:00Z","minAppVersionCode":1,
- "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"WBS 5: F01 aprovada pela banca e pelo responsável (lote 1); F07 Lógica e Argumentação aprovada pela banca (lote 2, pareceres R1, R2 e conferência), aguardando o responsável. Não é o currículo 1.0.",
+ "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"WBS 5: F01 (lote 1) e F07 Lógica e Argumentação (lote 2) aprovadas pela banca e, parcialmente, pelo responsável; F02 Filosofia Antiga (lote 3) em revisão pela banca. Não é o currículo 1.0.",
  "contentLicense":"Texto didático original do projeto; obras citadas pertencem aos seus titulares","retiredIds":[],"files":[],"signature":None})
 comps=[
 ("c01","Compreender a história da Filosofia","Situar autores, obras e problemas no seu contexto histórico e reconhecer continuidades e rupturas entre períodos.","KNOWLEDGE"),
@@ -25,12 +25,12 @@ comps=[
 dump('curriculum.json',{
  "fileType":"curriculum","curriculumVersion":"0.1",
  "course":{"id":"course.jornada","title":"Filosofia — Jornada do Pensamento",
-  "description":"Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01 e F07).",
+  "description":"Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07 e F02).",
   "disclaimer":"Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."},
- "axes":[{"id":"axis.i","code":"I","title":"Fundamentos históricos","description":"A história da filosofia como história de problemas, autores e tradições, das origens à modernidade.","sequence":1,"disciplineIds":["disc.f01"],"reviewStatus":"IN_REVIEW"},
+ "axes":[{"id":"axis.i","code":"I","title":"Fundamentos históricos","description":"A história da filosofia como história de problemas, autores e tradições, das origens à modernidade.","sequence":1,"disciplineIds":["disc.f01","disc.f02"],"reviewStatus":"IN_REVIEW"},
   {"id":"axis.iii","code":"III","title":"Fundamentos teóricos","description":"As grandes áreas da filosofia estudadas por problemas: lógica, conhecimento, ser, ação e vida política.","sequence":3,"disciplineIds":["disc.f07"],"reviewStatus":"IN_REVIEW"}],
  "competencies":[{"id":"comp."+c,"code":c.upper(),"title":t,"description":d,"primaryDimension":dim} for c,t,d,dim in comps],
  "levels":[{"level":1,"title":"Compreensão","description":"Conhecer períodos, autores, conceitos e obras."},
            {"level":2,"title":"Análise","description":"Comparar posições, reconstruir e criticar argumentos."},
            {"level":3,"title":"Produção intelectual","description":"Formular e defender teses próprias, enfrentando objeções."}],
- "recommendedSequence":["disc.f01","disc.f07"],"prerequisites":[{"id":"prq.f07.from-f01","subjectId":"disc.f07","requiresId":"disc.f01","strength":"RECOMMENDED","rationale":"Leitura de textos e noção de argumento vistas em F01; F07 pode ser cursada muito cedo (CURRICULUM §4)."}]})
+ "recommendedSequence":["disc.f01","disc.f07","disc.f02"],"prerequisites":[{"id":"prq.f07.from-f01","subjectId":"disc.f07","requiresId":"disc.f01","strength":"RECOMMENDED","rationale":"Leitura de textos e noção de argumento vistas em F01; F07 pode ser cursada muito cedo (CURRICULUM §4)."},{"id":"prq.f02.from-f01","subjectId":"disc.f02","requiresId":"disc.f01","strength":"STRONG","rationale":"F01 apresenta a leitura de textos filosóficos e o primeiro contato com Platão, Confúcio, as Upaniṣads e a Nyāya, retomados em F02 (CURRICULUM §4)."}]})
