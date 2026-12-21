@@ -38,18 +38,18 @@ r"""
 [READ(uid,"Ler a introdução do comentário de Śaṅkara",["ref.sankara.bsbh.intro"],90,"Leia a introdução sobre a superposição e o comentário ao sūtra 1.1.1."),
  T(uid,2,"CONCEPT_STUDY","Estudar a superposição","Estudo conceitual com exemplos.","Distinguir erro perceptivo e erro sobre si.",
   "- Explique a superposição com um exemplo perceptivo e um exemplo sobre si mesmo.\n- Diga o que os dois casos têm em comum e o que não têm.\n- Registre no caderno como nota.",40,["ref.sankara.bsbh.intro"],"Estudo registrado.","Domínio do conceito.",["c03","c02"],RS("NOTE"),pre(uid,1,P1)),
- AV(uid,3,25,2,["c03"])])
+ AV(uid,3,55,2,["c03"])])
 a01=A(uid,"Avaliação — Śaṅkara",[
- SC(uid,1,"A superposição (adhyāsa) consiste em:",["Inferir a causa a partir do efeito","Atribuir a uma coisa as propriedades de outra","Negar a percepção","Recitar os Vedas"],"b","Introdução do comentário.",["c03"]),
+ SC(uid,1,"A superposição (adhyāsa) consiste em:",["Confundir duas palavras de som semelhante","Atribuir a uma coisa as propriedades de outra","Negar a percepção","Recitar os Vedas"],"b","Introdução do comentário.",["c03"]),
  SC(uid,2,"No Advaita, o si (ātman):",["É uma parte separada de Brahman","Não é diferente de Brahman","É o corpo","Não existe"],"b","Tese central.",["c03"]),
- SC(uid,3,"A libertação é obtida, segundo Śaṅkara, principalmente:",["Como fruto de ações rituais bem executadas","Pelo conhecimento que remove a ignorância","Por decreto","Pelo prazer"],"b","O conhecimento não produz; remove.",["c04"],("INTERPRETATION",)),
+ SC(uid,3,"A libertação é obtida, segundo Śaṅkara, principalmente:",["Pela suspensão de toda atividade mental, sem necessidade de conhecimento","Pelo conhecimento que remove a ignorância","Pela devoção a um Senhor realmente distinto do si","Pelo prazer"],"b","O conhecimento não produz; remove.",["c04"],("INTERPRETATION",)),
  TF(uid,4,"Śaṅkara considera a superposição irrelevante para a vida cotidiana.",False,"Ela é condição da vida comum.",["c03"],("INTERPRETATION",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Interprete a introdução do comentário de Śaṅkara: o que é a superposição, que exemplos a esclarecem e por que ela importa para o projeto da libertação. Indique o que é interpretação sua.",
   ["Define a superposição como atribuição a uma coisa do que é de outra.","Usa um exemplo e diz o seu limite.","Liga a superposição à ignorância e ao conhecimento que liberta.","Distingue texto e interpretação."],
   "rub.interpretacao","Avalia-se a leitura, não a adesão à doutrina.",["c03","c09"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.interpretacao",instr=INT)
 # ---------- u02
 uid=MOD+".u02"
-u02=U(MOD,2,"Rāmānuja contra a doutrina da ignorância",3,
+u02=U(MOD,2,"Rāmānuja contra a doutrina da ignorância",2,
 ["Explicar a não dualidade qualificada de Rāmānuja.","Reconstruir duas objeções à doutrina da *avidyā*.","Comparar Śaṅkara e Rāmānuja sobre o si e o mundo."],
 r"""
 ### Rāmānuja
@@ -122,7 +122,7 @@ r"""
 ["O li descreve como as coisas são ou como devem ser?","Estudar um objeto pode tornar alguém melhor?","Que se perde ao traduzir li por «forma»?"],
 [("ref.jinsilu.1-3","REQUIRED","AVANCADA"),("ref.confucio.analectos.sel","COMPLEMENTARY","INTERMEDIARIA"),("ref.graham.two.li","COMPLEMENTARY","AVANCADA")],
 [("Quem organizou o Jinsilu e quando?","Zhu Xi e Lü Zuqian, em 1175."),("O que são li e qi?","Princípio ou padrão; força ou matéria-energia."),("O que é gewu?","A investigação das coisas, estudo do princípio."),("Por que a comparação com forma e matéria pode enganar?","Li é também norma e qi é dinâmico.")],
-[READ(uid,"Ler os capítulos 1 e 3 do Jinsilu",["ref.jinsilu.1-3"],100,"Leia os capítulos 1 e 3 numa tradução; como é uma antologia, registre quem fala em cada sentença que usar."),
+[READ(uid,"Ler os capítulos 1 e 3 do Jinsilu",["ref.jinsilu.1-3"],100,"Leia os capítulos 1 e 3 numa tradução; como é uma antologia, registre quem fala em cada sentença que usar.",note="No caderno, faça um resumo de leitura com as teses, quem as enuncia e como se ligam."),
  T(uid,2,"COMPARISON","Comparar li e qi com forma e matéria","Comparação entre tradições com atenção aos limites.","Comparar sem reduzir um vocabulário ao outro.",
   "- Aponte duas semelhanças e duas diferenças entre li/qi e forma/matéria em Aristóteles.\n- Diga o que a comparação esconde.\n- Registre no caderno como comparação.",50,["ref.jinsilu.1-3","ref.aristoteles.fisica.2"],"Comparação registrada.","Comparação crítica.",["c07","c08"],RS("COMPARISON"),pre(uid,1,P1)),
  AV(uid,3,25,2,["c03"])])
@@ -142,11 +142,11 @@ r"""
 
 ### A Inscrição do Ocidente
 
-O breve texto, incluído no *Jinsilu*, começa dizendo que o Céu é o pai e a Terra é a mãe, e que mesmo um ser pequeno como o autor encontra neles um lugar. Daí segue que as pessoas são irmãs e irmãos e que as coisas são companheiras. O texto converte essa cosmologia em deveres: cuidar dos idosos, dos doentes, dos sós.
+O breve texto, incluído no *Jinsilu*, começa dizendo que o Céu é o pai e a Terra é a mãe, e que mesmo um ser pequeno como o autor encontra neles um lugar. Daí segue que as pessoas são irmãs e irmãos e que as coisas são companheiras. O mesmo texto conserva ordem e hierarquia: o soberano é apresentado como o filho mais velho dos pais comuns, e os deveres são pensados no modelo da piedade filial. O texto converte essa cosmologia em deveres: cuidar dos idosos, dos doentes, dos sós.
 
 ### Uma objeção
 
-Um discípulo dos irmãos Cheng, Yang Shi, perguntou se isso não levava ao «amor inclusivo» de Mozi (F02), que os confucianos recusavam por apagar a diferença entre o próprio pai e o de um estranho. Cheng Yi respondeu que a *Inscrição* mostra que **o princípio é um, mas as suas manifestações são distintas** (理一分殊): há uma mesma humanidade, exercida de modos diferentes conforme as relações. A fórmula foi muito retomada depois.
+Um discípulo dos irmãos Cheng, Yang Shi, perguntou se isso não levava ao «cuidado inclusivo» (*jian ai*) de Mozi (F02), que os confucianos recusavam por apagar a diferença entre o próprio pai e o de um estranho. Cheng Yi respondeu que a *Inscrição* mostra que **o princípio é um, mas as suas manifestações são distintas** (理一分殊): há uma mesma humanidade, exercida de modos diferentes conforme as relações. A fórmula foi muito retomada depois.
 
 ### O que discutir
 
@@ -154,20 +154,20 @@ Pergunta-se se a resposta concilia universalidade e parcialidade ou apenas as ju
 """,
 [("taixu","Grande Vazio","O qi em estado disperso, segundo Zhang Zai."),
  ("ximing","Inscrição do Ocidente","Texto de Zhang Zai sobre o parentesco entre os seres e os deveres que dele decorrem."),
- ("li-um-fen-shu","O princípio é um, as manifestações muitas","Fórmula de Cheng Yi para unir humanidade comum e deveres diferenciados.")],
+ ("li-um-fen-shu","O princípio é um, as manifestações são distintas","Fórmula de Cheng Yi para unir humanidade comum e deveres diferenciados.")],
 r"""
 - Cuidar da própria mãe e de uma idosa desconhecida: o mesmo princípio de humanidade, com deveres de intensidade diferente.
 """,
 ["Universalidade e deveres especiais são compatíveis?","Uma cosmologia pode fundar deveres?","Que diferença há entre a resposta de Cheng Yi e o moísmo?"],
 [("ref.jinsilu.1-3","REQUIRED","AVANCADA"),("ref.mozi.14-16","COMPLEMENTARY","INTERMEDIARIA"),("ref.chan.reflections.intro","COMPLEMENTARY","AVANCADA")],
 [("O que é o Grande Vazio para Zhang Zai?","O qi em estado disperso, não um nada."),("Que imagem abre a Inscrição do Ocidente?","O Céu como pai e a Terra como mãe."),("Que objeção Yang Shi levantou?","Que o texto levaria ao amor indistinto de Mozi."),("Qual foi a resposta de Cheng Yi?","O princípio é um, as manifestações são distintas.")],
-[READ(uid,"Ler a Inscrição do Ocidente no Jinsilu",["ref.jinsilu.1-3"],60,"No capítulo 2, localize e leia a Inscrição do Ocidente e os comentários próximos sobre ela."),
+[READ(uid,"Ler a Inscrição do Ocidente no Jinsilu",["ref.jinsilu.1-3"],60,"No capítulo 2, localize e leia a Inscrição do Ocidente e os comentários próximos sobre ela. Reveja, no capítulo 1, as passagens de Zhang Zai sobre o qi e o Grande Vazio. Se a troca entre Yang Shi e Cheng Yi aparecer apenas nas notas do tradutor, registre isso.",note="No caderno, faça um resumo de leitura com as teses, quem as enuncia e como se ligam."),
  T(uid,2,"DEBATE","Debater parentesco universal e deveres especiais","Debate escrito.","Examinar uma objeção e sua resposta.",
   "- Escreva a objeção de Yang Shi com as suas palavras, a resposta de Cheng Yi e uma réplica moísta.\n- Diga qual posição lhe parece mais forte.\n- Registre no caderno como discordância.",45,["ref.jinsilu.1-3","ref.mozi.14-16"],"Debate registrado.","Exame de objeção.",["c13","c07"],RS("DISAGREEMENT"),pre(uid,1,P1)),
  AV(uid,3,25,2,["c03"])])
 a04=A(uid,"Avaliação — Zhang Zai",[
  SC(uid,1,"Para Zhang Zai, o Grande Vazio é:",["Um nada do qual tudo surge","O qi em estado disperso","Um deus pessoal","O espaço geométrico"],"b","Cosmologia do qi.",["c04"]),
- SC(uid,2,"A *Inscrição do Ocidente* apresenta o Céu e a Terra como:",["Juiz e réu","Pai e mãe","Mestre e discípulo","Ilusões"],"b","Abertura do texto.",["c03"]),
+ SC(uid,2,"A *Inscrição do Ocidente* apresenta o Céu e a Terra como:",["Soberano e ministro","Pai e mãe","Irmão mais velho e irmão mais novo","Ilusões"],"b","Abertura do texto.",["c03"]),
  SC(uid,3,"A fórmula «o princípio é um, as manifestações são distintas» responde à suspeita de que o texto:",["Negava a existência do qi","Apagava a diferença entre deveres próximos e distantes","Recusava o estudo","Defendia a lei penal"],"b","Objeção sobre o amor indistinto.",["c07","c05"],("ARGUMENTATION",)),
  TF(uid,4,"Zhang Zai identifica o seu Grande Vazio com o vazio budista.",False,"Ele recusa essa identificação.",["c07"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F03/modules/m05.json',M("f03",5,"Filosofia indiana e neoconfuciana","Śaṅkara e a superposição; Rāmānuja e a crítica à ignorância; li, qi e a investigação das coisas; Zhang Zai e a Inscrição do Ocidente.",[u01,u02,u03,u04]))

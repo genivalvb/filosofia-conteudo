@@ -11,7 +11,7 @@
         "id": "unit.f03.m06.u01",
         "title": "Problema: os universais",
         "level": 2,
-        "estimatedMinutes": 270,
+        "estimatedMinutes": 300,
         "learningObjectives": [
           "Formular as três perguntas de Porfírio como Boécio as transmite.",
           "Mapear as principais respostas medievais.",
@@ -206,7 +206,7 @@
             "description": "Avaliação da unidade.",
             "pedagogicalObjective": "Verificar a compreensão.",
             "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
-            "estimatedMinutes": 60,
+            "estimatedMinutes": 90,
             "prerequisites": [
               {
                 "id": "task.f03.m06.u01.t02",
@@ -468,7 +468,7 @@
         "id": "unit.f03.m06.u03",
         "title": "Christine de Pizan: a cidade das damas",
         "level": 2,
-        "estimatedMinutes": 225,
+        "estimatedMinutes": 270,
         "learningObjectives": [
           "Situar Christine de Pizan e a obra.",
           "Reconstruir a refutação do argumento pela autoridade contra as mulheres.",
@@ -503,6 +503,11 @@
             "referenceId": "ref.pizan.cidade.1-1",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.browngrant.defence.cidade",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
           }
         ],
         "reviewPrompts": [
@@ -619,6 +624,38 @@
             "reviewStatus": "IN_REVIEW"
           },
           {
+            "id": "task.f03.m06.u03.t05",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema da unidade.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que ela altera a sua leitura e um que você contestaria, com a página ou o capítulo que você de fato consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f03.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a primeira leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.browngrant.defence.cidade"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
             "id": "task.f03.m06.u03.t03",
             "type": "ASSESSMENT",
             "title": "Fazer a avaliação da unidade",
@@ -643,7 +680,7 @@
               "comp.c05",
               "comp.c13"
             ],
-            "sequence": 4,
+            "sequence": 5,
             "reviewStatus": "IN_REVIEW"
           }
         ]

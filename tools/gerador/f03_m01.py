@@ -177,12 +177,12 @@ r"""
  "- Reconstrua o argumento em passos numerados, da certeza de existir até a conclusão de II.15.\n- Indique o passo mais discutível e uma objeção a ele.\n- Registre no caderno como argumento.",
  55,["ref.agostinho.livre-arbitrio.1-2"],"Argumento reconstruído.","Análise de argumento.",["c05","c10"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,3,"COMPARISON","Comparar Agostinho e Descartes","Comparação entre II.3 e a dúvida cartesiana.","Comparar o papel de um argumento em dois autores.",
- "- Compare o argumento de II.3 com a dúvida da segunda Meditação de Descartes (F01): o que cada um quer provar e que lugar a certeza de existir ocupa.\n- Registre no caderno como comparação.",
+ "- Compare o argumento de II.3 com a dúvida da segunda Meditação de Descartes: o que cada um quer provar e que lugar a certeza de existir ocupa.\n- Registre no caderno como comparação.",
  40,["ref.agostinho.livre-arbitrio.1-2","ref.descartes.meditacoes.m2"],"Comparação registrada.","Comparação entre autores.",["c07","c09"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão do argumento.","- Faça a avaliação depois das atividades.",25,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
 a03=A(uid,"Avaliação — O livre-arbítrio",[
  SC(uid,1,"O diálogo *O livre-arbítrio* começa com a pergunta:",["Se a alma é imortal","Se Deus é o autor do mal","O que é o tempo","Se o mundo é eterno"],"b","I.1.",["c03"],("KNOWLEDGE",)),
- SC(uid,2,"O ponto de partida do Livro II é que:",["Os sentidos são infalíveis","Quem se engana existe","A fé dispensa a razão","O mundo é eterno"],"b","II.3.",["c03","c09"],("INTERPRETATION",)),
+ SC(uid,2,"O ponto de partida da demonstração da existência de Deus no Livro II é que:",["Os sentidos são infalíveis","Quem se engana existe","A fé dispensa a razão","O mundo é eterno"],"b","II.3.",["c03","c09"],("INTERPRETATION",)),
  {**SC(uid,3,"Ordene os graus de II.3, do inferior ao superior.",[],"a","",["c04"]),"type":"ORDERING",
   "options":[{"id":"o1","text":"Ser"},{"id":"o2","text":"Viver"},{"id":"o3","text":"Entender"}],
   "answerKey":["o1","o2","o3"],"explanationMarkdown":"Entender inclui os outros graus.","dimensions":["KNOWLEDGE"]},

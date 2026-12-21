@@ -37,7 +37,7 @@ r"""
 [READ(uid,"Ler Boécio sobre os universais",["ref.boecio.isagoge.1-10"],60,"Leia os capítulos indicados do comentário à Isagoge e reveja Ockham I.14–17."),
  T(uid,2,"DEBATE","Montar o debate dos universais","Debate entre posições.","Confrontar posições com objeções.",
   "- Escreva uma fala para um realista, uma para um nominalista e uma réplica de cada.\n- Diga qual preço teórico lhe parece menor.\n- Registre no caderno como discordância.",60,["ref.boecio.isagoge.1-10","ref.ockham.summa.1-14"],"Debate registrado.","Confronto de posições.",["c13","c04"],RS("DISAGREEMENT"),pre(uid,1,P1)),
- AV(uid,3,60,2,["c04","c05"])])
+ AV(uid,3,90,2,["c04","c05"])])
 a01=A(uid,"Avaliação — Os universais",[
  SC(uid,1,"As perguntas sobre gêneros e espécies são formuladas por:",["Abelardo, sem fonte anterior","Porfírio, e comentadas por Boécio","Ockham, na Suma de lógica","Anselmo, no Proslógio"],"b","Isagoge.",["c01"]),
  SC(uid,2,"Dizer que universal é um signo predicável de muitos é posição associada a:",["Platão","Ockham","Śaṅkara","Saadia"],"b","Suma de lógica.",["c04"]),
@@ -115,7 +115,7 @@ r"""
 - «Todas as pessoas do grupo G carecem da capacidade C.» Basta um caso de alguém de G com C para refutar a forma universal; resta a versão «em geral», que pede outro tipo de evidência.
 """,
 ["Um contraexemplo refuta uma generalização estatística?","Em que casos a autoridade é boa razão?","É anacrônico chamar um texto de 1405 de feminista?"],
-[("ref.pizan.cidade.1-1","REQUIRED","INTERMEDIARIA")],
+[("ref.pizan.cidade.1-1","REQUIRED","INTERMEDIARIA"),("ref.browngrant.defence.cidade","COMPLEMENTARY","AVANCADA")],
 [("Quais são as três damas?","Razão, Retidão e Justiça."),("Que dúvida abre o livro?","Se os autores que difamam as mulheres teriam razão contra a experiência da narradora."),("Que distinção responde à suposta inferioridade?","A entre natureza e falta de instrução.")],
 [READ(uid,"Ler o início do livro I",["ref.pizan.cidade.1-1"],70,"Leia os capítulos 1 a 10 e o capítulo 27 do livro I."),
  T(uid,2,"LOGIC_EXERCISE","Analisar a refutação da autoridade","Reconstrução de um argumento.","Distinguir bom e mau argumento de autoridade.",

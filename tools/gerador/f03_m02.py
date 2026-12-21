@@ -70,7 +70,8 @@ uid=MOD+".u02"
 u02=U(MOD,2,"Lógica e gramática: o debate de Bagdá",2,
 ["Situar o debate de 932 entre o lógico Abū Bishr Mattā e o gramático al-Sīrāfī.",
  "Reconstruir os argumentos de cada lado sobre a universalidade da lógica.",
- "Relacionar o debate com a lógica aristotélica estudada em F07."],
+ "Relacionar o debate com a lógica aristotélica estudada em F07.",
+ "Distinguir concepção e assentimento e situar a contribuição de Ibn Sīnā à lógica."],
 r"""
 ### O debate
 
@@ -96,7 +97,7 @@ O debate é um dos documentos mais ricos sobre a recepção da lógica grega for
 
 A lógica não ficou no debate: tornou-se disciplina central em árabe. Três ideias ajudam a situá-la:
 
-- os lógicos distinguem a **concepção** (*taṣawwur*), apreender o que algo é, do **assentimento** (*taṣdīq*), julgar que algo é o caso; a definição serve à primeira e a demonstração ao segundo;
+- os lógicos distinguem a **concepção** (*taṣawwur*), apreender o que algo é, do **assentimento** (*taṣdīq*), julgar que algo é o caso; a definição serve à primeira e o silogismo (no grau mais alto, a demonstração) ao segundo;
 - Ibn Sīnā (u03) descreve o objeto da lógica como os **inteligíveis segundos**: conceitos de conceitos, como «gênero» ou «predicado», na medida em que levam do conhecido ao desconhecido;
 - Ibn Sīnā desenvolve a **silogística modal** (necessário, possível) e a **hipotética** (com premissas condicionais e disjuntivas) para além do que recebeu de Aristóteles; a sua lógica tornou-se o ponto de partida da tradição árabe posterior.
 
@@ -117,8 +118,9 @@ r"""
 [("ref.tawhidi.imta.8","REQUIRED","INTERMEDIARIA"),("ref.farabi.ihsa.2","COMPLEMENTARY","INTERMEDIARIA"),("ref.aristoteles.analiticos.a1","COMPLEMENTARY","INTERMEDIARIA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Quem debateu em Bagdá em 932?","O lógico Abū Bishr Mattā e o gramático al-Sīrāfī."),
  ("Que imagem Mattā usa para a lógica?","A de uma balança."),
+ ("O que distingue concepção de assentimento?","Conceber é apreender o que algo é; assentir é julgar que algo é o caso."),
  ("Qual é a tese central de al-Sīrāfī?","Que a lógica de Aristóteles é, no fundo, uma gramática do grego."),
- ("Qual foi a resposta posterior de al-Fārābī?","A gramática dá regras das expressões de uma língua; a lógica, dos inteligíveis comuns a todas.")],
+ ("Que divisão de tarefas al-Fārābī propõe entre gramática e lógica?","A gramática dá regras das expressões de uma língua; a lógica, dos inteligíveis comuns a todas.")],
 [T(uid,1,"READING","Ler o relato do debate (oitava noite)","Leitura do debate em al-Tawḥīdī.","Conhecer a fonte.",
  "- Leia o relato do debate numa tradução.\n- No caderno, faça um resumo de leitura com os argumentos de cada lado.",
  60,["ref.tawhidi.imta.8"],"Resumo de leitura registrado.","Conhecimento do texto.",["c03","c01"],RS("READING_SUMMARY")),
@@ -133,7 +135,7 @@ a02=A(uid,"Avaliação — O debate de Bagdá",[
  SC(uid,1,"O relato do debate de 932 que conhecemos:",["Foi escrito por Mattā","Está em al-Tawḥīdī, escrito décadas depois, e favorece al-Sīrāfī","É uma ata oficial, sem autor nem perspectiva","Foi escrito por Aristóteles"],"b","Fonte com perspectiva própria.",["c01","c03"],("KNOWLEDGE",)),
  SC(uid,2,"Para Mattā, a lógica trata:",["Das palavras do grego","Dos significados comuns a todos os povos","Da gramática árabe","Da retórica política"],"b","A lógica como balança dos significados.",["c03"],("INTERPRETATION",)),
  SC(uid,3,"A pergunta de al-Sīrāfī sobre a partícula «wa» pretende mostrar que:",["Mattā não sabe árabe algum","Quem quer ensinar lógica em árabe precisa dominar a gramática árabe","A partícula é inútil","A lógica é inútil para os gregos"],"b","Estratégia argumentativa do gramático.",["c03","c05"],("ARGUMENTATION",)),
- TF(uid,4,"al-Fārābī propôs que a lógica dá regras dos inteligíveis, comuns a todas as línguas, e a gramática, regras das expressões de uma língua.",True,"Resposta posterior ao debate.",["c02"],("KNOWLEDGE",)),
+ TF(uid,4,"al-Fārābī propôs que a lógica dá regras dos inteligíveis, comuns a todas as línguas, e a gramática, regras das expressões de uma língua.",True,"Formulação da *Enumeração das ciências*, que os historiadores costumam ler como resposta ao debate.",["c02"],("KNOWLEDGE",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Interprete o debate entre Mattā e al-Sīrāfī: reconstrua a posição de cada um sobre a relação entre lógica e língua, explique a imagem da balança e a objeção de al-Sīrāfī a ela, e diga como o caráter do relato de al-Tawḥīdī afeta a leitura. Indique o que é interpretação sua.",
   ["Reconstrói a posição de Mattā (lógica dos significados universais).","Reconstrói a posição de al-Sīrāfī (lógica como gramática do grego).","Explica a imagem da balança e a objeção a ela.","Considera o caráter parcial do relato e marca o que é interpretação."],
   "rub.interpretacao","Qualquer leitura fundamentada pode obter o nível máximo; não se pede adesão a nenhum dos lados.",["c03","c05"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.interpretacao",instr=INT)

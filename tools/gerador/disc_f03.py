@@ -52,6 +52,8 @@ qs=[
  DQ(uid,21,"TEXT_INTERPRETATION","Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Confissões* XI, caps. 14–20 (o que é o tempo).\n- (b) Ibn Sīnā, *Sobre a alma* I.1 (o homem suspenso).\n- (c) Suma I-II, q. 94, a. 2 (o primeiro preceito).\n- (d) Śaṅkara, introdução (a superposição).\n- (e) Maimônides, *Guia* I.58–60 (conhecer por negações).\n- (f) Zhang Zai, *Inscrição do Ocidente* (o parentesco entre os seres).",
   ["Reconstrói com fidelidade o que a passagem afirma.","Situa a passagem no argumento da obra.","Apresenta uma leitura debatida sem tratá-la como consenso.","Usa localizadores e distingue texto de interpretação."],
   "rub.interpretacao","Qualquer leitura fundamentada pode obter o nível máximo; não se avalia adesão a doutrinas.",["c03","c04"],("INTERPRETATION","CRITICAL_ANALYSIS"))]
+qs.sort(key=lambda q:(q["type"]=="TEXT_INTERPRETATION",q["sequence"]))
+for i,q in enumerate(qs,1): q["sequence"]=i
 fin=A(uid,"Avaliação final — Filosofia Medieval",[shuffle(q) for q in qs],kind="MIXED",rubric="rub.interpretacao",instr="Avaliação final da disciplina, cobrindo os seis módulos. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva a interpretação de texto; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",scope=("DISCIPLINE","disc.f03"))
 dump('assessments/F03/final.json',{"fileType":"assessments","disciplineId":"disc.f03","assessments":[fin]})
 p=ROOT+'/curation.json'; c=json.load(open(p))
@@ -59,7 +61,7 @@ c["femaleAuthoredBooks"]+=["book.heloisa.cartas","book.hildegarda.scivias","book
 c["notes"]=c["notes"].replace("Lotes F01, F07 e F02.","Lotes F01, F07, F02 e F03.")+" Em F03, Heloísa (autoria da correspondência debatida), Hildegarda e Christine de Pizan contam para D-8."
 dump('curation.json',c)
 # ---------- estudo aprofundado: acrescentado a cada unidade antes da avaliação (carga horária, CURRICULUM §5)
-SEC={"ref.adamson.islamico.integral","ref.marenbon.medieval.integral","ref.chan.reflections.intro","ref.graham.two.li","ref.deutsch.advaita.integral","ref.lipner.face.integral","ref.newman.sister.intro"}
+SEC={"ref.adamson.islamico.integral","ref.marenbon.medieval.integral","ref.chan.reflections.intro","ref.graham.two.li","ref.deutsch.advaita.integral","ref.lipner.face.integral","ref.newman.sister.intro","ref.browngrant.defence.cidade"}
 for i in range(1,7):
     rel=f'disciplines/F03/modules/m{i:02d}.json'; m=json.load(open(ROOT+'/'+rel))
     for u in m["module"]["units"]:

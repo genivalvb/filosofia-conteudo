@@ -3,9 +3,9 @@ from helpers import *
 import json
 MOD="f03.m04"
 INT="Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação."
-def READ(uid,title,refs,mins,what,comps=("c03","c10")):
+def READ(uid,title,refs,mins,what,comps=("c03","c10"),note="No caderno, faça um resumo de leitura com a tese e os passos do argumento."):
     return T(uid,1,"READING",title,"Leitura da fonte indicada.","Conhecer o texto na fonte.",
-      f"- {what}\n- No caderno, faça um resumo de leitura com a tese e os passos do argumento.",mins,refs,"Resumo de leitura registrado.","Conhecimento do texto.",list(comps),RS("READING_SUMMARY"))
+      f"- {what}\n- {note}",mins,refs,"Resumo de leitura registrado.","Conhecimento do texto.",list(comps),RS("READING_SUMMARY"))
 def AV(uid,n,mins,prev,comps,why="A avaliação pressupõe a atividade anterior."):
     return T(uid,n,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação da unidade.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",mins,[],"Avaliação da unidade enviada.","Evidência de compreensão.",comps,{"assessmentId":"asmt."+uid},pre(uid,prev,why))
 P1="Pressupõe a leitura."
@@ -16,7 +16,7 @@ u01=U(MOD,1,"Anselmo e Gaunilo: o argumento do Proslógio",2,
 r"""
 ### Anselmo
 
-**Anselmo** (1033–1109), nascido em Aosta, foi abade de Bec, na Normandia, e arcebispo de Cantuária. No *Proslógio*, escrito como oração, procura um único argumento, cujo título inicial era «fé em busca de entendimento».
+**Anselmo** (1033–1109), nascido em Aosta, foi abade de Bec, na Normandia, e arcebispo de Cantuária. No *Proslógio*, escrito em forma de oração e intitulado inicialmente «Fé em busca de entendimento», Anselmo procura um único argumento.
 
 ### O argumento do capítulo 2
 
@@ -92,7 +92,7 @@ r"""
 """,
 ["O resultado de um ato pode agravar a culpa?","É possível consentir sem querer?","Uma carta pessoal pode ser um texto filosófico?"],
 [("ref.heloisa.cartas.2","REQUIRED","INTERMEDIARIA"),("ref.abelardo.etica.1","REQUIRED","INTERMEDIARIA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
-[("Como Heloísa mede a culpa?","Pela disposição de quem age, não pelo resultado."),("O que é o pecado para Abelardo?","O consentimento ao que não se deve fazer."),("O vício é pecado?","Não; é uma inclinação."),("Como Abelardo separa juízo divino e humano?","Deus vê a intenção; o juízo humano pune atos por utilidade.")],
+[("Como Heloísa mede a culpa?","Pela disposição de quem age, não pelo resultado."),("O que é o pecado para Abelardo?","O consentimento ao que se julga não dever fazer."),("O vício é pecado?","Não; é uma inclinação."),("Como Abelardo separa juízo divino e humano?","Deus vê a intenção; o juízo humano pune atos por utilidade.")],
 [READ(uid,"Ler a carta 2 e o início da Ética",["ref.heloisa.cartas.2","ref.abelardo.etica.1"],75,"Leia a primeira carta de Heloísa e, no livro I de Conhece-te a ti mesmo, as seções sobre vício, vontade, consentimento, a ignorância dos perseguidores e o juízo humano."),
  T(uid,2,"COMPARISON","Comparar Heloísa e Abelardo","Comparação sobre intenção.","Reconhecer convergências e diferenças entre dois textos de gêneros diferentes.",
   "- Compare o que cada texto diz sobre intenção, ação e culpa, levando em conta o gênero de cada um.\n- Registre no caderno como comparação.",45,["ref.heloisa.cartas.2","ref.abelardo.etica.1"],"Comparação registrada.","Comparação atenta ao gênero.",["c07","c03"],RS("COMPARISON"),pre(uid,1,P1)),
@@ -132,7 +132,7 @@ r"""
 ["O que distingue um texto filosófico de um visionário?","A declaração de fraqueza diminui ou aumenta a autoridade da autora?","Que exclusões definiram quem podia filosofar?"],
 [("ref.hildegarda.scivias.decl","REQUIRED","INTRODUTORIA"),("ref.newman.sister.intro","COMPLEMENTARY","AVANCADA")],
 [("Quando foi redigido o Scivias?","Entre cerca de 1141 e 1151."),("O que a declaração inicial narra?","A ordem de dizer e escrever o que via e ouvia."),("Que tensão aparece na autoapresentação?","Humildade e reivindicação de compreensão."),("Por que o caso é debatido como filosofia?","Porque o modo de conhecer não é o da argumentação escolástica.")],
-[READ(uid,"Ler a declaração inicial e a visão I.1",["ref.hildegarda.scivias.decl"],60,"Leia a declaração inicial e a primeira visão do livro I; registre a imagem central e o que a explicação diz dela (um texto visionário não se resume em tese e passos).",("c03","c01")),
+[READ(uid,"Ler a declaração inicial e a visão I.1",["ref.hildegarda.scivias.decl"],60,"Leia a declaração inicial e a primeira visão do livro I; registre a imagem central e o que a explicação diz dela (um texto visionário não se resume em tese e passos).",("c03","c01"),"No caderno, faça um resumo de leitura com a imagem central, a explicação que o texto lhe dá e a pergunta que fica."),
  T(uid,2,"RESEARCH","Pesquisar o lugar das mulheres nas escolas","Pesquisa curta.","Situar a autoria feminina no século XII.",
   "- A partir da fonte secundária indicada ou de outra que você avalie, registre quem tinha acesso às escolas e que vias de autoria restavam às mulheres.\n- Separe o que a fonte afirma do que você infere.\n- Registre no caderno como nota.",45,["ref.newman.sister.intro"],"Pesquisa registrada.","Uso crítico de fonte secundária.",["c01","c02"],RS("NOTE"),pre(uid,1,P1)),
  T(uid,3,"REFLECTION","Refletir sobre os limites da filosofia","Reflexão.","Explicitar o próprio critério de filosofia.",
@@ -217,7 +217,7 @@ Um crítico pergunta se não se passa indevidamente do que é (temos inclinaçõ
  ("primeiro-preceito","Primeiro preceito","O bem deve ser feito e buscado, e o mal, evitado."),
  ("inclinacoes","Inclinações naturais","Tendências que a razão apreende como orientadas a bens.")],
 r"""
-- A regra de devolver o que se recebeu em depósito vale em geral, mas não quando o bem é reclamado para atacar a pátria: é o exemplo do artigo 4 (o caso da arma pedida por quem quer fazer mal está em *República* I).
+- A regra de devolver o que se recebeu em depósito vale em geral, mas não quando o bem é reclamado para atacar a pátria: é o exemplo do artigo 4 (o caso das armas pedidas de volta por um amigo que enlouqueceu está em *República* I, 331c).
 """,
 ["Do fato de haver uma inclinação segue um dever?","O primeiro preceito é informativo?","Leis humanas injustas obrigam?"],
 [("ref.tomas.st.1-2-94","REQUIRED","AVANCADA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
