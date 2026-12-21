@@ -14,6 +14,8 @@ r"""
 
 Estudamos o pensamento indiano em Filosofia Antiga por um critério temático: são os textos fundadores das tradições clássicas da Índia. As datas, porém, não coincidem com a «Antiguidade» europeia. As Upaniṣads mais antigas e o Buda costumam ser situados no primeiro milênio a.C., com cronologias debatidas; o cânone páli foi transmitido oralmente e posto por escrito séculos depois da época do Buda; a *Sāṃkhyakārikā* (u04) é geralmente datada dos séculos IV–V d.C. A distância entre a época de um pensador e a fixação escrita do texto que o transmite deve ser lembrada em todo o módulo.
 
+Há também uma nota sobre autoria: são escassos os textos antigos conservados de autoria feminina, na Índia como na Grécia e na China. Neste módulo, as *Therīgāthā* (u03) e os versos da monja Vajirā (u05) são apresentados como de autoria feminina **atribuída pela tradição**, uma atribuição debatida; personagens como Maitreyī e Gārgī, embora decisivas no diálogo, não são autoras dos textos em que aparecem.
+
 ### Os textos
 
 As **Upaniṣads** são textos da fase final da literatura védica, compostos ao longo de séculos por autores anônimos. A *Bṛhadāraṇyaka* e a *Chāndogya* (lida em F01) estão entre as mais antigas e costumam ser situadas antes do surgimento do budismo, mas as datas são incertas. Nelas, a reflexão desloca-se do ritual para a pergunta pelo **ātman** (o si, o eu) e pelo **brahman** (o fundamento de tudo).
@@ -190,8 +192,8 @@ a03=A(uid,"Avaliação — Dhammapada e Therīgāthā",[
  SC(uid,3,"As *Therīgāthā* são:",["Discursos do Buda aos reis","Poemas atribuídos a monjas da primeira comunidade budista","Comentários medievais","Hinos védicos"],"b","Atribuição tradicional.",["c02"],("KNOWLEDGE",)),
  SC(uid,4,"A história da semente de mostarda associada a Kisāgotamī:",["Está no poema dela nas Therīgāthā","Vem dos comentários posteriores","Foi inventada no século XX","Está no Dhammapada, v. 5"],"b","Texto e comentário são camadas diferentes.",["c03","c01"],("CRITICAL_ANALYSIS",)),
  SC(uid,5,"No poema de Paṭācārā, a chama que se apaga simboliza:",["A morte física","A libertação da mente (nibbāna)","A volta à vida doméstica","O renascimento num céu"],"b","Imagem do nibbāna.",["c03"],("INTERPRETATION",)),
- DQ(uid,6,"TEXT_INTERPRETATION","Interprete o poema atribuído a Subhā (Thig 14.1, vv. 366–399): qual é o argumento dela sobre o corpo e o desejo, que papel tem o gesto de entregar o olho e o que o poema diz sobre a liberdade da monja diante do homem que a aborda? Distinga o que está no poema do que é interpretação sua.",
-  ["Reconstrui o argumento de Subhā (corpo composto, impermanente, comparado a um boneco).","Interpreta o gesto do olho em relação ao argumento.","Discute a dimensão da escolha e da liberdade da personagem, apoiado no texto.","Usa localizadores e marca o que é interpretação."],
+ DQ(uid,6,"TEXT_INTERPRETATION","Interprete o poema atribuído a Subhā (Thig 14.1, vv. 366–399): qual é o argumento dela sobre o corpo e o desejo, que papel tem o gesto de entregar o olho e o que o poema mostra sobre a relação entre Subhā e o homem que a aborda? Distinga o que está no poema do que é interpretação sua.",
+  ["Reconstrui o argumento de Subhā (corpo composto, impermanente, comparado a um boneco).","Interpreta o gesto do olho em relação ao argumento.","Propõe uma leitura, apoiada no texto, da relação entre a monja e o homem (por exemplo, escolha e autonomia, ou desapego e impermanência).","Usa localizadores e marca o que é interpretação."],
   "rub.interpretacao","Avalia-se a leitura do poema, não a adesão à doutrina budista.",["c03","c04"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.interpretacao",instr=INT)
 # ---------- u04
 uid=MOD+".u04"
@@ -278,10 +280,10 @@ Nāgasena então pergunta como o rei veio: de carro. O carro é a lança? O eixo
 
 ### Leituras
 
-A tradição Abhidharma posterior desenvolveu a distinção entre **verdade convencional** (o carro, a pessoa) e **verdade última** (os elementos que a análise encontra). Uma leitura influente na filosofia contemporânea (Siderits) aproxima a posição de um reducionismo sobre pessoas; outras leituras resistem a essa aproximação. Também se discute se o argumento só mostra que a pessoa não é uma parte nem algo à parte, ou se mostra que ela não existe em nenhum sentido.
+A própria passagem já contrapõe a designação ao que se encontra «em sentido último» (verificar o termo exato na edição); a sistematização das **duas verdades**, convencional (o carro, a pessoa) e última (os elementos que a análise encontra), vem da literatura Abhidhamma e dos comentários. Uma leitura influente na filosofia contemporânea (Siderits) aproxima a posição de um reducionismo sobre pessoas; outras leituras resistem a essa aproximação. Também se discute se o argumento só mostra que a pessoa não é uma parte nem algo à parte, ou se mostra que ela não existe em nenhum sentido.
 """,
 [("designacao","Designação convencional","Nome usado em dependência de partes, sem que haja uma coisa a mais além delas (*Milindapañha*, o carro)."),
- ("duas-verdades","Duas verdades","Distinção posterior entre verdade convencional e verdade última, desenvolvida no Abhidharma."),
+ ("duas-verdades","Duas verdades","Distinção entre verdade convencional e verdade última, já esboçada na passagem do carro e sistematizada no Abhidhamma e nos comentários."),
  ("argumento-carro","Argumento do carro","O carro não é nenhuma parte, nem o conjunto, nem algo à parte; é designação dependente das partes."),
  ("vajira","Versos de Vajirā","Resposta da monja a Māra em SN 5.10, citada por Nāgasena.")],
 r"""
@@ -290,7 +292,7 @@ r"""
 """,
 ["O argumento do carro mostra que não há pessoas ou que pessoas não são coisas a mais além das partes?",
  "A objeção moral do rei (quem é responsável?) tem resposta na posição de Nāgasena?",
- "Em que a posição de Nāgasena se opõe ao ātman de Yājñavalkya?"],
+ "Há oposição entre a posição de Nāgasena e o ātman de Yājñavalkya? Em quê?"],
 [("ref.milindapanha.2-1-1","REQUIRED","INTERMEDIARIA"),("ref.sutta.sn5-10","REQUIRED","INTRODUTORIA"),("ref.sutta.sn22-59","COMPLEMENTARY","INTERMEDIARIA"),("ref.siderits.budismo.integral","COMPLEMENTARY","INTERMEDIARIA")],
 [("O que Nāgasena diz sobre o próprio nome?","Que é só uma designação; nenhuma pessoa é encontrada aqui."),
  ("Que opções o rei examina para o carro?","Cada parte, o conjunto e algo à parte."),
@@ -313,7 +315,7 @@ a05=A(uid,"Avaliação — O carro de Nāgasena",[
  SC(uid,1,"No diálogo, o rei conclui que «carro» é:",["Uma das partes, o eixo","Uma designação usada em dependência das partes","Algo à parte das partes","Uma palavra sem uso"],"b","Conclusão que Nāgasena aplica a si mesmo.",["c03"],("INTERPRETATION",)),
  SC(uid,2,"Os versos que Nāgasena cita são atribuídos:",["Ao rei Milinda","À monja Vajirā, em SN 5.10","A Yājñavalkya","A Īśvarakṛṣṇa"],"b","SN 5.10.",["c02","c01"],("KNOWLEDGE",)),
  SC(uid,3,"A objeção moral do rei afirma que, se não há pessoa:",["Não haveria carro","Ninguém praticaria o bem e o mal, e matar Nāgasena não seria assassinato","Os agregados seriam eternos","O rei não existiria"],"b","Objeção sobre a responsabilidade.",["c13","c03"],("ARGUMENTATION",)),
- TF(uid,4,"A distinção entre verdade convencional e verdade última aparece desenvolvida em textos posteriores da tradição Abhidharma.",True,"A passagem do carro foi lida à luz dela.",["c01"],("KNOWLEDGE",)),
+ TF(uid,4,"A distinção entre verdade convencional e verdade última foi sistematizada na literatura Abhidhamma e nos comentários.",True,"A passagem do carro já esboça o contraste e foi lida à luz da distinção sistematizada.",["c01"],("KNOWLEDGE",)),
  SC(uid,5,"Uma crítica ao argumento do carro diz que ele mostra apenas que a pessoa não é uma coisa a mais além das partes, não que ela não exista. Essa crítica ataca:",["A premissa de que o carro tem partes","A passagem da análise das partes para a conclusão de que não há pessoa em nenhum sentido","A historicidade de Milinda","A autoria dos versos de Vajirā"],"b","Questão debatida sobre o alcance do argumento.",["c13","c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F02/modules/m04.json',M("f02",4,"Pensamento clássico indiano","As Upaniṣads (Yājñavalkya, Maitreyī e Gārgī), o primeiro discurso do Buda e a doutrina do não-eu, o *Dhammapada* e as *Therīgāthā*, o Sāṃkhya entre as primeiras escolas darśana, e o debate sobre o eu no *Milindapañha*.",[u01,u02,u03,u04,u05]))
 json.dump([a01,a02,a03,a04,a05],open('/home/user/gen/asm_f02_m04.json','w'),ensure_ascii=False)
