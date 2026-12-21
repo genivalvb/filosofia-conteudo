@@ -5,7 +5,7 @@ def crit(rid,key,title,desc,dim,d,w=1):
             "levels":[{"level":i+1,"label":L[i],"descriptor":d[i]} for i in range(4)]}
 rubs=[]
 r="interpretacao"
-rubs.append({"id":"rub."+r,"title":"Rubrica de interpretação de texto","appliesTo":["TEXT_INTERPRETATION","SHORT_ANSWER"],"neutralityChecked":False,"reviewStatus":ST,"criteria":[
+rubs.append({"id":"rub."+r,"title":"Rubrica de interpretação de texto","appliesTo":["TEXT_INTERPRETATION","SHORT_ANSWER"],"neutralityChecked":True,"reviewStatus":ST,"criteria":[
  crit(r,"fidelidade","Fidelidade ao texto","A resposta reconstrói o que o texto diz, sem atribuir ao autor o que ele não sustenta.","INTERPRETATION",[
   "A tese central do trecho está ausente, errada ou contradita pela resposta.",
   "A tese central está correta, mas ao menos uma afirmação secundária atribuída ao texto não é sustentada por ele.",
@@ -22,7 +22,7 @@ rubs.append({"id":"rub."+r,"title":"Rubrica de interpretação de texto","applie
   "Cada conceito central é explicado na primeira vez em que aparece, de forma compatível com o trecho.",
   "Além do nível 3, a resposta distingue um conceito do trecho de outro vizinho com que poderia ser confundido, numa distinção que não foi apresentada na unidade."])]})
 r="argumento"
-rubs.append({"id":"rub."+r,"title":"Rubrica de construção de argumento","appliesTo":["ARGUMENT_CONSTRUCTION"],"neutralityChecked":False,"reviewStatus":ST,"criteria":[
+rubs.append({"id":"rub."+r,"title":"Rubrica de construção de argumento","appliesTo":["ARGUMENT_CONSTRUCTION"],"neutralityChecked":True,"reviewStatus":ST,"criteria":[
  crit(r,"estrutura","Estrutura explícita","Premissas e conclusão são identificáveis.","ARGUMENTATION",[
   "Não é possível identificar qual é a conclusão defendida.",
   "A conclusão é identificável, mas ao menos uma premissa necessária fica implícita.",
@@ -39,7 +39,7 @@ rubs.append({"id":"rub."+r,"title":"Rubrica de construção de argumento","appli
   "Uma objeção relevante é apresentada e respondida.",
   "Além do nível 3, a objeção é formulada na sua versão mais forte, com ao menos um elemento que não está no material da unidade, e a resposta enfrenta essa versão."])]})
 r="comparacao"
-rubs.append({"id":"rub."+r,"title":"Rubrica de comparação entre autores e tradições","appliesTo":["AUTHOR_COMPARISON"],"neutralityChecked":False,"reviewStatus":ST,"criteria":[
+rubs.append({"id":"rub."+r,"title":"Rubrica de comparação entre autores e tradições","appliesTo":["AUTHOR_COMPARISON"],"neutralityChecked":True,"reviewStatus":ST,"criteria":[
  crit(r,"problema","Problema comum","A comparação parte de um problema que as duas posições realmente enfrentam.","INTERPRETATION",[
   "Não há problema comum identificado; as posições são apenas descritas lado a lado.",
   "Um problema comum é nomeado, mas uma das posições não trata dele nos textos indicados.",
@@ -63,6 +63,6 @@ E=[("correcao","Correção conceitual","KNOWLEDGE",["Algum conceito central é u
 ("argumentativa","Capacidade argumentativa","ARGUMENTATION",["Não há posição defendida reconhecível","A posição aparece, mas só no fim ou de forma ambígua","Os argumentos a favor da tese são apresentados em ordem e cada um é desenvolvido","Além do nível 3, o texto antecipa os limites da própria posição (casos em que não vale)"]),
 ("critica","Análise crítica","CRITICAL_ANALYSIS",["Nenhuma objeção é mencionada","Uma objeção é mencionada, mas não respondida","Ao menos uma objeção relevante é apresentada e respondida","A objeção apresentada é formulada na sua versão mais forte (leitura caridosa) e a resposta enfrenta essa versão"]),
 ("producao","Produção intelectual (tese e clareza)","INTELLECTUAL_PRODUCTION",["Não há frase que enuncie a tese; o texto é difícil de seguir","A tese existe, mas é vaga ou ampla demais; a organização exige releitura","A tese aparece em uma frase explícita no início; a organização é clara","Além do nível 3, a tese tem escopo delimitado e o texto é econômico (sem repetições nem digressões)"])]
-rubs.append({"id":"rub."+r,"title":"Rubrica geral de ensaio (ASSESSMENT_FRAMEWORK §5.2)","appliesTo":["ESSAY"],"neutralityChecked":False,"reviewStatus":ST,"criteria":[
+rubs.append({"id":"rub."+r,"title":"Rubrica geral de ensaio (ASSESSMENT_FRAMEWORK §5.2)","appliesTo":["ESSAY"],"neutralityChecked":True,"reviewStatus":ST,"criteria":[
  crit(r,k,t,"Critério da rubrica geral de ensaio (BL §10).",dim,d) for k,t,dim,d in E]})
 dump('rubrics.json',{"fileType":"rubrics","rubrics":rubs})

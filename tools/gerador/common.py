@@ -3,7 +3,7 @@ ROOT='/home/user/filosofia-conteudo/fontes'
 def dump(rel, obj):
     p=os.path.join(ROOT,rel); os.makedirs(os.path.dirname(p),exist_ok=True)
     with open(p,'w',encoding='utf-8') as f: json.dump(obj,f,ensure_ascii=False,indent=2); f.write('\n')
-ST='IN_REVIEW'
+ST='APPROVED'  # parecer F01 R2 + conferência dos ajustes (philosophy-reviewer, 2026-12-21)
 R1_OK={"ref.platao.apologia.integral","ref.platao.apologia.38a","ref.platao.teeteto.155d","ref.platao.eutifron.integral","ref.platao.eutifron.10a","ref.aristoteles.metafisica.a2","ref.diogenes.vidas.prologo","ref.seneca.cartas.2-84","ref.descartes.meditacoes.m1","ref.russell.problemas.cap1","ref.russell.problemas.cap15","ref.midgley.encanamento.integral","ref.confucio.analectos.sel","ref.zhuangzi.cap2-17","ref.upanisad.chandogya.6","ref.nyaya.sutra.1-1","ref.hadot.filosofia-antiga.integral","ref.vannorden.retomar.integral"}
 R1_FIX={"ref.kant.esclarecimento.integral","ref.hountondji.filosofia-africana.cap1"}
 def ver(source,rid=None):

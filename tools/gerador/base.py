@@ -27,7 +27,7 @@ dump('curriculum.json',{
  "course":{"id":"course.jornada","title":"Filosofia — Jornada do Pensamento",
   "description":"Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém apenas o lote piloto (F01), em revisão.",
   "disclaimer":"Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."},
- "axes":[{"id":"axis.i","code":"I","title":"Fundamentos históricos","description":"A história da filosofia como história de problemas, autores e tradições, das origens à modernidade.","sequence":1,"disciplineIds":["disc.f01"],"reviewStatus":ST}],
+ "axes":[{"id":"axis.i","code":"I","title":"Fundamentos históricos","description":"A história da filosofia como história de problemas, autores e tradições, das origens à modernidade.","sequence":1,"disciplineIds":["disc.f01"],"reviewStatus":"IN_REVIEW"}],
  "competencies":[{"id":"comp."+c,"code":c.upper(),"title":t,"description":d,"primaryDimension":dim} for c,t,d,dim in comps],
  "levels":[{"level":1,"title":"Compreensão","description":"Conhecer períodos, autores, conceitos e obras."},
            {"level":2,"title":"Análise","description":"Comparar posições, reconstruir e criticar argumentos."},

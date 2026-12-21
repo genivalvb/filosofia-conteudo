@@ -17,10 +17,10 @@ Todas as 13 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 177 |
-| APPROVED | 0 |
+| IN_REVIEW | 0 |
+| APPROVED | 177 |
 
-Questões e rubricas sem checagem de neutralidade: 93.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
