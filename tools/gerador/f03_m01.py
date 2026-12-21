@@ -12,7 +12,7 @@ u01=U(MOD,1,"Agostinho: os platônicos e o mal como privação",1,
 r"""
 ### Uma nota de periodização
 
-Chamamos de «Filosofia Medieval» o pensamento produzido, grosso modo, entre os séculos IV e XV. O rótulo vem da historiografia europeia e organiza mal outras tradições: no mundo islâmico, na Índia e na China, os séculos estudados nesta disciplina não são uma «Idade Média» entre duas épocas de esplendor. Usamos o nome por convenção e indicamos, em cada módulo, as periodizações próprias de cada tradição.
+Chamamos de «Filosofia Medieval» o pensamento produzido, grosso modo, entre os séculos IV e XV. O rótulo vem da historiografia europeia e organiza mal outras tradições: no mundo islâmico, na Índia e na China, os séculos estudados nesta disciplina não são uma «Idade Média» entre duas épocas de esplendor. Usamos o nome por convenção e, onde isso pesa na leitura, assinalamos as periodizações próprias de cada tradição.
 
 ### Agostinho
 
@@ -20,16 +20,17 @@ Chamamos de «Filosofia Medieval» o pensamento produzido, grosso modo, entre os
 
 ### Os livros dos platônicos
 
-No Livro VII, Agostinho conta que leu certos «livros dos platônicos», traduzidos para o latim (VII.9). A identificação exata (textos de Plotino, de Porfírio ou de ambos) é debatida. Neles, diz, encontrou a ideia de uma realidade imaterial e imutável, mas não a encarnação. Seguindo esse conselho, voltou-se para dentro de si e, acima da própria mente, viu uma «luz imutável» (VII.10): uma ascensão interior de inspiração neoplatônica.
+No Livro VII, Agostinho conta que leu certos «livros dos platônicos», traduzidos para o latim (VII.9). A identificação exata (textos de Plotino, de Porfírio ou de ambos) é debatida. Neles, diz, encontrou a ideia de uma realidade imaterial e imutável, mas não a encarnação. Advertido por essas leituras a voltar a si mesmo (VII.10), voltou-se para dentro de si e, acima da própria mente, viu uma «luz imutável» (VII.10): uma ascensão interior de inspiração neoplatônica.
 
 ### O mal como privação
 
 O problema que o prendia ao maniqueísmo era: de onde vem o mal? A resposta de VII.12–16 tem a forma de um argumento:
 
-1. Tudo o que existe, enquanto existe, é bom (criado por um Deus bom).
-2. A corrupção prejudica algo; e só pode prejudicar o que tem algum bem a perder.
-3. Se algo perdesse todo o bem, deixaria de existir.
-4. Logo, o mal não é uma substância, mas **privação** de bem.
+1. A corrupção prejudica; e prejudicar é diminuir um bem. Logo, só se corrompe o que tem algum bem.
+2. Suponha que algo perdesse **todo** o bem e continuasse a existir.
+3. Então já não poderia corromper-se e, sendo incorruptível, seria melhor do que antes, o que é absurdo para algo que perdeu todo o bem.
+4. Logo, o que perde todo o bem deixa de existir: tudo o que existe, enquanto existe, é bom.
+5. Logo, o mal não é uma substância, mas **privação** de bem.
 
 O mal moral, por sua vez, é a perversidade da vontade que se desvia do bem superior para os bens inferiores (VII.16). A tese do mal como privação tem raízes em Plotino e seria retomada por muitos autores medievais, cristãos, judeus e muçulmanos (Maimônides a usa no m03).
 
@@ -38,11 +39,11 @@ O mal moral, por sua vez, é a perversidade da vontade que se desvia do bem supe
 Críticos perguntam se a dor de um animal é «só» ausência. A tese também depende de premissas sobre a criação que o argumento não prova: ela explica o que é o mal, mas não responde por si só por que um Deus bom o permitiria.
 """,
 [("maniqueismo","Maniqueísmo","Doutrina que explica o mundo pela luta entre dois princípios, um bom e outro mau."),
- ("privatio","Mal como privação","Tese de que o mal não é substância, mas falta de um bem devido (*Confissões* VII.12)."),
+ ("privatio","Mal como privação","Tese de que o mal não é substância, mas falta de bem (*Confissões* VII.12). A fórmula «falta de um bem devido» é precisão escolástica posterior."),
  ("ascensao-interior","Ascensão interior","Movimento de voltar-se para dentro e, acima da mente, buscar o imutável (*Confissões* VII.10)."),
  ("periodizacao-medieval","Periodização «medieval»","Rótulo da historiografia europeia, usado por convenção, que não organiza bem outras tradições.")],
 r"""
-- A cegueira como privação: não é uma coisa que se acrescenta ao olho, mas a falta da visão que ele deveria ter. Uma pedra não é cega. O exemplo ajuda a ver a ideia de «bem devido».
+- A cegueira como privação: não é uma coisa que se acrescenta ao olho, mas a falta da visão que ele deveria ter. Uma pedra não é cega. O exemplo ajuda a ver a ideia, mais tarde formulada pelos escolásticos, de «bem devido».
 - A ferrugem só ataca o ferro porque há ferro para atacar; se o corroesse inteiramente, não haveria mais ferro nem ferrugem do ferro. Agostinho usa um raciocínio desse tipo.
 """,
 ["A dor é uma ausência? Que exemplo poria a tese em dificuldade?",
@@ -65,8 +66,8 @@ r"""
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista com interpretação de texto.","Verificar a compreensão e a interpretação.","- Faça a avaliação depois das atividades.",55,[],"Avaliação da unidade enviada.","Evidência de interpretação.",["c03","c10"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
 a01=A(uid,"Avaliação — Agostinho: o mal como privação",[
  SC(uid,1,"Para os maniqueus, o mal:",["É privação de bem","É um princípio real em luta com o bem","Não existe","É ilusão dos sentidos"],"b","Dois princípios.",["c02"],("KNOWLEDGE",)),
- SC(uid,2,"Sobre os «livros dos platônicos» lidos por Agostinho, é correto dizer que:",["Eram diálogos de Platão em grego","A identificação exata é debatida; textos de Plotino ou Porfírio são as hipóteses usuais","Eram escritos de Aristóteles","Foram compostos pelo próprio Agostinho"],"b","VII.9; questão debatida.",["c01"],("KNOWLEDGE",)),
- SC(uid,3,"No argumento de VII.12, por que algo que perdesse todo o bem deixaria de existir?",["Porque seria destruído por Deus","Porque tudo o que existe, enquanto existe, é bom; sem bem algum não restaria ser","Porque o mal é mais forte que o bem","Porque a matéria é má"],"b","Premissa da convertibilidade entre ser e bem.",["c05","c03"],("ARGUMENTATION",)),
+ SC(uid,2,"Sobre os «livros dos platônicos» lidos por Agostinho, é correto dizer que:",["Eram com certeza o Fédon e a República em tradução latina","A identificação exata é debatida; textos de Plotino ou Porfírio são as hipóteses usuais","Eram escritos de Aristóteles","Foram compostos pelo próprio Agostinho"],"b","VII.9; questão debatida.",["c01"],("KNOWLEDGE",)),
+ SC(uid,3,"No argumento de VII.12, por que algo que perdesse todo o bem deixaria de existir?",["Porque seria destruído por Deus","Porque, se continuasse a existir sem bem a perder, seria incorruptível e assim melhor, o que é absurdo","Porque o mal é mais forte que o bem","Porque a matéria é má"],"b","Redução ao absurdo de VII.12.",["c05","c03"],("ARGUMENTATION",)),
  TF(uid,4,"A tese do mal como privação, por si só, responde à pergunta de por que um Deus bom permitiria o mal.",False,"Ela diz o que o mal é; a justificação exige outros argumentos.",["c10","c08"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Interprete *Confissões* VII.12–16: por que Agostinho conclui que o mal não é substância, e como distingue o mal em geral do mal moral? Use os localizadores e indique o que é interpretação sua.",
   ["Reconstrói o argumento de que tudo o que existe é bom e de que a corrupção só atinge o que tem bem.","Explica a conclusão: o mal como privação.","Apresenta a noção de mal moral como desvio da vontade (VII.16).","Usa localizadores e marca o que é interpretação."],
@@ -88,7 +89,7 @@ Segue a frase famosa: «Que é, pois, o tempo? Se ninguém me pergunta, sei; se 
 
 ### Três presentes
 
-Agostinho propõe que talvez fosse mais exato dizer que há três tempos: o **presente do passado**, que é a memória; o **presente do presente**, que é a atenção; e o **presente do futuro**, que é a expectativa (XI.20). Eles estão na alma.
+Agostinho propõe que talvez fosse mais exato dizer que há três tempos: o **presente do passado**, que é a memória; o **presente do presente**, que é a visão direta (*contuitus*), ligada à atenção; e o **presente do futuro**, que é a expectativa (XI.20). Eles estão na alma.
 
 ### Distensão da alma
 
@@ -144,11 +145,11 @@ r"""
 
 ### Da certeza de existir
 
-Antes de responder, Agostinho propõe mostrar que Deus existe. Começa pelo mais evidente: «Você existe? Ou teme enganar-se?». Se você não existisse, não poderia enganar-se (II.3). Quem duvida, existe; quem existe e vive e entende tem três graus: ser, viver e entender, e entender é o mais alto, pois o inclui os outros.
+Antes de responder, Agostinho propõe mostrar que Deus existe. Começa pelo mais evidente: «Você existe? Ou teme enganar-se?». Se você não existisse, não poderia enganar-se (II.3). Quem duvida, existe; e há três graus, ser, viver e entender, dos quais entender é o mais alto, pois inclui os outros.
 
 ### A verdade acima da mente
 
-Os sentidos são privados: o que eu vejo não é o que você vê do mesmo modo. Mas há coisas que todos os que raciocinam veem igualmente e que não mudam: as verdades dos números (sete mais três são dez) e as regras da sabedoria (II.8–12). Essa verdade não é propriedade de uma mente; é comum a todas e as julga, em vez de ser julgada por elas; logo, é superior à mente humana. Se houver algo ainda superior, isso é Deus; se não houver, a própria verdade é Deus (II.15).
+Cada um tem os seus próprios sentidos, mas várias pessoas podem ver e ouvir a mesma coisa; já o que se come ou bebe não pode ser o mesmo para duas (II.7). A verdade se parece com o que é comum: há coisas que todos os que raciocinam veem igualmente e que não mudam: as verdades dos números (sete mais três são dez) e as regras da sabedoria (II.8–12). Essa verdade não é propriedade de uma mente; é comum a todas e as julga, em vez de ser julgada por elas; logo, é superior à mente humana. Se houver algo ainda superior, isso é Deus; se não houver, a própria verdade é Deus (II.15).
 
 ### Comparação e leituras
 
@@ -164,7 +165,7 @@ r"""
 ["A certeza de existir de Agostinho é a mesma de Descartes?",
  "Verdades matemáticas precisam de um lugar onde existir?",
  "Por que a verdade comum seria «superior» à mente?"],
-[("ref.agostinho.livre-arbitrio.1-2","REQUIRED","INTERMEDIARIA"),("ref.descartes.meditacoes.m1","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.agostinho.livre-arbitrio.1-2","REQUIRED","INTERMEDIARIA"),("ref.descartes.meditacoes.m2","COMPLEMENTARY","INTRODUTORIA")],
 [("Que pergunta abre O livre-arbítrio?","Se Deus é o autor do mal."),
  ("Por que quem se engana existe?","Porque, se não existisse, não poderia enganar-se."),
  ("Quais são os três graus de II.3?","Ser, viver e entender."),
@@ -176,8 +177,8 @@ r"""
  "- Reconstrua o argumento em passos numerados, da certeza de existir até a conclusão de II.15.\n- Indique o passo mais discutível e uma objeção a ele.\n- Registre no caderno como argumento.",
  55,["ref.agostinho.livre-arbitrio.1-2"],"Argumento reconstruído.","Análise de argumento.",["c05","c10"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,3,"COMPARISON","Comparar Agostinho e Descartes","Comparação entre II.3 e a dúvida cartesiana.","Comparar o papel de um argumento em dois autores.",
- "- Compare o argumento de II.3 com a dúvida da primeira Meditação de Descartes (F01): o que cada um quer provar e que lugar a certeza de existir ocupa.\n- Registre no caderno como comparação.",
- 40,["ref.agostinho.livre-arbitrio.1-2","ref.descartes.meditacoes.m1"],"Comparação registrada.","Comparação entre autores.",["c07","c09"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
+ "- Compare o argumento de II.3 com a dúvida da segunda Meditação de Descartes (F01): o que cada um quer provar e que lugar a certeza de existir ocupa.\n- Registre no caderno como comparação.",
+ 40,["ref.agostinho.livre-arbitrio.1-2","ref.descartes.meditacoes.m2"],"Comparação registrada.","Comparação entre autores.",["c07","c09"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão do argumento.","- Faça a avaliação depois das atividades.",25,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
 a03=A(uid,"Avaliação — O livre-arbítrio",[
  SC(uid,1,"O diálogo *O livre-arbítrio* começa com a pergunta:",["Se a alma é imortal","Se Deus é o autor do mal","O que é o tempo","Se o mundo é eterno"],"b","I.1.",["c03"],("KNOWLEDGE",)),
@@ -224,7 +225,7 @@ A solução influenciou toda a discussão medieval e é ainda debatida em filoso
  ("principio-cognoscente","Princípio do conhecimento segundo quem conhece","O conhecido é compreendido segundo a capacidade do cognoscente (V, prosa 4).")],
 r"""
 - Ver alguém atravessando a rua: enquanto vejo, é necessário que a pessoa esteja atravessando, mas o meu ver não a obriga a atravessar. É o exemplo da necessidade condicional.
-- Do alto de uma torre, vê-se de uma vez toda a estrada, com os que vêm e os que vão. A imagem é usada por leitores posteriores para explicar o presente eterno.
+- Do alto de uma torre, vê-se de uma vez toda a estrada, com os que vêm e os que vão. Boécio já compara o olhar divino a quem vê tudo do alto (V, prosa 6); Tomás de Aquino desenvolve a imagem do observador que vê a estrada inteira.
 """,
 ["O presente eterno é uma noção compreensível?",
  "A necessidade condicional preserva a liberdade?",

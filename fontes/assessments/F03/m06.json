@@ -30,15 +30,15 @@
             },
             {
               "id": "b",
-              "text": "Zhu Xi"
+              "text": "Anselmo, no Proslógio"
             },
             {
               "id": "c",
-              "text": "Anselmo"
+              "text": "Ockham, na Suma de lógica"
             },
             {
               "id": "d",
-              "text": "Ockham"
+              "text": "Abelardo, sem fonte anterior"
             }
           ],
           "answerKey": [
@@ -93,6 +93,66 @@
         },
         {
           "id": "q.f03.m06.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na posição que Boécio expõe, gêneros e espécies:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Existem separados e são percebidos pelos sentidos"
+            },
+            {
+              "id": "b",
+              "text": "Existem só na mente divina"
+            },
+            {
+              "id": "c",
+              "text": "Subsistem nos sensíveis e são entendidos à parte por abstração"
+            },
+            {
+              "id": "d",
+              "text": "São apenas sons sem significado"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Comentário à Isagoge, I.10–11.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m06.u01.004",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a posição que Boécio expõe e a de Ockham sobre os universais: o que existe fora da mente, o que a mente faz e uma dificuldade de cada posição. Indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Expõe a solução por abstração apresentada por Boécio.",
+            "Expõe o universal como signo em Ockham.",
+            "Aponta convergência e divergência com critério explícito.",
+            "Apresenta uma dificuldade de cada posição."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Não se pede escolher uma posição; avalia-se a fidelidade e o raciocínio.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m06.u01.005",
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Defenda uma posição sobre os universais: enuncie a tese, apresente um argumento em forma padrão, formule a objeção mais forte e responda a ela. Use ao menos um autor do módulo.",
           "expectedPoints": [
@@ -112,7 +172,7 @@
             "comp.c05"
           ],
           "neutralityChecked": false,
-          "sequence": 3,
+          "sequence": 5,
           "reviewStatus": "IN_REVIEW"
         }
       ]

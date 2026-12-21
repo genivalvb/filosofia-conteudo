@@ -29,12 +29,12 @@ Os seres humanos precisam associar-se para obter o que necessitam e para alcanç
 
 ### Cidades opostas
 
-Às virtuosas se opõem as cidades **ignorantes**, que não conhecem a felicidade e buscam riqueza, prazer ou honra; as **perversas**, que a conhecem mas agem como as ignorantes; e as **extraviadas**, que têm uma imagem falsa dela. A semelhança com a *República* de Platão é evidente e reconhecida pelo próprio contexto da obra, mas al-Fārābī trabalha num quadro cosmológico neoplatônico e aristotélico próprio.
+Às virtuosas se opõem as cidades **ignorantes**, que não conhecem a felicidade e buscam riqueza, prazer ou honra; as **perversas**, que a conhecem mas agem como as ignorantes; as **transformadas** (*mubaddila*), que já tiveram opiniões e ações virtuosas e as trocaram; e as **extraviadas**, que têm uma imagem falsa dela. A semelhança com a *República* de Platão é evidente e reconhecida pelo próprio contexto da obra, mas al-Fārābī trabalha num quadro cosmológico neoplatônico e aristotélico próprio.
 """,
 [("falsafa","Falsafa","Filosofia de matriz grega no mundo islâmico."),
  ("kalam","Kalām","Teologia racional islâmica; escolas muʿtazilita e ashʿarita."),
  ("cidade-virtuosa","Cidade virtuosa","Comunidade cujos membros cooperam para alcançar a felicidade (al-Fārābī)."),
- ("cidades-opostas","Cidades opostas","Ignorantes, perversas e extraviadas, segundo al-Fārābī.")],
+ ("cidades-opostas","Cidades opostas","Ignorantes, perversas, transformadas e extraviadas, segundo al-Fārābī.")],
 r"""
 - O corpo saudável: cada órgão tem uma função e depende do coração. A analogia lembra a cidade de Platão e o corpo político de autores posteriores.
 - Uma cidade que busca só riqueza ou só prazer seria, para al-Fārābī, uma cidade ignorante, mesmo que próspera.
@@ -46,7 +46,7 @@ r"""
 [("O que é o kalām?","A teologia racional islâmica, com escolas como a muʿtazilita e a ashʿarita."),
  ("Por que al-Fārābī é chamado de «Segundo Mestre»?","Por ser considerado o maior lógico e filósofo depois de Aristóteles."),
  ("A que corresponde o primeiro governante na analogia do corpo?","Ao coração."),
- ("Quais são as cidades opostas à virtuosa?","Ignorantes, perversas e extraviadas.")],
+ ("Quais são as cidades opostas à virtuosa?","Ignorantes, perversas, transformadas e extraviadas.")],
 [T(uid,1,"READING","Ler a Cidade virtuosa, capítulos políticos","Leitura dos capítulos sobre a comunidade política.","Conhecer o texto na fonte.",
  "- Leia os capítulos finais da obra, sobre a associação humana e as cidades.\n- No caderno, faça um resumo de leitura com a analogia do corpo e os tipos de cidade.",
  70,["ref.farabi.cidade.15-18"],"Resumo de leitura registrado.","Conhecimento do texto.",["c03","c01"],RS("READING_SUMMARY")),
@@ -58,7 +58,7 @@ r"""
  45,["ref.farabi.cidade.15-18","ref.platao.republica.4"],"Comparação registrada.","Comparação entre tradições.",["c07","c08"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",25,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,3,"A avaliação pressupõe a comparação."))])
 a01=A(uid,"Avaliação — Falsafa, kalām e al-Fārābī",[
- SC(uid,1,"O movimento de tradução abássida verteu para o árabe principalmente:",["Textos latinos de Agostinho","Obras gregas de filosofia e ciência, muitas vezes via siríaco","Textos chineses","Só textos persas de poesia"],"b","Séculos VIII–X.",["c01"],("KNOWLEDGE",)),
+ SC(uid,1,"O movimento de tradução abássida verteu para o árabe principalmente:",["Tratados jurídicos romanos em latim","Obras gregas de filosofia e ciência, muitas vezes via siríaco","Textos chineses","Sobretudo a poesia e a retórica gregas"],"b","Séculos VIII–X.",["c01"],("KNOWLEDGE",)),
  {**SC(uid,2,"Associe cada termo à sua descrição.",[],"a","",["c02"]),"type":"MATCHING",
   "options":[{"id":"t1","text":"Falsafa"},{"id":"t2","text":"Kalām"},{"id":"t3","text":"Ashʿaritas"},{"id":"d1","text":"Filosofia de matriz grega"},{"id":"d2","text":"Teologia racional"},{"id":"d3","text":"Escola que atribui só a Deus a causalidade verdadeira"}],
   "answerKey":{"t1":"d1","t2":"d2","t3":"d3"},"explanationMarkdown":"Contexto do módulo.","dimensions":["KNOWLEDGE"]},
@@ -86,14 +86,26 @@ al-Sīrāfī responde que não há significados separados da língua em que se e
 
 ### Depois do debate
 
-Pouco depois, al-Fārābī (u01) propôs uma divisão de tarefas: a gramática dá as regras das expressões de uma língua; a lógica, as regras dos inteligíveis, comuns a todas as línguas. A questão de se há pensamento independente da língua, e se a lógica é universal, reaparece na filosofia contemporânea.
+al-Fārābī (u01), na *Enumeração das ciências*, propõe uma divisão de tarefas que os historiadores costumam ler como resposta ao debate: a gramática dá as regras das expressões de uma língua; a lógica, as regras dos inteligíveis, comuns a todas as línguas. A questão de se há pensamento independente da língua, e se a lógica é universal, reaparece na filosofia contemporânea.
 
 ### Por que importa
 
-O debate é um dos documentos mais ricos sobre a recepção da lógica grega fora da Grécia e responde, em parte, à pendência da F07 sobre a história da lógica no mundo islâmico (DECISIONS P-12).
+O debate é um dos documentos mais ricos sobre a recepção da lógica grega fora da Grécia.
+
+### A lógica em língua árabe
+
+A lógica não ficou no debate: tornou-se disciplina central em árabe. Três ideias ajudam a situá-la:
+
+- os lógicos distinguem a **concepção** (*taṣawwur*), apreender o que algo é, do **assentimento** (*taṣdīq*), julgar que algo é o caso; a definição serve à primeira e a demonstração ao segundo;
+- Ibn Sīnā (u03) descreve o objeto da lógica como os **inteligíveis segundos**: conceitos de conceitos, como «gênero» ou «predicado», na medida em que levam do conhecido ao desconhecido;
+- Ibn Sīnā desenvolve a **silogística modal** (necessário, possível) e a **hipotética** (com premissas condicionais e disjuntivas) para além do que recebeu de Aristóteles; a sua lógica tornou-se o ponto de partida da tradição árabe posterior.
+
+Compare com o que F07 ensinou sobre silogismo e lógica proposicional, sem supor equivalência exata.
 """,
 [("debate-bagda","Debate de Bagdá (932)","Discussão entre Mattā e al-Sīrāfī sobre a lógica e a gramática."),
  ("logica-balanca","Lógica como balança","Imagem de Mattā para a lógica como instrumento de distinguir o correto do incorreto."),
+ ("concepcao-assentimento","Concepção e assentimento","Apreender o que algo é (taṣawwur) e julgar que algo é o caso (taṣdīq)."),
+ ("inteligiveis-segundos","Inteligíveis segundos","Conceitos de conceitos, objeto da lógica segundo Ibn Sīnā."),
  ("significado-lingua","Significado e língua","Questão de se os significados existem independentemente da língua em que se exprimem.")],
 r"""
 - Traduzir um silogismo do grego para o árabe ou para o português: a validade se mantém? A pergunta resume a disputa.
@@ -102,7 +114,7 @@ r"""
 ["A validade de um argumento depende da língua em que ele é formulado?",
  "A imagem da balança é adequada para a lógica?",
  "Um relato que favorece um dos lados pode ser usado como fonte sobre o debate?"],
-[("ref.tawhidi.imta.8","REQUIRED","INTERMEDIARIA"),("ref.aristoteles.analiticos.a1","COMPLEMENTARY","INTERMEDIARIA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.tawhidi.imta.8","REQUIRED","INTERMEDIARIA"),("ref.farabi.ihsa.2","COMPLEMENTARY","INTERMEDIARIA"),("ref.aristoteles.analiticos.a1","COMPLEMENTARY","INTERMEDIARIA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Quem debateu em Bagdá em 932?","O lógico Abū Bishr Mattā e o gramático al-Sīrāfī."),
  ("Que imagem Mattā usa para a lógica?","A de uma balança."),
  ("Qual é a tese central de al-Sīrāfī?","Que a lógica de Aristóteles é, no fundo, uma gramática do grego."),
@@ -118,7 +130,7 @@ r"""
  45,["ref.aristoteles.analiticos.a1"],"Exercício registrado.","Aplicação da lógica a um debate histórico.",["c05","c07"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista com interpretação de texto.","Verificar a interpretação.","- Faça a avaliação depois das atividades.",55,[],"Avaliação da unidade enviada.","Evidência de interpretação.",["c03","c05"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe o debate."))])
 a02=A(uid,"Avaliação — O debate de Bagdá",[
- SC(uid,1,"O relato do debate de 932 que conhecemos:",["Foi escrito por Mattā","Está em al-Tawḥīdī, escrito décadas depois, e favorece al-Sīrāfī","É uma ata oficial da corte","Foi escrito por Aristóteles"],"b","Fonte com perspectiva própria.",["c01","c03"],("KNOWLEDGE",)),
+ SC(uid,1,"O relato do debate de 932 que conhecemos:",["Foi escrito por Mattā","Está em al-Tawḥīdī, escrito décadas depois, e favorece al-Sīrāfī","É uma ata oficial, sem autor nem perspectiva","Foi escrito por Aristóteles"],"b","Fonte com perspectiva própria.",["c01","c03"],("KNOWLEDGE",)),
  SC(uid,2,"Para Mattā, a lógica trata:",["Das palavras do grego","Dos significados comuns a todos os povos","Da gramática árabe","Da retórica política"],"b","A lógica como balança dos significados.",["c03"],("INTERPRETATION",)),
  SC(uid,3,"A pergunta de al-Sīrāfī sobre a partícula «wa» pretende mostrar que:",["Mattā não sabe árabe algum","Quem quer ensinar lógica em árabe precisa dominar a gramática árabe","A partícula é inútil","A lógica é inútil para os gregos"],"b","Estratégia argumentativa do gramático.",["c03","c05"],("ARGUMENTATION",)),
  TF(uid,4,"al-Fārābī propôs que a lógica dá regras dos inteligíveis, comuns a todas as línguas, e a gramática, regras das expressões de uma língua.",True,"Resposta posterior ao debate.",["c02"],("KNOWLEDGE",)),
@@ -149,7 +161,7 @@ Na *Metafísica* do *Livro da cura* (I.5), Ibn Sīnā diz que as noções de «e
 - o **necessário por si**, que não pode não existir e não tem causa;
 - o **possível por si**, que, considerado em si mesmo, tanto pode existir quanto não existir e, se existe, existe por outro (é «necessário por outro»).
 
-Uma cadeia de possíveis não pode explicar-se a si mesma; daí a conclusão de que há um necessário por si. Ibn Sīnā distingue também a **essência** de uma coisa (o que ela é) da sua **existência**: nos seres possíveis, existir não pertence à essência. Como entender essa distinção (se a existência é algo «acrescentado» à essência, como diriam leitores latinos) é debatido.
+Uma cadeia de possíveis não pode explicar-se a si mesma; daí a conclusão de que há um necessário por si. Este é um resumo reconstruído: a prova se completa mais adiante na *Metafísica* (livro VIII) e em outras obras, e a leitura indicada não a contém por inteiro. Ibn Sīnā distingue também a **essência** de uma coisa (o que ela é) da sua **existência**: nos seres possíveis, existir não pertence à essência. Como entender essa distinção (se a existência é algo «acrescentado» à essência, como diriam leitores latinos) é debatido.
 """,
 [("homem-suspenso","Homem suspenso","Experimento de Ibn Sīnā em que alguém privado de toda sensação ainda afirma a própria existência (*Sobre a alma* I.1)."),
  ("necessario-possivel","Necessário e possível por si","O necessário por si não tem causa; o possível por si existe por outro (*Metafísica* I.6–7)."),
@@ -230,7 +242,7 @@ r"""
  ("De onde vem a regularidade, segundo a 17.ª questão?","Do costume que Deus segue, não de uma necessidade nas coisas.")],
 [T(uid,1,"READING","Ler o Libertador (início) e a Incoerência (17.ª questão)","Leitura das passagens indicadas.","Conhecer os textos na fonte.",
  "- Leia as seções iniciais do *Libertador do erro* e a décima sétima questão da *Incoerência*; percorra também a primeira questão.\n- No caderno, faça um resumo de leitura com a crise cética e a crítica à causalidade.",
- 80,["ref.ghazali.munqidh.inicio","ref.ghazali.tahafut.17","ref.ghazali.tahafut.1"],"Resumo de leitura registrado.","Conhecimento dos textos.",["c03","c09"],RS("READING_SUMMARY")),
+ 150,["ref.ghazali.munqidh.inicio","ref.ghazali.tahafut.17","ref.ghazali.tahafut.1"],"Resumo de leitura registrado.","Conhecimento dos textos.",["c03","c09"],RS("READING_SUMMARY")),
  T(uid,2,"LOGIC_EXERCISE","Reconstruir a crítica à causalidade","Reconstrução da 17.ª questão.","Analisar um argumento sobre a causalidade.",
  "- Reconstrua o argumento de que a observação não mostra conexão necessária.\n- Reconstrua a objeção do livro que vira menino e a resposta de al-Ghazālī.\n- Registre no caderno como argumento.",
  50,["ref.ghazali.tahafut.17"],"Argumento reconstruído.","Análise de argumento.",["c05","c09"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
@@ -243,7 +255,7 @@ a04=A(uid,"Avaliação — al-Ghazālī",[
  MC(uid,2,"Quais teses al-Ghazālī considera incompatíveis com a religião? (marque todas)",["A eternidade do mundo","Deus só conhecer os universais","A negação da ressurreição corporal","A existência de Deus"],["a","b","c"],"As três teses da conclusão da *Incoerência*.",["c03","c10"],("KNOWLEDGE",)),
  SC(uid,3,"Segundo a 17.ª questão, a observação mostra que a queima do algodão:",["Acontece pelo contato com o fogo","Acontece com o contato, sem mostrar necessidade","Nunca acontece","É causada pelo algodão"],"b","Com, não por.",["c05","c09"],("ARGUMENTATION",)),
  SC(uid,4,"A resposta à objeção do livro que vira menino é que:",["Isso acontece com frequência","Deus cria em nós o conhecimento de que não fará tais coisas, embora sejam possíveis","É logicamente impossível","Os livros são seres vivos"],"b","Possível, mas não esperado.",["c03"],("INTERPRETATION",)),
- SC(uid,5,"A crítica de al-Ghazālī à causalidade é muitas vezes comparada à de Hume. Uma diferença é que al-Ghazālī:",["Nega qualquer regularidade","Atribui a regularidade ao costume de Deus, enquanto Hume a explica pelo hábito da mente","Defende a necessidade causal","Não discute a observação"],"b","Comparação usual, com a diferença indicada.",["c07","c09"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"A crítica de al-Ghazālī à causalidade é muitas vezes comparada à de Hume. Uma diferença é que al-Ghazālī:",["Nega qualquer regularidade","Atribui a regularidade ao costume de Deus, enquanto Hume explica pelo hábito a nossa ideia de conexão necessária, sem atribuí-la a Deus","Defende a necessidade causal","Não discute a observação"],"b","Comparação usual, com a diferença indicada.",["c07","c09"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u05
 uid=MOD+".u05"
 u05=U(MOD,5,"Ibn Rushd: filosofia, lei religiosa e causalidade",2,
@@ -291,7 +303,7 @@ r"""
  ("O que significa negar as causas, para Ibn Rushd?","Negar o próprio intelecto.")],
 [T(uid,1,"READING","Ler o Discurso decisivo e a resposta sobre a causalidade","Leitura das obras indicadas.","Conhecer os textos na fonte.",
  "- Leia o *Discurso decisivo* e a resposta à décima sétima questão na *Incoerência da Incoerência*.\n- No caderno, faça um resumo de leitura com o argumento do parecer e a resposta sobre a causalidade.",
- 80,["ref.averroes.fasl.integral","ref.averroes.tahafut.17"],"Resumo de leitura registrado.","Conhecimento dos textos.",["c03","c10"],RS("READING_SUMMARY")),
+ 150,["ref.averroes.fasl.integral","ref.averroes.tahafut.17"],"Resumo de leitura registrado.","Conhecimento dos textos.",["c03","c10"],RS("READING_SUMMARY")),
  T(uid,2,"LOGIC_EXERCISE","Reconstruir o argumento do Discurso decisivo","Reconstrução em forma padrão.","Analisar a estrutura de um parecer filosófico.",
  "- Reconstrua o argumento principal e a regra da interpretação.\n- Indique a premissa mais discutível.\n- Registre no caderno como argumento.",
  45,["ref.averroes.fasl.integral"],"Argumento reconstruído.","Análise de argumento.",["c05","c10"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
@@ -320,7 +332,7 @@ r"""
 
 ### Crítica às definições
 
-A primeira parte da obra critica a lógica peripatética. Para Ibn Sīnā e os aristotélicos, definir é dar o gênero e a diferença essencial. Suhrawardī objeta que, se não conhecemos a essência, não podemos saber quais diferenças são essenciais; e, se já a conhecemos, a definição nada ensina. As definições essenciais são, portanto, impossíveis ou inúteis.
+A primeira parte da obra critica a lógica peripatética. Para Ibn Sīnā e os aristotélicos, definir é dar o gênero e a diferença essencial. Suhrawardī objeta que o traço essencial próprio de uma coisa é tão desconhecido para quem a ignora quanto a própria coisa, e que nunca se garante que a enumeração dos essenciais esteja completa. A definição aristotélica não entrega o que promete; ele admite, porém, identificar uma coisa por um conjunto de propriedades que, reunidas, só a ela pertencem.
 
 ### Conhecimento por presença
 
@@ -328,7 +340,7 @@ Há, porém, um conhecimento que não passa por definições nem por representa�
 
 ### A luz
 
-Na segunda parte, a realidade é descrita como **luz**. A luz é o que é evidente por si e torna as outras coisas evidentes; por isso não precisa de definição. Há graus de luz, até a **Luz das Luzes**; e há a escuridão, que não é algo positivo, mas ausência de luz. Os seres se distinguem por maior ou menor intensidade de luz, não por essências diferentes.
+Na segunda parte, a realidade é descrita como **luz**. A luz é o que é evidente por si e torna as outras coisas evidentes; por isso não precisa de definição. Há graus de luz, até a **Luz das Luzes**; e há a escuridão, que não é algo positivo, mas ausência de luz. As luzes se distinguem entre si por maior ou menor intensidade; a doutrina não se aplica do mesmo modo aos corpos e à escuridão.
 
 ### Existência
 
@@ -337,7 +349,7 @@ Contra a leitura de Ibn Sīnā, Suhrawardī sustenta que a **existência** é um
 [("ishraq","Ishrāq (iluminação)","Escola fundada por Suhrawardī, que descreve a realidade como graus de luz."),
  ("ilm-huduri","Conhecimento por presença","Conhecimento de si sem representação; o si está presente a si."),
  ("luz-das-luzes","Luz das Luzes","Grau supremo de luz na metafísica de Suhrawardī."),
- ("critica-definicao","Crítica à definição essencial","Se não conhecemos a essência, não sabemos quais diferenças são essenciais; se a conhecemos, a definição nada ensina.")],
+ ("critica-definicao","Crítica à definição essencial","O essencial próprio é tão desconhecido quanto o definido, e a lista dos essenciais nunca é garantidamente completa.")],
 r"""
 - A dor de cabeça: sei que tenho dor sem precisar de uma imagem da dor. É um exemplo de conhecimento por presença, segundo leitores contemporâneos de Suhrawardī.
 - Definir «vermelho» a quem nunca viu cores: a definição não ajuda. O exemplo ilustra a crítica às definições.
@@ -345,24 +357,24 @@ r"""
 ["A crítica às definições essenciais é decisiva?",
  "Conhecer-se é um conhecimento diferente de conhecer coisas?",
  "Que vantagem tem descrever a realidade por graus de uma só luz?"],
-[("ref.suhrawardi.ishraq.2-1","REQUIRED","AVANCADA"),("ref.avicena.ilahiyyat.1-5","COMPLEMENTARY","AVANCADA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.suhrawardi.ishraq.2-1","REQUIRED","AVANCADA"),("ref.suhrawardi.ishraq.1","REQUIRED","AVANCADA"),("ref.avicena.ilahiyyat.1-5","COMPLEMENTARY","AVANCADA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Quando foi escrita a Filosofia da iluminação?","Em 1186."),
- ("Qual é o dilema de Suhrawardī contra as definições essenciais?","Sem conhecer a essência, não se sabe quais diferenças são essenciais; conhecendo-a, a definição nada ensina."),
+ ("Qual é o dilema de Suhrawardī contra as definições essenciais?","Quem ignora a coisa ignora também o seu traço essencial próprio, e nunca se sabe se a lista dos essenciais está completa."),
  ("O que é o conhecimento por presença?","Conhecimento de si sem representação."),
  ("Como Suhrawardī entende a existência?","Como consideração da mente, não algo real acrescentado às essências.")],
 [T(uid,1,"READING","Ler a Filosofia da iluminação, Parte II, primeiro discurso","Leitura da metafísica da luz.","Conhecer o texto na fonte.",
  "- Leia o primeiro discurso da Parte II numa tradução e, de modo corrido, a crítica às definições na Parte I.\n- No caderno, faça um resumo de leitura com a noção de luz e a crítica às definições.",
- 70,["ref.suhrawardi.ishraq.2-1"],"Resumo de leitura registrado.","Conhecimento do texto.",["c03","c02"],RS("READING_SUMMARY")),
+ 100,["ref.suhrawardi.ishraq.2-1","ref.suhrawardi.ishraq.1"],"Resumo de leitura registrado.","Conhecimento do texto.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"LOGIC_EXERCISE","Reconstruir o dilema das definições","Reconstrução do argumento.","Analisar uma crítica à lógica peripatética.",
  "- Reconstrua o dilema em forma padrão e avalie se há uma terceira opção (conhecer parcialmente a essência).\n- Registre no caderno como argumento.",
- 45,["ref.suhrawardi.ishraq.2-1"],"Argumento reconstruído.","Análise de argumento.",["c05","c13"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
+ 45,["ref.suhrawardi.ishraq.1"],"Argumento reconstruído.","Análise de argumento.",["c05","c13"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,3,"COMPARISON","Comparar Suhrawardī e Ibn Sīnā sobre a existência","Comparação sobre essência e existência.","Comparar dois autores da mesma tradição.",
  "- Compare a distinção entre essência e existência em Ibn Sīnā (u03) com a posição de Suhrawardī.\n- Registre no caderno como comparação.",
- 40,["ref.suhrawardi.ishraq.2-1","ref.avicena.ilahiyyat.1-5"],"Comparação registrada.","Comparação entre autores.",["c07","c04"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
+ 40,["ref.suhrawardi.ishraq.1","ref.avicena.ilahiyyat.1-5"],"Comparação registrada.","Comparação entre autores.",["c07","c04"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",25,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
 a06=A(uid,"Avaliação — Suhrawardī",[
  SC(uid,1,"Para Suhrawardī, a luz não precisa de definição porque:",["É material","É evidente por si e torna as outras coisas evidentes","É inexistente","Foi definida por Aristóteles"],"b","Metafísica da luz.",["c03"],("INTERPRETATION",)),
- SC(uid,2,"O dilema contra as definições essenciais diz que:",["Toda definição é circular","Sem conhecer a essência não se sabe quais diferenças são essenciais; conhecendo-a, a definição nada ensina","Definições são sempre falsas","Só a matemática define"],"b","Crítica à lógica peripatética.",["c05"],("ARGUMENTATION",)),
+ SC(uid,2,"O dilema contra as definições essenciais diz que:",["Toda definição é circular","O essencial próprio é tão desconhecido quanto a coisa, e a enumeração dos essenciais nunca é garantidamente completa","Definições são sempre falsas","Só a matemática define"],"b","Crítica à lógica peripatética.",["c05"],("ARGUMENTATION",)),
  SC(uid,3,"O conhecimento por presença é exemplificado sobretudo:",["Pelo conhecimento de objetos distantes","Pelo conhecimento que temos de nós mesmos","Pela definição por gênero e diferença","Pela demonstração geométrica"],"b","O si presente a si.",["c09"],("KNOWLEDGE",)),
  TF(uid,4,"Para Suhrawardī, a escuridão é algo positivo, oposto à luz.",False,"É ausência de luz.",["c03"],("KNOWLEDGE",)),
  SC(uid,5,"Sobre a existência, Suhrawardī diverge da leitura usual de Ibn Sīnā porque:",["Nega que haja essências","Considera a existência uma consideração da mente, não algo real acrescentado às essências","Diz que só a existência é real","Não discute a questão"],"b","Debate posterior sobre a primazia da essência ou da existência.",["c07","c04"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)

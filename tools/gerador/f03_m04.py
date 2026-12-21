@@ -16,7 +16,7 @@ u01=U(MOD,1,"Anselmo e Gaunilo: o argumento do Proslógio",2,
 r"""
 ### Anselmo
 
-**Anselmo** (1033–1109), nascido em Aosta, foi abade de Bec, na Normandia, e arcebispo de Cantuária. No *Proslógio*, escrito como oração, procura um único argumento, a partir da fórmula «fé em busca de entendimento».
+**Anselmo** (1033–1109), nascido em Aosta, foi abade de Bec, na Normandia, e arcebispo de Cantuária. No *Proslógio*, escrito como oração, procura um único argumento, cujo título inicial era «fé em busca de entendimento».
 
 ### O argumento do capítulo 2
 
@@ -75,7 +75,7 @@ Em *Conhece-te a ti mesmo*, Abelardo distingue:
 
 - o **vício**, inclinação para o mal, que não é ainda pecado;
 - a **vontade** ou desejo, que também pode ocorrer sem culpa;
-- o **consentimento** ao que se sabe não dever fazer, e nisso consiste o pecado.
+- o **consentimento** ao que se crê (julga) não dever fazer, e nisso consiste o pecado.
 
 As obras exteriores, por si, não acrescentam culpa. Uma consequência polêmica: quem persegue um justo julgando, sem culpa, que agrada a Deus não peca no sentido próprio. Teses de Abelardo foram condenadas no concílio de Sens (1140 ou 1141, a data é discutida).
 
@@ -83,7 +83,7 @@ As obras exteriores, por si, não acrescentam culpa. Uma consequência polêmica
 
 Se só o consentimento conta, o dano causado deixa de importar? E quem julga a intenção, se ela não é visível? Abelardo separa o juízo de Deus, que vê as intenções, do juízo humano, que pune atos por utilidade pública.
 """,
-[("consentimento","Consentimento","Adesão deliberada ao que se sabe não dever fazer; para Abelardo, o pecado."),
+[("consentimento","Consentimento","Adesão deliberada ao que se julga não dever fazer; para Abelardo, o pecado."),
  ("vicio-vontade","Vício e vontade","Inclinação e desejo, que ainda não são pecado."),
  ("etica-intencao","Ética da intenção","Tese de que o valor moral do ato depende da intenção do agente.")],
 r"""
@@ -93,14 +93,14 @@ r"""
 ["O resultado de um ato pode agravar a culpa?","É possível consentir sem querer?","Uma carta pessoal pode ser um texto filosófico?"],
 [("ref.heloisa.cartas.2","REQUIRED","INTERMEDIARIA"),("ref.abelardo.etica.1","REQUIRED","INTERMEDIARIA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Como Heloísa mede a culpa?","Pela disposição de quem age, não pelo resultado."),("O que é o pecado para Abelardo?","O consentimento ao que não se deve fazer."),("O vício é pecado?","Não; é uma inclinação."),("Como Abelardo separa juízo divino e humano?","Deus vê a intenção; o juízo humano pune atos por utilidade.")],
-[READ(uid,"Ler a carta 2 e o início da Ética",["ref.heloisa.cartas.2","ref.abelardo.etica.1"],75,"Leia a primeira carta de Heloísa e as seções iniciais de Conhece-te a ti mesmo."),
+[READ(uid,"Ler a carta 2 e o início da Ética",["ref.heloisa.cartas.2","ref.abelardo.etica.1"],75,"Leia a primeira carta de Heloísa e, no livro I de Conhece-te a ti mesmo, as seções sobre vício, vontade, consentimento, a ignorância dos perseguidores e o juízo humano."),
  T(uid,2,"COMPARISON","Comparar Heloísa e Abelardo","Comparação sobre intenção.","Reconhecer convergências e diferenças entre dois textos de gêneros diferentes.",
   "- Compare o que cada texto diz sobre intenção, ação e culpa, levando em conta o gênero de cada um.\n- Registre no caderno como comparação.",45,["ref.heloisa.cartas.2","ref.abelardo.etica.1"],"Comparação registrada.","Comparação atenta ao gênero.",["c07","c03"],RS("COMPARISON"),pre(uid,1,P1)),
  T(uid,3,"LOGIC_EXERCISE","Testar a tese em um caso","Aplicação a um caso moral.","Testar uma teoria ética em um caso.",
   "- Construa um caso em que intenção e resultado divergem muito.\n- Diga o que a tese de Abelardo conclui e se você aceita.\n- Registre no caderno como argumento.",35,["ref.abelardo.etica.1"],"Caso analisado.","Teste de teoria por caso.",["c13","c05"],RS("ARGUMENT"),pre(uid,1,P1)),
  AV(uid,4,55,2,["c03","c13"])])
 a02=A(uid,"Avaliação — Heloísa e Abelardo",[
- SC(uid,1,"Para Abelardo, o pecado consiste propriamente em:",["Ter inclinações","Consentir no que se sabe não dever fazer","Causar qualquer dano","Ter desejos"],"b","Ética, livro I.",["c03"],("KNOWLEDGE",)),
+ SC(uid,1,"Para Abelardo, o pecado consiste propriamente em:",["Ter inclinações","Consentir no que se julga não dever fazer","Causar qualquer dano","Ter desejos"],"b","Ética, livro I.",["c03"],("KNOWLEDGE",)),
  SC(uid,2,"Heloísa sustenta que a culpa se mede:",["Pelo resultado do ato","Pela disposição de quem age","Pelo costume","Pelo castigo recebido"],"b","Carta 2.",["c03"],("INTERPRETATION",)),
  TF(uid,3,"A autenticidade da correspondência nunca foi posta em dúvida.",False,"Foi debatida.",["c01"]),
  SC(uid,4,"Uma objeção à ética da intenção é que:",["Ela ignora qualquer estado mental","Parece deixar o dano causado sem peso moral","Ela só trata de leis civis","Ela nega a existência de vícios"],"b","Objeção do resultado.",["c13"],("CRITICAL_ANALYSIS",)),
@@ -130,16 +130,16 @@ r"""
 - Comparar três modos de justificar o que se diz: a demonstração (Tomás), o testemunho (Saadia) e a visão (Hildegarda).
 """,
 ["O que distingue um texto filosófico de um visionário?","A declaração de fraqueza diminui ou aumenta a autoridade da autora?","Que exclusões definiram quem podia filosofar?"],
-[("ref.hildegarda.scivias.decl","REQUIRED","INTRODUTORIA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.hildegarda.scivias.decl","REQUIRED","INTRODUTORIA"),("ref.newman.sister.intro","COMPLEMENTARY","AVANCADA")],
 [("Quando foi redigido o Scivias?","Entre cerca de 1141 e 1151."),("O que a declaração inicial narra?","A ordem de dizer e escrever o que via e ouvia."),("Que tensão aparece na autoapresentação?","Humildade e reivindicação de compreensão."),("Por que o caso é debatido como filosofia?","Porque o modo de conhecer não é o da argumentação escolástica.")],
-[READ(uid,"Ler a declaração inicial e a visão I.1",["ref.hildegarda.scivias.decl"],60,"Leia a declaração inicial e a primeira visão do livro I.",("c03","c01")),
+[READ(uid,"Ler a declaração inicial e a visão I.1",["ref.hildegarda.scivias.decl"],60,"Leia a declaração inicial e a primeira visão do livro I; registre a imagem central e o que a explicação diz dela (um texto visionário não se resume em tese e passos).",("c03","c01")),
  T(uid,2,"RESEARCH","Pesquisar o lugar das mulheres nas escolas","Pesquisa curta.","Situar a autoria feminina no século XII.",
-  "- A partir da fonte secundária indicada ou de outra que você avalie, registre quem tinha acesso às escolas e que vias de autoria restavam às mulheres.\n- Separe o que a fonte afirma do que você infere.\n- Registre no caderno como nota.",45,["ref.marenbon.medieval.integral"],"Pesquisa registrada.","Uso crítico de fonte secundária.",["c01","c02"],RS("NOTE"),pre(uid,1,P1)),
+  "- A partir da fonte secundária indicada ou de outra que você avalie, registre quem tinha acesso às escolas e que vias de autoria restavam às mulheres.\n- Separe o que a fonte afirma do que você infere.\n- Registre no caderno como nota.",45,["ref.newman.sister.intro"],"Pesquisa registrada.","Uso crítico de fonte secundária.",["c01","c02"],RS("NOTE"),pre(uid,1,P1)),
  T(uid,3,"REFLECTION","Refletir sobre os limites da filosofia","Reflexão.","Explicitar o próprio critério de filosofia.",
   "- Diga se o *Scivias* é filosofia, com que critério, e que consequência o critério tem para outros autores do currículo.\n- Registre no caderno como reflexão.",30,["ref.hildegarda.scivias.decl"],"Reflexão registrada.","Critério explícito e aplicado.",["c13","c15"],RS("REFLECTION"),pre(uid,1,P1)),
  AV(uid,4,20,3,["c01"])])
 a03=A(uid,"Avaliação — Hildegarda",[
- SC(uid,1,"O *Scivias* apresenta seu saber principalmente como:",["Resultado de experimento","Visões acompanhadas de explicação","Disputa entre mestres","Comentário a Aristóteles"],"b","Estrutura da obra.",["c03"]),
+ SC(uid,1,"O *Scivias* apresenta seu saber principalmente como:",["Demonstrações a partir de princípios","Visões acompanhadas de explicação","Disputa entre mestres","Comentário a um tratado anterior"],"b","Estrutura da obra.",["c03"]),
  SC(uid,2,"A declaração inicial combina:",["Humildade e reivindicação de autoridade","Ceticismo e ironia","Lógica e matemática","Anonimato e sátira"],"a","Autoapresentação.",["c03"],("INTERPRETATION",)),
  TF(uid,3,"Há consenso de que o *Scivias* é um tratado filosófico.",False,"É questão aberta.",["c01","c13"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u04
@@ -217,12 +217,12 @@ Um crítico pergunta se não se passa indevidamente do que é (temos inclinaçõ
  ("primeiro-preceito","Primeiro preceito","O bem deve ser feito e buscado, e o mal, evitado."),
  ("inclinacoes","Inclinações naturais","Tendências que a razão apreende como orientadas a bens.")],
 r"""
-- A mesma regra geral («devolva o que recebeu em depósito») admite exceção quando o depositante quer a arma para fazer mal: os casos particulares variam.
+- A regra de devolver o que se recebeu em depósito vale em geral, mas não quando o bem é reclamado para atacar a pátria: é o exemplo do artigo 4 (o caso da arma pedida por quem quer fazer mal está em *República* I).
 """,
 ["Do fato de haver uma inclinação segue um dever?","O primeiro preceito é informativo?","Leis humanas injustas obrigam?"],
 [("ref.tomas.st.1-2-94","REQUIRED","AVANCADA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Qual é o primeiro preceito?","Fazer e buscar o bem, evitar o mal."),("Quais são os três níveis de inclinação?","Conservação, o comum aos animais e o próprio do ser racional."),("A que se compara o primeiro preceito?","Ao princípio de não contradição na razão teórica."),("Que objeção usa o par ser e dever?","A de que não se deduz dever de um fato.")],
-[READ(uid,"Ler Suma I-II, q. 94, a. 2",["ref.tomas.st.1-2-94"],45,"Leia o artigo 2 da questão 94, com as objeções."),
+[READ(uid,"Ler Suma I-II, q. 94, a. 2",["ref.tomas.st.1-2-94"],45,"Leia os artigos 2 e 4 da questão 94, com as objeções."),
  T(uid,2,"DEBATE","Debater a passagem do ser ao dever","Debate escrito.","Examinar uma objeção e uma resposta.",
   "- Escreva a objeção da passagem do ser ao dever e a melhor resposta que conseguir a partir do texto.\n- Diga qual prevalece.\n- Registre no caderno como discordância.",45,["ref.tomas.st.1-2-94"],"Debate registrado.","Exame de objeção.",["c13","c05"],RS("DISAGREEMENT"),pre(uid,1,P1)),
  T(uid,3,"CONCEPT_STUDY","Aplicar os preceitos a um caso","Aplicação prática.","Ver o alcance e o limite de preceitos gerais.",
@@ -235,7 +235,7 @@ a05=A(uid,"Avaliação — Lei natural",[
  TF(uid,4,"Para Tomás, os preceitos gerais resolvem todos os casos particulares sem variação.",False,"A aplicação varia (a. 4).",["c13"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u06
 uid=MOD+".u06"
-u06=U(MOD,6,"Escoto e Ockham: ser, indivíduo e universal",3,
+u06=U(MOD,6,"Escoto e Ockham: ser, indivíduo e universal",2,
 ["Explicar a univocidade do conceito de ente em Escoto.","Apresentar o problema da individuação.","Expor a tese de Ockham de que os universais são signos."],
 r"""
 ### Duns Escoto
@@ -263,19 +263,19 @@ r"""
 ["Se o conceito de ente é unívoco, Deus e as criaturas estão no mesmo plano?","Precisamos de algo além do singular para explicar que dois singulares se parecem?","A economia é um critério de verdade?"],
 [("ref.escoto.ordinatio.1-3","REQUIRED","AVANCADA"),("ref.escoto.ordinatio.2-3","COMPLEMENTARY","AVANCADA"),("ref.ockham.summa.1-14","REQUIRED","AVANCADA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("O que Escoto chama de conceito unívoco de ente?","Um conceito com o mesmo sentido para Deus e criaturas."),("Que problema a haecceidade responde?","O da individuação."),("O que é o universal para Ockham?","Um signo predicável de muitos."),("Existe universal fora da mente para Ockham?","Não.")],
-[READ(uid,"Ler Ockham I.14–17 e trecho de Escoto",["ref.ockham.summa.1-14","ref.escoto.ordinatio.1-3"],90,"Leia Suma de lógica I.14 a 17 e a primeira questão indicada da Ordinatio."),
+[READ(uid,"Ler Ockham I.14–17 e trecho de Escoto",["ref.ockham.summa.1-14","ref.escoto.ordinatio.1-3"],140,"Leia Suma de lógica I.14 a 16 e, na Ordinatio I, d. 3, parte 1, a primeira questão (ao menos o corpo da resposta sobre a univocidade)."),
  T(uid,2,"COMPARISON","Comparar Escoto e Ockham","Comparação sobre o comum e o singular.","Comparar duas soluções a um problema.",
   "- Compare o que cada um põe na realidade para explicar o que é comum e o que é individual.\n- Registre no caderno como comparação.",50,["ref.escoto.ordinatio.2-3","ref.ockham.summa.1-14"],"Comparação registrada.","Comparação de ontologias.",["c07","c04"],RS("COMPARISON"),pre(uid,1,P1)),
  AV(uid,3,30,2,["c04"])])
 a06=A(uid,"Avaliação — Escoto e Ockham",[
  SC(uid,1,"Para Escoto, o conceito de ente aplicado a Deus e às criaturas é:",["Equívoco","Unívoco","Apenas metafórico","Vazio"],"b","Ordinatio I, d. 3.",["c03"]),
- SC(uid,2,"A haecceidade pretende explicar:",["O movimento","O que faz deste indivíduo este","A salvação","A validade dos silogismos"],"b","Individuação.",["c04"],("KNOWLEDGE",)),
+ SC(uid,2,"A haecceidade pretende explicar:",["O movimento","O que faz deste indivíduo este","O que torna universal um conceito","A validade dos silogismos"],"b","Individuação.",["c04"],("KNOWLEDGE",)),
  SC(uid,3,"Para Ockham, um universal é:",["Uma coisa real fora da mente","Um signo predicável de muitos","Uma forma separada","Um nome sem qualquer significado"],"b","I.14–15.",["c03"],("INTERPRETATION",)),
  TF(uid,4,"A formulação popular da «navalha» é citação literal de Ockham.",False,"Não é.",["c01"]),
  SC(uid,5,"A objeção que um realista faria a Ockham é que:",["Não há singulares","A semelhança entre singulares pede um fundamento comum","Signos não existem","A lógica é impossível"],"b","Problema clássico.",["c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u07
 uid=MOD+".u07"
-u07=U(MOD,7,"A lógica escolástica: suposição e consequências",3,
+u07=U(MOD,7,"A lógica escolástica: suposição e consequências",2,
 ["Distinguir suposição pessoal, simples e material.","Identificar falácias que resultam da troca de suposição.","Explicar a noção de consequência e a divisão entre simples e *ut nunc*."],
 r"""
 ### A lógica nas escolas
@@ -290,7 +290,7 @@ A **suposição** é o estar por algo que um termo tem numa proposição:
 - **simples**: está pelo conceito («homem é uma espécie»);
 - **material**: está pela palavra falada ou escrita («homem é um dissílabo»).
 
-A divisão permite desfazer argumentos aparentes: «homem é espécie; Sócrates é homem; logo, Sócrates é espécie» falha porque «homem» tem suposição diferente nas duas premissas. Os escolásticos de outras orientações davam a suposição simples um referente diferente, conforme sua posição sobre os universais.
+A divisão permite desfazer argumentos aparentes: «homem é espécie; Sócrates é homem; logo, Sócrates é espécie» falha porque «homem» tem suposição diferente nas duas premissas. Os escolásticos de outras orientações davam à suposição simples um referente diferente, conforme sua posição sobre os universais.
 
 ### Consequências (III-3)
 

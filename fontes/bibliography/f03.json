@@ -456,6 +456,101 @@
       "tradition": "Humanismo tardo-medieval",
       "region": "EUR",
       "period": "Século XV"
+    },
+    {
+      "id": "book.chan.reflections",
+      "authors": [
+        "Wing-tsit Chan"
+      ],
+      "titlePt": "Reflexões sobre coisas à mão: a antologia neoconfuciana (tradução anotada; título traduzido literalmente)",
+      "titleOriginal": "Reflections on Things at Hand: The Neo-Confucian Anthology",
+      "originalLanguage": "inglês",
+      "originalDate": "1967",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia",
+      "region": "OUT",
+      "period": "Século XX",
+      "notes": "Columbia University Press, 1967. Tradução anotada do Jinsilu."
+    },
+    {
+      "id": "book.graham.two",
+      "authors": [
+        "A. C. Graham"
+      ],
+      "titlePt": "Dois filósofos chineses (título traduzido literalmente)",
+      "titleOriginal": "Two Chinese Philosophers: Ch’êng Ming-tao and Ch’êng Yi-ch’uan",
+      "originalLanguage": "inglês",
+      "originalDate": "1958",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia",
+      "region": "EUR",
+      "period": "Século XX",
+      "notes": "Lund Humphries, 1958."
+    },
+    {
+      "id": "book.deutsch.advaita",
+      "authors": [
+        "Eliot Deutsch"
+      ],
+      "titlePt": "Advaita Vedānta: uma reconstrução filosófica (título traduzido literalmente)",
+      "titleOriginal": "Advaita Vedānta: A Philosophical Reconstruction",
+      "originalLanguage": "inglês",
+      "originalDate": "1969",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia",
+      "region": "OUT",
+      "period": "Século XX",
+      "notes": "University of Hawaii Press, 1969."
+    },
+    {
+      "id": "book.lipner.face",
+      "authors": [
+        "Julius Lipner"
+      ],
+      "titlePt": "A face da verdade (título traduzido literalmente)",
+      "titleOriginal": "The Face of Truth: A Study of Meaning and Metaphysics in the Vedāntic Theology of Rāmānuja",
+      "originalLanguage": "inglês",
+      "originalDate": "1986",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia",
+      "region": "OUT",
+      "period": "Século XX",
+      "notes": "State University of New York Press, 1986."
+    },
+    {
+      "id": "book.newman.sister",
+      "authors": [
+        "Barbara Newman"
+      ],
+      "titlePt": "Irmã da sabedoria (título traduzido literalmente)",
+      "titleOriginal": "Sister of Wisdom: St. Hildegard’s Theology of the Feminine",
+      "originalLanguage": "inglês",
+      "originalDate": "1987",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia",
+      "region": "OUT",
+      "period": "Século XX",
+      "notes": "University of California Press, 1987."
+    },
+    {
+      "id": "book.farabi.ihsa",
+      "authors": [
+        "al-Fārābī"
+      ],
+      "titlePt": "Enumeração das ciências",
+      "titleOriginal": "Iḥṣāʾ al-ʿulūm",
+      "originalLanguage": "árabe",
+      "originalDate": "séc. X",
+      "workType": "TRATADO",
+      "sourceType": "PRIMARY",
+      "tradition": "Islâmica (falsafa)",
+      "region": "IJB",
+      "period": "Período abássida"
     }
   ],
   "editions": [],
@@ -476,7 +571,7 @@
     {
       "id": "ref.agostinho.confissoes.11",
       "bookId": "book.agostinho.confissoes",
-      "locator": "Livro XI, caps. 14–28 (o tempo)",
+      "locator": "Livro XI, caps. 12–28 (o tempo)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -489,7 +584,7 @@
     {
       "id": "ref.agostinho.livre-arbitrio.1-2",
       "bookId": "book.agostinho.livre-arbitrio",
-      "locator": "Livro I, cap. 1 (de onde vem o mal) e Livro II, caps. 3–15 (da certeza de existir à verdade acima da mente)",
+      "locator": "Livro I, cap. 1 (se Deus é o autor do mal) e Livro II, caps. 3–15 (da certeza de existir à verdade acima da mente)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -546,7 +641,7 @@
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "Divisão em noites; conferida em estudos sobre o debate (2026-12-21)",
+        "source": "Divisão em noites; localização da noite conferida por busca na web pelo autor do lote (2026-12-21), sem edição",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
@@ -762,7 +857,7 @@
     {
       "id": "ref.abelardo.etica.1",
       "bookId": "book.abelardo.etica",
-      "locator": "Livro I, seções iniciais (vício, vontade, consentimento e pecado; a intenção)",
+      "locator": "Livro I, seções sobre vício, vontade, consentimento e pecado, a ignorância dos perseguidores e o juízo humano",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -801,7 +896,7 @@
     {
       "id": "ref.tomas.st.1-2-94",
       "bookId": "book.tomas.suma-teologica",
-      "locator": "I-II, q. 94, a. 2 (os preceitos da lei natural)",
+      "locator": "I-II, q. 94, a. 2 e 4 (os preceitos da lei natural e a sua aplicação)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -931,7 +1026,7 @@
     {
       "id": "ref.jinsilu.1-3",
       "bookId": "book.jinsilu",
-      "locator": "cap. 1 (a substância do Dao; li e qi) e cap. 3 (a investigação das coisas e o estudo exaustivo do princípio)",
+      "locator": "cap. 1 (a substância do Dao; li e qi), cap. 2 (o essencial do estudo, com a Inscrição do Ocidente de Zhang Zai) e cap. 3 (a investigação das coisas e o estudo exaustivo do princípio)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -944,12 +1039,129 @@
     {
       "id": "ref.pizan.cidade.1-1",
       "bookId": "book.pizan.cidade",
-      "locator": "Livro I, caps. 1–10 (a leitura de Mateolo; Razão, Retidão e Justiça; resposta aos detratores das mulheres)",
+      "locator": "Livro I, caps. 1–10 e 27 (a leitura de Mateolo; Razão, Retidão e Justiça; resposta aos detratores; a instrução das meninas)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
         "source": "Divisão em livros e capítulos, conferida em sumários de traduções (2026-12-21)",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.chan.reflections.intro",
+      "bookId": "book.chan.reflections",
+      "locator": "introdução e notas aos capítulos estudados",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Existência, editora e ano conferidos em catálogos e páginas de editora pela web (2026-12-21); trecho específico não conferido",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.graham.two.li",
+      "bookId": "book.graham.two",
+      "locator": "capítulos sobre o princípio (li)",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Existência, editora e ano conferidos em catálogos e páginas de editora pela web (2026-12-21); trecho específico não conferido",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.deutsch.advaita.integral",
+      "bookId": "book.deutsch.advaita",
+      "locator": "capítulos sobre a superposição e os níveis de realidade",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Existência, editora e ano conferidos em catálogos e páginas de editora pela web (2026-12-21); trecho específico não conferido",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.lipner.face.integral",
+      "bookId": "book.lipner.face",
+      "locator": "capítulos sobre o si, o mundo e a crítica à ignorância",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Existência, editora e ano conferidos em catálogos e páginas de editora pela web (2026-12-21); trecho específico não conferido",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.newman.sister.intro",
+      "bookId": "book.newman.sister",
+      "locator": "introdução e primeiro capítulo",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Existência, editora e ano conferidos em catálogos e páginas de editora pela web (2026-12-21); trecho específico não conferido",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.descartes.meditacoes.m2",
+      "bookId": "book.descartes.meditacoes",
+      "locator": "Meditação Segunda (AT VII 23–34)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Paginação de referência Adam–Tannery; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.farabi.ihsa.2",
+      "bookId": "book.farabi.ihsa",
+      "locator": "capítulo sobre a ciência da lógica (cap. 2; numeração a conferir em edição)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Divisão em capítulos; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.suhrawardi.ishraq.1",
+      "bookId": "book.suhrawardi.ishraq",
+      "locator": "Parte I: a crítica às definições peripatéticas e as considerações da mente (discurso e parágrafos a conferir em edição)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Divisão em partes; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.tomas.st.1-13-2",
+      "bookId": "book.tomas.suma-teologica",
+      "locator": "I, q. 13, a. 2 (se algum nome se diz de Deus substancialmente)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "divisão em parte, questão e artigo, independente da edição",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F03 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }

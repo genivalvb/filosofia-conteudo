@@ -5,7 +5,7 @@ import json
 MOD="f03.m06"
 # ---------- u01
 uid=MOD+".u01"
-u01=U(MOD,1,"Problema: os universais",3,
+u01=U(MOD,1,"Problema: os universais",2,
 ["Formular as três perguntas de Porfírio como Boécio as transmite.","Mapear as principais respostas medievais.","Construir um argumento a favor de uma posição e enfrentar uma objeção."],
 r"""
 ### As perguntas
@@ -14,6 +14,7 @@ Na *Isagoge*, Porfírio menciona e deixa de lado três questões sobre gêneros 
 
 ### Um mapa de respostas
 
+- **a resposta que Boécio expõe** no comentário (e que atribui a Alexandre de Afrodísia): pela abstração, a mente considera à parte o que só existe nos sensíveis; gêneros e espécies subsistem nos sensíveis e são entendidos separadamente, e Boécio avisa que não decide por isso contra Platão;
 - **realismo forte**: há naturezas universais independentes da mente;
 - **realismo moderado** (associado a Tomás, seguindo Ibn Sīnā): a natureza existe nas coisas individualizada e, universalmente, só no intelecto;
 - **posição de Escoto**: natureza comum com unidade menor que a numérica, contraída por uma diferença individual (m04);
@@ -33,19 +34,23 @@ r"""
 ["O problema é sobre as coisas, sobre os conceitos ou sobre as palavras?","A semelhança explica o universal ou o pressupõe?"],
 [("ref.boecio.isagoge.1-10","REQUIRED","AVANCADA"),("ref.ockham.summa.1-14","REQUIRED","AVANCADA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Quais são as três perguntas?","Se subsistem, se são corpóreos, se estão separados das coisas."),("O que é realismo moderado?","A natureza existe individualizada nas coisas e como universal no intelecto."),("Que preço paga o nominalista?","Explicar por que o mesmo nome vale para coisas distintas.")],
-[READ(uid,"Reler Boécio sobre os universais",["ref.boecio.isagoge.1-10"],60,"Leia os capítulos indicados do comentário à Isagoge e reveja Ockham I.14–17."),
+[READ(uid,"Ler Boécio sobre os universais",["ref.boecio.isagoge.1-10"],60,"Leia os capítulos indicados do comentário à Isagoge e reveja Ockham I.14–17."),
  T(uid,2,"DEBATE","Montar o debate dos universais","Debate entre posições.","Confrontar posições com objeções.",
   "- Escreva uma fala para um realista, uma para um nominalista e uma réplica de cada.\n- Diga qual preço teórico lhe parece menor.\n- Registre no caderno como discordância.",60,["ref.boecio.isagoge.1-10","ref.ockham.summa.1-14"],"Debate registrado.","Confronto de posições.",["c13","c04"],RS("DISAGREEMENT"),pre(uid,1,P1)),
  AV(uid,3,60,2,["c04","c05"])])
 a01=A(uid,"Avaliação — Os universais",[
- SC(uid,1,"As perguntas sobre gêneros e espécies são formuladas por:",["Ockham","Porfírio, e comentadas por Boécio","Anselmo","Zhu Xi"],"b","Isagoge.",["c01"]),
+ SC(uid,1,"As perguntas sobre gêneros e espécies são formuladas por:",["Abelardo, sem fonte anterior","Porfírio, e comentadas por Boécio","Ockham, na Suma de lógica","Anselmo, no Proslógio"],"b","Isagoge.",["c01"]),
  SC(uid,2,"Dizer que universal é um signo predicável de muitos é posição associada a:",["Platão","Ockham","Śaṅkara","Saadia"],"b","Suma de lógica.",["c04"]),
- DQ(uid,3,"ARGUMENT_CONSTRUCTION","Defenda uma posição sobre os universais: enuncie a tese, apresente um argumento em forma padrão, formule a objeção mais forte e responda a ela. Use ao menos um autor do módulo.",
+ SC(uid,3,"Na posição que Boécio expõe, gêneros e espécies:",["Existem separados e são percebidos pelos sentidos","Subsistem nos sensíveis e são entendidos à parte por abstração","São apenas sons sem significado","Existem só na mente divina"],"b","Comentário à Isagoge, I.10–11.",["c04"],("INTERPRETATION",)),
+ DQ(uid,4,"AUTHOR_COMPARISON","Compare a posição que Boécio expõe e a de Ockham sobre os universais: o que existe fora da mente, o que a mente faz e uma dificuldade de cada posição. Indique o que é interpretação sua.",
+  ["Expõe a solução por abstração apresentada por Boécio.","Expõe o universal como signo em Ockham.","Aponta convergência e divergência com critério explícito.","Apresenta uma dificuldade de cada posição."],
+  "rub.comparacao","Não se pede escolher uma posição; avalia-se a fidelidade e o raciocínio.",["c07","c04"],("INTERPRETATION","CRITICAL_ANALYSIS")),
+ DQ(uid,5,"ARGUMENT_CONSTRUCTION","Defenda uma posição sobre os universais: enuncie a tese, apresente um argumento em forma padrão, formule a objeção mais forte e responda a ela. Use ao menos um autor do módulo.",
   ["Enuncia a tese com clareza.","Apresenta premissas e conclusão.","Formula uma objeção forte e responde.","Usa um autor com localizador."],
   "rub.argumento","Qualquer posição pode obter o nível máximo.",["c04","c05"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento",instr=INT)
 # ---------- u02
 uid=MOD+".u02"
-u02=U(MOD,2,"Problema: fé e razão (ensaio)",3,
+u02=U(MOD,2,"Problema: fé e razão (ensaio)",2,
 ["Comparar três modos de relacionar demonstração e revelação.","Distinguir o que cada autor atribui à razão.","Escrever um ensaio com tese própria sobre o problema."],
 r"""
 ### Um problema partilhado
@@ -58,7 +63,7 @@ Judeus, cristãos e muçulmanos herdaram a filosofia grega e textos tidos por re
 
 ### Cuidados
 
-Não reduzir a uma fila «racionalista → fideísta»: al-Ghazālī argumenta com rigor, e Tomás não submete a demonstração a um voto de autoridade no plano da filosofia. A tese de uma «dupla verdade», atribuída a leitores latinos de Averróis, não é a posição do *Discurso decisivo*.
+Não reduzir a uma fila «racionalista → fideísta»: al-Ghazālī argumenta com rigor, e para Tomás, a fé funciona como norma negativa externa: uma conclusão contrária a ela é falsa e o argumento não é demonstrativo, mas o erro deve ser mostrado com razões; discute-se quanto isso preserva a autonomia da filosofia. A tese de uma «dupla verdade», atribuída a leitores latinos de Averróis, não é a posição do *Discurso decisivo*.
 
 A questão pode ser posta sem pressupor crença: que autoridade, se alguma, pode limitar uma conclusão bem argumentada?
 """,
@@ -110,9 +115,9 @@ r"""
 - «Todas as pessoas do grupo G carecem da capacidade C.» Basta um caso de alguém de G com C para refutar a forma universal; resta a versão «em geral», que pede outro tipo de evidência.
 """,
 ["Um contraexemplo refuta uma generalização estatística?","Em que casos a autoridade é boa razão?","É anacrônico chamar um texto de 1405 de feminista?"],
-[("ref.pizan.cidade.1-1","REQUIRED","INTERMEDIARIA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.pizan.cidade.1-1","REQUIRED","INTERMEDIARIA")],
 [("Quais são as três damas?","Razão, Retidão e Justiça."),("Que dúvida abre o livro?","Se os autores que difamam as mulheres teriam razão contra a experiência da narradora."),("Que distinção responde à suposta inferioridade?","A entre natureza e falta de instrução.")],
-[READ(uid,"Ler o início do livro I",["ref.pizan.cidade.1-1"],70,"Leia os capítulos 1 a 10 do livro I e, se possível, o capítulo 27."),
+[READ(uid,"Ler o início do livro I",["ref.pizan.cidade.1-1"],70,"Leia os capítulos 1 a 10 e o capítulo 27 do livro I."),
  T(uid,2,"LOGIC_EXERCISE","Analisar a refutação da autoridade","Reconstrução de um argumento.","Distinguir bom e mau argumento de autoridade.",
   "- Reconstrua o argumento que leva a narradora à dúvida e a resposta de Razão.\n- Diga em que condições apelar a uma autoridade é razoável.\n- Registre no caderno como argumento.",45,["ref.pizan.cidade.1-1"],"Argumento reconstruído.","Avaliação do argumento de autoridade.",["c05","c13"],RS("ARGUMENT"),pre(uid,1,P1)),
  AV(uid,3,65,2,["c05","c13"])])

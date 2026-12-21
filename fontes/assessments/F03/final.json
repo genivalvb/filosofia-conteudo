@@ -462,11 +462,11 @@
           "options": [
             {
               "id": "a",
-              "text": "Excesso de lógica"
+              "text": "Excesso de inferência"
             },
             {
               "id": "b",
-              "text": "Falta de ritual"
+              "text": "Falta de cumprimento dos ritos"
             },
             {
               "id": "c",
@@ -474,7 +474,7 @@
             },
             {
               "id": "d",
-              "text": "Esquecimento das castas"
+              "text": "Esquecimento de vidas passadas"
             }
           ],
           "answerKey": [
@@ -749,9 +749,117 @@
           "reviewStatus": "IN_REVIEW"
         },
         {
+          "id": "q.f03.final.022",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Entre as fontes do conhecimento de Saadia está:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A opinião da maioria"
+            },
+            {
+              "id": "b",
+              "text": "A tradição confiável"
+            },
+            {
+              "id": "c",
+              "text": "A astrologia"
+            },
+            {
+              "id": "d",
+              "text": "O sonho"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Tratado introdutório.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.023",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Suhrawardī descreve o conhecimento que temos de nós mesmos como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inferido das ações"
+            },
+            {
+              "id": "b",
+              "text": "Obtido por definição"
+            },
+            {
+              "id": "c",
+              "text": "Presença do si a si mesmo, sem representação intermediária"
+            },
+            {
+              "id": "d",
+              "text": "Recebido por testemunho"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Conhecimento por presença.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 23,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.final.024",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Heloísa, na carta 2, sustenta que a culpa se mede:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pela lei civil"
+            },
+            {
+              "id": "b",
+              "text": "Pela disposição de quem age"
+            },
+            {
+              "id": "c",
+              "text": "Pelo dano resultante"
+            },
+            {
+              "id": "d",
+              "text": "Pela opinião pública"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Carta 2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 24,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
           "id": "q.f03.final.021",
           "type": "TEXT_INTERPRETATION",
-          "promptMarkdown": "Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Confissões* XI, caps. 14–20 (o que é o tempo).\n- (b) Ibn Sīnā, *Sobre a alma* I.1 (o homem suspenso).\n- (c) Suma I-II, q. 94, a. 2 (o primeiro preceito).\n- (d) Śaṅkara, introdução (a superposição).",
+          "promptMarkdown": "Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Confissões* XI, caps. 14–20 (o que é o tempo).\n- (b) Ibn Sīnā, *Sobre a alma* I.1 (o homem suspenso).\n- (c) Suma I-II, q. 94, a. 2 (o primeiro preceito).\n- (d) Śaṅkara, introdução (a superposição).\n- (e) Maimônides, *Guia* I.58–60 (conhecer por negações).\n- (f) Zhang Zai, *Inscrição do Ocidente* (o parentesco entre os seres).",
           "expectedPoints": [
             "Reconstrói com fidelidade o que a passagem afirma.",
             "Situa a passagem no argumento da obra.",

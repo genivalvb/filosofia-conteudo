@@ -56,8 +56,8 @@ r"""
  40,["ref.saadia.crencas.intro"],"Classificação registrada.","Análise das razões das próprias crenças.",["c02","c15"],RS("NOTE"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,3,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",25,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe o exercício."))])
 a01=A(uid,"Avaliação — Saadia Gaon",[
- SC(uid,1,"O *Livro das crenças e opiniões* foi escrito originalmente em:",["Hebraico bíblico","Judeo-árabe","Latim","Grego"],"b","Árabe em caracteres hebraicos.",["c01"]),
- MC(uid,2,"Quais das seguintes são fontes do conhecimento no tratado introdutório? Marque todas as corretas.",["Percepção dos sentidos","Inferência necessária","Sorte","Tradição confiável"],["a","b","d"],"São quatro, com a razão imediata.",["c02"]),
+ SC(uid,1,"O *Livro das crenças e opiniões* foi escrito originalmente em:",["Hebraico rabínico","Judeo-árabe","Aramaico","Grego"],"b","Árabe em caracteres hebraicos.",["c01"]),
+ MC(uid,2,"Quais das seguintes são fontes do conhecimento no tratado introdutório? Marque todas as corretas.",["Percepção dos sentidos","Inferência necessária","Opinião da maioria","Tradição confiável"],["a","b","d"],"São quatro, com a razão imediata.",["c02"]),
  SC(uid,3,"Concluir que há fogo ao ver fumaça é, para Saadia, exemplo de:",["Percepção direta do fogo","Inferência necessária","Tradição","Revelação"],"b","Conhecimento inferido.",["c04"]),
  SC(uid,4,"Segundo Saadia, a revelação é útil mesmo quando a razão pode alcançar a verdade porque:",["A razão é sempre enganosa","A investigação é longa e nem todos a completam, e a revelação dá a verdade desde o início","A revelação proíbe investigar","A razão só trata de números"],"b","Argumento do tratado introdutório.",["c03","c10"],("ARGUMENTATION",)),
  TF(uid,5,"Para Saadia, o testemunho transmitido dispensa todo exame da fonte.",False,"A tradição precisa ser confiável.",["c02"])],kind="OBJECTIVE",instr=OBJ)
@@ -87,7 +87,7 @@ Maimônides ilustra com alguém que só sabe que existe um navio e vai eliminand
 
 ### Objeções
 
-Negar pode informar? Se cada negação só exclui, não se chega a um conteúdo positivo; e a oração e a linguagem religiosa parecem pressupor mais do que isso. A tradição posterior, judaica e cristã (Tomás de Aquino, no módulo m04), discutiu essa posição.
+Negar pode informar? Se cada negação só exclui, não se chega a um conteúdo positivo; e a oração e a linguagem religiosa parecem pressupor mais do que isso. A tradição posterior discutiu essa posição; Tomás de Aquino a examina na *Suma teológica* I, q. 13, a. 2.
 """,
 [("atributo-acao","Atributo de ação","Predicado que descreve efeitos da atividade divina, não um estado da essência."),
  ("via-negativa","Via negativa","Conhecer por demonstrar o que não convém a Deus."),
@@ -99,7 +99,7 @@ r"""
 ["Uma descrição feita só de negações diz alguma coisa?",
  "A leitura figurada de um texto religioso é fidelidade ou afastamento do texto?",
  "Um autor que declara esconder parte do que pensa pode ser interpretado com segurança?"],
-[("ref.maimonides.guia.1-50","REQUIRED","AVANCADA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.maimonides.guia.1-50","REQUIRED","AVANCADA"),("ref.tomas.st.1-13-2","COMPLEMENTARY","AVANCADA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("A quem se dirige o Guia?","A quem conhece a lei e a filosofia e está perplexo sobre como conciliá-las."),
  ("Por que não afirmar atributos essenciais de Deus?","Porque introduziriam multiplicidade ou composição."),
  ("O que são atributos de ação?","Descrições dos efeitos, não de estados da essência."),
@@ -138,7 +138,7 @@ Maimônides também não pretende demonstrar a criação; procura mostrar que el
 
 ### O mal
 
-Em III.10–12, o mal é **privação**: não é algo que Deus produza por si, mas a falta de um bem (como a cegueira ou a ignorância). Há três tipos de males: os que decorrem de sermos seres materiais, sujeitos à geração e à corrupção; os que os seres humanos infligem uns aos outros; e os que cada um causa a si mesmo, que ele considera os mais numerosos. A tese da privação retoma uma linha que passa por Plotino e Agostinho (m01).
+Em III.10–12, o mal é **privação**: não é algo que Deus produza por si, mas a falta de um bem (como a cegueira ou a ignorância). Há três tipos de males: os que decorrem de sermos seres materiais, sujeitos à geração e à corrupção; os que os seres humanos infligem uns aos outros; e os que cada um causa a si mesmo, que ele considera os mais numerosos. A tese também está em Plotino e em Agostinho (m01); a Maimônides ela chega pela filosofia árabe de matriz aristotélica e neoplatônica, sem dependência conhecida de Agostinho.
 """,
 [("criacao-eternidade","Criação e eternidade","Disputa sobre se o mundo começou ou existe desde sempre."),
  ("demonstracao-limite","Limite da demonstração","Tese de que certas questões não admitem prova decisiva em nenhum sentido."),
@@ -150,7 +150,7 @@ r"""
 ["É legítimo preferir uma tese que não se pode demonstrar? Com que razões?",
  "A analogia do menino da ilha atinge os argumentos atuais sobre a origem do universo?",
  "A tese da privação explica o sofrimento intenso?"],
-[("ref.maimonides.guia.2-13","REQUIRED","AVANCADA"),("ref.maimonides.guia.3-10","REQUIRED","INTERMEDIARIA"),("ref.boecio.consolacao.5","COMPLEMENTARY","INTERMEDIARIA"),("ref.marenbon.medieval.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.maimonides.guia.2-13","REQUIRED","AVANCADA"),("ref.maimonides.guia.3-10","REQUIRED","INTERMEDIARIA"),("ref.boecio.consolacao.5","COMPLEMENTARY","INTERMEDIARIA"),("ref.adamson.islamico.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Quais são as três opiniões de II.13?","Criação do nada, formação de matéria eterna e eternidade do mundo."),
  ("Que erro II.17 aponta?","Inferir o modo de origem a partir das propriedades da coisa já formada."),
  ("Maimônides diz ter demonstrado a criação?","Não; sustenta que é possível e preferível."),

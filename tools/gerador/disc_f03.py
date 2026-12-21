@@ -11,11 +11,11 @@ def shuffle(q):
     return q
 dump('disciplines/F03/discipline.json',{"fileType":"discipline","discipline":{
  "id":"disc.f03","code":"F03","axisId":"axis.i","title":"Filosofia Medieval",
- "syllabus":"Patrística, Agostinho e Boécio. Filosofia no mundo islâmico: falsafa e kalām, al-Fārābī, o debate de Bagdá sobre lógica e gramática, Ibn Sīnā, al-Ghazālī, Ibn Rushd e Suhrawardī. Filosofia judaica: Saadia Gaon e Maimônides. Escolástica latina: Anselmo e Gaunilo, Heloísa e Abelardo, Hildegarda de Bingen, Tomás de Aquino, Duns Escoto, Ockham e a lógica da suposição e das consequências. Vedānta (Śaṅkara e Rāmānuja) e neoconfucionismo Song. Problemas transversais: universais, fé e razão, e Christine de Pizan.",
+ "syllabus":"Patrística, Agostinho e Boécio. Filosofia no mundo islâmico: falsafa e kalām, al-Fārābī, o debate de Bagdá sobre lógica e gramática, Ibn Sīnā, al-Ghazālī, Ibn Rushd e Suhrawardī. Filosofia judaica: Saadia Gaon e Maimônides. Escolástica latina: Anselmo e Gaunilo, Heloísa e Abelardo, Hildegarda de Bingen, Tomás de Aquino, Duns Escoto, Ockham e a lógica da suposição e das consequências. Vedānta (Śaṅkara e Rāmānuja) e neoconfucionismo Song (li, qi, investigação das coisas e Zhang Zai). Problemas transversais: universais, fé e razão, e Christine de Pizan.",
  "generalObjectives":["Conhecer os problemas, autores e tradições filosóficas do período a partir das fontes primárias, sem reduzi-lo à filosofia latina.","Interpretar com fidelidade textos de gêneros diversos (tratado, questão disputada, diálogo, carta, visão, comentário).","Comparar posições entre tradições sobre problemas comuns, indicando o que se sabe e o que se discute sobre transmissão e influência."],
  "specificObjectives":["Reconstruir argumentos de Agostinho, Boécio, Ibn Sīnā, al-Ghazālī, Ibn Rushd, Maimônides, Anselmo e Tomás.","Explicar o debate sobre lógica e linguagem em Bagdá e a teoria escolástica da suposição e das consequências.","Comparar Śaṅkara e Rāmānuja e explicar li, qi e a investigação das coisas.","Discutir os universais e a relação entre razão e revelação com tese própria.","Escrever um ensaio de 1.000 a 1.500 palavras com tese, fontes e resposta a objeções."],
  "competencyIds":["comp.c01","comp.c02","comp.c03","comp.c04","comp.c07","comp.c10"],
- "levelRange":[1,3],"estimatedHours":120,
+ "levelRange":[1,2],"estimatedHours":120,
  "traditions":["Patrística latina","Islâmica (falsafa, kalām, iluminacionismo)","Judaica","Escolástica latina","Indiana (Vedānta)","Chinesa (neoconfucionismo)","Humanismo tardo-medieval"],
  "approvalCriteria":"Domínio (MASTERED) de todas as unidades conforme ASSESSMENT_FRAMEWORK §6.2, aprovação no ensaio (f03.m06.u02: nível mínimo 2 em cada critério e média mínima 2,5 na rubrica de ensaio, por autoavaliação, ADR-021) e aprovação na avaliação final: mínimo de 70% nas questões objetivas e, na questão de interpretação, nível mínimo 2 em cada critério e média mínima 2,5.",
  "sequence":3,"reviewStatus":ST,"modules":[]}})
@@ -38,7 +38,7 @@ qs=[
  S(10,"Para Abelardo, o pecado está:",["No dano causado","No consentimento","Na inclinação","No costume"],"b","*Conhece-te a ti mesmo*, I.",["c03"]),
  S(11,"A primeira via de Tomás parte:",["Da definição de Deus","Do movimento","Da revelação","Da consciência moral"],"b","Suma I, q. 2, a. 3.",["c03"]),
  S(12,"Em «homem é uma espécie», segundo Ockham, o termo «homem» tem suposição:",["Pessoal","Simples","Material","Imprópria"],"b","*Suma de lógica* I.64.",["c05"]),
- S(13,"Para Śaṅkara, a ignorância se manifesta sobretudo como:",["Superposição do não si sobre o si e inversamente","Falta de ritual","Excesso de lógica","Esquecimento das castas"],"a","Introdução do *Brahmasūtrabhāṣya*.",["c03"]),
+ S(13,"Para Śaṅkara, a ignorância se manifesta sobretudo como:",["Superposição do não si sobre o si e inversamente","Falta de cumprimento dos ritos","Excesso de inferência","Esquecimento de vidas passadas"],"a","Introdução do *Brahmasūtrabhāṣya*.",["c03"]),
  S(14,"Rāmānuja sustenta que o mundo e as almas:",["São ilusão","São reais e qualificam Brahman","Precedem Brahman","São um só agregado"],"b","Viśiṣṭādvaita.",["c07"]),
  S(15,"No vocabulário neoconfuciano, o padrão que faz cada coisa ser o que é chama-se:",["Qi","Li","Ren","Wu wei"],"b","Par li–qi.",["c04","c02"]),
  S(16,"Qual agrupamento está correto?",["al-Fārābī e Saadia: escolástica latina","Ibn Sīnā e Ibn Rushd: falsafa; Anselmo e Tomás: escolástica latina","Śaṅkara: neoconfucionismo","Zhu Xi: Vedānta"],"b","Tradições do módulo.",["c02","c01"]),
@@ -46,7 +46,10 @@ qs=[
  S(18,"Christine de Pizan responde à difamação das mulheres sobretudo:",["Recusando todo argumento","Examinando a autoridade, apresentando exemplos e distinguindo natureza e instrução","Apelando só à fé","Silenciando"],"b","*Cidade das damas*, I.",["c05","c03"],("ARGUMENTATION",)),
  S(19,"A noção de ente unívoco é defendida por:",["Duns Escoto","Gaunilo","Suhrawardī","Heloísa"],"a","*Ordinatio* I, d. 3.",["c04"]),
  S(20,"Um critério prudente para afirmar influência de um autor sobre outro é:",["Bastar a semelhança das teses","Haver evidência de acesso ao texto, citação ou transmissão","Serem da mesma religião","Terem vivido em séculos diferentes"],"b","Comparar não é o mesmo que demonstrar dependência.",["c07","c01"],("CRITICAL_ANALYSIS",)),
- DQ(uid,21,"TEXT_INTERPRETATION","Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Confissões* XI, caps. 14–20 (o que é o tempo).\n- (b) Ibn Sīnā, *Sobre a alma* I.1 (o homem suspenso).\n- (c) Suma I-II, q. 94, a. 2 (o primeiro preceito).\n- (d) Śaṅkara, introdução (a superposição).",
+ S(22,"Entre as fontes do conhecimento de Saadia está:",["A tradição confiável","O sonho","A opinião da maioria","A astrologia"],"a","Tratado introdutório.",["c02"]),
+ S(23,"Suhrawardī descreve o conhecimento que temos de nós mesmos como:",["Obtido por definição","Presença do si a si mesmo, sem representação intermediária","Inferido das ações","Recebido por testemunho"],"b","Conhecimento por presença.",["c09"]),
+ S(24,"Heloísa, na carta 2, sustenta que a culpa se mede:",["Pelo dano resultante","Pela disposição de quem age","Pela lei civil","Pela opinião pública"],"b","Carta 2.",["c03"],("INTERPRETATION",)),
+ DQ(uid,21,"TEXT_INTERPRETATION","Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Confissões* XI, caps. 14–20 (o que é o tempo).\n- (b) Ibn Sīnā, *Sobre a alma* I.1 (o homem suspenso).\n- (c) Suma I-II, q. 94, a. 2 (o primeiro preceito).\n- (d) Śaṅkara, introdução (a superposição).\n- (e) Maimônides, *Guia* I.58–60 (conhecer por negações).\n- (f) Zhang Zai, *Inscrição do Ocidente* (o parentesco entre os seres).",
   ["Reconstrói com fidelidade o que a passagem afirma.","Situa a passagem no argumento da obra.","Apresenta uma leitura debatida sem tratá-la como consenso.","Usa localizadores e distingue texto de interpretação."],
   "rub.interpretacao","Qualquer leitura fundamentada pode obter o nível máximo; não se avalia adesão a doutrinas.",["c03","c04"],("INTERPRETATION","CRITICAL_ANALYSIS"))]
 fin=A(uid,"Avaliação final — Filosofia Medieval",[shuffle(q) for q in qs],kind="MIXED",rubric="rub.interpretacao",instr="Avaliação final da disciplina, cobrindo os seis módulos. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva a interpretação de texto; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",scope=("DISCIPLINE","disc.f03"))
@@ -56,7 +59,7 @@ c["femaleAuthoredBooks"]+=["book.heloisa.cartas","book.hildegarda.scivias","book
 c["notes"]=c["notes"].replace("Lotes F01, F07 e F02.","Lotes F01, F07, F02 e F03.")+" Em F03, Heloísa (autoria da correspondência debatida), Hildegarda e Christine de Pizan contam para D-8."
 dump('curation.json',c)
 # ---------- estudo aprofundado: acrescentado a cada unidade antes da avaliação (carga horária, CURRICULUM §5)
-SEC={"ref.adamson.islamico.integral","ref.marenbon.medieval.integral","ref.vannorden.retomar.integral"}
+SEC={"ref.adamson.islamico.integral","ref.marenbon.medieval.integral","ref.chan.reflections.intro","ref.graham.two.li","ref.deutsch.advaita.integral","ref.lipner.face.integral","ref.newman.sister.intro"}
 for i in range(1,7):
     rel=f'disciplines/F03/modules/m{i:02d}.json'; m=json.load(open(ROOT+'/'+rel))
     for u in m["module"]["units"]:
