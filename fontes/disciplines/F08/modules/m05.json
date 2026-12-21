@@ -1,0 +1,1013 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f08.m05",
+    "title": "Fontes do conhecimento",
+    "description": "Percepção, testemunho e razão.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f08.m05.u01",
+        "title": "Percepção: Merleau-Ponty",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Situar a fenomenologia da percepção.",
+          "Explicar a crítica ao empirismo e ao intelectualismo.",
+          "Explicar o papel do corpo."
+        ],
+        "theoryMarkdown": "### Voltar às coisas\n\nNo prefácio da *Fenomenologia da percepção*, Merleau-Ponty retoma Husserl: descrever a experiência antes de explicá-la. O mundo está «já aí» antes da reflexão.\n\n### Dois adversários\n\nAo **empirismo**, que compõe a percepção de sensações soltas, e ao **intelectualismo**, que a faz juízo de um entendimento, opõe a percepção como acesso de um **corpo** situado a um campo com figura, fundo e sentido.\n\n### Para a epistemologia\n\nA percepção deixa de ser só premissa para inferências: é o solo em que verdade e dúvida ganham sentido. Discute-se como isso se relaciona com a justificação.",
+        "concepts": [
+          {
+            "id": "concept.f08.descricao-fenomenologica",
+            "term": "Descrição fenomenológica",
+            "definitionMarkdown": "Descrever o vivido antes das explicações teóricas."
+          },
+          {
+            "id": "concept.f08.corpo-proprio",
+            "term": "Corpo próprio",
+            "definitionMarkdown": "O corpo como sujeito situado da percepção."
+          }
+        ],
+        "examplesMarkdown": "- Reconhecer um rosto de um só golpe, sem somar traços um a um.",
+        "reflectionQuestions": [
+          "Descrever pode justificar?",
+          "O que um corpo sabe que uma frase não diz?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.merleau.fenomenologia.prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m05.u01.01",
+            "promptMarkdown": "Que dois adversários há?",
+            "answerHintMarkdown": "Empirismo e intelectualismo."
+          },
+          {
+            "id": "rp.f08.m05.u01.02",
+            "promptMarkdown": "Qual é o papel do corpo?",
+            "answerHintMarkdown": "Sujeito situado da percepção."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Percepção: Merleau-Ponty",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prefácio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.merleau.fenomenologia.prefacio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Explicar um conceito a partir do texto",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Explique «o mundo já aí» com um exemplo próprio.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.merleau.fenomenologia.prefacio",
+              "ref.descartes.meditacoes.m2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.merleau.fenomenologia.prefacio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m05.u02",
+        "title": "Testemunho: Hume e Reid",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar a posição redutiva atribuída a Hume.",
+          "Explicar os princípios de veracidade e credulidade de Reid.",
+          "Comparar."
+        ],
+        "theoryMarkdown": "### A questão\n\nQuase tudo o que sabemos, das datas ao formato dos continentes, vem de outros. O testemunho é fonte própria ou depende de percepção e inferência?\n\n### Hume\n\nNa seção sobre os milagres, afirma que a confiança no testemunho vem da **experiência** da conformidade usual entre relatos e fatos; o sábio proporciona a crença à evidência. Daí a leitura **redutivista**.\n\n### Reid\n\nSustenta que há em nós uma disposição a falar a verdade (**veracidade**) e outra a confiar no que dizem (**credulidade**), que a experiência corrige, mas não cria. É a matriz do **antirredutivismo**.",
+        "concepts": [
+          {
+            "id": "concept.f08.reducionismo-testemunho",
+            "term": "Reducionismo sobre o testemunho",
+            "definitionMarkdown": "A justificação pelo testemunho deriva de outras fontes."
+          },
+          {
+            "id": "concept.f08.credulidade",
+            "term": "Princípio de credulidade",
+            "definitionMarkdown": "Disposição a confiar, anterior à verificação."
+          }
+        ],
+        "examplesMarkdown": "- Uma criança aprende o próprio aniversário sem poder conferir o registro.",
+        "reflectionQuestions": [
+          "É possível verificar por si tudo o que se ouve?",
+          "Confiança sem prova é ingenuidade?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.reid.inquiry.6-24",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.4-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.testemunho.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m05.u02.01",
+            "promptMarkdown": "Que diz a leitura redutiva de Hume?",
+            "answerHintMarkdown": "A confiança se apoia na experiência."
+          },
+          {
+            "id": "rp.f08.m05.u02.02",
+            "promptMarkdown": "Que princípios Reid propõe?",
+            "answerHintMarkdown": "Veracidade e credulidade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Testemunho: Hume e Reid",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a seção indicada de Reid (e, se quiser, a seção X da Investigação de Hume).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.reid.inquiry.6-24"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Hume e Reid",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare a origem da confiança nos dois e um caso que favoreça cada um.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.reid.inquiry.6-24",
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.reid.inquiry.6-24"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.testemunho.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m05.u03",
+        "title": "Coady: o testemunho como fonte",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Reconstruir a crítica de Coady ao redutivismo.",
+          "Avaliar o argumento.",
+          "Aplicar a fontes atuais."
+        ],
+        "theoryMarkdown": "### A crítica\n\nCoady argumenta que o projeto de justificar o testemunho pela observação individual falha: a observação de cada um é curta demais, e até descrever o que se observou usa uma linguagem aprendida de outros.\n\n### A alternativa\n\nO testemunho é fonte **fundamental** de evidência, ao lado de percepção, memória e inferência, o que não impede desconfiar quando há razões.\n\n### Hoje\n\nEm redes com muitas fontes anônimas, a questão é que sinais derrubam a confiança inicial.",
+        "concepts": [
+          {
+            "id": "concept.f08.fonte-fundamental",
+            "term": "Fonte fundamental",
+            "definitionMarkdown": "Fonte de justificação que não se reduz a outras."
+          },
+          {
+            "id": "concept.f08.derrotador",
+            "term": "Derrotador",
+            "definitionMarkdown": "Razão que anula ou enfraquece uma justificação."
+          }
+        ],
+        "examplesMarkdown": "- Aceito a direção dada por um morador, a menos que ele pareça brincar ou a rua contradiga o que disse.",
+        "reflectionQuestions": [
+          "Que derrotadores valem para uma mensagem anônima?",
+          "A desconfiança geral é praticável?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.coady.testimony.reducao",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.reid.inquiry.6-24",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.testemunho.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m05.u03.01",
+            "promptMarkdown": "Por que a redução falha, para Coady?",
+            "answerHintMarkdown": "A base individual é insuficiente e dependente de outros."
+          },
+          {
+            "id": "rp.f08.m05.u03.02",
+            "promptMarkdown": "O que é um derrotador?",
+            "answerHintMarkdown": "Razão contra a justificação."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Coady: o testemunho como fonte",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo sobre a redução.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.coady.testimony.reducao"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a crítica",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o argumento de Coady em premissas e a resposta de um redutivista.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.coady.testimony.reducao",
+              "ref.reid.inquiry.6-24"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.coady.testimony.reducao"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.testemunho.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m05.u04",
+        "title": "Injustiça testemunhal: Fricker",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Definir injustiça testemunhal.",
+          "Explicar o papel do preconceito.",
+          "Relacionar ética e epistemologia."
+        ],
+        "theoryMarkdown": "### Um dano como sujeito que conhece\n\nFricker chama de **injustiça testemunhal** o caso em que alguém recebe menos credibilidade do que merece por causa de um **preconceito** do ouvinte, sobretudo ligado à identidade. A pessoa é lesada na sua capacidade de dar conhecimento.\n\n### A virtude corretiva\n\nPropõe uma virtude do ouvinte: perceber e compensar a influência do preconceito no juízo de credibilidade.\n\n### Limites do conceito\n\nNem toda descrença é injustiça: é preciso que o déficit venha do preconceito. Fricker também trata de uma injustiça **hermenêutica**, quando faltam conceitos para compreender a própria experiência.",
+        "concepts": [
+          {
+            "id": "concept.f08.injustica-testemunhal",
+            "term": "Injustiça testemunhal",
+            "definitionMarkdown": "Credibilidade diminuída por preconceito."
+          },
+          {
+            "id": "concept.f08.justica-testemunhal",
+            "term": "Justiça testemunhal",
+            "definitionMarkdown": "Virtude de corrigir o preconceito no juízo de credibilidade."
+          }
+        ],
+        "examplesMarkdown": "- Um relato técnico é ignorado numa reunião e aceito quando repetido por outra pessoa, sem que nada mude no conteúdo.",
+        "reflectionQuestions": [
+          "Como distinguir descrença justificada de preconceituosa?",
+          "Ouvir bem é um dever epistêmico, moral ou ambos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.fricker.injustice.testemunhal",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.coady.testimony.reducao",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.testemunho.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m05.u04.01",
+            "promptMarkdown": "O que é injustiça testemunhal?",
+            "answerHintMarkdown": "Perda de credibilidade por preconceito."
+          },
+          {
+            "id": "rp.f08.m05.u04.02",
+            "promptMarkdown": "Que virtude a corrige?",
+            "answerHintMarkdown": "A justiça testemunhal."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m05.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m05.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Injustiça testemunhal: Fricker",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a introdução e o primeiro capítulo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.fricker.injustice.testemunhal"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u04.t02",
+            "type": "REFLECTION",
+            "title": "Analisar um caso",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Descreva um caso (sem identificar pessoas) e verifique se cumpre a definição.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.fricker.injustice.testemunhal",
+              "ref.coady.testimony.reducao"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.fricker.injustice.testemunhal"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.testemunho.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m05.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m05.u05",
+        "title": "A razão: a priori e necessidade em Kripke",
+        "level": 3,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Distinguir a priori de necessário.",
+          "Apresentar os exemplos de Kripke.",
+          "Comparar com Kant."
+        ],
+        "theoryMarkdown": "### Duas distinções\n\n**A priori/a posteriori** diz respeito a como se conhece; **necessário/contingente**, a como as coisas poderiam ser. Kant ligava necessidade e a priori (F04).\n\n### Kripke\n\nSustenta que há verdades **necessárias a posteriori**, como identidades descobertas empiricamente (Héspero é Fósforo), e **contingentes a priori**, como a frase sobre o comprimento do metro padrão dita por quem usou a barra para fixar a referência de «um metro».\n\n### Debate\n\nA tese depende de sua teoria dos nomes como **designadores rígidos** e é discutida.",
+        "concepts": [
+          {
+            "id": "concept.f08.a-priori-necessario",
+            "term": "A priori e necessário",
+            "definitionMarkdown": "Distinção entre modo de conhecer e modo de ser."
+          },
+          {
+            "id": "concept.f08.designador-rigido",
+            "term": "Designador rígido",
+            "definitionMarkdown": "Termo que designa o mesmo em toda situação possível em que designa."
+          }
+        ],
+        "examplesMarkdown": "- Descobrir que dois nomes nomeiam o mesmo planeta exige observação, mas o planeta não poderia ser outro que ele mesmo.",
+        "reflectionQuestions": [
+          "O que a observação descobre quando descobre uma identidade?",
+          "A distinção atinge Kant?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kripke.naming.apriori",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.crp.introducao",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m05.u05.01",
+            "promptMarkdown": "Que perguntam as duas distinções?",
+            "answerHintMarkdown": "Como se conhece e como poderia ser."
+          },
+          {
+            "id": "rp.f08.m05.u05.02",
+            "promptMarkdown": "Exemplo de necessário a posteriori?",
+            "answerHintMarkdown": "Héspero é Fósforo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m05.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m05.u05.t01",
+            "type": "READING",
+            "title": "Ler a fonte: A razão: a priori e necessidade em Kripke",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a primeira conferência.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kripke.naming.apriori"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u05.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Cruzar as duas distinções",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Monte um quadro com as quatro combinações e um exemplo ou dificuldade para cada.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kripke.naming.apriori",
+              "ref.kant.crp.introducao"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c07"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u05.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kripke.naming.apriori"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m05.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m05.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m05.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

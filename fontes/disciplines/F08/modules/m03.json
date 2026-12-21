@@ -1,0 +1,872 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f08.m03",
+    "title": "Justificação",
+    "description": "Fundacionismo, coerentismo, confiabilismo, internalismo e virtudes.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f08.m03.u01",
+        "title": "Fundacionismo",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Formular o problema do regresso.",
+          "Explicar a ideia de crença básica.",
+          "Distinguir versões fortes e moderadas."
+        ],
+        "theoryMarkdown": "### O regresso\n\nSe toda crença justificada se apoia em outra, temos um regresso, um círculo ou um fim. O **fundacionismo** sustenta que há um fim: crenças **básicas**, justificadas sem inferência de outras.\n\n### Versões\n\nA versão forte exige que as básicas sejam infalíveis ou indubitáveis (modelo cartesiano). Versões moderadas pedem apenas justificação não inferencial e admitem revisão. Chisholm analisou o **diretamente evidente**, como estados presentes do próprio sujeito.\n\n### Dificuldade\n\nDas poucas crenças infalíveis é difícil reconstruir o mundo; e se as básicas podem falhar, pergunta-se o que as torna justificadas.",
+        "concepts": [
+          {
+            "id": "concept.f08.crenca-basica",
+            "term": "Crença básica",
+            "definitionMarkdown": "Justificada sem ser inferida de outras crenças."
+          },
+          {
+            "id": "concept.f08.regresso-epistemico",
+            "term": "Regresso epistêmico",
+            "definitionMarkdown": "Cada razão pede outra razão."
+          }
+        ],
+        "examplesMarkdown": "- «Parece-me ver vermelho» foi proposto como básico; «há um carro vermelho ali» vai além.",
+        "reflectionQuestions": [
+          "Há crenças que dispensam razões?",
+          "A versão moderada responde ao cético?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.chisholm.theory.fundamentos",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.fundacionismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m03.u01.01",
+            "promptMarkdown": "O que é uma crença básica?",
+            "answerHintMarkdown": "Uma justificada sem inferência."
+          },
+          {
+            "id": "rp.f08.m03.u01.02",
+            "promptMarkdown": "Qual a diferença entre forte e moderado?",
+            "answerHintMarkdown": "Exigência ou não de infalibilidade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Fundacionismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo de Chisholm sobre o diretamente evidente.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.chisholm.theory.fundamentos"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Construir o argumento do regresso",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o argumento do regresso em premissas e aponte cada saída.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.chisholm.theory.fundamentos",
+              "ref.descartes.meditacoes.m2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.chisholm.theory.fundamentos"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.fundacionismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m03.u02",
+        "title": "Coerentismo",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar a justificação por coerência.",
+          "Reconstruir a crítica à crença básica.",
+          "Examinar o problema do isolamento."
+        ],
+        "theoryMarkdown": "### A alternativa\n\nO **coerentismo** nega que haja crenças básicas: uma crença se justifica por sua posição num **sistema** coerente, onde as relações são de apoio mútuo, explicação e consistência. BonJour defendeu uma versão elaborada (e mais tarde a abandonou).\n\n### Contra o dado\n\nSe uma experiência justifica por ter conteúdo que afirma algo, ela própria parece precisar de justificação; se não afirma nada, como apoiaria uma crença? Eis o **dilema** contra as fundações.\n\n### O isolamento\n\nUm sistema coerente pode estar desligado do mundo, como uma fantasia bem construída. O coerentista precisa dar lugar à observação sem torná-la fundamento.",
+        "concepts": [
+          {
+            "id": "concept.f08.coerentismo",
+            "term": "Coerentismo",
+            "definitionMarkdown": "Justificação pela integração num sistema coerente."
+          },
+          {
+            "id": "concept.f08.isolamento",
+            "term": "Objeção do isolamento",
+            "definitionMarkdown": "Coerência sem contato com o mundo não basta."
+          }
+        ],
+        "examplesMarkdown": "- Um detetive aceita um depoimento porque se encaixa com pistas que, por sua vez, o depoimento ajuda a explicar.",
+        "reflectionQuestions": [
+          "Apoio mútuo é o mesmo que círculo vicioso?",
+          "Como a observação entra num sistema coerente?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.bonjour.structure.regresso",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.chisholm.theory.fundamentos",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.coerencia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m03.u02.01",
+            "promptMarkdown": "O que justifica, para o coerentista?",
+            "answerHintMarkdown": "A coerência do sistema."
+          },
+          {
+            "id": "rp.f08.m03.u02.02",
+            "promptMarkdown": "O que é o isolamento?",
+            "answerHintMarkdown": "Sistema coerente sem ligação com o mundo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Coerentismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos indicados de BonJour.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.bonjour.structure.regresso"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar fundações e coerência",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare as duas respostas ao regresso e a principal dificuldade de cada.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bonjour.structure.regresso",
+              "ref.chisholm.theory.fundamentos"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bonjour.structure.regresso"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.coerencia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m03.u03",
+        "title": "Confiabilismo",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar a tese de Goldman sobre justificação.",
+          "Aplicar a noção de processo confiável.",
+          "Examinar contraexemplos."
+        ],
+        "theoryMarkdown": "### Olhar para o processo\n\nGoldman propõe que uma crença é justificada quando resulta de um **processo cognitivo confiável**, que tende a produzir crenças verdadeiras: percepção em boas condições, memória, inferência correta, e não adivinhação ou desejo.\n\n### Sem acesso\n\nO sujeito não precisa saber que o processo é confiável. Isso acomoda crianças e animais.\n\n### Problemas\n\nUm **clarividente** confiável que nada sabe sobre seu poder parece não ter crença justificada (caso de BonJour). Uma vítima do gênio enganador parece justificada com processos não confiáveis. E qual é o tipo de processo relevante (**problema da generalidade**)?",
+        "concepts": [
+          {
+            "id": "concept.f08.confiabilismo",
+            "term": "Confiabilismo",
+            "definitionMarkdown": "Justificação pela confiabilidade do processo que produz a crença."
+          },
+          {
+            "id": "concept.f08.generalidade",
+            "term": "Problema da generalidade",
+            "definitionMarkdown": "Cada crença resulta de processos descritíveis em muitos tipos, com confiabilidades diferentes."
+          }
+        ],
+        "examplesMarkdown": "- Um termômetro confiável indica certo sem saber que é confiável; a analogia ajuda e engana.",
+        "reflectionQuestions": [
+          "O clarividente está justificado?",
+          "Que tipo de processo é «ver um pássaro de longe, ao entardecer»?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.goldman.justified.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.bonjour.structure.regresso",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.confiabilismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m03.u03.01",
+            "promptMarkdown": "O que torna uma crença justificada?",
+            "answerHintMarkdown": "Ter sido produzida por processo confiável."
+          },
+          {
+            "id": "rp.f08.m03.u03.02",
+            "promptMarkdown": "O que é o problema da generalidade?",
+            "answerHintMarkdown": "Saber qual tipo de processo avaliar."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Confiabilismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Goldman.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.goldman.justified.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar com casos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique a tese ao clarividente e à vítima do enganador e diga o que cada caso pressiona (suficiência ou necessidade).\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.goldman.justified.integral",
+              "ref.bonjour.structure.regresso"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.goldman.justified.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.confiabilismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m03.u04",
+        "title": "Internalismo, externalismo e virtudes",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Distinguir internalismo e externalismo.",
+          "Apresentar a proposta de Sosa.",
+          "Avaliar o que cada posição capta."
+        ],
+        "theoryMarkdown": "### Dentro ou fora\n\nO **internalismo** exige que o que justifica esteja acessível ao sujeito; o **externalismo** admite fatores que ele pode ignorar, como a confiabilidade.\n\n### A jangada e a pirâmide\n\nSosa usa as imagens de Neurath e do edifício para opor coerentismo e fundacionismo e sugere olhar para as **virtudes intelectuais**: disposições estáveis que, em certo ambiente, levam à verdade. A crença se avalia pela excelência de quem crê.\n\n### Balanço\n\nCada lado capta uma exigência: responsabilidade pelas próprias razões e contato efetivo com a verdade.",
+        "concepts": [
+          {
+            "id": "concept.f08.internalismo",
+            "term": "Internalismo",
+            "definitionMarkdown": "O que justifica é acessível ao sujeito."
+          },
+          {
+            "id": "concept.f08.virtude-intelectual",
+            "term": "Virtude intelectual",
+            "definitionMarkdown": "Disposição estável e apta a alcançar a verdade."
+          }
+        ],
+        "examplesMarkdown": "- Um arqueiro acerta por habilidade, não por sorte: a imagem das virtudes.",
+        "reflectionQuestions": [
+          "Posso ser responsável por uma crença falsa sem culpa?",
+          "Que virtudes intelectuais você reconhece?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sosa.raft.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.goldman.justified.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.confiabilismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m03.u04.01",
+            "promptMarkdown": "Que separa internalismo e externalismo?",
+            "answerHintMarkdown": "A exigência de acesso às razões."
+          },
+          {
+            "id": "rp.f08.m03.u04.02",
+            "promptMarkdown": "Que propõe Sosa?",
+            "answerHintMarkdown": "Avaliar pela virtude intelectual."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m03.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m03.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Internalismo, externalismo e virtudes",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Sosa.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sosa.raft.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u04.t02",
+            "type": "REFLECTION",
+            "title": "Situar-se no debate",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Diga o que exigiria de uma crença sua para chamá-la justificada e que posição isso aproxima.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sosa.raft.integral",
+              "ref.goldman.justified.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sosa.raft.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.confiabilismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m03.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f08.m03.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m03.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

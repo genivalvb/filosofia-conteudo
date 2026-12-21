@@ -1,0 +1,885 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f08.m04",
+    "title": "Gettier e respostas",
+    "description": "Gettier, teoria causal, rastreamento da verdade, Zagzebski e o ensaio sobre o ceticismo.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f08.m04.u01",
+        "title": "O problema de Gettier",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Enunciar a análise tripartite.",
+          "Reconstruir um caso de Gettier.",
+          "Identificar o papel da sorte."
+        ],
+        "theoryMarkdown": "### A análise\n\nS sabe que p se: p é verdadeira, S crê que p, e S está justificado em crer. Gettier (1963) argumenta que as três condições **não bastam**.\n\n### Os casos\n\nSmith tem boas razões para crer que Jones conseguirá o emprego e que Jones tem dez moedas no bolso; infere que **quem conseguirá o emprego tem dez moedas no bolso**. Na verdade, quem consegue é Smith, que, sem saber, também tem dez moedas. A conclusão é verdadeira e justificada, mas não parece conhecida.\n\n### O que o caso supõe\n\nQue se pode ter justificação para uma falsidade e que a justificação se transmite pela dedução. A verdade chega por **sorte**.",
+        "concepts": [
+          {
+            "id": "concept.f08.analise-tripartite",
+            "term": "Análise tripartite",
+            "definitionMarkdown": "Crença verdadeira justificada como definição de conhecimento."
+          },
+          {
+            "id": "concept.f08.caso-gettier",
+            "term": "Caso de Gettier",
+            "definitionMarkdown": "Crença verdadeira e justificada que acerta por sorte."
+          }
+        ],
+        "examplesMarkdown": "- Um relógio parado marca a hora certa duas vezes por dia; quem olha nesse instante acerta (exemplo associado a Russell).",
+        "reflectionQuestions": [
+          "Qual das premissas de Gettier se poderia recusar?",
+          "Acertar por sorte é compatível com saber?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.gettier.jtb.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.platao.teeteto.201-210",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.conhecimento.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m04.u01.01",
+            "promptMarkdown": "Quais são as três condições?",
+            "answerHintMarkdown": "Verdade, crença, justificação."
+          },
+          {
+            "id": "rp.f08.m04.u01.02",
+            "promptMarkdown": "O que os casos mostram?",
+            "answerHintMarkdown": "Que não são suficientes."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: O problema de Gettier",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Gettier.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.gettier.jtb.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Construir um caso novo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Invente um caso com a mesma estrutura e mostre onde entra a sorte.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.gettier.jtb.integral",
+              "ref.platao.teeteto.201-210"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.gettier.jtb.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.conhecimento.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m04.u02",
+        "title": "A teoria causal",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Expor a condição causal de Goldman.",
+          "Aplicá-la a percepção e memória.",
+          "Examinar os celeiros falsos."
+        ],
+        "theoryMarkdown": "### A proposta\n\nGoldman (1967) sugere que, para saber empiricamente que p, o **fato** de p deve estar ligado à crença por uma cadeia causal apropriada: percepção, memória ou inferência que reconstrói a cadeia.\n\n### Alcance\n\nIsso explica vários casos em que a verdade não tem relação com a crença. Não se aplica de modo óbvio à matemática.\n\n### Celeiros falsos\n\nNuma região cheia de fachadas de celeiro, alguém vê o único celeiro real. A causa é a certa, mas parece sorte. O caso, discutido por Goldman depois, sugere exigir capacidade de **discriminar** alternativas relevantes.",
+        "concepts": [
+          {
+            "id": "concept.f08.condicao-causal",
+            "term": "Condição causal",
+            "definitionMarkdown": "O fato conhecido deve causar, de modo apropriado, a crença."
+          },
+          {
+            "id": "concept.f08.alternativas-relevantes",
+            "term": "Alternativas relevantes",
+            "definitionMarkdown": "Saber exige excluir as possibilidades de erro pertinentes na situação."
+          }
+        ],
+        "examplesMarkdown": "- Vejo o vaso porque há um vaso; se há um holograma na frente de um vaso escondido, a cadeia falha.",
+        "reflectionQuestions": [
+          "O que torna uma cadeia «apropriada»?",
+          "O ambiente pode tirar o conhecimento de quem vê certo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.goldman.causal.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.gettier.jtb.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.conhecimento.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m04.u02.01",
+            "promptMarkdown": "Que condição Goldman acrescenta ou substitui?",
+            "answerHintMarkdown": "A ligação causal apropriada."
+          },
+          {
+            "id": "rp.f08.m04.u02.02",
+            "promptMarkdown": "Que desafio trazem os celeiros?",
+            "answerHintMarkdown": "Causa certa e acerto por sorte."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: A teoria causal",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de 1967.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.goldman.causal.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Aplicar a condição",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique a condição a um caso de Gettier e ao dos celeiros.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.goldman.causal.integral",
+              "ref.gettier.jtb.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.goldman.causal.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.conhecimento.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m04.u03",
+        "title": "Rastrear a verdade: Nozick",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Enunciar as condições contrafactuais.",
+          "Aplicá-las a casos.",
+          "Entender o preço: a negação do fechamento."
+        ],
+        "theoryMarkdown": "### Condições\n\nAlém de crença verdadeira, Nozick pede: se p fosse falsa, S **não** creria que p (**sensibilidade**); e, se p continuasse verdadeira em circunstâncias próximas, S continuaria a crer (**aderência**). O método de formação da crença também conta.\n\n### Contra o cético\n\nSei que tenho mãos: se não tivesse (por um acidente comum), não creria que tenho. Mas não sei que não sou um cérebro numa cuba: se fosse, continuaria crendo que não sou.\n\n### Preço\n\nLogo, o conhecimento **não é fechado** sob implicação conhecida. Muitos tomam isso como razão para recusar a análise.",
+        "concepts": [
+          {
+            "id": "concept.f08.sensibilidade",
+            "term": "Sensibilidade",
+            "definitionMarkdown": "Se p fosse falsa, não se creria que p."
+          },
+          {
+            "id": "concept.f08.aderencia",
+            "term": "Aderência",
+            "definitionMarkdown": "Nas circunstâncias próximas em que p é verdadeira, continua-se a crer."
+          }
+        ],
+        "examplesMarkdown": "- Um alarme sensível não toca quando não há fumaça; um que toca sempre acerta por acaso quando há.",
+        "reflectionQuestions": [
+          "Vale a pena abandonar o fechamento para responder ao cético?",
+          "O que são circunstâncias «próximas»?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nozick.explanations.conhecimento",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.moore.proof.final",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.ceticismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m04.u03.01",
+            "promptMarkdown": "O que é sensibilidade?",
+            "answerHintMarkdown": "Se fosse falso, não se creria."
+          },
+          {
+            "id": "rp.f08.m04.u03.02",
+            "promptMarkdown": "Que princípio Nozick recusa?",
+            "answerHintMarkdown": "O fechamento."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Rastrear a verdade: Nozick",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a parte sobre conhecimento do capítulo 3.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nozick.explanations.conhecimento"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar as condições",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique sensibilidade e aderência a três crenças suas.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nozick.explanations.conhecimento",
+              "ref.moore.proof.final"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nozick.explanations.conhecimento"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.ceticismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m04.u04",
+        "title": "Gettier é inescapável? Ensaio sobre o ceticismo",
+        "level": 3,
+        "estimatedMinutes": 695,
+        "learningObjectives": [
+          "Reconstruir o argumento de Zagzebski.",
+          "Avaliar respostas ao problema.",
+          "Escrever um ensaio sobre o ceticismo e a possibilidade do conhecimento."
+        ],
+        "theoryMarkdown": "### A receita\n\nZagzebski (1994) argumenta que, enquanto a condição acrescentada à crença verdadeira **não garantir** a verdade, é possível montar um contraexemplo: tome-se uma crença que a satisfaça e seja falsa por má sorte; depois, acrescente-se boa sorte que a torne verdadeira.\n\n### Saídas\n\nExigir garantia (e arriscar o ceticismo); admitir que algum acerto com sorte é conhecimento; ou desistir de definir e tratar o conhecimento como noção primitiva (via defendida por Williamson, não estudada aqui).\n\n### O ensaio\n\nEntre 1.000 e 1.500 palavras, sobre o ceticismo e a possibilidade do conhecimento. Qualquer posição é aceita; avaliam-se a reconstrução dos argumentos e a resposta a objeções.",
+        "concepts": [
+          {
+            "id": "concept.f08.dupla-sorte",
+            "term": "Dupla sorte",
+            "definitionMarkdown": "Má sorte seguida de boa sorte na receita dos contraexemplos."
+          },
+          {
+            "id": "concept.f08.garantia",
+            "term": "Condição que garante a verdade",
+            "definitionMarkdown": "Saída que bloqueia os casos ao exigir mais da crença."
+          }
+        ],
+        "examplesMarkdown": "- Um diagnóstico bem fundado erra por um exame trocado, mas o paciente tem, por outra razão, a doença diagnosticada.",
+        "reflectionQuestions": [
+          "Que saída lhe parece menos custosa?",
+          "Definir é necessário para compreender?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.zagzebski.gettier.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.gettier.jtb.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sexto.hp.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.conhecimento.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m04.u04.01",
+            "promptMarkdown": "Qual é a receita de Zagzebski?",
+            "answerHintMarkdown": "Má sorte e depois boa sorte."
+          },
+          {
+            "id": "rp.f08.m04.u04.02",
+            "promptMarkdown": "Que custo tem exigir garantia?",
+            "answerHintMarkdown": "Aproximar-se do ceticismo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m04.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m04.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Gettier é inescapável? Ensaio sobre o ceticismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Zagzebski.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.zagzebski.gettier.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u04.t02",
+            "type": "ESSAY",
+            "title": "Ensaio: o ceticismo e a possibilidade do conhecimento",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva um ensaio de 1.000 a 1.500 palavras, com tese, argumentos, objeção forte e resposta, citando ao menos duas leituras da disciplina.\n- Registre no caderno.",
+            "estimatedMinutes": 240,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.zagzebski.gettier.integral",
+              "ref.gettier.jtb.integral",
+              "ref.sexto.hp.1",
+              "ref.descartes.meditacoes.m1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c13",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.zagzebski.gettier.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.conhecimento.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m04.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 240,
+            "prerequisites": [
+              {
+                "id": "task.f08.m04.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m04.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
   "course": {
     "id": "course.jornada",
     "title": "Filosofia — Jornada do Pensamento",
-    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03 e F04).",
+    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03, F04 e F08).",
     "disclaimer": "Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."
   },
   "axes": [
@@ -29,9 +29,10 @@
       "description": "As grandes áreas da filosofia estudadas por problemas: lógica, conhecimento, ser, ação e vida política.",
       "sequence": 3,
       "disciplineIds": [
-        "disc.f07"
+        "disc.f07",
+        "disc.f08"
       ],
-      "reviewStatus": "APPROVED"
+      "reviewStatus": "IN_REVIEW"
     }
   ],
   "competencies": [
@@ -163,9 +164,24 @@
     "disc.f07",
     "disc.f02",
     "disc.f03",
-    "disc.f04"
+    "disc.f04",
+    "disc.f08"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f08.from-f07",
+      "subjectId": "disc.f08",
+      "requiresId": "disc.f07",
+      "strength": "STRONG",
+      "rationale": "A análise de argumentos epistemológicos supõe a lógica (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f08.from-f04",
+      "subjectId": "disc.f08",
+      "requiresId": "disc.f04",
+      "strength": "RECOMMENDED",
+      "rationale": "Ceticismo, racionalismo e empirismo modernos (CURRICULUM §4)."
+    },
     {
       "id": "prq.f04.from-f02",
       "subjectId": "disc.f04",

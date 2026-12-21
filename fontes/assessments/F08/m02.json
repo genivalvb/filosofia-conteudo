@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f08",
+  "assessments": [
+    {
+      "id": "asmt.f08.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m02.u01"
+      },
+      "title": "Avaliação — O ceticismo pirrônico",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ceticismo de Sexto caracteriza-se por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "suspender o juízo e continuar investigando"
+            },
+            {
+              "id": "b",
+              "text": "afirmar que nada pode ser conhecido"
+            },
+            {
+              "id": "c",
+              "text": "negar as aparências"
+            },
+            {
+              "id": "d",
+              "text": "aceitar a opinião da maioria como certa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "HP I.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«A porque B; B porque C; C porque A.» Isso cai no modo da:",
+          "options": [
+            {
+              "id": "a",
+              "text": "reciprocidade (círculo)"
+            },
+            {
+              "id": "b",
+              "text": "divergência"
+            },
+            {
+              "id": "c",
+              "text": "relatividade"
+            },
+            {
+              "id": "d",
+              "text": "hipótese"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Modos de Agripa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para o pirrônico, seguir as aparências na vida prática não exige afirmar como as coisas são por natureza.",
+          "answerKey": true,
+          "explanationMarkdown": "Critério de ação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer «sei que nada se sabe» seria, para essa posição:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a sua tese central"
+            },
+            {
+              "id": "b",
+              "text": "um dogma que o cético evita afirmar"
+            },
+            {
+              "id": "c",
+              "text": "uma conclusão demonstrada"
+            },
+            {
+              "id": "d",
+              "text": "um dos modos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Diferença entre ceticismo e dogmatismo negativo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m02.u02"
+      },
+      "title": "Avaliação — A dúvida cartesiana e o desafio externo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A dúvida de Descartes difere do pirronismo porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "aceita os sentidos como certos"
+            },
+            {
+              "id": "b",
+              "text": "recusa qualquer argumento"
+            },
+            {
+              "id": "c",
+              "text": "é um passo de método em busca de fundamento"
+            },
+            {
+              "id": "d",
+              "text": "pretende permanecer na suspensão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Finalidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento da cuba, na forma dada, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma indução"
+            },
+            {
+              "id": "b",
+              "text": "válido, e a disputa recai sobre as premissas"
+            },
+            {
+              "id": "c",
+              "text": "inválido, porque é sobre cérebros"
+            },
+            {
+              "id": "d",
+              "text": "uma definição de verdade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Modus tollens com fechamento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Negar o princípio de fechamento é uma das respostas possíveis ao argumento cético.",
+          "answerKey": true,
+          "explanationMarkdown": "Dretske e outros seguiram essa via.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento do sonho atinge primeiro:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a validade do silogismo"
+            },
+            {
+              "id": "b",
+              "text": "a existência do próprio pensamento"
+            },
+            {
+              "id": "c",
+              "text": "as verdades de aritmética"
+            },
+            {
+              "id": "d",
+              "text": "a confiança em que percebo agora o que parece estar diante de mim"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Med. I.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m02.u03"
+      },
+      "title": "Avaliação — Hume e o problema da indução",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Justificar a indução pelo seu sucesso passado é problemático porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sucesso é demonstrativo"
+            },
+            {
+              "id": "b",
+              "text": "usa a própria indução"
+            },
+            {
+              "id": "c",
+              "text": "o passado não existe"
+            },
+            {
+              "id": "d",
+              "text": "Hume nega que algo tenha funcionado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Circularidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u03.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Hume, a passagem do observado ao não observado é demonstrativa.",
+          "answerKey": false,
+          "explanationMarkdown": "O contrário é concebível.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que o costume é o grande guia da vida humana:",
+          "options": [
+            {
+              "id": "a",
+              "text": "explica como inferimos, sem fornecer demonstração"
+            },
+            {
+              "id": "b",
+              "text": "nega que as pessoas façam inferências"
+            },
+            {
+              "id": "c",
+              "text": "prova que o futuro repete o passado"
+            },
+            {
+              "id": "d",
+              "text": "transforma hábito em relação de ideias"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Seção V.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma leitura debatida de Hume pergunta se ele:",
+          "options": [
+            {
+              "id": "a",
+              "text": "aceitava o silogismo"
+            },
+            {
+              "id": "b",
+              "text": "foi anterior a Aristóteles"
+            },
+            {
+              "id": "c",
+              "text": "é um cético sobre toda razoabilidade ou redefine o que é crer razoavelmente"
+            },
+            {
+              "id": "d",
+              "text": "escreveu ou não a Investigação"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Controvérsia interpretativa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m02.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m02.u04"
+      },
+      "title": "Avaliação — Moore e Wittgenstein: o que não se põe em dúvida",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m02.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Moore sustenta que as premissas da sua prova:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são hipóteses duvidosas"
+            },
+            {
+              "id": "b",
+              "text": "foram demonstradas pela física"
+            },
+            {
+              "id": "c",
+              "text": "são conhecidas, mesmo sem demonstração"
+            },
+            {
+              "id": "d",
+              "text": "não implicam a conclusão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Final da conferência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A imagem das dobradiças indica que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nada pode ser dito sobre mãos"
+            },
+            {
+              "id": "b",
+              "text": "a lógica é falsa"
+            },
+            {
+              "id": "c",
+              "text": "a dúvida só faz sentido apoiada em certezas que não põe em questão ali"
+            },
+            {
+              "id": "d",
+              "text": "toda crença deve ser demonstrada antes de agir"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "§§ 341–343.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Wittgenstein, é possível duvidar de tudo ao mesmo tempo sem perder o sentido da dúvida.",
+          "answerKey": false,
+          "explanationMarkdown": "A dúvida supõe certeza.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u04.004",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Explique a estratégia de Moore e a de Wittgenstein e diga qual responde melhor ao argumento cético, considerando uma objeção.",
+          "expectedPoints": [
+            "Expõe a prova de Moore.",
+            "Expõe a ideia das dobradiças com cautela interpretativa.",
+            "Relaciona ambas ao argumento cético.",
+            "Considera uma objeção."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

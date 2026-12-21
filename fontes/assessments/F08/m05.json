@@ -1,0 +1,705 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f08",
+  "assessments": [
+    {
+      "id": "asmt.f08.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m05.u01"
+      },
+      "title": "Avaliação — Percepção: Merleau-Ponty",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Merleau-Ponty, a fenomenologia começa por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "deduzir o mundo de um axioma"
+            },
+            {
+              "id": "b",
+              "text": "medir sensações isoladas"
+            },
+            {
+              "id": "c",
+              "text": "descrever a experiência vivida"
+            },
+            {
+              "id": "d",
+              "text": "negar a percepção"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Prefácio.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Contra o intelectualismo, ele sustenta que perceber:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa o corpo"
+            },
+            {
+              "id": "b",
+              "text": "não envolve sentido algum"
+            },
+            {
+              "id": "c",
+              "text": "não é primeiramente julgar"
+            },
+            {
+              "id": "d",
+              "text": "é o mesmo que demonstrar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Crítica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A crítica de Merleau-Ponty ao empirismo recusa que a percepção seja mera soma de sensações.",
+          "answerKey": true,
+          "explanationMarkdown": "Figura e fundo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma questão que um epistemólogo poderia levantar é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se o prefácio tem moedas"
+            },
+            {
+              "id": "b",
+              "text": "como a descrição da percepção se relaciona com razões para crer"
+            },
+            {
+              "id": "c",
+              "text": "se Husserl escreveu silogismos"
+            },
+            {
+              "id": "d",
+              "text": "se há corpos em geometria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ponte entre abordagens.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m05.u02"
+      },
+      "title": "Avaliação — Testemunho: Hume e Reid",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Reid, a disposição a confiar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é sempre irracional"
+            },
+            {
+              "id": "b",
+              "text": "não existe"
+            },
+            {
+              "id": "c",
+              "text": "nasce só depois de verificações"
+            },
+            {
+              "id": "d",
+              "text": "precede a experiência, que depois a corrige"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "6, 24.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento redutivista tem a forma:",
+          "options": [
+            {
+              "id": "a",
+              "text": "confio porque observei que relatos assim costumam ser verdadeiros"
+            },
+            {
+              "id": "b",
+              "text": "confio porque a frase é coerente"
+            },
+            {
+              "id": "c",
+              "text": "confio porque é dever confiar em qualquer um"
+            },
+            {
+              "id": "d",
+              "text": "não confio porque nada se sabe"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Redução à indução.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma objeção ao redutivismo é que ninguém observou por si mesmo uma base suficiente de relatos confirmados.",
+          "answerKey": true,
+          "explanationMarkdown": "Objeção de Coady, entre outros.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O antirredutivismo não precisa sustentar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "há um direito inicial de confiar"
+            },
+            {
+              "id": "b",
+              "text": "o testemunho é fonte própria"
+            },
+            {
+              "id": "c",
+              "text": "a experiência corrige a confiança"
+            },
+            {
+              "id": "d",
+              "text": "todo relato deve ser aceito apesar de razões contrárias"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Alcance.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m05.u03"
+      },
+      "title": "Avaliação — Coady: o testemunho como fonte",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um argumento de Coady contra a redução é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a observação individual não basta e já depende de outros"
+            },
+            {
+              "id": "b",
+              "text": "Hume não escreveu sobre relatos"
+            },
+            {
+              "id": "c",
+              "text": "o testemunho é sempre verdadeiro"
+            },
+            {
+              "id": "d",
+              "text": "a percepção não existe"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Crítica central.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Tratar o testemunho como fonte fundamental implica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma confiança inicial que razões contrárias podem derrubar"
+            },
+            {
+              "id": "b",
+              "text": "que a memória não conta"
+            },
+            {
+              "id": "c",
+              "text": "que só peritos podem testemunhar"
+            },
+            {
+              "id": "d",
+              "text": "que nunca se deve duvidar"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Posição.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um derrotador, no caso de um relato, seria:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o assunto interessar ao ouvinte"
+            },
+            {
+              "id": "b",
+              "text": "descobrir que o informante não estava lá"
+            },
+            {
+              "id": "c",
+              "text": "o relato ser gramatical"
+            },
+            {
+              "id": "d",
+              "text": "a frase ser curta"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Noção.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Aceitar o antirredutivismo obriga a abandonar a verificação de fontes.",
+          "answerKey": false,
+          "explanationMarkdown": "Derrotadores continuam a valer.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m05.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m05.u04"
+      },
+      "title": "Avaliação — Injustiça testemunhal: Fricker",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m05.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Há injustiça testemunhal, no sentido de Fricker, quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "qualquer relato é posto em dúvida"
+            },
+            {
+              "id": "b",
+              "text": "o preconceito do ouvinte reduz a credibilidade dada a quem fala"
+            },
+            {
+              "id": "c",
+              "text": "não há ouvinte"
+            },
+            {
+              "id": "d",
+              "text": "o falante mente e é descoberto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Definição.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um juiz descrê de uma testemunha porque documentos a contradizem. Pela definição, isso:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é redutivismo"
+            },
+            {
+              "id": "b",
+              "text": "é injustiça hermenêutica"
+            },
+            {
+              "id": "c",
+              "text": "é injustiça testemunhal"
+            },
+            {
+              "id": "d",
+              "text": "não é, por si, injustiça testemunhal"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O déficit não vem de preconceito.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O conceito une uma questão sobre conhecimento a uma questão ética.",
+          "answerKey": true,
+          "explanationMarkdown": "Epistemologia social.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u04.004",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Explique a injustiça testemunhal, um caso que a ilustra, um que não se enquadra e uma dificuldade de aplicação.",
+          "expectedPoints": [
+            "Define com precisão.",
+            "Dá um caso pertinente.",
+            "Dá um contraste.",
+            "Discute uma dificuldade."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m05.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m05.u05"
+      },
+      "title": "Avaliação — A razão: a priori e necessidade em Kripke",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m05.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«A priori» qualifica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o modo de conhecer uma verdade"
+            },
+            {
+              "id": "b",
+              "text": "o número de pessoas que a aceitam"
+            },
+            {
+              "id": "c",
+              "text": "o fato de ela não poder ser falsa"
+            },
+            {
+              "id": "d",
+              "text": "a idade da frase"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Distinção.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Héspero é Fósforo» é, para Kripke:",
+          "options": [
+            {
+              "id": "a",
+              "text": "necessária e conhecida só pela lógica"
+            },
+            {
+              "id": "b",
+              "text": "falsa"
+            },
+            {
+              "id": "c",
+              "text": "contingente e a priori"
+            },
+            {
+              "id": "d",
+              "text": "necessária e conhecida a posteriori"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Exemplo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Kripke, toda verdade necessária é conhecida a priori.",
+          "answerKey": false,
+          "explanationMarkdown": "Há necessárias a posteriori.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u05.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A tese do necessário a posteriori apoia-se em que os nomes:",
+          "options": [
+            {
+              "id": "a",
+              "text": "designam rigidamente o mesmo objeto em situações possíveis"
+            },
+            {
+              "id": "b",
+              "text": "abreviam sempre descrições variáveis"
+            },
+            {
+              "id": "c",
+              "text": "não designam nada"
+            },
+            {
+              "id": "d",
+              "text": "mudam de referência a cada uso"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Designação rígida.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

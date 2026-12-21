@@ -1,0 +1,862 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f08.m02",
+    "title": "Ceticismo antigo e moderno",
+    "description": "Pirronismo, dúvida cartesiana, indução e as respostas de Moore e Wittgenstein.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f08.m02.u01",
+        "title": "O ceticismo pirrônico",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Descrever o caminho cético até a suspensão.",
+          "Reconstruir um dos modos.",
+          "Avaliar a objeção de que não se pode viver sem crenças."
+        ],
+        "theoryMarkdown": "### Uma atitude\n\nPara Sexto Empírico, o cético **continua investigando**. Opõe a cada argumento um argumento de igual força (equipolência), chega à **suspensão do juízo** (*epochē*) e a ela se segue a tranquilidade.\n\n### Os modos\n\nOs **modos** de Agripa resumem estratégias: divergência, regresso ao infinito, relatividade, hipótese e reciprocidade. Quem oferece uma razão precisa de outra; parar por decreto é hipótese; voltar ao começo é círculo.\n\n### Viver\n\nO pirrônico diz seguir as aparências, a natureza, os costumes e as artes, sem afirmar que as coisas são por natureza assim ou assado. Discute-se se isso dispensa toda crença.",
+        "concepts": [
+          {
+            "id": "concept.f08.epoche",
+            "term": "Suspensão do juízo",
+            "definitionMarkdown": "Não afirmar nem negar diante de razões equipolentes."
+          },
+          {
+            "id": "concept.f08.trilema-agripa",
+            "term": "Regresso, hipótese e círculo",
+            "definitionMarkdown": "Três maneiras de uma justificação falhar."
+          }
+        ],
+        "examplesMarkdown": "- «Por que confia no mapa?» «Porque o editor é sério.» «E por que confia no editor?» O regresso começa.",
+        "reflectionQuestions": [
+          "Suspender o juízo é também uma posição?",
+          "O cético pode argumentar sem crer nas premissas?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sexto.hp.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.ceticismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m02.u01.01",
+            "promptMarkdown": "O que se segue à equipolência?",
+            "answerHintMarkdown": "A suspensão do juízo."
+          },
+          {
+            "id": "rp.f08.m02.u01.02",
+            "promptMarkdown": "Que três falhas o regresso põe?",
+            "answerHintMarkdown": "Infinito, hipótese arbitrária e círculo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: O ceticismo pirrônico",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia, no livro I das Hipotiposes, a definição do ceticismo, os modos de Agripa e a resposta sobre como o cético vive.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sexto.hp.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Aplicar o regresso",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escolha uma crença sua e conduza três passos de «por quê», indicando onde caem infinito, hipótese ou círculo.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sexto.hp.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sexto.hp.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.ceticismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m02.u02",
+        "title": "A dúvida cartesiana e o desafio externo",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Reconstruir os argumentos do sonho e do engano.",
+          "Formular o argumento cético contemporâneo.",
+          "Identificar o princípio de fechamento."
+        ],
+        "theoryMarkdown": "### A primeira meditação\n\nDescartes (F04) usa a dúvida como método: os sentidos enganam às vezes; não há marcas certas que distingam vigília e sonho; um enganador poderoso poderia fazer-me errar até no que parece evidente.\n\n### A forma atual\n\nUma versão contemporânea: (1) não sei que não sou um cérebro numa cuba estimulado artificialmente; (2) se sei que tenho mãos, e sei que isso implica não ser tal cérebro, sei que não sou; logo (3) não sei que tenho mãos.\n\n### O fechamento\n\nA premissa 2 usa o **fechamento** do conhecimento sob implicação conhecida. Respostas podem negar a premissa 1, negar o fechamento ou dizer que o padrão de «saber» muda com o contexto.",
+        "concepts": [
+          {
+            "id": "concept.f08.duvida-metodica",
+            "term": "Dúvida metódica",
+            "definitionMarkdown": "Suspender o que admite a menor razão de dúvida, para achar fundamento."
+          },
+          {
+            "id": "concept.f08.fechamento",
+            "term": "Fechamento epistêmico",
+            "definitionMarkdown": "Se sei p e sei que p implica q, posso saber q."
+          }
+        ],
+        "examplesMarkdown": "- Quem sabe que há uma zebra no cercado sabe que não é uma mula pintada? (caso usado na literatura sobre o fechamento).",
+        "reflectionQuestions": [
+          "Qual premissa do argumento você examinaria primeiro?",
+          "A dúvida metódica é o mesmo que o ceticismo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.descartes.meditacoes.m1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sexto.hp.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.ceticismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m02.u02.01",
+            "promptMarkdown": "Para que Descartes duvida?",
+            "answerHintMarkdown": "Para encontrar um fundamento firme."
+          },
+          {
+            "id": "rp.f08.m02.u02.02",
+            "promptMarkdown": "Que diz o fechamento?",
+            "answerHintMarkdown": "O conhecimento se transmite por implicação conhecida."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: A dúvida cartesiana e o desafio externo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a Meditação Primeira.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.descartes.meditacoes.m1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Avaliar o argumento cético",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Verifique a validade do argumento e diga qual premissa recusaria e a que custo.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.descartes.meditacoes.m1",
+              "ref.sexto.hp.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.descartes.meditacoes.m1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.ceticismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m02.u03",
+        "title": "Hume e o problema da indução",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Reconstruir o argumento sobre a inferência a partir da experiência.",
+          "Explicar o papel do hábito.",
+          "Examinar respostas."
+        ],
+        "theoryMarkdown": "### A pergunta\n\nQue razão temos para esperar que o não observado se pareça com o observado? Hume distingue raciocínios sobre **relações de ideias** e sobre **questões de fato**.\n\n### O argumento\n\nNenhuma demonstração obriga o curso da natureza a continuar igual, pois o contrário é concebível. E um argumento a partir da experiência já **supõe** a semelhança entre futuro e passado: apelar a ele para justificá-la é andar em círculo.\n\n### O hábito\n\nQuem nos leva a inferir é o **costume**. Isso descreve o que fazemos; discute-se se Hume conclui que não temos razão alguma ou redefine o que é ser razoável.\n\n### Ligação\n\nA lógica indutiva foi tratada em F07; aqui pergunta-se o que a justificaria.",
+        "concepts": [
+          {
+            "id": "concept.f08.inducao-problema",
+            "term": "Problema da indução",
+            "definitionMarkdown": "Dificuldade de justificar a passagem do observado ao não observado."
+          },
+          {
+            "id": "concept.f08.costume",
+            "term": "Costume",
+            "definitionMarkdown": "Hábito que leva a mente a esperar a conjunção repetida."
+          }
+        ],
+        "examplesMarkdown": "- «O método funcionou até hoje, logo funcionará»: a justificação usa o próprio método.",
+        "reflectionQuestions": [
+          "A probabilidade resolve o problema?",
+          "Descrever um hábito é justificar uma crença?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.investigacao.4-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.conhecimento.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m02.u03.01",
+            "promptMarkdown": "Por que não há demonstração?",
+            "answerHintMarkdown": "O contrário é concebível."
+          },
+          {
+            "id": "rp.f08.m02.u03.02",
+            "promptMarkdown": "O que move a inferência?",
+            "answerHintMarkdown": "O costume."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m02.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m02.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Hume e o problema da indução",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções IV e V da Investigação.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o dilema",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o dilema (demonstração ou experiência) e uma resposta possível a cada ramo.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.conhecimento.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m02.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f08.m02.u04",
+        "title": "Moore e Wittgenstein: o que não se põe em dúvida",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Reconstruir a prova de Moore.",
+          "Explicar a imagem das dobradiças.",
+          "Comparar as duas respostas ao cético."
+        ],
+        "theoryMarkdown": "### Moore\n\nMoore ergue uma mão e depois a outra: «aqui está uma mão, e aqui outra»; logo, existem coisas exteriores. Sustenta que as premissas são **conhecidas**, ainda que não possa demonstrá-las, e que a conclusão se segue.\n\n### Wittgenstein\n\nEm *Da certeza*, sugere que dizer «sei que isto é uma mão» é estranho: certas proposições funcionam como **dobradiças** sobre as quais giram a dúvida e a investigação. Duvidar de tudo não seria sequer duvidar.\n\n### Comparar\n\nMoore responde ao cético afirmando conhecimento; Wittgenstein desloca a questão: essas certezas não são objeto de justificação. A interpretação das dobradiças é muito debatida.",
+        "concepts": [
+          {
+            "id": "concept.f08.prova-moore",
+            "term": "Prova de Moore",
+            "definitionMarkdown": "Do conhecimento de coisas particulares à existência do mundo exterior."
+          },
+          {
+            "id": "concept.f08.dobradicas",
+            "term": "Proposições-dobradiça",
+            "definitionMarkdown": "Certezas que estão na base do jogo de duvidar e justificar."
+          }
+        ],
+        "examplesMarkdown": "- Para conferir se um documento é falso, preciso não duvidar, no mesmo ato, de que sei ler.",
+        "reflectionQuestions": [
+          "A prova de Moore é circular?",
+          "Uma certeza sem justificação é arbitrária?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.moore.proof.final",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.wittgenstein.certeza.dobradicas",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.ceticismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f08.m02.u04.01",
+            "promptMarkdown": "Qual é a prova de Moore?",
+            "answerHintMarkdown": "Há duas mãos; logo há coisas exteriores."
+          },
+          {
+            "id": "rp.f08.m02.u04.02",
+            "promptMarkdown": "O que é uma dobradiça?",
+            "answerHintMarkdown": "Uma certeza sobre a qual giram as dúvidas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f08.m02.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f08.m02.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Moore e Wittgenstein: o que não se põe em dúvida",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a parte final da conferência de Moore e os parágrafos indicados de Da certeza.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.moore.proof.final",
+              "ref.wittgenstein.certeza.dobradicas"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u04.t02",
+            "type": "COMPARISON",
+            "title": "Comparar duas respostas ao cético",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare Moore e Wittgenstein quanto ao estatuto de «aqui está uma mão».\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.moore.proof.final",
+              "ref.wittgenstein.certeza.dobradicas"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.moore.proof.final",
+              "ref.wittgenstein.certeza.dobradicas"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.ceticismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f08.m02.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f08.m02.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f08.m02.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

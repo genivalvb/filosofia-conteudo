@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f08",
+  "assessments": [
+    {
+      "id": "asmt.f08.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m04.u01"
+      },
+      "title": "Avaliação — O problema de Gettier",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os casos de Gettier pretendem mostrar que as três condições:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não são suficientes para o conhecimento"
+            },
+            {
+              "id": "b",
+              "text": "não são necessárias, nenhuma delas"
+            },
+            {
+              "id": "c",
+              "text": "valem só para a matemática"
+            },
+            {
+              "id": "d",
+              "text": "são contraditórias"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Alvo do artigo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No caso das moedas, a crença de Smith é verdadeira porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Smith contou as próprias moedas"
+            },
+            {
+              "id": "b",
+              "text": "ninguém foi contratado"
+            },
+            {
+              "id": "c",
+              "text": "Jones foi contratado"
+            },
+            {
+              "id": "d",
+              "text": "o próprio Smith, contratado, tem dez moedas, o que ele ignora"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Estrutura do caso.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Gettier precisa supor que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a dedução nunca transmite justificação"
+            },
+            {
+              "id": "b",
+              "text": "conhecimento não implica verdade"
+            },
+            {
+              "id": "c",
+              "text": "toda justificação é infalível"
+            },
+            {
+              "id": "d",
+              "text": "é possível estar justificado em crer uma falsidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Pressupostos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Exigir justificação infalível bloquearia os casos, ao preço de deixar quase nada contando como conhecimento.",
+          "answerKey": true,
+          "explanationMarkdown": "Custo da saída.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m04.u02"
+      },
+      "title": "Avaliação — A teoria causal",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m04.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A teoria causal exige que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sujeito conheça a teoria"
+            },
+            {
+              "id": "b",
+              "text": "p seja uma verdade matemática"
+            },
+            {
+              "id": "c",
+              "text": "a crença seja infalível"
+            },
+            {
+              "id": "d",
+              "text": "o fato de p esteja causalmente ligado à crença de modo apropriado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Goldman 1967.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso dos celeiros falsos é um problema porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "há ligação causal correta e, ainda assim, o acerto parece sorte"
+            },
+            {
+              "id": "b",
+              "text": "o sujeito não vê nada"
+            },
+            {
+              "id": "c",
+              "text": "não há celeiro nenhum"
+            },
+            {
+              "id": "d",
+              "text": "a crença é falsa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ambiente enganoso.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A condição causal se aplica sem dificuldade a verdades matemáticas.",
+          "answerKey": false,
+          "explanationMarkdown": "Entidades abstratas não causam do modo usual.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Falar em alternativas relevantes permite dizer que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "para saber é preciso excluir erros pertinentes na situação, não todos os imagináveis"
+            },
+            {
+              "id": "b",
+              "text": "o contexto nunca importa"
+            },
+            {
+              "id": "c",
+              "text": "ver basta sempre"
+            },
+            {
+              "id": "d",
+              "text": "só se sabe excluindo toda possibilidade lógica"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Desdobramento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m04.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m04.u03"
+      },
+      "title": "Avaliação — Rastrear a verdade: Nozick",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m04.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crença de que não sou um cérebro numa cuba falha na sensibilidade porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é demonstrável"
+            },
+            {
+              "id": "b",
+              "text": "é falsa"
+            },
+            {
+              "id": "c",
+              "text": "se eu fosse um, ainda creria que não sou"
+            },
+            {
+              "id": "d",
+              "text": "não é uma crença"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Nozick.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A consequência que Nozick aceita é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não sei que tenho mãos"
+            },
+            {
+              "id": "b",
+              "text": "toda crença é sensível"
+            },
+            {
+              "id": "c",
+              "text": "a verdade é coerência"
+            },
+            {
+              "id": "d",
+              "text": "o conhecimento não é fechado sob implicação conhecida"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Preço da análise.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A condição de aderência trata do que se creria se p fosse falsa.",
+          "answerKey": false,
+          "explanationMarkdown": "Isso é a sensibilidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Recusar a análise por negar o fechamento supõe que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda análise é circular"
+            },
+            {
+              "id": "b",
+              "text": "o cético tem de estar certo"
+            },
+            {
+              "id": "c",
+              "text": "não há deduções"
+            },
+            {
+              "id": "d",
+              "text": "o fechamento é mais plausível do que a análise proposta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Balanço de plausibilidades.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m04.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m04.u04"
+      },
+      "title": "Avaliação — Gettier é inescapável? Ensaio sobre o ceticismo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m04.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Zagzebski, contraexemplos podem ser construídos sempre que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sujeito não tem crenças"
+            },
+            {
+              "id": "b",
+              "text": "a condição acrescentada não garante a verdade"
+            },
+            {
+              "id": "c",
+              "text": "a crença é matemática"
+            },
+            {
+              "id": "d",
+              "text": "não há sorte alguma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Tese do artigo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A receita combina:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um testemunho e um cálculo"
+            },
+            {
+              "id": "b",
+              "text": "duas demonstrações"
+            },
+            {
+              "id": "c",
+              "text": "duas crenças falsas sem relação"
+            },
+            {
+              "id": "d",
+              "text": "um azar que falsearia a crença e uma sorte que a torna verdadeira"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Dupla sorte.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Exigir que a justificação garanta a verdade não tem consequência para a extensão do conhecimento.",
+          "answerKey": false,
+          "explanationMarkdown": "Restringe muito o que se sabe.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u04.004",
+          "type": "ESSAY",
+          "promptMarkdown": "Sobre o ceticismo e a possibilidade do conhecimento: escreva o ensaio de 1.000 a 1.500 palavras.",
+          "expectedPoints": [
+            "Enuncia uma tese clara.",
+            "Reconstrói ao menos um argumento cético com fidelidade.",
+            "Apresenta e responde uma objeção forte.",
+            "Usa as leituras sem as deturpar."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c13",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

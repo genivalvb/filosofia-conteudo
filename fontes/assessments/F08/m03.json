@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f08",
+  "assessments": [
+    {
+      "id": "asmt.f08.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m03.u01"
+      },
+      "title": "Avaliação — Fundacionismo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O fundacionismo responde ao regresso afirmando que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o regresso infinito justifica"
+            },
+            {
+              "id": "b",
+              "text": "nenhuma crença é justificada"
+            },
+            {
+              "id": "c",
+              "text": "há crenças justificadas sem apoio inferencial em outras"
+            },
+            {
+              "id": "d",
+              "text": "o círculo é a única saída"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Definição.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um fundacionismo moderado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "admite crenças básicas falíveis e revisáveis"
+            },
+            {
+              "id": "b",
+              "text": "é o mesmo que coerentismo"
+            },
+            {
+              "id": "c",
+              "text": "exige infalibilidade"
+            },
+            {
+              "id": "d",
+              "text": "dispensa crenças básicas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Versões.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Restringir as básicas a estados mentais presentes facilita reconstruir o conhecimento do mundo exterior.",
+          "answerKey": false,
+          "explanationMarkdown": "Torna a ponte mais difícil.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Se as básicas podem ser falsas, o que as justifica?» Essa pergunta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o desafio a quem abandona a infalibilidade"
+            },
+            {
+              "id": "b",
+              "text": "refuta qualquer lógica"
+            },
+            {
+              "id": "c",
+              "text": "não tem relação com o fundacionismo"
+            },
+            {
+              "id": "d",
+              "text": "prova o ceticismo sem mais"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Dificuldade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m03.u02"
+      },
+      "title": "Avaliação — Coerentismo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção do isolamento diz que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda crença é básica"
+            },
+            {
+              "id": "b",
+              "text": "o coerentista nega a lógica"
+            },
+            {
+              "id": "c",
+              "text": "a coerência é impossível"
+            },
+            {
+              "id": "d",
+              "text": "um sistema pode ser coerente e não dizer nada verdadeiro sobre o mundo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Objeção clássica.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para o coerentista, a justificação é sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma propriedade holística, do sistema"
+            },
+            {
+              "id": "b",
+              "text": "a autoridade de quem a afirma"
+            },
+            {
+              "id": "c",
+              "text": "transmitida linearmente de um ponto sem apoio"
+            },
+            {
+              "id": "d",
+              "text": "a utilidade da crença"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Holismo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "BonJour sustentou a vida toda, sem revisão, a versão coerentista do livro de 1985.",
+          "answerKey": false,
+          "explanationMarkdown": "Mais tarde abandonou o coerentismo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Ou a experiência tem conteúdo afirmativo e pede justificação, ou não tem e não apoia crença.» Uma resposta fundacionista precisa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "aceitar o regresso infinito como prova"
+            },
+            {
+              "id": "b",
+              "text": "dispensar o conceito de apoio"
+            },
+            {
+              "id": "c",
+              "text": "negar que haja experiências"
+            },
+            {
+              "id": "d",
+              "text": "mostrar que há conteúdo que apoia sem precisar ele mesmo de justificação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Dilema contra o dado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m03.u03"
+      },
+      "title": "Avaliação — Confiabilismo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Goldman, a justificação depende:",
+          "options": [
+            {
+              "id": "a",
+              "text": "de o sujeito ter demonstrado a crença"
+            },
+            {
+              "id": "b",
+              "text": "da confiabilidade do processo que gerou a crença"
+            },
+            {
+              "id": "c",
+              "text": "da utilidade"
+            },
+            {
+              "id": "d",
+              "text": "da coerência apenas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Tese.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso do clarividente pretende mostrar que a confiabilidade:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não é possível"
+            },
+            {
+              "id": "b",
+              "text": "é a mesma coisa que acesso reflexivo"
+            },
+            {
+              "id": "c",
+              "text": "não é suficiente para a justificação"
+            },
+            {
+              "id": "d",
+              "text": "refuta o fundacionismo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Contraexemplo à suficiência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vítima do enganador, com experiências como as nossas, pressiona:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a validade lógica"
+            },
+            {
+              "id": "b",
+              "text": "a necessidade da confiabilidade para a justificação"
+            },
+            {
+              "id": "c",
+              "text": "a definição de verdade"
+            },
+            {
+              "id": "d",
+              "text": "a existência da memória"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Contraexemplo à necessidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "No confiabilismo, o sujeito precisa saber que seu processo é confiável para estar justificado.",
+          "answerKey": false,
+          "explanationMarkdown": "Externalismo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f08.m03.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f08.m03.u04"
+      },
+      "title": "Avaliação — Internalismo, externalismo e virtudes",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f08.m03.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O externalismo admite que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "fatores não acessíveis ao sujeito contribuam para justificar"
+            },
+            {
+              "id": "b",
+              "text": "a justificação dispense a verdade sempre"
+            },
+            {
+              "id": "c",
+              "text": "nenhuma crença seja verdadeira"
+            },
+            {
+              "id": "d",
+              "text": "só razões conscientes justifiquem"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Distinção.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na proposta das virtudes, avalia-se primeiro:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o prazer que a crença dá"
+            },
+            {
+              "id": "b",
+              "text": "a disposição de quem crê, em certo ambiente"
+            },
+            {
+              "id": "c",
+              "text": "a forma silogística da frase"
+            },
+            {
+              "id": "d",
+              "text": "o número de pessoas que concordam"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sosa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A vítima do enganador é o tipo de caso que costuma favorecer intuições internalistas.",
+          "answerKey": true,
+          "explanationMarkdown": "Ela parece razoável apesar de enganada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u04.004",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Defenda uma posição sobre a justificação (fundacionismo, coerentismo, confiabilismo ou virtudes), com argumento explícito, uma objeção forte e resposta.",
+          "expectedPoints": [
+            "Formula a tese com clareza.",
+            "Dá argumento com premissas identificáveis.",
+            "Apresenta objeção forte.",
+            "Responde sem caricaturar."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
