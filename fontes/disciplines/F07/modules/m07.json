@@ -1,0 +1,602 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f07.m07",
+    "title": "Metalógica e lógica modal",
+    "description": "Correção e completude, o teorema de Gödel de 1930, os operadores modais, a batalha naval de *Da interpretação* 9, Leibniz e os mundos possíveis, e a tese da necessidade da identidade de Ruth Barcan Marcus.",
+    "sequence": 7,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f07.m07.u01",
+        "title": "Metalógica: correção e completude",
+        "level": 2,
+        "estimatedMinutes": 205,
+        "learningObjectives": [
+          "Distinguir provar dentro de um sistema e provar algo sobre o sistema.",
+          "Definir correção (soundness) e completude de um sistema dedutivo.",
+          "Situar o teorema de completude de Gödel (1930) e distingui-lo dos teoremas de incompletude."
+        ],
+        "theoryMarkdown": "### Dois níveis\n\nAté aqui, usamos sistemas dedutivos para provar conclusões. A **metalógica** pergunta pelas propriedades dos próprios sistemas. Duas noções de consequência estão em jogo: a **semântica** (⊨: em toda interpretação em que as premissas são verdadeiras, a conclusão também é) e a **sintática** (⊢: há uma derivação da conclusão a partir das premissas pelas regras do sistema).\n\n### Correção e completude\n\n- Um sistema é **correto** (*sound*) quando tudo o que ele prova é consequência semântica: se Γ ⊢ φ, então Γ ⊨ φ. O sistema não «prova demais».\n- Um sistema é **completo** quando prova toda consequência semântica: se Γ ⊨ φ, então Γ ⊢ φ. O sistema não «prova de menos».\n\nO sistema de dedução natural estudado no módulo 2 é correto e completo para a lógica proposicional. Para a lógica de primeira ordem, Kurt Gödel provou a completude de um sistema de axiomas na sua tese de doutorado, publicada em 1930 («Die Vollständigkeit der Axiome des logischen Funktionenkalküls»). O resultado garante que as regras capturam exatamente a validade de primeira ordem.\n\n### Completude e incompletude\n\nNão confunda esse teorema com os **teoremas de incompletude** do mesmo Gödel (1931), que tratam de outra coisa: teorias aritméticas suficientemente fortes e consistentes deixam sem decisão alguma sentença da sua linguagem. A completude de 1930 é sobre a **lógica**; a incompletude de 1931 é sobre **teorias** formuladas nela.\n\n### Completude funcional\n\nOutra noção de metalógica: um conjunto de conectivos é **funcionalmente completo** se com ele se exprime qualquer função de verdade. {¬, ∧} é funcionalmente completo; {∧, ∨} não é, porque não exprime a negação.",
+        "concepts": [
+          {
+            "id": "concept.f07.metalogica",
+            "term": "Metalógica",
+            "definitionMarkdown": "Estudo das propriedades dos sistemas lógicos."
+          },
+          {
+            "id": "concept.f07.consequencia-semantica",
+            "term": "Consequência semântica",
+            "definitionMarkdown": "Γ ⊨ φ: toda interpretação que torna Γ verdadeiro torna φ verdadeira."
+          },
+          {
+            "id": "concept.f07.consequencia-sintatica",
+            "term": "Consequência sintática",
+            "definitionMarkdown": "Γ ⊢ φ: há derivação de φ a partir de Γ pelas regras do sistema."
+          },
+          {
+            "id": "concept.f07.correcao",
+            "term": "Correção (soundness)",
+            "definitionMarkdown": "Tudo o que o sistema prova é consequência semântica."
+          },
+          {
+            "id": "concept.f07.completude",
+            "term": "Completude",
+            "definitionMarkdown": "Toda consequência semântica é provável no sistema."
+          }
+        ],
+        "examplesMarkdown": "- Um sistema com a regra «de P, conclua Q» seria **incorreto**: provaria conclusões que não se seguem.\n- Um sistema sem a regra de introdução da conjunção seria **incompleto**: não provaria P ∧ Q a partir de P e de Q, embora se siga.",
+        "reflectionQuestions": [
+          "Por que a correção é uma exigência mínima de qualquer sistema dedutivo?",
+          "O que perderíamos se a lógica de primeira ordem não fosse completa?",
+          "Por que é tão comum confundir completude e incompletude de Gödel?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.forallx.meta",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.godel.completude.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m07.u01.01",
+            "promptMarkdown": "O que é um sistema correto?",
+            "answerHintMarkdown": "Um sistema em que tudo o que se prova é consequência semântica."
+          },
+          {
+            "id": "rp.f07.m07.u01.02",
+            "promptMarkdown": "O que é um sistema completo?",
+            "answerHintMarkdown": "Um sistema que prova toda consequência semântica."
+          },
+          {
+            "id": "rp.f07.m07.u01.03",
+            "promptMarkdown": "Qual é a diferença entre ⊢ e ⊨?",
+            "answerHintMarkdown": "⊢ é derivabilidade no sistema; ⊨ é consequência semântica."
+          },
+          {
+            "id": "rp.f07.m07.u01.04",
+            "promptMarkdown": "Sobre o que é o teorema de completude de 1930?",
+            "answerHintMarkdown": "Sobre a lógica de primeira ordem; a incompletude de 1931 é sobre teorias aritméticas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m07.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m07.u01.t01",
+            "type": "READING",
+            "title": "Estudar correção e completude no manual",
+            "description": "Leitura das partes avançadas do forall x.",
+            "pedagogicalObjective": "Conhecer as noções na apresentação do manual.",
+            "instructionsMarkdown": "- Estude no manual as seções sobre correção e completude funcional.\n- No caderno, faça um resumo de leitura com as definições e a ideia da prova de correção.",
+            "estimatedMinutes": 80,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.forallx.meta"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão das noções metalógicas.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c04"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar sistemas modificados",
+            "description": "Exercício com sistemas alterados.",
+            "pedagogicalObjective": "Aplicar correção e completude.",
+            "instructionsMarkdown": "- Para quatro sistemas modificados (com uma regra a mais ou a menos), diga se continuam corretos e completos, com justificativa ou contraexemplo.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m07.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe o estudo."
+              }
+            ],
+            "referenceIds": [
+              "ref.forallx.meta"
+            ],
+            "completionCriteria": "Quatro sistemas avaliados.",
+            "expectedOutcome": "Domínio das noções.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u01.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Provar completude funcional",
+            "description": "Exercício com conjuntos de conectivos.",
+            "pedagogicalObjective": "Exercitar provas metalógicas simples.",
+            "instructionsMarkdown": "- Mostre que {¬, ∧} é funcionalmente completo, definindo ∨ e →.\n- Explique por que {∧, ∨} não é.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.forallx.meta"
+            ],
+            "completionCriteria": "Prova registrada.",
+            "expectedOutcome": "Primeira prova metalógica própria.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar as noções metalógicas.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m07.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o exercício."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio da metalógica básica.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m07.u01"
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m07.u02",
+        "title": "Lógica modal e a batalha naval",
+        "level": 2,
+        "estimatedMinutes": 245,
+        "learningObjectives": [
+          "Usar os operadores de necessidade (□) e possibilidade (◇) e a dualidade entre eles.",
+          "Distinguir a necessidade da consequência e a necessidade do consequente.",
+          "Interpretar o argumento da batalha naval (*Da interpretação* 9) e as leituras em debate."
+        ],
+        "theoryMarkdown": "### Necessidade e possibilidade\n\nA **lógica modal** acrescenta operadores para «é necessário que» (□) e «é possível que» (◇). Eles são **duais**: ◇P equivale a ¬□¬P (é possível que P se e só se não é necessário que não P). Na semântica mais usada hoje, desenvolvida no século XX, □P é verdadeira quando P é verdadeira em todos os **mundos possíveis** acessíveis, e ◇P quando é verdadeira em algum.\n\n### Duas necessidades\n\nÉ preciso distinguir **□(P ∨ ¬P)**, que é verdadeira (é necessário que chova ou não chova), de **□P ∨ □¬P**, que diz que a chuva é necessária ou a falta dela é necessária. A diferença lembra a ambiguidade de escopo dos quantificadores. A tradição medieval falou em necessidade **da consequência** (□(P → Q)) e necessidade **do consequente** (P → □Q).\n\n### A batalha naval\n\nEm *Da interpretação* 9, Aristóteles pergunta se as afirmações sobre eventos futuros contingentes («amanhã haverá uma batalha naval») já são verdadeiras ou falsas hoje. Se fossem, parece que tudo aconteceria por necessidade e que deliberar seria inútil. Aristóteles responde que é necessário que amanhã haja ou não haja batalha naval, mas não é necessário que haja, nem que não haja.\n\nComo ler essa resposta é um dos debates mais longos da história da lógica. Segundo uma leitura tradicional, Aristóteles abre uma exceção ao princípio de bivalência para os futuros contingentes (a afirmação ainda não é verdadeira nem falsa). Segundo outra, ele mantém a bivalência e só denuncia a confusão entre □(P ∨ ¬P) e □P ∨ □¬P. As duas leituras têm defensores sérios.",
+        "concepts": [
+          {
+            "id": "concept.f07.necessidade-possibilidade",
+            "term": "Necessidade e possibilidade",
+            "definitionMarkdown": "Operadores □ e ◇; ◇P equivale a ¬□¬P."
+          },
+          {
+            "id": "concept.f07.mundos-possiveis",
+            "term": "Mundos possíveis",
+            "definitionMarkdown": "Recurso semântico moderno: □P é verdadeira se P vale em todos os mundos acessíveis."
+          },
+          {
+            "id": "concept.f07.necessidade-consequencia",
+            "term": "Necessidade da consequência",
+            "definitionMarkdown": "Necessidade da ligação entre premissa e conclusão, distinta da necessidade do consequente."
+          },
+          {
+            "id": "concept.f07.futuros-contingentes",
+            "term": "Futuros contingentes",
+            "definitionMarkdown": "Afirmações sobre eventos futuros que podem ou não ocorrer."
+          },
+          {
+            "id": "concept.f07.bivalencia",
+            "term": "Bivalência",
+            "definitionMarkdown": "Princípio de que toda afirmação é verdadeira ou falsa."
+          }
+        ],
+        "examplesMarkdown": "- «Se você é solteiro, necessariamente não é casado.» Lida como □(solteiro → não casado), é verdadeira. Lida como «solteiro → □ não casado», diria que os solteiros não poderiam ter se casado, o que é falso.\n- O fatalista diz: «Se é verdade hoje que farei a prova amanhã, não posso deixar de fazê-la.» A batalha naval é a versão antiga dessa preocupação.",
+        "reflectionQuestions": [
+          "O que a distinção entre □(P ∨ ¬P) e □P ∨ □¬P ensina sobre o fatalismo?",
+          "Você acha que afirmações sobre o futuro já são verdadeiras ou falsas hoje?",
+          "Por que o problema dos futuros contingentes importava para a deliberação, segundo Aristóteles?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.interpretacao.7-9",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.forallx.meta",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m07.u02.01",
+            "promptMarkdown": "Como se define ◇ a partir de □?",
+            "answerHintMarkdown": "◇P equivale a ¬□¬P."
+          },
+          {
+            "id": "rp.f07.m07.u02.02",
+            "promptMarkdown": "Qual é a diferença entre □(P ∨ ¬P) e □P ∨ □¬P?",
+            "answerHintMarkdown": "A primeira é verdadeira; a segunda diz que P é necessária ou ¬P é necessária."
+          },
+          {
+            "id": "rp.f07.m07.u02.03",
+            "promptMarkdown": "Qual é a resposta de Aristóteles no cap. 9?",
+            "answerHintMarkdown": "É necessário que haja ou não haja batalha, mas não que haja, nem que não haja."
+          },
+          {
+            "id": "rp.f07.m07.u02.04",
+            "promptMarkdown": "Quais são as duas leituras principais do cap. 9?",
+            "answerHintMarkdown": "Exceção à bivalência ou denúncia de uma confusão modal com bivalência mantida."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m07.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m07.u02.t01",
+            "type": "READING",
+            "title": "Ler Da interpretação 9",
+            "description": "Leitura do capítulo sobre os futuros contingentes.",
+            "pedagogicalObjective": "Conhecer o argumento na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 9.\n- No caderno, faça um resumo de leitura com o argumento fatalista que Aristóteles examina e a resposta que ele dá.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.interpretacao.7-9"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão do argumento da batalha naval.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Exercícios de lógica modal",
+            "description": "Simbolização e dualidade.",
+            "pedagogicalObjective": "Dominar □, ◇ e o escopo modal.",
+            "instructionsMarkdown": "- Estude no manual a apresentação da lógica modal.\n- Simbolize dez frases com □ e ◇, e reescreva cinco delas usando a dualidade.\n- Para três frases ambíguas, escreva as duas leituras de escopo.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.forallx.meta"
+            ],
+            "completionCriteria": "Nota com as simbolizações.",
+            "expectedOutcome": "Domínio dos operadores modais.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento fatalista",
+            "description": "Reconstrução e diagnóstico.",
+            "pedagogicalObjective": "Localizar a falácia modal no argumento fatalista.",
+            "instructionsMarkdown": "- Reconstrua o argumento fatalista em forma padrão.\n- Mostre em que passo há uma passagem de □(P ∨ ¬P) para □P ∨ □¬P, ou de □(P → Q) para P → □Q, e discuta se Aristóteles a denuncia.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f07.m07.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe os exercícios modais."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.interpretacao.7-9"
+            ],
+            "completionCriteria": "Argumento reconstruído e diagnóstico registrado.",
+            "expectedOutcome": "Aplicação da lógica modal a um problema filosófico.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a lógica modal e a interpretação do cap. 9.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f07.m07.u02.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio da lógica modal elementar.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m07.u02"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m07.u03",
+        "title": "Necessidade, mundos possíveis e identidade: de Leibniz a Ruth Barcan Marcus",
+        "level": 2,
+        "estimatedMinutes": 215,
+        "learningObjectives": [
+          "Explicar a distinção de Leibniz entre verdades de razão e verdades de fato (*Monadologia* §§ 31–36).",
+          "Situar a ideia de uma infinidade de mundos possíveis (§ 53) como antecedente da semântica modal.",
+          "Apresentar a tese da necessidade da identidade e a ideia de nomes como «etiquetas» em Ruth Barcan Marcus (1961)."
+        ],
+        "theoryMarkdown": "### Leibniz: dois princípios, duas verdades\n\nNa *Monadologia* (1714), Leibniz diz que nossos raciocínios se fundam em dois grandes princípios: o **de contradição**, pelo qual julgamos falso o que envolve contradição, e o **de razão suficiente**, pelo qual nenhum fato é verdadeiro sem uma razão suficiente para ser assim e não de outro modo (§§ 31–32). Há, correspondentemente, duas espécies de verdades (§ 33): as **de razão**, necessárias, cujo oposto é impossível, e as **de fato**, contingentes, cujo oposto é possível. As verdades necessárias podem ser analisadas até as primitivas (§ 35); as contingentes exigem uma razão suficiente que está fora da série das coisas contingentes (§ 36 e seguintes).\n\nNo § 53, Leibniz afirma que há uma infinidade de universos possíveis nas ideias de Deus e que só um pode existir, de modo que é preciso uma razão suficiente para a escolha. A semântica modal do século XX, que interpreta □ como verdade em todos os mundos possíveis, retoma a imagem leibniziana, embora sem o seu quadro teológico; a filiação é mais inspiração que doutrina.\n\n### Ruth Barcan Marcus\n\nRuth Barcan Marcus (1921–2012) foi uma das criadoras da lógica modal quantificada; a **fórmula de Barcan**, que relaciona quantificadores e operadores modais, leva o seu nome. No artigo «Modalities and Intensional Languages» (1961), ela defende que, se a = b é verdadeira com dois nomes próprios genuínos, então é **necessariamente** verdadeira, e propõe ver os nomes próprios como **etiquetas** que se referem diretamente ao objeto, sem descrevê-lo. A tese da necessidade da identidade e a teoria da referência direta ganhariam grande influência nas décadas seguintes; a questão da prioridade entre Barcan Marcus e autores posteriores é ela mesma objeto de discussão.",
+        "concepts": [
+          {
+            "id": "concept.f07.principio-contradicao",
+            "term": "Princípio de contradição",
+            "definitionMarkdown": "Em Leibniz, o que envolve contradição é falso."
+          },
+          {
+            "id": "concept.f07.razao-suficiente",
+            "term": "Princípio de razão suficiente",
+            "definitionMarkdown": "Em Leibniz, nenhum fato é verdadeiro sem razão suficiente para ser assim e não de outro modo."
+          },
+          {
+            "id": "concept.f07.verdades-razao-fato",
+            "term": "Verdades de razão e de fato",
+            "definitionMarkdown": "Necessárias (oposto impossível) e contingentes (oposto possível)."
+          },
+          {
+            "id": "concept.f07.necessidade-identidade",
+            "term": "Necessidade da identidade",
+            "definitionMarkdown": "Tese de que, se a = b com nomes genuínos, então necessariamente a = b."
+          },
+          {
+            "id": "concept.f07.nomes-etiquetas",
+            "term": "Nomes como etiquetas",
+            "definitionMarkdown": "Concepção de Barcan Marcus dos nomes próprios como referência direta, sem descrição."
+          }
+        ],
+        "examplesMarkdown": "- «2 + 2 = 4» é verdade de razão; «Leibniz nasceu em Leipzig» é verdade de fato: poderia ter sido diferente.\n- «Héspero é Fósforo»: os dois nomes designam o planeta Vênus. Se forem etiquetas, a identidade é necessária, embora tenha sido descoberta pela observação.",
+        "reflectionQuestions": [
+          "Toda verdade necessária é conhecida *a priori*? O exemplo de Héspero e Fósforo ajuda a pensar?",
+          "Que papel o princípio de razão suficiente desempenha na explicação das verdades de fato?",
+          "Por que a imagem dos mundos possíveis é útil para a lógica, mesmo sem o quadro teológico de Leibniz?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.leibniz.monadologia.31-53",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.barcan.modalidades.integral",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m07.u03.01",
+            "promptMarkdown": "Quais são os dois grandes princípios de Leibniz?",
+            "answerHintMarkdown": "Contradição e razão suficiente."
+          },
+          {
+            "id": "rp.f07.m07.u03.02",
+            "promptMarkdown": "O que distingue verdades de razão e de fato?",
+            "answerHintMarkdown": "O oposto das de razão é impossível; o das de fato é possível."
+          },
+          {
+            "id": "rp.f07.m07.u03.03",
+            "promptMarkdown": "O que diz o § 53 da Monadologia?",
+            "answerHintMarkdown": "Há infinitos universos possíveis nas ideias de Deus, e só um existe, por razão suficiente."
+          },
+          {
+            "id": "rp.f07.m07.u03.04",
+            "promptMarkdown": "O que Barcan Marcus defende em 1961 sobre a identidade?",
+            "answerHintMarkdown": "Que, com nomes genuínos, a = b verdadeira é necessariamente verdadeira."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m07.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m07.u03.t01",
+            "type": "READING",
+            "title": "Ler Monadologia §§ 31–36 e 53",
+            "description": "Leitura dos parágrafos sobre os princípios e os mundos possíveis.",
+            "pedagogicalObjective": "Conhecer a teoria leibniziana da necessidade na fonte.",
+            "instructionsMarkdown": "- Leia os §§ 31 a 36 e o § 53.\n- No caderno, faça um resumo de leitura com os dois princípios, as duas espécies de verdade e a ideia de mundos possíveis.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.leibniz.monadologia.31-53"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão de Leibniz sobre a necessidade.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u03.t02",
+            "type": "READING",
+            "title": "Ler Barcan Marcus (1961)",
+            "description": "Leitura do artigo «Modalities and Intensional Languages».",
+            "pedagogicalObjective": "Conhecer a tese da necessidade da identidade na fonte.",
+            "instructionsMarkdown": "- Leia o artigo, concentrando-se na discussão da identidade e dos nomes próprios.\n- No caderno, faça um resumo de leitura com a tese, o argumento e a noção de etiqueta.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.barcan.modalidades.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da tese de Barcan Marcus.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u03.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Classificar verdades e testar identidades",
+            "description": "Exercício com doze frases.",
+            "pedagogicalObjective": "Aplicar as distinções modais.",
+            "instructionsMarkdown": "- Classifique doze frases como verdades de razão ou de fato, à maneira de Leibniz.\n- Para quatro identidades (com nomes ou descrições), diga se seriam necessárias segundo Barcan Marcus e por quê.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f07.m07.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe as leituras."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Doze frases classificadas e quatro identidades avaliadas.",
+            "expectedOutcome": "Uso das distinções modais.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m07.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar Leibniz e Barcan Marcus.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m07.u03.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o exercício."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão da necessidade e da identidade.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m07.u03"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
   "course": {
     "id": "course.jornada",
     "title": "Filosofia — Jornada do Pensamento",
-    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém apenas o lote piloto (F01), em revisão.",
+    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01 e F07).",
     "disclaimer": "Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."
   },
   "axes": [
@@ -16,6 +16,17 @@
       "sequence": 1,
       "disciplineIds": [
         "disc.f01"
+      ],
+      "reviewStatus": "IN_REVIEW"
+    },
+    {
+      "id": "axis.iii",
+      "code": "III",
+      "title": "Fundamentos teóricos",
+      "description": "As grandes áreas da filosofia estudadas por problemas: lógica, conhecimento, ser, ação e vida política.",
+      "sequence": 3,
+      "disciplineIds": [
+        "disc.f07"
       ],
       "reviewStatus": "IN_REVIEW"
     }
@@ -145,7 +156,16 @@
     }
   ],
   "recommendedSequence": [
-    "disc.f01"
+    "disc.f01",
+    "disc.f07"
   ],
-  "prerequisites": []
+  "prerequisites": [
+    {
+      "id": "prq.f07.from-f01",
+      "subjectId": "disc.f07",
+      "requiresId": "disc.f01",
+      "strength": "RECOMMENDED",
+      "rationale": "Leitura de textos e noção de argumento vistas em F01; F07 pode ser cursada muito cedo (CURRICULUM §4)."
+    }
+  ]
 }

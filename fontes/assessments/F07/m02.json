@@ -1,0 +1,716 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f07",
+  "assessments": [
+    {
+      "id": "asmt.f07.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m02.u01"
+      },
+      "title": "Avaliação — Conectivos e tabelas de verdade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que caso P → Q é falsa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "P falsa e Q verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "P verdadeira e Q falsa"
+            },
+            {
+              "id": "c",
+              "text": "P e Q falsas"
+            },
+            {
+              "id": "d",
+              "text": "P e Q verdadeiras"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o único caso excluído pelo condicional material.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o valor de ¬(P ∧ Q) ∨ R quando P = V, Q = V e R = F?",
+          "options": [
+            {
+              "id": "a",
+              "text": "V"
+            },
+            {
+              "id": "b",
+              "text": "F"
+            },
+            {
+              "id": "c",
+              "text": "Depende do contexto"
+            },
+            {
+              "id": "d",
+              "text": "Não está definido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "P ∧ Q = V; ¬(P ∧ Q) = F; F ∨ F = F.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "«Porque» é um conectivo verofuncional.",
+          "answerKey": false,
+          "explanationMarkdown": "Duas frases verdadeiras não bastam para que «A porque B» seja verdadeira.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quantas linhas tem a tabela de verdade de (P ∧ Q) → (R ∨ S)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "16"
+            },
+            {
+              "id": "d",
+              "text": "32"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Quatro letras: 2⁴ = 16.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *Tractatus* 5.101, Wittgenstein lista:",
+          "options": [
+            {
+              "id": "a",
+              "text": "As regras da dedução natural"
+            },
+            {
+              "id": "b",
+              "text": "As dezesseis funções de verdade de duas proposições"
+            },
+            {
+              "id": "c",
+              "text": "Os silogismos válidos"
+            },
+            {
+              "id": "d",
+              "text": "As falácias informais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "São as dezesseis combinações possíveis de valores para duas proposições.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m02.u02"
+      },
+      "title": "Avaliação — Tautologia, equivalência e validade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual destas fórmulas é uma tautologia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "P → Q"
+            },
+            {
+              "id": "b",
+              "text": "P ∨ ¬P"
+            },
+            {
+              "id": "c",
+              "text": "P ∧ ¬P"
+            },
+            {
+              "id": "d",
+              "text": "P ∨ Q"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É verdadeira em todas as linhas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual fórmula equivale a ¬(P ∨ Q)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "¬P ∨ ¬Q"
+            },
+            {
+              "id": "b",
+              "text": "¬P ∧ ¬Q"
+            },
+            {
+              "id": "c",
+              "text": "P ∧ Q"
+            },
+            {
+              "id": "d",
+              "text": "¬P → Q"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Lei de De Morgan.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Se é cão, é mamífero.» Qual frase é equivalente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Se é mamífero, é cão"
+            },
+            {
+              "id": "b",
+              "text": "Se não é cão, não é mamífero"
+            },
+            {
+              "id": "c",
+              "text": "Se não é mamífero, não é cão"
+            },
+            {
+              "id": "d",
+              "text": "É cão e é mamífero"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a contrapositiva; (a) é a recíproca e (b) a inversa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u02.004",
+          "type": "MULTIPLE_CHOICE",
+          "promptMarkdown": "Quais destas formas são válidas? (marque todas as corretas)",
+          "options": [
+            {
+              "id": "a",
+              "text": "P → Q; P; logo Q"
+            },
+            {
+              "id": "b",
+              "text": "P → Q; Q; logo P"
+            },
+            {
+              "id": "c",
+              "text": "P → Q; ¬Q; logo ¬P"
+            },
+            {
+              "id": "d",
+              "text": "P ∨ Q; ¬P; logo Q"
+            }
+          ],
+          "answerKey": [
+            "a",
+            "c",
+            "d"
+          ],
+          "explanationMarkdown": "Modus ponens, modus tollens e silogismo disjuntivo são válidos; (b) é a afirmação do consequente.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u02.005",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Segundo o *Tractatus*, a tautologia é verdadeira em qualquer situação e por isso não diz nada sobre como o mundo é.",
+          "answerKey": true,
+          "explanationMarkdown": "É a tese de 4.461–4.462, interpretada na unidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m02.u03"
+      },
+      "title": "Avaliação — Dedução natural",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na prova de P ∧ Q, P → R ⊢ R ∧ Q, que regra justifica passar de P ∧ Q a P?",
+          "options": [
+            {
+              "id": "a",
+              "text": "∧I"
+            },
+            {
+              "id": "b",
+              "text": "∧E"
+            },
+            {
+              "id": "c",
+              "text": "→E"
+            },
+            {
+              "id": "d",
+              "text": "∨I"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Eliminação da conjunção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u03.002",
+          "type": "ORDERING",
+          "promptMarkdown": "Ordene as linhas de uma prova de P → Q, Q → R ⊢ P → R.",
+          "options": [
+            {
+              "id": "l1",
+              "text": "Suponha P"
+            },
+            {
+              "id": "l2",
+              "text": "Q, por →E a partir de P → Q e P"
+            },
+            {
+              "id": "l3",
+              "text": "R, por →E a partir de Q → R e Q"
+            },
+            {
+              "id": "l4",
+              "text": "Feche a subprova e conclua P → R, por →I"
+            }
+          ],
+          "answerKey": [
+            "l1",
+            "l2",
+            "l3",
+            "l4"
+          ],
+          "explanationMarkdown": "Supõe-se o antecedente, chega-se ao consequente e descarta-se a suposição.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A regra ∨I permite concluir, a partir de P:",
+          "options": [
+            {
+              "id": "a",
+              "text": "P ∧ Q"
+            },
+            {
+              "id": "b",
+              "text": "P ∨ Q, para qualquer Q"
+            },
+            {
+              "id": "c",
+              "text": "Q"
+            },
+            {
+              "id": "d",
+              "text": "¬P"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Uma disjunção é verdadeira quando um dos lados é.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma linha obtida dentro de uma subprova pode ser usada depois que a subprova é fechada.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela dependia da suposição descartada.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Ou ela veio de ônibus, ou de metrô; nos dois casos chegou atrasada; logo, chegou atrasada.» Que regra está em ação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "→I"
+            },
+            {
+              "id": "b",
+              "text": "∨E (prova por casos)"
+            },
+            {
+              "id": "c",
+              "text": "∧E"
+            },
+            {
+              "id": "d",
+              "text": "∨I"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Dos dois casos da disjunção chega-se à mesma conclusão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m02.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m02.u04"
+      },
+      "title": "Avaliação — Negação e estratégias de prova",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m02.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para provar ¬A por redução ao absurdo, você deve:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Supor ¬A e chegar a A"
+            },
+            {
+              "id": "b",
+              "text": "Supor A e chegar a uma contradição"
+            },
+            {
+              "id": "c",
+              "text": "Provar A"
+            },
+            {
+              "id": "d",
+              "text": "Supor A e chegar a B"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a regra ¬I.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a melhor estratégia inicial para provar uma conclusão da forma P → (Q ∧ R)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Supor ¬P"
+            },
+            {
+              "id": "b",
+              "text": "Supor P e procurar Q ∧ R"
+            },
+            {
+              "id": "c",
+              "text": "Provar Q primeiro, sem suposição"
+            },
+            {
+              "id": "d",
+              "text": "Usar ∨E"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A forma principal é um condicional: →I.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A lógica intuicionista aceita, como regra geral, concluir A a partir de ¬¬A.",
+          "answerKey": false,
+          "explanationMarkdown": "É justamente a regra que ela recusa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual destas é apresentada na unidade como um «paradoxo» do condicional material?",
+          "options": [
+            {
+              "id": "a",
+              "text": "P → Q, P ⊢ Q"
+            },
+            {
+              "id": "b",
+              "text": "¬P ⊢ P → Q"
+            },
+            {
+              "id": "c",
+              "text": "P ∧ Q ⊢ P"
+            },
+            {
+              "id": "d",
+              "text": "P ⊢ P ∨ Q"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "De um antecedente falso segue-se qualquer condicional.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u04.005",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Construa um argumento, a favor ou contra a tese de que o condicional material é uma boa tradução do «se... então» da linguagem comum. Use ao menos um exemplo, apresente a objeção mais forte e responda a ela.",
+          "expectedPoints": [
+            "Enuncia a tese defendida com clareza.",
+            "Apresenta premissas explícitas, com ao menos um exemplo pertinente.",
+            "Mostra compreensão das condições de verdade do condicional material.",
+            "Apresenta e responde a uma objeção relevante (por exemplo, os paradoxos ou a resposta pragmática)."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "As duas posições podem obter o nível máximo; avalia-se o raciocínio.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "CRITICAL_ANALYSIS",
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c12",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

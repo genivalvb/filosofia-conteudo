@@ -1,0 +1,1060 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f07",
+  "assessments": [
+    {
+      "id": "asmt.f07.m06.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m06.u01"
+      },
+      "title": "Avaliação — Inferência em cinco membros",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m06.u01.001",
+          "type": "ORDERING",
+          "promptMarkdown": "Ordene os membros da inferência nyāya.",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Tese (pratijñā)"
+            },
+            {
+              "id": "o2",
+              "text": "Razão (hetu)"
+            },
+            {
+              "id": "o3",
+              "text": "Exemplo (udāharaṇa)"
+            },
+            {
+              "id": "o4",
+              "text": "Aplicação (upanaya)"
+            },
+            {
+              "id": "o5",
+              "text": "Conclusão (nigamana)"
+            }
+          ],
+          "answerKey": [
+            "o1",
+            "o2",
+            "o3",
+            "o4",
+            "o5"
+          ],
+          "explanationMarkdown": "Ordem de *Nyāya-sūtra* 1.1.32.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em «a montanha tem fogo, porque tem fumaça», o hetu é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A montanha"
+            },
+            {
+              "id": "b",
+              "text": "O fogo"
+            },
+            {
+              "id": "c",
+              "text": "A fumaça"
+            },
+            {
+              "id": "d",
+              "text": "A cozinha"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A marca que indica a propriedade a provar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vyāpti é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Um tipo de percepção"
+            },
+            {
+              "id": "b",
+              "text": "A relação de acompanhamento invariável entre marca e propriedade"
+            },
+            {
+              "id": "c",
+              "text": "O nome do exemplo"
+            },
+            {
+              "id": "d",
+              "text": "Uma regra de debate"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a pervasão.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Na inferência nyāya, o exemplo é um caso conhecido em que marca e propriedade aparecem juntas (ou faltam juntas).",
+          "answerKey": true,
+          "explanationMarkdown": "É a função do udāharaṇa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se encontrarmos fumaça sem fogo (por exemplo, gelo-seco), o que fica comprometido?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A tese, mas não a razão"
+            },
+            {
+              "id": "b",
+              "text": "A pervasão entre fumaça e fogo"
+            },
+            {
+              "id": "c",
+              "text": "O pakṣa"
+            },
+            {
+              "id": "d",
+              "text": "Nada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Um caso de marca sem propriedade desfaz a pervasão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m06.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m06.u02"
+      },
+      "title": "Avaliação — Debate e pseudorrazões",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m06.u02.001",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada espécie de debate à sua descrição.",
+          "options": [
+            {
+              "id": "d1",
+              "text": "Vāda"
+            },
+            {
+              "id": "d2",
+              "text": "Jalpa"
+            },
+            {
+              "id": "d3",
+              "text": "Vitaṇḍā"
+            },
+            {
+              "id": "x1",
+              "text": "Busca da verdade com meios corretos"
+            },
+            {
+              "id": "x2",
+              "text": "Busca da vitória, inclusive com artifícios"
+            },
+            {
+              "id": "x3",
+              "text": "Ataque sem tese própria"
+            }
+          ],
+          "answerKey": {
+            "d1": "x1",
+            "d2": "x2",
+            "d3": "x3"
+          },
+          "explanationMarkdown": "*Nyāya-sūtra* 1.2.1–3.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u02.002",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«O som é eterno, porque é intangível.» Qual pseudorrazão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Errática"
+            },
+            {
+              "id": "b",
+              "text": "Contraditória"
+            },
+            {
+              "id": "c",
+              "text": "Fora de tempo"
+            },
+            {
+              "id": "d",
+              "text": "Nenhuma"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Há coisas intangíveis não eternas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pseudorrazão sādhyasama aproxima-se de qual falácia ocidental?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ataque à pessoa"
+            },
+            {
+              "id": "b",
+              "text": "Petição de princípio"
+            },
+            {
+              "id": "c",
+              "text": "Falso dilema"
+            },
+            {
+              "id": "d",
+              "text": "Espantalho"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A razão precisa ela mesma de prova.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Na Nyāya, as pseudorrazões são defeitos da marca em relação à pervasão.",
+          "answerKey": true,
+          "explanationMarkdown": "Não são um catálogo de truques retóricos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma razão que serve igualmente para provar a tese e a tese oposta é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Errática"
+            },
+            {
+              "id": "b",
+              "text": "Equivalente à questão (prakaraṇasama)"
+            },
+            {
+              "id": "c",
+              "text": "Fora de tempo"
+            },
+            {
+              "id": "d",
+              "text": "Contraditória"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Deixa a questão tão aberta quanto antes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m06.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m06.u03"
+      },
+      "title": "Avaliação — Gaṅgeśa e a pervasão",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m06.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Gaṅgeśa é considerado o fundador da:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Escola Mīmāṃsā"
+            },
+            {
+              "id": "b",
+              "text": "Navya-Nyāya"
+            },
+            {
+              "id": "c",
+              "text": "Lógica moísta"
+            },
+            {
+              "id": "d",
+              "text": "Escola Madhyamaka"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A «nova Nyāya».",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A *Tattvacintāmaṇi* organiza-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Por ordem cronológica dos debates"
+            },
+            {
+              "id": "b",
+              "text": "Pelos quatro meios de conhecimento"
+            },
+            {
+              "id": "c",
+              "text": "Por diálogos"
+            },
+            {
+              "id": "d",
+              "text": "Por aforismos sem ordem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Percepção, inferência, comparação e testemunho.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Gaṅgeśa aceita sem discussão a primeira definição de pervasão que examina.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele rejeita várias definições com contraexemplos antes de propor a sua.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que propriedades presentes em tudo são um problema para algumas definições de pervasão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Porque não existem"
+            },
+            {
+              "id": "b",
+              "text": "Porque não há casos de ausência para servir de teste"
+            },
+            {
+              "id": "c",
+              "text": "Porque são sempre falsas"
+            },
+            {
+              "id": "d",
+              "text": "Porque não podem ser percebidas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A definição por ausência fica sem aplicação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06",
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O problema do conhecimento da pervasão aproxima-se de qual problema estudado no módulo 4?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os paradoxos do condicional"
+            },
+            {
+              "id": "b",
+              "text": "O problema da indução"
+            },
+            {
+              "id": "c",
+              "text": "A falácia do apostador"
+            },
+            {
+              "id": "d",
+              "text": "A completude"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Como saber que a relação vale sem observar todos os casos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m06.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m06.u04"
+      },
+      "title": "Avaliação — Cânones moístas",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m06.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para os moístas tardios, a disputa (bian) consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vencer pela retórica"
+            },
+            {
+              "id": "b",
+              "text": "Distinguir se algo é ou não é de um tipo"
+            },
+            {
+              "id": "c",
+              "text": "Deduzir de axiomas"
+            },
+            {
+              "id": "d",
+              "text": "Interpretar textos sagrados"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Distinguir shi e fei.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo os Cânones, numa disputa sobre se algo é boi:",
+          "options": [
+            {
+              "id": "a",
+              "text": "As duas afirmações podem ser adequadas"
+            },
+            {
+              "id": "b",
+              "text": "Uma das afirmações deve ser adequada, e ela vence"
+            },
+            {
+              "id": "c",
+              "text": "Nenhuma pode ser adequada"
+            },
+            {
+              "id": "d",
+              "text": "Vence quem fala por último"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A adequação (dang) decide.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os textos dialéticos moístas chegaram até nós em bom estado e sem divergências de leitura.",
+          "answerKey": false,
+          "explanationMarkdown": "Estão muito corrompidos e foram reconstruídos por estudiosos modernos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a diferença central entre a teoria moísta e a silogística aristotélica, segundo a leitura de Fraser?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os moístas não raciocinavam"
+            },
+            {
+              "id": "b",
+              "text": "A teoria moísta organiza-se em torno de nomes, tipos e analogia, não da forma das proposições"
+            },
+            {
+              "id": "c",
+              "text": "A silogística não usa termos"
+            },
+            {
+              "id": "d",
+              "text": "Não há diferença"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Raciocínio como distinção e analogia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Discutir se o tomate é fruta é, em termos moístas, uma disputa sobre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lei (tipos)"
+            },
+            {
+              "id": "b",
+              "text": "Dang (sorte)"
+            },
+            {
+              "id": "c",
+              "text": "Pervasão"
+            },
+            {
+              "id": "d",
+              "text": "Modo do silogismo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É uma disputa sobre a que tipo algo pertence.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m06.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m06.u05"
+      },
+      "title": "Avaliação — A Seleção Menor",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m06.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo «ladrões são pessoas, mas matar ladrões não é matar pessoas» mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Todo paralelo é válido"
+            },
+            {
+              "id": "b",
+              "text": "A forma superficial não garante a validade de um paralelo"
+            },
+            {
+              "id": "c",
+              "text": "Ladrões não são pessoas"
+            },
+            {
+              "id": "d",
+              "text": "A lógica moísta é contraditória por consenso dos estudiosos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O texto distingue paralelos que funcionam e que falham.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Você aceita X; Y é do mesmo tipo que X; logo, deve aceitar Y.» Qual método moísta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pi"
+            },
+            {
+              "id": "b",
+              "text": "Mou"
+            },
+            {
+              "id": "c",
+              "text": "Tui"
+            },
+            {
+              "id": "d",
+              "text": "Yuan"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Extensão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A coerência do argumento «matar ladrões não é matar pessoas» é debatida pelos intérpretes.",
+          "answerKey": true,
+          "explanationMarkdown": "Há leituras semânticas e leituras que veem nele uma manobra doutrinária.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u05.004",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Um diamante falso é um diamante; logo, quem vende um diamante falso vende um diamante.» Qual é o problema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Paralelismo falho: «falso» muda o sentido"
+            },
+            {
+              "id": "b",
+              "text": "Petição de princípio"
+            },
+            {
+              "id": "c",
+              "text": "Ataque à pessoa"
+            },
+            {
+              "id": "d",
+              "text": "Nenhum"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "«Falso» não restringe, anula a classe.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma analogia é forte quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os casos se parecem em muitos aspectos quaisquer"
+            },
+            {
+              "id": "b",
+              "text": "Os casos se parecem nos aspectos relevantes para a conclusão"
+            },
+            {
+              "id": "c",
+              "text": "Quem a usa é uma autoridade"
+            },
+            {
+              "id": "d",
+              "text": "Ela é vívida"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Só as semelhanças relevantes contam.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m06.u06",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m06.u06"
+      },
+      "title": "Avaliação — Nyāya e Aristóteles",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m06.u06.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual elemento da inferência nyāya não tem correspondente direto no silogismo categórico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A tese"
+            },
+            {
+              "id": "b",
+              "text": "A razão"
+            },
+            {
+              "id": "c",
+              "text": "O exemplo concreto"
+            },
+            {
+              "id": "d",
+              "text": "A conclusão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O silogismo não exige um caso concreto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u06.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O rótulo «silogismo indiano» foi criado pelos próprios autores do *Nyāya-sūtra*.",
+          "answerKey": false,
+          "explanationMarkdown": "É um rótulo de estudiosos europeus do século XIX.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u06.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A repetição da tese na conclusão da inferência nyāya se explica sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Por erro de cópia"
+            },
+            {
+              "id": "b",
+              "text": "Pela função dialógica da inferência apresentada a outrem"
+            },
+            {
+              "id": "c",
+              "text": "Porque a Nyāya desconhecia a validade"
+            },
+            {
+              "id": "d",
+              "text": "Por exigência métrica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Os cinco membros servem ao debate.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u06.004",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a inferência em cinco membros do *Nyāya-sūtra* (1.1.32–39) com o silogismo categórico dos *Analíticos anteriores*. Trate da estrutura, do papel do exemplo e do contexto de uso, e avalie se o rótulo «silogismo indiano» é adequado.",
+          "expectedPoints": [
+            "Descreve corretamente os cinco membros e a estrutura do silogismo.",
+            "Identifica a correspondência entre a marca e o termo médio, e entre a terceira etapa e a premissa maior.",
+            "Discute o papel do exemplo, apresentando as leituras em debate.",
+            "Avalia o rótulo «silogismo indiano» com argumentos, descrevendo cada tradição nos seus termos."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Qualquer avaliação do rótulo pode obter o nível máximo; avalia-se a fidelidade às duas tradições e o raciocínio.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS",
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c07",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

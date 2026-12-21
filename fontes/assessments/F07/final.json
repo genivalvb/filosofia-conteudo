@@ -1,0 +1,646 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f07",
+  "assessments": [
+    {
+      "id": "asmt.f07.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f07"
+      },
+      "title": "Avaliação final — Lógica e Argumentação",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina, cobrindo os sete módulos. Responda primeiro às questões objetivas (mínimo de 70%). A última questão, de construção de argumento, substitui o ensaio em F07; depois do envio, os pontos esperados e a rubrica aparecem para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um argumento é sólido quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tem conclusão verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "É válido e tem todas as premissas verdadeiras"
+            },
+            {
+              "id": "c",
+              "text": "Convence o ouvinte"
+            },
+            {
+              "id": "d",
+              "text": "Tem muitas premissas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Solidez = validade + premissas verdadeiras.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para mostrar que um argumento é inválido, basta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mostrar que a conclusão é falsa"
+            },
+            {
+              "id": "b",
+              "text": "Apresentar um argumento da mesma forma com premissas verdadeiras e conclusão falsa"
+            },
+            {
+              "id": "c",
+              "text": "Mostrar que uma premissa é falsa"
+            },
+            {
+              "id": "d",
+              "text": "Mostrar que o autor é parcial"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Método do contraexemplo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual fórmula é uma tautologia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "P → Q"
+            },
+            {
+              "id": "b",
+              "text": "P ∨ ¬P"
+            },
+            {
+              "id": "c",
+              "text": "P ∧ ¬P"
+            },
+            {
+              "id": "d",
+              "text": "P → ¬P"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Verdadeira em todas as linhas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "De P → Q e ¬Q, conclui-se ¬P por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modus ponens"
+            },
+            {
+              "id": "b",
+              "text": "Modus tollens"
+            },
+            {
+              "id": "c",
+              "text": "Afirmação do consequente"
+            },
+            {
+              "id": "d",
+              "text": "Silogismo disjuntivo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Modus tollens.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A contraditória de «Nenhum S é P» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Todo S é P"
+            },
+            {
+              "id": "b",
+              "text": "Algum S é P"
+            },
+            {
+              "id": "c",
+              "text": "Algum S não é P"
+            },
+            {
+              "id": "d",
+              "text": "Nenhum P é S"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "E e I são contraditórias.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«∀x ∃y A(x, y)» e «∃y ∀x A(x, y)»:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dizem o mesmo"
+            },
+            {
+              "id": "b",
+              "text": "A segunda implica a primeira, mas não o contrário"
+            },
+            {
+              "id": "c",
+              "text": "A primeira implica a segunda"
+            },
+            {
+              "id": "d",
+              "text": "Nenhuma implica a outra"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ordem dos quantificadores.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Hume, a inferência da experiência passada para o futuro funda-se em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Demonstração"
+            },
+            {
+              "id": "b",
+              "text": "Costume ou hábito"
+            },
+            {
+              "id": "c",
+              "text": "Revelação"
+            },
+            {
+              "id": "d",
+              "text": "Intuição intelectual"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Investigação*, seção V.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dois grupos iguais em tudo, exceto que um recebe o tratamento: é o método de Mill da:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Concordância"
+            },
+            {
+              "id": "b",
+              "text": "Diferença"
+            },
+            {
+              "id": "c",
+              "text": "Resíduos"
+            },
+            {
+              "id": "d",
+              "text": "Variações concomitantes"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Método da diferença.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Peirce (1878), inferir o caso a partir da regra e do resultado é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dedução"
+            },
+            {
+              "id": "b",
+              "text": "Indução"
+            },
+            {
+              "id": "c",
+              "text": "Hipótese"
+            },
+            {
+              "id": "d",
+              "text": "Analogia"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Hipótese, depois chamada abdução.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.010",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Se o réu fosse culpado, teria fugido. Ele fugiu; logo, é culpado.»",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modus ponens"
+            },
+            {
+              "id": "b",
+              "text": "Afirmação do consequente"
+            },
+            {
+              "id": "c",
+              "text": "Negação do antecedente"
+            },
+            {
+              "id": "d",
+              "text": "Válido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pode ter fugido por outras razões.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.011",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Quem defende mais verbas para a saúde quer acabar com a educação.»",
+          "options": [
+            {
+              "id": "a",
+              "text": "Espantalho"
+            },
+            {
+              "id": "b",
+              "text": "Petição de princípio"
+            },
+            {
+              "id": "c",
+              "text": "Apelo à autoridade"
+            },
+            {
+              "id": "d",
+              "text": "Generalização apressada"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Distorce a posição adversária.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Depois de dez caras numa moeda honesta, a probabilidade de coroa na próxima jogada é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Maior que 1/2"
+            },
+            {
+              "id": "b",
+              "text": "1/2"
+            },
+            {
+              "id": "c",
+              "text": "Menor que 1/2"
+            },
+            {
+              "id": "d",
+              "text": "Zero"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Jogadas independentes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na inferência nyāya, o membro que apresenta um caso conhecido (como a cozinha) é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pratijñā"
+            },
+            {
+              "id": "b",
+              "text": "Hetu"
+            },
+            {
+              "id": "c",
+              "text": "Udāharaṇa"
+            },
+            {
+              "id": "d",
+              "text": "Nigamana"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O exemplo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para os moístas tardios, a disputa (bian) consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vencer pela retórica"
+            },
+            {
+              "id": "b",
+              "text": "Distinguir se algo é ou não é de um tipo"
+            },
+            {
+              "id": "c",
+              "text": "Deduzir de axiomas"
+            },
+            {
+              "id": "d",
+              "text": "Calcular probabilidades"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Distinguir shi e fei.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um sistema dedutivo é completo quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tudo o que prova é válido"
+            },
+            {
+              "id": "b",
+              "text": "Prova toda consequência semântica"
+            },
+            {
+              "id": "c",
+              "text": "Não tem contradições"
+            },
+            {
+              "id": "d",
+              "text": "Tem poucas regras"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Definição de completude.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.016",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "□(P ∨ ¬P) implica □P ∨ □¬P.",
+          "answerKey": false,
+          "explanationMarkdown": "A necessidade da disjunção não distribui.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O antilogismo (tríade inconsistente) de Christine Ladd-Franklin afirma que um silogismo é válido quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Suas premissas são verdadeiras"
+            },
+            {
+              "id": "b",
+              "text": "Suas premissas e a negação da conclusão formam um conjunto inconsistente"
+            },
+            {
+              "id": "c",
+              "text": "Tem termo médio"
+            },
+            {
+              "id": "d",
+              "text": "Está na primeira figura"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Teste de validade por inconsistência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.018",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha uma das teses abaixo e construa um argumento a favor ou contra ela, com premissas numeradas e conclusão. Indique se o seu argumento pretende ser dedutivo ou indutivo, apresente a objeção mais forte e responda a ela.\n\n- (a) Saber lógica torna uma pessoa menos vulnerável à manipulação.\n- (b) O problema da indução mostra que a ciência não produz conhecimento.\n- (c) Comparar tradições lógicas diferentes exige descrever cada uma nos seus próprios termos.",
+          "expectedPoints": [
+            "Enuncia a tese escolhida e a posição defendida com clareza.",
+            "Apresenta premissas numeradas e conclusão, e indica corretamente o tipo de argumento.",
+            "Usa ao menos um conceito da disciplina com precisão (validade, força indutiva, falácia, pervasão etc.).",
+            "Apresenta e responde a uma objeção relevante."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Qualquer tese e qualquer posição podem obter o nível máximo; avalia-se o raciocínio, não a conclusão.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "CRITICAL_ANALYSIS",
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

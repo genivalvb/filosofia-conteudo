@@ -1,0 +1,742 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f07",
+  "assessments": [
+    {
+      "id": "asmt.f07.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m03.u01"
+      },
+      "title": "Avaliação — Proposições categóricas",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a contraditória de «Todo filósofo é grego»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nenhum filósofo é grego"
+            },
+            {
+              "id": "b",
+              "text": "Algum filósofo não é grego"
+            },
+            {
+              "id": "c",
+              "text": "Algum filósofo é grego"
+            },
+            {
+              "id": "d",
+              "text": "Todo grego é filósofo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A contraditória de A é O.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u01.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Duas proposições contrárias podem ser ambas falsas.",
+          "answerKey": true,
+          "explanationMarkdown": "Ex.: «todo homem é branco» e «nenhum homem é branco».",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual conversão é válida?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Todo S é P ⇒ Todo P é S"
+            },
+            {
+              "id": "b",
+              "text": "Algum S não é P ⇒ Algum P não é S"
+            },
+            {
+              "id": "c",
+              "text": "Nenhum S é P ⇒ Nenhum P é S"
+            },
+            {
+              "id": "d",
+              "text": "Algum S é P ⇒ Todo P é S"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "E se converte simplesmente.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u01.004",
+          "type": "MATCHING",
+          "promptMarkdown": "Associe cada proposição à sua forma.",
+          "options": [
+            {
+              "id": "f1",
+              "text": "Nenhum peixe é mamífero"
+            },
+            {
+              "id": "f2",
+              "text": "Algum aluno não estudou"
+            },
+            {
+              "id": "f3",
+              "text": "Todo número par é divisível por 2"
+            },
+            {
+              "id": "f4",
+              "text": "Algum livro é caro"
+            },
+            {
+              "id": "fa",
+              "text": "A"
+            },
+            {
+              "id": "fe",
+              "text": "E"
+            },
+            {
+              "id": "fi",
+              "text": "I"
+            },
+            {
+              "id": "fo",
+              "text": "O"
+            }
+          ],
+          "answerKey": {
+            "f1": "fe",
+            "f2": "fo",
+            "f3": "fa",
+            "f4": "fi"
+          },
+          "explanationMarkdown": "Universal negativa, particular negativa, universal afirmativa, particular afirmativa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na leitura moderna, sem pressuposto existencial, «Todo unicórnio tem chifre» é verdadeira se não houver unicórnios. Qual relação do quadrado falha então?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Contraditoriedade entre A e O"
+            },
+            {
+              "id": "b",
+              "text": "Subalternação de A para I"
+            },
+            {
+              "id": "c",
+              "text": "Contraditoriedade entre E e I"
+            },
+            {
+              "id": "d",
+              "text": "Conversão de E"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "De A não se segue mais I: «algum unicórnio tem chifre» é falsa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m03.u02"
+      },
+      "title": "Avaliação — O silogismo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em «Todo animal é mortal; todo cão é animal; logo, todo cão é mortal», o termo médio é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "cão"
+            },
+            {
+              "id": "b",
+              "text": "animal"
+            },
+            {
+              "id": "c",
+              "text": "mortal"
+            },
+            {
+              "id": "d",
+              "text": "todo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Aparece nas duas premissas e não na conclusão.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u02.002",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Todo cão é animal; todo gato é animal; logo, todo cão é gato.» Qual é o erro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Duas premissas negativas"
+            },
+            {
+              "id": "b",
+              "text": "Termo médio não distribuído"
+            },
+            {
+              "id": "c",
+              "text": "Conclusão negativa de premissas afirmativas"
+            },
+            {
+              "id": "d",
+              "text": "Nenhum erro"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "«Animal» não está distribuído em nenhuma premissa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O modo Celarent tem a forma:",
+          "options": [
+            {
+              "id": "a",
+              "text": "AAA"
+            },
+            {
+              "id": "b",
+              "text": "EAE"
+            },
+            {
+              "id": "c",
+              "text": "AII"
+            },
+            {
+              "id": "d",
+              "text": "EIO"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "As vogais do nome indicam as formas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Aristóteles, os silogismos perfeitos são os da primeira figura.",
+          "answerKey": true,
+          "explanationMarkdown": "Ele reduz os demais a eles.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Nenhum réptil é mamífero; nenhum mamífero é peixe; logo...» O que se pode concluir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nenhum réptil é peixe"
+            },
+            {
+              "id": "b",
+              "text": "Algum réptil é peixe"
+            },
+            {
+              "id": "c",
+              "text": "Nada, porque as duas premissas são negativas"
+            },
+            {
+              "id": "d",
+              "text": "Todo réptil é peixe"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "De duas negativas nada se segue.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m03.u03"
+      },
+      "title": "Avaliação — O antilogismo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo a ideia do antilogismo, um argumento é válido quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "As premissas são verdadeiras"
+            },
+            {
+              "id": "b",
+              "text": "Premissas e negação da conclusão não podem ser verdadeiras juntas"
+            },
+            {
+              "id": "c",
+              "text": "A conclusão é verdadeira"
+            },
+            {
+              "id": "d",
+              "text": "As premissas são universais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a caracterização da validade pela inconsistência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a tríade correspondente a Barbara (todo M é P; todo S é M; logo todo S é P)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Todo M é P; todo S é M; todo S é P"
+            },
+            {
+              "id": "b",
+              "text": "Todo M é P; todo S é M; algum S não é P"
+            },
+            {
+              "id": "c",
+              "text": "Nenhum M é P; todo S é M; algum S é P"
+            },
+            {
+              "id": "d",
+              "text": "Todo P é M; todo M é S; algum S é P"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Acrescenta-se a contraditória da conclusão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O método de Ladd pressupõe que os termos não sejam vazios.",
+          "answerKey": false,
+          "explanationMarkdown": "Não pressupõe, o que o aproxima da leitura moderna.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que publicação apareceu «On the Algebra of Logic» (1883)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mind"
+            },
+            {
+              "id": "b",
+              "text": "Studies in Logic, organizado por C. S. Peirce"
+            },
+            {
+              "id": "c",
+              "text": "Begriffsschrift"
+            },
+            {
+              "id": "d",
+              "text": "Principia Mathematica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Volume de estudos de alunos de Johns Hopkins.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma tríade inconsistente, no silogismo categórico, tem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Três proposições universais"
+            },
+            {
+              "id": "b",
+              "text": "Duas universais e uma particular, com o termo comum das universais em qualidades opostas"
+            },
+            {
+              "id": "c",
+              "text": "Duas particulares e uma universal"
+            },
+            {
+              "id": "d",
+              "text": "Três particulares"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a estrutura descrita por Ladd.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m03.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m03.u04"
+      },
+      "title": "Avaliação — Quantificadores e predicados",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m03.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a simbolização correta de «Todo cão é mamífero»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "∀x (C(x) ∧ M(x))"
+            },
+            {
+              "id": "b",
+              "text": "∀x (C(x) → M(x))"
+            },
+            {
+              "id": "c",
+              "text": "∃x (C(x) ∧ M(x))"
+            },
+            {
+              "id": "d",
+              "text": "∃x (C(x) → M(x))"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Com o universal, usa-se o condicional.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a simbolização de «Algum aluno não estudou»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "∃x (A(x) ∧ ¬E(x))"
+            },
+            {
+              "id": "b",
+              "text": "∀x (A(x) → ¬E(x))"
+            },
+            {
+              "id": "c",
+              "text": "¬∃x (A(x) ∧ E(x))"
+            },
+            {
+              "id": "d",
+              "text": "∃x (A(x) → ¬E(x))"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Forma O.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Toda pessoa tem uma mãe» simbolizada como ∃y ∀x M(y, x) diria que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cada pessoa tem uma mãe"
+            },
+            {
+              "id": "b",
+              "text": "Existe alguém que é mãe de todas as pessoas"
+            },
+            {
+              "id": "c",
+              "text": "Ninguém tem mãe"
+            },
+            {
+              "id": "d",
+              "text": "Algumas pessoas têm mãe"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A ordem ∃y ∀x põe uma mesma mãe para todos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "«Todo homem é mortal; Sócrates é homem; logo Sócrates é mortal» é válido em lógica proposicional simples, sem predicados.",
+          "answerKey": false,
+          "explanationMarkdown": "Na lógica proposicional são três frases distintas sem relação de forma.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na *Conceitografia*, Frege substitui a análise em sujeito e predicado pela análise em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Termos e cópula"
+            },
+            {
+              "id": "b",
+              "text": "Função e argumento"
+            },
+            {
+              "id": "c",
+              "text": "Gênero e espécie"
+            },
+            {
+              "id": "d",
+              "text": "Forma e matéria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a inovação central do livro de 1879.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

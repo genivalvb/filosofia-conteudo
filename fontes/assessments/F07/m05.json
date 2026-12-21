@@ -1,0 +1,495 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f07",
+  "assessments": [
+    {
+      "id": "asmt.f07.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m05.u01"
+      },
+      "title": "Avaliação — Falácias formais",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m05.u01.001",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Se a empresa tivesse lucro, distribuiria dividendos. Distribuiu dividendos; logo, teve lucro.»",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modus ponens"
+            },
+            {
+              "id": "b",
+              "text": "Afirmação do consequente"
+            },
+            {
+              "id": "c",
+              "text": "Negação do antecedente"
+            },
+            {
+              "id": "d",
+              "text": "Modus tollens"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Dividendos podem vir de reservas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u01.002",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Se estudar, passo. Não estudei; logo, não passo.»",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modus tollens"
+            },
+            {
+              "id": "b",
+              "text": "Negação do antecedente"
+            },
+            {
+              "id": "c",
+              "text": "Afirmação do consequente"
+            },
+            {
+              "id": "d",
+              "text": "Válido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pode-se passar sem ter estudado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nas *Refutações sofísticas* 4–5, Aristóteles divide as refutações aparentes em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Formais e materiais"
+            },
+            {
+              "id": "b",
+              "text": "Dependentes e independentes da linguagem"
+            },
+            {
+              "id": "c",
+              "text": "Dedutivas e indutivas"
+            },
+            {
+              "id": "d",
+              "text": "Retóricas e dialéticas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Seis dependentes e sete independentes da linguagem.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Um argumento com a forma da afirmação do consequente pode ter conclusão verdadeira.",
+          "answerKey": true,
+          "explanationMarkdown": "Inválido não quer dizer conclusão falsa; quer dizer que a verdade das premissas não a garante.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u01.005",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Toda estrela brilha; Fulano é uma estrela do futebol; logo, Fulano brilha no céu.» Qual é a falácia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Homonímia (equívoco)"
+            },
+            {
+              "id": "b",
+              "text": "Petição de princípio"
+            },
+            {
+              "id": "c",
+              "text": "Ataque à pessoa"
+            },
+            {
+              "id": "d",
+              "text": "Generalização apressada"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "«Estrela» muda de sentido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m05.u02"
+      },
+      "title": "Avaliação — Falácias informais",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m05.u02.001",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Não precisamos ouvir os argumentos dele sobre impostos; ele já foi multado por estacionar em local proibido.»",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ataque à pessoa"
+            },
+            {
+              "id": "b",
+              "text": "Falso dilema"
+            },
+            {
+              "id": "c",
+              "text": "Petição de princípio"
+            },
+            {
+              "id": "d",
+              "text": "Apelo à autoridade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A multa não é relevante para a tese sobre impostos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u02.002",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Ou proibimos totalmente os celulares nas escolas, ou aceitamos que os alunos não aprendam nada.»",
+          "options": [
+            {
+              "id": "a",
+              "text": "Espantalho"
+            },
+            {
+              "id": "b",
+              "text": "Falso dilema"
+            },
+            {
+              "id": "c",
+              "text": "Generalização apressada"
+            },
+            {
+              "id": "d",
+              "text": "Homonímia"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Há outras opções (uso regulado, por exemplo).",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u02.003",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Este jornal é confiável, porque o seu próprio editorial garante que ele só publica a verdade.» Qual é o problema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Petição de princípio"
+            },
+            {
+              "id": "b",
+              "text": "Espantalho"
+            },
+            {
+              "id": "c",
+              "text": "Apelo à força"
+            },
+            {
+              "id": "d",
+              "text": "Nenhum"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A garantia só vale se o jornal já for confiável, que é o que se quer provar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento *ad hominem*, no sentido de Locke, consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Insultar o adversário"
+            },
+            {
+              "id": "b",
+              "text": "Pressionar alguém com as consequências dos seus próprios princípios ou concessões"
+            },
+            {
+              "id": "c",
+              "text": "Apelar à reverência por pessoas ilustres"
+            },
+            {
+              "id": "d",
+              "text": "Recorrer às provas tiradas das coisas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o sentido do *Ensaio* IV.xvii.21.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u02.005",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Todo apelo à autoridade é falacioso.",
+          "answerKey": false,
+          "explanationMarkdown": "É legítimo quando a autoridade é competente, há consenso e as razões podem ser examinadas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m05.u03"
+      },
+      "title": "Avaliação — Stebbing e o pensamento crítico",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "*Thinking to Some Purpose* (1939) tem como alvo principal:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uma ideologia política específica"
+            },
+            {
+              "id": "b",
+              "text": "O modo de pensar que dispensa razões, em qualquer lado"
+            },
+            {
+              "id": "c",
+              "text": "A lógica formal matemática"
+            },
+            {
+              "id": "d",
+              "text": "A religião"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Stebbing analisa discursos de vários lados e pede rigor também com as próprias crenças.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u03.002",
+          "type": "FALLACY_IDENTIFICATION",
+          "promptMarkdown": "«Esse plano é uma farra irresponsável.» Como argumento contra o plano, o que falta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nada; é um argumento completo"
+            },
+            {
+              "id": "b",
+              "text": "Razões: a frase só exprime reprovação com linguagem emotiva"
+            },
+            {
+              "id": "c",
+              "text": "Uma conclusão"
+            },
+            {
+              "id": "d",
+              "text": "Uma autoridade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Linguagem emotiva não substitui razões.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Stebbing, o rigor crítico deve ser aplicado também às crenças com que concordamos.",
+          "answerKey": true,
+          "explanationMarkdown": "É um ponto central do livro.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u03.004",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Construa um argumento sobre a tese de Stebbing de que a democracia depende da capacidade dos cidadãos de pensar com clareza. Você pode defendê-la, criticá-la ou qualificá-la. Use um exemplo concreto, apresente a objeção mais forte e responda a ela.",
+          "expectedPoints": [
+            "Reconstrói com fidelidade a tese de Stebbing.",
+            "Apresenta premissas explícitas e um exemplo pertinente.",
+            "Apresenta e responde a uma objeção relevante (por exemplo, sobre o papel das instituições ou das emoções na política).",
+            "Mantém a análise imparcial quanto a partidos e ideologias."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "CRITICAL_ANALYSIS",
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c13",
+            "comp.c05",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

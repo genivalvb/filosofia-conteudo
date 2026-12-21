@@ -35,5 +35,4 @@ fin=A(uid,"Avaliação final — Introdução à Filosofia",[
  TF(uid,18,"O princípio de caridade manda atribuir ao autor a melhor tese possível, mesmo que o texto não a permita.",False,"A caridade escolhe a leitura mais forte entre as que o texto permite.",["c03","c05"])],
  kind="OBJECTIVE",instr="Avaliação final da disciplina, só com questões objetivas, cobrindo os quatro módulos. Mínimo de 70% para aprovação; tentativas ilimitadas.",scope=("DISCIPLINE","disc.f01"))
 dump('assessments/F01/final.json',{"fileType":"assessments","disciplineId":"disc.f01","assessments":[fin]})
-dump('curation.json',{"fileType":"curation","comparativeUnits":[],"femaleAuthoredBooks":["book.midgley.encanamento","book.sorjuana.resposta"],
- "notes":"Lote F01. Nenhuma unidade de F01 é marcada comparativa (D-4 só se aplica a F07–F13)."})
+# curation.json passou a ser gerado por disc_f07.py (lotes F01 e F07)

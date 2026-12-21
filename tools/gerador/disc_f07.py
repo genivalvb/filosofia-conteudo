@@ -1,0 +1,43 @@
+import helpers; helpers.LOTE_EM_REVISAO()
+from helpers import *
+import json
+dump('disciplines/F07/discipline.json',{"fileType":"discipline","discipline":{
+ "id":"disc.f07","code":"F07","axisId":"axis.iii","title":"Lógica e Argumentação",
+ "syllabus":"Argumento, validade, solidez e forma lógica; reconstrução e mapas de argumento. Lógica proposicional: conectivos, tabelas de verdade, tautologia, equivalência e dedução natural. Silogística aristotélica, o antilogismo de Christine Ladd-Franklin e lógica de predicados elementar com quantificadores. Indução, abdução e probabilidade informal: Hume, Mill e Peirce. Falácias formais e informais, das *Refutações sofísticas* a Locke e Susan Stebbing. Tradições lógicas indiana (Nyāya e Navya-Nyāya de Gaṅgeśa) e chinesa (cânones moístas), com comparação entre tradições. Noções de metalógica (correção e completude) e de lógica modal, com a batalha naval de Aristóteles, Leibniz e Ruth Barcan Marcus.",
+ "generalObjectives":["Analisar, reconstruir e avaliar argumentos com as ferramentas da lógica formal e informal.","Dominar a lógica proposicional e a lógica de predicados elementar, inclusive a dedução natural.","Conhecer a história da lógica em diferentes tradições e as noções básicas de metalógica e lógica modal."],
+ "specificObjectives":["Distinguir validade, solidez e força indutiva e aplicar o método do contraexemplo.","Provar validade com tabelas de verdade e dedução natural.","Simbolizar frases com quantificadores e reconhecer ambiguidades de escopo.","Reconhecer falácias formais e informais em textos reais, distinguindo-as de argumentos razoáveis.","Comparar a inferência nyāya e o silogismo aristotélico descrevendo cada tradição nos seus termos.","Construir argumentos com premissas explícitas e responder à objeção mais forte."],
+ "competencyIds":["comp.c04","comp.c05","comp.c06","comp.c13"],
+ "levelRange":[1,2],"estimatedHours":120,
+ "traditions":["Grega clássica (Aristóteles)","Moderna europeia (Locke, Leibniz, Hume, Mill)","Lógica algébrica e matemática dos séculos XIX e XX (Ladd-Franklin, Peirce, Frege, Gödel, Barcan Marcus)","Filosofia analítica britânica (Stebbing, Wittgenstein)","Indiana (Nyāya e Navya-Nyāya)","Chinesa clássica (moístas tardios)"],
+ "approvalCriteria":"Domínio (MASTERED) de todas as unidades conforme ASSESSMENT_FRAMEWORK §6.2 e aprovação na avaliação final da disciplina: mínimo de 70% nas questões objetivas e, na questão de construção de argumento (ARGUMENT_CONSTRUCTION), que substitui o ensaio em F07 (CURRICULUM §5), nível mínimo 2 em cada critério e média mínima 2,5 na rubrica de construção de argumento, por autoavaliação (ADR-021).",
+ "sequence":7,"reviewStatus":ST,"modules":[]}})
+for i in range(1,8):
+    m=json.load(open(f'/home/user/gen/asm_f07_m{i:02d}.json'))
+    dump(f'assessments/F07/m{i:02d}.json',{"fileType":"assessments","disciplineId":"disc.f07","assessments":m})
+uid="f07.final"
+fin=A(uid,"Avaliação final — Lógica e Argumentação",[
+ SC(uid,1,"Um argumento é sólido quando:",["Tem conclusão verdadeira","É válido e tem todas as premissas verdadeiras","Convence o ouvinte","Tem muitas premissas"],"b","Solidez = validade + premissas verdadeiras.",["c05"],("KNOWLEDGE",)),
+ SC(uid,2,"Para mostrar que um argumento é inválido, basta:",["Mostrar que a conclusão é falsa","Apresentar um argumento da mesma forma com premissas verdadeiras e conclusão falsa","Mostrar que uma premissa é falsa","Mostrar que o autor é parcial"],"b","Método do contraexemplo.",["c05","c06"],("ARGUMENTATION",)),
+ SC(uid,3,"Qual fórmula é uma tautologia?",["P → Q","P ∨ ¬P","P ∧ ¬P","P → ¬P"],"b","Verdadeira em todas as linhas.",["c05"],("ARGUMENTATION",)),
+ SC(uid,4,"De P → Q e ¬Q, conclui-se ¬P por:",["Modus ponens","Modus tollens","Afirmação do consequente","Silogismo disjuntivo"],"b","Modus tollens.",["c05"],("ARGUMENTATION",)),
+ SC(uid,5,"A contraditória de «Nenhum S é P» é:",["Todo S é P","Algum S é P","Algum S não é P","Nenhum P é S"],"b","E e I são contraditórias.",["c05"],("ARGUMENTATION",)),
+ SC(uid,6,"«∀x ∃y A(x, y)» e «∃y ∀x A(x, y)»:",["Dizem o mesmo","A segunda implica a primeira, mas não o contrário","A primeira implica a segunda","Nenhuma implica a outra"],"b","Ordem dos quantificadores.",["c05","c06"],("CRITICAL_ANALYSIS",)),
+ SC(uid,7,"Segundo Hume, a inferência da experiência passada para o futuro funda-se em:",["Demonstração","Costume ou hábito","Revelação","Intuição intelectual"],"b","*Investigação*, seção V.",["c04"],("INTERPRETATION",)),
+ SC(uid,8,"Dois grupos iguais em tudo, exceto que um recebe o tratamento: é o método de Mill da:",["Concordância","Diferença","Resíduos","Variações concomitantes"],"b","Método da diferença.",["c05"],("ARGUMENTATION",)),
+ SC(uid,9,"Para Peirce (1878), inferir o caso a partir da regra e do resultado é:",["Dedução","Indução","Hipótese","Analogia"],"c","Hipótese, depois chamada abdução.",["c04"],("KNOWLEDGE",)),
+ FI(uid,10,"«Se o réu fosse culpado, teria fugido. Ele fugiu; logo, é culpado.»",["Modus ponens","Afirmação do consequente","Negação do antecedente","Válido"],"b","Pode ter fugido por outras razões.",["c06"]),
+ FI(uid,11,"«Quem defende mais verbas para a saúde quer acabar com a educação.»",["Espantalho","Petição de princípio","Apelo à autoridade","Generalização apressada"],"a","Distorce a posição adversária.",["c06"]),
+ SC(uid,12,"Depois de dez caras numa moeda honesta, a probabilidade de coroa na próxima jogada é:",["Maior que 1/2","1/2","Menor que 1/2","Zero"],"b","Jogadas independentes.",["c06"],("CRITICAL_ANALYSIS",)),
+ SC(uid,13,"Na inferência nyāya, o membro que apresenta um caso conhecido (como a cozinha) é:",["Pratijñā","Hetu","Udāharaṇa","Nigamana"],"c","O exemplo.",["c02"],("KNOWLEDGE",)),
+ SC(uid,14,"Para os moístas tardios, a disputa (bian) consiste em:",["Vencer pela retórica","Distinguir se algo é ou não é de um tipo","Deduzir de axiomas","Calcular probabilidades"],"b","Distinguir shi e fei.",["c02"],("KNOWLEDGE",)),
+ SC(uid,15,"Um sistema dedutivo é completo quando:",["Tudo o que prova é válido","Prova toda consequência semântica","Não tem contradições","Tem poucas regras"],"b","Definição de completude.",["c05"],("KNOWLEDGE",)),
+ TF(uid,16,"□(P ∨ ¬P) implica □P ∨ □¬P.",False,"A necessidade da disjunção não distribui.",["c05","c06"],("CRITICAL_ANALYSIS",)),
+ SC(uid,17,"O antilogismo (tríade inconsistente) de Christine Ladd-Franklin afirma que um silogismo é válido quando:",["Suas premissas são verdadeiras","Suas premissas e a negação da conclusão formam um conjunto inconsistente","Tem termo médio","Está na primeira figura"],"b","Teste de validade por inconsistência.",["c05"],("ARGUMENTATION",)),
+ DQ(uid,18,"ARGUMENT_CONSTRUCTION","Escolha uma das teses abaixo e construa um argumento a favor ou contra ela, com premissas numeradas e conclusão. Indique se o seu argumento pretende ser dedutivo ou indutivo, apresente a objeção mais forte e responda a ela.\n\n- (a) Saber lógica torna uma pessoa menos vulnerável à manipulação.\n- (b) O problema da indução mostra que a ciência não produz conhecimento.\n- (c) Comparar tradições lógicas diferentes exige descrever cada uma nos seus próprios termos.",
+  ["Enuncia a tese escolhida e a posição defendida com clareza.","Apresenta premissas numeradas e conclusão, e indica corretamente o tipo de argumento.","Usa ao menos um conceito da disciplina com precisão (validade, força indutiva, falácia, pervasão etc.).","Apresenta e responde a uma objeção relevante."],
+  "rub.argumento","Qualquer tese e qualquer posição podem obter o nível máximo; avalia-se o raciocínio, não a conclusão.",["c05","c13","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION"))],
+ kind="MIXED",rubric="rub.argumento",instr="Avaliação final da disciplina, cobrindo os sete módulos. Responda primeiro às questões objetivas (mínimo de 70%). A última questão, de construção de argumento, substitui o ensaio em F07; depois do envio, os pontos esperados e a rubrica aparecem para a sua autoavaliação.",scope=("DISCIPLINE","disc.f07"))
+dump('assessments/F07/final.json',{"fileType":"assessments","disciplineId":"disc.f07","assessments":[fin]})
+dump('curation.json',{"fileType":"curation","comparativeUnits":["unit.f07.m06.u06"],
+ "femaleAuthoredBooks":["book.midgley.encanamento","book.sorjuana.resposta","book.ladd-franklin.algebra","book.stebbing.pensar","book.barcan.modalidades"],
+ "notes":"Lotes F01 e F07. Nenhuma unidade de F01 é marcada comparativa (D-4 só se aplica a F07–F13). Em F07, a unidade f07.m06.u06 compara a inferência nyāya e o silogismo aristotélico (IND + EUR); o módulo m06 tem três unidades indianas e duas chinesas além da comparativa."})

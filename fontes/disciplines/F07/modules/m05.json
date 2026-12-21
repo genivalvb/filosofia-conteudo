@@ -1,0 +1,588 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f07.m05",
+    "title": "Falácias e argumentação na vida pública",
+    "description": "Falácias formais e informais, a classificação das *Refutações sofísticas*, os quatro argumentos de Locke e a lógica aplicada de Susan Stebbing aos discursos públicos.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f07.m05.u01",
+        "title": "Falácias formais e as Refutações sofísticas",
+        "level": 1,
+        "estimatedMinutes": 185,
+        "learningObjectives": [
+          "Definir falácia e distinguir falácias formais e informais.",
+          "Reconhecer a afirmação do consequente e a negação do antecedente.",
+          "Apresentar a divisão de Aristóteles entre falácias dependentes e independentes da linguagem (*Refutações sofísticas* 4–5)."
+        ],
+        "theoryMarkdown": "### O que é uma falácia\n\nChama-se **falácia** um argumento que parece bom sem ser. A tradição distingue as **falácias formais**, em que o defeito está na própria forma (qualquer argumento com aquela forma é inválido), das **informais**, em que o defeito está no conteúdo, na linguagem ou no contexto. Chamar algo de falácia é uma acusação que precisa ser justificada: o mesmo esquema pode ser falacioso num contexto e razoável em outro, sobretudo nas informais.\n\n### Duas falácias formais clássicas\n\n- **Afirmação do consequente**: «Se P, então Q; Q; logo, P.» Se chove, a rua fica molhada; a rua está molhada; logo, choveu. Mas um caminhão-pipa pode ter passado.\n- **Negação do antecedente**: «Se P, então Q; não P; logo, não Q.» Se chove, a rua fica molhada; não choveu; logo, a rua não está molhada.\n\nAs duas imitam formas válidas (o *modus ponens* e o *modus tollens*), e por isso enganam. O teste é o de sempre: um contraexemplo com premissas verdadeiras e conclusão falsa.\n\n### Aristóteles: as refutações aparentes\n\nAs *Refutações sofísticas* são o primeiro tratado sistemático sobre argumentos enganosos. Nos capítulos 4 e 5, Aristóteles divide as refutações aparentes em **dependentes da linguagem** (seis: homonímia, anfibolia, composição, divisão, acento e forma da expressão) e **independentes da linguagem** (sete: acidente, uso de uma expressão em sentido absoluto ou relativo, ignorância da refutação, consequente, petição de princípio, tomar como causa o que não é causa, e reunir várias perguntas numa só). Várias dessas categorias sobrevivem nos manuais, às vezes com o sentido mudado: a «falácia do consequente» de Aristóteles inclui a afirmação do consequente, mas não se reduz a ela.",
+        "concepts": [
+          {
+            "id": "concept.f07.falacia",
+            "term": "Falácia",
+            "definitionMarkdown": "Argumento que parece bom sem ser."
+          },
+          {
+            "id": "concept.f07.falacia-formal",
+            "term": "Falácia formal",
+            "definitionMarkdown": "Defeito na forma: todo argumento com aquela forma é inválido."
+          },
+          {
+            "id": "concept.f07.afirmacao-consequente",
+            "term": "Afirmação do consequente",
+            "definitionMarkdown": "Forma inválida: se P então Q; Q; logo P."
+          },
+          {
+            "id": "concept.f07.negacao-antecedente",
+            "term": "Negação do antecedente",
+            "definitionMarkdown": "Forma inválida: se P então Q; não P; logo não Q."
+          },
+          {
+            "id": "concept.f07.refutacao-aparente",
+            "term": "Refutação aparente",
+            "definitionMarkdown": "Na terminologia das *Refutações sofísticas*, argumento que parece refutar sem refutar."
+          }
+        ],
+        "examplesMarkdown": "- «Se ele fosse culpado, teria ficado nervoso no depoimento. Ficou nervoso; logo, é culpado.» (Afirmação do consequente: inocentes também ficam nervosos.)\n- **Homonímia**: «O banco está cheio de dinheiro; sentei no banco; logo, sentei em algo cheio de dinheiro.»",
+        "reflectionQuestions": [
+          "Por que a afirmação do consequente engana tanto?",
+          "Uma das categorias de Aristóteles ainda lhe parece útil hoje? Qual?",
+          "Chamar um argumento de falácia encerra a discussão?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.refutacoes.4-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.forallx.tfl",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m05.u01.01",
+            "promptMarkdown": "O que distingue uma falácia formal de uma informal?",
+            "answerHintMarkdown": "Na formal, o defeito está na forma; na informal, no conteúdo, linguagem ou contexto."
+          },
+          {
+            "id": "rp.f07.m05.u01.02",
+            "promptMarkdown": "Qual é a forma da afirmação do consequente?",
+            "answerHintMarkdown": "Se P então Q; Q; logo P."
+          },
+          {
+            "id": "rp.f07.m05.u01.03",
+            "promptMarkdown": "Em que dois grupos Aristóteles divide as refutações aparentes?",
+            "answerHintMarkdown": "Dependentes e independentes da linguagem."
+          },
+          {
+            "id": "rp.f07.m05.u01.04",
+            "promptMarkdown": "Cite duas falácias dependentes da linguagem em Aristóteles.",
+            "answerHintMarkdown": "Por exemplo, homonímia e anfibolia."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler Refutações sofísticas 4–5",
+            "description": "Leitura dos capítulos sobre os tipos de refutação aparente.",
+            "pedagogicalObjective": "Conhecer a primeira classificação das falácias.",
+            "instructionsMarkdown": "- Leia os capítulos 4 e 5.\n- No caderno, faça um resumo de leitura com as treze espécies e um exemplo, seu ou de Aristóteles, para cinco delas.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.refutacoes.4-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da classificação aristotélica.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar formas condicionais",
+            "description": "Exercício com dez argumentos condicionais.",
+            "pedagogicalObjective": "Distinguir formas válidas e falaciosas.",
+            "instructionsMarkdown": "- Para dez argumentos condicionais, diga se a forma é *modus ponens*, *modus tollens*, afirmação do consequente ou negação do antecedente.\n- Para as inválidas, dê um contraexemplo.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Nota com dez argumentos classificados e contraexemplos.",
+            "expectedOutcome": "Domínio das falácias formais.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u01.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Caçar ambiguidades",
+            "description": "Exercício com falácias de linguagem.",
+            "pedagogicalObjective": "Reconhecer homonímia e anfibolia.",
+            "instructionsMarkdown": "- Encontre em jornais, propagandas ou conversas três argumentos que dependam de homonímia ou anfibolia.\n- Explique as duas leituras e mostre como a conclusão depende da troca de sentido.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f07.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.refutacoes.4-5"
+            ],
+            "completionCriteria": "Três exemplos analisados.",
+            "expectedOutcome": "Sensibilidade às falácias de linguagem.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar falácias formais e a classificação aristotélica.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o exercício."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de reconhecimento das falácias formais.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c06"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m05.u02",
+        "title": "Falácias informais e os quatro argumentos de Locke",
+        "level": 1,
+        "estimatedMinutes": 185,
+        "learningObjectives": [
+          "Reconhecer falácias informais frequentes: ataque à pessoa, espantalho, falso dilema, petição de princípio, apelo à autoridade, generalização apressada.",
+          "Apresentar os quatro tipos de argumento de Locke (*Ensaio* IV.xvii.19–22) e o sentido original de *ad hominem*.",
+          "Distinguir usos falaciosos e legítimos do apelo à autoridade."
+        ],
+        "theoryMarkdown": "### Um catálogo mínimo\n\n- **Ataque à pessoa** (*ad hominem*, no sentido atual): rejeitar uma tese pelas características de quem a defende.\n- **Espantalho**: refutar uma versão distorcida da posição adversária.\n- **Falso dilema**: apresentar duas opções como as únicas quando há outras.\n- **Petição de princípio**: supor nas premissas o que se quer provar.\n- **Apelo à autoridade**: tomar a palavra de alguém como prova. É falacioso quando a autoridade não é competente no assunto, quando os especialistas divergem ou quando a autoridade substitui a razão que poderia ser examinada.\n- **Generalização apressada**: concluir sobre um grupo a partir de poucos casos ou de casos não representativos.\n\n### Locke e os nomes latinos\n\nNo *Ensaio sobre o entendimento humano* (IV.xvii.19–22), Locke descreve quatro tipos de argumento que as pessoas usam para levar outras ao seu assentimento. O argumento *ad verecundiam* apela à reverência por pessoas de prestígio; o *ad ignorantiam* exige que o adversário aceite a tese ou apresente outra melhor; o *ad hominem* pressiona alguém com as consequências dos seus próprios princípios ou concessões; o *ad judicium* recorre às provas tiradas da natureza das coisas. Só o último, diz Locke, traz verdadeira instrução.\n\nNote que o *ad hominem* de Locke não é o ataque à pessoa: é um argumento a partir das premissas do interlocutor, que pode ser legítimo para mostrar uma incoerência, mas não prova a tese. O sentido mudou ao longo da história, e é útil saber que o mesmo nome designa coisas diferentes.\n\n### Falácia ou argumento razoável?\n\nMuitos esquemas informais são razoáveis com ressalvas. Confiar no médico é um apelo à autoridade legítimo; mostrar que uma testemunha mentiu antes é relevante para avaliar o seu testemunho, sem ser ataque à pessoa. A pergunta certa é sempre: essa razão é relevante e suficiente para *esta* conclusão?",
+        "concepts": [
+          {
+            "id": "concept.f07.ad-hominem",
+            "term": "Ataque à pessoa",
+            "definitionMarkdown": "Rejeitar uma tese pelas características de quem a defende, em vez de examinar as razões."
+          },
+          {
+            "id": "concept.f07.espantalho",
+            "term": "Espantalho",
+            "definitionMarkdown": "Refutar uma versão distorcida da posição adversária."
+          },
+          {
+            "id": "concept.f07.falso-dilema",
+            "term": "Falso dilema",
+            "definitionMarkdown": "Apresentar duas alternativas como as únicas quando há outras."
+          },
+          {
+            "id": "concept.f07.peticao-principio",
+            "term": "Petição de princípio",
+            "definitionMarkdown": "Pressupor nas premissas a conclusão que se pretende provar."
+          },
+          {
+            "id": "concept.f07.ad-judicium",
+            "term": "Argumento ad judicium",
+            "definitionMarkdown": "Em Locke, argumento a partir das provas tiradas da natureza das coisas."
+          }
+        ],
+        "examplesMarkdown": "- **Espantalho**: «Os defensores da redução da jornada querem que ninguém trabalhe.» A posição real é outra.\n- **Falso dilema**: «Ou você apoia este projeto do jeito que está, ou é contra a educação.»\n- **Apelo legítimo à autoridade**: «A comunidade de climatologistas, em grande maioria, conclui X a partir de dados publicados.» A autoridade é competente, há consenso e as razões podem ser examinadas.",
+        "reflectionQuestions": [
+          "Por que mostrar a incoerência de alguém não prova que a tese dele é falsa?",
+          "Quando confiar num especialista é racional?",
+          "Por que o espantalho é tão eficaz em debates públicos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.locke.ensaio.4-17",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.refutacoes.4-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m05.u02.01",
+            "promptMarkdown": "Quais são os quatro argumentos de Locke?",
+            "answerHintMarkdown": "Ad verecundiam, ad ignorantiam, ad hominem e ad judicium."
+          },
+          {
+            "id": "rp.f07.m05.u02.02",
+            "promptMarkdown": "O que é o ad hominem em Locke?",
+            "answerHintMarkdown": "Pressionar alguém com as consequências dos seus próprios princípios ou concessões."
+          },
+          {
+            "id": "rp.f07.m05.u02.03",
+            "promptMarkdown": "Quando o apelo à autoridade é falacioso?",
+            "answerHintMarkdown": "Quando a autoridade não é competente, há divergência entre especialistas ou ela substitui razões examináveis."
+          },
+          {
+            "id": "rp.f07.m05.u02.04",
+            "promptMarkdown": "O que é a petição de princípio?",
+            "answerHintMarkdown": "Supor nas premissas o que se quer provar."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler Locke, Ensaio IV.xvii.19–22",
+            "description": "Leitura dos parágrafos sobre os quatro argumentos.",
+            "pedagogicalObjective": "Conhecer a origem moderna dos nomes latinos.",
+            "instructionsMarkdown": "- Leia os §§ 19 a 22 do cap. XVII do Livro IV.\n- No caderno, faça um resumo de leitura: o que é cada argumento e por que só o ad judicium traz instrução.",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.locke.ensaio.4-17"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão dos quatro argumentos de Locke.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Identificar falácias informais",
+            "description": "Exercício com doze trechos.",
+            "pedagogicalObjective": "Reconhecer falácias informais em textos reais.",
+            "instructionsMarkdown": "- Em doze trechos (debates, redes sociais, editoriais de posições variadas), identifique a falácia, se houver, e justifique.\n- Pelo menos dois trechos devem ser casos razoáveis que parecem falaciosos; explique a diferença.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Nota com doze trechos analisados.",
+            "expectedOutcome": "Reconhecimento crítico de falácias.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reformular sem a falácia",
+            "description": "Reescrita de argumentos falaciosos.",
+            "pedagogicalObjective": "Transformar falácias em argumentos examináveis.",
+            "instructionsMarkdown": "- Escolha quatro trechos falaciosos do exercício anterior.\n- Reescreva cada um como o melhor argumento possível para a mesma conclusão, sem a falácia.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f07.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a identificação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Quatro argumentos reformulados.",
+            "expectedOutcome": "Uso do princípio de caridade na crítica.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar o reconhecimento de falácias informais.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a identificação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de reconhecimento de falácias informais.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c06"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m05.u03",
+        "title": "Susan Stebbing e o pensamento crítico na vida pública",
+        "level": 1,
+        "estimatedMinutes": 290,
+        "learningObjectives": [
+          "Apresentar o projeto de *Thinking to Some Purpose* (1939), de L. Susan Stebbing.",
+          "Analisar o uso de linguagem emotiva, slogans e «pensamento enlatado» em discursos públicos.",
+          "Aplicar a análise lógica a um texto político ou publicitário real, de qualquer orientação.",
+          "Construir um argumento sobre o papel do pensamento crítico na democracia."
+        ],
+        "theoryMarkdown": "### Uma lógica para cidadãos\n\nL. Susan Stebbing (1885–1943) foi uma das figuras centrais da filosofia analítica britânica e a primeira mulher a ocupar uma cátedra de filosofia no Reino Unido. Em *Thinking to Some Purpose* (Pensar com propósito), publicado pela Penguin em 1939, ela aplica as ferramentas da lógica a jornais, propaganda e discursos de políticos do seu tempo. O livro parte da convicção de que uma democracia depende de cidadãos capazes de pensar com clareza e de resistir à manipulação.\n\n### Ferramentas de Stebbing\n\n- **Linguagem emotiva**: palavras que carregam aprovação ou reprovação e que, usadas sem argumento, substituem a análise pela reação.\n- **Pensamento enlatado** («potted thinking»): crenças resumidas em fórmulas prontas, cômodas para repetir e que dispensam o exame das razões.\n- **Analogias enganosas** e **escolhas de palavras** que fazem o ouvinte aceitar uma conclusão sem perceber.\n\nStebbing analisa discursos de políticos de vários lados e insiste que o mesmo rigor deve ser aplicado às nossas próprias crenças. Seu alvo não é uma posição, mas o modo de pensar que dispensa razões.\n\n### Por que estudar Stebbing\n\nAlém do seu interesse lógico, o livro é um precursor do que hoje se chama **pensamento crítico** e da lógica informal. Sua autora lembra também que a história da lógica tem mulheres de peso, muitas vezes esquecidas nos manuais.",
+        "concepts": [
+          {
+            "id": "concept.f07.linguagem-emotiva",
+            "term": "Linguagem emotiva",
+            "definitionMarkdown": "Uso de palavras carregadas de aprovação ou reprovação no lugar de razões."
+          },
+          {
+            "id": "concept.f07.pensamento-enlatado",
+            "term": "Pensamento enlatado",
+            "definitionMarkdown": "Expressão de Stebbing (potted thinking) para crenças reduzidas a fórmulas prontas que dispensam exame."
+          },
+          {
+            "id": "concept.f07.pensamento-critico",
+            "term": "Pensamento crítico",
+            "definitionMarkdown": "Exame das razões de uma crença ou discurso, incluindo as próprias."
+          },
+          {
+            "id": "concept.f07.analogia-enganosa",
+            "term": "Analogia enganosa",
+            "definitionMarkdown": "Comparação que transfere uma conclusão entre casos que não se parecem no aspecto relevante."
+          }
+        ],
+        "examplesMarkdown": "- «Esse projeto é uma **farra** com o dinheiro público» e «esse projeto é um **investimento** no futuro» podem descrever a mesma despesa. Nenhuma das duas frases é, sozinha, um argumento.\n- Slogans como «Quem não deve não teme» funcionam como pensamento enlatado: resumem uma posição complexa numa fórmula que parece dispensar razões.",
+        "reflectionQuestions": [
+          "Que slogans você repete sem ter examinado as razões?",
+          "Por que Stebbing pede o mesmo rigor para as nossas próprias crenças?",
+          "A linguagem emotiva é sempre um problema, ou tem um lugar legítimo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.stebbing.pensar.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.locke.ensaio.4-17",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m05.u03.01",
+            "promptMarkdown": "O que Stebbing chama de pensamento enlatado?",
+            "answerHintMarkdown": "Crenças reduzidas a fórmulas prontas que dispensam o exame das razões."
+          },
+          {
+            "id": "rp.f07.m05.u03.02",
+            "promptMarkdown": "Qual é a convicção que move *Thinking to Some Purpose*?",
+            "answerHintMarkdown": "Que a democracia depende de cidadãos capazes de pensar com clareza."
+          },
+          {
+            "id": "rp.f07.m05.u03.03",
+            "promptMarkdown": "O que é linguagem emotiva?",
+            "answerHintMarkdown": "Palavras carregadas de aprovação ou reprovação usadas no lugar de argumentos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler Thinking to Some Purpose",
+            "description": "Leitura de capítulos escolhidos do livro de Stebbing.",
+            "pedagogicalObjective": "Conhecer a lógica aplicada de Stebbing na fonte.",
+            "instructionsMarkdown": "- Leia ao menos três capítulos do livro, incluindo o primeiro.\n- No caderno, faça um resumo de leitura com as ferramentas de análise que Stebbing usa e um exemplo de cada.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.stebbing.pensar.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão do projeto de Stebbing.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u03.t02",
+            "type": "INTERPRETATION",
+            "title": "Analisar um discurso público à maneira de Stebbing",
+            "description": "Análise de discurso real.",
+            "pedagogicalObjective": "Aplicar as ferramentas de Stebbing a um texto atual.",
+            "instructionsMarkdown": "- Escolha um discurso, propaganda ou editorial atual. Se possível, escolha um de que você concorda.\n- Identifique a linguagem emotiva, os slogans e as falácias, reconstrua o argumento central e avalie-o.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 80,
+            "prerequisites": [
+              {
+                "id": "task.f07.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.stebbing.pensar.integral"
+            ],
+            "completionCriteria": "Análise registrada.",
+            "expectedOutcome": "Aplicação crítica e imparcial da análise lógica.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c13",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u03.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Traduzir linguagem emotiva em proposições neutras",
+            "description": "Exercício de reescrita.",
+            "pedagogicalObjective": "Separar avaliação e descrição.",
+            "instructionsMarkdown": "- Reescreva dez frases carregadas (de lados variados) em linguagem descritiva neutra.\n- Diga o que mudou e se a frase original continha algum argumento.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Dez frases reescritas.",
+            "expectedOutcome": "Sensibilidade à linguagem emotiva.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m05.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a compreensão de Stebbing e a construção de argumento.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a análise do discurso."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de análise crítica e argumentação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c13"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

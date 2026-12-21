@@ -1,0 +1,1182 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f07.m06",
+    "title": "Lógica e argumentação nas tradições indiana e chinesa",
+    "description": "A inferência e o debate na Nyāya, a teoria da pervasão de Gaṅgeśa, os cânones moístas e a Seleção Menor, e uma comparação entre a inferência nyāya e o silogismo aristotélico.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f07.m06.u01",
+        "title": "Nyāya: a inferência em cinco membros",
+        "level": 2,
+        "estimatedMinutes": 170,
+        "learningObjectives": [
+          "Apresentar a inferência (anumāna) como meio de conhecimento (pramāṇa) na escola Nyāya.",
+          "Identificar os cinco membros da inferência segundo o *Nyāya-sūtra* 1.1.32–39.",
+          "Reconstruir uma inferência nyāya com o exemplo clássico da fumaça e do fogo."
+        ],
+        "theoryMarkdown": "### Inferência como meio de conhecimento\n\nA escola **Nyāya**, uma das tradições clássicas da filosofia indiana, reconhece quatro meios de conhecimento válido (*pramāṇa*): percepção, **inferência** (*anumāna*), comparação e testemunho. O *Nyāya-sūtra*, atribuído a Gautama (ou Akṣapāda) e de datação debatida, examina a inferência tanto como raciocínio quanto como parte do debate público.\n\n### Os cinco membros\n\nNos sūtras 1.1.32–39, a inferência apresentada a outra pessoa tem cinco **membros** (*avayava*):\n\n1. **Tese** (*pratijñā*): o que se quer provar.\n2. **Razão** (*hetu*): a marca que justifica a tese.\n3. **Exemplo** (*udāharaṇa*): um caso conhecido em que a marca e a propriedade a provar aparecem juntas (ou um contraexemplo em que ambas faltam).\n4. **Aplicação** (*upanaya*): a marca está presente no caso em discussão.\n5. **Conclusão** (*nigamana*): a tese reafirmada como provada.\n\nO exemplo que a tradição posterior tornou clássico é o do fogo na montanha:\n\n- A montanha tem fogo.\n- Porque tem fumaça.\n- Onde há fumaça há fogo, como na cozinha.\n- A montanha tem fumaça (do tipo que acompanha o fogo).\n- Logo, a montanha tem fogo.\n\nOs comentadores chamam o lugar da inferência (a montanha) de *pakṣa*, a propriedade a provar (o fogo) de *sādhya* e a marca (a fumaça) de *hetu*. A relação de acompanhamento invariável entre marca e propriedade, que a terceira etapa expressa, foi chamada pela tradição posterior de **pervasão** (*vyāpti*) e se tornou o centro da teoria da inferência.",
+        "concepts": [
+          {
+            "id": "concept.f07.pramana",
+            "term": "Pramāṇa",
+            "definitionMarkdown": "Meio de conhecimento válido; a Nyāya aceita percepção, inferência, comparação e testemunho."
+          },
+          {
+            "id": "concept.f07.anumana",
+            "term": "Anumāna",
+            "definitionMarkdown": "Inferência: conhecimento obtido a partir de uma marca ligada à propriedade a provar."
+          },
+          {
+            "id": "concept.f07.cinco-membros",
+            "term": "Cinco membros (avayava)",
+            "definitionMarkdown": "Tese, razão, exemplo, aplicação e conclusão da inferência apresentada a outrem."
+          },
+          {
+            "id": "concept.f07.paksa-sadhya-hetu",
+            "term": "Pakṣa, sādhya, hetu",
+            "definitionMarkdown": "Lugar da inferência, propriedade a provar e marca que a indica."
+          },
+          {
+            "id": "concept.f07.vyapti",
+            "term": "Vyāpti (pervasão)",
+            "definitionMarkdown": "Relação de acompanhamento invariável entre a marca e a propriedade a provar."
+          }
+        ],
+        "examplesMarkdown": "- Outra inferência na forma dos cinco membros: «O som é impermanente (tese), porque é produzido (razão); tudo o que é produzido é impermanente, como um pote (exemplo); o som é produzido (aplicação); logo, o som é impermanente (conclusão).»\n- Um caso cotidiano: «Choveu no bairro, porque as ruas estão molhadas; onde as ruas ficam molhadas assim choveu, como ontem...» Note como a qualidade da pervasão decide a força da inferência.",
+        "reflectionQuestions": [
+          "Por que a inferência apresentada a outra pessoa precisa de mais membros que a inferência feita para si?",
+          "Qual é a função do exemplo? Ele é só ilustração ou faz parte da prova?",
+          "A fumaça é sempre sinal de fogo? O que isso diz sobre a pervasão?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nyaya.sutra.1-1-32",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.gangesa",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m06.u01.01",
+            "promptMarkdown": "Quais são os cinco membros da inferência nyāya?",
+            "answerHintMarkdown": "Tese, razão, exemplo, aplicação e conclusão."
+          },
+          {
+            "id": "rp.f07.m06.u01.02",
+            "promptMarkdown": "O que é a vyāpti?",
+            "answerHintMarkdown": "A relação de acompanhamento invariável entre a marca e a propriedade a provar."
+          },
+          {
+            "id": "rp.f07.m06.u01.03",
+            "promptMarkdown": "No exemplo clássico, qual é o pakṣa, o sādhya e o hetu?",
+            "answerHintMarkdown": "A montanha, o fogo e a fumaça."
+          },
+          {
+            "id": "rp.f07.m06.u01.04",
+            "promptMarkdown": "Quais são os quatro pramāṇa da Nyāya?",
+            "answerHintMarkdown": "Percepção, inferência, comparação e testemunho."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m06.u01.t01",
+            "type": "READING",
+            "title": "Ler Nyāya-sūtra 1.1.32–39",
+            "description": "Leitura dos sūtras sobre os cinco membros.",
+            "pedagogicalObjective": "Conhecer a teoria dos membros na fonte.",
+            "instructionsMarkdown": "- Leia os sūtras 1.1.32 a 1.1.39 numa tradução com comentário, se possível.\n- No caderno, faça um resumo de leitura com a definição de cada membro e o exemplo usado.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1-32"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão dos cinco membros.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Escrever inferências em cinco membros",
+            "description": "Exercício de formalização.",
+            "pedagogicalObjective": "Praticar a forma nyāya.",
+            "instructionsMarkdown": "- Reescreva quatro argumentos do cotidiano na forma de cinco membros, identificando pakṣa, sādhya e hetu.\n- Para cada um, diga se a pervasão é confiável e dê um contraexemplo possível.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Quatro inferências em cinco membros.",
+            "expectedOutcome": "Domínio da forma nyāya.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u01.t03",
+            "type": "CONCEPT_STUDY",
+            "title": "Estudar os conceitos técnicos",
+            "description": "Estudo de pakṣa, sādhya, hetu e vyāpti.",
+            "pedagogicalObjective": "Fixar a terminologia técnica.",
+            "instructionsMarkdown": "- Monte um glossário com os termos técnicos da unidade e uma frase de exemplo para cada um.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 30,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sep.gangesa"
+            ],
+            "completionCriteria": "Glossário registrado.",
+            "expectedOutcome": "Domínio da terminologia.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a teoria dos cinco membros.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o exercício."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio da forma nyāya.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m06.u02",
+        "title": "Nyāya: debate e pseudorrazões",
+        "level": 2,
+        "estimatedMinutes": 180,
+        "learningObjectives": [
+          "Distinguir vāda, jalpa e vitaṇḍā (*Nyāya-sūtra* 1.2.1–3).",
+          "Conhecer as cinco pseudorrazões (hetvābhāsa) de 1.2.4–9.",
+          "Comparar as pseudorrazões com falácias da tradição ocidental."
+        ],
+        "theoryMarkdown": "### Três espécies de debate\n\nO *Nyāya-sūtra* trata a argumentação também como prática pública. Nos sūtras 1.2.1–3, distingue o **vāda**, a discussão em que os participantes buscam a verdade e usam meios de conhecimento e argumentos corretos; o **jalpa**, a disputa em que se busca vencer, inclusive com artifícios; e a **vitaṇḍā**, a crítica que só ataca a posição do outro sem defender uma tese própria. A distinção entre discutir para entender e discutir para ganhar é uma das contribuições mais duráveis do texto.\n\n### As cinco pseudorrazões\n\nNos sūtras 1.2.4–9, o texto classifica as **pseudorrazões** (*hetvābhāsa*), razões que parecem sustentar a tese e não sustentam. As traduções variam; uma versão comum é:\n\n1. **Errática** (*savyabhicāra*): a marca aparece também onde a propriedade falta.\n2. **Contraditória** (*viruddha*): a marca contradiz a tese que deveria provar.\n3. **Equivalente à questão** (*prakaraṇasama*): a razão deixa a questão tão aberta quanto antes, porque também serve à tese oposta.\n4. **Igual ao que se quer provar** (*sādhyasama*): a razão precisa ela mesma de prova.\n5. **Fora de tempo** (*kālātīta*): a razão é apresentada quando já não vale; a interpretação deste item varia entre os comentadores.\n\n### Comparação\n\nAlgumas pseudorrazões lembram falácias ocidentais: a *sādhyasama* aproxima-se da petição de princípio; a errática lembra a generalização com contraexemplos conhecidos. A comparação ajuda, mas tem limites: as pseudorrazões são defeitos da **marca** em relação à pervasão, e não um catálogo de truques retóricos.",
+        "concepts": [
+          {
+            "id": "concept.f07.vada",
+            "term": "Vāda",
+            "definitionMarkdown": "Discussão em que os participantes buscam a verdade com meios corretos."
+          },
+          {
+            "id": "concept.f07.jalpa",
+            "term": "Jalpa",
+            "definitionMarkdown": "Disputa voltada à vitória, inclusive com artifícios."
+          },
+          {
+            "id": "concept.f07.vitanda",
+            "term": "Vitaṇḍā",
+            "definitionMarkdown": "Crítica que só ataca a posição do outro, sem defender tese própria."
+          },
+          {
+            "id": "concept.f07.hetvabhasa",
+            "term": "Hetvābhāsa",
+            "definitionMarkdown": "Pseudorrazão: razão que parece sustentar a tese e não sustenta."
+          },
+          {
+            "id": "concept.f07.sadhyasama",
+            "term": "Sādhyasama",
+            "definitionMarkdown": "Pseudorrazão que precisa ela mesma de prova."
+          }
+        ],
+        "examplesMarkdown": "- **Errática**: «O som é eterno, porque é intangível.» O intangível inclui coisas eternas e não eternas (por exemplo, o conhecimento, que é intangível e passageiro).\n- **Vāda × jalpa** hoje: um seminário em que se procura entender o problema e um debate televisivo em que se procura ganhar a audiência.",
+        "reflectionQuestions": [
+          "Em quais discussões da sua vida você pratica vāda, e em quais jalpa?",
+          "A vitaṇḍā tem algum valor filosófico?",
+          "Por que a tradição classifica os defeitos pela relação da marca com a pervasão?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nyaya.sutra.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.refutacoes.4-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m06.u02.01",
+            "promptMarkdown": "O que distingue vāda de jalpa?",
+            "answerHintMarkdown": "No vāda busca-se a verdade; no jalpa, a vitória."
+          },
+          {
+            "id": "rp.f07.m06.u02.02",
+            "promptMarkdown": "O que é a vitaṇḍā?",
+            "answerHintMarkdown": "Crítica que não defende tese própria."
+          },
+          {
+            "id": "rp.f07.m06.u02.03",
+            "promptMarkdown": "O que é uma pseudorrazão errática?",
+            "answerHintMarkdown": "Uma marca que aparece também onde a propriedade falta."
+          },
+          {
+            "id": "rp.f07.m06.u02.04",
+            "promptMarkdown": "A que falácia ocidental se aproxima a sādhyasama?",
+            "answerHintMarkdown": "À petição de princípio."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler Nyāya-sūtra 1.2.1–9",
+            "description": "Leitura dos sūtras sobre debate e pseudorrazões.",
+            "pedagogicalObjective": "Conhecer a teoria do debate e das pseudorrazões na fonte.",
+            "instructionsMarkdown": "- Leia os sūtras 1.2.1 a 1.2.9.\n- No caderno, faça um resumo de leitura com as três espécies de debate e as cinco pseudorrazões, com um exemplo de cada.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da teoria do debate.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Classificar pseudorrazões",
+            "description": "Exercício com oito argumentos.",
+            "pedagogicalObjective": "Aplicar a classificação das pseudorrazões.",
+            "instructionsMarkdown": "- Para oito argumentos defeituosos, identifique a pseudorrazão e explique o defeito em relação à pervasão.\n- Para dois deles, diga que falácia ocidental seria a mais próxima e onde a comparação falha.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-2"
+            ],
+            "completionCriteria": "Oito argumentos classificados.",
+            "expectedOutcome": "Domínio das pseudorrazões.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u02.t03",
+            "type": "REFLECTION",
+            "title": "Avaliar um debate pelos critérios da Nyāya",
+            "description": "Análise de um debate real.",
+            "pedagogicalObjective": "Aplicar a distinção vāda, jalpa e vitaṇḍā.",
+            "instructionsMarkdown": "- Assista a ou leia um debate (acadêmico, político ou esportivo).\n- Diga em que momentos ele foi vāda, jalpa ou vitaṇḍā e justifique.\n- Registre no caderno como reflexão.",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Reflexão registrada.",
+            "expectedOutcome": "Aplicação crítica das categorias.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar debate e pseudorrazões.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a classificação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio da teoria do debate.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m06.u03",
+        "title": "Gaṅgeśa e a teoria da pervasão na Navya-Nyāya",
+        "level": 2,
+        "estimatedMinutes": 210,
+        "learningObjectives": [
+          "Situar Gaṅgeśa e a *Tattvacintāmaṇi* na história da lógica indiana.",
+          "Explicar por que a definição de pervasão se tornou o problema central da Navya-Nyāya.",
+          "Reconhecer a ideia de uma linguagem técnica para tornar precisas as relações lógicas."
+        ],
+        "theoryMarkdown": "### Gaṅgeśa e a «nova Nyāya»\n\nGaṅgeśa, que viveu em Mithilā, no nordeste da Índia, por volta do século XIV, é considerado o fundador da **Navya-Nyāya** («nova Nyāya»). Sua obra, a *Tattvacintāmaṇi* (*Joia do pensamento sobre a realidade*), organiza-se pelos quatro meios de conhecimento: percepção, inferência, comparação e testemunho. A parte sobre a inferência dedica longas discussões à **pervasão** (*vyāpti*).\n\n### O problema da definição\n\nPara que a fumaça prove o fogo, é preciso que a fumaça nunca ocorra sem fogo. Mas como definir com precisão essa relação? Gaṅgeśa examina e rejeita várias definições propostas antes dele, mostrando contraexemplos para cada uma, até propor a sua. Um dos problemas é que a definição precisa funcionar também em casos-limite, como propriedades que estão presentes em tudo (e que, por isso, não têm casos de ausência para comparar).\n\n### Uma linguagem técnica\n\nA Navya-Nyāya desenvolveu um vocabulário técnico para especificar exatamente **sob qual aspecto** uma coisa é qualificada por outra (por exemplo, o que «delimita» uma relação). Alguns estudiosos modernos comparam esse esforço à formalização da lógica contemporânea; outros advertem que a comparação pode distorcer os objetivos próprios da tradição. Os debates sobre a pervasão e sobre o conhecimento da pervasão (como sabemos que ela vale, se nunca observamos todos os casos?) continuaram por séculos na escola.",
+        "concepts": [
+          {
+            "id": "concept.f07.navya-nyaya",
+            "term": "Navya-Nyāya",
+            "definitionMarkdown": "«Nova Nyāya», escola fundada a partir da obra de Gaṅgeśa, com linguagem técnica refinada."
+          },
+          {
+            "id": "concept.f07.tattvacintamani",
+            "term": "Tattvacintāmaṇi",
+            "definitionMarkdown": "Obra de Gaṅgeśa organizada pelos quatro meios de conhecimento."
+          },
+          {
+            "id": "concept.f07.definicao-vyapti",
+            "term": "Definição da pervasão",
+            "definitionMarkdown": "Problema de formular com precisão a relação invariável entre marca e propriedade."
+          },
+          {
+            "id": "concept.f07.caso-limite",
+            "term": "Caso-limite",
+            "definitionMarkdown": "Situação extrema, como uma propriedade presente em tudo, que testa uma definição."
+          }
+        ],
+        "examplesMarkdown": "- Uma definição como «a marca nunca está onde a propriedade falta» não funciona bem quando a propriedade a provar está presente em tudo: não há lugar onde ela falte para servir de teste. É o tipo de dificuldade que Gaṅgeśa discute.\n- A pergunta «como sabemos que onde há fumaça há fogo?» conecta a pervasão ao problema da indução estudado no módulo 4.",
+        "reflectionQuestions": [
+          "Que semelhanças você vê entre o problema da pervasão e o problema da indução de Hume?",
+          "Por que uma tradição filosófica investiria tanto na precisão das definições?",
+          "Quais os riscos de comparar a Navya-Nyāya à lógica formal moderna?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.gangesa.joia.vyapti",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.sep.gangesa",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m06.u03.01",
+            "promptMarkdown": "Quem fundou a Navya-Nyāya?",
+            "answerHintMarkdown": "Gaṅgeśa, por volta do século XIV."
+          },
+          {
+            "id": "rp.f07.m06.u03.02",
+            "promptMarkdown": "Como se organiza a Tattvacintāmaṇi?",
+            "answerHintMarkdown": "Pelos quatro meios de conhecimento."
+          },
+          {
+            "id": "rp.f07.m06.u03.03",
+            "promptMarkdown": "Por que a definição de pervasão é difícil?",
+            "answerHintMarkdown": "Porque precisa resistir a contraexemplos e a casos-limite."
+          },
+          {
+            "id": "rp.f07.m06.u03.04",
+            "promptMarkdown": "Que problema epistemológico acompanha a pervasão?",
+            "answerHintMarkdown": "Como sabemos que ela vale sem observar todos os casos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler o verbete sobre Gaṅgeśa",
+            "description": "Leitura do verbete da Stanford Encyclopedia of Philosophy.",
+            "pedagogicalObjective": "Ter uma introdução confiável a Gaṅgeśa.",
+            "instructionsMarkdown": "- Leia as seções do verbete sobre a inferência e a pervasão.\n- No caderno, faça um resumo de leitura com o problema da definição e as razões que levam Gaṅgeśa a rejeitar definições anteriores.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sep.gangesa"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão do problema da pervasão.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u03.t02",
+            "type": "READING",
+            "title": "Ler a seção sobre a pervasão na Tattvacintāmaṇi",
+            "description": "Leitura do capítulo da inferência (em tradução).",
+            "pedagogicalObjective": "Contato com a fonte primária.",
+            "instructionsMarkdown": "- Leia, numa tradução disponível, um trecho da seção sobre a pervasão no capítulo da inferência.\n- Anote no caderno uma definição discutida e o contraexemplo que a derruba.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "O verbete prepara a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.gangesa.joia.vyapti"
+            ],
+            "completionCriteria": "Definição e contraexemplo registrados.",
+            "expectedOutcome": "Contato direto com o método de Gaṅgeśa.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u03.t03",
+            "type": "COMPARISON",
+            "title": "Comparar pervasão e indução",
+            "description": "Comparação com Hume.",
+            "pedagogicalObjective": "Relacionar tradições diante de um mesmo problema.",
+            "instructionsMarkdown": "- Compare, em uma página, o problema do conhecimento da pervasão com o problema da indução de Hume.\n- Indique uma semelhança, uma diferença e o que cada tradição pode aprender com a outra.\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe o verbete."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5",
+              "ref.sep.gangesa"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Capacidade de comparar tradições com rigor.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c07"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão de Gaṅgeśa.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u03.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão da Navya-Nyāya.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m06.u04",
+        "title": "Os cânones moístas: disputa, tipos e adequação",
+        "level": 2,
+        "estimatedMinutes": 195,
+        "learningObjectives": [
+          "Situar os cânones moístas (livros 40–45 do *Mozi*) na China do período dos Reinos Combatentes.",
+          "Explicar a noção de disputa (bian) como distinção entre o que é (shi) e o que não é (fei) de um tipo.",
+          "Relacionar a teoria moísta dos tipos (lei) com a lógica de predicados."
+        ],
+        "theoryMarkdown": "### Os textos\n\nO *Mozi*, coletânea associada a Mo Di e à escola moísta (séculos V a III a.C.), contém nos livros 40 a 45 um conjunto de textos dialéticos: os **Cânones** e as **Explicações** (40–43) e as Seleções Maior e Menor (44–45). Chegaram até nós em estado muito corrompido, e sua reconstrução é obra de estudiosos modernos; leituras de passagens específicas variam.\n\n### Disputa e tipos\n\nPara os moístas tardios, a **disputa** (*bian*) é a atividade de distinguir se uma coisa é ou não é de certo tipo: se é *shi* (isto, o caso) ou *fei* (não isto). Segundo os Cânones, quando duas pessoas disputam se algo é um boi ou não, uma das duas afirmações deve ser adequada (*dang*), e a que é adequada vence. Os nomes aplicam-se a coisas segundo **tipos** (*lei*), e distinguir bem é reconhecer semelhanças e diferenças relevantes.\n\n### Uma lógica diferente\n\nA teoria moísta não se organiza em torno da forma das proposições, como a silogística, mas em torno de **nomes**, **tipos** e da adequação entre nomes e coisas. Segundo Chris Fraser, isso reflete uma concepção do raciocínio como distinção e analogia, e não como dedução a partir de premissas. Comparar as duas abordagens é um bom exercício: em que sentido «x é shi em relação a boi» se parece com «B(x)» na lógica de predicados, e em que sentido não?",
+        "concepts": [
+          {
+            "id": "concept.f07.bian",
+            "term": "Bian (disputa)",
+            "definitionMarkdown": "Atividade de distinguir se algo é ou não é de um tipo."
+          },
+          {
+            "id": "concept.f07.shi-fei",
+            "term": "Shi e fei",
+            "definitionMarkdown": "«Isto» e «não isto»: o caso e o não caso de um tipo."
+          },
+          {
+            "id": "concept.f07.lei",
+            "term": "Lei (tipo)",
+            "definitionMarkdown": "Classe de coisas a que um nome se aplica por semelhança relevante."
+          },
+          {
+            "id": "concept.f07.dang",
+            "term": "Dang (adequação)",
+            "definitionMarkdown": "Correspondência entre a afirmação e a coisa, que decide a disputa."
+          }
+        ],
+        "examplesMarkdown": "- Duas pessoas discutem se um animal ao longe é um cavalo. Uma diz «é cavalo», a outra «não é cavalo». Para os moístas, uma das afirmações será adequada; a disputa termina quando se examina o animal.\n- Discutir se um tomate é «fruta» ou «legume» é uma disputa sobre tipos: depende de que semelhanças contam (botânicas ou culinárias).",
+        "reflectionQuestions": [
+          "Disputas sobre tipos (é ou não é arte, é ou não é esporte) têm sempre uma resposta adequada?",
+          "Que vantagens e limites tem pensar a lógica a partir de nomes e tipos?",
+          "Por que a corrupção dos textos torna a interpretação dos cânones especialmente cautelosa?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mozi.canones.sel",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.sep.mohist-canons",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m06.u04.01",
+            "promptMarkdown": "Onde estão os cânones moístas?",
+            "answerHintMarkdown": "Nos livros 40 a 45 do *Mozi*."
+          },
+          {
+            "id": "rp.f07.m06.u04.02",
+            "promptMarkdown": "O que é bian?",
+            "answerHintMarkdown": "A disputa sobre se algo é ou não é de um tipo."
+          },
+          {
+            "id": "rp.f07.m06.u04.03",
+            "promptMarkdown": "O que decide a disputa, segundo os Cânones?",
+            "answerHintMarkdown": "A afirmação adequada (dang) vence."
+          },
+          {
+            "id": "rp.f07.m06.u04.04",
+            "promptMarkdown": "Em torno de quais noções se organiza a teoria moísta?",
+            "answerHintMarkdown": "Nomes, tipos e adequação entre nomes e coisas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m06.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m06.u04.t01",
+            "type": "READING",
+            "title": "Ler o verbete sobre os cânones moístas",
+            "description": "Leitura do verbete de Chris Fraser.",
+            "pedagogicalObjective": "Ter uma introdução confiável aos cânones.",
+            "instructionsMarkdown": "- Leia as seções do verbete sobre disputa, nomes e tipos.\n- No caderno, faça um resumo de leitura.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sep.mohist-canons"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da teoria moísta da disputa.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u04.t02",
+            "type": "READING",
+            "title": "Ler cânones selecionados",
+            "description": "Leitura de cânones e explicações em tradução.",
+            "pedagogicalObjective": "Contato com a fonte primária.",
+            "instructionsMarkdown": "- Leia, numa tradução disponível, os cânones e explicações sobre disputa (bian) e tipos (lei).\n- Anote no caderno dois cânones com a sua interpretação e a explicação correspondente.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "O verbete prepara a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mozi.canones.sel"
+            ],
+            "completionCriteria": "Dois cânones interpretados.",
+            "expectedOutcome": "Contato direto com a fonte.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u04.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Analisar disputas sobre tipos",
+            "description": "Exercício com seis disputas.",
+            "pedagogicalObjective": "Aplicar a noção de bian.",
+            "instructionsMarkdown": "- Para seis disputas sobre classificação (jurídicas, científicas, culturais), diga o que está em jogo, que semelhanças contam e se há uma afirmação adequada.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Seis disputas analisadas.",
+            "expectedOutcome": "Aplicação da teoria moísta.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a compreensão dos cânones.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão dos cânones.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m06.u04"
+            },
+            "competencyIds": [
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m06.u05",
+        "title": "A Seleção Menor: analogia, paralelismo e seus perigos",
+        "level": 2,
+        "estimatedMinutes": 180,
+        "learningObjectives": [
+          "Conhecer os métodos de argumentação da Seleção Menor (*Xiaoqu*, livro 45 do *Mozi*), como pi, mou, yuan e tui.",
+          "Explicar por que o paralelismo pode falhar, com o caso «matar ladrões não é matar pessoas».",
+          "Avaliar argumentos por analogia."
+        ],
+        "theoryMarkdown": "### Métodos de argumentação\n\nA **Seleção Menor** (*Xiaoqu*) apresenta métodos usados na argumentação, entre eles:\n\n- **Pi** (ilustração): usar outra coisa para esclarecer esta.\n- **Mou** (paralelização): pôr frases lado a lado, de modo que ambas «andem» juntas.\n- **Yuan** (citação): «você diz isso; por que eu não posso dizer o mesmo?»\n- **Tui** (extensão): atribuir ao adversário o que ele não aceita por ser do mesmo tipo do que ele aceita.\n\n### Quando o paralelo falha\n\nO texto observa que o paralelismo nem sempre funciona: às vezes «isto é assim, e aquilo também é assim», às vezes «isto é assim, e aquilo não é assim». Um exemplo célebre: um cavalo branco é cavalo, e montar um cavalo branco é montar um cavalo. Mas, diz o texto, ladrões são pessoas, e no entanto **matar ladrões não é matar pessoas**. O argumento serve à doutrina moísta do «cuidado com todos» (*jian ai*) e a sua coerência é debatida pelos intérpretes, que discutem se ele revela um ponto semântico sutil ou uma manobra para conciliar a doutrina com a punição.\n\n### Lição para a lógica\n\nO caso mostra que a forma superficial de uma frase não basta para garantir a validade de uma inferência por paralelismo: «A é B; logo, fazer X a A é fazer X a B» depende do que X significa. Na lógica moderna, problemas parecidos aparecem em contextos intensionais (como «querer», «procurar») e nos debates sobre descrições.",
+        "concepts": [
+          {
+            "id": "concept.f07.pi",
+            "term": "Pi (ilustração)",
+            "definitionMarkdown": "Uso de outra coisa para esclarecer o ponto em discussão."
+          },
+          {
+            "id": "concept.f07.mou",
+            "term": "Mou (paralelização)",
+            "definitionMarkdown": "Colocar frases lado a lado para que a inferência avance em paralelo."
+          },
+          {
+            "id": "concept.f07.tui",
+            "term": "Tui (extensão)",
+            "definitionMarkdown": "Atribuir ao adversário o que ele rejeita por ser do mesmo tipo do que ele aceita."
+          },
+          {
+            "id": "concept.f07.paralelismo-falho",
+            "term": "Paralelismo falho",
+            "definitionMarkdown": "Inferência por paralelo que falha porque o contexto muda o sentido."
+          }
+        ],
+        "examplesMarkdown": "- **Paralelo que funciona**: «Um carro elétrico é um carro; dirigir um carro elétrico é dirigir um carro.»\n- **Paralelo que falha**: «Um quadro falso de Van Gogh é um quadro; comprar um Van Gogh falso não é comprar um Van Gogh.» O adjetivo e o contexto mudam a inferência.",
+        "reflectionQuestions": [
+          "Em que se parecem a extensão (tui) moísta e a redução ao absurdo?",
+          "O argumento «matar ladrões não é matar pessoas» lhe parece um ponto lógico ou uma manobra? Por quê?",
+          "Dê um exemplo de analogia que convence sem ser boa."
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mozi.xiaoqu",
+            "role": "REQUIRED",
+            "readingClass": "AVANCADA"
+          },
+          {
+            "referenceId": "ref.sep.mohist-canons",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m06.u05.01",
+            "promptMarkdown": "O que é o método mou?",
+            "answerHintMarkdown": "Pôr frases lado a lado para que a inferência avance em paralelo."
+          },
+          {
+            "id": "rp.f07.m06.u05.02",
+            "promptMarkdown": "Qual exemplo da Seleção Menor mostra um paralelo que falha?",
+            "answerHintMarkdown": "«Ladrões são pessoas, mas matar ladrões não é matar pessoas.»"
+          },
+          {
+            "id": "rp.f07.m06.u05.03",
+            "promptMarkdown": "O que é tui?",
+            "answerHintMarkdown": "Atribuir ao adversário o que ele rejeita por ser do mesmo tipo do que aceita."
+          },
+          {
+            "id": "rp.f07.m06.u05.04",
+            "promptMarkdown": "Que lição lógica o caso ensina?",
+            "answerHintMarkdown": "A forma superficial não garante a validade de um paralelo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m06.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m06.u05.t01",
+            "type": "READING",
+            "title": "Ler a Seleção Menor",
+            "description": "Leitura do livro 45 do Mozi em tradução.",
+            "pedagogicalObjective": "Conhecer a fonte.",
+            "instructionsMarkdown": "- Leia a Seleção Menor numa tradução disponível, com o apoio do verbete de Fraser.\n- No caderno, faça um resumo de leitura com os métodos e os exemplos de paralelo que funciona e que falha.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mozi.xiaoqu",
+              "ref.sep.mohist-canons"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da Seleção Menor.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c02"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u05.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Testar paralelos",
+            "description": "Exercício com dez pares de frases.",
+            "pedagogicalObjective": "Distinguir paralelos válidos e falhos.",
+            "instructionsMarkdown": "- Para dez pares do tipo «A é B; fazer X a A é fazer X a B», diga se o paralelo funciona e explique por quê.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Dez pares analisados.",
+            "expectedOutcome": "Sensibilidade ao contexto nas inferências por paralelo.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u05.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Avaliar argumentos por analogia",
+            "description": "Exercício com seis analogias.",
+            "pedagogicalObjective": "Avaliar analogias por semelhanças relevantes.",
+            "instructionsMarkdown": "- Para seis argumentos por analogia (jurídicos, éticos, científicos), liste as semelhanças e as diferenças relevantes e diga se a analogia é forte ou fraca.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 45,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Seis analogias avaliadas.",
+            "expectedOutcome": "Avaliação crítica de analogias.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar métodos e paralelos.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o exercício."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio dos paralelos.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m06.u05"
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c06"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m06.u06",
+        "title": "Comparação: a inferência nyāya e o silogismo aristotélico",
+        "level": 2,
+        "estimatedMinutes": 225,
+        "learningObjectives": [
+          "Comparar a inferência em cinco membros e o silogismo categórico quanto à estrutura, ao papel do exemplo e ao contexto de uso.",
+          "Discutir criticamente o rótulo «silogismo indiano».",
+          "Produzir uma comparação escrita entre tradições com fidelidade a ambas."
+        ],
+        "theoryMarkdown": "### Pontos de contato\n\nTanto Aristóteles quanto o *Nyāya-sūtra* procuram distinguir inferências confiáveis das que só parecem confiáveis. Nos dois casos, há um termo médio ou uma marca que liga o sujeito à propriedade: a fumaça liga a montanha ao fogo como «animal» liga «cão» a «mortal». A terceira etapa nyāya (onde há fumaça há fogo) faz um papel semelhante ao da premissa maior universal.\n\n### Diferenças\n\n- **O exemplo**: a inferência nyāya exige um **caso concreto** conhecido (a cozinha). Para alguns intérpretes, isso mostra que a prova repousa em parte sobre a experiência, e que a inferência nyāya mistura elementos dedutivos e indutivos; outros veem o exemplo como apoio da regra geral.\n- **O contexto**: os cinco membros servem à inferência **apresentada a outra pessoa**, num debate; a repetição da tese e da conclusão tem função dialógica. A silogística de Aristóteles, nos *Analíticos*, estuda a validade em abstrato.\n- **O objeto**: a Nyāya trata a inferência como meio de **conhecimento** (epistemologia); a silogística estuda a forma das proposições e a validade (lógica formal), embora Aristóteles também ligue a demonstração ao conhecimento científico.\n\n### O rótulo «silogismo indiano»\n\nEstudiosos europeus do século XIX chamaram a inferência nyāya de «silogismo indiano». O rótulo ajudou a tornar a tradição conhecida, mas é criticado por medir a lógica indiana com a régua aristotélica e esconder o que nela é próprio. Comparar tradições com rigor exige descrever cada uma nos seus termos antes de aproximá-las.",
+        "concepts": [
+          {
+            "id": "concept.f07.comparacao-tradicoes",
+            "term": "Comparação entre tradições",
+            "definitionMarkdown": "Análise que descreve cada tradição nos seus termos antes de aproximá-las."
+          },
+          {
+            "id": "concept.f07.silogismo-indiano",
+            "term": "«Silogismo indiano»",
+            "definitionMarkdown": "Rótulo do século XIX para a inferência nyāya, hoje criticado."
+          },
+          {
+            "id": "concept.f07.inferencia-para-outrem",
+            "term": "Inferência para outrem",
+            "definitionMarkdown": "Inferência apresentada a outra pessoa, com os cinco membros, em contexto de debate."
+          }
+        ],
+        "examplesMarkdown": "- Lado a lado: «Todo animal é mortal; todo cão é animal; logo, todo cão é mortal» e «A montanha tem fogo; porque tem fumaça; onde há fumaça há fogo, como na cozinha; a montanha tem fumaça; logo, tem fogo».\n- Pergunta-guia para a comparação: se retirarmos o exemplo da inferência nyāya, o que se perde?",
+        "reflectionQuestions": [
+          "O que se perde e o que se ganha ao chamar a inferência nyāya de «silogismo»?",
+          "O exemplo concreto torna a inferência mais fraca ou mais honesta?",
+          "Como descrever uma tradição «nos seus termos» sem deixar de compará-la?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nyaya.sutra.1-1-32",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.analiticos.a1-7",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.gangesa",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m06.u06.01",
+            "promptMarkdown": "Qual etapa nyāya faz papel semelhante ao da premissa maior?",
+            "answerHintMarkdown": "A terceira (onde há fumaça há fogo, como na cozinha)."
+          },
+          {
+            "id": "rp.f07.m06.u06.02",
+            "promptMarkdown": "Qual é a principal diferença quanto ao exemplo?",
+            "answerHintMarkdown": "A Nyāya exige um caso concreto conhecido."
+          },
+          {
+            "id": "rp.f07.m06.u06.03",
+            "promptMarkdown": "Por que o rótulo «silogismo indiano» é criticado?",
+            "answerHintMarkdown": "Porque mede a lógica indiana com a régua aristotélica."
+          },
+          {
+            "id": "rp.f07.m06.u06.04",
+            "promptMarkdown": "Em que contexto servem os cinco membros?",
+            "answerHintMarkdown": "Na inferência apresentada a outra pessoa, num debate."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m06.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m06.u06.t01",
+            "type": "REVIEW",
+            "title": "Revisar as duas teorias",
+            "description": "Revisão do silogismo e dos cinco membros.",
+            "pedagogicalObjective": "Preparar a comparação.",
+            "instructionsMarkdown": "- Revise as unidades sobre o silogismo (módulo 3) e sobre os cinco membros (unidade 1 deste módulo).\n- Faça no caderno uma tabela em lista com estrutura, função do termo médio ou da marca, e contexto de uso em cada tradição.",
+            "estimatedMinutes": 40,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1-32",
+              "ref.aristoteles.analiticos.a1-7"
+            ],
+            "completionCriteria": "Lista comparativa registrada.",
+            "expectedOutcome": "Base para a comparação.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c04"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u06.t02",
+            "type": "COMPARISON",
+            "title": "Escrever a comparação",
+            "description": "Comparação escrita entre as duas teorias.",
+            "pedagogicalObjective": "Produzir uma comparação fiel às duas tradições.",
+            "instructionsMarkdown": "- Escreva de uma a duas páginas comparando a inferência nyāya e o silogismo aristotélico.\n- Trate da estrutura, do papel do exemplo, do contexto de uso e do rótulo «silogismo indiano».\n- Registre no caderno como comparação.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a revisão."
+              }
+            ],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1-32",
+              "ref.aristoteles.analiticos.a1-7"
+            ],
+            "completionCriteria": "Comparação registrada.",
+            "expectedOutcome": "Comparação rigorosa entre tradições.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c07",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u06.t03",
+            "type": "DEBATE",
+            "title": "Defender as duas leituras do exemplo",
+            "description": "Exercício de debate consigo mesmo.",
+            "pedagogicalObjective": "Exercitar a apresentação imparcial de posições.",
+            "instructionsMarkdown": "- Escreva o melhor argumento para a leitura de que o exemplo torna a inferência nyāya parcialmente indutiva, e o melhor argumento para a leitura de que ele só apoia a regra geral.\n- Diga qual lhe parece mais forte e por quê.\n- Registre no caderno como discordância.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "As duas leituras registradas.",
+            "expectedOutcome": "Capacidade de apresentar posições rivais com justiça.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c02"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m06.u06.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a comparação entre tradições.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m06.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de comparação rigorosa.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m06.u06"
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c07"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f07.m04",
+    "title": "Indução, abdução e probabilidade informal",
+    "description": "O problema da indução em Hume, os métodos de Mill, a classificação de Peirce em dedução, indução e hipótese, e o raciocínio probabilístico com seus erros mais comuns.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f07.m04.u01",
+        "title": "Hume e o problema da indução",
+        "level": 2,
+        "estimatedMinutes": 265,
+        "learningObjectives": [
+          "Distinguir relações de ideias e questões de fato na *Investigação* de Hume.",
+          "Reconstruir o argumento de Hume de que as inferências causais não se fundam em raciocínio demonstrativo nem provável.",
+          "Explicar o papel do costume ou hábito na seção V.",
+          "Diferenciar validade dedutiva e força indutiva."
+        ],
+        "theoryMarkdown": "### Duas espécies de objetos da razão\n\nNa seção IV da *Investigação sobre o entendimento humano*, Hume divide os objetos da razão humana em **relações de ideias** e **questões de fato**. As primeiras (geometria, álgebra, aritmética) são conhecidas pela simples operação do pensamento, e sua negação implica contradição. As segundas não: que o Sol não nasça amanhã é tão inteligível quanto que nasça.\n\n### De onde vem a inferência causal\n\nTodo raciocínio sobre questões de fato, diz Hume, apoia-se na relação de **causa e efeito**, e esse conhecimento não vem do raciocínio *a priori*, mas da experiência: Adão, com toda a sua razão, não poderia inferir da transparência da água que ela o afogaria. A pergunta seguinte é decisiva: em que se funda a passagem da experiência passada para casos ainda não observados? Hume argumenta que não pode ser um raciocínio demonstrativo, porque não há contradição em supor que o curso da natureza mude. E não pode ser um raciocínio provável, porque todo raciocínio provável já supõe que o futuro se parecerá com o passado. Usá-lo para justificar essa suposição seria andar em círculo.\n\n### O costume\n\nNa seção V, Hume oferece a sua solução, que ele chama de **cética**: o que nos leva da causa ao efeito é o **costume** ou **hábito**, um princípio da natureza humana, e não um raciocínio. A conjunção constante de dois tipos de objetos produz em nós a expectativa de um quando aparece o outro. A tradição chamou o desafio da seção IV de **problema da indução**. Se ele é um ceticismo radical sobre a ciência ou uma explicação naturalista de como de fato raciocinamos é debatido entre os intérpretes.\n\n### Dedução e indução\n\nUm argumento dedutivo válido garante a conclusão se as premissas forem verdadeiras. Um argumento indutivo, no máximo, torna a conclusão **provável**; ele é mais ou menos **forte**, e sua força pode mudar com novas informações. Por isso, criticar um bom argumento indutivo por «não ser válido» confunde os dois padrões.",
+        "concepts": [
+          {
+            "id": "concept.f07.relacoes-ideias",
+            "term": "Relações de ideias",
+            "definitionMarkdown": "Na terminologia de Hume, proposições conhecidas pelo pensamento, cuja negação implica contradição."
+          },
+          {
+            "id": "concept.f07.questoes-fato",
+            "term": "Questões de fato",
+            "definitionMarkdown": "Na terminologia de Hume, proposições cuja negação é concebível sem contradição e que se conhecem pela experiência."
+          },
+          {
+            "id": "concept.f07.problema-inducao",
+            "term": "Problema da indução",
+            "definitionMarkdown": "Desafio de justificar a passagem de casos observados para casos não observados sem pressupor a uniformidade da natureza."
+          },
+          {
+            "id": "concept.f07.costume",
+            "term": "Costume (hábito)",
+            "definitionMarkdown": "Princípio da natureza humana que, segundo Hume, produz a expectativa do efeito diante da causa."
+          },
+          {
+            "id": "concept.f07.forca-indutiva",
+            "term": "Força indutiva",
+            "definitionMarkdown": "Grau em que as premissas de um argumento não dedutivo tornam provável a conclusão."
+          }
+        ],
+        "examplesMarkdown": "- «Todos os cisnes que vi são brancos; logo, todos os cisnes são brancos.» A conclusão foi derrubada quando europeus encontraram cisnes negros na Austrália: as premissas eram verdadeiras, e a conclusão falsa. Nada de errado com a lógica dedutiva; o argumento nunca foi dedutivo.\n- Um peru alimentado todas as manhãs durante meses espera ser alimentado na véspera do Natal. A ilustração, popularizada no século XX, mostra que a regularidade observada não garante a próxima ocorrência.",
+        "reflectionQuestions": [
+          "Você consegue justificar a expectativa de que o Sol nascerá amanhã sem pressupor a uniformidade da natureza?",
+          "A solução «cética» de Hume é uma desistência ou uma descrição científica do pensamento?",
+          "Em que situações do dia a dia tratamos argumentos indutivos como se fossem dedutivos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.investigacao.4-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.forallx.tfl",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m04.u01.01",
+            "promptMarkdown": "Quais são as duas espécies de objetos da razão para Hume?",
+            "answerHintMarkdown": "Relações de ideias e questões de fato."
+          },
+          {
+            "id": "rp.f07.m04.u01.02",
+            "promptMarkdown": "Por que a inferência causal não é demonstrativa, segundo Hume?",
+            "answerHintMarkdown": "Porque não há contradição em supor que o curso da natureza mude."
+          },
+          {
+            "id": "rp.f07.m04.u01.03",
+            "promptMarkdown": "Por que ela não pode ser justificada por raciocínio provável?",
+            "answerHintMarkdown": "Porque o raciocínio provável já supõe que o futuro se parece com o passado (círculo)."
+          },
+          {
+            "id": "rp.f07.m04.u01.04",
+            "promptMarkdown": "Qual é o princípio que, segundo Hume, nos leva da causa ao efeito?",
+            "answerHintMarkdown": "O costume ou hábito."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a Investigação, seções IV e V",
+            "description": "Leitura das seções IV e V.",
+            "pedagogicalObjective": "Conhecer o argumento de Hume na fonte.",
+            "instructionsMarkdown": "- Leia a seção IV (as duas partes) e a seção V, parte I.\n- No caderno, faça um resumo de leitura: a divisão relações de ideias e questões de fato, o exemplo de Adão, o argumento do círculo e a tese do costume.",
+            "estimatedMinutes": 100,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão do argumento de Hume.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento do círculo",
+            "description": "Reconstrução em forma padrão.",
+            "pedagogicalObjective": "Exercitar a reconstrução de um argumento filosófico célebre.",
+            "instructionsMarkdown": "- Reconstrua em forma padrão (premissas numeradas e conclusão) o argumento da seção IV, parte II, de que a inferência causal não se justifica por raciocínio.\n- Indique a premissa que você acha mais vulnerável e por quê.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Argumento reconstruído e premissa vulnerável indicada.",
+            "expectedOutcome": "Domínio da estrutura do argumento.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u01.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Classificar argumentos como dedutivos ou indutivos",
+            "description": "Exercício com dez argumentos.",
+            "pedagogicalObjective": "Distinguir validade e força indutiva.",
+            "instructionsMarkdown": "- Para dez argumentos (de notícias, ciência e conversas), diga se pretendem ser dedutivos ou indutivos.\n- Avalie os dedutivos quanto à validade e os indutivos quanto à força (forte, moderado, fraco), justificando em uma linha.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Nota com os dez argumentos avaliados.",
+            "expectedOutcome": "Uso correto dos dois padrões de avaliação.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação mista.",
+            "pedagogicalObjective": "Verificar a compreensão do problema da indução.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 55,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a reconstrução."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão do argumento de Hume.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m04.u02",
+        "title": "Mill e os métodos de investigação experimental",
+        "level": 2,
+        "estimatedMinutes": 235,
+        "learningObjectives": [
+          "Enunciar os métodos da concordância, da diferença, dos resíduos e das variações concomitantes.",
+          "Aplicar os métodos a casos de investigação causal.",
+          "Reconhecer os limites dos métodos (causas múltiplas, fatores ocultos, correlação sem causação)."
+        ],
+        "theoryMarkdown": "### Os métodos\n\nNo *Sistema de lógica* (Livro III, cap. VIII), John Stuart Mill formula «quatro métodos de investigação experimental», que procuram isolar causas comparando casos:\n\n- **Concordância**: se vários casos do fenômeno têm em comum uma única circunstância, ela é a causa (ou o efeito) do fenômeno.\n- **Diferença**: se um caso em que o fenômeno ocorre e outro em que não ocorre diferem numa única circunstância, ela é a causa, o efeito ou parte indispensável da causa.\n- **Resíduos**: subtraindo de um fenômeno a parte que já se sabe ser efeito de certos antecedentes, o resíduo é efeito dos antecedentes restantes.\n- **Variações concomitantes**: um fenômeno que varia sempre que outro varia de certa maneira está ligado a ele por alguma relação causal.\n\nMill formula também um **método conjunto** da concordância e da diferença, combinação dos dois primeiros; por isso o capítulo enuncia cinco cânones, embora fale em quatro métodos.\n\n### O método da diferença e o experimento\n\nMill considera o método da diferença o mais seguro, porque ele corresponde ao experimento: produzimos uma mudança controlada e observamos o resultado. Os ensaios clínicos com grupo de controle são um herdeiro direto dessa ideia.\n\n### Limites\n\nOs métodos supõem que listamos todas as circunstâncias relevantes; se um fator oculto acompanha a circunstância comum, a concordância aponta a causa errada. A **pluralidade das causas**, que Mill discute nos capítulos seguintes, também atrapalha: o mesmo efeito pode ter causas diferentes em casos diferentes. As variações concomitantes, por fim, indicam *alguma* relação causal, mas não dizem qual: correlação não é, por si, causação, e ambas as variáveis podem depender de uma terceira.",
+        "concepts": [
+          {
+            "id": "concept.f07.concordancia",
+            "term": "Método da concordância",
+            "definitionMarkdown": "Busca a única circunstância comum aos casos em que o fenômeno ocorre."
+          },
+          {
+            "id": "concept.f07.diferenca",
+            "term": "Método da diferença",
+            "definitionMarkdown": "Compara um caso com e outro sem o fenômeno que diferem numa única circunstância."
+          },
+          {
+            "id": "concept.f07.residuos",
+            "term": "Método dos resíduos",
+            "definitionMarkdown": "Atribui a parte inexplicada de um fenômeno aos antecedentes ainda não considerados."
+          },
+          {
+            "id": "concept.f07.variacoes-concomitantes",
+            "term": "Variações concomitantes",
+            "definitionMarkdown": "Infere relação causal de variações correlatas entre dois fenômenos."
+          },
+          {
+            "id": "concept.f07.pluralidade-causas",
+            "term": "Pluralidade das causas",
+            "definitionMarkdown": "Possibilidade de um mesmo efeito ter causas diferentes em casos diferentes."
+          }
+        ],
+        "examplesMarkdown": "- **Concordância**: vários convidados passam mal depois de uma festa; o único prato que todos comeram foi a maionese.\n- **Diferença**: dois grupos de pacientes iguais em tudo, exceto que um recebe o remédio e o outro um placebo.\n- **Variações concomitantes com terceira causa**: a venda de sorvete e os afogamentos aumentam juntos; ambos dependem do calor.",
+        "reflectionQuestions": [
+          "Por que Mill considera o método da diferença mais confiável que o da concordância?",
+          "Dê um exemplo em que o método da concordância indicaria a causa errada.",
+          "Como os ensaios clínicos com grupo de controle procuram contornar fatores ocultos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mill.sistema.3-8",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.4-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m04.u02.01",
+            "promptMarkdown": "O que diz o método da concordância?",
+            "answerHintMarkdown": "A única circunstância comum aos casos do fenômeno é sua causa ou efeito."
+          },
+          {
+            "id": "rp.f07.m04.u02.02",
+            "promptMarkdown": "Por que o método da diferença corresponde ao experimento?",
+            "answerHintMarkdown": "Porque varia uma única circunstância e observa o resultado."
+          },
+          {
+            "id": "rp.f07.m04.u02.03",
+            "promptMarkdown": "Por que variações concomitantes não bastam para identificar a causa?",
+            "answerHintMarkdown": "Ambas as variáveis podem depender de uma terceira."
+          },
+          {
+            "id": "rp.f07.m04.u02.04",
+            "promptMarkdown": "O que é a pluralidade das causas?",
+            "answerHintMarkdown": "Um mesmo efeito pode ter causas diferentes em casos diferentes."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler Mill, Livro III, cap. VIII",
+            "description": "Leitura dos métodos de investigação experimental.",
+            "pedagogicalObjective": "Conhecer os métodos na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo VIII do Livro III.\n- No caderno, faça um resumo de leitura com o enunciado de cada cânone em suas palavras e um exemplo seu para cada um.",
+            "estimatedMinutes": 90,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mill.sistema.3-8"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão dos métodos de Mill.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Aplicar os métodos a casos",
+            "description": "Exercício com oito casos.",
+            "pedagogicalObjective": "Identificar o método empregado e avaliar a inferência.",
+            "instructionsMarkdown": "- Para oito casos de investigação causal (saúde, história, cotidiano), diga qual método é usado.\n- Avalie a conclusão: que fator oculto ou causa alternativa poderia enfraquecê-la?\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.sistema.3-8"
+            ],
+            "completionCriteria": "Nota com os oito casos avaliados.",
+            "expectedOutcome": "Uso crítico dos métodos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u02.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Analisar uma correlação divulgada",
+            "description": "Análise de notícia com correlação.",
+            "pedagogicalObjective": "Distinguir correlação e causação em texto real.",
+            "instructionsMarkdown": "- Escolha uma notícia que apresente uma correlação como causa.\n- Identifique as variáveis, proponha ao menos duas explicações alternativas (terceira causa, causalidade inversa, acaso) e diga que experimento as separaria.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 50,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Análise registrada com duas alternativas e um experimento.",
+            "expectedOutcome": "Sensibilidade às armadilhas da inferência causal.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar os métodos de Mill e seus limites.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a aplicação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio dos métodos.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m04.u03",
+        "title": "Peirce: dedução, indução e hipótese",
+        "level": 2,
+        "estimatedMinutes": 215,
+        "learningObjectives": [
+          "Apresentar a classificação de Peirce (1878) em dedução, indução e hipótese.",
+          "Reconstruir o exemplo dos feijões em termos de regra, caso e resultado.",
+          "Reconhecer a inferência à melhor explicação em contextos científicos e cotidianos.",
+          "Avaliar hipóteses por critérios explícitos."
+        ],
+        "theoryMarkdown": "### Regra, caso e resultado\n\nNo artigo «Deduction, Induction, and Hypothesis» (1878), o sexto da série *Illustrations of the Logic of Science*, Charles S. Peirce distingue três modos de inferir a partir de um silogismo de três proposições, uma **regra**, um **caso** e um **resultado**. O exemplo é um saco de feijões:\n\n- **Dedução**: Regra (todos os feijões deste saco são brancos) + Caso (estes feijões são deste saco) ⇒ Resultado (estes feijões são brancos).\n- **Indução**: Caso + Resultado ⇒ Regra. Tiro um punhado do saco, vejo que todos são brancos e infiro que todos os feijões do saco são brancos.\n- **Hipótese**: Regra + Resultado ⇒ Caso. Sei que os feijões do saco são brancos, encontro feijões brancos na mesa e suponho que vieram do saco.\n\n### Hipótese e abdução\n\nA hipótese, diz Peirce, é a inferência de um caso a partir de uma regra geral e de um resultado; é a mais fraca das três, mas é ela que introduz ideias novas. Em escritos posteriores, Peirce passou a chamar esse modo de **abdução** e reviu a sua caracterização, que os intérpretes discutem. A literatura contemporânea fala também em **inferência à melhor explicação**: entre hipóteses rivais, aceita-se provisoriamente a que melhor explicaria os dados. Se as duas noções coincidem é debatido.\n\n### Critérios para avaliar hipóteses\n\nA tradição costuma listar critérios como poder explicativo (quantos dados a hipótese explica), simplicidade, coerência com o que já sabemos e **testabilidade** (a hipótese faz previsões que poderiam falhar?). Os critérios podem conflitar entre si, e nenhum transforma a hipótese em conclusão certa: ela continua aberta à revisão.",
+        "concepts": [
+          {
+            "id": "concept.f07.regra-caso-resultado",
+            "term": "Regra, caso e resultado",
+            "definitionMarkdown": "As três proposições com que Peirce distingue dedução, indução e hipótese."
+          },
+          {
+            "id": "concept.f07.hipotese-peirce",
+            "term": "Hipótese (Peirce, 1878)",
+            "definitionMarkdown": "Inferência de um caso a partir de uma regra e de um resultado; depois chamada abdução."
+          },
+          {
+            "id": "concept.f07.abducao",
+            "term": "Abdução",
+            "definitionMarkdown": "Nome posterior de Peirce para a inferência que propõe hipóteses explicativas."
+          },
+          {
+            "id": "concept.f07.melhor-explicacao",
+            "term": "Inferência à melhor explicação",
+            "definitionMarkdown": "Aceitação provisória da hipótese que melhor explicaria os dados entre as rivais."
+          },
+          {
+            "id": "concept.f07.testabilidade",
+            "term": "Testabilidade",
+            "definitionMarkdown": "Propriedade de uma hipótese que faz previsões passíveis de falhar."
+          }
+        ],
+        "examplesMarkdown": "- O médico observa febre, manchas e dor nas articulações e conjectura dengue: é uma hipótese no sentido de Peirce, a ser testada por exame.\n- O detetive encontra pegadas molhadas e uma janela aberta e supõe que alguém entrou pela janela durante a chuva. Outras hipóteses (alguém deixou a janela aberta e pisou na poça ao entrar pela porta) explicam os mesmos dados; o que as decide são novas evidências.",
+        "reflectionQuestions": [
+          "Por que Peirce diz que a hipótese é a inferência mais fraca e, ao mesmo tempo, a única que introduz ideias novas?",
+          "Pense num diagnóstico que você já fez (de um problema no carro, no computador): que hipóteses rivais havia?",
+          "Simplicidade é um sinal de verdade ou só uma preferência prática?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.peirce.ilustracoes.3-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.analiticos.a1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m04.u03.01",
+            "promptMarkdown": "Na dedução de Peirce, de que se parte?",
+            "answerHintMarkdown": "Da regra e do caso, para o resultado."
+          },
+          {
+            "id": "rp.f07.m04.u03.02",
+            "promptMarkdown": "Na indução, o que se infere?",
+            "answerHintMarkdown": "A regra, a partir do caso e do resultado."
+          },
+          {
+            "id": "rp.f07.m04.u03.03",
+            "promptMarkdown": "Na hipótese, o que se infere?",
+            "answerHintMarkdown": "O caso, a partir da regra e do resultado."
+          },
+          {
+            "id": "rp.f07.m04.u03.04",
+            "promptMarkdown": "Cite dois critérios para avaliar hipóteses.",
+            "answerHintMarkdown": "Por exemplo, poder explicativo e testabilidade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler «Deduction, Induction, and Hypothesis»",
+            "description": "Leitura do sexto artigo das Illustrations.",
+            "pedagogicalObjective": "Conhecer a classificação de Peirce na fonte.",
+            "instructionsMarkdown": "- Leia o artigo (é curto; o texto está em domínio público).\n- No caderno, faça um resumo de leitura com o exemplo dos feijões nas três formas e as razões que Peirce dá para distinguir indução e hipótese.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.peirce.ilustracoes.3-6"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da classificação de Peirce.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Classificar inferências como dedução, indução ou hipótese",
+            "description": "Exercício com dez inferências.",
+            "pedagogicalObjective": "Aplicar a classificação de Peirce.",
+            "instructionsMarkdown": "- Para dez inferências (ciência, investigação policial, medicina, cotidiano), identifique regra, caso e resultado e diga qual modo de inferência é usado.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.peirce.ilustracoes.3-6"
+            ],
+            "completionCriteria": "Nota com dez inferências classificadas.",
+            "expectedOutcome": "Domínio da classificação.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u03.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Comparar hipóteses rivais",
+            "description": "Avaliação de hipóteses por critérios.",
+            "pedagogicalObjective": "Exercitar a inferência à melhor explicação com critérios explícitos.",
+            "instructionsMarkdown": "- Escolha um fenômeno (um episódio histórico, uma falha técnica, um dado de pesquisa) e formule três hipóteses rivais.\n- Avalie cada uma por poder explicativo, simplicidade, coerência e testabilidade, e indique que observação decidiria entre elas.\n- Registre no caderno como argumento.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a classificação."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Três hipóteses avaliadas e uma observação decisiva proposta.",
+            "expectedOutcome": "Avaliação explícita de hipóteses.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar a classificação de Peirce e a avaliação de hipóteses.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u03.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a comparação de hipóteses."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio da classificação.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m04.u04",
+        "title": "Probabilidade e raciocínio sob incerteza",
+        "level": 2,
+        "estimatedMinutes": 210,
+        "learningObjectives": [
+          "Explicar a concepção de probabilidade como frequência no longo prazo em «The Doctrine of Chances» (1878).",
+          "Reconhecer erros comuns no raciocínio probabilístico (falácia do apostador, negligência da taxa de base, conjunção).",
+          "Calcular probabilidades simples com frequências naturais."
+        ],
+        "theoryMarkdown": "### Probabilidade como frequência\n\nEm «The Doctrine of Chances» (1878), terceiro artigo das *Illustrations*, Peirce trata a probabilidade de um tipo de inferência como a proporção de casos, **no longo prazo**, em que inferências daquele tipo levam da verdade à verdade. Disso ele tira uma consequência ousada: como um indivíduo vive um número finito de casos, só faz sentido raciocinar por probabilidades se nos identificarmos com os interesses de uma comunidade indefinida. O artigo diz que a lógica está enraizada nesse **princípio social**. A concepção frequentista é uma entre várias; outras tratam a probabilidade como grau de crença racional, e o debate continua.\n\n### Erros frequentes\n\n- **Falácia do apostador**: depois de cinco caras numa moeda honesta, a sexta jogada continua com probabilidade 1/2. Eventos independentes não «compensam» os anteriores.\n- **Negligência da taxa de base**: um exame com 99% de acerto para uma doença que atinge 1 em 1.000 pessoas. Se o resultado der positivo, a chance de ter a doença é baixa, porque a maioria dos positivos vem dos muitos saudáveis com resultado falso.\n- **Conjunção**: a probabilidade de «A e B» nunca é maior que a de A sozinho, por mais que uma história detalhada pareça mais plausível.\n\n### Frequências naturais\n\nUm modo seguro de raciocinar é contar casos. Em 100.000 pessoas, cerca de 100 têm a doença; o exame acerta em 99 delas. Das 99.900 saudáveis, 1% (999) testam positivo. Dos 1.098 positivos, só 99 estão doentes: cerca de 9%.",
+        "concepts": [
+          {
+            "id": "concept.f07.frequencia",
+            "term": "Probabilidade como frequência",
+            "definitionMarkdown": "Proporção de casos, no longo prazo, em que um tipo de evento ou de inferência ocorre ou acerta."
+          },
+          {
+            "id": "concept.f07.principio-social",
+            "term": "Princípio social (Peirce)",
+            "definitionMarkdown": "Tese de que o raciocínio probabilístico exige identificar-se com os interesses de uma comunidade indefinida."
+          },
+          {
+            "id": "concept.f07.falacia-apostador",
+            "term": "Falácia do apostador",
+            "definitionMarkdown": "Crença de que eventos independentes compensam os resultados anteriores."
+          },
+          {
+            "id": "concept.f07.taxa-base",
+            "term": "Taxa de base",
+            "definitionMarkdown": "Frequência de uma característica na população, que deve entrar no cálculo de probabilidades condicionais."
+          },
+          {
+            "id": "concept.f07.conjuncao",
+            "term": "Regra da conjunção",
+            "definitionMarkdown": "A probabilidade de A e B não excede a probabilidade de A."
+          }
+        ],
+        "examplesMarkdown": "- Na roleta, depois de dez vermelhos seguidos, muitos apostam no preto. A roda não tem memória.\n- Um sistema de reconhecimento facial com 99% de acerto, aplicado a uma multidão em busca de poucos suspeitos, produz muito mais alarmes falsos que verdadeiros.",
+        "reflectionQuestions": [
+          "Por que, segundo Peirce, a probabilidade exige pensar além do próprio indivíduo?",
+          "Que decisões públicas dependem de levar em conta a taxa de base?",
+          "Por que histórias detalhadas parecem mais prováveis do que realmente são?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.peirce.ilustracoes.3-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.forallx.tfl",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTRODUTORIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m04.u04.01",
+            "promptMarkdown": "Como Peirce define a probabilidade de um tipo de inferência em 1878?",
+            "answerHintMarkdown": "Como a proporção, no longo prazo, de casos em que ela leva da verdade à verdade."
+          },
+          {
+            "id": "rp.f07.m04.u04.02",
+            "promptMarkdown": "O que é a falácia do apostador?",
+            "answerHintMarkdown": "Supor que eventos independentes compensam os anteriores."
+          },
+          {
+            "id": "rp.f07.m04.u04.03",
+            "promptMarkdown": "Por que um exame muito preciso pode dar maioria de falsos positivos?",
+            "answerHintMarkdown": "Porque a doença é rara (taxa de base baixa)."
+          },
+          {
+            "id": "rp.f07.m04.u04.04",
+            "promptMarkdown": "A probabilidade de «A e B» pode superar a de A?",
+            "answerHintMarkdown": "Não."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m04.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m04.u04.t01",
+            "type": "READING",
+            "title": "Ler «The Doctrine of Chances»",
+            "description": "Leitura do terceiro artigo das Illustrations.",
+            "pedagogicalObjective": "Conhecer a concepção frequentista de Peirce e o princípio social.",
+            "instructionsMarkdown": "- Leia o artigo.\n- No caderno, faça um resumo de leitura: a definição de probabilidade, o argumento sobre o número finito de casos de um indivíduo e a conclusão sobre o princípio social.",
+            "estimatedMinutes": 70,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.peirce.ilustracoes.3-6"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da concepção de Peirce.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Resolver problemas com frequências naturais",
+            "description": "Exercício com seis problemas.",
+            "pedagogicalObjective": "Calcular probabilidades condicionais contando casos.",
+            "instructionsMarkdown": "- Resolva seis problemas (exames médicos, testes de detecção, sorteios), primeiro intuitivamente e depois com uma tabela de frequências naturais.\n- Compare a resposta intuitiva com a calculada.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 60,
+            "prerequisites": [],
+            "referenceIds": [],
+            "completionCriteria": "Nota com seis problemas resolvidos.",
+            "expectedOutcome": "Uso correto de frequências naturais.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u04.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Identificar erros probabilísticos",
+            "description": "Exercício com oito trechos.",
+            "pedagogicalObjective": "Reconhecer falácias probabilísticas em textos reais.",
+            "instructionsMarkdown": "- Em oito trechos (notícias, propagandas, discursos), identifique o erro (apostador, taxa de base, conjunção ou outro) e reescreva a inferência de forma correta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe os cálculos."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Nota com oito trechos analisados.",
+            "expectedOutcome": "Sensibilidade aos erros probabilísticos.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c13"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m04.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar o raciocínio probabilístico.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 35,
+            "prerequisites": [
+              {
+                "id": "task.f07.m04.u04.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe a análise dos erros."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de raciocínio correto sob incerteza.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m04.u04"
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}
