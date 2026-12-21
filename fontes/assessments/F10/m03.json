@@ -1,0 +1,421 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f10",
+  "assessments": [
+    {
+      "id": "asmt.f10.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m03.u01"
+      },
+      "title": "Avaliação — Bentham: o princípio da utilidade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Bentham, a ação é avaliada por sua tendência a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "aumentar ou diminuir a felicidade dos afetados"
+            },
+            {
+              "id": "b",
+              "text": "seguir a tradição"
+            },
+            {
+              "id": "c",
+              "text": "ser universalizável"
+            },
+            {
+              "id": "d",
+              "text": "expressar boa vontade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cap. 1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A «extensão» de um prazer refere-se a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quantas pessoas são por ele afetadas"
+            },
+            {
+              "id": "b",
+              "text": "quanto tempo dura"
+            },
+            {
+              "id": "c",
+              "text": "quão provável é"
+            },
+            {
+              "id": "d",
+              "text": "quão intenso é"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cap. 4.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O princípio de Bentham considera apenas o prazer de quem age.",
+          "answerKey": false,
+          "explanationMarkdown": "Considera todas as partes interessadas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à soma agregada é que ela:",
+          "options": [
+            {
+              "id": "a",
+              "text": "proíbe qualquer sacrifício"
+            },
+            {
+              "id": "b",
+              "text": "ignora o número de pessoas"
+            },
+            {
+              "id": "c",
+              "text": "pode aprovar grande perda para um se o ganho somado dos outros for maior"
+            },
+            {
+              "id": "d",
+              "text": "só se aplica a quem promete"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Problema da distribuição.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m03.u02"
+      },
+      "title": "Avaliação — Mill: qualidade, prova e justiça",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Mill distingue prazeres superiores pela preferência:",
+          "options": [
+            {
+              "id": "a",
+              "text": "do mais intenso"
+            },
+            {
+              "id": "b",
+              "text": "de quem tem experiência dos dois"
+            },
+            {
+              "id": "c",
+              "text": "da maioria, informada ou não"
+            },
+            {
+              "id": "d",
+              "text": "de quem legisla"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Cap. 2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção clássica à passagem de «desejado» a «desejável» é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a frase é uma tautologia"
+            },
+            {
+              "id": "b",
+              "text": "desejável significa impossível"
+            },
+            {
+              "id": "c",
+              "text": "nada é desejado"
+            },
+            {
+              "id": "d",
+              "text": "ser desejado não mostra que algo mereça ser desejado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Discussão do cap. 4.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Mill, a justiça não tem relação com a utilidade.",
+          "answerKey": false,
+          "explanationMarkdown": "O cap. 5 a explica por direitos de grande utilidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "De «a felicidade de cada um é um bem para ele» não se segue sem premissa extra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "haja mais de uma pessoa"
+            },
+            {
+              "id": "b",
+              "text": "cada um deva buscar a felicidade de todos"
+            },
+            {
+              "id": "c",
+              "text": "a felicidade exista"
+            },
+            {
+              "id": "d",
+              "text": "cada um deseje algo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Passagem do bem próprio ao bem geral.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m03.u03"
+      },
+      "title": "Avaliação — Integridade: a crítica de Williams",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Williams, o utilitarismo ameaça a integridade porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "exige agir sempre por dever"
+            },
+            {
+              "id": "b",
+              "text": "trata os compromissos do agente como mais um item na soma"
+            },
+            {
+              "id": "c",
+              "text": "proíbe todo cálculo"
+            },
+            {
+              "id": "d",
+              "text": "só considera o agente"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A crítica é sobre a relação do agente com seus projetos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u03.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Williams conclui que é evidente que Jim nunca deve atirar.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele até admite que talvez deva, mas nega que a resposta seja óbvia pelo cálculo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A responsabilidade negativa implica que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só atos positivos importam"
+            },
+            {
+              "id": "b",
+              "text": "ninguém responde por consequências"
+            },
+            {
+              "id": "c",
+              "text": "promessas são absolutas"
+            },
+            {
+              "id": "d",
+              "text": "deixar de impedir um mal pode contar como fazê-lo, do ponto de vista do resultado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o passo que o caso de Jim explora.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u03.004",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Reconstrua a objeção da integridade, a melhor resposta consequencialista e avalie qual tem mais peso no caso de George.",
+          "expectedPoints": [
+            "Expõe o caso com exatidão.",
+            "Expõe a objeção sem reduzi-la a um veredito.",
+            "Dá resposta consequencialista forte.",
+            "Avalia com razões."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f10",
+  "assessments": [
+    {
+      "id": "asmt.f10.m06.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m06.u01"
+      },
+      "title": "Avaliação — Fome e obrigação: Singer",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m06.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A premissa decisiva de Singer é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só devemos ajudar quem está perto"
+            },
+            {
+              "id": "b",
+              "text": "devemos impedir o mal se o custo não for moralmente comparável"
+            },
+            {
+              "id": "c",
+              "text": "o mal não pode ser impedido"
+            },
+            {
+              "id": "d",
+              "text": "ajudar é sempre facultativo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Formulação central.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A existência de outros que poderiam ajudar e não ajudam, para Singer:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não diminui o meu dever"
+            },
+            {
+              "id": "b",
+              "text": "o transfere ao governo apenas"
+            },
+            {
+              "id": "c",
+              "text": "o torna ilegítimo"
+            },
+            {
+              "id": "d",
+              "text": "o elimina"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Artigo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A objeção da exigência excessiva prova que o argumento é inválido.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela atinge a plausibilidade de uma premissa, não a validade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem defende deveres especiais com os próximos precisa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "abandonar a ética"
+            },
+            {
+              "id": "b",
+              "text": "negar que os distantes sofrem"
+            },
+            {
+              "id": "c",
+              "text": "aceitar a soma sem limites"
+            },
+            {
+              "id": "d",
+              "text": "explicar por que a proximidade pesa sem tornar os distantes irrelevantes"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ônus do argumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m06.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m06.u02"
+      },
+      "title": "Avaliação — Um caso disputado: Thomson sobre o aborto",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m06.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Thomson começa concedendo que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o feto é uma pessoa"
+            },
+            {
+              "id": "b",
+              "text": "o aborto é sempre permitido"
+            },
+            {
+              "id": "c",
+              "text": "não há direito à vida"
+            },
+            {
+              "id": "d",
+              "text": "o violinista não é pessoa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Para testar a inferência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso do violinista pretende mostrar que o direito à vida:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não inclui, por si, o direito de usar o corpo de outrem"
+            },
+            {
+              "id": "b",
+              "text": "não existe"
+            },
+            {
+              "id": "c",
+              "text": "só vale para músicos"
+            },
+            {
+              "id": "d",
+              "text": "depende de talento"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Argumento central.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A autora sustenta que todo aborto, em qualquer circunstância, é permissível.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela admite casos em que não seria.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Criticar a analogia corretamente é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "rejeitar a conclusão sem exame"
+            },
+            {
+              "id": "b",
+              "text": "atacar a autora"
+            },
+            {
+              "id": "c",
+              "text": "apontar uma diferença relevante entre os casos e mostrar por que muda a conclusão"
+            },
+            {
+              "id": "d",
+              "text": "dizer que o caso é imaginário, e basta"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Avaliação de argumento por analogia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m06.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m06.u03"
+      },
+      "title": "Avaliação — Responsabilidade pelo futuro: Jonas",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m06.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Jonas, as éticas tradicionais são insuficientes porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "negavam qualquer dever"
+            },
+            {
+              "id": "b",
+              "text": "eram todas utilitaristas"
+            },
+            {
+              "id": "c",
+              "text": "não tratavam do próximo"
+            },
+            {
+              "id": "d",
+              "text": "não previram ações de alcance distante e irreversível"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Caps. 1–2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A primazia do mau prognóstico aplica-se sobretudo a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "questões já resolvidas"
+            },
+            {
+              "id": "b",
+              "text": "qualquer escolha trivial"
+            },
+            {
+              "id": "c",
+              "text": "riscos graves e irreversíveis"
+            },
+            {
+              "id": "d",
+              "text": "problemas de lógica"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Regra de prudência.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O imperativo de Jonas diz respeito só aos contemporâneos.",
+          "answerKey": false,
+          "explanationMarkdown": "Visa a permanência futura.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à primazia do mau prognóstico é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusa a prudência"
+            },
+            {
+              "id": "b",
+              "text": "sem limites, ela pode vetar quase toda inovação"
+            },
+            {
+              "id": "c",
+              "text": "só vale para o passado"
+            },
+            {
+              "id": "d",
+              "text": "é indiferente ao futuro"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Problema da paralisia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m06.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m06.u04"
+      },
+      "title": "Avaliação — Ensaio: ética e sociedade contemporânea",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m06.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No ensaio, a posição escolhida é avaliada:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pelo tamanho"
+            },
+            {
+              "id": "b",
+              "text": "pela concordância com o corretor"
+            },
+            {
+              "id": "c",
+              "text": "pela qualidade das razões"
+            },
+            {
+              "id": "d",
+              "text": "pela popularidade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Regra de neutralidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Aplicar o princípio de caridade é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "omitir a objeção"
+            },
+            {
+              "id": "b",
+              "text": "ridicularizar o adversário"
+            },
+            {
+              "id": "c",
+              "text": "reconstruir a objeção na forma mais forte"
+            },
+            {
+              "id": "d",
+              "text": "aceitar toda objeção"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma tese examinável deve permitir que se indiquem razões contra ela.",
+          "answerKey": true,
+          "explanationMarkdown": "Do contrário não há debate.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u04.004",
+          "type": "ESSAY",
+          "promptMarkdown": "Ética e sociedade contemporânea: envie, revisado, o ensaio redigido na atividade (1.000 a 1.500 palavras); não se trata de um segundo texto.",
+          "expectedPoints": [
+            "Tese clara.",
+            "Duas teorias usadas com fidelidade.",
+            "Objeção forte respondida.",
+            "Argumentação organizada."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c12",
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

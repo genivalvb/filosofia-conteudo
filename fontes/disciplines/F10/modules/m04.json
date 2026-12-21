@@ -1,0 +1,665 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f10.m04",
+    "title": "Contratualismo, metaética e alteridade",
+    "description": "Scanlon, Moore, Mackie e Levinas.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f10.m04.u01",
+        "title": "Scanlon: o que devemos uns aos outros",
+        "level": 3,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Enunciar a fórmula contratualista.",
+          "Explicar a rejeição razoável.",
+          "Contrastar com a soma utilitarista."
+        ],
+        "theoryMarkdown": "### A fórmula\n\nUm ato é errado se sua realização seria proibida por qualquer conjunto de princípios para a regulação geral da conduta que ninguém poderia **rejeitar razoavelmente** como base de acordo informado e não forçado.\n\n### Razões individuais\n\nAs objeções a um princípio são as de **cada pessoa**: não se somam os pequenos incômodos de muitos contra o dano grave de um.\n\n### Questão\n\nO que torna uma rejeição razoável sem pressupor já o que é certo? E os que não podem participar do acordo?",
+        "concepts": [
+          {
+            "id": "concept.f10.rejeicao-razoavel",
+            "term": "Rejeição razoável",
+            "definitionMarkdown": "Objeção fundada em razões que uma pessoa pode oferecer a outras."
+          },
+          {
+            "id": "concept.f10.contratualismo",
+            "term": "Contratualismo moral",
+            "definitionMarkdown": "O errado é o que viola princípios justificáveis a cada um."
+          }
+        ],
+        "examplesMarkdown": "- Interromper uma transmissão vista por milhões para socorrer um técnico preso e ferido: a soma do incômodo não vence o dano de um (caso do próprio autor).",
+        "reflectionQuestions": [
+          "A fórmula é circular?",
+          "Onde ficam animais e futuras gerações?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.scanlon.owe.4-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mill.utilitarismo.2-4",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.contratualismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m04.u01.01",
+            "promptMarkdown": "Quando um ato é errado?",
+            "answerHintMarkdown": "Quando proibido por princípios que ninguém poderia razoavelmente rejeitar."
+          },
+          {
+            "id": "rp.f10.m04.u01.02",
+            "promptMarkdown": "As queixas se somam?",
+            "answerHintMarkdown": "Não; comparam-se as de indivíduos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Scanlon: o que devemos uns aos outros",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os trechos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.scanlon.owe.4-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u01.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Scanlon e o utilitarismo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique os dois ao caso da transmissão.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.scanlon.owe.4-5",
+              "ref.mill.utilitarismo.2-4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.scanlon.owe.4-5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.contratualismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m04.u02",
+        "title": "Metaética: Moore e Mackie",
+        "level": 3,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar o argumento da questão aberta.",
+          "Expor a teoria do erro.",
+          "Distinguir metaética de ética normativa."
+        ],
+        "theoryMarkdown": "### Outra pergunta\n\nA **metaética** pergunta o que são os juízos morais: descrevem algo? Podem ser verdadeiros?\n\n### Moore\n\n«Bom» seria simples e indefinível. A quem o define como «prazeroso», pode-se perguntar com sentido: «isto é prazeroso, mas é bom?». Definir o bom por uma propriedade natural seria a **falácia naturalista**.\n\n### Mackie\n\nOs juízos morais pretendem afirmar valores **objetivos**; não há tais valores; logo são todos falsos (**teoria do erro**). Apoia-se na **relatividade** dos costumes e na **estranheza** de propriedades que, por si, obrigariam.",
+        "concepts": [
+          {
+            "id": "concept.f10.questao-aberta",
+            "term": "Argumento da questão aberta",
+            "definitionMarkdown": "Contra definir o bom por outra propriedade."
+          },
+          {
+            "id": "concept.f10.teoria-erro",
+            "term": "Teoria do erro",
+            "definitionMarkdown": "Os juízos morais visam uma objetividade que não existe."
+          }
+        ],
+        "examplesMarkdown": "- «Isto produz prazer, mas é bom?» soa como pergunta real, não como «isto é prazeroso, mas é prazeroso?».",
+        "reflectionQuestions": [
+          "Uma identidade poderia ser descoberta e ainda parecer aberta?",
+          "O desacordo moral prova algo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.moore.principia.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mackie.ethics.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kripke.naming.apriori",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.metaetica.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m04.u02.01",
+            "promptMarkdown": "O que conclui a questão aberta?",
+            "answerHintMarkdown": "Que «bom» não é definível por outra propriedade."
+          },
+          {
+            "id": "rp.f10.m04.u02.02",
+            "promptMarkdown": "Quais argumentos de Mackie?",
+            "answerHintMarkdown": "Relatividade e estranheza."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Metaética: Moore e Mackie",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os parágrafos indicados de Moore e o capítulo 1 de Mackie.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.moore.principia.1",
+              "ref.mackie.ethics.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir os argumentos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva os dois argumentos e uma resposta a cada.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.moore.principia.1",
+              "ref.mackie.ethics.1",
+              "ref.kripke.naming.apriori"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.moore.principia.1",
+              "ref.mackie.ethics.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.metaetica.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m04.u03",
+        "title": "Levinas: o rosto e a responsabilidade",
+        "level": 3,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Situar a ética como relação com o outro.",
+          "Explicar a noção de rosto.",
+          "Avaliar o contraste com éticas de princípios."
+        ],
+        "theoryMarkdown": "### Totalidade\n\nLevinas critica um modo de pensar que reduz o outro ao que o mesmo já compreende: uma **totalidade**.\n\n### O rosto\n\nO **rosto** é a presença do outro que excede a ideia que faço dele e que interpela: nele, a resistência ética ao assassinato. A responsabilidade não nasce de um contrato e é **assimétrica**: não espera reciprocidade.\n\n### Questões\n\nSe há vários outros, é preciso comparar, e entra a justiça (o «terceiro»). A linguagem da obra é difícil, e as leituras divergem.",
+        "concepts": [
+          {
+            "id": "concept.f10.rosto",
+            "term": "Rosto",
+            "definitionMarkdown": "Presença do outro que excede toda representação e exige resposta."
+          },
+          {
+            "id": "concept.f10.assimetria",
+            "term": "Assimetria",
+            "definitionMarkdown": "Responsabilidade que não depende de retorno."
+          }
+        ],
+        "examplesMarkdown": "- Um pedido de ajuda olhado de frente obriga de um modo que uma estatística não obriga; o exemplo ilustra, não esgota.",
+        "reflectionQuestions": [
+          "Uma ética sem reciprocidade é exigente demais?",
+          "Como passar do outro a muitos outros?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.levinas.totalidade.rosto",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.fundamentacao.2-humanidade",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.metaetica.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m04.u03.01",
+            "promptMarkdown": "Que é o rosto?",
+            "answerHintMarkdown": "O outro que excede minha ideia e interpela."
+          },
+          {
+            "id": "rp.f10.m04.u03.02",
+            "promptMarkdown": "Que é assimetria?",
+            "answerHintMarkdown": "Responsabilidade sem exigir retorno."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Levinas: o rosto e a responsabilidade",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a parte indicada da seção III.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.levinas.totalidade.rosto"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u03.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Explicar o rosto",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Explique com um trecho citado por localizador e um exemplo próprio.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.levinas.totalidade.rosto",
+              "ref.kant.fundamentacao.2-humanidade"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.levinas.totalidade.rosto"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.metaetica.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m04.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f10.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

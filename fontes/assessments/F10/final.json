@@ -1,0 +1,769 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f10",
+  "assessments": [
+    {
+      "id": "asmt.f10.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f10"
+      },
+      "title": "Avaliação final — Ética",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva a resposta discursiva; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A virtude moral, para Aristóteles, adquire-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pelo hábito de agir"
+            },
+            {
+              "id": "b",
+              "text": "por nascimento"
+            },
+            {
+              "id": "c",
+              "text": "por demonstração"
+            },
+            {
+              "id": "d",
+              "text": "por decreto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Livro II: tornamo-nos justos praticando a justiça.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O meio-termo aristotélico é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a média numérica"
+            },
+            {
+              "id": "b",
+              "text": "o adequado às circunstâncias, fixado pela razão prática"
+            },
+            {
+              "id": "c",
+              "text": "a indiferença"
+            },
+            {
+              "id": "d",
+              "text": "a opinião comum"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Livro II, 6.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Agir por dever, para Kant, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "obter o resultado exigido"
+            },
+            {
+              "id": "b",
+              "text": "ter o dever como motivo"
+            },
+            {
+              "id": "c",
+              "text": "seguir o costume"
+            },
+            {
+              "id": "d",
+              "text": "agir sem nenhuma inclinação presente"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Primeira seção: o que conta é o motivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Vou mentir sempre que me for útil» falha no teste da lei universal porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é impopular"
+            },
+            {
+              "id": "b",
+              "text": "pode causar prejuízo ao agente"
+            },
+            {
+              "id": "c",
+              "text": "universalizada, desfaz a confiança de que a mentira depende"
+            },
+            {
+              "id": "d",
+              "text": "não é uma frase"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Contradição na concepção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ross distingue dever prima facie de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dever jurídico"
+            },
+            {
+              "id": "b",
+              "text": "dever efetivo no caso"
+            },
+            {
+              "id": "c",
+              "text": "dever divino"
+            },
+            {
+              "id": "d",
+              "text": "prazer"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pesagem das considerações.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A soma utilitarista é contestada por permitir:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sacrificar um por um ganho agregado maior"
+            },
+            {
+              "id": "b",
+              "text": "ignorar quantos são afetados"
+            },
+            {
+              "id": "c",
+              "text": "dispensar consequências"
+            },
+            {
+              "id": "d",
+              "text": "proibir toda ação"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Problema da agregação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Mill apela, para julgar a qualidade dos prazeres, a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem conhece ambos"
+            },
+            {
+              "id": "b",
+              "text": "a maioria qualquer"
+            },
+            {
+              "id": "c",
+              "text": "quem os vende"
+            },
+            {
+              "id": "d",
+              "text": "o legislador"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Capítulo 2.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica de Williams visa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a integridade do agente"
+            },
+            {
+              "id": "b",
+              "text": "a gramática de «bom»"
+            },
+            {
+              "id": "c",
+              "text": "o hábito"
+            },
+            {
+              "id": "d",
+              "text": "a validade lógica"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Projetos e convicções na soma.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na fórmula de Scanlon, as objeções a um princípio:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são as de cada indivíduo, sem soma"
+            },
+            {
+              "id": "b",
+              "text": "são do Estado"
+            },
+            {
+              "id": "c",
+              "text": "não importam"
+            },
+            {
+              "id": "d",
+              "text": "são somadas em um total"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Recusa da agregação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Perguntar «é prazeroso, mas é bom?» com sentido sustenta, para Moore, que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a pergunta é ilógica"
+            },
+            {
+              "id": "b",
+              "text": "«bom» não é definido por «prazeroso»"
+            },
+            {
+              "id": "c",
+              "text": "nada é bom"
+            },
+            {
+              "id": "d",
+              "text": "prazer é sempre mau"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Questão aberta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Os juízos morais pretendem objetividade, mas não há valores objetivos.» Trata-se de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ubuntu"
+            },
+            {
+              "id": "b",
+              "text": "contratualismo"
+            },
+            {
+              "id": "c",
+              "text": "teoria do erro"
+            },
+            {
+              "id": "d",
+              "text": "ética das virtudes"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Mackie.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O rosto, em Levinas, obriga:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pela soma dos prazeres"
+            },
+            {
+              "id": "b",
+              "text": "conforme o contrato"
+            },
+            {
+              "id": "c",
+              "text": "apenas entre pares"
+            },
+            {
+              "id": "d",
+              "text": "sem depender de reciprocidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Assimetria.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nos *Analectos*, a máxima de 15.24 é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "agir por interesse"
+            },
+            {
+              "id": "b",
+              "text": "maximizar a felicidade"
+            },
+            {
+              "id": "c",
+              "text": "obedecer sem exame"
+            },
+            {
+              "id": "d",
+              "text": "não impor a outros o que não se deseja para si"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Reciprocidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A divergência entre Mêncio e Xunzi recai sobre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a data de Confúcio"
+            },
+            {
+              "id": "b",
+              "text": "a necessidade de cultivo"
+            },
+            {
+              "id": "c",
+              "text": "o ponto de partida do cultivo moral"
+            },
+            {
+              "id": "d",
+              "text": "a existência dos ritos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Brotos e artifício.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento de Śāntideva nega que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sofrimento exista"
+            },
+            {
+              "id": "b",
+              "text": "haja outros"
+            },
+            {
+              "id": "c",
+              "text": "ser «meu» baste para que um sofrimento conte mais"
+            },
+            {
+              "id": "d",
+              "text": "a compaixão seja possível"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Igualdade de si e do outro.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ubuntu e comunitarismo moderado concordam que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o indivíduo não tem valor"
+            },
+            {
+              "id": "b",
+              "text": "a pessoa se forma em relações com outros"
+            },
+            {
+              "id": "c",
+              "text": "a ética é privada"
+            },
+            {
+              "id": "d",
+              "text": "direitos são sempre nulos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Constituição relacional.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se alguém aceita as premissas de Singer e rejeita a conclusão, deve:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas dizer que é incômodo"
+            },
+            {
+              "id": "b",
+              "text": "nada: conclusões são livres"
+            },
+            {
+              "id": "c",
+              "text": "mudar de assunto"
+            },
+            {
+              "id": "d",
+              "text": "mostrar que o argumento é inválido ou rever uma premissa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Exigência de coerência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Thomson usa o violinista para testar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a definição de música"
+            },
+            {
+              "id": "b",
+              "text": "a teoria do erro"
+            },
+            {
+              "id": "c",
+              "text": "a lei universal"
+            },
+            {
+              "id": "d",
+              "text": "a inferência do direito à vida à proibição"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Concessão argumentativa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Jonas propõe uma ética sensível a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "somente atos entre vizinhos"
+            },
+            {
+              "id": "b",
+              "text": "efeitos remotos e irreversíveis"
+            },
+            {
+              "id": "c",
+              "text": "ritos antigos"
+            },
+            {
+              "id": "d",
+              "text": "prazeres imediatos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Princípio responsabilidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um bom comparativo entre teorias de tradições diferentes:",
+          "options": [
+            {
+              "id": "a",
+              "text": "conta apenas semelhanças"
+            },
+            {
+              "id": "b",
+              "text": "ignora os textos"
+            },
+            {
+              "id": "c",
+              "text": "declara uma superior de saída"
+            },
+            {
+              "id": "d",
+              "text": "explicita o critério e reconhece o que não se traduz"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha um caso e analise-o por duas teorias da disciplina. Diga onde divergem, qual razão lhe parece mais forte e que objeção ela enfrenta.",
+          "expectedPoints": [
+            "Descreve o caso sem viesar.",
+            "Aplica duas teorias com fidelidade.",
+            "Argumenta por uma avaliação.",
+            "Enfrenta uma objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c12",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

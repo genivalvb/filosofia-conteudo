@@ -1,0 +1,782 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f10.m06",
+    "title": "Ética aplicada e ensaio",
+    "description": "Fome, aborto, futuro e o ensaio.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f10.m06.u01",
+        "title": "Fome e obrigação: Singer",
+        "level": 3,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Reconstruir o argumento.",
+          "Examinar a premissa de prevenção.",
+          "Avaliar a objeção da exigência excessiva."
+        ],
+        "theoryMarkdown": "### O argumento\n\n(1) Sofrimento e morte por falta de comida, abrigo e cuidados são maus. (2) Se podemos impedir algo mau sem sacrificar nada de importância moral comparável, devemos fazê-lo. Logo, devemos ajudar muito mais do que costumamos.\n\n### O lago\n\nQuem vê uma criança se afogando num lago raso deve entrar, mesmo sujando a roupa. A **distância** e o número de outros que poderiam ajudar não mudam, para Singer, o dever.\n\n### Objeção\n\nLevado a sério, o princípio exige quase tudo. Há quem rejeite a premissa e quem aceite a exigência.",
+        "concepts": [
+          {
+            "id": "concept.f10.principio-prevencao",
+            "term": "Princípio de prevenção",
+            "definitionMarkdown": "Impedir o mal quando o custo não é comparável."
+          },
+          {
+            "id": "concept.f10.exigencia-excessiva",
+            "term": "Exigência excessiva",
+            "definitionMarkdown": "Objeção de que a teoria pede sacrifícios demais."
+          }
+        ],
+        "examplesMarkdown": "- Doar a quantia de um lazer supérfluo para tratar uma doença grave em outro país.",
+        "reflectionQuestions": [
+          "A distância é moralmente irrelevante?",
+          "Há deveres especiais com os próximos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.singer.famine.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mill.utilitarismo.2-4",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mozi.14-16",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.consequencialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m06.u01.01",
+            "promptMarkdown": "Qual o princípio de prevenção?",
+            "answerHintMarkdown": "Impedir o mal sem sacrifício comparável."
+          },
+          {
+            "id": "rp.f10.m06.u01.02",
+            "promptMarkdown": "O que o caso do lago mostra?",
+            "answerHintMarkdown": "Que o dever não depende de ser cômodo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m06.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Fome e obrigação: Singer",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.singer.famine.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Avaliar o argumento",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Verifique a validade e discuta a premissa 2 em versão forte e fraca.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.singer.famine.integral",
+              "ref.mill.utilitarismo.2-4",
+              "ref.mozi.14-16"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.singer.famine.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.consequencialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m06.u02",
+        "title": "Um caso disputado: Thomson sobre o aborto",
+        "level": 3,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Reconstruir o argumento do violinista.",
+          "Identificar o que ele concede e o que contesta.",
+          "Avaliar sem confundir conclusão e argumento."
+        ],
+        "theoryMarkdown": "### Estratégia\n\nThomson **concede**, para argumentar, que o feto é uma pessoa, e pergunta se daí segue que o aborto é sempre errado.\n\n### O violinista\n\nAlguém acorda ligado a um violinista doente que só viverá se ficar conectado por nove meses. Há direito à vida; há dever de ceder o corpo? Para ela, o direito à vida **não** inclui o direito de usar o que é de outro.\n\n### Limites\n\nO caso se ajusta melhor à concepção não consentida; a autora admite que nem todo aborto seria permissível. O tema é controverso; aqui se avaliam **argumentos**, sem exigir adesão a nenhuma posição.",
+        "concepts": [
+          {
+            "id": "concept.f10.direito-vida",
+            "term": "Direito à vida",
+            "definitionMarkdown": "O que ele garante, e o que não garante, é o ponto em disputa."
+          },
+          {
+            "id": "concept.f10.concessao-argumentativa",
+            "term": "Concessão argumentativa",
+            "definitionMarkdown": "Aceitar uma premissa do adversário para testar a inferência."
+          }
+        ],
+        "examplesMarkdown": "- Aceitar provisoriamente «o outro tem razão neste ponto» para ver se a conclusão dele realmente segue.",
+        "reflectionQuestions": [
+          "A analogia vale fora do caso não consentido?",
+          "Matar e deixar de sustentar são o mesmo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.thomson.abortion.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ross.right.2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m06.u02.01",
+            "promptMarkdown": "O que Thomson concede?",
+            "answerHintMarkdown": "Que o feto é pessoa, para argumentar."
+          },
+          {
+            "id": "rp.f10.m06.u02.02",
+            "promptMarkdown": "O que contesta?",
+            "answerHintMarkdown": "Que o direito à vida baste para proibir."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Um caso disputado: Thomson sobre o aborto",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.thomson.abortion.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Avaliar a analogia",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Liste semelhanças e diferenças relevantes entre o caso do violinista e os casos que se pretende iluminar.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.thomson.abortion.integral",
+              "ref.ross.right.2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.thomson.abortion.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m06.u03",
+        "title": "Responsabilidade pelo futuro: Jonas",
+        "level": 3,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Explicar a mudança no alcance do agir.",
+          "Enunciar o novo imperativo.",
+          "Comparar com éticas do presente."
+        ],
+        "theoryMarkdown": "### Um agir novo\n\nJonas argumenta que a técnica moderna dá às ações um alcance no tempo e no espaço que as éticas tradicionais, voltadas ao próximo e ao presente, não previram. A natureza passa a ser objeto de responsabilidade.\n\n### O imperativo\n\nAge de modo que os efeitos de tua ação sejam compatíveis com a permanência de uma vida autenticamente humana sobre a Terra.\n\n### Prudência\n\nDiante de riscos irreversíveis, recomenda dar **primazia ao mau prognóstico**. Discute-se quanto isso paralisa.",
+        "concepts": [
+          {
+            "id": "concept.f10.imperativo-responsabilidade",
+            "term": "Imperativo da responsabilidade",
+            "definitionMarkdown": "Preservar as condições de uma vida humana futura."
+          },
+          {
+            "id": "concept.f10.primazia-mau-prognostico",
+            "term": "Primazia do mau prognóstico",
+            "definitionMarkdown": "Em riscos irreversíveis, pesar mais o cenário ruim."
+          }
+        ],
+        "examplesMarkdown": "- Liberar uma tecnologia cujo dano só aparece em décadas: quem responde a quem ainda não nasceu?",
+        "reflectionQuestions": [
+          "Que deveres há com quem não existe?",
+          "A precaução impede agir?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.jonas.responsabilidade.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.fundamentacao.2-universal",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m06.u03.01",
+            "promptMarkdown": "Por que uma ética nova?",
+            "answerHintMarkdown": "O alcance da técnica."
+          },
+          {
+            "id": "rp.f10.m06.u03.02",
+            "promptMarkdown": "O que o imperativo protege?",
+            "answerHintMarkdown": "A permanência da vida humana."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Responsabilidade pelo futuro: Jonas",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.jonas.responsabilidade.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar os imperativos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare o imperativo de Jonas com a lei universal de Kant.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.jonas.responsabilidade.1-2",
+              "ref.kant.fundamentacao.2-universal"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.jonas.responsabilidade.1-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m06.u04",
+        "title": "Ensaio: ética e sociedade contemporânea",
+        "level": 3,
+        "estimatedMinutes": 470,
+        "learningObjectives": [
+          "Formular uma tese sobre um problema atual.",
+          "Usar ao menos duas teorias com fidelidade.",
+          "Responder a uma objeção forte."
+        ],
+        "theoryMarkdown": "### O ensaio\n\nEscolha um problema de ética da sociedade contemporânea (por exemplo, pobreza, ambiente, tecnologia, cuidado de dependentes). Escreva de 1.000 a 1.500 palavras.\n\n### Requisitos\n\nTese própria; descrição justa do problema; ao menos duas teorias estudadas; uma objeção forte e resposta. **Qualquer posição** é aceita: avaliam-se razões.\n\n### Revisão\n\nAntes de entregar, confira se cada premissa está à vista e se o adversário reconheceria sua posição no que você escreveu.",
+        "concepts": [
+          {
+            "id": "concept.f10.etica-aplicada",
+            "term": "Ética aplicada",
+            "definitionMarkdown": "Uso de teorias e argumentos em problemas práticos."
+          },
+          {
+            "id": "concept.f10.caridade",
+            "term": "Princípio de caridade",
+            "definitionMarkdown": "Reconstruir a posição contrária na sua forma mais forte."
+          }
+        ],
+        "examplesMarkdown": "- Tese fraca: «a tecnologia é complicada». Tese examinável: «quem lança um sistema deve responder por danos previsíveis, mesmo sem intenção».",
+        "reflectionQuestions": [
+          "A sua tese sobrevive à melhor objeção?",
+          "Que fato empírico mudaria sua conclusão?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.singer.famine.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.jonas.responsabilidade.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.thomson.abortion.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ramose.ubuntu.ubuntu",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m06.u04.01",
+            "promptMarkdown": "O que é o princípio de caridade?",
+            "answerHintMarkdown": "Reconstruir o adversário na melhor forma."
+          },
+          {
+            "id": "rp.f10.m06.u04.02",
+            "promptMarkdown": "O que se avalia no ensaio?",
+            "answerHintMarkdown": "Razões, não a posição."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m06.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m06.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ensaio: ética e sociedade contemporânea",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Releia as fontes pertinentes ao seu problema.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.singer.famine.integral",
+              "ref.jonas.responsabilidade.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u04.t02",
+            "type": "ESSAY",
+            "title": "Ensaio: ética e sociedade contemporânea",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o ensaio de 1.000 a 1.500 palavras com tese, duas teorias, objeção e resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 240,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.singer.famine.integral",
+              "ref.jonas.responsabilidade.1-2",
+              "ref.thomson.abortion.integral",
+              "ref.ramose.ubuntu.ubuntu"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c12",
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.singer.famine.integral",
+              "ref.jonas.responsabilidade.1-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m06.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m06.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m06.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

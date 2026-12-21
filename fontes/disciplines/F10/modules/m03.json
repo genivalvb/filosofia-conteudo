@@ -1,0 +1,659 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f10.m03",
+    "title": "Consequencialismo",
+    "description": "Bentham, Mill e a crítica da integridade.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f10.m03.u01",
+        "title": "Bentham: o princípio da utilidade",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Enunciar o princípio da utilidade.",
+          "Descrever as dimensões do cálculo.",
+          "Examinar uma objeção."
+        ],
+        "theoryMarkdown": "### Dois senhores\n\nBentham abre afirmando que a natureza pôs a humanidade sob o governo de **dor** e **prazer**. O **princípio da utilidade** aprova ou desaprova ações conforme tendam a aumentar ou diminuir a felicidade das partes interessadas.\n\n### Medir\n\nIntensidade, duração, certeza, proximidade, fecundidade, pureza e **extensão** (quantos são afetados) orientam a avaliação.\n\n### Problema\n\nSomar prazeres de pessoas diferentes pode justificar o sacrifício de poucos por muitos? O que se compara, e como?",
+        "concepts": [
+          {
+            "id": "concept.f10.utilidade",
+            "term": "Princípio da utilidade",
+            "definitionMarkdown": "Avaliar pela tendência a aumentar ou diminuir a felicidade."
+          },
+          {
+            "id": "concept.f10.calculo-felicifico",
+            "term": "Dimensões do prazer",
+            "definitionMarkdown": "Critérios para estimar o valor de prazeres e dores."
+          }
+        ],
+        "examplesMarkdown": "- Construir uma praça ou um estacionamento: perguntar quantos ganham, quanto, por quanto tempo e com que certeza.",
+        "reflectionQuestions": [
+          "Prazeres de pessoas diferentes são comparáveis?",
+          "O número de afetados decide sozinho?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.bentham.principles.1-4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.consequencialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m03.u01.01",
+            "promptMarkdown": "Que diz o princípio da utilidade?",
+            "answerHintMarkdown": "Aprovar o que tende a aumentar a felicidade."
+          },
+          {
+            "id": "rp.f10.m03.u01.02",
+            "promptMarkdown": "O que é a extensão?",
+            "answerHintMarkdown": "O número de afetados."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Bentham: o princípio da utilidade",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1 e 4.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.bentham.principles.1-4"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Aplicar as dimensões",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique as sete dimensões a uma decisão e diga o que ficou sem medida.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bentham.principles.1-4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bentham.principles.1-4"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.consequencialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m03.u02",
+        "title": "Mill: qualidade, prova e justiça",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar a distinção de qualidade entre prazeres.",
+          "Reconstruir o argumento do cap. 4.",
+          "Relacionar justiça e utilidade."
+        ],
+        "theoryMarkdown": "### Qualidade\n\nMill sustenta que prazeres diferem em **qualidade**; quem conhece ambos prefere o superior: «é melhor ser um ser humano insatisfeito do que um porco satisfeito».\n\n### A «prova»\n\nA única evidência de que algo é desejável é que as pessoas o desejam; a felicidade de cada um é um bem para ele, logo a felicidade geral é um bem para o agregado. Os críticos discutem a passagem de «desejado» a «desejável» e de cada um a todos.\n\n### Justiça\n\nNo cap. 5, o sentimento de justiça se liga a **direitos**, cuja proteção é de utilidade especialmente grande.",
+        "concepts": [
+          {
+            "id": "concept.f10.prazeres-superiores",
+            "term": "Prazeres superiores",
+            "definitionMarkdown": "Prazeres preferidos por quem conhece ambos."
+          },
+          {
+            "id": "concept.f10.prova-mill",
+            "term": "Argumento do desejável",
+            "definitionMarkdown": "Passagem do que se deseja ao que é bom."
+          }
+        ],
+        "examplesMarkdown": "- Quem lê poesia e também joga com prazer, e prefere não abrir mão da primeira: esse é o juiz que Mill invoca.",
+        "reflectionQuestions": [
+          "Qualidade sem quantidade ainda é hedonismo?",
+          "A prova comete uma falácia?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mill.utilitarismo.2-4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mill.utilitarismo.5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.bentham.principles.1-4",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.consequencialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m03.u02.01",
+            "promptMarkdown": "Quem julga a qualidade dos prazeres?",
+            "answerHintMarkdown": "Quem conhece ambos."
+          },
+          {
+            "id": "rp.f10.m03.u02.02",
+            "promptMarkdown": "Que liga justiça à utilidade?",
+            "answerHintMarkdown": "A proteção de direitos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Mill: qualidade, prova e justiça",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 2, 4 e 5.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mill.utilitarismo.2-4",
+              "ref.mill.utilitarismo.5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a prova",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o argumento do cap. 4 em premissas e aponte o passo contestado.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.utilitarismo.2-4",
+              "ref.mill.utilitarismo.5",
+              "ref.bentham.principles.1-4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.utilitarismo.2-4",
+              "ref.mill.utilitarismo.5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.consequencialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m03.u03",
+        "title": "Integridade: a crítica de Williams",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Reconstruir os casos de George e Jim.",
+          "Explicar a objeção da integridade.",
+          "Responder em nome do consequencialista."
+        ],
+        "theoryMarkdown": "### Dois casos\n\n**George**, químico desempregado, recebe oferta num laboratório de armas químicas; se recusar, outro aceitará e trabalhará com mais zelo. **Jim** pode matar um prisioneiro para que os demais dezenove sejam poupados; se recusar, todos morrem.\n\n### A objeção\n\nWilliams não diz simplesmente que Jim não deve atirar. Diz que o utilitarismo trata os **projetos e convicções** do agente como mais uma satisfação na soma e a responsabilidade negativa (pelo que se deixa de impedir) como igual à direta, atacando a **integridade**.\n\n### Respostas\n\nO consequencialista pode responder que o valor da integridade entra no cálculo, ou que preferir as próprias mãos limpas é egoísmo.",
+        "concepts": [
+          {
+            "id": "concept.f10.integridade",
+            "term": "Integridade",
+            "definitionMarkdown": "Relação do agente com os projetos e convicções que orientam a sua vida."
+          },
+          {
+            "id": "concept.f10.responsabilidade-negativa",
+            "term": "Responsabilidade negativa",
+            "definitionMarkdown": "Responder pelo que se permite acontecer, além do que se faz."
+          }
+        ],
+        "examplesMarkdown": "- Recusar um emprego por convicção sabendo que outro o aceitará: o caso pergunta o que essa recusa vale.",
+        "reflectionQuestions": [
+          "Permitir é o mesmo que fazer?",
+          "Mãos limpas são um valor moral?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.williams.critique.integridade",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mill.utilitarismo.2-4",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.consequencialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m03.u03.01",
+            "promptMarkdown": "Que alvo tem a objeção de Williams?",
+            "answerHintMarkdown": "A integridade do agente."
+          },
+          {
+            "id": "rp.f10.m03.u03.02",
+            "promptMarkdown": "O que é responsabilidade negativa?",
+            "answerHintMarkdown": "Pelo que se deixa de impedir."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Integridade: a crítica de Williams",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções indicadas.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.williams.critique.integridade"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u03.t02",
+            "type": "DEBATE",
+            "title": "Debater o caso de Jim",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Apresente a resposta utilitarista, a objeção e a sua posição.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.williams.critique.integridade",
+              "ref.mill.utilitarismo.2-4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c12",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.williams.critique.integridade"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.consequencialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m03.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f10.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

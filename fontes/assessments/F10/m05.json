@@ -1,0 +1,847 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f10",
+  "assessments": [
+    {
+      "id": "asmt.f10.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m05.u01"
+      },
+      "title": "Avaliação — Confúcio: ren e li",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nos *Analectos*, li designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "os ritos e formas de conduta nas relações"
+            },
+            {
+              "id": "b",
+              "text": "a dúvida"
+            },
+            {
+              "id": "c",
+              "text": "a ciência da natureza"
+            },
+            {
+              "id": "d",
+              "text": "o cálculo do prazer"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "12.1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A máxima de 15.24 é formulada:",
+          "options": [
+            {
+              "id": "a",
+              "text": "como maximização"
+            },
+            {
+              "id": "b",
+              "text": "negativamente: não impor o que não se deseja"
+            },
+            {
+              "id": "c",
+              "text": "como mandamento divino"
+            },
+            {
+              "id": "d",
+              "text": "como contrato"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Shu.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para a leitura apresentada, rito e humanidade são independentes e um dispensa o outro.",
+          "answerKey": false,
+          "explanationMarkdown": "Um dá forma ao outro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Aproximar 15.24 da universalização kantiana exige notar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são a mesma frase e teoria"
+            },
+            {
+              "id": "b",
+              "text": "Kant recusa máximas"
+            },
+            {
+              "id": "c",
+              "text": "a máxima parte dos desejos e relações, e Kant de uma lei da razão"
+            },
+            {
+              "id": "d",
+              "text": "Confúcio leu Kant"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Semelhança com diferença de fundamento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m05.u02"
+      },
+      "title": "Avaliação — Mêncio e Xunzi: natureza e cultivo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo da criança à beira do poço serve a Mêncio para mostrar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que a natureza é má"
+            },
+            {
+              "id": "b",
+              "text": "que o medo é a única virtude"
+            },
+            {
+              "id": "c",
+              "text": "uma reação espontânea de compaixão sem cálculo de vantagem"
+            },
+            {
+              "id": "d",
+              "text": "que os ritos são inúteis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "2A6.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Xunzi compara o cultivo a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "endireitar a madeira torta com ferramentas"
+            },
+            {
+              "id": "b",
+              "text": "assinar um pacto"
+            },
+            {
+              "id": "c",
+              "text": "contar prazeres"
+            },
+            {
+              "id": "d",
+              "text": "regar um broto já reto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cap. 23.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Xunzi, os ritos e o estudo são dispensáveis.",
+          "answerKey": false,
+          "explanationMarkdown": "São o meio de formar o bem.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma pergunta que Xunzi tem de responder é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se há poços"
+            },
+            {
+              "id": "b",
+              "text": "por que não há sábios"
+            },
+            {
+              "id": "c",
+              "text": "como provar o cogito"
+            },
+            {
+              "id": "d",
+              "text": "como os sábios criaram os ritos se sua natureza era igual à nossa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ele responde pelo esforço deliberado dos sábios.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m05.u03"
+      },
+      "title": "Avaliação — Ética budista: intenção e sofrimento",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nos versos iniciais do *Dhammapada*, o que vai à frente é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o contrato"
+            },
+            {
+              "id": "b",
+              "text": "o rito"
+            },
+            {
+              "id": "c",
+              "text": "a mente"
+            },
+            {
+              "id": "d",
+              "text": "o resultado externo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "vv. 1–2.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para interromper a hostilidade, o texto propõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "obedecer ao mais forte"
+            },
+            {
+              "id": "b",
+              "text": "retribuir na mesma medida"
+            },
+            {
+              "id": "c",
+              "text": "não responder ao ódio com ódio"
+            },
+            {
+              "id": "d",
+              "text": "calcular o ganho da vingança"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "v. 5.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A conduta correta é alheia ao caminho de cessação do sofrimento.",
+          "answerKey": false,
+          "explanationMarkdown": "Fala, ação e meio de vida fazem parte do caminho óctuplo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O problema que o não eu põe à ética é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se os ritos são antigos"
+            },
+            {
+              "id": "b",
+              "text": "se existem intenções de qualquer tipo"
+            },
+            {
+              "id": "c",
+              "text": "como somar prazeres"
+            },
+            {
+              "id": "d",
+              "text": "o que liga quem agiu a quem colhe o fruto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Responde-se pela continuidade causal.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m05.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m05.u04"
+      },
+      "title": "Avaliação — Śāntideva: trocar-se pelo outro",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m05.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento da igualdade diz que o sofrimento deve ser removido:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a lei mandar"
+            },
+            {
+              "id": "b",
+              "text": "somente quando é meu"
+            },
+            {
+              "id": "c",
+              "text": "por ser sofrimento, seja de quem for"
+            },
+            {
+              "id": "d",
+              "text": "se houver recompensa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cap. 8.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A doutrina do não eu entra no argumento para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "justificar a indiferença"
+            },
+            {
+              "id": "b",
+              "text": "negar que haja dor"
+            },
+            {
+              "id": "c",
+              "text": "tirar o fundamento do privilégio do «meu»"
+            },
+            {
+              "id": "d",
+              "text": "provar uma alma eterna"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A fronteira não é substancial.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O texto conclui que a ausência de eu autoriza ignorar o sofrimento.",
+          "answerKey": false,
+          "explanationMarkdown": "A conclusão é o contrário: socorrer sem privilegiar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se não há sujeitos, fica obscuro quem sofre e por que isso obriga"
+            },
+            {
+              "id": "b",
+              "text": "o sofrimento nunca existe"
+            },
+            {
+              "id": "c",
+              "text": "o capítulo não trata do outro"
+            },
+            {
+              "id": "d",
+              "text": "a compaixão é um silogismo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Dificuldade discutida pelos intérpretes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m05.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m05.u05"
+      },
+      "title": "Avaliação — Ubuntu: Ramose e Gyekye",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m05.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ubuntu, como apresentado, sustenta que a humanidade:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é um atributo privado e isolado"
+            },
+            {
+              "id": "b",
+              "text": "depende de riqueza"
+            },
+            {
+              "id": "c",
+              "text": "se realiza reconhecendo a humanidade dos outros"
+            },
+            {
+              "id": "d",
+              "text": "é só um dado biológico"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sentido ético do termo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O comunitarismo moderado de Gyekye:",
+          "options": [
+            {
+              "id": "a",
+              "text": "afirma a comunidade sem negar escolha e direitos individuais"
+            },
+            {
+              "id": "b",
+              "text": "dissolve o indivíduo"
+            },
+            {
+              "id": "c",
+              "text": "é um utilitarismo"
+            },
+            {
+              "id": "d",
+              "text": "nega qualquer vínculo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Posição intermediária.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "É correto falar de uma única ética africana sem divergências.",
+          "answerKey": false,
+          "explanationMarkdown": "Há tradições e autores distintos em debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u05.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção a éticas comunitárias que a posição moderada procura responder é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a falta de ritos"
+            },
+            {
+              "id": "b",
+              "text": "a impossibilidade de existir comunidade"
+            },
+            {
+              "id": "c",
+              "text": "o risco de sacrificar o indivíduo dissidente"
+            },
+            {
+              "id": "d",
+              "text": "o excesso de imparcialidade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Daí a ênfase nos direitos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m05.u06",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m05.u06"
+      },
+      "title": "Avaliação — Metz: uma teoria moral africana",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m05.u06.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O método de Metz consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "comentar um único texto antigo"
+            },
+            {
+              "id": "b",
+              "text": "deduzir tudo de um axioma lógico"
+            },
+            {
+              "id": "c",
+              "text": "somar prazeres"
+            },
+            {
+              "id": "d",
+              "text": "testar princípios candidatos contra intuições morais"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Estratégia do artigo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u06.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No princípio proposto, o valor central é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o prazer agregado"
+            },
+            {
+              "id": "b",
+              "text": "o dever sem relação"
+            },
+            {
+              "id": "c",
+              "text": "a harmonia, como identificação e solidariedade"
+            },
+            {
+              "id": "d",
+              "text": "a autonomia isolada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Formulação do artigo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u06.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A proposta de Metz encerrou o debate sobre o que é uma ética africana.",
+          "answerKey": false,
+          "explanationMarkdown": "É discutida e criticada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u06.004",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare uma ética deste módulo com uma teoria dos módulos 1 a 4: critério, semelhança, diferença e limite.",
+          "expectedPoints": [
+            "Expõe a primeira com fidelidade.",
+            "Expõe a segunda.",
+            "Compara sob critério.",
+            "Indica o limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f10.m02",
+    "title": "Deontologia",
+    "description": "Boa vontade, lei universal, humanidade e deveres em conflito.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f10.m02.u01",
+        "title": "A boa vontade e o dever",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar por que só a boa vontade é boa sem restrição.",
+          "Distinguir agir por dever de agir conforme o dever.",
+          "Examinar o papel das inclinações."
+        ],
+        "theoryMarkdown": "### Boa sem restrição\n\nNa primeira seção da *Fundamentação*, Kant afirma que talentos e bens podem servir ao mal; só a **boa vontade** é boa sem limitação, e não pelo que realiza.\n\n### Por dever\n\nUm comerciante que não engana o cliente inexperiente por interesse age **conforme** o dever. Tem valor moral a ação feita **por dever**, por respeito à lei.\n\n### Inclinações\n\nKant não diz que quem gosta de ajudar age mal; diz que o valor **moral** se vê no motivo do dever. A leitura contrária é um mal-entendido comum e discutido.",
+        "concepts": [
+          {
+            "id": "concept.f10.boa-vontade",
+            "term": "Boa vontade",
+            "definitionMarkdown": "Vontade boa em si, não pelos resultados."
+          },
+          {
+            "id": "concept.f10.por-dever",
+            "term": "Agir por dever",
+            "definitionMarkdown": "Ter o dever como motivo, e não apenas conformar-se a ele."
+          }
+        ],
+        "examplesMarkdown": "- Devolver uma carteira por medo de ser visto é conforme o dever, não por dever.",
+        "reflectionQuestions": [
+          "Alguém que ajuda com alegria perde valor moral?",
+          "Resultados não contam em nada?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kant.fundamentacao.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.esclarecimento.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.deontologia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m02.u01.01",
+            "promptMarkdown": "O que é bom sem restrição?",
+            "answerHintMarkdown": "A boa vontade."
+          },
+          {
+            "id": "rp.f10.m02.u01.02",
+            "promptMarkdown": "Que diferença há entre conforme e por dever?",
+            "answerHintMarkdown": "O motivo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: A boa vontade e o dever",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a primeira seção.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kant.fundamentacao.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Distinguir os três casos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Dê um exemplo próprio de ação contrária, conforme e por dever.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.fundamentacao.1",
+              "ref.kant.esclarecimento.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.fundamentacao.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.deontologia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m02.u02",
+        "title": "A lei universal",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Enunciar o imperativo categórico.",
+          "Aplicar o teste às máximas.",
+          "Distinguir contradição na concepção e na vontade."
+        ],
+        "theoryMarkdown": "### Imperativos\n\nUm imperativo **hipotético** ordena um meio para um fim que se queira; o **categórico** ordena sem condição. Sua primeira fórmula: age apenas segundo a máxima pela qual possas ao mesmo tempo querer que se torne lei universal.\n\n### Os exemplos\n\nNa falsa promessa, a máxima universalizada destruiria a própria prática de prometer: **contradição na concepção**. No caso de não cultivar talentos ou não ajudar, pode-se conceber o mundo, mas não **querê-lo**.\n\n### Problemas\n\nO resultado depende de como se formula a máxima; máximas muito específicas podem escapar ao teste.",
+        "concepts": [
+          {
+            "id": "concept.f10.imperativo-categorico",
+            "term": "Imperativo categórico",
+            "definitionMarkdown": "Mandamento incondicional da razão prática."
+          },
+          {
+            "id": "concept.f10.universalizacao",
+            "term": "Teste de universalização",
+            "definitionMarkdown": "Verificar se a máxima pode valer como lei para todos."
+          }
+        ],
+        "examplesMarkdown": "- «Prometo sem intenção de cumprir quando me convier»: se todos fizessem isso, ninguém acreditaria em promessas.",
+        "reflectionQuestions": [
+          "Como descrever corretamente uma máxima?",
+          "O teste proíbe apenas o que é autocontraditório?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kant.fundamentacao.2-universal",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.fundamentacao.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.deontologia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m02.u02.01",
+            "promptMarkdown": "Que distingue imperativo hipotético e categórico?",
+            "answerHintMarkdown": "O primeiro é condicional, o segundo não."
+          },
+          {
+            "id": "rp.f10.m02.u02.02",
+            "promptMarkdown": "Que dois tipos de contradição há?",
+            "answerHintMarkdown": "Na concepção e na vontade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: A lei universal",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o trecho indicado da segunda seção.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kant.fundamentacao.2-universal"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Aplicar o teste",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule uma máxima, universalize-a e diga se há contradição e de que tipo.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.fundamentacao.2-universal",
+              "ref.kant.fundamentacao.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.fundamentacao.2-universal"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.deontologia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m02.u03",
+        "title": "Humanidade, autonomia e o direito de mentir",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Enunciar a fórmula da humanidade.",
+          "Explicar a autonomia.",
+          "Avaliar o caso da mentira ao assassino."
+        ],
+        "theoryMarkdown": "### Fim e meio\n\nAge de modo a usar a humanidade, em tua pessoa e na de outros, sempre ao mesmo tempo como **fim** e nunca apenas como meio. Usar alguém como meio não é proibido; usá-lo **apenas** como meio é.\n\n### Autonomia\n\nA vontade é **autônoma** quando se dá a lei que segue; a dignidade, ao contrário do preço, não admite equivalente.\n\n### A mentira\n\nNum ensaio de 1797, Kant sustenta que não é lícito mentir nem ao assassino que procura um amigo. Korsgaard argumenta que a fórmula da universalização, aplicada a quem já age de má-fé, **permite** a mentira, e que as fórmulas exprimem uma teoria ideal que precisa de orientação para situações não ideais.",
+        "concepts": [
+          {
+            "id": "concept.f10.fim-em-si",
+            "term": "Fim em si",
+            "definitionMarkdown": "O que não pode ser tratado apenas como instrumento."
+          },
+          {
+            "id": "concept.f10.autonomia",
+            "term": "Autonomia",
+            "definitionMarkdown": "Vontade que é legisladora da lei a que se submete."
+          }
+        ],
+        "examplesMarkdown": "- Pagar um motorista o usa como meio, mas respeita seu consentimento; enganá-lo para que trabalhe de graça não.",
+        "reflectionQuestions": [
+          "O que conta como tratar apenas como meio?",
+          "É aceitável que uma boa teoria moral proíba essa mentira?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kant.fundamentacao.2-humanidade",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.korsgaard.lying.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.fundamentacao.2-universal",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.deontologia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m02.u03.01",
+            "promptMarkdown": "O que proíbe a fórmula da humanidade?",
+            "answerHintMarkdown": "Usar alguém apenas como meio."
+          },
+          {
+            "id": "rp.f10.m02.u03.02",
+            "promptMarkdown": "Que distingue dignidade e preço?",
+            "answerHintMarkdown": "A dignidade não tem equivalente."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m02.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m02.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Humanidade, autonomia e o direito de mentir",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o trecho sobre humanidade e autonomia e o artigo de Korsgaard.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kant.fundamentacao.2-humanidade",
+              "ref.korsgaard.lying.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u03.t02",
+            "type": "DEBATE",
+            "title": "Debater a mentira ao assassino",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Apresente a posição de Kant, a de Korsgaard e a sua avaliação.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.fundamentacao.2-humanidade",
+              "ref.korsgaard.lying.integral",
+              "ref.kant.fundamentacao.2-universal"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c12",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kant.fundamentacao.2-humanidade",
+              "ref.korsgaard.lying.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.deontologia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m02.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m02.u04",
+        "title": "Deveres em conflito: Ross",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Apresentar os deveres prima facie.",
+          "Distinguir dever prima facie de dever efetivo.",
+          "Comparar com Kant."
+        ],
+        "theoryMarkdown": "### Vários deveres\n\nRoss recusa que um só princípio dê conta do que é correto. Há deveres **prima facie**: fidelidade, reparação, gratidão, justiça, beneficência, aperfeiçoamento e não maleficência.\n\n### Pesar\n\nCada um conta, mas o **dever efetivo** num caso depende de qual pesa mais ali. Não há regra de ordenação completa: é preciso juízo.\n\n### Conhecimento\n\nRoss sustenta que os deveres prima facie são evidentes a uma mente madura; o que devemos fazer no caso é opinião mais ou menos provável.",
+        "concepts": [
+          {
+            "id": "concept.f10.prima-facie",
+            "term": "Dever prima facie",
+            "definitionMarkdown": "Consideração que obriga, salvo se superada por outra mais forte."
+          },
+          {
+            "id": "concept.f10.dever-efetivo",
+            "term": "Dever efetivo",
+            "definitionMarkdown": "O que se deve fazer, pesadas todas as considerações."
+          }
+        ],
+        "examplesMarkdown": "- Prometi almoçar com alguém e encontro um ferido na rua: a promessa conta, mas é superada.",
+        "reflectionQuestions": [
+          "Sem ordem entre os deveres, há teoria?",
+          "A promessa superada deixa algum resto?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.ross.right.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.fundamentacao.2-universal",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.deontologia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m02.u04.01",
+            "promptMarkdown": "O que é um dever prima facie?",
+            "answerHintMarkdown": "Um que obriga salvo superação."
+          },
+          {
+            "id": "rp.f10.m02.u04.02",
+            "promptMarkdown": "Há ordem fixa entre eles?",
+            "answerHintMarkdown": "Não; pesa-se no caso."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m02.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m02.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Deveres em conflito: Ross",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 2.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ross.right.2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u04.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Ross e Kant",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare os dois quanto ao número de princípios e ao tratamento de conflitos.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ross.right.2",
+              "ref.kant.fundamentacao.2-universal"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ross.right.2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.deontologia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m02.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f10.m02.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m02.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

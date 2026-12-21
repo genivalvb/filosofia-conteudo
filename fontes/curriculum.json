@@ -4,7 +4,7 @@
   "course": {
     "id": "course.jornada",
     "title": "Filosofia — Jornada do Pensamento",
-    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03, F04 e F08).",
+    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03, F04, F08 e F10).",
     "disclaimer": "Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."
   },
   "axes": [
@@ -30,9 +30,10 @@
       "sequence": 3,
       "disciplineIds": [
         "disc.f07",
-        "disc.f08"
+        "disc.f08",
+        "disc.f10"
       ],
-      "reviewStatus": "APPROVED"
+      "reviewStatus": "IN_REVIEW"
     }
   ],
   "competencies": [
@@ -165,9 +166,24 @@
     "disc.f02",
     "disc.f03",
     "disc.f04",
-    "disc.f08"
+    "disc.f08",
+    "disc.f10"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f10.from-f02",
+      "subjectId": "disc.f10",
+      "requiresId": "disc.f02",
+      "strength": "STRONG",
+      "rationale": "A ética das virtudes supõe a filosofia antiga (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f10.from-f07",
+      "subjectId": "disc.f10",
+      "requiresId": "disc.f07",
+      "strength": "RECOMMENDED",
+      "rationale": "A argumentação ética supõe a lógica (CURRICULUM §4)."
+    },
     {
       "id": "prq.f08.from-f07",
       "subjectId": "disc.f08",

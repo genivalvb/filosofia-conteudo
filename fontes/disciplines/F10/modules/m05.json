@@ -1,0 +1,1332 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f10.m05",
+    "title": "Éticas confuciana, budista e ubuntu",
+    "description": "Confúcio, Mêncio, Xunzi, o budismo, Śāntideva, Ramose, Gyekye e Metz.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f10.m05.u01",
+        "title": "Confúcio: ren e li",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar ren e li.",
+          "Relacionar rito e humanidade.",
+          "Examinar a reciprocidade."
+        ],
+        "theoryMarkdown": "### Humanidade e rito\n\nNos *Analectos*, **ren** (benevolência, humanidade) é a virtude central; **li** são os ritos e modos de conduta. Vencer a si e voltar aos ritos é ren (12.1).\n\n### Reciprocidade\n\nA palavra que pode guiar a vida toda é *shu*: o que não desejas para ti, não imponhas a outros (15.24). Quem quer firmar-se ajuda outros a firmar-se (6.30).\n\n### Forma e sentido\n\nRito sem humanidade é vazio; humanidade sem forma não se realiza nas relações.",
+        "concepts": [
+          {
+            "id": "concept.f10.ren",
+            "term": "Ren",
+            "definitionMarkdown": "Humanidade, benevolência."
+          },
+          {
+            "id": "concept.f10.li",
+            "term": "Li",
+            "definitionMarkdown": "Ritos e formas de conduta que ordenam as relações."
+          }
+        ],
+        "examplesMarkdown": "- Cumprimentar um mais velho do modo apropriado exprime respeito e também o cultiva.",
+        "reflectionQuestions": [
+          "O rito pode ser criticado a partir de ren?",
+          "A reciprocidade basta como regra?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.confucio.analectos.ren-li",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.confucio.analectos.f02",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.chinesa.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m05.u01.01",
+            "promptMarkdown": "O que é ren?",
+            "answerHintMarkdown": "Humanidade, benevolência."
+          },
+          {
+            "id": "rp.f10.m05.u01.02",
+            "promptMarkdown": "Qual a máxima de reciprocidade?",
+            "answerHintMarkdown": "Não impor o que não se deseja."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Confúcio: ren e li",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as passagens indicadas.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.confucio.analectos.ren-li"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u01.t02",
+            "type": "COMPARISON",
+            "title": "Comparar reciprocidade e universalização",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare 15.24 com a fórmula de Kant, sem confundi-las.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.confucio.analectos.ren-li",
+              "ref.confucio.analectos.f02"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.confucio.analectos.ren-li"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.chinesa.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m05.u02",
+        "title": "Mêncio e Xunzi: natureza e cultivo",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Contrastar as teses sobre a natureza humana.",
+          "Reconstruir um argumento de cada.",
+          "Relacionar com educação."
+        ],
+        "theoryMarkdown": "### Brotos\n\nMêncio vê em nós **quatro brotos** (compaixão, vergonha, deferência, juízo), mostrados pela reação diante da criança à beira do poço. Cultivar é deixá-los crescer (2A6, 6A).\n\n### Esforço\n\nXunzi afirma que a natureza é **má** no sentido de que, deixada a si, leva à disputa; o bem vem do **artifício**, do estudo e dos ritos, como a madeira torta que se endireita (cap. 23).\n\n### O acordo\n\nAmbos pedem cultivo; diferem sobre de onde parte.",
+        "concepts": [
+          {
+            "id": "concept.f10.quatro-brotos",
+            "term": "Quatro brotos",
+            "definitionMarkdown": "Disposições iniciais para as virtudes."
+          },
+          {
+            "id": "concept.f10.artificio",
+            "term": "Artifício (wei)",
+            "definitionMarkdown": "O que se adquire por esforço, em contraste com o natural."
+          }
+        ],
+        "examplesMarkdown": "- Um hábito de partilhar pode ser visto como florescimento de uma inclinação ou como correção dela.",
+        "reflectionQuestions": [
+          "Uma reação de alarme prova bondade?",
+          "Quem criou os ritos, se a natureza é má?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mengzi.2a6-6a",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.xunzi.23",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.etica-nicomaco.2-virtude",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.chinesa.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m05.u02.01",
+            "promptMarkdown": "Que são os quatro brotos?",
+            "answerHintMarkdown": "Inícios das virtudes."
+          },
+          {
+            "id": "rp.f10.m05.u02.02",
+            "promptMarkdown": "De onde vem o bem para Xunzi?",
+            "answerHintMarkdown": "Do artifício: estudo e ritos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Mêncio e Xunzi: natureza e cultivo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os trechos de Mêncio e o capítulo 23 de Xunzi.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mengzi.2a6-6a",
+              "ref.xunzi.23"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u02.t02",
+            "type": "DEBATE",
+            "title": "Debater a natureza humana",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Um argumento forte para cada lado e a sua posição.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mengzi.2a6-6a",
+              "ref.xunzi.23",
+              "ref.aristoteles.etica-nicomaco.2-virtude"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c12",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mengzi.2a6-6a",
+              "ref.xunzi.23"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.chinesa.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m05.u03",
+        "title": "Ética budista: intenção e sofrimento",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar o peso da intenção.",
+          "Relacionar ética e cessação do sofrimento.",
+          "Comparar com o dever."
+        ],
+        "theoryMarkdown": "### A mente vai à frente\n\nOs primeiros versos do *Dhammapada* afirmam que a mente precede os estados: quem fala ou age com mente impura é seguido pelo sofrimento; com mente clara, pela felicidade. O ódio não cessa pelo ódio, mas pelo não ódio.\n\n### O caminho\n\nA conduta faz parte do caminho óctuplo (F02): fala, ação e meio de vida corretos, junto de intenção, esforço e atenção.\n\n### Sem um eu fixo\n\nA doutrina do não eu (F02) levanta a pergunta: quem é responsável? A tradição responde pela continuidade causal.",
+        "concepts": [
+          {
+            "id": "concept.f10.intencao-cetana",
+            "term": "Intenção",
+            "definitionMarkdown": "O querer que qualifica a ação e seus frutos."
+          },
+          {
+            "id": "concept.f10.nao-odio",
+            "term": "Não ódio",
+            "definitionMarkdown": "Resposta que interrompe o ciclo da hostilidade."
+          }
+        ],
+        "examplesMarkdown": "- Ferir alguém por descuido e ferir com raiva têm pesos diferentes nessa ética.",
+        "reflectionQuestions": [
+          "Basta a boa intenção?",
+          "Responsabilidade sem eu permanente é possível?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.dhammapada.1-20",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sutta.sn56-11",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sutta.sn22-59",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.budista.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m05.u03.01",
+            "promptMarkdown": "O que precede os estados, no Dhammapada?",
+            "answerHintMarkdown": "A mente."
+          },
+          {
+            "id": "rp.f10.m05.u03.02",
+            "promptMarkdown": "Como cessa o ódio?",
+            "answerHintMarkdown": "Pelo não ódio."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ética budista: intenção e sofrimento",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os versos 1–20 e o discurso SN 56.11.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.dhammapada.1-20",
+              "ref.sutta.sn56-11"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u03.t02",
+            "type": "REFLECTION",
+            "title": "Examinar intenção e resultado",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Analise um caso em que intenção e resultado divergem.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.dhammapada.1-20",
+              "ref.sutta.sn56-11",
+              "ref.sutta.sn22-59"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.dhammapada.1-20",
+              "ref.sutta.sn56-11"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.budista.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m05.u04",
+        "title": "Śāntideva: trocar-se pelo outro",
+        "level": 3,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Reconstruir o argumento da igualdade.",
+          "Explicar a troca de si e do outro.",
+          "Avaliar o argumento."
+        ],
+        "theoryMarkdown": "### Igualdade\n\nNo capítulo 8 do *Bodhicaryāvatāra*, Śāntideva argumenta: eu e os outros queremos igualmente a felicidade e não queremos sofrer; por que proteger só a mim? **O sofrimento deve ser eliminado porque é sofrimento**, não porque é meu.\n\n### Sem dono\n\nSe não há um eu substancial, a fronteira que privilegia «o meu» perde fundamento.\n\n### Troca\n\nO praticante exercita pôr o outro no lugar de si. Discute-se se o argumento prova a imparcialidade ou pressupõe compaixão.",
+        "concepts": [
+          {
+            "id": "concept.f10.igualdade-si-outro",
+            "term": "Igualdade de si e outro",
+            "definitionMarkdown": "Não há razão para privilegiar o próprio sofrimento."
+          },
+          {
+            "id": "concept.f10.troca",
+            "term": "Troca de si pelo outro",
+            "definitionMarkdown": "Exercício de tomar o lugar do outro."
+          }
+        ],
+        "examplesMarkdown": "- A mão protege o pé que dói, embora não sinta a dor dele: imagem usada no texto.",
+        "reflectionQuestions": [
+          "Se não há eu, ainda há outros?",
+          "A imparcialidade pode ser exigida de todos?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.santideva.bodhi.8",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.dhammapada.1-20",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.budista.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m05.u04.01",
+            "promptMarkdown": "Por que eliminar o sofrimento alheio?",
+            "answerHintMarkdown": "Porque é sofrimento, como o meu."
+          },
+          {
+            "id": "rp.f10.m05.u04.02",
+            "promptMarkdown": "Que exercício se propõe?",
+            "answerHintMarkdown": "A troca de si pelo outro."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m05.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m05.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Śāntideva: trocar-se pelo outro",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os versos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.santideva.bodhi.8"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento da igualdade",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Premissas, conclusão e a premissa mais discutível.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.santideva.bodhi.8",
+              "ref.dhammapada.1-20"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.santideva.bodhi.8"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.budista.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m05.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m05.u05",
+        "title": "Ubuntu: Ramose e Gyekye",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Apresentar o ubuntu como ideia ética.",
+          "Explicar pessoa e comunidade.",
+          "Examinar a relação entre indivíduo e comunidade."
+        ],
+        "theoryMarkdown": "### Humanidade partilhada\n\nA expressão nguni muitas vezes citada, *umuntu ngumuntu ngabantu*, diz que uma pessoa é pessoa por meio de outras pessoas. **Ramose** faz do **ubuntu** o centro de uma filosofia em que ser humano é afirmar a humanidade reconhecendo a dos outros.\n\n### Comunidade e direitos\n\n**Gyekye**, a partir da experiência akan, defende um **comunitarismo moderado**: a comunidade é constitutiva, mas a pessoa conserva capacidade de escolha e direitos.\n\n### Cuidado\n\nNão há uma única «ética africana»; são tradições e autores distintos, com debates entre si.",
+        "concepts": [
+          {
+            "id": "concept.f10.ubuntu",
+            "term": "Ubuntu",
+            "definitionMarkdown": "Humanidade que se realiza no reconhecimento mútuo."
+          },
+          {
+            "id": "concept.f10.comunitarismo-moderado",
+            "term": "Comunitarismo moderado",
+            "definitionMarkdown": "Comunidade constitutiva sem anular o indivíduo."
+          }
+        ],
+        "examplesMarkdown": "- Acolher um estranho na refeição comum é, nessa ética, um modo de ser pessoa, não só um favor.",
+        "reflectionQuestions": [
+          "O que protege o dissidente numa ética comunitária?",
+          "Ubuntu pode orientar instituições?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.ramose.ubuntu.ubuntu",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.gyekye.tradition.comunidade",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.etica-nicomaco.8-amizade",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.africana.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m05.u05.01",
+            "promptMarkdown": "Que diz a expressão citada?",
+            "answerHintMarkdown": "Pessoa se é por meio de outras."
+          },
+          {
+            "id": "rp.f10.m05.u05.02",
+            "promptMarkdown": "Qual a posição de Gyekye?",
+            "answerHintMarkdown": "Comunitarismo moderado."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m05.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m05.u05.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ubuntu: Ramose e Gyekye",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ramose.ubuntu.ubuntu",
+              "ref.gyekye.tradition.comunidade"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u05.t02",
+            "type": "COMPARISON",
+            "title": "Comparar duas relações entre pessoa e comunidade",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare Ramose e Gyekye, indicando o que cada um protege.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ramose.ubuntu.ubuntu",
+              "ref.gyekye.tradition.comunidade",
+              "ref.aristoteles.etica-nicomaco.8-amizade"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u05.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ramose.ubuntu.ubuntu",
+              "ref.gyekye.tradition.comunidade"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u05.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.africana.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u05.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m05.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f10.m05.u06",
+        "title": "Metz: uma teoria moral africana",
+        "level": 3,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Reconstruir o método de Metz.",
+          "Enunciar o princípio proposto.",
+          "Avaliar críticas."
+        ],
+        "theoryMarkdown": "### Método\n\nMetz procura, a partir de intuições que julga frequentes em sociedades africanas, um **princípio geral** de ação correta, comparável ao utilitarista ou kantiano, testando candidatos contra elas.\n\n### Proposta\n\nUma ação é certa na medida em que produz **harmonia** e reduz a discórdia; errada na medida em que não desenvolve a comunidade, entendida como identificar-se com os outros e ser solidário com eles.\n\n### Debate\n\nCríticos discutem se a escolha das intuições é representativa e se um princípio único trai o caráter das tradições; Ramose é um crítico da reconstrução analítica.",
+        "concepts": [
+          {
+            "id": "concept.f10.harmonia",
+            "term": "Harmonia",
+            "definitionMarkdown": "Relação de identificação e solidariedade, na proposta de Metz."
+          },
+          {
+            "id": "concept.f10.metodo-intuicoes",
+            "term": "Método das intuições",
+            "definitionMarkdown": "Testar princípios contra juízos considerados."
+          }
+        ],
+        "examplesMarkdown": "- Decidir por consenso após ouvir todos ilustra o valor dado à harmonia; o voto apertado pode preservá-la menos.",
+        "reflectionQuestions": [
+          "Intuições de quem?",
+          "Harmonia pode exigir silenciar injustiças?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.metz.toward.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ramose.ubuntu.ubuntu",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.scanlon.owe.4-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.africana.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f10.m05.u06.01",
+            "promptMarkdown": "O que Metz procura?",
+            "answerHintMarkdown": "Um princípio geral de ação correta."
+          },
+          {
+            "id": "rp.f10.m05.u06.02",
+            "promptMarkdown": "Que valor central propõe?",
+            "answerHintMarkdown": "Harmonia/comunidade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f10.m05.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f10.m05.u06.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Metz: uma teoria moral africana",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.metz.toward.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u06.t02",
+            "type": "DEBATE",
+            "title": "Debater a teorização",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Um argumento pelo princípio único e um contra.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.metz.toward.integral",
+              "ref.ramose.ubuntu.ubuntu",
+              "ref.scanlon.owe.4-5"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c12",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u06.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.metz.toward.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u06.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.africana.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f10.m05.u06.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f10.m05.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f10.m05.u06"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

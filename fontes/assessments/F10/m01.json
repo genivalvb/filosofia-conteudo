@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f10",
+  "assessments": [
+    {
+      "id": "asmt.f10.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m01.u01"
+      },
+      "title": "Avaliação — Virtude, hábito e meio-termo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Aristóteles, a virtude moral:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nasce completa em cada pessoa"
+            },
+            {
+              "id": "b",
+              "text": "é um sentimento passageiro"
+            },
+            {
+              "id": "c",
+              "text": "adquire-se pelo hábito de agir de certo modo"
+            },
+            {
+              "id": "d",
+              "text": "é um conhecimento teórico apenas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Livro II, 1: tornamo-nos justos praticando atos justos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O meio-termo da virtude é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que a maioria faz"
+            },
+            {
+              "id": "b",
+              "text": "a média aritmética entre dois extremos"
+            },
+            {
+              "id": "c",
+              "text": "sempre a ação menos intensa"
+            },
+            {
+              "id": "d",
+              "text": "relativo a nós e às circunstâncias, fixado pela razão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Livro II, 6: não é o meio da coisa, mas o relativo a nós.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Aristóteles, toda ação, inclusive o assassinato, admite um meio virtuoso.",
+          "answerKey": false,
+          "explanationMarkdown": "Há ações e paixões cujo nome já implica o mal (II, 6).",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Para ser justo é preciso agir justamente; para agir justamente é preciso ser justo.» Aristóteles desfaz o círculo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusando o hábito"
+            },
+            {
+              "id": "b",
+              "text": "distinguindo fazer um ato justo de fazê-lo como o faz a pessoa justa"
+            },
+            {
+              "id": "c",
+              "text": "dizendo que a justiça é inata"
+            },
+            {
+              "id": "d",
+              "text": "negando que existam atos justos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "II, 4: o ato pode ser justo antes de o agente ter a disposição firme.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m01.u02"
+      },
+      "title": "Avaliação — Sabedoria prática e amizade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A sabedoria prática difere da técnica porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa experiência"
+            },
+            {
+              "id": "b",
+              "text": "é igual à esperteza"
+            },
+            {
+              "id": "c",
+              "text": "o seu fim é o próprio agir bem, não um produto separado"
+            },
+            {
+              "id": "d",
+              "text": "trata só de objetos eternos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "VI, 5: a boa ação é ela mesma o fim.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A esperteza sem virtude é insuficiente porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é involuntária"
+            },
+            {
+              "id": "b",
+              "text": "pode alcançar com eficiência fins maus"
+            },
+            {
+              "id": "c",
+              "text": "nunca alcança fim algum"
+            },
+            {
+              "id": "d",
+              "text": "é uma ciência teórica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "VI, 12: a habilidade é louvável se o alvo é nobre.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Na amizade por utilidade, o amigo é querido por si mesmo.",
+          "answerKey": false,
+          "explanationMarkdown": "É querido pelo proveito que traz (VIII, 3).",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um jovem pode ser excelente matemático, mas raramente prudente, porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a matemática é inútil"
+            },
+            {
+              "id": "b",
+              "text": "a prudência é inata aos velhos"
+            },
+            {
+              "id": "c",
+              "text": "o jovem não delibera nunca"
+            },
+            {
+              "id": "d",
+              "text": "a prudência exige experiência dos particulares"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "VI, 8: o particular se conhece pela experiência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m01.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m01.u03"
+      },
+      "title": "Avaliação — O retorno das virtudes: Anscombe e Hursthouse",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m01.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento de Anscombe sobre «obrigação moral» é que o conceito:",
+          "options": [
+            {
+              "id": "a",
+              "text": "depende de uma ideia de lei que muitos já não sustentam"
+            },
+            {
+              "id": "b",
+              "text": "foi criado por Aristóteles"
+            },
+            {
+              "id": "c",
+              "text": "é idêntico a utilidade"
+            },
+            {
+              "id": "d",
+              "text": "é claro e não precisa de análise"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Anscombe liga o sentido especial de «dever» a uma concepção legalista da ética.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Hursthouse, uma ação é correta quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é a que o agente deseja"
+            },
+            {
+              "id": "b",
+              "text": "maximiza a soma do prazer"
+            },
+            {
+              "id": "c",
+              "text": "é o que a pessoa virtuosa faria, conforme o seu caráter, nas circunstâncias"
+            },
+            {
+              "id": "d",
+              "text": "pode ser universalizada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Critério proposto no capítulo sobre ação correta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Hursthouse sustenta que as virtudes e os vícios não podem gerar regra alguma.",
+          "answerKey": false,
+          "explanationMarkdown": "Cada virtude e vício gera prescrições, como «seja honesto».",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem responde «as outras teorias também exigem juízo para aplicar regras»:",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostra que a objeção é autocontraditória"
+            },
+            {
+              "id": "b",
+              "text": "rebate a objeção em parte, sem provar que o critério basta"
+            },
+            {
+              "id": "c",
+              "text": "abandona as virtudes"
+            },
+            {
+              "id": "d",
+              "text": "prova o utilitarismo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A resposta reduz a assimetria entre teorias, mas não fecha a questão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f10.m01.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f10.m01.u04"
+      },
+      "title": "Avaliação — A ética do cuidado",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f10.m01.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Gilligan contesta leituras que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "tratavam respostas voltadas a relações como estágio inferior"
+            },
+            {
+              "id": "b",
+              "text": "defendiam o cuidado acima de tudo"
+            },
+            {
+              "id": "c",
+              "text": "recusavam toda regra"
+            },
+            {
+              "id": "d",
+              "text": "negavam o desenvolvimento moral"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cap. 1: o critério adotado rebaixava um modo de pensar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u04.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A autora afirma que a voz do cuidado se define exclusivamente pelo sexo de quem fala.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela diz distingui-la pelo tema e não pelo gênero.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A perspectiva do cuidado dá peso principal a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "universalização de máximas"
+            },
+            {
+              "id": "b",
+              "text": "o acaso"
+            },
+            {
+              "id": "c",
+              "text": "necessidades concretas e à manutenção de relações"
+            },
+            {
+              "id": "d",
+              "text": "cálculo da soma de prazeres"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o foco que a distingue da linguagem de direitos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u04.004",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a ética das virtudes (Aristóteles ou Hursthouse) com a perspectiva do cuidado: o que cada uma pergunta diante de um caso, onde convergem, onde divergem e um limite da comparação.",
+          "expectedPoints": [
+            "Expõe a ética das virtudes com fidelidade.",
+            "Expõe o cuidado com fidelidade.",
+            "Compara num caso.",
+            "Indica um limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
