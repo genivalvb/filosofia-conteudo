@@ -54,7 +54,7 @@ a01=A(uid,"Avaliação — Os sofistas",[
  SC(uid,2,"No *Teeteto* (151e–152c), o homem-medida é interpretado como:",["Todos os homens têm a mesma medida","As coisas são para cada um como lhe aparecem","O homem é o mais importante dos seres","A medida das coisas é a lei da cidade"],"b","O exemplo do vento.",["c03"],("INTERPRETATION",)),
  SC(uid,3,"A estrutura do argumento do *Elogio de Helena* é:",["Analogia","Argumento por casos que esgotam as causas possíveis","Indução","Apelo à autoridade"],"b","Em cada caso, Helena não é culpada.",["c05"],("ARGUMENTATION",)),
  TF(uid,4,"Em B4, Protágoras afirma saber que os deuses não existem.",False,"Diz que não pode saber nem se existem nem se não existem.",["c03"],("INTERPRETATION",)),
- SC(uid,5,"Por que a imagem tradicional dos sofistas exige cautela?",["Porque eles não existiram","Porque vem em grande parte de Platão, seu adversário","Porque eles eram todos atenienses","Não exige cautela"],"b","Distinguir a polêmica do pensamento reconstruído.",["c01","c03"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"Por que a imagem tradicional dos sofistas exige cautela?",["Porque os fragmentos dos sofistas mostram que todos eram céticos radicais","Porque vem em grande parte de Platão, seu adversário","Porque Aristóteles os elogia sem reservas","Porque os sofistas não cobravam pelas aulas"],"b","Distinguir a polêmica do pensamento reconstruído.",["c01","c03"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u02
 uid=MOD+".u02"
 u02=U(MOD,2,"Sócrates e o exame: o Laques",1,
@@ -84,7 +84,7 @@ No *Laques*, dois pais perguntam se os filhos devem aprender a lutar de armadura
  ("aporia-socratica","Aporia","Impasse a que chega o exame quando nenhuma definição resiste.")],
 r"""
 - Pergunte «o que é um bom professor?» e receba «aquele que explica bem matemática». É um exemplo, não uma definição: um bom professor de piano também é bom professor.
-- Uma pessoa que mergulha num poço sabendo nadar muito bem parece menos corajosa do que quem mergulha sem saber, mas não parece mais sensata. É o tipo de dificuldade que embaraça Laques.
+- Quem mergulha num poço sabendo nadar é mais sensato, mas parece menos corajoso do que quem mergulha sem saber (193c). Então a coragem não pode ser só firmeza sensata: é a dificuldade que embaraça Laques.
 """,
 ["Por que um exemplo não basta como definição?",
  "A aporia é um fracasso ou um resultado?",
@@ -105,7 +105,7 @@ r"""
  45,[],"Diálogo registrado.","Uso ativo do método.",["c04","c13"],RS("OWN_IDEA")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista.","Verificar a compreensão do método socrático.","- Faça a avaliação depois das atividades.",40,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
 a02=A(uid,"Avaliação — Sócrates e o Laques",[
- SC(uid,1,"Por que a primeira resposta de Laques não serve como definição?",["Porque é falsa em todos os casos","Porque dá um exemplo de coragem, e não o que todos os casos têm em comum","Porque Laques era covarde","Porque fala de guerra"],"b","Sócrates pede o que é comum a todos os casos.",["c03","c04"],("INTERPRETATION",)),
+ SC(uid,1,"Por que a primeira resposta de Laques não serve como definição?",["Porque é falsa em todos os casos","Porque dá um exemplo de coragem, e não o que todos os casos têm em comum","Porque define a coragem pela ignorância do perigo","Porque fala de guerra"],"b","Sócrates pede o que é comum a todos os casos.",["c03","c04"],("INTERPRETATION",)),
  SC(uid,2,"O problema socrático é:",["Saber se Sócrates foi culpado","A dificuldade de reconstruir o Sócrates histórico a partir de fontes diversas","O paradoxo de Mênon","A teoria das Formas"],"b","Sócrates nada escreveu.",["c01"],("KNOWLEDGE",)),
  TF(uid,3,"O *Laques* termina com uma definição de coragem aceita por todos.",False,"Termina em aporia.",["c03"],("KNOWLEDGE",)),
  SC(uid,4,"Segundo Sócrates, se a coragem for conhecimento do temível, ela se torna:",["Uma parte da virtude","O conhecimento de todos os bens e males, a virtude inteira","Uma opinião","Força física"],"b","198a–199e.",["c03","c05"],("ARGUMENTATION",)),

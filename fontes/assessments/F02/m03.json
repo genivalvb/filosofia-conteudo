@@ -391,7 +391,7 @@
         {
           "id": "q.f02.m03.u03.001",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "No exemplo da criança à beira do poço (2A6), a compaixão que sentimos não vem:",
+          "promptMarkdown": "No exemplo da criança à beira do poço (2A6), a compaixão que sentimos **não** vem:",
           "options": [
             {
               "id": "a",
@@ -860,6 +860,42 @@
           "reviewStatus": "IN_REVIEW"
         },
         {
+          "id": "q.f02.m03.u05.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na síntese atribuída a Han Fei, o governante deve manter-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Visível e próximo dos ministros, guiando-os pelo exemplo"
+            },
+            {
+              "id": "b",
+              "text": "Discreto e impenetrável, controlando os ministros pela correspondência entre nome e desempenho"
+            },
+            {
+              "id": "c",
+              "text": "Fiel aos ritos dos reis antigos"
+            },
+            {
+              "id": "d",
+              "text": "Ausente, entregando o poder aos letrados"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Cap. 5 (o caminho do governante).",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
           "id": "q.f02.m03.u05.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "Para Han Fei, um bom sistema de governo depende da virtude excepcional do governante.",
@@ -876,14 +912,14 @@
           "reviewStatus": "IN_REVIEW"
         },
         {
-          "id": "q.f02.m03.u05.004",
+          "id": "q.f02.m03.u05.005",
           "type": "AUTHOR_COMPARISON",
-          "promptMarkdown": "Compare a concepção de governo de Confúcio (*Analectos* 2.1, 2.3, 13.3) com a de Han Fei (caps. 5 e 49). Trate da natureza humana pressuposta, dos meios de governo e do papel da tradição, e avalie uma força e uma fraqueza de cada posição.",
+          "promptMarkdown": "Compare a concepção de governo de Confúcio (*Analectos* 2.1, 2.3, 13.3) com a de Han Fei (caps. 5 e 49). Trate da natureza humana pressuposta, dos meios de governo e do papel da tradição, e aponte as semelhanças e diferenças que importam para o problema do governo.",
           "expectedPoints": [
             "Apresenta com fidelidade a posição de Confúcio, com localizadores.",
             "Apresenta com fidelidade a posição de Han Fei (fa, shu, shi; crítica aos antigos).",
             "Compara os três aspectos pedidos.",
-            "Avalia com argumentos uma força e uma fraqueza de cada posição, sem tomar uma como medida da outra."
+            "Aponta semelhanças e diferenças que importam para o problema do governo, sem tomar uma posição como medida da outra."
           ],
           "rubricId": "rub.comparacao",
           "explanationMarkdown": "Qualquer avaliação pode obter o nível máximo; avalia-se a fidelidade e a argumentação.",
@@ -897,7 +933,7 @@
             "comp.c12"
           ],
           "neutralityChecked": false,
-          "sequence": 4,
+          "sequence": 5,
           "reviewStatus": "IN_REVIEW"
         }
       ]

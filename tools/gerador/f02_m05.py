@@ -194,7 +194,7 @@ u04=U(MOD,4,"República IV: as três partes da alma",2,
 r"""
 ### Da cidade à alma
 
-Na *República*, Sócrates procura a justiça primeiro na cidade, onde estaria «em letras maiores», e depois na alma (434d–435c). A cidade justa tem três grupos: governantes, auxiliares (guardiões) e produtores. A pergunta é se a alma também tem três partes.
+Na *República*, Sócrates procura a justiça primeiro na cidade, onde estaria «em letras maiores» (imagem introduzida em II 368c–369a e retomada em 434d–435a), e depois na alma. A cidade justa tem três grupos: governantes, auxiliares (guardiões) e produtores. A pergunta é se a alma também tem três partes.
 
 ### O princípio dos opostos
 
@@ -304,7 +304,7 @@ r"""
  "- Faça uma tabela que relacione as etapas da Caverna com as seções da Linha e diga onde a correspondência parece forçada.\n- Registre no caderno como nota.",
  60,["ref.platao.republica.6-7"],"Interpretação registrada.","Interpretação fundamentada.",["c03","c07"],RS("NOTE"),pre(uid,2,"Pressupõe o desenho da Linha.")),
  T(uid,4,"RESEARCH","Pesquisar a filosofia como conversão","Leitura secundária sobre educação e conversão em Platão.","Relacionar o texto a uma interpretação secundária.",
- "- Na obra de Hadot sobre a filosofia antiga, localize a discussão de Platão e resuma em meia página como ele entende a filosofia como modo de vida e conversão.\n- Compare com 518b–d e indique, com localizadores, o que é do texto e o que é do intérprete.\n- Registre no caderno como nota.",
+ "- Na obra de Hadot sobre a filosofia antiga, localize pelo sumário o capítulo dedicado a Platão e à Academia e resuma em meia página como ele entende a filosofia como modo de vida e conversão.\n- Compare com 518b–d e indique, com localizadores, o que é do texto e o que é do intérprete.\n- Registre no caderno como nota.",
  60,["ref.hadot.filosofia-antiga.integral","ref.platao.republica.7-518-521"],"Pesquisa registrada.","Uso crítico de fonte secundária.",["c03","c01"],RS("NOTE"),pre(uid,3,"Pressupõe a interpretação.")),
  T(uid,5,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista com interpretação de texto.","Verificar a interpretação.","- Faça a avaliação depois das atividades.",60,[],"Avaliação da unidade enviada.","Evidência de interpretação.",["c03","c04"],{"assessmentId":"asmt."+uid},pre(uid,3,"A avaliação pressupõe a interpretação."))])
 a05=A(uid,"Avaliação — Sol, Linha e Caverna",[
@@ -341,10 +341,10 @@ Sócrates objeta (202e–206b): ou a sílaba é a soma das letras, e então conh
 Por fim, examinam-se três sentidos de lógos (206c–210a):
 
 1. Exprimir o pensamento em palavras. Todos que não são mudos o fazem; não distingue conhecimento de opinião verdadeira.
-2. Enumerar os elementos. Quem diz que um carro tem rodas, eixo e caixa tem opinião verdadeira; quem enumera as cem peças (como diz Hesíodo) tem lógos. Mas alguém pode enumerar corretamente por acaso.
+2. Enumerar os elementos. Quem diz que um carro tem rodas, eixo e caixa tem opinião verdadeira; quem enumera as cem peças (como diz Hesíodo) tem lógos. Mas alguém pode enumerar certo as letras de uma sílaba numa palavra e errar a mesma sílaba em outra: quem escreve corretamente «Te» em «Teeteto» e o erra em «Teodoro» tem opinião verdadeira com enumeração, sem conhecimento (207d–208b).
 3. Indicar a marca que distingue a coisa de todas as outras. Mas, se a opinião verdadeira sobre Teeteto já precisa incluir o que o distingue, acrescentar a marca nada acrescenta; e se lógos for **conhecer** a diferença, a definição se torna circular (209a–210a).
 
-O diálogo termina em aporia (210a–b). Sócrates diz que Teeteto ao menos sabe agora que não sabe, e sai para responder à acusação de Meleto (210d). Discute-se se a aporia é real ou se Platão pressupõe as Formas, que não aparecem nesta parte do diálogo.
+O diálogo termina em aporia (210a–b). Sócrates diz que Teeteto ao menos sabe agora que não sabe, e sai para responder à acusação de Meleto (210d, logo depois do trecho indicado). Discute-se se a aporia é real ou se Platão pressupõe as Formas, que não aparecem nesta parte do diálogo.
 """,
 [("conhecimento-percepcao","Conhecimento como percepção","Primeira definição de Teeteto, ligada à tese do homem-medida de Protágoras (151e–152c)."),
  ("logos-teeteto","Lógos (explicação)","O que se acrescentaria à opinião verdadeira para torná-la conhecimento (201c–d)."),
@@ -362,8 +362,8 @@ r"""
  ("A que tese Sócrates liga essa definição?","À de Protágoras: o homem é a medida de todas as coisas."),
  ("Qual é a última definição examinada?","Opinião verdadeira acompanhada de lógos."),
  ("Por que o terceiro sentido de lógos é circular?","Porque exigiria conhecer a diferença, e é o conhecimento que se quer definir.")],
-[T(uid,1,"READING","Ler o Teeteto, 148e–152c e 201c–210d","Leitura das passagens indicadas.","Conhecer o texto na fonte.",
- "- Leia 148e–152c e 201c–210d.\n- No caderno, faça um resumo de leitura com as definições, o sonho, a objeção das letras e os três sentidos de lógos.",
+[T(uid,1,"READING","Ler o Teeteto, 148e–152c e 201c–210b","Leitura das passagens indicadas.","Conhecer o texto na fonte.",
+ "- Leia 148e–152c e 201c–210b.\n- No caderno, faça um resumo de leitura com as definições, o sonho, a objeção das letras e os três sentidos de lógos.",
  120,["ref.platao.teeteto.148-151","ref.platao.teeteto.151-152","ref.platao.teeteto.201-210"],"Resumo de leitura registrado.","Conhecimento do texto.",["c03","c09"],RS("READING_SUMMARY")),
  T(uid,2,"LOGIC_EXERCISE","Reconstruir a objeção das letras e o círculo final","Reconstrução de 202e–206b e 209a–210a.","Analisar dois argumentos sobre o conhecimento.",
  "- Reconstrua em forma padrão o dilema da sílaba e o argumento do círculo do terceiro sentido de lógos.\n- Avalie a premissa mais discutível de cada um.\n- Registre no caderno como argumento.",
@@ -377,6 +377,6 @@ a06=A(uid,"Avaliação — Teeteto",[
  SC(uid,2,"No «sonho» de Sócrates, os elementos primeiros:",["São conhecidos e explicáveis","Não têm explicação, só nome","São as Formas","São opiniões falsas"],"b","201d–202c.",["c03"],("INTERPRETATION",)),
  SC(uid,3,"A objeção das letras conclui que:",["Só os elementos são cognoscíveis","Não pode ser que o composto seja cognoscível e os elementos não","A sílaba não existe","Ler é impossível"],"b","202e–206b.",["c05","c09"],("ARGUMENTATION",)),
  TF(uid,4,"O Teeteto termina com uma definição de conhecimento aceita por Sócrates e Teeteto.",False,"Termina em aporia (210a–b).",["c03"],("KNOWLEDGE",)),
- SC(uid,5,"O segundo sentido de lógos (enumerar os elementos) não basta porque:",["Ninguém consegue enumerar elementos","Alguém pode enumerar corretamente por acaso, sem conhecimento","Hesíodo errou o número de peças","Só vale para carros"],"b","207d–208b.",["c05","c09"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"O segundo sentido de lógos (enumerar os elementos) não basta porque:",["Ninguém consegue enumerar elementos","Quem enumera certo os elementos num caso pode errá-los em outro (Teeteto e Teodoro): há opinião verdadeira com enumeração sem conhecimento","Hesíodo errou o número de peças","Só vale para carros"],"b","207d–208b.",["c05","c09"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F02/modules/m05.json',M("f02",5,"Platão","O *Mênon* e a anamnese, os argumentos do *Fédon*, a lição de Diotima no *Banquete*, as partes da alma e as imagens do Sol, da Linha e da Caverna na *República*, e o exame do conhecimento no *Teeteto*.",[u01,u02,u03,u04,u05,u06]))
 json.dump([a01,a02,a03,a04,a05,a06],open('/home/user/gen/asm_f02_m05.json','w'),ensure_ascii=False)

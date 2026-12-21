@@ -20,7 +20,7 @@ Nas *Categorias* (cap. 5), **substância** (ousía) primeira é o indivíduo: es
 
 ### Natureza
 
-Na *Física* II.1, as coisas **por natureza** (animais, plantas, os elementos) têm em si mesmas um princípio de movimento e de repouso; os artefatos não (192b13–23). Se uma cama de madeira enterrada brotasse, o que nasceria seria madeira, não cama: a natureza da cama é a da madeira (193a12–17, em discussão com Antifonte).
+Na *Física* II.1, as coisas **por natureza** (animais, plantas, os elementos) têm em si mesmas um princípio de movimento e de repouso; os artefatos não (192b13–23). Se uma cama de madeira enterrada brotasse, o que nasceria seria madeira, não cama: a natureza da cama é a da madeira (193a12–17). O argumento é atribuído por Aristóteles a Antifonte, sofista do século V a.C., para quem a natureza de cada coisa é a sua matéria primeira; Aristóteles aceita o exemplo, mas acrescenta que a natureza também é forma (193a28–b18).
 
 ### As quatro causas
 
@@ -65,7 +65,7 @@ a01=A(uid,"Avaliação — Substância e causas",[
   "options":[{"id":"c1","text":"Material"},{"id":"c2","text":"Formal"},{"id":"c3","text":"Eficiente"},{"id":"c4","text":"Final"},{"id":"x1","text":"O bronze da estátua"},{"id":"x2","text":"A definição da essência"},{"id":"x3","text":"O pai em relação ao filho"},{"id":"x4","text":"A saúde em vista da qual se caminha"}],
   "answerKey":{"c1":"x1","c2":"x2","c3":"x3","c4":"x4"},"explanationMarkdown":"*Física* II.3.","dimensions":["KNOWLEDGE"]},
  TF(uid,3,"Para Aristóteles, os artefatos têm em si mesmos um princípio de movimento e repouso enquanto artefatos.",False,"Só as coisas por natureza o têm (192b13–23).",["c03"],("INTERPRETATION",)),
- SC(uid,4,"O exemplo da cama que brotasse mostra que:",["A arte é superior à natureza","A natureza da cama é a da madeira de que é feita","Camas são seres vivos","Antifonte está certo em tudo"],"b","193a12–17.",["c03"],("INTERPRETATION",)),
+ SC(uid,4,"O exemplo da cama que brotasse mostra que:",["A arte é superior à natureza","A natureza da cama é a da madeira de que é feita","A natureza de algo é sempre a sua forma, nunca a matéria","A forma da cama vem da semente da árvore"],"b","193a12–17.",["c03"],("INTERPRETATION",)),
  SC(uid,5,"Em relação a Platão, a tese de *Categorias* 5 de que sem as substâncias primeiras nada existiria:",["Coincide com a teoria das Formas","Atribui prioridade ao indivíduo, não à Forma separada","Nega a existência de indivíduos","Não tem relação com Platão"],"b","Inversão de prioridade.",["c07","c03"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u02
 uid=MOD+".u02"
@@ -118,7 +118,7 @@ r"""
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista com interpretação de texto.","Verificar a interpretação.","- Faça a avaliação depois das atividades.",60,[],"Avaliação da unidade enviada.","Evidência de interpretação.",["c03","c05"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
 a02=A(uid,"Avaliação — Metafísica Γ e Λ",[
  SC(uid,1,"O enunciado do princípio de não contradição inclui as cláusulas:",["Ao mesmo tempo e sob o mesmo aspecto","Em qualquer tempo e em qualquer aspecto","Só para os seres naturais","Só para as Formas"],"a","1005b19–20.",["c04"],("KNOWLEDGE",)),
- SC(uid,2,"A demonstração refutativa exige do adversário apenas que:",["Aceite o princípio","Diga algo significativo","Conheça a lógica de Aristóteles","Leia Heráclito"],"b","1006a11–28.",["c05","c03"],("ARGUMENTATION",)),
+ SC(uid,2,"A demonstração refutativa exige do adversário apenas que:",["Aceite o princípio","Diga algo significativo","Demonstre o princípio a partir de premissas mais básicas","Reconheça que Heráclito estava errado"],"b","1006a11–28.",["c05","c03"],("ARGUMENTATION",)),
  TF(uid,3,"O motor imóvel move o céu empurrando-o, como um corpo move outro.",False,"Move como o que é amado (1072b3).",["c03"],("INTERPRETATION",)),
  SC(uid,4,"Sobre a relação entre o motor imóvel e o deus das religiões, é correto dizer que:",["Aristóteles o identifica a um criador do mundo","É discutida; segundo a leitura mais comum, ele não cria o mundo nem conhece indivíduos","Aristóteles nunca o chama de deus","Há consenso de que é o deus bíblico"],"b","Questão interpretativa debatida.",["c10","c03"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Explique a estratégia de Aristóteles em Γ4 (1006a5–28) contra quem nega o princípio de não contradição: por que ele recusa uma demonstração direta, o que exige do adversário e o que exatamente a demonstração refutativa estabelece. Use os localizadores.",
@@ -356,7 +356,7 @@ a06=A(uid,"Avaliação — Platão × Aristóteles (com ensaio)",[
  SC(uid,1,"Segundo *Metafísica* A9 (991a20–22), dizer que as coisas participam das Formas como de modelos é:",["A melhor explicação disponível","Usar palavras vazias e metáforas poéticas","Uma tese de Heráclito","Uma definição correta"],"b","Uma das objeções de A9.",["c03","c07"],("INTERPRETATION",)),
  SC(uid,2,"O argumento do terceiro homem é uma objeção de:",["Circularidade","Regresso ao infinito","Ambiguidade","Ataque pessoal"],"b","990b15–17.",["c05"],("ARGUMENTATION",)),
  TF(uid,3,"Em *EN* I.6, Aristóteles argumenta que «bem» se diz em tantos sentidos quanto «ser».",True,"1096a23–29.",["c03"],("KNOWLEDGE",)),
- SC(uid,4,"Uma resposta platônica possível à objeção do movimento (991a8–11) seria dizer que:",["As Formas se movem","As Formas explicam o que as coisas são, não por que mudam; outras causas explicam a mudança","Não existe mudança alguma","Aristóteles não leu Platão"],"b","Formulada como resposta possível, não como tese de Platão.",["c13","c07"],("CRITICAL_ANALYSIS",)),
+ SC(uid,4,"Uma resposta platônica possível à objeção do movimento (991a8–11) seria dizer que:",["As Formas se movem","As Formas explicam o que as coisas são, não por que mudam; outras causas explicam a mudança","Não existe mudança alguma","As Formas são causas eficientes da geração"],"b","Formulada como resposta possível, não como tese de Platão.",["c13","c07"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"ESSAY","Ensaio (1.000 a 1.500 palavras): compare Platão e Aristóteles num dos temas do curso (o que é mais real, Formas ou substâncias; a alma; o bem humano). Apresente as duas posições com fidelidade aos textos, defenda uma tese própria e responda à objeção mais forte contra ela.",
   ["Apresenta com fidelidade as posições de Platão e de Aristóteles, com localizadores.","Identifica com precisão onde as posições convergem e onde divergem.","Defende uma tese própria explícita, com argumentos.","Apresenta e responde à objeção mais forte.","Escreve com clareza, sem atribuir aos autores teses que os textos não sustentam."],
   "rub.ensaio-geral","Qualquer tese pode obter o nível máximo; avalia-se a fidelidade aos textos e a argumentação.",["c14","c07","c03"],("INTELLECTUAL_PRODUCTION","INTERPRETATION","ARGUMENTATION"))],rubric="rub.ensaio-geral",kind="MIXED",instr="Responda primeiro às questões objetivas. Depois escreva o ensaio, a partir do plano que você fez; os pontos esperados e a rubrica aparecem depois do envio, para a autoavaliação.")

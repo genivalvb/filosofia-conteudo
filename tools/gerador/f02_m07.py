@@ -24,9 +24,9 @@ A *Carta a Meneceu* foi conservada por Diógenes Laércio (Livro X, 122–135). 
 
 ### Desejos e prazer
 
-Entre os desejos, uns são **naturais e necessários** (para a felicidade, para o bem-estar do corpo, para a vida), outros **naturais apenas**, outros **vazios** (127). O **prazer** é princípio e fim da vida feliz (128), mas não os prazeres dos devassos: é a ausência de dor no corpo (aponía) e de perturbação na alma (ataraxía) (131). Por isso nem todo prazer deve ser escolhido, e o cálculo de vantagens e desvantagens cabe à **prudência**, maior bem e origem das demais virtudes (132). A fórmula do «quádruplo remédio» (os deuses não são de temer, a morte não é de temer, o bem é fácil de obter, o mal é fácil de suportar) é um resumo posterior da tradição epicurista, não uma frase da carta.
+Entre os desejos, uns são **naturais e necessários** (para a felicidade, para o bem-estar do corpo, para a vida), outros **naturais apenas**, outros **vazios** (127). O **prazer** é princípio e fim da vida feliz (128), mas não os prazeres dos devassos: é não sofrer no corpo nem ser perturbado na alma (131). Os nomes técnicos desses estados, ausência de perturbação (ataraxía) e ausência de dor (aponía), aparecem em outros lugares: *ataraxía* já em 128; e Diógenes Laércio, logo depois da carta (X 136), relata a distinção de Epicuro entre prazeres estáveis, como ataraxía e aponía, e prazeres em movimento. Por isso nem todo prazer deve ser escolhido, e o cálculo de vantagens e desvantagens cabe à **prudência**, maior bem e origem das demais virtudes (132). A fórmula do «quádruplo remédio» (os deuses não são de temer, a morte não é de temer, o bem é fácil de obter, o mal é fácil de suportar) é um resumo posterior da tradição epicurista, não uma frase da carta.
 """,
-[("ataraxia","Ataraxía","Ausência de perturbação na alma; com a aponía, o prazer epicurista (*Carta a Meneceu* 131)."),
+[("ataraxia","Ataraxía","Ausência de perturbação na alma (*Carta a Meneceu* 128); com a aponía, o prazer epicurista."),
  ("aponia","Aponía","Ausência de dor no corpo."),
  ("desejos-epicuro","Classificação dos desejos","Naturais e necessários, naturais apenas e vazios (*Carta a Meneceu* 127)."),
  ("morte-nada","A morte não é nada para nós","Tese de que a morte, privação da sensação, não é bem nem mal para quem morre (124–125).")],
@@ -89,7 +89,7 @@ A lógica estoica trata de **proposições** inteiras ligadas por conectivos («
 4. Ou o primeiro ou o segundo; o primeiro; logo, não o segundo.
 5. Ou o primeiro ou o segundo; não o primeiro; logo, o segundo.
 
-O exemplo clássico é «se é dia, há luz; é dia; logo, há luz». Em 4 e 5, o «ou» é exclusivo. Os dois primeiros correspondem ao que hoje se chama modus ponens e modus tollens. A avaliação da lógica estoica como antecessora da lógica proposicional moderna é dos séculos XIX e XX; por muito tempo ela foi conhecida só por relatos hostis ou indiretos.
+O exemplo clássico é «se é dia, há luz; é dia; logo, há luz». Em 4 e 5, o «ou» é exclusivo. Os dois primeiros correspondem ao que hoje se chama modus ponens e modus tollens. A avaliação da lógica estoica como antecessora da lógica proposicional moderna é do século XX; no século XIX predominou um juízo hostil, e por muito tempo ela foi conhecida só por relatos indiretos.
 """,
 [("tres-partes","Três partes da filosofia","Lógica, física e ética, na divisão estoica (Diógenes Laércio VII 39–41)."),
  ("indemonstraveis","Indemonstráveis","Cinco esquemas de argumento que, para os estoicos, não precisam de demonstração (VII 79–81)."),
@@ -97,7 +97,8 @@ O exemplo clássico é «se é dia, há luz; é dia; logo, há luz». Em 4 e 5, 
  ("logos-estoico","Lógos estoico","Razão divina que penetra o mundo, na física estoica.")],
 r"""
 - Indemonstrável 3: «não é ao mesmo tempo dia e noite; é dia; logo, não é noite».
-- Indemonstrável 5: «ou é dia ou é noite; não é dia; logo, é noite». O uso do «ou» exclusivo é essencial: com o «ou» inclusivo, o 4.º esquema deixaria de ser válido.
+- Indemonstrável 4: «ou é dia ou é noite; é dia; logo, não é noite». Aqui o «ou» exclusivo é essencial: com o «ou» inclusivo, este esquema deixaria de ser válido.
+- Indemonstrável 5: «ou é dia ou é noite; não é dia; logo, é noite». Este esquema é válido tanto com o «ou» exclusivo quanto com o inclusivo.
 """,
 ["Por que a lógica seria a «cerca» do campo da filosofia?",
  "Que vantagem a lógica de proposições tem sobre a de termos? E desvantagem?",
@@ -246,7 +247,7 @@ r"""
  50,["ref.sexto.hp.1","ref.zhuangzi.1-2"],"Comparação registrada.","Comparação entre tradições.",["c07","c09"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão do ceticismo.","- Faça a avaliação depois das atividades.",30,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c09"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe o exercício."))])
 a04=A(uid,"Avaliação — Ceticismo pirrônico",[
- SC(uid,1,"Segundo Sexto, os céticos se distinguem dos acadêmicos porque:",["Dizem ter encontrado a verdade","Continuam investigando, sem afirmar nem negar que se possa encontrar","Negam que algo exista","Seguem Aristóteles"],"b","I 1–4.",["c02"],("KNOWLEDGE",)),
+ SC(uid,1,"Segundo Sexto, os céticos se distinguem dos acadêmicos porque:",["Dizem ter encontrado a verdade","Continuam investigando, sem afirmar nem negar que se possa encontrar","Negam que algo exista","Afirmam dogmaticamente que nada pode ser apreendido"],"b","I 1–4.",["c02"],("KNOWLEDGE",)),
  {**SC(uid,2,"Ordene as etapas do caminho cético segundo *HP* I 8–10.",[],"a","",["c03"]),"type":"ORDERING",
   "options":[{"id":"o1","text":"Opor aparências e pensamentos"},{"id":"o2","text":"Equipolência"},{"id":"o3","text":"Suspensão do juízo"},{"id":"o4","text":"Tranquilidade"}],
   "answerKey":["o1","o2","o3","o4"],"explanationMarkdown":"I 8–10.","dimensions":["INTERPRETATION"]},

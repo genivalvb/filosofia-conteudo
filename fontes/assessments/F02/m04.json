@@ -9,13 +9,14 @@
         "id": "unit.f02.m04.u01"
       },
       "title": "Avaliação — Upaniṣads",
-      "kind": "OBJECTIVE",
-      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
+      "rubricId": "rub.interpretacao",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -145,7 +146,7 @@
         {
           "id": "q.f02.m04.u01.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A pergunta «como se conheceria o conhecedor?» aponta para:",
+          "promptMarkdown": "Segundo a leitura apresentada na unidade, a pergunta «como se conheceria o conhecedor?» aponta para:",
           "options": [
             {
               "id": "a",
@@ -157,17 +158,17 @@
             },
             {
               "id": "c",
-              "text": "A ignorância de Maitreyī"
+              "text": "A tese de que o ātman é idêntico ao corpo"
             },
             {
               "id": "d",
-              "text": "Um erro de tradução"
+              "text": "A recusa de Yājñavalkya em ensinar Maitreyī"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Interpretação usual da passagem.",
+          "explanationMarkdown": "Leitura apresentada na unidade (a imagem do olho que não vê a si mesmo); outras leituras são possíveis.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -177,6 +178,30 @@
           ],
           "neutralityChecked": false,
           "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u01.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete o fim do diálogo entre Yājñavalkya e Maitreyī (*Bṛhadāraṇyaka* 2.4.12–14): o que significa dizer que, quando há dualidade, um vê o outro, mas quando tudo se tornou o si não há com que ver o quê? Que dificuldade isso cria para conhecer o «conhecedor»? Use os localizadores e indique o que é interpretação sua.",
+          "expectedPoints": [
+            "Reconstrui o argumento sobre a dualidade e o fim da relação entre sujeito e objeto.",
+            "Explica a pergunta sobre o conhecedor e a sua dificuldade.",
+            "Relaciona a passagem à pergunta de Maitreyī sobre a imortalidade.",
+            "Usa localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura do texto, não a adesão à doutrina do ātman.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -359,13 +384,14 @@
         "id": "unit.f02.m04.u03"
       },
       "title": "Avaliação — Dhammapada e Therīgāthā",
-      "kind": "OBJECTIVE",
-      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
+      "rubricId": "rub.interpretacao",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -508,11 +534,11 @@
             },
             {
               "id": "c",
-              "text": "O fim do mundo"
+              "text": "A volta à vida doméstica"
             },
             {
               "id": "d",
-              "text": "O fracasso"
+              "text": "O renascimento num céu"
             }
           ],
           "answerKey": [
@@ -527,6 +553,30 @@
           ],
           "neutralityChecked": false,
           "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u03.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete o poema atribuído a Subhā (Thig 14.1, vv. 366–399): qual é o argumento dela sobre o corpo e o desejo, que papel tem o gesto de entregar o olho e o que o poema diz sobre a liberdade da monja diante do homem que a aborda? Distinga o que está no poema do que é interpretação sua.",
+          "expectedPoints": [
+            "Reconstrui o argumento de Subhā (corpo composto, impermanente, comparado a um boneco).",
+            "Interpreta o gesto do olho em relação ao argumento.",
+            "Discute a dimensão da escolha e da liberdade da personagem, apoiado no texto.",
+            "Usa localizadores e marca o que é interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura do poema, não a adesão à doutrina budista.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -685,7 +735,7 @@
         {
           "id": "q.f02.m04.u04.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "«O óleo já está no gergelim» ilustra:",
+          "promptMarkdown": "«O óleo já está no gergelim», exemplo clássico da tradição do Sāṃkhya, ilustra:",
           "options": [
             {
               "id": "a",
@@ -713,6 +763,187 @@
           ],
           "competencyIds": [
             "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f02.m04.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f02.m04.u05"
+      },
+      "title": "Avaliação — O carro de Nāgasena",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f02.m04.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No diálogo, o rei conclui que «carro» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uma das partes, o eixo"
+            },
+            {
+              "id": "b",
+              "text": "Uma designação usada em dependência das partes"
+            },
+            {
+              "id": "c",
+              "text": "Algo à parte das partes"
+            },
+            {
+              "id": "d",
+              "text": "Uma palavra sem uso"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Conclusão que Nāgasena aplica a si mesmo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os versos que Nāgasena cita são atribuídos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ao rei Milinda"
+            },
+            {
+              "id": "b",
+              "text": "À monja Vajirā, em SN 5.10"
+            },
+            {
+              "id": "c",
+              "text": "A Yājñavalkya"
+            },
+            {
+              "id": "d",
+              "text": "A Īśvarakṛṣṇa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "SN 5.10.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u05.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção moral do rei afirma que, se não há pessoa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Não haveria carro"
+            },
+            {
+              "id": "b",
+              "text": "Ninguém praticaria o bem e o mal, e matar Nāgasena não seria assassinato"
+            },
+            {
+              "id": "c",
+              "text": "Os agregados seriam eternos"
+            },
+            {
+              "id": "d",
+              "text": "O rei não existiria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Objeção sobre a responsabilidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u05.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A distinção entre verdade convencional e verdade última aparece desenvolvida em textos posteriores da tradição Abhidharma.",
+          "answerKey": true,
+          "explanationMarkdown": "A passagem do carro foi lida à luz dela.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma crítica ao argumento do carro diz que ele mostra apenas que a pessoa não é uma coisa a mais além das partes, não que ela não exista. Essa crítica ataca:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A premissa de que o carro tem partes"
+            },
+            {
+              "id": "b",
+              "text": "A passagem da análise das partes para a conclusão de que não há pessoa em nenhum sentido"
+            },
+            {
+              "id": "c",
+              "text": "A historicidade de Milinda"
+            },
+            {
+              "id": "d",
+              "text": "A autoria dos versos de Vajirā"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Questão debatida sobre o alcance do argumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13",
             "comp.c05"
           ],
           "neutralityChecked": false,

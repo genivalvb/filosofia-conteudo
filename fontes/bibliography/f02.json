@@ -263,7 +263,7 @@
     {
       "id": "book.hanfeizi",
       "authors": [
-        "Han Fei"
+        "Han Fei e escola legista (atribuição; autoria de parte dos capítulos debatida)"
       ],
       "titlePt": "Han Feizi",
       "titleOriginal": "Han Feizi",
@@ -355,6 +355,102 @@
       "region": "IND",
       "period": "Cânone páli",
       "notes": "Coletânea de poemas atribuídos a monjas (therī) da primeira comunidade budista; a atribuição individual é tradicional e debatida. Uma das mais antigas coletâneas de poesia atribuída a mulheres."
+    },
+    {
+      "id": "book.milindapanha",
+      "authors": [
+        "Anônimo (tradição budista páli)"
+      ],
+      "titlePt": "As perguntas de Milinda",
+      "titleOriginal": "Milindapañha",
+      "originalLanguage": "páli",
+      "originalDate": "datação debatida (núcleo geralmente situado entre o séc. II a.C. e o séc. I d.C., com acréscimos posteriores)",
+      "workType": "DIALOGO",
+      "sourceType": "PRIMARY",
+      "tradition": "Indiana (budismo antigo)",
+      "region": "IND",
+      "period": "Cânone páli (pós-canônico em parte da tradição)",
+      "notes": "Diálogo entre o rei indo-grego Milinda (Menandro I) e o monge Nāgasena; a historicidade do encontro e a composição em camadas são debatidas."
+    },
+    {
+      "id": "book.sutta.vajira",
+      "authors": [
+        "Atribuído à monja Vajirā pela tradição; registro do cânone páli"
+      ],
+      "titlePt": "Discurso de Vajirā",
+      "titleOriginal": "Vajirā Sutta",
+      "originalLanguage": "páli",
+      "originalDate": "datação debatida (cânone páli)",
+      "workType": "DISCURSO",
+      "sourceType": "PRIMARY",
+      "tradition": "Indiana (budismo antigo)",
+      "region": "IND",
+      "period": "Cânone páli",
+      "notes": "Versos atribuídos à monja Vajirā em resposta a Māra, no Bhikkhunī Saṃyutta."
+    },
+    {
+      "id": "book.vannorden.introducao",
+      "authors": [
+        "Bryan W. Van Norden"
+      ],
+      "titlePt": "Introdução à filosofia chinesa clássica (tradução literal do título)",
+      "titleOriginal": "Introduction to Classical Chinese Philosophy",
+      "originalLanguage": "inglês",
+      "originalDate": "2011",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Filosofia chinesa clássica (estudo)",
+      "region": "EUR",
+      "period": "Século XXI",
+      "notes": "Hackett, 2011."
+    },
+    {
+      "id": "book.graham.disputers",
+      "authors": [
+        "A. C. Graham"
+      ],
+      "titlePt": "Os disputadores do Tao (tradução literal do título)",
+      "titleOriginal": "Disputers of the Tao: Philosophical Argument in Ancient China",
+      "originalLanguage": "inglês",
+      "originalDate": "1989",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Filosofia chinesa clássica (estudo)",
+      "region": "EUR",
+      "period": "Século XX",
+      "notes": "Open Court, 1989."
+    },
+    {
+      "id": "book.siderits.budismo",
+      "authors": [
+        "Mark Siderits"
+      ],
+      "titlePt": "O budismo como filosofia: uma introdução (tradução literal do título)",
+      "titleOriginal": "Buddhism as Philosophy: An Introduction",
+      "originalLanguage": "inglês",
+      "originalDate": "2007",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Filosofia budista (estudo)",
+      "region": "EUR",
+      "period": "Século XXI",
+      "notes": "Ashgate, 2007."
+    },
+    {
+      "id": "book.olivelle.upanisads",
+      "authors": [
+        "Patrick Olivelle"
+      ],
+      "titlePt": "As primeiras Upaniṣads: texto anotado e tradução (tradução literal do título)",
+      "titleOriginal": "The Early Upaniṣads: Annotated Text and Translation",
+      "originalLanguage": "inglês e sânscrito",
+      "originalDate": "1998",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Estudos indianos (Upaniṣads)",
+      "region": "EUR",
+      "period": "Século XX",
+      "notes": "Oxford University Press, 1998. Edição com tradução; usada aqui pela introdução e pelas notas."
     },
     {
       "id": "book.samkhyakarika",
@@ -454,7 +550,7 @@
     {
       "id": "ref.dk.xenofanes-heraclito",
       "bookId": "book.dk.vorsokratiker",
-      "locator": "DK 21 B11, B15, B16 (Xenófanes) e DK 22 B1, B12, B30, B50, B53, B91 (Heráclito)",
+      "locator": "DK 21 B11, B15, B16, B23–B26 (Xenófanes) e DK 22 B1, B12, B30, B50, B53, B91 (Heráclito)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -467,7 +563,7 @@
     {
       "id": "ref.dk.parmenides-zenao",
       "bookId": "book.dk.vorsokratiker",
-      "locator": "DK 28 B2, B3, B6, B7, B8 (Parmênides) e DK 29 (Zenão)",
+      "locator": "DK 28 B2, B3, B6, B7, B8 (Parmênides) e DK 29 A25–A28 (testemunhos sobre os paradoxos do movimento, sobretudo de Aristóteles, *Física* VI.9, 239b–240a)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -480,7 +576,7 @@
     {
       "id": "ref.dk.pluralistas",
       "bookId": "book.dk.vorsokratiker",
-      "locator": "DK 31 B17 (Empédocles), DK 59 B12 (Anaxágoras), DK 67 e 68 B9, B125 (Leucipo e Demócrito)",
+      "locator": "DK 31 B17 (Empédocles), DK 59 B12 (Anaxágoras), DK 67 (Leucipo, testemunhos) e DK 68 B9 e B125 (Demócrito)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -818,7 +914,7 @@
     {
       "id": "ref.confucio.analectos.f02",
       "bookId": "book.confucio.analectos",
-      "locator": "2.1, 2.3, 4.15, 12.1, 13.3 e 13.18 (numeração usual de livro e passagem)",
+      "locator": "2.1, 2.3, 4.15, 12.1, 12.2, 13.3 e 13.18 (numeração usual de livro e passagem)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -959,14 +1055,92 @@
       }
     },
     {
-      "id": "ref.therigatha.sel",
-      "bookId": "book.therigatha",
-      "locator": "poemas atribuídos a Paṭācārā e a Kisāgotamī",
+      "id": "ref.milindapanha.2-1-1",
+      "bookId": "book.milindapanha",
+      "locator": "Livro II, cap. 1, § 1 (o carro), na divisão de Rhys Davids; Mil 3.1.1 na numeração do SuttaCentral",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "Identificação dos poemas pela autora atribuída na tradição; numeração dos versos a conferir em edição",
+        "source": "Divisão em livros e capítulos da tradução de Rhys Davids e numeração do SuttaCentral, conferidas em 2026-12-21",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sutta.sn5-10",
+      "bookId": "book.sutta.vajira",
+      "locator": "Saṃyutta Nikāya 5.10 (integral)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Numeração do cânone páli (coleção, capítulo, discurso), conferida em 2026-12-21",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.vannorden.introducao.integral",
+      "bookId": "book.vannorden.introducao",
+      "locator": "obra integral (capítulos sobre cada autor estudado)",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Catálogos de bibliotecas e editoras consultados em 2026-12-21",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.graham.disputers.integral",
+      "bookId": "book.graham.disputers",
+      "locator": "obra integral",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Resenha no Journal of Asian Studies (Cambridge) e catálogos de bibliotecas, consultados em 2026-12-21",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.siderits.budismo.integral",
+      "bookId": "book.siderits.budismo",
+      "locator": "obra integral (capítulos sobre as Quatro Verdades e o não-eu)",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Catálogos de bibliotecas (Academia Austríaca de Ciências e outras) consultados em 2026-12-21",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.olivelle.upanisads.introducao",
+      "bookId": "book.olivelle.upanisads",
+      "locator": "introdução (datação, contexto védico e transmissão)",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "WorldCat e catálogo da Universidade de Princeton, consultados em 2026-12-21",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.therigatha.sel",
+      "bookId": "book.therigatha",
+      "locator": "poemas atribuídos a Paṭācārā (Thig 5.10), a Kisāgotamī (Thig 10.1) e a Subhā de Jīvakambavana (Thig 14.1, vv. 366–399)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Numeração do cânone páli (capítulo e poema; versos de Thig 14.1 conferidos em traduções com numeração, 2026-12-21); demais versos a conferir em edição",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
@@ -979,7 +1153,7 @@
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "Numeração das 72 estrofes, independente da edição",
+        "source": "Numeração das estrofes (o número total varia na transmissão: 72 na versão usual, embora o título Saptati sugira 70), independente da edição",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F02 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }

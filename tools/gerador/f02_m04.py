@@ -10,6 +10,10 @@ u01=U(MOD,1,"Upaniṣads: Yājñavalkya, Maitreyī e Gārgī",2,
  "Interpretar o diálogo de Yājñavalkya e Maitreyī sobre o ātman (*Bṛhadāraṇyaka* 2.4).",
  "Interpretar as perguntas de Gārgī (3.6 e 3.8) e a noção do imperecível."],
 r"""
+### Uma nota de periodização
+
+Estudamos o pensamento indiano em Filosofia Antiga por um critério temático: são os textos fundadores das tradições clássicas da Índia. As datas, porém, não coincidem com a «Antiguidade» europeia. As Upaniṣads mais antigas e o Buda costumam ser situados no primeiro milênio a.C., com cronologias debatidas; o cânone páli foi transmitido oralmente e posto por escrito séculos depois da época do Buda; a *Sāṃkhyakārikā* (u04) é geralmente datada dos séculos IV–V d.C. A distância entre a época de um pensador e a fixação escrita do texto que o transmite deve ser lembrada em todo o módulo.
+
 ### Os textos
 
 As **Upaniṣads** são textos da fase final da literatura védica, compostos ao longo de séculos por autores anônimos. A *Bṛhadāraṇyaka* e a *Chāndogya* (lida em F01) estão entre as mais antigas e costumam ser situadas antes do surgimento do budismo, mas as datas são incertas. Nelas, a reflexão desloca-se do ritual para a pergunta pelo **ātman** (o si, o eu) e pelo **brahman** (o fundamento de tudo).
@@ -24,7 +28,7 @@ No livro 3, num debate na corte do rei Janaka, Gārgī Vācaknavī interroga Yā
 
 ### Duas vozes femininas
 
-Maitreyī e Gārgī são personagens de um texto escrito por homens, e é discutido quanto refletem mulheres reais. Ainda assim, o texto as apresenta como interlocutoras que fazem as perguntas decisivas, e elas são lembradas na tradição indiana como exemplos de mulheres filósofas.
+Maitreyī e Gārgī são personagens de um texto anônimo, transmitido por linhagens bramânicas, e é discutido quanto refletem mulheres reais. Ainda assim, o texto as apresenta como interlocutoras que fazem as perguntas decisivas, e elas são lembradas na tradição indiana como exemplos de mulheres filósofas.
 """,
 [("atman","Ātman","O si ou eu, objeto central da investigação das Upaniṣads."),
  ("brahman","Brahman","O fundamento de tudo, nas Upaniṣads."),
@@ -37,7 +41,7 @@ r"""
 ["Por que Maitreyī recusa a riqueza? Que concepção de valor está em jogo?",
  "Faz sentido dizer que o sujeito do conhecimento não pode ser conhecido como objeto?",
  "O que se ganha e o que se perde ao descrever o fundamento só por negações?"],
-[("ref.brhadaranyaka.2-4-3","REQUIRED","INTERMEDIARIA"),("ref.upanisad.chandogya.6","COMPLEMENTARY","INTERMEDIARIA")],
+[("ref.brhadaranyaka.2-4-3","REQUIRED","INTERMEDIARIA"),("ref.upanisad.chandogya.6","COMPLEMENTARY","INTERMEDIARIA"),("ref.olivelle.upanisads.introducao","COMPLEMENTARY","INTERMEDIARIA")],
 [("O que Maitreyī pergunta a Yājñavalkya?","Se a riqueza a tornaria imortal."),
  ("Por que, segundo Yājñavalkya, o marido é querido?","Por amor ao si (ātman)."),
  ("Em que está tecido o espaço, segundo 3.8?","No imperecível (akṣara)."),
@@ -51,13 +55,19 @@ r"""
  T(uid,3,"COMPARISON","Comparar Gārgī e os milésios","Comparação entre perguntas pelo fundamento.","Comparar tradições sobre um mesmo tipo de pergunta.",
  "- Compare a série de perguntas de Gārgī com a busca da arkhé dos milésios (m01): o que se pergunta, que tipo de resposta é aceita e onde a pergunta para.\n- Registre no caderno como comparação.",
  40,["ref.brhadaranyaka.2-4-3","ref.dk.milesios"],"Comparação registrada.","Comparação entre tradições.",["c07","c02"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
- T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão dos textos.","- Faça a avaliação depois das atividades.",25,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a interpretação."))])
+ T(uid,4,"RESEARCH","Pesquisar a datação e o contexto das Upaniṣads","Leitura secundária sobre datação e transmissão.","Situar os textos com apoio de um especialista.",
+ "- Na introdução de Olivelle às primeiras Upaniṣads, localize o que ele diz sobre a datação da *Bṛhadāraṇyaka* e sobre a transmissão oral.\n- Resuma em meia página, distinguindo o que é dado do texto e o que é hipótese do intérprete.\n- Registre no caderno como nota.",
+ 45,["ref.olivelle.upanisads.introducao"],"Pesquisa registrada.","Uso crítico de fonte secundária.",["c01","c02"],RS("NOTE"),pre(uid,1,"Pressupõe a leitura.")),
+ T(uid,5,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista com interpretação de texto.","Verificar a compreensão e a interpretação.","- Faça a avaliação depois das atividades.",55,[],"Avaliação da unidade enviada.","Evidência de interpretação.",["c03","c04"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a interpretação."))])
 a01=A(uid,"Avaliação — Upaniṣads",[
  SC(uid,1,"Por que Maitreyī recusa a parte dos bens?",["Porque prefere a vida doméstica","Porque a riqueza não a tornaria imortal","Porque Yājñavalkya é pobre","Porque Kātyāyanī ficaria com tudo"],"b","«Que farei com o que não me torna imortal?»",["c03"],("INTERPRETATION",)),
  SC(uid,2,"Segundo Yājñavalkya (2.4), o marido é querido:",["Por amor ao marido","Por amor ao si (ātman)","Por dever ritual","Por interesse econômico"],"b","O argumento conduz ao si.",["c03"],("INTERPRETATION",)),
  TF(uid,3,"Em 3.8, o imperecível é descrito por negações.",True,"Nem grosso nem fino, nem curto nem longo.",["c03"],("KNOWLEDGE",)),
  SC(uid,4,"Sobre a datação das Upaniṣads antigas, é correto dizer que:",["São todas do século I d.C.","Costumam ser situadas antes do budismo, mas as datas são incertas","Têm data exata conhecida","Foram escritas por Yājñavalkya"],"b","Textos anônimos de datação debatida.",["c01"],("KNOWLEDGE",)),
- SC(uid,5,"A pergunta «como se conheceria o conhecedor?» aponta para:",["A impossibilidade de qualquer conhecimento","A ideia de que o sujeito do conhecimento não é conhecido como um objeto entre outros","A ignorância de Maitreyī","Um erro de tradução"],"b","Interpretação usual da passagem.",["c03","c04"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"Segundo a leitura apresentada na unidade, a pergunta «como se conheceria o conhecedor?» aponta para:",["A impossibilidade de qualquer conhecimento","A ideia de que o sujeito do conhecimento não é conhecido como um objeto entre outros","A tese de que o ātman é idêntico ao corpo","A recusa de Yājñavalkya em ensinar Maitreyī"],"b","Leitura apresentada na unidade (a imagem do olho que não vê a si mesmo); outras leituras são possíveis.",["c03","c04"],("CRITICAL_ANALYSIS",)),
+ DQ(uid,6,"TEXT_INTERPRETATION","Interprete o fim do diálogo entre Yājñavalkya e Maitreyī (*Bṛhadāraṇyaka* 2.4.12–14): o que significa dizer que, quando há dualidade, um vê o outro, mas quando tudo se tornou o si não há com que ver o quê? Que dificuldade isso cria para conhecer o «conhecedor»? Use os localizadores e indique o que é interpretação sua.",
+  ["Reconstrui o argumento sobre a dualidade e o fim da relação entre sujeito e objeto.","Explica a pergunta sobre o conhecedor e a sua dificuldade.","Relaciona a passagem à pergunta de Maitreyī sobre a imortalidade.","Usa localizadores e marca o que é interpretação."],
+  "rub.interpretacao","Avalia-se a leitura do texto, não a adesão à doutrina do ātman.",["c03","c04"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.interpretacao",instr=INT)
 # ---------- u02
 uid=MOD+".u02"
 u02=U(MOD,2,"O Buda: as Quatro Nobres Verdades e o não-eu",2,
@@ -67,7 +77,7 @@ u02=U(MOD,2,"O Buda: as Quatro Nobres Verdades e o não-eu",2,
 r"""
 ### O primeiro discurso
 
-Segundo a tradição, o primeiro discurso do Buda, Siddhattha Gotama (séculos VI–V a.C., datas debatidas), foi feito em Sarnath, perto de Benares. Ele está conservado no cânone páli, transmitido oralmente por séculos antes de ser escrito. O discurso começa com o **caminho do meio**, que evita os dois extremos: a busca dos prazeres dos sentidos e a mortificação de si. Seguem as **Quatro Nobres Verdades**:
+Segundo a tradição, o primeiro discurso do Buda, Siddhattha Gotama (datas debatidas: a cronologia longa situa a sua morte no séc. V a.C. ou antes; a curta, por volta de 400 a.C.), foi feito em Sarnath, perto de Benares. Ele está conservado no cânone páli, transmitido oralmente por séculos antes de ser escrito. O discurso começa com o **caminho do meio**, que evita os dois extremos: a busca dos prazeres dos sentidos e a mortificação de si. Seguem as **Quatro Nobres Verdades**:
 
 1. O **sofrimento** (dukkha): nascimento, velhice, doença, morte, união com o que não se quer, separação do que se quer, não obter o que se deseja.
 2. A **origem** do sofrimento: a sede (taṇhā), o desejo que leva a renascer.
@@ -94,7 +104,7 @@ r"""
 ["A premissa do controle é plausível? Há algo em mim que eu controle inteiramente?",
  "Negar que algum agregado seja um eu é o mesmo que negar qualquer eu?",
  "Por que o desejo seria a origem do sofrimento?"],
-[("ref.sutta.sn56-11","REQUIRED","INTERMEDIARIA"),("ref.sutta.sn22-59","REQUIRED","INTERMEDIARIA"),("ref.brhadaranyaka.2-4-3","COMPLEMENTARY","INTERMEDIARIA")],
+[("ref.sutta.sn56-11","REQUIRED","INTERMEDIARIA"),("ref.sutta.sn22-59","REQUIRED","INTERMEDIARIA"),("ref.brhadaranyaka.2-4-3","COMPLEMENTARY","INTERMEDIARIA"),("ref.siderits.budismo.integral","COMPLEMENTARY","INTERMEDIARIA")],
 [("Quais são as Quatro Nobres Verdades?","Sofrimento, origem, cessação e caminho."),
  ("Quais são os dois extremos evitados pelo caminho do meio?","Busca dos prazeres dos sentidos e mortificação de si."),
  ("Quais são os cinco agregados?","Forma material, sensação, percepção, formações mentais e consciência."),
@@ -135,9 +145,13 @@ O *Dhammapada* reúne 423 versos em 26 capítulos. O primeiro («Os pares») com
 As *Therīgāthā* («versos das monjas anciãs») são uma coletânea de poemas atribuídos a monjas (therī) da primeira comunidade budista. Estão entre as mais antigas coletâneas de poesia atribuída a mulheres. A atribuição de cada poema é tradicional e não pode ser confirmada; os poemas falam de perda, de libertação e da vida na comunidade.
 
 - No poema atribuído a **Paṭācārā**, a monja conta que, depois de lavar os pés e observar a água que escorria, foi ao seu quarto com uma lâmpada; quando puxou o pavio e a chama se apagou, a sua mente se libertou. A imagem da chama que se apaga é a do nibbāna.
+- No longo poema atribuído a **Subhā** de Jīvakambavana (Thig 14.1, vv. 366–399), um homem barra o caminho da monja num bosque e a convida aos prazeres, elogiando os seus olhos. Ela responde com um argumento sobre o corpo, composto, impermanente e comparável a um boneco; como ele insiste nos olhos, ela arranca um deles e o entrega, e o desejo dele se desfaz. O poema termina com a restauração do olho diante do Buda. É um diálogo sobre desejo, corpo e liberdade de escolha, conduzido pela personagem feminina.
 - O poema atribuído a **Kisāgotamī** fala da perda dos filhos e do valor da boa amizade espiritual. A conhecida história da semente de mostarda (o Buda pede que ela traga uma semente de uma casa onde ninguém tenha morrido) vem dos comentários posteriores, não do poema.
 
 ### Por que ler as monjas
+
+A atribuição individual dos poemas é tradicional e debatida, e há quem leia a coletânea como obra de várias gerações de monjas e monges. Mesmo com essa cautela, é uma das raras coleções antigas de textos apresentados como de autoria feminina.
+
 
 As *Therīgāthā* mostram que a libertação era apresentada como acessível às mulheres e preservam vozes que a história da filosofia raramente escuta. Também mostram como a filosofia budista se expressa em poesia, não só em discursos argumentativos.
 """,
@@ -152,7 +166,7 @@ r"""
 ["O que significa dizer que a mente «precede» os estados?",
  "Por que a poesia pode ser um meio de filosofia?",
  "Que cuidados devemos ter com atribuições tradicionais de autoria?"],
-[("ref.dhammapada.1-20","REQUIRED","INTRODUTORIA"),("ref.therigatha.sel","REQUIRED","INTRODUTORIA")],
+[("ref.dhammapada.1-20","REQUIRED","INTRODUTORIA"),("ref.therigatha.sel","REQUIRED","INTRODUTORIA"),("ref.siderits.budismo.integral","COMPLEMENTARY","INTERMEDIARIA")],
 [("O que diz o verso 5 do Dhammapada?","O ódio não se apazigua pelo ódio, mas pelo não ódio."),
  ("O que são as Therīgāthā?","Poemas atribuídos a monjas da primeira comunidade budista."),
  ("Que imagem aparece no poema de Paṭācārā?","A chama da lâmpada que se apaga, imagem do nibbāna."),
@@ -160,19 +174,25 @@ r"""
 [T(uid,1,"READING","Ler o Dhammapada, vv. 1–20","Leitura do primeiro capítulo.","Conhecer o texto na fonte.",
  "- Leia os versos 1 a 20.\n- No caderno, faça um resumo de leitura com os pares de versos e o que cada par contrasta.",
  35,["ref.dhammapada.1-20"],"Resumo de leitura registrado.","Conhecimento dos versos.",["c03","c02"],RS("READING_SUMMARY")),
- T(uid,2,"READING","Ler poemas das Therīgāthā","Leitura dos poemas de Paṭācārā e Kisāgotamī.","Conhecer as vozes das monjas.",
- "- Leia os poemas atribuídos a Paṭācārā e a Kisāgotamī numa tradução.\n- No caderno, faça um resumo de leitura com as imagens e o que dizem sobre a libertação.",
- 40,["ref.therigatha.sel"],"Resumo de leitura registrado.","Conhecimento das Therīgāthā.",["c03","c02"],RS("READING_SUMMARY")),
+ T(uid,2,"READING","Ler poemas das Therīgāthā","Leitura dos poemas de Paṭācārā, Kisāgotamī e Subhā.","Conhecer as vozes das monjas.",
+ "- Leia os poemas atribuídos a Paṭācārā (Thig 5.10), a Kisāgotamī (Thig 10.1) e a Subhā (Thig 14.1) numa tradução.\n- No caderno, faça um resumo de leitura com as imagens e o que dizem sobre a libertação.",
+ 75,["ref.therigatha.sel"],"Resumo de leitura registrado.","Conhecimento das Therīgāthā.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,3,"INTERPRETATION","Interpretar a imagem da chama","Interpretação do poema de Paṭācārā.","Ler filosofia em forma poética.",
  "- Explique em meia página a imagem da lâmpada que se apaga e relacione-a com a terceira nobre verdade.\n- Registre no caderno como nota.",
  35,["ref.therigatha.sel","ref.sutta.sn56-11"],"Interpretação registrada.","Interpretação de poesia filosófica.",["c03","c04"],RS("NOTE"),pre(uid,2,"Pressupõe a leitura.")),
- T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão dos textos.","- Faça a avaliação depois das atividades.",25,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,3,"A avaliação pressupõe a interpretação."))])
+ T(uid,4,"INTERPRETATION","Interpretar o diálogo de Subhā","Interpretação de Thig 14.1.","Analisar um argumento em forma poética.",
+ "- Reconstrua o argumento de Subhā sobre o corpo e diga que papel o gesto final tem no poema.\n- Registre no caderno como nota.",
+ 45,["ref.therigatha.sel"],"Interpretação registrada.","Interpretação de poesia filosófica.",["c03","c05"],RS("NOTE"),pre(uid,2,"Pressupõe a leitura.")),
+ T(uid,5,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista com interpretação de texto.","Verificar a compreensão e a interpretação.","- Faça a avaliação depois das atividades.",55,[],"Avaliação da unidade enviada.","Evidência de interpretação.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,4,"A avaliação pressupõe a interpretação."))])
 a03=A(uid,"Avaliação — Dhammapada e Therīgāthā",[
  SC(uid,1,"Segundo os versos 1–2 do *Dhammapada*:",["Os estados precedem a mente","A mente precede os estados; mente impura leva ao sofrimento, pura à felicidade","A felicidade depende da riqueza","O sofrimento é aleatório"],"b","Imagens da roda e da sombra.",["c03"],("INTERPRETATION",)),
  TF(uid,2,"O verso 5 diz que o ódio se apazigua pelo não ódio.",True,"«Esta é uma lei antiga.»",["c03"],("KNOWLEDGE",)),
  SC(uid,3,"As *Therīgāthā* são:",["Discursos do Buda aos reis","Poemas atribuídos a monjas da primeira comunidade budista","Comentários medievais","Hinos védicos"],"b","Atribuição tradicional.",["c02"],("KNOWLEDGE",)),
  SC(uid,4,"A história da semente de mostarda associada a Kisāgotamī:",["Está no poema dela nas Therīgāthā","Vem dos comentários posteriores","Foi inventada no século XX","Está no Dhammapada, v. 5"],"b","Texto e comentário são camadas diferentes.",["c03","c01"],("CRITICAL_ANALYSIS",)),
- SC(uid,5,"No poema de Paṭācārā, a chama que se apaga simboliza:",["A morte física","A libertação da mente (nibbāna)","O fim do mundo","O fracasso"],"b","Imagem do nibbāna.",["c03"],("INTERPRETATION",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"No poema de Paṭācārā, a chama que se apaga simboliza:",["A morte física","A libertação da mente (nibbāna)","A volta à vida doméstica","O renascimento num céu"],"b","Imagem do nibbāna.",["c03"],("INTERPRETATION",)),
+ DQ(uid,6,"TEXT_INTERPRETATION","Interprete o poema atribuído a Subhā (Thig 14.1, vv. 366–399): qual é o argumento dela sobre o corpo e o desejo, que papel tem o gesto de entregar o olho e o que o poema diz sobre a liberdade da monja diante do homem que a aborda? Distinga o que está no poema do que é interpretação sua.",
+  ["Reconstrui o argumento de Subhā (corpo composto, impermanente, comparado a um boneco).","Interpreta o gesto do olho em relação ao argumento.","Discute a dimensão da escolha e da liberdade da personagem, apoiado no texto.","Usa localizadores e marca o que é interpretação."],
+  "rub.interpretacao","Avalia-se a leitura do poema, não a adesão à doutrina budista.",["c03","c04"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.interpretacao",instr=INT)
 # ---------- u04
 uid=MOD+".u04"
 u04=U(MOD,4,"As primeiras escolas darśana: o Sāṃkhya",2,
@@ -186,7 +206,7 @@ r"""
 
 ### A Sāṃkhyakārikā
 
-A *Sāṃkhyakārikā* de Īśvarakṛṣṇa, em 72 estrofes, geralmente datada dos séculos IV–V d.C., é o texto mais antigo conservado da escola, que é bem anterior a ele. Começa pelo **sofrimento** em três formas (estrofe 1) e propõe o conhecimento discriminativo como saída. Aceita três meios de conhecimento: percepção, inferência e testemunho confiável (estrofe 4).
+A *Sāṃkhyakārikā* de Īśvarakṛṣṇa, em cerca de 70 estrofes (72 na versão usual; o número varia na transmissão), geralmente datada dos séculos IV–V d.C., é o texto mais antigo conservado da escola, que é bem anterior a ele. É, portanto, um texto «clássico» no sentido temático deste módulo, mas contemporâneo do fim do Império Romano. Começa pelo **sofrimento** em três formas (estrofe 1) e propõe o conhecimento discriminativo como saída. Aceita três meios de conhecimento: percepção, inferência e testemunho confiável (estrofe 4).
 
 ### Satkāryavāda
 
@@ -206,7 +226,7 @@ O Sāṃkhya separa consciência e matéria de modo que alguns comparam com dual
  ("gunas","Guṇa","As três qualidades da prakṛti: sattva, rajas e tamas."),
  ("satkaryavada","Satkāryavāda","Tese de que o efeito preexiste na causa material.")],
 r"""
-- O gergelim e o óleo: para o Sāṃkhya, extrair o óleo não cria algo novo, torna manifesto o que estava latente. Compare com a tese de Parmênides de que nada nasce do nada (m01).
+- O gergelim e o óleo (exemplo clássico da tradição comentarial do Sāṃkhya, não da própria estrofe 9): para o Sāṃkhya, extrair o óleo não cria algo novo, torna manifesto o que estava latente. Compare com a tese de Parmênides de que nada nasce do nada (m01).
 - O coxo e o cego: dois incapazes de agir sozinhos que, juntos, atravessam a floresta. A imagem quer explicar como uma consciência inativa e uma matéria inconsciente produzem a experiência.
 """,
 ["O satkāryavāda é convincente? Que objeção você faria?",
@@ -234,6 +254,66 @@ a04=A(uid,"Avaliação — O Sāṃkhya",[
   "answerKey":{"g1":"x1","g2":"x2","g3":"x3"},"explanationMarkdown":"As três qualidades da prakṛti.","dimensions":["KNOWLEDGE"]},
  SC(uid,3,"No Sāṃkhya, o intelecto e o ego pertencem:",["Ao puruṣa","À prakṛti","A nenhum dos dois","Aos deuses"],"b","Diferença importante em relação a dualismos de mente e corpo.",["c03","c07"],("CRITICAL_ANALYSIS",)),
  TF(uid,4,"Para o Sāṃkhya, há um único puruṣa para todos os seres.",False,"Há muitos puruṣa (estrofe 18).",["c03"],("INTERPRETATION",)),
- SC(uid,5,"«O óleo já está no gergelim» ilustra:",["O satkāryavāda","A doutrina do não-eu","O caminho do meio","A teoria das Formas"],"a","O efeito latente na causa.",["c03","c05"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
-dump('disciplines/F02/modules/m04.json',M("f02",4,"Pensamento clássico indiano","As Upaniṣads (Yājñavalkya, Maitreyī e Gārgī), o primeiro discurso do Buda e a doutrina do não-eu, o *Dhammapada* e as *Therīgāthā*, e o Sāṃkhya entre as primeiras escolas darśana.",[u01,u02,u03,u04]))
-json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_f02_m04.json','w'),ensure_ascii=False)
+ SC(uid,5,"«O óleo já está no gergelim», exemplo clássico da tradição do Sāṃkhya, ilustra:",["O satkāryavāda","A doutrina do não-eu","O caminho do meio","A teoria das Formas"],"a","O efeito latente na causa.",["c03","c05"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
+# ---------- u05
+uid=MOD+".u05"
+u05=U(MOD,5,"O carro de Nāgasena: o não-eu em debate",2,
+["Reconstruir o argumento do carro no *Milindapañha* (Livro II, cap. 1, § 1) e nos versos de Vajirā (SN 5.10).",
+ "Distinguir designação convencional e o que é encontrado na análise, e situar a distinção posterior entre duas verdades.",
+ "Avaliar objeções do rei Milinda e comparar a posição de Nāgasena com o ātman das Upaniṣads."],
+r"""
+### Os textos
+
+O *Milindapañha* (*As perguntas de Milinda*) apresenta um diálogo entre o rei indo-grego Milinda, geralmente identificado com Menandro I, e o monge Nāgasena. A historicidade do encontro e a data de composição são debatidas; o texto cresceu em camadas. A passagem do carro é uma das mais conhecidas da filosofia budista. Ela retoma os versos atribuídos à monja **Vajirā** no *Saṃyutta Nikāya* (SN 5.10).
+
+### Vajirā
+
+Em SN 5.10, Māra pergunta à monja quem criou o «ser», onde está o criador, de onde o ser surge e onde cessa. Vajirā responde: por que você supõe um «ser»? Isto é um amontoado de formações; aqui não se encontra um ser. Assim como, com a reunião das partes, se usa a palavra «carro», quando existem os agregados há a convenção «um ser». O que surge, permanece e cessa é só sofrimento.
+
+### Nāgasena e o rei
+
+Ao se apresentar, Nāgasena diz que é chamado assim, mas que isso é só uma designação: nenhuma pessoa é encontrada aqui. O rei objeta: então quem observa os preceitos, quem pratica o bem e o mal? Se alguém matasse Nāgasena, não haveria assassinato. E pergunta: Nāgasena é o cabelo? Os ossos? A sensação? A consciência? O conjunto deles? Algo à parte? A cada pergunta, Nāgasena responde que não. O rei conclui que «Nāgasena» é uma palavra vazia.
+
+Nāgasena então pergunta como o rei veio: de carro. O carro é a lança? O eixo? As rodas? A caixa? O conjunto? Algo à parte? Não. Onde está o carro, então? O rei responde que «carro» é a designação usada em dependência da lança, do eixo, das rodas e das outras partes. Assim também, diz Nāgasena, «Nāgasena» é a designação usada em dependência dos agregados, e cita os versos de Vajirā.
+
+### Leituras
+
+A tradição Abhidharma posterior desenvolveu a distinção entre **verdade convencional** (o carro, a pessoa) e **verdade última** (os elementos que a análise encontra). Uma leitura influente na filosofia contemporânea (Siderits) aproxima a posição de um reducionismo sobre pessoas; outras leituras resistem a essa aproximação. Também se discute se o argumento só mostra que a pessoa não é uma parte nem algo à parte, ou se mostra que ela não existe em nenhum sentido.
+""",
+[("designacao","Designação convencional","Nome usado em dependência de partes, sem que haja uma coisa a mais além delas (*Milindapañha*, o carro)."),
+ ("duas-verdades","Duas verdades","Distinção posterior entre verdade convencional e verdade última, desenvolvida no Abhidharma."),
+ ("argumento-carro","Argumento do carro","O carro não é nenhuma parte, nem o conjunto, nem algo à parte; é designação dependente das partes."),
+ ("vajira","Versos de Vajirā","Resposta da monja a Māra em SN 5.10, citada por Nāgasena.")],
+r"""
+- Uma orquestra: não é nenhum músico, nem algo além dos músicos; mas falamos dela, contratamos e aplaudimos «a orquestra». O exemplo ajuda a ver a força e o limite do argumento.
+- A objeção do rei em situações comuns: se não há pessoa, quem é responsável por uma promessa? Nāgasena precisa explicar como a responsabilidade funciona com designações convencionais.
+""",
+["O argumento do carro mostra que não há pessoas ou que pessoas não são coisas a mais além das partes?",
+ "A objeção moral do rei (quem é responsável?) tem resposta na posição de Nāgasena?",
+ "Em que a posição de Nāgasena se opõe ao ātman de Yājñavalkya?"],
+[("ref.milindapanha.2-1-1","REQUIRED","INTERMEDIARIA"),("ref.sutta.sn5-10","REQUIRED","INTRODUTORIA"),("ref.sutta.sn22-59","COMPLEMENTARY","INTERMEDIARIA"),("ref.siderits.budismo.integral","COMPLEMENTARY","INTERMEDIARIA")],
+[("O que Nāgasena diz sobre o próprio nome?","Que é só uma designação; nenhuma pessoa é encontrada aqui."),
+ ("Que opções o rei examina para o carro?","Cada parte, o conjunto e algo à parte."),
+ ("O que é o carro, segundo a conclusão do rei?","Uma designação usada em dependência das partes."),
+ ("Quem é a autora atribuída dos versos citados por Nāgasena?","A monja Vajirā (SN 5.10).")],
+[T(uid,1,"READING","Ler SN 5.10 e o Milindapañha, II.1.1","Leitura dos versos de Vajirā e do diálogo do carro.","Conhecer os textos na fonte.",
+ "- Leia SN 5.10 e a passagem do carro no *Milindapañha*.\n- No caderno, faça um resumo de leitura com as objeções do rei e as respostas de Nāgasena.",
+ 60,["ref.sutta.sn5-10","ref.milindapanha.2-1-1"],"Resumo de leitura registrado.","Conhecimento dos textos.",["c03","c02"],RS("READING_SUMMARY")),
+ T(uid,2,"LOGIC_EXERCISE","Reconstruir o argumento do carro","Reconstrução em forma padrão.","Analisar um argumento sobre a identidade pessoal.",
+ "- Reconstrua o argumento em forma padrão, com a disjunção (parte, conjunto, algo à parte) explícita.\n- Indique a premissa mais discutível e uma objeção a ela.\n- Registre no caderno como argumento.",
+ 60,["ref.milindapanha.2-1-1"],"Argumento reconstruído.","Análise de argumento budista.",["c05","c13"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
+ T(uid,3,"COMPARISON","Comparar Nāgasena e Yājñavalkya","Comparação entre o não-eu e o ātman.","Comparar tradições indianas sobre o eu.",
+ "- Compare a posição de Nāgasena com o que Yājñavalkya ensina sobre o si em *Bṛhadāraṇyaka* 2.4: o que cada um afirma ou nega e se discordam sobre a mesma coisa.\n- Registre no caderno como comparação.",
+ 45,["ref.milindapanha.2-1-1","ref.brhadaranyaka.2-4-3"],"Comparação registrada.","Comparação entre tradições.",["c07","c03"],RS("COMPARISON"),pre(uid,1,"Pressupõe a leitura.")),
+ T(uid,4,"RESEARCH","Pesquisar leituras do não-eu","Leitura secundária sobre o não-eu.","Conhecer uma interpretação contemporânea.",
+ "- No livro de Siderits, localize o capítulo sobre o não-eu e resuma em meia página como ele lê o argumento do carro.\n- Indique o que é do texto e o que é do intérprete.\n- Registre no caderno como nota.",
+ 45,["ref.siderits.budismo.integral","ref.milindapanha.2-1-1"],"Pesquisa registrada.","Uso crítico de fonte secundária.",["c03","c01"],RS("NOTE"),pre(uid,2,"Pressupõe a reconstrução.")),
+ T(uid,5,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar a compreensão do argumento.","- Faça a avaliação depois das atividades.",30,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03","c05"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
+a05=A(uid,"Avaliação — O carro de Nāgasena",[
+ SC(uid,1,"No diálogo, o rei conclui que «carro» é:",["Uma das partes, o eixo","Uma designação usada em dependência das partes","Algo à parte das partes","Uma palavra sem uso"],"b","Conclusão que Nāgasena aplica a si mesmo.",["c03"],("INTERPRETATION",)),
+ SC(uid,2,"Os versos que Nāgasena cita são atribuídos:",["Ao rei Milinda","À monja Vajirā, em SN 5.10","A Yājñavalkya","A Īśvarakṛṣṇa"],"b","SN 5.10.",["c02","c01"],("KNOWLEDGE",)),
+ SC(uid,3,"A objeção moral do rei afirma que, se não há pessoa:",["Não haveria carro","Ninguém praticaria o bem e o mal, e matar Nāgasena não seria assassinato","Os agregados seriam eternos","O rei não existiria"],"b","Objeção sobre a responsabilidade.",["c13","c03"],("ARGUMENTATION",)),
+ TF(uid,4,"A distinção entre verdade convencional e verdade última aparece desenvolvida em textos posteriores da tradição Abhidharma.",True,"A passagem do carro foi lida à luz dela.",["c01"],("KNOWLEDGE",)),
+ SC(uid,5,"Uma crítica ao argumento do carro diz que ele mostra apenas que a pessoa não é uma coisa a mais além das partes, não que ela não exista. Essa crítica ataca:",["A premissa de que o carro tem partes","A passagem da análise das partes para a conclusão de que não há pessoa em nenhum sentido","A historicidade de Milinda","A autoria dos versos de Vajirā"],"b","Questão debatida sobre o alcance do argumento.",["c13","c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+dump('disciplines/F02/modules/m04.json',M("f02",4,"Pensamento clássico indiano","As Upaniṣads (Yājñavalkya, Maitreyī e Gārgī), o primeiro discurso do Buda e a doutrina do não-eu, o *Dhammapada* e as *Therīgāthā*, o Sāṃkhya entre as primeiras escolas darśana, e o debate sobre o eu no *Milindapañha*.",[u01,u02,u03,u04,u05]))
+json.dump([a01,a02,a03,a04,a05],open('/home/user/gen/asm_f02_m04.json','w'),ensure_ascii=False)

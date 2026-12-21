@@ -61,7 +61,7 @@ a01=A(uid,"Avaliação — Os milésios",[
   "options":[{"id":"p1","text":"Tales"},{"id":"p2","text":"Anaximandro"},{"id":"p3","text":"Anaxímenes"},{"id":"x1","text":"Água"},{"id":"x2","text":"Ápeiron"},{"id":"x3","text":"Ar"}],
   "answerKey":{"p1":"x1","p2":"x2","p3":"x3"},"explanationMarkdown":"Segundo os testemunhos, sobretudo Aristóteles e Teofrasto.","dimensions":["KNOWLEDGE"]},
  SC(uid,2,"«DK 12 B1» indica:",["Um testemunho sobre Anaximandro","O fragmento 1 de Anaximandro","A página 12 de Diels","O primeiro livro de Anaximandro"],"b","B = fragmento; 12 = Anaximandro.",["c03"],("KNOWLEDGE",)),
- SC(uid,3,"Por que é preciso cautela ao ler Aristóteles sobre Tales?",["Porque Aristóteles odiava Tales","Porque Aristóteles relata e interpreta à luz da sua teoria das causas, e ele mesmo apresenta a razão de Tales como conjectura","Porque Tales escreveu em outra língua","Não é preciso cautela"],"b","É um testemunho, não um fragmento.",["c03","c04"],("INTERPRETATION",)),
+ SC(uid,3,"Por que é preciso cautela ao ler Aristóteles sobre Tales?",["Porque Tales deixou escritos que contradizem Aristóteles","Porque Aristóteles relata e interpreta à luz da sua teoria das causas, e ele mesmo apresenta a razão de Tales como conjectura","Porque Tales escreveu em outra língua","Porque o relato vem de Platão, e não de Aristóteles"],"b","É um testemunho, não um fragmento.",["c03","c04"],("INTERPRETATION",)),
  TF(uid,4,"No fragmento B1, Anaximandro usa uma linguagem de justiça e reparação para falar da relação entre as coisas.",True,"«Pagam umas às outras pena e reparação pela injustiça».",["c03"],("INTERPRETATION",)),
  SC(uid,5,"O que há de novo na pergunta dos milésios, segundo a unidade?",["Rejeitam qualquer ideia de divino","Buscam explicar o mundo por princípios gerais presentes nele e discutem as teorias uns dos outros","Fazem experimentos de laboratório","Escrevem tratados completos"],"b","A narrativa «do mito ao logos» é tratada com cautela.",["c01","c04"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u02
@@ -73,7 +73,7 @@ u02=U(MOD,2,"Xenófanes e Heráclito: crítica dos deuses, logos e mudança",1,
 r"""
 ### Xenófanes
 
-Xenófanes de Cólofon critica a imagem dos deuses nos poetas. Homero e Hesíodo, diz ele (B11), atribuíram aos deuses tudo o que entre os humanos é vergonhoso: roubo, adultério, engano. E observa (B15, B16) que os etíopes fazem deuses de nariz chato e pele escura, e os trácios deuses de olhos azuis e cabelos ruivos; se bois e cavalos tivessem mãos, desenhariam deuses com forma de bois e cavalos. A crítica não é ateísmo: Xenófanes propõe um deus único e diferente dos mortais. O ponto filosófico é mostrar como projetamos nossas características no que concebemos.
+Xenófanes de Cólofon critica a imagem dos deuses nos poetas. Homero e Hesíodo, diz ele (B11), atribuíram aos deuses tudo o que entre os humanos é vergonhoso: roubo, adultério, engano. E observa (B15, B16) que os etíopes fazem deuses de nariz chato e pele escura, e os trácios deuses de olhos azuis e cabelos ruivos; se bois e cavalos tivessem mãos, desenhariam deuses com forma de bois e cavalos. A crítica não é ateísmo. Em B23 Xenófanes fala de «um deus, o maior entre deuses e homens», diferente dos mortais no corpo e no pensamento, e em B24–B26 descreve-o como imóvel e movendo tudo pelo pensamento; se isso é monoteísmo é uma questão debatida, já que o próprio verso menciona outros deuses. O ponto filosófico é mostrar como projetamos nossas características no que concebemos.
 
 ### Heráclito: o logos
 
@@ -119,7 +119,7 @@ a02=A(uid,"Avaliação — Xenófanes e Heráclito",[
  TF(uid,3,"Há consenso de que «não se pode entrar duas vezes no mesmo rio» (B91) são as palavras exatas de Heráclito.",False,"Muitos estudiosos consideram B12 mais próximo do original e B91 uma paráfrase; a questão é debatida.",["c03"],("CRITICAL_ANALYSIS",)),
  SC(uid,3+1,"Em B50, Heráclito pede que se ouça:",["A ele mesmo","O logos","Os poetas","Os deuses de Homero"],"b","«Ouvindo não a mim, mas ao logos».",["c03"],("KNOWLEDGE",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Com base nos fragmentos B12, B30 e B53, explique em que sentido Heráclito pode afirmar ao mesmo tempo que tudo muda e que há uma ordem estável no mundo. Use ao menos dois localizadores.",
-  ["Explica a imagem do rio de B12 (mesmo rio, águas diferentes).","Relaciona o fogo de B30 à mudança com medida.","Interpreta a guerra de B53 como tensão entre opostos que gera ordem.","Usa ao menos dois localizadores e marca o que é interpretação."],
+  ["Explica a imagem do rio de B12 (mesmo rio, águas diferentes).","Relaciona o fogo de B30 à mudança com medida.","Propõe uma leitura de B53 (a guerra) apoiada no texto, relacionando-a à tensão entre opostos.","Usa ao menos dois localizadores e marca o que é interpretação."],
   "rub.interpretacao","Avalia-se a leitura dos fragmentos, não a adesão às teses de Heráclito.",["c03","c04"],("INTERPRETATION",))],rubric="rub.interpretacao",instr=INT)
 # ---------- u03
 uid=MOD+".u03"
@@ -164,7 +164,7 @@ r"""
  ("Por que o caminho do «não é» é rejeitado?","Porque não se pode conhecer nem dizer o que não é."),
  ("Cite três sinais do que é em B8.","Por exemplo: ingênito, imperecível, imóvel."),
  ("O que pretendem os paradoxos de Zenão?","Mostrar que admitir pluralidade e movimento leva a absurdos.")],
-[T(uid,1,"READING","Ler Parmênides e os testemunhos sobre Zenão","Leitura de DK 28 B2–B8 e DK 29.","Conhecer os textos eleatas.",
+[T(uid,1,"READING","Ler Parmênides e os testemunhos sobre Zenão","Leitura de DK 28 B2–B8 e DK 29 A25–A28.","Conhecer os textos eleatas.",
  "- Leia os fragmentos B2, B3, B6, B7 e B8 de Parmênides e os testemunhos sobre os paradoxos de Zenão.\n- No caderno, faça um resumo de leitura com o percurso do argumento de B8.",
  70,["ref.dk.parmenides-zenao"],"Resumo de leitura registrado.","Conhecimento dos textos eleatas.",["c03","c01"],RS("READING_SUMMARY")),
  T(uid,2,"LOGIC_EXERCISE","Reconstruir os argumentos de B8","Reconstrução de dois argumentos.","Aplicar a reconstrução lógica a Parmênides.",
@@ -234,7 +234,7 @@ a04=A(uid,"Avaliação — Pluralistas e atomistas",[
  SC(uid,1,"O que os pluralistas concedem a Parmênides?",["Que o movimento é ilusão","Que nada nasce do nada nem desaparece no nada","Que só há um ser","Nada"],"b","A mudança vira combinação do que não nasce.",["c01","c07"],("CRITICAL_ANALYSIS",)),
  SC(uid,2,"Segundo B12, o nous de Anaxágoras é:",["Misturado a todas as coisas","Não misturado e pôs em ordem todas as coisas","Uma das quatro raízes","O vazio"],"b","Ilimitado, autônomo, não misturado.",["c03"],("INTERPRETATION",)),
  TF(uid,3,"Os atomistas, contra Parmênides, admitem a existência do vazio.",True,"Átomos e vazio.",["c01"],("KNOWLEDGE",)),
- SC(uid,4,"No *Fédon*, Sócrates se decepciona com Anaxágoras porque:",["Ele nega o nous","Ele não usa o nous para explicar por que é melhor que as coisas sejam como são","Ele era ateniense","Ele escreveu em versos"],"b","Esperava explicações pelo melhor.",["c03"],("INTERPRETATION",)),
+ SC(uid,4,"No *Fédon*, Sócrates se decepciona com Anaxágoras porque:",["Ele nega o nous","Ele não usa o nous para explicar por que é melhor que as coisas sejam como são","Ele atribui ao nous a criação do mundo a partir do nada","Ele explica tudo por amor e ódio, como Empédocles"],"b","Esperava explicações pelo melhor.",["c03"],("INTERPRETATION",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Explique a tensão entre os fragmentos B9 e B125 de Demócrito e proponha uma leitura que a torne coerente, indicando o que nela é interpretação sua.",
   ["Apresenta o conteúdo de B9 (convenção × átomos e vazio).","Apresenta a objeção dos sentidos em B125.","Propõe uma leitura coerente, apoiada no texto.","Marca o que é interpretação e usa os localizadores."],
   "rub.interpretacao","Qualquer leitura fundamentada pode obter o nível máximo.",["c03","c09"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.interpretacao",instr=INT)

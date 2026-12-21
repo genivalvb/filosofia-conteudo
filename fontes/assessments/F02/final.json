@@ -58,29 +58,29 @@
         {
           "id": "q.f02.final.002",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O fragmento B12 de Heráclito (o rio) é usado para pensar:",
+          "promptMarkdown": "Na leitura apresentada no m01, o fragmento B12 de Heráclito (o rio) serve para pensar:",
           "options": [
             {
               "id": "a",
-              "text": "A imobilidade do ser"
+              "text": "A imobilidade do ser, como em Parmênides"
             },
             {
               "id": "b",
-              "text": "A permanência na mudança"
+              "text": "A permanência de uma unidade através da mudança"
             },
             {
               "id": "c",
-              "text": "A existência do vazio"
+              "text": "A existência do vazio entre os átomos"
             },
             {
               "id": "d",
-              "text": "A teoria das Formas"
+              "text": "A separação entre as Formas e o sensível"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Mesmo rio, águas diferentes.",
+          "explanationMarkdown": "Mesmo rio, águas diferentes; outras leituras (B91) são discutidas na unidade.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -208,7 +208,7 @@
           "options": [
             {
               "id": "a",
-              "text": "À importância dos ritos"
+              "text": "À importância dos ritos, que Xunzi rejeita"
             },
             {
               "id": "b",
@@ -216,11 +216,11 @@
             },
             {
               "id": "c",
-              "text": "À existência do céu"
+              "text": "À necessidade de mestres, que Mêncio dispensa"
             },
             {
               "id": "d",
-              "text": "À língua chinesa"
+              "text": "Ao valor do benefício como único critério, que ambos aceitam"
             }
           ],
           "answerKey": [
@@ -241,11 +241,11 @@
         {
           "id": "q.f02.final.007",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O argumento moísta do amor imparcial (Mozi, caps. 14–16) parte de que:",
+          "promptMarkdown": "O argumento moísta do cuidado inclusivo (jian ai; Mozi, caps. 14–16) parte de que:",
           "options": [
             {
               "id": "a",
-              "text": "A desordem nasce de não amar os outros como a si mesmo"
+              "text": "A desordem nasce da parcialidade: cuidar do que é seu e não do que é dos outros"
             },
             {
               "id": "b",
@@ -494,34 +494,35 @@
         {
           "id": "q.f02.final.014",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Em *Categorias* 5, substância primeira é:",
+          "promptMarkdown": "Segundo *Categorias* 5, se as substâncias primeiras não existissem:",
           "options": [
             {
               "id": "a",
-              "text": "A espécie"
+              "text": "As espécies continuariam a existir por si"
             },
             {
               "id": "b",
-              "text": "O indivíduo"
+              "text": "Nada mais poderia existir"
             },
             {
               "id": "c",
-              "text": "A Forma separada"
+              "text": "Só as qualidades existiriam"
             },
             {
               "id": "d",
-              "text": "A qualidade"
+              "text": "As Formas as substituiriam"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "2a11–14.",
+          "explanationMarkdown": "2b5–6: prioridade do indivíduo.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c04"
+            "comp.c04",
+            "comp.c07"
           ],
           "neutralityChecked": false,
           "sequence": 14,
@@ -530,33 +531,34 @@
         {
           "id": "q.f02.final.015",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Em *De anima* II.1, a alma é definida como:",
+          "promptMarkdown": "Pela definição de *De anima* II.1, perguntar se alma e corpo são uma só coisa é como perguntar:",
           "options": [
             {
               "id": "a",
-              "text": "Um corpo sutil"
+              "text": "Se o piloto e o navio são uma só coisa"
             },
             {
               "id": "b",
-              "text": "Primeira atualidade de um corpo natural orgânico"
+              "text": "Se a cera e a figura impressa nela são uma só coisa"
             },
             {
               "id": "c",
-              "text": "Harmonia dos elementos"
+              "text": "Se o Igual mesmo e os iguais são uma só coisa"
             },
             {
               "id": "d",
-              "text": "Forma separada"
+              "text": "Se o puruṣa e a prakṛti são uma só coisa"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "412a19–b6.",
+          "explanationMarkdown": "412b6–9.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
+            "comp.c03",
             "comp.c04"
           ],
           "neutralityChecked": false,
@@ -783,6 +785,298 @@
         {
           "id": "q.f02.final.022",
           "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No diálogo de Yājñavalkya e Maitreyī (*Bṛhadāraṇyaka* 2.4), Maitreyī recusa a riqueza porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Prefere ficar com Kātyāyanī"
+            },
+            {
+              "id": "b",
+              "text": "Ela não a tornaria imortal"
+            },
+            {
+              "id": "c",
+              "text": "É proibida às mulheres"
+            },
+            {
+              "id": "d",
+              "text": "Yājñavalkya não a tem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "«Que farei com o que não me torna imortal?»",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.023",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No poema atribuído a Subhā (Thig 14.1), o gesto de entregar o olho responde:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A uma ordem do Buda"
+            },
+            {
+              "id": "b",
+              "text": "À insistência do homem nos olhos dela, desfazendo o desejo dele"
+            },
+            {
+              "id": "c",
+              "text": "A uma doença"
+            },
+            {
+              "id": "d",
+              "text": "A um ritual védico"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Thig 14.1, vv. 366–399.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 23,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.024",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Milindapañha*, o carro é usado para mostrar que «Nāgasena»:",
+          "options": [
+            {
+              "id": "a",
+              "text": "É o nome de uma parte do corpo"
+            },
+            {
+              "id": "b",
+              "text": "É uma designação dependente dos agregados"
+            },
+            {
+              "id": "c",
+              "text": "É um ātman permanente"
+            },
+            {
+              "id": "d",
+              "text": "Não tem uso algum na linguagem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Livro II, cap. 1, § 1; versos de Vajirā (SN 5.10).",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 24,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.025",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na escada de Diotima (*Banquete* 210a–211b), o degrau que vem logo depois da beleza das almas é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A beleza de um corpo"
+            },
+            {
+              "id": "b",
+              "text": "A beleza das práticas e das leis"
+            },
+            {
+              "id": "c",
+              "text": "O Belo mesmo"
+            },
+            {
+              "id": "d",
+              "text": "A beleza dos conhecimentos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "210c.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 25,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.026",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *República* IV, o caso de Leôncio separa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A razão e o apetite"
+            },
+            {
+              "id": "b",
+              "text": "O ímpeto e o apetite"
+            },
+            {
+              "id": "c",
+              "text": "A razão e o ímpeto"
+            },
+            {
+              "id": "d",
+              "text": "O corpo e a alma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "439e–440a.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 26,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.027",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *Política* I.2, o ser humano é mais político que as abelhas porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vive em grupos maiores"
+            },
+            {
+              "id": "b",
+              "text": "Tem a fala, que exprime o útil e o justo"
+            },
+            {
+              "id": "c",
+              "text": "Obedece a um rei"
+            },
+            {
+              "id": "d",
+              "text": "Trabalha mais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "1253a9–18.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 27,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.028",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção de *Metafísica* A9 às Formas é que elas:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Movem-se demais"
+            },
+            {
+              "id": "b",
+              "text": "Não são causa do movimento e da geração das coisas sensíveis"
+            },
+            {
+              "id": "c",
+              "text": "São idênticas às substâncias primeiras"
+            },
+            {
+              "id": "d",
+              "text": "Foram inventadas por Heráclito"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "991a8–11.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 28,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.029",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *Enéadas* I.6.1, Plotino rejeita que a beleza seja só simetria porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nada é simétrico"
+            },
+            {
+              "id": "b",
+              "text": "Coisas simples, como uma cor ou a luz, também são belas"
+            },
+            {
+              "id": "c",
+              "text": "A simetria é divina demais"
+            },
+            {
+              "id": "d",
+              "text": "Platão a definiu assim"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "I.6.1.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 29,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.final.030",
+          "type": "SINGLE_CHOICE",
           "promptMarkdown": "As três hipóstases de Plotino são:",
           "options": [
             {
@@ -813,11 +1107,11 @@
             "comp.c02"
           ],
           "neutralityChecked": false,
-          "sequence": 22,
+          "sequence": 30,
           "reviewStatus": "IN_REVIEW"
         },
         {
-          "id": "q.f02.final.023",
+          "id": "q.f02.final.031",
           "type": "TEXT_INTERPRETATION",
           "promptMarkdown": "Escolha uma das passagens abaixo e interprete-a: reconstrua o que o texto afirma, situe a passagem na obra e indique uma leitura debatida dela, marcando o que é interpretação sua.\n\n- (a) *República* 509b (o Bem «além do ser»).\n- (b) *Zhuangzi*, cap. 2 (o sonho da borboleta).\n- (c) SN 22.59 (o argumento do controle).\n- (d) *Metafísica* Λ7, 1072b3 («move como o que é amado»).",
           "expectedPoints": [
@@ -837,7 +1131,7 @@
             "comp.c04"
           ],
           "neutralityChecked": false,
-          "sequence": 23,
+          "sequence": 31,
           "reviewStatus": "IN_REVIEW"
         }
       ]

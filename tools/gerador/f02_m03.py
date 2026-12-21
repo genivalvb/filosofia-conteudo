@@ -10,6 +10,10 @@ u01=U(MOD,1,"Confúcio: humanidade, ritual e governo pela virtude",2,
  "Interpretar a tese do governo pela virtude e pelos ritos (2.1, 2.3) e a retificação dos nomes (13.3).",
  "Discutir o caso do pai que furta uma ovelha (13.18) como problema de lealdade familiar e justiça pública."],
 r"""
+### Uma nota de periodização
+
+Chamamos este pensamento de «clássico» e o estudamos em Filosofia Antiga porque os seus textos fundadores foram compostos, em grande parte, entre os séculos VI e III a.C., na mesma época da filosofia grega clássica. A divisão europeia em «Antiguidade» e «Idade Média», porém, não organiza a história chinesa, que costuma ser periodizada por dinastias e por períodos como o das Primaveras e Outonos e o dos Reinos Combatentes. Os textos também foram compilados e editados ao longo de séculos.
+
 ### Um texto de conversas
 
 Os *Analectos* (*Lunyu*) reúnem falas atribuídas a Confúcio (Kongzi, tradicionalmente 551–479 a.C.) e a discípulos, compiladas por gerações posteriores; quanto reflete o Confúcio histórico e quando cada parte foi composta são questões discutidas. O texto não argumenta como um tratado: oferece respostas curtas, muitas vezes diferentes conforme o interlocutor.
@@ -34,17 +38,17 @@ Em 13.18, o duque de She conta que na sua terra há um homem tão íntegro que, 
  ("retificacao-nomes","Retificação dos nomes","Fazer os nomes corresponderem às coisas e às funções, condição do bom governo (13.3).")],
 r"""
 - 2.3 aplicado hoje: uma escola que só multa os alunos por atraso pode reduzir os atrasos sem criar respeito pelo horário; uma que cultiva o hábito e o exemplo busca outra coisa. A comparação é nossa, não do texto.
-- Retificar os nomes: chamar de «consulta pública» uma reunião em que nada pode ser mudado é um uso que Confúcio criticaria.
+- Retificar os nomes: chamar de «consulta pública» uma reunião em que nada pode ser mudado seria um caso de nomes que não correspondem às coisas (aplicação nossa de 13.3, não do texto).
 """,
 ["Governar pela virtude é uma alternativa à lei ou um complemento dela?",
  "Como você responderia ao caso de 13.18? Que valores estão em conflito?",
  "O ritual educa ou apenas conforma?"],
-[("ref.confucio.analectos.f02","REQUIRED","INTERMEDIARIA"),("ref.vannorden.retomar.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.confucio.analectos.f02","REQUIRED","INTERMEDIARIA"),("ref.vannorden.introducao.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("O que é ren?","A virtude da humanidade ou benevolência."),
  ("O que diz 2.3 sobre leis e castigos?","Evitam as punições, mas sem senso de vergonha; a virtude e os ritos geram vergonha e correção."),
  ("O que é a retificação dos nomes?","Fazer os nomes corresponderem às coisas e funções."),
  ("Como se define o junzi?","Pela virtude, não pelo nascimento.")],
-[T(uid,1,"READING","Ler passagens dos Analectos","Leitura de 2.1, 2.3, 4.15, 12.1, 13.3 e 13.18.","Conhecer as noções centrais na fonte.",
+[T(uid,1,"READING","Ler passagens dos Analectos","Leitura de 2.1, 2.3, 4.15, 12.1, 12.2, 13.3 e 13.18.","Conhecer as noções centrais na fonte.",
  "- Leia as passagens indicadas.\n- No caderno, faça um resumo de leitura com uma frase sua para cada passagem e as noções que ela usa.",
  60,["ref.confucio.analectos.f02"],"Resumo de leitura registrado.","Conhecimento das noções confucianas.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"INTERPRETATION","Interpretar 2.3 e 13.3","Interpretação da teoria do governo.","Ler duas passagens em conjunto.",
@@ -92,7 +96,7 @@ r"""
 ["Temos deveres especiais para com a família? Como eles se conciliam com a imparcialidade?",
  "O benefício é um bom critério para avaliar ritos e costumes?",
  "A resposta moísta à objeção da piedade filial é convincente?"],
-[("ref.mozi.14-16","REQUIRED","INTERMEDIARIA"),("ref.vannorden.retomar.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.mozi.14-16","REQUIRED","INTERMEDIARIA"),("ref.graham.disputers.integral","COMPLEMENTARY","INTERMEDIARIA")],
 [("Qual é a causa da desordem segundo os capítulos 14–16?","A parcialidade."),
  ("O que é jian ai?","Cuidado inclusivo: considerar os outros como os seus."),
  ("Qual é o critério moísta de avaliação?","O benefício para o mundo."),
@@ -147,7 +151,7 @@ r"""
 ["A reação imediata diante da criança no poço prova que a natureza humana é boa?",
  "Se a natureza humana é má, de onde vem o desejo dos sábios de criar os ritos? É uma objeção clássica a Xunzi.",
  "As duas posições têm consequências diferentes para a educação?"],
-[("ref.mengzi.2a6-6a","REQUIRED","INTERMEDIARIA"),("ref.xunzi.23","REQUIRED","INTERMEDIARIA"),("ref.vannorden.retomar.integral","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.mengzi.2a6-6a","REQUIRED","INTERMEDIARIA"),("ref.xunzi.23","REQUIRED","INTERMEDIARIA"),("ref.vannorden.introducao.integral","COMPLEMENTARY","INTRODUTORIA")],
 [("Quais são os quatro brotos de Mêncio?","Compaixão, vergonha, deferência e senso de certo e errado."),
  ("O que mostra o exemplo da criança no poço?","Que todos têm um coração que não suporta o sofrimento dos outros."),
  ("Qual é a tese de Xunzi no cap. 23?","A natureza humana é má; o bem é obra do esforço deliberado."),
@@ -163,7 +167,7 @@ r"""
  60,["ref.mengzi.2a6-6a","ref.xunzi.23"],"Plano registrado.","Planejamento de um ensaio.",["c14","c07"],RS("OWN_IDEA"),pre(uid,2,"Pressupõe as duas leituras.")),
  T(uid,4,"ASSESSMENT","Escrever o ensaio e fazer a avaliação","Avaliação com ensaio de 1.000 a 1.500 palavras.","Produzir um ensaio comparativo e avaliá-lo pela rubrica.","- Faça as questões objetivas e escreva o ensaio a partir do seu plano.\n- Depois do envio, faça a autoavaliação com a rubrica de ensaio.",180,[],"Avaliação e ensaio enviados.","Ensaio comparativo avaliado pela rubrica.",["c14","c07","c03"],{"assessmentId":"asmt."+uid},pre(uid,3,"O ensaio parte do plano."))])
 a03=A(uid,"Avaliação — Mêncio e Xunzi (com ensaio)",[
- SC(uid,1,"No exemplo da criança à beira do poço (2A6), a compaixão que sentimos não vem:",["De um coração que não suporta o sofrimento alheio","Do desejo de ganhar o favor dos pais ou fama","De uma reação imediata","De algo comum a todos os humanos"],"b","Mêncio exclui explicitamente esses motivos.",["c03"],("INTERPRETATION",)),
+ SC(uid,1,"No exemplo da criança à beira do poço (2A6), a compaixão que sentimos **não** vem:",["De um coração que não suporta o sofrimento alheio","Do desejo de ganhar o favor dos pais ou fama","De uma reação imediata","De algo comum a todos os humanos"],"b","Mêncio exclui explicitamente esses motivos.",["c03"],("INTERPRETATION",)),
  {**SC(uid,2,"Associe cada broto à virtude que ele inicia, segundo Mêncio.",[],"a","",["c02"]),"type":"MATCHING",
   "options":[{"id":"b1","text":"Compaixão"},{"id":"b2","text":"Vergonha"},{"id":"b3","text":"Deferência"},{"id":"b4","text":"Senso de certo e errado"},{"id":"v1","text":"Humanidade (ren)"},{"id":"v2","text":"Retidão (yi)"},{"id":"v3","text":"Ritual (li)"},{"id":"v4","text":"Sabedoria (zhi)"}],
   "answerKey":{"b1":"v1","b2":"v2","b3":"v3","b4":"v4"},"explanationMarkdown":"2A6.","dimensions":["KNOWLEDGE"]},
@@ -185,7 +189,7 @@ O *Daodejing* é tradicionalmente atribuído a Laozi, figura sobre cuja existên
 
 - Os opostos geram-se uns aos outros (cap. 2): reconhecer o belo como belo já cria o feio; difícil e fácil, longo e curto completam-se.
 - O vazio é útil (cap. 11): trinta raios convergem no cubo da roda, mas é o vazio do centro que a faz útil; o mesmo vale para o pote e a casa.
-- O dao segue o que é espontâneo, **ziran**, «assim por si mesmo» (cap. 25), e não faz nada, mas nada deixa de ser feito (cap. 37). A **não ação** (wuwei) não é inércia: é agir sem forçar, sem impor planos artificiais, também no governo.
+- O dao segue o que é espontâneo, **ziran**, «assim por si mesmo» (cap. 25), e não faz nada, mas nada deixa de ser feito (cap. 37, na versão recebida; os manuscritos de Guodian e Mawangdui trazem formulações diferentes, um exemplo da variação textual discutida acima). A **não ação** (wuwei) não é inércia: é agir sem forçar, sem impor planos artificiais, também no governo.
 
 ### Zhuangzi
 
@@ -279,9 +283,10 @@ a05=A(uid,"Avaliação — Han Feizi",[
   "options":[{"id":"n1","text":"Fa"},{"id":"n2","text":"Shu"},{"id":"n3","text":"Shi"},{"id":"x1","text":"Lei pública com recompensas e castigos"},{"id":"x2","text":"Técnicas de controle dos ministros"},{"id":"x3","text":"Autoridade do cargo"}],
   "answerKey":{"n1":"x1","n2":"x2","n3":"x3"},"explanationMarkdown":"A síntese atribuída a Han Fei.","dimensions":["KNOWLEDGE"]},
  SC(uid,2,"A parábola do lavrador de Song (cap. 49) critica:",["Quem trabalha demais","Quem governa o presente com os métodos dos antigos","Os caçadores","Os legistas"],"b","As circunstâncias mudaram.",["c03"],("INTERPRETATION",)),
+ SC(uid,4,"Na síntese atribuída a Han Fei, o governante deve manter-se:",["Visível e próximo dos ministros, guiando-os pelo exemplo","Discreto e impenetrável, controlando os ministros pela correspondência entre nome e desempenho","Fiel aos ritos dos reis antigos","Ausente, entregando o poder aos letrados"],"b","Cap. 5 (o caminho do governante).",["c03"],("INTERPRETATION",)),
  TF(uid,3,"Para Han Fei, um bom sistema de governo depende da virtude excepcional do governante.",False,"Deve funcionar com pessoas comuns, pela lei, técnica e posição.",["c03"],("INTERPRETATION",)),
- DQ(uid,4,"AUTHOR_COMPARISON","Compare a concepção de governo de Confúcio (*Analectos* 2.1, 2.3, 13.3) com a de Han Fei (caps. 5 e 49). Trate da natureza humana pressuposta, dos meios de governo e do papel da tradição, e avalie uma força e uma fraqueza de cada posição.",
-  ["Apresenta com fidelidade a posição de Confúcio, com localizadores.","Apresenta com fidelidade a posição de Han Fei (fa, shu, shi; crítica aos antigos).","Compara os três aspectos pedidos.","Avalia com argumentos uma força e uma fraqueza de cada posição, sem tomar uma como medida da outra."],
+ DQ(uid,5,"AUTHOR_COMPARISON","Compare a concepção de governo de Confúcio (*Analectos* 2.1, 2.3, 13.3) com a de Han Fei (caps. 5 e 49). Trate da natureza humana pressuposta, dos meios de governo e do papel da tradição, e aponte as semelhanças e diferenças que importam para o problema do governo.",
+  ["Apresenta com fidelidade a posição de Confúcio, com localizadores.","Apresenta com fidelidade a posição de Han Fei (fa, shu, shi; crítica aos antigos).","Compara os três aspectos pedidos.","Aponta semelhanças e diferenças que importam para o problema do governo, sem tomar uma posição como medida da outra."],
   "rub.comparacao","Qualquer avaliação pode obter o nível máximo; avalia-se a fidelidade e a argumentação.",["c07","c03","c12"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.comparacao",instr=INT)
 dump('disciplines/F02/modules/m03.json',M("f02",3,"Pensamento clássico chinês","Confúcio, Mozi, o debate entre Mêncio e Xunzi sobre a natureza humana, o *Daodejing* e o *Zhuangzi*, e o legismo de Han Fei, em grande parte contemporâneos da filosofia grega clássica.",[u01,u02,u03,u04,u05]))
 json.dump([a01,a02,a03,a04,a05],open('/home/user/gen/asm_f02_m03.json','w'),ensure_ascii=False)
