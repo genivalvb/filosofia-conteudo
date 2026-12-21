@@ -5,7 +5,7 @@
     "title": "Ética aplicada e ensaio",
     "description": "Fome, aborto, futuro e o ensaio.",
     "sequence": 6,
-    "reviewStatus": "IN_REVIEW",
+    "reviewStatus": "APPROVED",
     "units": [
       {
         "id": "unit.f10.m06.u01",
@@ -17,7 +17,7 @@
           "Examinar a premissa de prevenção.",
           "Avaliar a objeção da exigência excessiva."
         ],
-        "theoryMarkdown": "### O argumento\n\n(1) Sofrimento e morte por falta de comida, abrigo e cuidados são maus. (2) Se podemos impedir algo mau sem sacrificar nada de importância moral comparável, devemos fazê-lo. Logo, devemos ajudar muito mais do que costumamos.\n\n### O lago\n\nQuem vê uma criança se afogando num lago raso deve entrar, mesmo sujando a roupa. A **distância** e o número de outros que poderiam ajudar não mudam, para Singer, o dever.\n\n### Objeção\n\nLevado a sério, o princípio exige quase tudo. Há quem rejeite a premissa e quem aceite a exigência.",
+        "theoryMarkdown": "### O argumento\n\n(1) Sofrimento e morte por falta de comida, abrigo e cuidados são maus. (2) Se podemos impedir algo mau sem sacrificar nada de importância moral comparável, devemos fazê-lo. (3) Podemos impedir parte desse mal sem sacrificar nada de importância moral comparável. Logo, devemos impedi-lo, o que exige ajudar muito mais do que costumamos.\n\n### O lago\n\nQuem vê uma criança se afogando num lago raso deve entrar, mesmo sujando a roupa. A **distância** e o número de outros que poderiam ajudar não mudam, para Singer, o dever.\n\n### Objeção\n\nLevado a sério, o princípio exige quase tudo. Há quem rejeite a premissa e quem aceite a exigência.",
         "concepts": [
           {
             "id": "concept.f10.principio-prevencao",
@@ -73,7 +73,7 @@
           "asmt.f10.m06.u01"
         ],
         "sequence": 1,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f10.m06.u01.t01",
@@ -99,7 +99,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u01.t02",
@@ -133,7 +133,7 @@
               "comp.c12"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u01.t03",
@@ -165,7 +165,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u01.t04",
@@ -197,7 +197,7 @@
               "comp.c02"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u01.t05",
@@ -224,7 +224,7 @@
               "comp.c03"
             ],
             "sequence": 5,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -289,7 +289,7 @@
           "asmt.f10.m06.u02"
         ],
         "sequence": 2,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f10.m06.u02.t01",
@@ -316,7 +316,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u02.t02",
@@ -350,7 +350,7 @@
               "comp.c12"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u02.t03",
@@ -383,7 +383,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u02.t04",
@@ -410,7 +410,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -470,7 +470,7 @@
           "asmt.f10.m06.u03"
         ],
         "sequence": 3,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f10.m06.u03.t01",
@@ -496,7 +496,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u03.t02",
@@ -529,7 +529,7 @@
               "comp.c08"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u03.t03",
@@ -561,7 +561,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u03.t04",
@@ -588,7 +588,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -637,6 +637,11 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
+            "referenceId": "ref.marquis.abortion.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
             "referenceId": "ref.ramose.ubuntu.ubuntu",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
@@ -658,7 +663,7 @@
           "asmt.f10.m06.u04"
         ],
         "sequence": 4,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f10.m06.u04.t01",
@@ -685,7 +690,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u04.t02",
@@ -706,6 +711,7 @@
               "ref.singer.famine.integral",
               "ref.jonas.responsabilidade.1-2",
               "ref.thomson.abortion.integral",
+              "ref.marquis.abortion.integral",
               "ref.ramose.ubuntu.ubuntu"
             ],
             "completionCriteria": "Registro no caderno.",
@@ -721,7 +727,7 @@
               "comp.c13"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u04.t03",
@@ -754,7 +760,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f10.m06.u04.t04",
@@ -781,7 +787,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       }

@@ -9,7 +9,7 @@ Um ato é errado se sua realização seria proibida por qualquer conjunto de pri
 
 ### Razões individuais
 
-As objeções a um princípio são as de **cada pessoa**: não se somam os pequenos incômodos de muitos contra o dano grave de um. Isso não torna o número sempre irrelevante: entre danos de gravidade comparável, Scanlon argumenta que se pode salvar o grupo maior.
+As objeções a um princípio são as de **cada pessoa**: não se somam os pequenos incômodos de muitos contra o dano grave de um. Isso não torna o número sempre irrelevante: entre danos de gravidade comparável, Scanlon argumenta que se deve salvar o grupo maior.
 
 ### Questão
 
@@ -50,7 +50,7 @@ Os juízos morais pretendem afirmar valores **objetivos**; não há tais valores
  ("teoria-erro","Teoria do erro","Os juízos morais visam uma objetividade que não existe.")],
 "- «Isto produz prazer, mas é bom?» soa como pergunta real, não como «isto é prazeroso, mas é prazeroso?».",
 ["Uma identidade poderia ser descoberta e ainda parecer aberta?","O desacordo moral prova algo?"],
-["ref.moore.principia.1","ref.mackie.ethics.1"],["ref.kripke.naming.apriori"],"ref.sep.metaetica.sel",
+["ref.moore.principia.1","ref.mackie.ethics.1"],["ref.kripke.naming.termos-naturais"],"ref.sep.metaetica.sel",
 [("O que conclui a questão aberta?","Que «bom» não é definível por outra propriedade."),("Quais argumentos de Mackie?","Relatividade e estranheza.")],
 "Leia os parágrafos indicados de Moore e o capítulo 1 de Mackie.",
 ("LOGIC_EXERCISE","Reconstruir os argumentos","- Escreva os dois argumentos e uma resposta a cada.",["c05","c13"]),

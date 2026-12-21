@@ -5,7 +5,7 @@ u1=unit(MOD,1,"Fome e obrigação: Singer",3,
 r"""
 ### O argumento
 
-(1) Sofrimento e morte por falta de comida, abrigo e cuidados são maus. (2) Se podemos impedir algo mau sem sacrificar nada de importância moral comparável, devemos fazê-lo. Logo, devemos ajudar muito mais do que costumamos.
+(1) Sofrimento e morte por falta de comida, abrigo e cuidados são maus. (2) Se podemos impedir algo mau sem sacrificar nada de importância moral comparável, devemos fazê-lo. (3) Podemos impedir parte desse mal sem sacrificar nada de importância moral comparável. Logo, devemos impedi-lo, o que exige ajudar muito mais do que costumamos.
 
 ### O lago
 
@@ -104,7 +104,7 @@ Antes de entregar, confira se cada premissa está à vista e se o adversário re
  ("caridade","Princípio de caridade","Reconstruir a posição contrária na sua forma mais forte.")],
 "- Tese fraca: «a tecnologia é complicada». Tese examinável: «quem lança um sistema deve responder por danos previsíveis, mesmo sem intenção».",
 ["A sua tese sobrevive à melhor objeção?","Que fato empírico mudaria sua conclusão?"],
-["ref.singer.famine.integral","ref.jonas.responsabilidade.1-2"],["ref.thomson.abortion.integral","ref.ramose.ubuntu.ubuntu"],None,
+["ref.singer.famine.integral","ref.jonas.responsabilidade.1-2"],["ref.thomson.abortion.integral","ref.marquis.abortion.integral","ref.ramose.ubuntu.ubuntu"],None,
 [("O que é o princípio de caridade?","Reconstruir o adversário na melhor forma."),("O que se avalia no ensaio?","Razões, não a posição.")],
 "Releia as fontes pertinentes ao seu problema.",
 ("ESSAY","Ensaio: ética e sociedade contemporânea","- Escreva o ensaio de 1.000 a 1.500 palavras com tese, duas teorias, objeção e resposta.",["c12","c08","c13"]),

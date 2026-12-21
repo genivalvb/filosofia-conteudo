@@ -26,7 +26,7 @@ Rito sem humanidade é vazio (3.3); humanidade sem forma não se realiza nas rel
 [S("Nos *Analectos*, li designa:",["os ritos e formas de conduta nas relações","o cálculo do prazer","a ciência da natureza","a dúvida"],"12.1.","c04"),
  S("A máxima de 15.24 é formulada:",["negativamente: não impor o que não se deseja","como maximização","como contrato","como mandamento divino"],"Shu.","c08","INTERPRETATION"),
  V("Para a leitura apresentada, rito e humanidade são independentes e um dispensa o outro.",False,"Um dá forma ao outro.","c08","INTERPRETATION"),
- S("Aproximar 15.24 da universalização kantiana exige notar que:",["a máxima parte dos desejos e relações, e Kant de uma lei da razão","são a mesma frase e teoria","Confúcio leu Kant","Kant recusa máximas"],"Semelhança com diferença de fundamento.","c13","CRITICAL_ANALYSIS")],mins=(60,75))
+ S("Aproximar 15.24 da universalização kantiana exige notar que:",["a máxima de 15.24 parte dos desejos e das relações; a fórmula de Kant, de uma lei da razão","são a mesma frase e teoria","Confúcio leu Kant","Kant recusa máximas"],"Semelhança com diferença de fundamento.","c13","CRITICAL_ANALYSIS")],mins=(60,75))
 u2=unit(MOD,2,"Mêncio e Xunzi: natureza e cultivo",2,
 ["Contrastar as teses sobre a natureza humana.","Reconstruir um argumento de cada.","Relacionar com educação."],
 r"""
