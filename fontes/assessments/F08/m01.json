@@ -16,7 +16,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m01.u01.001",
@@ -43,32 +43,32 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "97a–98b.",
+          "explanationMarkdown": "Mênon 97e–98a: a opinião verdadeira só se fixa quando amarrada por um raciocínio sobre a causa.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u01.002",
           "type": "TRUE_FALSE",
           "promptMarkdown": "O *Teeteto* termina com uma definição de conhecimento aceita pelos interlocutores.",
           "answerKey": false,
-          "explanationMarkdown": "Termina em aporia.",
+          "explanationMarkdown": "O diálogo recusa as três definições examinadas e termina em aporia.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u01.003",
@@ -95,16 +95,16 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "201a–c.",
+          "explanationMarkdown": "Teeteto 201a–c: o jurado persuadido pode julgar certo sem ter visto o fato; opinião verdadeira não é ciência.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u01.004",
@@ -131,16 +131,16 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Cuidado histórico.",
+          "explanationMarkdown": "*Logos* tem vários sentidos no diálogo e não coincide com «justificação».",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -158,7 +158,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m01.u02.001",
@@ -185,16 +185,16 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Γ 7.",
+          "explanationMarkdown": "Γ 7: dizer do que é que é, e do que não é que não é, é verdadeiro.",
           "dimensions": [
             "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u02.002",
@@ -221,32 +221,32 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Objeção clássica.",
+          "explanationMarkdown": "Dois sistemas coerentes e incompatíveis não podem ser ambos verdadeiros.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u02.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "Usar a coerência como critério obriga a definir a verdade como coerência.",
           "answerKey": false,
-          "explanationMarkdown": "Critério e definição diferem.",
+          "explanationMarkdown": "O critério diz como reconhecer; a definição diz o que é.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u02.004",
@@ -273,16 +273,16 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Utilidade e verdade.",
+          "explanationMarkdown": "O conforto é um efeito em quem crê e, sozinho, não mostra como as coisas são.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -301,7 +301,7 @@
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.comparacao",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m01.u03.001",
@@ -310,7 +310,7 @@
           "options": [
             {
               "id": "a",
-              "text": "porque não consultou os emigrantes sobre lógica"
+              "text": "porque o navio naufragou, e só o resultado decide a culpa"
             },
             {
               "id": "b",
@@ -328,32 +328,32 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Argumento do armador.",
+          "explanationMarkdown": "O armador abafou as dúvidas em vez de investigar; o desfecho não altera o modo como formou a crença.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u03.002",
           "type": "TRUE_FALSE",
           "promptMarkdown": "James sustenta que se pode crer em qualquer coisa contra a evidência, desde que agrade.",
           "answerKey": false,
-          "explanationMarkdown": "A tese é restrita a opções genuínas não decididas pela evidência.",
+          "explanationMarkdown": "James restringe a tese a opções genuínas que a evidência não decide.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u03.003",
@@ -380,16 +380,16 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Terminologia.",
+          "explanationMarkdown": "Na opção forçada não há terceira via: abster-se equivale na prática a uma das alternativas.",
           "dimensions": [
             "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m01.u03.004",
@@ -411,9 +411,9 @@
             "comp.c07",
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

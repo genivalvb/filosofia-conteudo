@@ -53,7 +53,7 @@ Um sistema coerente pode estar desligado do mundo, como uma fantasia bem constru
 [S("A objeção do isolamento diz que:",["um sistema pode ser coerente e não dizer nada verdadeiro sobre o mundo","a coerência é impossível","toda crença é básica","o coerentista nega a lógica"],"Coerência interna não garante contato com o mundo (seção «O isolamento»).","c05","ARGUMENTATION"),
  S("Para o coerentista, a justificação é sobretudo:",["uma propriedade holística, do sistema","transmitida linearmente de um ponto sem apoio","a utilidade da crença","a autoridade de quem a afirma"],"O apoio é mútuo e a justificação pertence ao sistema (seção «A alternativa»).","c04"),
  V("BonJour sustentou a vida toda, sem revisão, a versão coerentista do livro de 1985.",False,"Mais tarde abandonou o coerentismo.","c13","KNOWLEDGE"),
- S("«Ou a experiência tem conteúdo afirmativo e pede justificação, ou não tem e não apoia crença.» Uma resposta fundacionista precisa:",["mostrar que há conteúdo que apoia sem precisar ele mesmo de justificação","negar que haja experiências","aceitar o regresso infinito como prova","dispensar o conceito de apoio"],"Para sair do dilema é preciso um conteúdo que apoie sem pedir apoio (seção «Contra o dado»; BonJour, cap. 4).","c13","CRITICAL_ANALYSIS")])
+ S("«Ou a experiência tem conteúdo afirmativo e pede justificação, ou não tem e não apoia crença.» Uma resposta fundacionista precisa:",["mostrar que há conteúdo que apoia sem precisar ele mesmo de justificação","negar que haja experiências","aceitar o regresso infinito como prova","dispensar o conceito de apoio"],"Para sair do dilema é preciso um conteúdo que apoie sem pedir apoio (seção «Contra o dado»; BonJour, cap. 4).","c13","CRITICAL_ANALYSIS")],mins=(180,75))
 u3=unit(MOD,3,"Confiabilismo",2,
 ["Explicar a tese de Goldman sobre justificação.","Aplicar a noção de processo confiável.","Examinar contraexemplos."],
 r"""
@@ -90,7 +90,7 @@ O **internalismo** exige que o que justifica esteja acessível ao sujeito; o **e
 
 ### A jangada e a pirâmide
 
-Sosa usa as imagens de Neurath e do edifício para opor coerentismo e fundacionismo e sugere olhar para as **virtudes intelectuais**: disposições estáveis que, em certo ambiente, levam à verdade. A crença se avalia pela excelência de quem crê.
+Sosa usa as imagens da jangada (de Neurath) e da pirâmide para opor coerentismo e fundacionismo e sugere olhar para as **virtudes intelectuais**: disposições estáveis que, em certo ambiente, levam à verdade. A crença se avalia pela excelência de quem crê.
 
 ### Balanço
 

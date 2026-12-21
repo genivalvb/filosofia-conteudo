@@ -16,7 +16,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m04.u01.001",
@@ -43,16 +43,16 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Alvo do artigo.",
+          "explanationMarkdown": "Há crença verdadeira e justificada sem conhecimento: as condições não são suficientes.",
           "dimensions": [
             "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u01.002",
@@ -79,16 +79,16 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Estrutura do caso.",
+          "explanationMarkdown": "Smith é o contratado e tem dez moedas, sem saber; isso não era o que sustentava sua crença.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c03"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u01.003",
@@ -115,32 +115,32 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Pressupostos.",
+          "explanationMarkdown": "A crença da qual Smith infere é falsa e, ainda assim, justificada.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u01.004",
           "type": "TRUE_FALSE",
           "promptMarkdown": "Exigir justificação infalível bloquearia os casos, ao preço de deixar quase nada contando como conhecimento.",
           "answerKey": true,
-          "explanationMarkdown": "Custo da saída.",
+          "explanationMarkdown": "A infalibilidade bloquearia as premissas falsas, mas também quase todo o conhecimento empírico.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -158,7 +158,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m04.u02.001",
@@ -185,16 +185,16 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Goldman 1967.",
+          "explanationMarkdown": "Goldman (1967): o fato de p deve ligar-se à crença por cadeia causal apropriada.",
           "dimensions": [
             "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u02.002",
@@ -221,32 +221,32 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Ambiente enganoso.",
+          "explanationMarkdown": "O celeiro causa a crença, mas o sujeito não o distinguiria das fachadas ao redor.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u02.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "A condição causal se aplica sem dificuldade a verdades matemáticas.",
           "answerKey": false,
-          "explanationMarkdown": "Entidades abstratas não causam do modo usual.",
+          "explanationMarkdown": "Fatos matemáticos não causam crenças do modo usual.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u02.004",
@@ -273,16 +273,16 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Desdobramento.",
+          "explanationMarkdown": "Basta excluir as alternativas pertinentes no contexto, como as fachadas na região.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -300,7 +300,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m04.u03.001",
@@ -327,16 +327,16 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Nozick.",
+          "explanationMarkdown": "Se eu fosse um cérebro numa cuba, com as mesmas experiências, ainda creria que não sou.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u03.002",
@@ -363,32 +363,32 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Preço da análise.",
+          "explanationMarkdown": "Sei que tenho mãos e não sei que não sou um cérebro numa cuba, mesmo conhecendo a implicação.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u03.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "A condição de aderência trata do que se creria se p fosse falsa.",
           "answerKey": false,
-          "explanationMarkdown": "Isso é a sensibilidade.",
+          "explanationMarkdown": "A aderência trata de casos próximos em que p é verdadeira; o caso de p falsa é o da sensibilidade.",
           "dimensions": [
             "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u03.004",
@@ -415,16 +415,16 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Balanço de plausibilidades.",
+          "explanationMarkdown": "O custo só derruba a análise se o fechamento for mais plausível que ela.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -443,7 +443,7 @@
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.ensaio-geral",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m04.u04.001",
@@ -470,16 +470,16 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Tese do artigo.",
+          "explanationMarkdown": "Sem garantia, há caso em que a condição se cumpre e a crença é falsa; acrescenta-se então sorte que a torne verdadeira.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u04.002",
@@ -506,37 +506,37 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Dupla sorte.",
+          "explanationMarkdown": "Primeiro o azar que falsearia a crença, depois a sorte que a torna verdadeira.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u04.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "Exigir que a justificação garanta a verdade não tem consequência para a extensão do conhecimento.",
           "answerKey": false,
-          "explanationMarkdown": "Restringe muito o que se sabe.",
+          "explanationMarkdown": "Exigir garantia exclui crenças falíveis e estreita muito o conhecimento.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m04.u04.004",
           "type": "ESSAY",
-          "promptMarkdown": "Sobre o ceticismo e a possibilidade do conhecimento: escreva o ensaio de 1.000 a 1.500 palavras.",
+          "promptMarkdown": "Envie, revisado, o ensaio redigido na atividade «Ensaio: o ceticismo e a possibilidade do conhecimento» (1.000 a 1.500 palavras); não se trata de um segundo texto.",
           "expectedPoints": [
             "Enuncia uma tese clara.",
             "Reconstrói ao menos um argumento cético com fidelidade.",
@@ -553,9 +553,9 @@
             "comp.c13",
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

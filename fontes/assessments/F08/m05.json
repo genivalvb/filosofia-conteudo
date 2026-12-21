@@ -16,7 +16,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m05.u01.001",
@@ -43,16 +43,16 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Prefácio.",
+          "explanationMarkdown": "Prefácio: descrever a experiência antes de explicá-la.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c03"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u01.002",
@@ -79,32 +79,32 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Crítica.",
+          "explanationMarkdown": "O sentido percebido já se dá no campo, antes de um juízo.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u01.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "A crítica de Merleau-Ponty ao empirismo recusa que a percepção seja mera soma de sensações.",
           "answerKey": true,
-          "explanationMarkdown": "Figura e fundo.",
+          "explanationMarkdown": "O percebido se organiza como figura sobre fundo, não como soma de sensações.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u01.004",
@@ -131,16 +131,16 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Ponte entre abordagens.",
+          "explanationMarkdown": "Descrever como percebemos não diz, por si, em que medida isso é razão para crer.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -158,7 +158,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m05.u02.001",
@@ -185,16 +185,16 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "6, 24.",
+          "explanationMarkdown": "Reid 6, 24: a credulidade é originária, e a experiência a restringe.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u02.002",
@@ -221,32 +221,32 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Redução à indução.",
+          "explanationMarkdown": "O redutivista deriva a confiança da indução sobre relatos confirmados.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u02.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "Uma objeção ao redutivismo é que ninguém observou por si mesmo uma base suficiente de relatos confirmados.",
           "answerKey": true,
-          "explanationMarkdown": "Objeção de Coady, entre outros.",
+          "explanationMarkdown": "As confirmações pessoais são poucas para sustentar a confiança geral.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u02.004",
@@ -273,16 +273,16 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Alcance.",
+          "explanationMarkdown": "O direito inicial de confiar é derrotável.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -300,7 +300,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m05.u03.001",
@@ -313,7 +313,7 @@
             },
             {
               "id": "b",
-              "text": "Hume não escreveu sobre relatos"
+              "text": "a redução torna o testemunho mais seguro que a percepção"
             },
             {
               "id": "c",
@@ -321,7 +321,7 @@
             },
             {
               "id": "d",
-              "text": "a percepção não existe"
+              "text": "relatos não podem ser confrontados entre si"
             }
           ],
           "answerKey": [
@@ -334,9 +334,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u03.002",
@@ -370,9 +370,9 @@
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u03.003",
@@ -389,11 +389,11 @@
             },
             {
               "id": "c",
-              "text": "o relato ser gramatical"
+              "text": "o relato tratar de algo que o ouvinte não observou"
             },
             {
               "id": "d",
-              "text": "a frase ser curta"
+              "text": "o informante ser desconhecido do ouvinte, sem mais"
             }
           ],
           "answerKey": [
@@ -406,9 +406,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u03.004",
@@ -422,9 +422,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -443,7 +443,7 @@
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.interpretacao",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m05.u04.001",
@@ -470,16 +470,16 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Definição.",
+          "explanationMarkdown": "O déficit de credibilidade é causado por preconceito do ouvinte.",
           "dimensions": [
             "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u04.002",
@@ -506,32 +506,32 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "O déficit não vem de preconceito.",
+          "explanationMarkdown": "A descrença se apoia em documentos, não em preconceito.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u04.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "O conceito une uma questão sobre conhecimento a uma questão ética.",
           "answerKey": true,
-          "explanationMarkdown": "Epistemologia social.",
+          "explanationMarkdown": "O dano atinge alguém como sujeito que conhece: é epistêmico e ético.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c07"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u04.004",
@@ -553,9 +553,9 @@
             "comp.c09",
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -573,7 +573,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f08.m05.u05.001",
@@ -586,7 +586,7 @@
             },
             {
               "id": "b",
-              "text": "o número de pessoas que a aceitam"
+              "text": "o fato de a verdade ser inata, presente desde o nascimento"
             },
             {
               "id": "c",
@@ -594,22 +594,22 @@
             },
             {
               "id": "d",
-              "text": "a idade da frase"
+              "text": "o fato de ser verdadeira só em virtude do significado dos termos"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Distinção.",
+          "explanationMarkdown": "A priori diz como se conhece; necessário, como as coisas poderiam ser.",
           "dimensions": [
             "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u05.002",
@@ -636,32 +636,32 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Exemplo.",
+          "explanationMarkdown": "A identidade entre nomes rígidos é necessária, mas foi preciso observar para descobri-la.",
           "dimensions": [
             "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u05.003",
           "type": "TRUE_FALSE",
           "promptMarkdown": "Para Kripke, toda verdade necessária é conhecida a priori.",
           "answerKey": false,
-          "explanationMarkdown": "Há necessárias a posteriori.",
+          "explanationMarkdown": "Há verdades necessárias conhecidas empiricamente.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f08.m05.u05.004",
@@ -688,16 +688,16 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Designação rígida.",
+          "explanationMarkdown": "Nomes rígidos designam o mesmo objeto em toda situação possível; a identidade verdadeira entre eles é necessária.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

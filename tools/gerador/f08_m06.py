@@ -46,7 +46,7 @@ A tradição Nyāya posterior sustenta a validade **extrínseca**: depende de qu
  ("badhaka","Cognição que anula","Conhecimento posterior que corrige o anterior.")],
 "- Vejo prata, aproximo-me e vejo madrepérola: a segunda cognição anula a primeira.",
 ["Validade até prova em contrário é credulidade?","A tese responde ao regresso?"],
-["ref.kumarila.slokavarttika.codana"],["ref.nyaya.sutra.1-1","ref.chisholm.theory.fundamentos","ref.sep.india.sel"],"ref.sep.india.sel",
+["ref.kumarila.slokavarttika.codana"],["ref.nyaya.sutra.1-1","ref.chisholm.theory.fundamentos"],"ref.sep.india.sel",
 [("Que é validade intrínseca?","Aceitação até haver derrota."),("Que escola sustenta a extrínseca?","O Nyāya.")],
 "Numa tradução do Ślokavārttika, leia os versos sobre a validade dos meios de conhecimento na seção indicada.",
 ("LOGIC_EXERCISE","Reconstruir o argumento do regresso","- Formule o argumento pela validade intrínseca e uma objeção do Nyāya.",["c05","c09"]),

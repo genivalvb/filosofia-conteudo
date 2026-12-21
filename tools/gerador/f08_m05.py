@@ -102,13 +102,13 @@ Nem toda descrença é injustiça: é preciso que o déficit venha do preconceit
 ["Como distinguir descrença justificada de preconceituosa?","Ouvir bem é um dever epistêmico, moral ou ambos?"],
 ["ref.fricker.injustice.testemunhal"],["ref.coady.testimony.reducao"],"ref.sep.testemunho.sel",
 [("O que é injustiça testemunhal?","Perda de credibilidade por preconceito."),("Que virtude a corrige?","A justiça testemunhal.")],
-"Leia a introdução e o primeiro capítulo.",
+"Leia a introdução, os capítulos 1 e 4 e o início do capítulo 7.",
 ("REFLECTION","Analisar um caso","- Descreva um caso (sem identificar pessoas) e verifique se cumpre a definição.",["c09","c13"]),
 [S("Há injustiça testemunhal, no sentido de Fricker, quando:",["o preconceito do ouvinte reduz a credibilidade dada a quem fala","qualquer relato é posto em dúvida","o falante mente e é descoberto","não há ouvinte"],"Definição.","c04","KNOWLEDGE"),
  S("Um juiz descrê de uma testemunha porque documentos a contradizem. Pela definição, isso:",["não é, por si, injustiça testemunhal","é injustiça testemunhal","é injustiça hermenêutica","é redutivismo"],"O déficit não vem de preconceito.","c05","ARGUMENTATION"),
  V("O conceito une uma questão sobre conhecimento a uma questão ética.",True,"Epistemologia social.","c07","CRITICAL_ANALYSIS"),
  D("TEXT_INTERPRETATION","Explique a injustiça testemunhal, um caso que a ilustra, um que não se enquadra e uma dificuldade de aplicação.",
-   ["Define com precisão.","Dá um caso pertinente.","Dá um contraste.","Discute uma dificuldade."],"rub.interpretacao",["c09","c13"])])
+   ["Define com precisão.","Dá um caso pertinente.","Dá um contraste.","Discute uma dificuldade."],"rub.interpretacao",["c09","c13"])],mins=(180,75))
 u5=unit(MOD,5,"A razão: a priori e necessidade em Kripke",3,
 ["Distinguir a priori de necessário.","Apresentar os exemplos de Kripke.","Comparar com Kant."],
 r"""
@@ -130,10 +130,10 @@ A tese depende de sua teoria dos nomes como **designadores rígidos** e é discu
 ["O que a observação descobre quando descobre uma identidade?","A distinção atinge Kant?"],
 ["ref.kripke.naming.apriori"],["ref.kant.crp.introducao"],None,
 [("Que perguntam as duas distinções?","Como se conhece e como poderia ser."),("Exemplo de necessário a posteriori?","Héspero é Fósforo.")],
-"Leia a primeira conferência.",
+"Leia a primeira conferência e o trecho final da segunda, sobre a identidade entre nomes.",
 ("CONCEPT_STUDY","Cruzar as duas distinções","- Monte um quadro com as quatro combinações e um exemplo ou dificuldade para cada.",["c04","c07"]),
 [S("«A priori» qualifica:",["o modo de conhecer uma verdade","o fato de ela não poder ser falsa","a idade da frase","o número de pessoas que a aceitam"],"Distinção.","c04","KNOWLEDGE"),
  S("«Héspero é Fósforo» é, para Kripke:",["necessária e conhecida a posteriori","contingente e a priori","falsa","necessária e conhecida só pela lógica"],"Exemplo.","c09","INTERPRETATION"),
  V("Para Kripke, toda verdade necessária é conhecida a priori.",False,"Há necessárias a posteriori.","c05","CRITICAL_ANALYSIS"),
- S("A tese do necessário a posteriori apoia-se em que os nomes:",["designam rigidamente o mesmo objeto em situações possíveis","abreviam sempre descrições variáveis","não designam nada","mudam de referência a cada uso"],"Designação rígida.","c05","ARGUMENTATION")])
+ S("A tese do necessário a posteriori apoia-se em que os nomes:",["designam rigidamente o mesmo objeto em situações possíveis","abreviam sempre descrições variáveis","não designam nada","mudam de referência a cada uso"],"Designação rígida.","c05","ARGUMENTATION")],mins=(180,75))
 module(5,"Fontes do conhecimento","Percepção, testemunho e razão.",[u1,u2,u3,u4,u5])

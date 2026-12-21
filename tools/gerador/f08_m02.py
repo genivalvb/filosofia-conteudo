@@ -43,7 +43,7 @@ Uma versão contemporânea: (1) não sei que não sou um cérebro numa cuba esti
 A premissa 3 usa o **fechamento** do conhecimento sob implicação conhecida. Respostas podem negar a premissa 1, negar o fechamento (premissa 3) ou dizer que o padrão de «saber» muda com o contexto.
 """,
 [("duvida-metodica","Dúvida metódica","Suspender o que admite a menor razão de dúvida, para achar fundamento."),
- ("fechamento","Fechamento epistêmico","Se sei p e sei que p implica q, posso saber q.")],
+ ("fechamento","Fechamento epistêmico","Se sei que p e sei que p implica q, então sei que q (formulações mais cuidadosas exigem que q seja inferido competentemente de p).")],
 "- Quem sabe que há uma zebra no cercado sabe que não é uma mula pintada? (caso usado na literatura sobre o fechamento).",
 ["Qual premissa do argumento você examinaria primeiro?","A dúvida metódica é o mesmo que o ceticismo?"],
 ["ref.descartes.meditacoes.m1"],["ref.sexto.hp.1"],"ref.sep.ceticismo.sel",
