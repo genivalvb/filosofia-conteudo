@@ -21,12 +21,12 @@
             {
               "level": 1,
               "label": "Insuficiente",
-              "descriptor": "A resposta atribui ao texto uma tese que ele não contém ou contradiz o trecho."
+              "descriptor": "A tese central do trecho está ausente, errada ou contradita pela resposta."
             },
             {
               "level": 2,
               "label": "Em desenvolvimento",
-              "descriptor": "A ideia central aparece, mas há ao menos uma afirmação atribuída ao texto que ele não sustenta."
+              "descriptor": "A tese central está correta, mas ao menos uma afirmação secundária atribuída ao texto não é sustentada por ele."
             },
             {
               "level": 3,
@@ -36,7 +36,7 @@
             {
               "level": 4,
               "label": "Avançado",
-              "descriptor": "Além do nível 3, a resposta separa explicitamente o que o texto diz do que é interpretação de quem responde."
+              "descriptor": "Além do nível 3, a resposta separa explicitamente o que o texto diz do que é interpretação de quem responde e traz ao menos um elemento verificável que não está no material da unidade (outra passagem do autor, uma leitura alternativa ou uma distinção) para esclarecer o trecho."
             }
           ]
         },
@@ -65,7 +65,7 @@
             {
               "level": 4,
               "label": "Avançado",
-              "descriptor": "Além do nível 3, a resposta usa duas passagens diferentes e mostra como uma esclarece a outra."
+              "descriptor": "Além do nível 3, a resposta usa ao menos uma passagem ou fonte que não está no material da unidade, com localizador, e mostra como ela esclarece o trecho."
             }
           ]
         },
@@ -94,7 +94,7 @@
             {
               "level": 4,
               "label": "Avançado",
-              "descriptor": "Além do nível 3, a resposta distingue um conceito do trecho de outro vizinho com que poderia ser confundido."
+              "descriptor": "Além do nível 3, a resposta distingue um conceito do trecho de outro vizinho com que poderia ser confundido, numa distinção que não foi apresentada na unidade."
             }
           ]
         }
@@ -134,7 +134,7 @@
             {
               "level": 4,
               "label": "Avançado",
-              "descriptor": "Além do nível 3, a resposta indica quais premissas são as mais discutíveis."
+              "descriptor": "Além do nível 3, a resposta indica quais premissas são as mais discutíveis e traz ao menos um elemento verificável que não está no material da unidade (exemplo, caso ou fonte) para sustentar ou testar uma delas."
             }
           ]
         },
@@ -163,7 +163,7 @@
             {
               "level": 4,
               "label": "Avançado",
-              "descriptor": "Além do nível 3, a resposta diz se o argumento pretende ser dedutivo ou apenas provável e ajusta a força da conclusão a isso."
+              "descriptor": "Além do nível 3, a resposta deixa claro, em qualquer vocabulário metodológico, a força pretendida para a conclusão e não afirma mais do que as premissas sustentam, usando para isso ao menos um elemento que não está no material da unidade (por exemplo, um caso-limite ou uma distinção)."
             }
           ]
         },
@@ -192,7 +192,7 @@
             {
               "level": 4,
               "label": "Avançado",
-              "descriptor": "A objeção é formulada na sua versão mais forte e a resposta enfrenta essa versão."
+              "descriptor": "Além do nível 3, a objeção é formulada na sua versão mais forte, com ao menos um elemento que não está no material da unidade, e a resposta enfrenta essa versão."
             }
           ]
         }

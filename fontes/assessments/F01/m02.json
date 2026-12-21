@@ -292,29 +292,29 @@
         {
           "id": "q.f01.m02.u02.003",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "«Mentir é dizer algo falso.» Qual contraexemplo mostra que a definição é insuficiente?",
+          "promptMarkdown": "«Mentir é dizer algo falso.» Qual caso mostra que dizer algo falso **não basta** para mentir?",
           "options": [
             {
               "id": "a",
-              "text": "Quem diz a verdade para enganar"
+              "text": "Quem afirma algo verdadeiro sabendo que é verdadeiro"
             },
             {
               "id": "b",
-              "text": "Quem diz algo falso acreditando que é verdade"
+              "text": "Quem diz algo falso acreditando sinceramente que é verdade"
             },
             {
               "id": "c",
-              "text": "Quem fica em silêncio"
+              "text": "Quem fica em silêncio diante de uma pergunta"
             },
             {
               "id": "d",
-              "text": "Quem repete um provérbio"
+              "text": "Quem faz uma pergunta a alguém"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Quem afirma algo falso por engano não mente; a definição precisa incluir a crença e a intenção.",
+          "explanationMarkdown": "Quem afirma algo falso por engano diz algo falso e, mesmo assim, não mente: a condição «dizer algo falso» não é suficiente. (O caso de quem diz algo verdadeiro com intenção de enganar levanta outra questão, a de saber se a falsidade é necessária.) A definição precisa incluir a crença de quem fala e a intenção.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -376,6 +376,43 @@
           ],
           "neutralityChecked": false,
           "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No argumento do sonho, qual premissa sustenta a conclusão de que não se pode ter certeza de estar acordado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os sentidos sempre enganam"
+            },
+            {
+              "id": "b",
+              "text": "Não há sinais seguros que distingam a vigília do sono"
+            },
+            {
+              "id": "c",
+              "text": "Dois mais três são cinco"
+            },
+            {
+              "id": "d",
+              "text": "Existe um gênio maligno"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a premissa central do argumento (AT VII 19). A opção (a) é forte demais: Descartes diz que os sentidos às vezes enganam; e o gênio maligno é uma etapa posterior, não premissa do argumento do sonho.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
           "reviewStatus": "IN_REVIEW"
         }
       ]

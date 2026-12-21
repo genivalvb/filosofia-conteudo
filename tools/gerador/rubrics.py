@@ -7,37 +7,37 @@ rubs=[]
 r="interpretacao"
 rubs.append({"id":"rub."+r,"title":"Rubrica de interpretação de texto","appliesTo":["TEXT_INTERPRETATION","SHORT_ANSWER"],"neutralityChecked":False,"reviewStatus":ST,"criteria":[
  crit(r,"fidelidade","Fidelidade ao texto","A resposta reconstrói o que o texto diz, sem atribuir ao autor o que ele não sustenta.","INTERPRETATION",[
-  "A resposta atribui ao texto uma tese que ele não contém ou contradiz o trecho.",
-  "A ideia central aparece, mas há ao menos uma afirmação atribuída ao texto que ele não sustenta.",
+  "A tese central do trecho está ausente, errada ou contradita pela resposta.",
+  "A tese central está correta, mas ao menos uma afirmação secundária atribuída ao texto não é sustentada por ele.",
   "Todas as afirmações atribuídas ao texto podem ser localizadas nele.",
-  "Além do nível 3, a resposta separa explicitamente o que o texto diz do que é interpretação de quem responde."]),
+  "Além do nível 3, a resposta separa explicitamente o que o texto diz do que é interpretação de quem responde e traz ao menos um elemento verificável que não está no material da unidade (outra passagem do autor, uma leitura alternativa ou uma distinção) para esclarecer o trecho."]),
  crit(r,"evidencia","Apoio textual","A leitura é sustentada por passagens identificadas do texto.","INTERPRETATION",[
   "Nenhuma passagem do texto é indicada.",
   "Há referência genérica ao texto («o autor diz que...»), sem indicar a passagem.",
   "Ao menos uma passagem é indicada por localizador ou paráfrase identificável e usada para apoiar a leitura.",
-  "Além do nível 3, a resposta usa duas passagens diferentes e mostra como uma esclarece a outra."]),
+  "Além do nível 3, a resposta usa ao menos uma passagem ou fonte que não está no material da unidade, com localizador, e mostra como ela esclarece o trecho."]),
  crit(r,"conceitos","Precisão conceitual","Os conceitos centrais do trecho são usados com o sentido que têm nele.","KNOWLEDGE",[
   "Um conceito central é usado com sentido incompatível com o do trecho.",
   "Os conceitos aparecem com o sentido certo, mas ao menos um fica sem explicação.",
   "Cada conceito central é explicado na primeira vez em que aparece, de forma compatível com o trecho.",
-  "Além do nível 3, a resposta distingue um conceito do trecho de outro vizinho com que poderia ser confundido."])]})
+  "Além do nível 3, a resposta distingue um conceito do trecho de outro vizinho com que poderia ser confundido, numa distinção que não foi apresentada na unidade."])]})
 r="argumento"
 rubs.append({"id":"rub."+r,"title":"Rubrica de construção de argumento","appliesTo":["ARGUMENT_CONSTRUCTION"],"neutralityChecked":False,"reviewStatus":ST,"criteria":[
  crit(r,"estrutura","Estrutura explícita","Premissas e conclusão são identificáveis.","ARGUMENTATION",[
   "Não é possível identificar qual é a conclusão defendida.",
   "A conclusão é identificável, mas ao menos uma premissa necessária fica implícita.",
   "A conclusão e as premissas estão enunciadas, cada uma em frase própria.",
-  "Além do nível 3, a resposta indica quais premissas são as mais discutíveis."]),
+  "Além do nível 3, a resposta indica quais premissas são as mais discutíveis e traz ao menos um elemento verificável que não está no material da unidade (exemplo, caso ou fonte) para sustentar ou testar uma delas."]),
  crit(r,"ligacao","Ligação lógica","A conclusão decorre das premissas ou é fortemente apoiada por elas.","ARGUMENTATION",[
   "A conclusão não tem relação clara com as premissas.",
   "Há relação, mas a conclusão afirma mais do que as premissas permitem.",
   "A conclusão decorre das premissas, sem passos faltando.",
-  "Além do nível 3, a resposta diz se o argumento pretende ser dedutivo ou apenas provável e ajusta a força da conclusão a isso."]),
+  "Além do nível 3, a resposta deixa claro, em qualquer vocabulário metodológico, a força pretendida para a conclusão e não afirma mais do que as premissas sustentam, usando para isso ao menos um elemento que não está no material da unidade (por exemplo, um caso-limite ou uma distinção)."]),
  crit(r,"objecao","Objeção e resposta","O argumento enfrenta ao menos uma objeção.","CRITICAL_ANALYSIS",[
   "Nenhuma objeção é considerada.",
   "Uma objeção é mencionada, mas não respondida.",
   "Uma objeção relevante é apresentada e respondida.",
-  "A objeção é formulada na sua versão mais forte e a resposta enfrenta essa versão."])]})
+  "Além do nível 3, a objeção é formulada na sua versão mais forte, com ao menos um elemento que não está no material da unidade, e a resposta enfrenta essa versão."])]})
 r="comparacao"
 rubs.append({"id":"rub."+r,"title":"Rubrica de comparação entre autores e tradições","appliesTo":["AUTHOR_COMPARISON"],"neutralityChecked":False,"reviewStatus":ST,"criteria":[
  crit(r,"problema","Problema comum","A comparação parte de um problema que as duas posições realmente enfrentam.","INTERPRETATION",[

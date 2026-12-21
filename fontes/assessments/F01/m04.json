@@ -160,7 +160,8 @@
           "explanationMarkdown": "Qualquer critério pode obter o nível máximo; avalia-se a qualidade do argumento.",
           "dimensions": [
             "ARGUMENTATION",
-            "CRITICAL_ANALYSIS"
+            "CRITICAL_ANALYSIS",
+            "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
             "comp.c05",
@@ -169,6 +170,44 @@
           ],
           "neutralityChecked": false,
           "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento de Diógenes («o nome *filosofia* é grego e recusa tradução; logo, a filosofia começou com os gregos») depende de qual premissa implícita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uma prática só existe onde há uma palavra própria para ela"
+            },
+            {
+              "id": "b",
+              "text": "Os gregos escreveram mais livros que os outros povos"
+            },
+            {
+              "id": "c",
+              "text": "Pitágoras era grego"
+            },
+            {
+              "id": "d",
+              "text": "Toda palavra pode ser traduzida"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sem essa premissa a conclusão não se segue; explicitá-la mostra onde o argumento pode ser contestado (práticas sem nome próprio, como a matemática antes da palavra grega).",
+          "dimensions": [
+            "ARGUMENTATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -193,7 +232,7 @@
         {
           "id": "q.f01.m04.u02.001",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Em *Analectos* 2.15, aprender sem pensar leva:",
+          "promptMarkdown": "Na tradução usada na unidade, *Analectos* 2.15 diz que aprender sem pensar leva:",
           "options": [
             {
               "id": "a",
@@ -328,7 +367,8 @@
           "rubricId": "rub.interpretacao",
           "explanationMarkdown": "A resposta é avaliada pela fidelidade ao texto e pela clareza das leituras, não pela preferência por uma delas.",
           "dimensions": [
-            "INTERPRETATION"
+            "INTERPRETATION",
+            "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c03",
@@ -398,7 +438,7 @@
         {
           "id": "q.f01.m04.u03.002",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Na analogia da argila (*Chāndogya* 6.1.4), o que diferencia as coisas feitas de argila?",
+          "promptMarkdown": "Na analogia da argila (*Chāndogya* 6.1.4), o que distingue as coisas feitas de argila umas das outras?",
           "options": [
             {
               "id": "a",
@@ -406,7 +446,7 @@
             },
             {
               "id": "b",
-              "text": "Só o nome e a forma"
+              "text": "A modificação, que é só um nome, um apoio para a fala"
             },
             {
               "id": "c",
@@ -420,7 +460,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "As coisas diferem só de nome e forma; o que é real é a argila.",
+          "explanationMarkdown": "A modificação é apenas um nome; o que é real é a argila (6.1.4).",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -549,7 +589,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É o ponto central da crítica à etnofilosofia.",
+          "explanationMarkdown": "É o ponto central da crítica à etnofilosofia. Daí a sua definição de filosofia africana: os textos escritos por africanos e descritos como filosóficos pelos próprios autores.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -583,11 +623,11 @@
             },
             {
               "id": "p2",
-              "text": "Criticou a etnofilosofia como disciplina híbrida (1976)"
+              "text": "Criticou a etnofilosofia como disciplina híbrida (ensaios desde o início dos anos 1970; livro de 1976)"
             },
             {
               "id": "p3",
-              "text": "Propôs a filosofia da sagacidade a partir de entrevistas com sábios (1990)"
+              "text": "Propôs a filosofia da sagacidade a partir de entrevistas com sábios (pesquisas desde os anos 1970; livro de 1990)"
             }
           ],
           "answerKey": {
@@ -672,7 +712,8 @@
           "explanationMarkdown": "Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",
           "dimensions": [
             "ARGUMENTATION",
-            "CRITICAL_ANALYSIS"
+            "CRITICAL_ANALYSIS",
+            "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
             "comp.c05",

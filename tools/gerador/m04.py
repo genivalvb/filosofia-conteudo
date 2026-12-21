@@ -15,14 +15,14 @@ Diógenes discorda. Para ele, foram os gregos que começaram a filosofia, e o pr
 
 ### Critérios em disputa
 
-Na modernidade europeia, a tese da origem exclusivamente grega ganhou força. Hegel, por exemplo, nas suas lições de história da filosofia, tratou o pensamento chinês e indiano como uma etapa anterior à filosofia propriamente dita. Desde o século XX, essa exclusão vem sendo contestada por filósofos de várias tradições. O debate gira em torno de critérios:
+Na modernidade europeia, a tese da origem exclusivamente grega ganhou força. Hegel, por exemplo, nas suas *Lições sobre a história da filosofia* (cursos dados entre 1805 e 1831 e publicados depois da sua morte), tratou o pensamento chinês e indiano, na parte que dedica à «filosofia oriental», como uma etapa anterior à filosofia propriamente dita, que para ele começa na Grécia. Desde o século XX, essa exclusão vem sendo contestada por filósofos de várias tradições. O debate gira em torno de critérios:
 
 - **Pelo nome**: só é filosofia o que se chamou assim. O risco é a circularidade: a palavra é grega, logo a coisa seria grega. Além disso, a palavra chinesa e japonesa usada hoje para «filosofia» (*zhexue*, *tetsugaku*) foi cunhada no Japão do século XIX para traduzir o termo europeu; não ter a palavra não prova não ter a prática.
 - **Pelo método**: é filosofia o pensamento que argumenta, examina razões e responde a objeções. O critério é mais promissor, mas exige olhar os textos de cada tradição antes de decidir, e não supor de antemão que só uma argumenta.
 - **Pelos temas**: é filosofia o que trata de conhecimento, ser, ação boa, linguagem, justiça. O risco é o oposto: incluir qualquer visão de mundo, mesmo sem exame crítico.
 - **Pelas instituições**: é filosofia o que se ensina nos departamentos de filosofia. O critério descreve uma prática, mas não justifica por que ela inclui o que inclui.
 
-Bryan Van Norden, em *Taking Back Philosophy* (2017, leitura complementar), argumenta que a exclusão das tradições não europeias dos currículos é injustificada e empobrece a própria filosofia. Outros autores respondem que a especialização em tradições muito diferentes exige línguas e contextos que um curso não consegue oferecer, ou que nem todo pensamento sapiencial é filosofia. Na unidade sobre a filosofia africana você verá que essa discussão também acontece **dentro** das tradições, e não só entre elas.
+Bryan Van Norden, em *Taking Back Philosophy* (2017, leitura complementar), argumenta que a exclusão das tradições não europeias dos currículos é injustificada e empobrece a própria filosofia. Contra posições como essa, podem-se levantar objeções que circulam no debate: que o estudo sério de tradições muito diferentes exige línguas e contextos que um curso nem sempre consegue oferecer, ou que nem todo pensamento sapiencial é filosofia. Avaliar essas objeções faz parte do exercício da unidade. Na unidade sobre a filosofia africana você verá que essa discussão também acontece **dentro** das tradições, e não só entre elas.
 
 ### A posição deste curso
 
@@ -59,7 +59,8 @@ a01=A(uid,"Avaliação — Onde começa a filosofia?",[
  SC(uid,4,"Qual o principal risco do critério «é filosofia o que se chamou de filosofia»?",["Incluir tudo","Circularidade e exclusão de práticas equivalentes sem o mesmo nome","Exigir argumentos","Depender de instituições"],"b","O nome é grego; concluir daí que a coisa é grega pressupõe o que se quer provar.",["c06"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"ARGUMENT_CONSTRUCTION","Escolha um critério para decidir o que conta como filosofia e construa um argumento a favor dele, com premissas explícitas. Apresente a objeção mais forte e responda a ela.",
   ["Enuncia o critério escolhido com clareza.","Apresenta premissas que o sustentam.","Mostra o que o critério inclui e exclui.","Apresenta e responde a uma objeção relevante (por exemplo, circularidade ou inclusão indevida)."],
-  "rub.argumento","Qualquer critério pode obter o nível máximo; avalia-se a qualidade do argumento.",["c05","c12","c13"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento")
+  "rub.argumento","Qualquer critério pode obter o nível máximo; avalia-se a qualidade do argumento.",["c05","c12","c13"],("ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION")),
+ SC(uid,6,"O argumento de Diógenes («o nome *filosofia* é grego e recusa tradução; logo, a filosofia começou com os gregos») depende de qual premissa implícita?",["Uma prática só existe onde há uma palavra própria para ela","Os gregos escreveram mais livros que os outros povos","Pitágoras era grego","Toda palavra pode ser traduzida"],"a","Sem essa premissa a conclusão não se segue; explicitá-la mostra onde o argumento pode ser contestado (práticas sem nome próprio, como a matemática antes da palavra grega).",["c05","c06"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento")
 # ---------- u02
 uid=MOD+".u02"
 u02=U(MOD,2,"China clássica: aprender, pensar e discutir perspectivas",1,
@@ -110,19 +111,19 @@ r"""
  50,["ref.confucio.analectos.sel"],"Resumo de leitura registrado.","Leitura atenta das passagens e de suas traduções.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"READING","Ler o diálogo dos peixes e o capítulo 2","Leitura do diálogo do cap. 17 e de trechos do cap. 2 do *Zhuangzi*.","Conhecer um texto que argumenta por narrativa e ironia.",
  "- Leia o diálogo do cap. 17 inteiro e ao menos o início do cap. 2.\n- No caderno, reconstrua o diálogo dos peixes em lances: afirmação, objeção, contra-objeção, resposta final.\n- Registre como argumento.",
- 70,["ref.zhuangzi.cap2-17"],"Reconstrução do diálogo em lances registrada no caderno.","Mapa da troca argumentativa entre Zhuangzi e Huizi.",["c03","c05"],RS("ARGUMENT")),
+ 80,["ref.zhuangzi.cap2-17"],"Reconstrução do diálogo em lances registrada no caderno.","Mapa da troca argumentativa entre Zhuangzi e Huizi.",["c03","c05"],RS("ARGUMENT")),
  T(uid,3,"COMPARISON","Comparar Analectos 2.17 e Apologia 21d","Comparação entre duas formulações sobre reconhecer o que não se sabe.","Comparar tradições sem tomar uma como medida da outra.",
  "- Compare *Analectos* 2.17 e *Apologia* 21d.\n- Indique uma semelhança e uma diferença que dependa do contexto de cada texto (formação moral num caso, exame público no outro).\n- Registre no caderno como comparação (200 a 400 palavras).",
  50,["ref.confucio.analectos.sel","ref.platao.apologia.integral"],"Comparação registrada com uma semelhança e uma diferença contextualizadas.","Comparação equilibrada entre duas tradições.",["c07"],RS("COMPARISON"),pre(uid,1,"Depende da leitura dos *Analectos*.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação com questões objetivas e interpretação de texto.","Verificar a leitura dos textos chineses.","- Faça a avaliação depois das atividades.",40,[],"Avaliação da unidade enviada.","Evidência de leitura dos textos.",["c02","c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe as leituras."))])
 a02=A(uid,"Avaliação — China clássica",[
- SC(uid,1,"Em *Analectos* 2.15, aprender sem pensar leva:",["Ao perigo","À confusão","À sabedoria","À riqueza"],"b","Aprender sem pensar leva à confusão; pensar sem aprender é perigoso.",["c03"]),
+ SC(uid,1,"Na tradução usada na unidade, *Analectos* 2.15 diz que aprender sem pensar leva:",["Ao perigo","À confusão","À sabedoria","À riqueza"],"b","Aprender sem pensar leva à confusão; pensar sem aprender é perigoso.",["c03"]),
  SC(uid,2,"Qual afirmação sobre a autoria dos *Analectos* está de acordo com a unidade?",["Confúcio escreveu o livro de próprio punho","Reúne ditos atribuídos a Confúcio e discípulos, compilados depois; datação e autoridade são debatidas","Foi escrito por Zhuangzi","É uma tradução de um texto indiano"],"b","A compilação é posterior e debatida.",["c01","c02"]),
  SC(uid,3,"No diálogo dos peixes, qual é a objeção de Huizi?",["Os peixes não existem","Você não é peixe; como sabe que os peixes estão alegres?","Os peixes estão tristes","A ponte é perigosa"],"b","É a objeção que dá início à troca de argumentos.",["c03"],("INTERPRETATION",)),
  TF(uid,4,"A unidade apresenta uma única leitura correta do diálogo dos peixes.",False,"A unidade apresenta várias leituras debatidas.",["c03"],("INTERPRETATION",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Reconstrua em lances o diálogo de Zhuangzi e Huizi sobre a alegria dos peixes e apresente duas leituras possíveis da resposta final de Zhuangzi.",
   ["Reconstrói a afirmação inicial, a objeção de Huizi, a contra-objeção e a resposta final.","Apresenta uma leitura (por exemplo, jogo com o sentido de «como»/«de onde»).","Apresenta outra leitura (por exemplo, conhecimento situado na experiência, ou ironia contra a exigência de prova).","Não trata nenhuma das leituras como a única correta sem justificar."],
-  "rub.interpretacao","A resposta é avaliada pela fidelidade ao texto e pela clareza das leituras, não pela preferência por uma delas.",["c03","c09"],("INTERPRETATION",))],rubric="rub.interpretacao")
+  "rub.interpretacao","A resposta é avaliada pela fidelidade ao texto e pela clareza das leituras, não pela preferência por uma delas.",["c03","c09"],("INTERPRETATION","ARGUMENTATION"))],rubric="rub.interpretacao")
 # ---------- u03
 uid=MOD+".u03"
 u03=U(MOD,3,"Índia: o fundamento de tudo e os meios de conhecimento",1,
@@ -138,9 +139,9 @@ As escolas indianas costumam ser chamadas de *darśana*, palavra que significa �
 
 ### Chāndogya Upaniṣad 6: aquilo que, conhecido, faz conhecer tudo
 
-O sexto livro da *Chāndogya Upaniṣad* narra o retorno de Śvetaketu à casa do pai, Uddālaka Āruṇi, depois de doze anos de estudo. O jovem volta orgulhoso, e o pai lhe pergunta se ele aprendeu aquela instrução pela qual o não ouvido se torna ouvido e o não conhecido se torna conhecido. Śvetaketu não sabe do que se trata. O pai explica por analogias: conhecendo um único torrão de argila, conhecem-se todas as coisas feitas de argila, porque a diferença entre elas é só de nome e forma, e o que é real é a argila (6.1.4).
+O sexto livro da *Chāndogya Upaniṣad* narra o retorno de Śvetaketu à casa do pai, Uddālaka Āruṇi, depois de doze anos de estudo. O jovem volta orgulhoso, e o pai lhe pergunta se ele aprendeu aquela instrução pela qual o não ouvido se torna ouvido e o não conhecido se torna conhecido. Śvetaketu não sabe do que se trata. O pai explica por analogias: conhecendo um único torrão de argila, conhecem-se todas as coisas feitas de argila, porque a modificação é apenas um nome, um apoio para a fala, e o que é real é a argila (6.1.4). A expressão «nome e forma» (*nāmarūpa*), que a tradição posterior tornou central, aparece um pouco adiante, em 6.3.
 
-A partir daí, Uddālaka conduz o filho por uma série de exemplos: o sal dissolvido na água, que não se vê mas está presente em cada gota (6.13); a semente da figueira-de-bengala (*nyagrodha*), que partida não mostra nada e de cuja essência sutil cresce a árvore (6.12). Cada exemplo termina com uma fórmula que ficou célebre: aquilo é o real, aquilo é o si mesmo (*ātman*), **tu és aquilo** (*tat tvam asi*). A interpretação dessa fórmula é uma das grandes controvérsias da filosofia indiana: escolas posteriores do Vedānta a leram como identidade estrita entre o si mesmo e o fundamento de tudo (*brahman*), como identidade com diferença, ou como relação de dependência. Você não precisa decidir isso agora; importa ver a forma da investigação: uma pergunta pelo fundamento, respondida por analogias e exemplos que o discípulo examina.
+A partir daí, Uddālaka conduz o filho por uma série de exemplos: o sal dissolvido na água, que não se vê mas está presente em cada gota (6.13); a semente da figueira-de-bengala (*nyagrodha*), que partida não mostra nada e de cuja essência sutil cresce a árvore (6.12). A partir de 6.8.7, cada exemplo termina com um refrão que ficou célebre: aquilo é o real, aquilo é o si mesmo (*ātman*), **tu és aquilo** (*tat tvam asi*). A interpretação dessa fórmula é uma das grandes controvérsias da filosofia indiana: escolas posteriores do Vedānta a leram como identidade estrita entre o si mesmo e o fundamento de tudo (*brahman*), como identidade com diferença, ou como relação de dependência. Você não precisa decidir isso agora; importa ver a forma da investigação: uma pergunta pelo fundamento, respondida por analogias e exemplos que o discípulo examina.
 
 ### Nyāya: os meios de conhecimento válido
 
@@ -148,7 +149,7 @@ O *Nyāya-sūtra* começa enumerando os temas cujo conhecimento leva ao bem supr
 
 ### Por que estas leituras aqui
 
-As duas leituras mostram dois modos de fazer filosofia que você já encontrou na tradição grega: o diálogo que leva o discípulo a uma compreensão nova (como em Platão) e a análise sistemática das fontes de conhecimento e do debate (como, mais tarde, na epistemologia e na lógica). Isso não as torna «iguais» aos gregos; elas têm problemas, conceitos e contextos próprios, que serão estudados com mais vagar na Filosofia Antiga e na Epistemologia.
+As duas leituras mostram dois modos de fazer filosofia que você já encontrou na tradição grega: o diálogo que leva o discípulo a uma compreensão nova (como em Platão) e a análise sistemática das fontes de conhecimento e do debate (que na Grécia aparece, por exemplo, na lógica e na dialética de Aristóteles). Isso não as torna «iguais» aos gregos; elas têm problemas, conceitos e contextos próprios, que serão estudados com mais vagar na Filosofia Antiga e na Epistemologia.
 """,
 [("darsana","Darśana","«Visão» ou «ponto de vista»; termo usado para as escolas do pensamento indiano e, hoje, para traduzir «sistema filosófico»."),
  ("tat-tvam-asi","Tat tvam asi","«Tu és aquilo»: fórmula da *Chāndogya Upaniṣad* 6; sua interpretação (identidade, identidade com diferença, dependência) é debatida pelas escolas do Vedānta."),
@@ -156,9 +157,9 @@ As duas leituras mostram dois modos de fazer filosofia que você já encontrou n
  ("vada","Vāda","Debate orientado para a verdade, distinto das formas de disputa voltadas a vencer o adversário.")],
 r"""
 - **Testemunho como fonte**: você sabe que o Japão existe sem nunca ter ido lá. Para o Nyāya, o testemunho de uma fonte confiável é um meio próprio de conhecimento, e não apenas uma inferência disfarçada; essa tese é debatida também na epistemologia contemporânea.
-- **Analogia da argila**: um ourives que entende o ouro entende algo comum a anéis, colares e brincos, que diferem «de nome e forma». A analogia ilumina a pergunta de Uddālaka sem resolvê-la.
+- **Analogia da argila**: um ourives que entende o ouro entende algo comum a anéis, colares e brincos, que diferem só no nome que recebem. A analogia ilumina a pergunta de Uddālaka sem resolvê-la.
 """,
-["A analogia da argila convence? O que ela pressupõe sobre a diferença entre «nome e forma» e «o real»?",
+["A analogia da argila convence? O que ela pressupõe sobre a diferença entre o nome de uma coisa e «o real»?",
  "O testemunho deve contar como fonte de conhecimento independente? Dê um exemplo a favor e um contra.",
  "Que semelhanças e diferenças você vê entre o diálogo de Uddālaka e Śvetaketu e os diálogos de Platão?"],
 [("ref.upanisad.chandogya.6","REQUIRED","INTERMEDIARIA"),("ref.nyaya.sutra.1-1","REQUIRED","INTERMEDIARIA"),("ref.vannorden.retomar.integral","COMPLEMENTARY","INTERMEDIARIA")],
@@ -167,7 +168,7 @@ r"""
  ("Por que a fórmula *tat tvam asi* é controversa?","As escolas do Vedānta a interpretam de modos diferentes: identidade estrita, identidade com diferença ou dependência.")],
 [T(uid,1,"READING","Ler Chāndogya Upaniṣad 6","Leitura do Livro 6 (6.1–6.16).","Ler um diálogo filosófico indiano antigo, atento às analogias.",
  "- Leia o Livro 6. Se o tempo for curto, leia 6.1, 6.8, 6.12 e 6.13.\n- No caderno, faça um resumo de leitura: a pergunta inicial, três analogias usadas por Uddālaka e a fórmula final.",
- 70,["ref.upanisad.chandogya.6"],"Resumo de leitura registrado com os três elementos.","Reconstrução do percurso do diálogo.",["c03","c02"],RS("READING_SUMMARY")),
+ 90,["ref.upanisad.chandogya.6"],"Resumo de leitura registrado com os três elementos.","Reconstrução do percurso do diálogo.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"READING","Ler o início do Nyāya-sūtra","Leitura de 1.1.1–1.1.7.","Conhecer a formulação clássica dos meios de conhecimento no Nyāya.",
  "- Leia os sūtras 1.1.1–1.1.7 numa tradução com comentário, se possível.\n- No caderno, faça uma nota com cada *pramāṇa*, sua definição e um exemplo seu.",
  50,["ref.nyaya.sutra.1-1"],"Nota com os quatro *pramāṇa*, definições e exemplos.","Compreensão dos meios de conhecimento do Nyāya.",["c03","c09"],RS("NOTE")),
@@ -177,7 +178,7 @@ r"""
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação com questões objetivas e interpretação de texto.","Verificar a leitura dos textos indianos.","- Faça a avaliação depois das atividades.",40,[],"Avaliação da unidade enviada.","Evidência de leitura dos textos.",["c02","c03"],{"assessmentId":"asmt."+uid},pre(uid,1,"A avaliação pressupõe as leituras."))])
 a03=A(uid,"Avaliação — Índia",[
  MC(uid,1,"Quais destes são *pramāṇa* (meios de conhecimento válido) no *Nyāya-sūtra*? (marque todas as corretas)",["Percepção","Inferência","Testemunho","Revelação em sonho"],["a","b","c"],"Os quatro *pramāṇa* são percepção, inferência, comparação e testemunho.",["c09"]),
- SC(uid,2,"Na analogia da argila (*Chāndogya* 6.1.4), o que diferencia as coisas feitas de argila?",["Sua substância","Só o nome e a forma","Seu peso","Sua cor"],"b","As coisas diferem só de nome e forma; o que é real é a argila.",["c03"],("INTERPRETATION",)),
+ SC(uid,2,"Na analogia da argila (*Chāndogya* 6.1.4), o que distingue as coisas feitas de argila umas das outras?",["Sua substância","A modificação, que é só um nome, um apoio para a fala","Seu peso","Sua cor"],"b","A modificação é apenas um nome; o que é real é a argila (6.1.4).",["c03"],("INTERPRETATION",)),
  TF(uid,3,"A interpretação da fórmula *tat tvam asi* é objeto de controvérsia entre escolas do Vedānta.",True,"Há leituras de identidade estrita, de identidade com diferença e de dependência.",["c02"]),
  SC(uid,4,"*Darśana*, termo usado para as escolas do pensamento indiano, significa literalmente:",["Livro","Visão ou ponto de vista","Templo","Lei"],"b","Daí seu uso, hoje, para «sistema filosófico».",["c02"]),
  DQ(uid,5,"TEXT_INTERPRETATION","Explique a pergunta inicial de Uddālaka em *Chāndogya Upaniṣad* 6 e mostre como uma das analogias (argila, sal ou semente) procura respondê-la. Indique o localizador.",
@@ -196,22 +197,22 @@ A pergunta «existe filosofia africana?» foi intensamente discutida no século 
 
 ### Etnofilosofia
 
-Em 1945, o missionário belga Placide Tempels publicou *A filosofia banto*, em que pretendia expor a visão de mundo dos povos banto como uma «filosofia» implícita, centrada na noção de força vital. Obras desse tipo, que atribuem a um povo inteiro um sistema de pensamento coletivo, reconstruído pelo pesquisador a partir de línguas, costumes, provérbios e crenças, receberam depois o nome de **etnofilosofia**. Para muitos leitores, elas tinham um mérito: recusavam a ideia colonial de que os africanos não pensavam. Mas também levantavam problemas.
+Em 1945, o missionário franciscano belga Placide Tempels, que atuava no então Congo Belga, publicou em francês *La philosophie bantoue* (*A filosofia banto*; os capítulos tinham saído antes em neerlandês). O livro pretendia expor a visão de mundo dos povos banto como uma «filosofia» implícita, centrada na noção de força vital, e se dirigia sobretudo a missionários e administradores europeus: conhecer essa «filosofia» seria condição para a obra missionária e para a chamada missão civilizadora. Esse contexto colonial é parte do que os críticos posteriores discutiram. Obras desse tipo, que atribuem a um povo inteiro um sistema de pensamento coletivo, reconstruído pelo pesquisador a partir de línguas, costumes, provérbios e crenças, receberam depois o nome de **etnofilosofia**. Para muitos leitores, elas tinham um mérito: recusavam a ideia colonial de que os africanos não pensavam. Mas também levantavam problemas.
 
 ### A crítica de Hountondji
 
-O filósofo beninense Paulin Hountondji, em *Sur la «philosophie africaine»* (1976), fez a crítica mais conhecida. Seus argumentos principais podem ser reconstruídos assim:
+O filósofo beninense Paulin Hountondji fez a crítica mais conhecida em ensaios publicados a partir do início dos anos 1970, reunidos no livro *Sur la «philosophie africaine»* (1976). Seus argumentos principais podem ser reconstruídos assim:
 
 - A etnofilosofia trata a filosofia como uma visão de mundo coletiva, implícita e unânime. Mas filosofia, para Hountondji, é um **discurso explícito**, produzido por autores identificáveis, que discutem entre si e podem discordar.
 - A etnofilosofia mistura os métodos da antropologia com os da filosofia e produz uma disciplina híbrida, sem estatuto teórico claro.
 - Ela responde, no fundo, a um público europeu: quer provar que os africanos «também têm» filosofia, e esse papel polêmico compromete seu valor.
-- A filosofia africana, para ele, é o conjunto de textos filosóficos produzidos por africanos, qualquer que seja o tema.
+- A filosofia africana, para ele, é um conjunto de textos: os textos escritos por africanos e descritos como filosóficos pelos próprios autores, qualquer que seja o tema. O critério tem duas partes, a autoria e a autodescrição, e por isso exclui o «pensamento coletivo» reconstruído por um pesquisador.
 
 A crítica foi acusada, por sua vez, de adotar um critério europeu de filosofia (escrita, acadêmica) e de desvalorizar o pensamento oral. Hountondji respondeu e matizou sua posição em trabalhos posteriores, e o debate continua.
 
 ### A filosofia da sagacidade de Odera Oruka
 
-O filósofo queniano Henry Odera Oruka propôs um caminho diferente. Ele distinguiu quatro correntes na filosofia africana: a etnofilosofia, a filosofia nacionalista-ideológica, a filosofia profissional e a **filosofia da sagacidade**. Esta última é o seu projeto, apresentado em *Sage Philosophy* (1990): entrevistar sábios de comunidades rurais, muitas vezes sem escolaridade formal, para mostrar que entre eles havia pensamento crítico individual.
+O filósofo queniano Henry Odera Oruka propôs um caminho diferente. Num trabalho apresentado em 1978 (publicado em 1981), ele distinguiu quatro correntes na filosofia africana: a etnofilosofia, a filosofia nacionalista-ideológica, a filosofia profissional e a **filosofia da sagacidade**; mais tarde, em *Sage Philosophy* (1990), acrescentou outras duas, a hermenêutica e a artística ou literária. A filosofia da sagacidade é o seu projeto: entrevistar sábios de comunidades rurais, muitas vezes sem escolaridade formal, para mostrar que entre eles havia pensamento crítico individual. As pesquisas começaram em meados dos anos 1970 na Universidade de Nairóbi; o livro de 1990 expõe o projeto e reúne entrevistas e críticas.
 
 Oruka distingue o **sábio popular**, que conhece e transmite com habilidade as crenças e a sabedoria aceitas da comunidade, do **sábio filósofo**, que examina criticamente essas crenças e as julga pela razão, e não só pelo costume ou pelo consenso. O argumento tem um alvo duplo: contra a etnofilosofia, mostra que o pensamento africano tradicional não é só coletivo e unânime; contra a exigência de escrita, mostra que o pensamento crítico pode existir na oralidade. Lembre-se de que Sócrates também não escreveu nada.
 
@@ -231,31 +232,31 @@ r"""
 ["A exigência de discurso explícito e autoral, feita por Hountondji, é um critério universal ou um critério europeu? Argumente.",
  "A entrevista é um bom método para encontrar pensamento filosófico? Que vieses ela pode introduzir?",
  "Que relação você vê entre a filosofia da sagacidade e o Sócrates que não escreveu?"],
-[("ref.hountondji.filosofia-africana.cap1","REQUIRED","INTERMEDIARIA"),("ref.oruka.sagacidade.exposicao","REQUIRED","INTERMEDIARIA"),("ref.vannorden.retomar.integral","COMPLEMENTARY","INTERMEDIARIA")],
-[("O que é etnofilosofia?","Exposição da visão de mundo coletiva de um povo como filosofia implícita (ex.: Tempels, 1945)."),
- ("Qual é a principal objeção de Hountondji à etnofilosofia?","Filosofia é discurso explícito de autores que discutem; a etnofilosofia mistura antropologia e filosofia e supõe unanimidade."),
+[("ref.hountondji.filosofia-africana.cap1","REQUIRED","INTERMEDIARIA"),("ref.oruka.sagacidade.exposicao","REQUIRED","INTERMEDIARIA"),("ref.tempels.filosofia-banto.integral","COMPLEMENTARY","INTERMEDIARIA"),("ref.vannorden.retomar.integral","COMPLEMENTARY","INTERMEDIARIA")],
+[("O que é etnofilosofia?","Exposição da visão de mundo coletiva de um povo como filosofia implícita (ex.: Tempels, 1945, obra de um missionário dirigida a europeus)."),
+ ("Qual é a principal objeção de Hountondji à etnofilosofia, e como ele define filosofia africana?","Filosofia é discurso explícito de autores que discutem; a etnofilosofia mistura antropologia e filosofia e supõe unanimidade. Filosofia africana: textos escritos por africanos e descritos como filosóficos pelos próprios autores."),
  ("Qual a diferença entre sábio popular e sábio filósofo em Oruka?","O popular transmite a sabedoria aceita; o filósofo a examina criticamente pela razão.")],
 [T(uid,1,"READING","Ler Hountondji","Leitura do cap. 1 de *Sur la «philosophie africaine»* (ou da tradução inglesa).","Ler diretamente a crítica mais conhecida à etnofilosofia.",
  "- Leia o capítulo 1 (a leitura integral é recomendada).\n- No caderno, faça um resumo de leitura com a definição de etnofilosofia que o autor critica e as razões da crítica, com localizadores.",
- 80,["ref.hountondji.filosofia-africana.cap1"],"Resumo de leitura registrado com definição e razões.","Reconstrução da crítica de Hountondji.",["c03","c02"],RS("READING_SUMMARY")),
+ 100,["ref.hountondji.filosofia-africana.cap1"],"Resumo de leitura registrado com definição e razões.","Reconstrução da crítica de Hountondji.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"READING","Ler a exposição de Odera Oruka","Leitura da exposição do projeto da filosofia da sagacidade.","Conhecer o projeto de Oruka nas palavras do próprio autor.",
- "- Leia a exposição do projeto pelo organizador e ao menos uma das entrevistas.\n- No caderno, faça uma nota com: as quatro correntes, a distinção entre sábio popular e sábio filósofo e um trecho da entrevista que ilustre a distinção (com localizador).",
- 70,["ref.oruka.sagacidade.exposicao"],"Nota registrada com os três elementos.","Compreensão do projeto e de seu método.",["c03","c02"],RS("NOTE")),
+ "- Leia os capítulos de Oruka que abrem o livro (Parte I, caps. 1–3) e ao menos uma das entrevistas com sábios filósofos (Parte II, cap. 7).\n- No caderno, faça uma nota com: as correntes da filosofia africana que o autor distingue (quatro no trabalho de 1978, seis no livro), a distinção entre sábio popular e sábio filósofo e um trecho da entrevista que ilustre a distinção (com localizador).",
+ 100,["ref.oruka.sagacidade.exposicao"],"Nota registrada com os três elementos.","Compreensão do projeto e de seu método.",["c03","c02"],RS("NOTE")),
  T(uid,3,"COMPARISON","Comparar Hountondji e Oruka","Comparação entre as duas posições.","Comparar duas posições de uma mesma tradição sobre o que conta como filosofia.",
  "- Compare as duas posições: que critério de filosofia cada uma usa, o que cada uma critica na etnofilosofia e onde discordam.\n- Diga qual das duas responde melhor à objeção de que a escrita não é condição da filosofia, e por quê.\n- Registre no caderno como comparação (300 a 500 palavras).",
  50,["ref.hountondji.filosofia-africana.cap1","ref.oruka.sagacidade.exposicao"],"Comparação registrada cobrindo critérios, críticas e divergências.","Comparação fundamentada entre duas posições.",["c07","c13"],RS("COMPARISON"),pre(uid,2,"Depende das duas leituras.")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação com questões objetivas e construção de argumento.","Verificar a compreensão do debate africano e a capacidade de argumentar sobre ele.","- Faça a avaliação depois das atividades.",40,[],"Avaliação da unidade enviada.","Evidência de compreensão do debate.",["c02","c05"],{"assessmentId":"asmt."+uid},pre(uid,3,"A avaliação pressupõe a comparação."))])
 a04=A(uid,"Avaliação — África",[
- SC(uid,1,"Para Hountondji, a filosofia é:",["A visão de mundo coletiva e implícita de um povo","Um discurso explícito, produzido por autores identificáveis que discutem entre si","Um conjunto de provérbios","A religião tradicional"],"b","É o ponto central da crítica à etnofilosofia.",["c03"],("INTERPRETATION",)),
+ SC(uid,1,"Para Hountondji, a filosofia é:",["A visão de mundo coletiva e implícita de um povo","Um discurso explícito, produzido por autores identificáveis que discutem entre si","Um conjunto de provérbios","A religião tradicional"],"b","É o ponto central da crítica à etnofilosofia. Daí a sua definição de filosofia africana: os textos escritos por africanos e descritos como filosóficos pelos próprios autores.",["c03"],("INTERPRETATION",)),
  {**SC(uid,2,"Associe cada autor à posição correspondente.",[],"a","",["c02"]),"type":"MATCHING",
   "options":[{"id":"a1","text":"Placide Tempels"},{"id":"a2","text":"Paulin Hountondji"},{"id":"a3","text":"Henry Odera Oruka"},
-             {"id":"p1","text":"Expôs a «filosofia banto» como visão de mundo coletiva (1945)"},{"id":"p2","text":"Criticou a etnofilosofia como disciplina híbrida (1976)"},{"id":"p3","text":"Propôs a filosofia da sagacidade a partir de entrevistas com sábios (1990)"}],
+             {"id":"p1","text":"Expôs a «filosofia banto» como visão de mundo coletiva (1945)"},{"id":"p2","text":"Criticou a etnofilosofia como disciplina híbrida (ensaios desde o início dos anos 1970; livro de 1976)"},{"id":"p3","text":"Propôs a filosofia da sagacidade a partir de entrevistas com sábios (pesquisas desde os anos 1970; livro de 1990)"}],
   "answerKey":{"a1":"p1","a2":"p2","a3":"p3"},"explanationMarkdown":"Tempels é o exemplo clássico de etnofilosofia; Hountondji, seu crítico; Oruka, o autor do projeto da sagacidade."},
  SC(uid,3,"Na distinção de Oruka, o sábio filósofo:",["Transmite fielmente as crenças da comunidade","Examina criticamente as crenças aceitas e as julga pela razão","Escreve livros acadêmicos","Rejeita toda tradição"],"b","O sábio popular transmite; o sábio filósofo examina e julga.",["c04"]),
  TF(uid,4,"Segundo a unidade, o debate sobre a existência de filosofia africana aconteceu sobretudo entre filósofos africanos que discordavam entre si.",True,"É o ponto de partida da unidade: o debate atravessa a própria tradição.",["c02"]),
  DQ(uid,5,"ARGUMENT_CONSTRUCTION","Construa um argumento sobre a questão: a escrita é condição necessária para haver filosofia? Use ao menos um dos autores da unidade (Hountondji ou Oruka), indicando o texto, apresente a objeção mais forte à sua posição e responda a ela.",
   ["Enuncia a posição com clareza (sim, não ou sim com qualificações).","Usa ao menos um dos autores com fidelidade.","Apresenta premissas explícitas.","Apresenta e responde a uma objeção relevante."],
-  "rub.argumento","Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",["c05","c12","c13"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento")
+  "rub.argumento","Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",["c05","c12","c13"],("ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION"))],rubric="rub.argumento")
 dump('disciplines/F01/modules/m04.json',M("f01",4,"Filosofia em diferentes culturas: o debate sobre as origens","A pergunta sobre onde e como a filosofia começa, os critérios em disputa e três tradições lidas em fontes primárias: China clássica, Índia e o debate africano do século XX.",[u01,u02,u03,u04]))
 import json
 json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_m04.json','w'),ensure_ascii=False)

@@ -298,7 +298,7 @@
         {
           "id": "q.f01.m03.u02.004",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "«Você defende que o salário mínimo suba? Então quer que as empresas fechem.» Que falha de raciocínio isso exemplifica?",
+          "promptMarkdown": "«Você defende mais ciclovias na cidade? Então quer proibir os carros.» Que falha de raciocínio isso exemplifica?",
           "options": [
             {
               "id": "a",
@@ -353,6 +353,43 @@
           ],
           "neutralityChecked": false,
           "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Eutífron admitiu que os deuses amam o piedoso porque ele é piedoso; logo, ser amado pelos deuses não é o que torna algo piedoso.» Que premissa implícita completa o argumento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os deuses existem"
+            },
+            {
+              "id": "b",
+              "text": "Uma coisa não pode ser, ao mesmo tempo, a razão e a consequência de outra"
+            },
+            {
+              "id": "c",
+              "text": "Eutífron é piedoso"
+            },
+            {
+              "id": "d",
+              "text": "Todos os deuses concordam entre si"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a não circularidade da explicação: se ser piedoso explica o amor dos deuses, o amor dos deuses não pode explicar o ser piedoso. As outras opções não ligam a premissa à conclusão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
           "reviewStatus": "IN_REVIEW"
         }
       ]

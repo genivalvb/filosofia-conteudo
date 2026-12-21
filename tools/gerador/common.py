@@ -4,5 +4,11 @@ def dump(rel, obj):
     p=os.path.join(ROOT,rel); os.makedirs(os.path.dirname(p),exist_ok=True)
     with open(p,'w',encoding='utf-8') as f: json.dump(obj,f,ensure_ascii=False,indent=2); f.write('\n')
 ST='IN_REVIEW'
-def ver(source):
-    return {"status":"PARTIAL","method":"outro","source":source,"checkedAt":"2026-12-21","checkedBy":"autor do lote F01 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"}
+R1_OK={"ref.platao.apologia.integral","ref.platao.apologia.38a","ref.platao.teeteto.155d","ref.platao.eutifron.integral","ref.platao.eutifron.10a","ref.aristoteles.metafisica.a2","ref.diogenes.vidas.prologo","ref.seneca.cartas.2-84","ref.descartes.meditacoes.m1","ref.russell.problemas.cap1","ref.russell.problemas.cap15","ref.midgley.encanamento.integral","ref.confucio.analectos.sel","ref.zhuangzi.cap2-17","ref.upanisad.chandogya.6","ref.nyaya.sutra.1-1","ref.hadot.filosofia-antiga.integral","ref.vannorden.retomar.integral"}
+R1_FIX={"ref.kant.esclarecimento.integral","ref.hountondji.filosofia-africana.cap1"}
+def ver(source,rid=None):
+    who="autor do lote F01 (philosophy-curriculum-designer)"
+    if rid in R1_OK: who+="; localizador e dados conferidos pelo philosophy-reviewer no parecer F01 R1 (2026-12-21), só com os arquivos do lote, sem edição nem catálogo: promovível a VERIFIED após conferência em fonte autorizada"
+    elif rid in R1_FIX: who+="; dados corrigidos após o parecer F01 R1 (2026-12-21) com as fontes indicadas; nova conferência pelo revisor pendente"
+    else: who+="; parecer F01 R1 (2026-12-21): ainda não promovível; conferência pelo revisor pendente"
+    return {"status":"PARTIAL","method":"outro","source":source,"checkedAt":"2026-12-21","checkedBy":who}

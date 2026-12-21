@@ -33,7 +33,7 @@ Ao fazer anotações, registre sempre o localizador. É o que permite voltar ao 
 
 O *Eutífron* é um diálogo curto, situado pouco antes do julgamento de Sócrates. Eutífron vai processar o próprio pai, que deixou morrer um trabalhador que havia matado um escravo, e está seguro de que isso é piedoso. Sócrates, acusado de impiedade, pede-lhe então que diga **o que é o piedoso**, uma única característica que faça de todas as coisas piedosas piedosas.
 
-O diálogo é uma sequência de definições propostas e examinadas. Eutífron primeiro dá um exemplo (o que ele está fazendo) em vez de uma definição; depois propõe que piedoso é o que é caro aos deuses; corrigido, propõe que é o que **todos** os deuses amam; mais adiante, que é uma parte do justo, ligada ao cuidado com os deuses, e por fim que é uma espécie de comércio de pedidos e oferendas. Cada definição esbarra numa dificuldade, e o diálogo termina sem resposta, com Eutífron saindo apressado. Esse final em aporia é típico de vários diálogos curtos de Platão.
+O diálogo é uma sequência de definições propostas e examinadas. Eutífron primeiro dá um exemplo (o que ele está fazendo) em vez de uma definição; depois propõe que piedoso é o que é caro aos deuses; corrigido, propõe que é o que **todos** os deuses amam; mais adiante, que é a parte do justo que diz respeito ao cuidado com os deuses; e, pressionado, que é saber sacrificar e orar (14b–c), o que Sócrates reformula, por conta própria, como uma espécie de comércio entre deuses e seres humanos (14e). A discussão acaba voltando ao «caro aos deuses» (15b–c), e Sócrates observa que o argumento andou em círculo. Cada definição esbarra numa dificuldade, e o diálogo termina sem resposta, com Eutífron saindo apressado. Esse final em aporia é típico de vários diálogos curtos de Platão.
 
 Ler o *Eutífron* com o roteiro acima é um bom treino: o problema está explícito (o que é o piedoso?), as teses são numeradas pelo próprio movimento do diálogo, e as razões contra cada uma são localizáveis.
 """,
@@ -135,10 +135,11 @@ a02=A(uid,"Avaliação — Reconstruir argumentos com caridade",[
   "answerKey":{"p1":"CONCLUSAO","p2":"PREMISSA","p3":"PREMISSA_IMPLICITA"},"explanationMarkdown":"A conclusão vem antes do indicador «pois»; a razão dada é a premissa explícita; a generalização que liga as duas é implícita.","dimensions":["ARGUMENTATION","INTERPRETATION"]},
  SC(uid,2,"Qual é a pergunta de *Eutífron* 10a?",["O que é a justiça?","O piedoso é amado pelos deuses porque é piedoso, ou é piedoso porque é amado?","Os deuses existem?","É piedoso processar o próprio pai?"],"b","É a formulação que ficou conhecida como dilema de Eutífron.",["c03"]),
  SC(uid,3,"O princípio de caridade recomenda:",["Concordar com o autor","Preferir, entre as leituras que o texto permite, a que torna o argumento mais forte e coerente","Ignorar as passagens obscuras","Atribuir ao autor a melhor tese possível, mesmo que o texto não a permita"],"b","A caridade tem limite: a leitura precisa ser permitida pelo texto.",["c03","c13"],("INTERPRETATION",)),
- SC(uid,4,"«Você defende que o salário mínimo suba? Então quer que as empresas fechem.» Que falha de raciocínio isso exemplifica?",["Princípio de caridade","Espantalho","Dedução válida","Premissa implícita legítima"],"b","Atribui ao interlocutor uma posição mais fraca ou extrema do que a defendida.",["c06"],("CRITICAL_ANALYSIS",)),
+ SC(uid,4,"«Você defende mais ciclovias na cidade? Então quer proibir os carros.» Que falha de raciocínio isso exemplifica?",["Princípio de caridade","Espantalho","Dedução válida","Premissa implícita legítima"],"b","Atribui ao interlocutor uma posição mais fraca ou extrema do que a defendida.",["c06"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Reconstrua em premissas numeradas e conclusão o argumento de Sócrates em *Eutífron* 10a–11b contra a definição «piedoso é o que todos os deuses amam». Indique qual premissa é implícita.",
   ["Apresenta a pergunta de 10a e a escolha de Eutífron.","Reconstrói os passos até a conclusão de que ser amado pelos deuses não é o que torna algo piedoso.","Identifica a premissa implícita (por exemplo, a não circularidade da explicação).","Mantém a reconstrução fiel ao texto, sem acrescentar teses de Platão sobre a existência ou natureza dos deuses."],
-  "rub.interpretacao","A questão avalia a reconstrução, não a posição do estudante sobre religião ou sobre o dilema.",["c03","c05"],("INTERPRETATION","ARGUMENTATION"))],rubric="rub.interpretacao")
+  "rub.interpretacao","A questão avalia a reconstrução, não a posição do estudante sobre religião ou sobre o dilema.",["c03","c05"],("INTERPRETATION","ARGUMENTATION")),
+ SC(uid,6,"«Eutífron admitiu que os deuses amam o piedoso porque ele é piedoso; logo, ser amado pelos deuses não é o que torna algo piedoso.» Que premissa implícita completa o argumento?",["Os deuses existem","Uma coisa não pode ser, ao mesmo tempo, a razão e a consequência de outra","Eutífron é piedoso","Todos os deuses concordam entre si"],"b","É a não circularidade da explicação: se ser piedoso explica o amor dos deuses, o amor dos deuses não pode explicar o ser piedoso. As outras opções não ligam a premissa à conclusão.",["c05","c03"],("ARGUMENTATION",))],rubric="rub.interpretacao")
 # ---------- u03
 uid=MOD+".u03"
 u03=U(MOD,3,"Resumo, fichamento e caderno filosófico",1,
@@ -160,7 +161,7 @@ Quem lê filosofia sem escrever esquece depressa e, pior, tende a confundir o qu
 
 O filósofo estoico Sêneca, nas *Cartas a Lucílio* (século I), dá dois conselhos que continuam atuais. Na carta 2, adverte contra ler muitos autores e livros de toda espécie de modo dispersivo: quem está em toda parte não está em lugar nenhum, e o alimento que não se fixa não nutre. É melhor demorar-se em poucos autores e, de cada leitura, retirar uma ideia para meditar no dia.
 
-Na carta 84, compara a leitura ao trabalho das abelhas, que recolhem o néctar de muitas flores e o transformam em mel. Quem lê deve separar o que recolheu e depois, pelo próprio esforço, fundi-lo num produto que seja seu, de modo que se veja de onde veio sem que seja mera cópia. A imagem corrige a primeira carta: não se trata de ler pouco por ler pouco, mas de transformar o que se lê.
+Na carta 84, compara a leitura ao trabalho das abelhas, que recolhem o néctar de muitas flores e o transformam em mel. Quem lê deve separar o que recolheu e depois, pelo próprio esforço, fundi-lo num produto que seja seu, de modo que se veja de onde veio sem que seja mera cópia. A imagem complementa a primeira carta: não se trata de ler pouco por ler pouco, mas de transformar o que se lê.
 
 O historiador Pierre Hadot, cuja obra está entre as leituras complementares, insistiu que na Antiguidade a filosofia era antes de tudo um **modo de vida**, e que práticas como a releitura, a anotação e a meditação diária faziam parte dela. O caderno filosófico continua essa tradição, sem precisar aderir às doutrinas estoicas.
 
@@ -183,7 +184,7 @@ Seguir essas regras não é formalidade: é o que permite que outra pessoa confi
 r"""
 Um fichamento de *Apologia* 38a poderia ser:
 
-- **Citação** (curta, de tradução de domínio público ou com indicação da tradução): a vida sem exame não é digna de ser vivida (38a).
+- **Citação** (curta, entre aspas e com a indicação da tradução): «a vida sem exame não é digna de ser vivida» [tradução nossa] (*Apologia* 38a).
 - **Paráfrase**: para Sócrates, uma vida em que não se examinam as próprias opiniões e escolhas perde aquilo que a torna propriamente humana.
 - **Comentário**: a frase parece exigente demais para quem vive em condições duras; seria possível uma vida boa sem exame filosófico? Retomar na unidade sobre o valor da filosofia.
 """,

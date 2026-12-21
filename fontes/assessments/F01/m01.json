@@ -164,11 +164,11 @@
         {
           "id": "q.f01.m01.u01.006",
           "type": "TEXT_INTERPRETATION",
-          "promptMarkdown": "Explique, com base em *Teeteto* 155c–d e *Metafísica* I, 2, o que os dois textos entendem por espanto e indique uma diferença de ênfase entre eles. Use ao menos um localizador.",
+          "promptMarkdown": "Explique, com base em *Teeteto* 155c–d e *Metafísica* I, 2, o que os dois textos entendem por espanto e indique uma diferença de ênfase que se possa ler entre eles, dizendo em que passagens ela se apoia. Use ao menos um localizador.",
           "expectedPoints": [
             "Identifica o espanto como começo da filosofia nos dois textos.",
             "Liga o espanto ao reconhecimento de não saber ou à aporia.",
-            "Aponta uma diferença: em Platão, experiência da aporia; em Aristóteles, ponto de partida que termina no conhecimento das causas (ou outra diferença sustentada pelos textos).",
+            "Aponta uma diferença sustentada pelos textos e a apresenta como leitura (por exemplo: em Platão, experiência da aporia; em Aristóteles, ponto de partida que termina no conhecimento das causas, 983a11–21), sem ignorar que Aristóteles também liga espanto e aporia (982b17–18).",
             "Indica ao menos um localizador (155d ou 982b)."
           ],
           "rubricId": "rub.interpretacao",
@@ -378,13 +378,53 @@
           "rubricId": "rub.interpretacao",
           "explanationMarkdown": "A resposta é avaliada pela fidelidade ao texto; não se pede que o estudante concorde com Sócrates.",
           "dimensions": [
-            "INTERPRETATION"
+            "INTERPRETATION",
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c03"
+            "comp.c03",
+            "comp.c05"
           ],
           "neutralityChecked": false,
           "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Reconstruído em passos, qual destas frases é a **conclusão** do relato do oráculo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "O oráculo disse que ninguém era mais sábio que Sócrates"
+            },
+            {
+              "id": "b",
+              "text": "Sócrates não se considerava sábio"
+            },
+            {
+              "id": "c",
+              "text": "Os políticos julgavam saber o que não sabiam"
+            },
+            {
+              "id": "d",
+              "text": "A vantagem de Sócrates é não pensar saber o que não sabe"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "As três primeiras são premissas (o que o oráculo disse, o que Sócrates pensava de si, o que encontrou no exame); a conclusão é a de 21d.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -546,7 +586,8 @@
           "explanationMarkdown": "A posição defendida não é avaliada, apenas a qualidade do raciocínio: os dois lados podem obter o nível máximo.",
           "dimensions": [
             "ARGUMENTATION",
-            "CRITICAL_ANALYSIS"
+            "CRITICAL_ANALYSIS",
+            "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
             "comp.c05",

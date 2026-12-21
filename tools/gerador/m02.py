@@ -22,6 +22,8 @@ A filosofia costuma ser dividida em áreas. A divisão é uma convenção de ens
 - **Estética**: pergunta pela beleza, pela arte e pelo juízo de gosto.
 - Há ainda as **filosofias de** um domínio: da mente, da linguagem, da ciência, da religião, do direito, da educação, da técnica. Cada uma examina os conceitos e pressupostos de uma prática ou de uma região da experiência.
 
+Esse mapa é o das universidades europeias e americanas de hoje. Outras tradições organizaram o campo de outro modo: a escola indiana Nyāya, por exemplo, parte da distinção entre os meios de conhecimento válido (*pramāṇa*) e os objetos que se conhecem por eles (*prameya*), como você verá no módulo 4.
+
 A **história da filosofia** não é uma área ao lado das outras, mas um modo de trabalhar todas: estudar como um problema foi formulado e discutido em diferentes épocas e tradições, e o que essa história ensina sobre o problema.
 
 ### Um problema que atravessa as áreas: a mesa de Russell
@@ -81,7 +83,7 @@ A filosofia não tem um laboratório nem um procedimento único aceito por todas
 
 - **Argumentação**: apresentar razões (premissas) que sustentam uma conclusão, e examinar se a conclusão realmente se segue delas. É o procedimento mais difundido e será estudado em detalhe na disciplina de Lógica e Argumentação.
 - **Análise conceitual**: buscar o sentido preciso de um conceito, propondo definições e testando-as com contraexemplos. Você verá isso em ação no *Eutífron* (módulo 3).
-- **Dialética** (no sentido socrático): avançar por perguntas e respostas, expondo tensões nas opiniões de um interlocutor.
+- **Dialética** (no sentido socrático): avançar por perguntas e respostas, expondo tensões nas opiniões de um interlocutor. A palavra tem outros sentidos na história da filosofia (em Aristóteles, raciocínio a partir de opiniões aceitas; em Hegel e em Marx, movimento do pensamento ou da história por contradições), que serão estudados nas disciplinas de história.
 - **Experimento mental**: imaginar uma situação controlada para testar uma tese ou isolar um fator. Não prova nada sozinho; mostra o que se segue das nossas ideias.
 - **Descrição da experiência**: descrever com rigor como algo se apresenta à consciência antes de teorizar (é o ponto de partida da fenomenologia, estudada na Filosofia Contemporânea).
 - **Interpretação de textos e da história**: reconstruir o sentido de textos e conceitos no seu contexto (hermenêutica), ou investigar a origem histórica de valores e instituições.
@@ -106,7 +108,7 @@ Todo método tem custos. A dúvida cartesiana foi criticada por pressupor que o 
  ("experimento-mental","Experimento mental","Situação imaginada para testar uma tese ou isolar um fator; mostra o que se segue das nossas ideias."),
  ("duvida-metodica","Dúvida metódica","Na *Primeira Meditação*, decisão de suspender o assentimento a tudo o que admite dúvida, atacando os fundamentos das opiniões.")],
 r"""
-- **Experimento mental** (a «máquina de experiências», proposta por Robert Nozick em *Anarquia, Estado e utopia*, 1974): imagine uma máquina que lhe desse, para sempre, as experiências mais agradáveis possíveis, sem que você soubesse que está ligado a ela. Você aceitaria? A resposta (de qualquer lado) revela se o que valorizamos é só a experiência agradável ou também o contato com a realidade.
+- **Experimento mental** (a «máquina de experiências», proposta por Robert Nozick em *Anarquia, Estado e utopia*, 1974, cap. 3): imagine uma máquina que lhe desse, para sempre, as experiências mais agradáveis possíveis, sem que você soubesse que está ligado a ela. Você aceitaria? A resposta (de qualquer lado) revela se o que valorizamos é só a experiência agradável ou também o contato com a realidade.
 - **Análise conceitual**: «mentir é dizer algo falso». Contraexemplo: quem diz algo falso acreditando ser verdade não mente. Nova proposta: «mentir é afirmar o que se acredita falso com intenção de enganar».
 """,
 ["Que método você usa, sem perceber, quando discute com alguém sobre um tema difícil?",
@@ -131,21 +133,22 @@ a02=A(uid,"Avaliação — Métodos da filosofia",[
   "options":[{"id":"s","text":"Os sentidos às vezes enganam"},{"id":"d","text":"Não há sinais seguros que distingam vigília e sonho"},{"id":"g","text":"Hipótese de um Deus enganador ou de um gênio maligno"}],
   "answerKey":["s","d","g"],"explanationMarkdown":"Descartes avança dos sentidos ao sonho e, para atingir até as verdades simples, à hipótese do enganador (AT VII 18–22).","dimensions":["INTERPRETATION"]},
  SC(uid,2,"Qual a função do gênio maligno no texto?",["É uma crença religiosa de Descartes","É uma hipótese usada para testar o que resiste à dúvida","É uma prova da existência do mundo","É uma crítica a Aristóteles"],"b","É um experimento mental a serviço do método.",["c03","c04"],("INTERPRETATION",)),
- SC(uid,3,"«Mentir é dizer algo falso.» Qual contraexemplo mostra que a definição é insuficiente?",["Quem diz a verdade para enganar","Quem diz algo falso acreditando que é verdade","Quem fica em silêncio","Quem repete um provérbio"],"b","Quem afirma algo falso por engano não mente; a definição precisa incluir a crença e a intenção.",["c04","c06"],("CRITICAL_ANALYSIS",)),
+ SC(uid,3,"«Mentir é dizer algo falso.» Qual caso mostra que dizer algo falso **não basta** para mentir?",["Quem afirma algo verdadeiro sabendo que é verdadeiro","Quem diz algo falso acreditando sinceramente que é verdade","Quem fica em silêncio diante de uma pergunta","Quem faz uma pergunta a alguém"],"b","Quem afirma algo falso por engano diz algo falso e, mesmo assim, não mente: a condição «dizer algo falso» não é suficiente. (O caso de quem diz algo verdadeiro com intenção de enganar levanta outra questão, a de saber se a falsidade é necessária.) A definição precisa incluir a crença de quem fala e a intenção.",["c04","c06"],("CRITICAL_ANALYSIS",)),
  TF(uid,4,"O texto da unidade apresenta a argumentação como o único método legítimo da filosofia.",False,"O texto apresenta vários procedimentos sem hierarquia e diz que o método é ele mesmo objeto de debate.",["c04"]),
- SC(uid,5,"Na *Primeira Meditação*, por que Descartes ataca os fundamentos das opiniões em vez de examiná-las uma a uma?",["Porque não tinha tempo","Porque, abalados os fundamentos, cai tudo o que se apoia neles","Porque as opiniões eram todas falsas","Porque assim mandava a escolástica"],"b","É a estratégia anunciada no início do texto (AT VII 18).",["c03"],("INTERPRETATION",))],kind="OBJECTIVE",instr=OBJ_INSTR)
+ SC(uid,5,"Na *Primeira Meditação*, por que Descartes ataca os fundamentos das opiniões em vez de examiná-las uma a uma?",["Porque não tinha tempo","Porque, abalados os fundamentos, cai tudo o que se apoia neles","Porque as opiniões eram todas falsas","Porque assim mandava a escolástica"],"b","É a estratégia anunciada no início do texto (AT VII 18).",["c03"],("INTERPRETATION",)),
+ SC(uid,6,"No argumento do sonho, qual premissa sustenta a conclusão de que não se pode ter certeza de estar acordado?",["Os sentidos sempre enganam","Não há sinais seguros que distingam a vigília do sono","Dois mais três são cinco","Existe um gênio maligno"],"b","É a premissa central do argumento (AT VII 19). A opção (a) é forte demais: Descartes diz que os sentidos às vezes enganam; e o gênio maligno é uma etapa posterior, não premissa do argumento do sonho.",["c05","c03"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ_INSTR)
 # ---------- u03
 uid=MOD+".u03"
 u03=U(MOD,3,"Pensar por si mesmo: filosofia, esclarecimento, ciência e religião",1,
 ["Explicar a definição kantiana de esclarecimento e a distinção entre uso público e uso privado da razão.",
- "Distinguir a filosofia da ciência e da religião sem tratá-las como rivais ou como idênticas.",
+ "Apresentar as principais posições sobre a relação entre filosofia, ciência e religião sem pressupor qual é a correta.",
  "Relacionar a autonomia de pensamento com o uso de fontes e autoridades."],
 r"""
 ### A pergunta de 1784
 
 Em dezembro de 1784, a revista *Berlinische Monatsschrift* publicou a resposta de Immanuel Kant à pergunta «o que é esclarecimento?» (*Aufklärung*, também traduzido por «iluminismo» ou «ilustração»). A resposta começa com uma definição: esclarecimento é a saída do ser humano da sua **menoridade**, da qual ele próprio é culpado. Menoridade é a incapacidade de servir-se do próprio entendimento sem a direção de outro. Ela é culpa do próprio sujeito quando a causa não é falta de entendimento, mas falta de decisão e de coragem. Daí o lema que Kant toma de Horácio: *Sapere aude!*, «ousa saber», tem coragem de te servir do teu próprio entendimento.
 
-Kant observa que é cômodo ser menor: se tenho um livro que pensa por mim, um conselheiro que tem consciência por mim, um médico que decide minha dieta, não preciso me esforçar. Por isso, diz ele, um público só se esclarece lentamente, e uma revolução pode derrubar um despotismo sem reformar o modo de pensar, apenas trocando velhos preconceitos por novos.
+Kant observa que é cômodo ser menor: se tenho um livro que pensa por mim, um diretor espiritual (*Seelsorger*, literalmente «quem cuida da alma») que tem consciência moral por mim, um médico que decide minha dieta, não preciso me esforçar. Por isso, diz ele, um público só se esclarece lentamente, e uma revolução pode derrubar um despotismo sem reformar o modo de pensar, apenas trocando velhos preconceitos por novos.
 
 ### Uso público e uso privado
 
@@ -157,10 +160,12 @@ A distinção é discutida até hoje: há quem a veja como defesa da liberdade d
 
 Pensar por si mesmo não significa pensar sem fontes. Significa examinar as razões em vez de aceitar uma conclusão só porque alguém com autoridade a afirmou. Isso ajuda a situar a filosofia diante da ciência e da religião.
 
-- **Ciência**: as ciências empíricas respondem a perguntas por observação, experimento e teoria testável. A filosofia trabalha com elas (conceitos de causa, explicação, evidência) e sobre elas (o que torna uma teoria científica?), e Russell lembrava que muitas ciências nasceram dentro da filosofia. A filosofia não compete com a ciência nos fatos que ela estabelece; examina os conceitos e os pressupostos com que se pensa.
+Como a filosofia se relaciona com a ciência e com a religião é, ela mesma, uma pergunta filosófica disputada, e a unidade não pretende resolvê-la. Sobre a relação entre ciência e religião, por exemplo, uma classificação muito usada, proposta por Ian Barbour, distingue posições de **conflito**, de **independência**, de **diálogo** e de **integração**, e cada uma tem defensores com argumentos.
+
+- **Ciência**: as ciências empíricas respondem a perguntas por observação, experimento e teoria testável. A filosofia trabalha com elas (conceitos de causa, explicação, evidência) e sobre elas (o que torna uma teoria científica?), e Russell lembrava que muitas ciências nasceram dentro da filosofia. Há quem veja a filosofia como contínua com as ciências, sem método próprio, e há quem lhe atribua uma tarefa própria, o exame dos conceitos e pressupostos com que se pensa; essa discussão volta na Filosofia da Ciência.
 - **Religião**: as tradições religiosas oferecem crenças, práticas e modos de vida, muitas vezes apoiados em revelação, tradição e experiência religiosa. A filosofia da religião examina os argumentos e conceitos envolvidos (Deus, fé, mal, milagre) **sem pressupor resposta**: há filósofos religiosos e não religiosos, e ambos podem argumentar com rigor. Este curso não toma partido; avalia a qualidade do raciocínio.
 
-O que distingue a atitude filosófica, em qualquer desses campos, é a disposição de dar e pedir razões, inclusive para as próprias convicções.
+Seja qual for a posição adotada sobre essas relações, o que este curso pede ao estudante é a disposição de dar e pedir razões, inclusive para as próprias convicções.
 """,
 [("esclarecimento","Esclarecimento (Aufklärung)","Para Kant, a saída do ser humano da menoridade da qual ele próprio é culpado."),
  ("menoridade","Menoridade","Incapacidade de usar o próprio entendimento sem a direção de outro; autoimposta quando falta coragem e decisão, não entendimento."),
@@ -179,7 +184,7 @@ r"""
  ("A filosofia da religião pressupõe uma resposta sobre a existência de Deus?","Não: examina argumentos e conceitos sem pressupor resposta.")],
 [T(uid,1,"READING","Ler o texto de Kant sobre o esclarecimento","Leitura integral de *Resposta à pergunta: o que é esclarecimento?*.","Ler um texto curto e influente sobre a autonomia de pensamento.",
  "- Leia o texto inteiro.\n- No caderno, faça um resumo de leitura com: a definição inicial, o lema, as razões da comodidade da menoridade e os exemplos do uso público e privado.",
- 70,["ref.kant.esclarecimento.integral"],"Resumo de leitura registrado com os quatro elementos.","Reconstrução das teses principais do texto.",["c03","c01"],RS("READING_SUMMARY")),
+ 90,["ref.kant.esclarecimento.integral"],"Resumo de leitura registrado com os quatro elementos.","Reconstrução das teses principais do texto.",["c03","c01"],RS("READING_SUMMARY")),
  T(uid,2,"INTERPRETATION","Interpretar a distinção entre uso público e privado","Interpretação de uma passagem central.","Entender uma distinção que contraria o uso corrente das palavras.",
  "- Explique com suas palavras a distinção, usando o exemplo do oficial ou do pastor.\n- Diga por que ela surpreende o leitor de hoje.\n- Proponha um exemplo atual e diga se a distinção resolve o caso.\n- Registre no caderno como nota.",
  50,["ref.kant.esclarecimento.integral"],"Nota com a explicação, a surpresa e o exemplo atual.","Interpretação fiel da distinção e sua aplicação.",["c03","c08"],RS("NOTE"),pre(uid,1,"Depende da leitura.")),
