@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F07 aprovada pela banca (R2 + conferência, 2026-12-21)
 from helpers import *
 import json
 MOD="f07.m01"
@@ -260,7 +260,7 @@ a04=A(uid,"Avaliação — Mapas de argumento",[
  SC(uid,1,"«O restaurante é barato e fica perto; logo, vamos jantar lá.» As duas premissas são:",["Ligadas","Convergentes","Implícitas","Subconclusões"],"b","Cada uma é uma razão independente.",["c05"],("ARGUMENTATION",)),
  SC(uid,2,"«Todo metal conduz eletricidade; o cobre é um metal; logo, o cobre conduz eletricidade.» As premissas são:",["Ligadas","Convergentes","Irrelevantes","Objeções"],"a","Só apoiam a conclusão juntas.",["c05"],("ARGUMENTATION",)),
  TF(uid,3,"Derrubar uma premissa convergente derruba o argumento inteiro.",False,"As outras premissas convergentes continuam apoiando a conclusão; o argumento só fica mais fraco.",["c05","c13"],("CRITICAL_ANALYSIS",)),
- SC(uid,4,"«Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.» Qual é o papel de «o campo está encharcado»?",["Premissa implícita","Subconclusão: conclusão do primeiro passo e premissa do segundo","Conclusão final","Objeção"],"b","O mapa tem dois níveis: 1 → 2 → 3.",["c05"],("ARGUMENTATION",)),
+ SC(uid,4,"«Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.» Qual é o papel de «o campo está encharcado»?",["Premissa implícita","Subconclusão: conclusão do primeiro passo e premissa do segundo","Conclusão final","Objeção"],"b","O mapa tem dois níveis: chuva → campo encharcado → adiamento.",["c05"],("ARGUMENTATION",)),
  SC(uid,5,"Quando um texto admite dois mapas fiéis, o princípio de caridade manda escolher:",["O mapa mais simples","O mapa que torna o argumento mais forte, desde que fiel ao texto","O mapa que favorece a nossa opinião","Qualquer um"],"b","Caridade dentro da fidelidade ao texto.",["c13","c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F07/modules/m01.json',M("f07",1,"Argumento, validade, solidez e forma lógica","O que é um argumento, a diferença entre dedução e outras formas de apoio, validade, solidez, o método do contraexemplo, forma lógica e simbolização, com Aristóteles, Lewis Carroll e Frege, e mapas de argumento.",[u01,u02,u03,u04]))
 json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_f07_m01.json','w'),ensure_ascii=False)

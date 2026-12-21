@@ -2,9 +2,9 @@ from common import *
 dump('manifest.json',{
  "fileType":"manifest","schemaVersion":1,"packageId":"br.jornada.filosofia.curriculo",
  "packageVersion":"0.2.0-f07","curriculumVersion":"0.1","previousCurriculumVersion":None,"previousPackageVersion":None,
- "releaseChannel":"preview","title":"Filosofia — Jornada do Pensamento: lotes 1 e 2 (F01 aprovada; F07 Lógica e Argumentação em revisão)",
+ "releaseChannel":"preview","title":"Filosofia — Jornada do Pensamento: lotes 1 e 2 (F01 e F07 aprovadas pela banca)",
  "language":"pt-BR","createdAt":"2026-12-21T12:00:00Z","minAppVersionCode":1,
- "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"WBS 5: F01 aprovada pela banca e pelo responsável (lote 1); F07 aguardando parecer do revisor independente (lote 2). Não é o currículo 1.0.",
+ "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"WBS 5: F01 aprovada pela banca e pelo responsável (lote 1); F07 Lógica e Argumentação aprovada pela banca (lote 2, pareceres R1, R2 e conferência), aguardando o responsável. Não é o currículo 1.0.",
  "contentLicense":"Texto didático original do projeto; obras citadas pertencem aos seus titulares","retiredIds":[],"files":[],"signature":None})
 comps=[
 ("c01","Compreender a história da Filosofia","Situar autores, obras e problemas no seu contexto histórico e reconhecer continuidades e rupturas entre períodos.","KNOWLEDGE"),

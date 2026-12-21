@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F07 aprovada pela banca (R2 + conferência, 2026-12-21)
 from helpers import *
 import json
 MOD="f07.m07"
@@ -18,7 +18,7 @@ Até aqui, usamos sistemas dedutivos para provar conclusões. A **metalógica** 
 - Um sistema é **correto** (*sound*) quando tudo o que ele prova é consequência semântica: se Γ ⊢ φ, então Γ ⊨ φ. O sistema não «prova demais».
 - Um sistema é **completo** quando prova toda consequência semântica: se Γ ⊨ φ, então Γ ⊢ φ. O sistema não «prova de menos».
 
-O sistema de dedução natural estudado no módulo 2 é correto e completo para a lógica proposicional, e o sistema com as regras dos quantificadores (m03.u05) é correto e completo para a lógica de primeira ordem. Para a lógica de primeira ordem, Kurt Gödel provou a completude de um sistema de axiomas na sua tese de doutorado (1929), publicada em versão revista em 1930 («Die Vollständigkeit der Axiome des logischen Funktionenkalküls»). O resultado garante que as regras capturam exatamente a validade de primeira ordem.
+O sistema de dedução natural estudado no módulo 2 é correto e completo para a lógica proposicional, e o sistema com as regras dos quantificadores (módulo 3, unidade 5) é correto e completo para a lógica de primeira ordem. Para a lógica de primeira ordem, Kurt Gödel provou a completude de um sistema de axiomas na sua tese de doutorado (1929), publicada em versão revista em 1930 («Die Vollständigkeit der Axiome des logischen Funktionenkalküls»). O resultado garante que as regras capturam exatamente a validade de primeira ordem.
 
 ### Completude e incompletude
 

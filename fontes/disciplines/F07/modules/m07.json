@@ -5,7 +5,7 @@
     "title": "Metalógica e lógica modal",
     "description": "Correção e completude, o teorema de Gödel de 1930, os operadores modais, a batalha naval de *Da interpretação* 9, Leibniz e os mundos possíveis, e a tese da necessidade da identidade de Ruth Barcan Marcus.",
     "sequence": 7,
-    "reviewStatus": "IN_REVIEW",
+    "reviewStatus": "APPROVED",
     "units": [
       {
         "id": "unit.f07.m07.u01",
@@ -17,7 +17,7 @@
           "Definir correção (soundness) e completude de um sistema dedutivo.",
           "Situar o teorema de completude de Gödel (1930) e distingui-lo dos teoremas de incompletude."
         ],
-        "theoryMarkdown": "### Dois níveis\n\nAté aqui, usamos sistemas dedutivos para provar conclusões. A **metalógica** pergunta pelas propriedades dos próprios sistemas. Duas noções de consequência estão em jogo: a **semântica** (⊨: em toda interpretação em que as premissas são verdadeiras, a conclusão também é) e a **sintática** (⊢: há uma derivação da conclusão a partir das premissas pelas regras do sistema).\n\n### Correção e completude\n\n- Um sistema é **correto** (*sound*) quando tudo o que ele prova é consequência semântica: se Γ ⊢ φ, então Γ ⊨ φ. O sistema não «prova demais».\n- Um sistema é **completo** quando prova toda consequência semântica: se Γ ⊨ φ, então Γ ⊢ φ. O sistema não «prova de menos».\n\nO sistema de dedução natural estudado no módulo 2 é correto e completo para a lógica proposicional, e o sistema com as regras dos quantificadores (m03.u05) é correto e completo para a lógica de primeira ordem. Para a lógica de primeira ordem, Kurt Gödel provou a completude de um sistema de axiomas na sua tese de doutorado (1929), publicada em versão revista em 1930 («Die Vollständigkeit der Axiome des logischen Funktionenkalküls»). O resultado garante que as regras capturam exatamente a validade de primeira ordem.\n\n### Completude e incompletude\n\nNão confunda esse teorema com os **teoremas de incompletude** do mesmo Gödel (1931), que tratam de outra coisa: teorias aritméticas consistentes, efetivamente axiomatizadas (isto é, cujos axiomas podem ser reconhecidos por um procedimento mecânico) e suficientemente fortes deixam sem decisão alguma sentença da sua linguagem. A condição de axiomatização efetiva é essencial: o conjunto de todas as verdades aritméticas é consistente e completo, mas não é efetivamente axiomatizável. A completude de 1930 é sobre a **lógica**; a incompletude de 1931 é sobre **teorias** formuladas nela.\n\n### Completude funcional\n\nOutra noção de metalógica: um conjunto de conectivos é **funcionalmente completo** se com ele se exprime qualquer função de verdade. {¬, ∧} é funcionalmente completo; {∧, ∨} não é, porque não exprime a negação.",
+        "theoryMarkdown": "### Dois níveis\n\nAté aqui, usamos sistemas dedutivos para provar conclusões. A **metalógica** pergunta pelas propriedades dos próprios sistemas. Duas noções de consequência estão em jogo: a **semântica** (⊨: em toda interpretação em que as premissas são verdadeiras, a conclusão também é) e a **sintática** (⊢: há uma derivação da conclusão a partir das premissas pelas regras do sistema).\n\n### Correção e completude\n\n- Um sistema é **correto** (*sound*) quando tudo o que ele prova é consequência semântica: se Γ ⊢ φ, então Γ ⊨ φ. O sistema não «prova demais».\n- Um sistema é **completo** quando prova toda consequência semântica: se Γ ⊨ φ, então Γ ⊢ φ. O sistema não «prova de menos».\n\nO sistema de dedução natural estudado no módulo 2 é correto e completo para a lógica proposicional, e o sistema com as regras dos quantificadores (módulo 3, unidade 5) é correto e completo para a lógica de primeira ordem. Para a lógica de primeira ordem, Kurt Gödel provou a completude de um sistema de axiomas na sua tese de doutorado (1929), publicada em versão revista em 1930 («Die Vollständigkeit der Axiome des logischen Funktionenkalküls»). O resultado garante que as regras capturam exatamente a validade de primeira ordem.\n\n### Completude e incompletude\n\nNão confunda esse teorema com os **teoremas de incompletude** do mesmo Gödel (1931), que tratam de outra coisa: teorias aritméticas consistentes, efetivamente axiomatizadas (isto é, cujos axiomas podem ser reconhecidos por um procedimento mecânico) e suficientemente fortes deixam sem decisão alguma sentença da sua linguagem. A condição de axiomatização efetiva é essencial: o conjunto de todas as verdades aritméticas é consistente e completo, mas não é efetivamente axiomatizável. A completude de 1930 é sobre a **lógica**; a incompletude de 1931 é sobre **teorias** formuladas nela.\n\n### Completude funcional\n\nOutra noção de metalógica: um conjunto de conectivos é **funcionalmente completo** se com ele se exprime qualquer função de verdade. {¬, ∧} é funcionalmente completo; {∧, ∨} não é, porque não exprime a negação.",
         "concepts": [
           {
             "id": "concept.f07.metalogica",
@@ -89,7 +89,7 @@
           "asmt.f07.m07.u01"
         ],
         "sequence": 1,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f07.m07.u01.t01",
@@ -115,7 +115,7 @@
               "comp.c04"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u01.t02",
@@ -147,7 +147,7 @@
               "comp.c06"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u01.t03",
@@ -172,7 +172,7 @@
               "comp.c05"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u01.t04",
@@ -199,7 +199,7 @@
               "comp.c05"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -285,7 +285,7 @@
           "asmt.f07.m07.u02"
         ],
         "sequence": 2,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f07.m07.u02.t01",
@@ -311,7 +311,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u02.t02",
@@ -337,7 +337,7 @@
               "comp.c04"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u02.t03",
@@ -369,7 +369,7 @@
               "comp.c06"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u02.t04",
@@ -397,7 +397,7 @@
               "comp.c13"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -483,7 +483,7 @@
           "asmt.f07.m07.u03"
         ],
         "sequence": 3,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f07.m07.u03.t01",
@@ -509,7 +509,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u03.t02",
@@ -535,7 +535,7 @@
               "comp.c01"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u03.t03",
@@ -565,7 +565,7 @@
               "comp.c06"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f07.m07.u03.t04",
@@ -593,7 +593,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       }
