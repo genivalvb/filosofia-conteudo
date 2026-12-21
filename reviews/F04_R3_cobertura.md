@@ -21,22 +21,22 @@ Todas as 136 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 377 |
-| APPROVED | 1307 |
+| IN_REVIEW | 0 |
+| APPROVED | 1684 |
 
-Questões e rubricas sem checagem de neutralidade: 163.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
-143 obra(s) (119 primárias), 0 edição(ões), 199 referência(s).
+143 obra(s) (119 primárias), 0 edição(ões), 200 referência(s).
 
 | Verificação | Referências | Edições |
 |---|---|---|
 | VERIFIED | 0 | 0 |
-| PARTIAL | 199 | 0 |
+| PARTIAL | 200 | 0 |
 | UNVERIFIED | 0 | 0 |
 
-Leituras obrigatórias: 166 referência(s); UNVERIFIED: 0; PARTIAL com edição: 0; PARTIAL sem localizador: 0.
+Leituras obrigatórias: 167 referência(s); UNVERIFIED: 0; PARTIAL com edição: 0; PARTIAL sem localizador: 0.
 
 ## 5. Diversidade de tradições (CURRICULUM §6)
 
@@ -139,7 +139,7 @@ Para o revisor (D-5, D-6, D-7 e módulos com várias tradições): unidades por 
 | unit.f04.m01.u03 | EUR | EUR×1 |  |
 | unit.f04.m01.u04 | EUR | EUR×1 |  |
 | unit.f04.m01.u05 | EUR | EUR×2 |  |
-| unit.f04.m02.u01 | EUR | EUR×4 |  |
+| unit.f04.m02.u01 | EUR | EUR×5 |  |
 | unit.f04.m02.u02 | EUR | EUR×2 |  |
 | unit.f04.m02.u03 | EUR | EUR×1 |  |
 | unit.f04.m02.u04 | EUR | EUR×1 |  |

@@ -24,7 +24,7 @@ Na terceira meditação, Descartes prova a existência de Deus para garantir a r
  ("circulo-cartesiano","Círculo cartesiano","Objeção de que Deus e a regra da evidência se garantem mutuamente.")],
 "- Resolver um problema grande dividindo-o em partes e revisando cada passo é aplicação direta do segundo e do quarto preceitos.",
 ["A dúvida universal é possível de fato ou só um experimento?","O cogito é uma inferência ou uma intuição?"],
-["ref.descartes.discurso.2","ref.descartes.meditacoes.m1","ref.descartes.meditacoes.m2","ref.descartes.meditacoes.m3"],["ref.descartes.meditacoes.objecoes"],None,
+["ref.descartes.discurso.2","ref.descartes.meditacoes.m1","ref.descartes.meditacoes.m2","ref.descartes.meditacoes.m3","ref.descartes.meditacoes.objecoes"],[],None,
 [("Quais são os quatro preceitos?","Evidência, divisão, ordem e enumeração."),("O que o cogito estabelece?","Que eu, coisa pensante, existo enquanto penso."),("O que é o círculo cartesiano?","Usar a evidência para provar Deus e Deus para garantir a evidência.")],
 "Leia a parte II do Discurso e as Meditações Primeira, Segunda e Terceira; como complemento, a objeção de Arnauld sobre o círculo e a resposta.",
 ("LOGIC_EXERCISE","Reconstruir o círculo","- Formule a objeção do círculo em forma padrão e uma resposta possível.",["c05","c06"]),

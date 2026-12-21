@@ -134,7 +134,7 @@ As *Questões sobre o Grande Aprendizado* (*Daxue wen*) são um texto breve, do 
 
 ### O argumento
 
-A grande pessoa considera o céu, a terra e todas as coisas como **um só corpo**. A prova oferecida parte de reações: diante de uma criança prestes a cair num poço, o alarme e a compaixão surgem (exemplo vindo de Mêncio, F01). Wang estende o raciocínio a aves e animais em sofrimento, a plantas quebradas e até a telhas e pedras estilhaçadas: em cada caso há um pesar, sinal de um vínculo.
+A grande pessoa considera o céu, a terra e todas as coisas como **um só corpo**. A prova oferecida parte de reações: diante de uma criança prestes a cair num poço, o alarme e a compaixão surgem (exemplo vindo de Mêncio, F02). Wang estende o raciocínio a aves e animais em sofrimento, a plantas quebradas e até a telhas e pedras estilhaçadas: em cada caso há um pesar, sinal de um vínculo.
 
 ### O obstáculo
 
@@ -142,7 +142,7 @@ Se quase todos agem como se os outros fossem estranhos, é porque os desejos ego
 
 ### Questão
 
-O pesar por uma pedra quebrada tem o mesmo peso que o pesar por uma criança? Wang admite ordem e graus no cuidado; como justificá-los é matéria de discussão.
+O pesar por uma pedra quebrada tem o mesmo peso que o pesar por uma criança? Em outro lugar (*Chuanxi lu*, parte III; passagem a conferir), Wang admite ordem e graus no cuidado; como justificá-los é matéria de discussão.
 """,
 [("um-so-corpo","Um só corpo","Vínculo entre a pessoa e todas as coisas, mostrado por reações de compaixão e pesar."),
  ("obscurecimento","Obscurecimento pelo egoísmo","Os desejos egoístas encobrem a ligação sem destruí-la.")],
@@ -155,7 +155,7 @@ O pesar por uma pedra quebrada tem o mesmo peso que o pesar por uma criança? Wa
 [S("Os casos da criança, do animal, da planta e da pedra servem para mostrar que:",["há um vínculo que se manifesta em reações de compaixão e pesar","só os seres humanos merecem atenção","as pedras sentem dor como as crianças","o vínculo se adquire por contrato"],"Argumento central.","c05","ARGUMENTATION"),
  S("Para o texto, quem vê os outros como estranhos:",["tem o vínculo encoberto por desejos egoístas","nunca teve o vínculo","age segundo a sua verdadeira natureza","precisa apenas de mais informação"],"Obscurecimento.","c03"),
  V("O texto apresenta o cultivo como retirada do que encobre, e não como aquisição de algo exterior.",True,"Coerente com o liangzhi.","c04","INTERPRETATION"),
- S("Uma objeção ao argumento é que:",["uma reação de pesar não basta para estabelecer um dever igual para com todas as coisas","ele nega que haja compaixão","ele recusa a tradição confuciana","ele só trata de textos, nunca de reações"],"Alcance do argumento.","c13","CRITICAL_ANALYSIS")],genre="Como é um texto de perguntas e respostas, diga o que a pergunta supõe e como a resposta a desloca.")
+ S("Uma objeção ao argumento é que:",["a reação de pesar, sozinha, não diz quanto se deve a cada ser nem justifica a ordem do cuidado","ele nega que haja compaixão","ele recusa a tradição confuciana","ele só trata de textos, nunca de reações"],"Alcance do argumento.","c13","CRITICAL_ANALYSIS")],genre="Como é um texto de perguntas e respostas, diga o que a pergunta supõe e como a resposta a desloca.")
 u6=unit(MOD,6,"Mullā Ṣadrā: a alma e o conhecer",2,
 ["Explicar que a alma nasce com o corpo e subsiste como espiritual.","Explicar a união do que conhece com o conhecido.","Contrastar com Ibn Sīnā."],
 r"""
@@ -171,7 +171,7 @@ Para Ibn Sīnā, a alma racional é imaterial desde que começa a existir, e o e
 
 ### Conhecer
 
-Ṣadrā sustenta a **união do que intelige e do inteligido**: conhecer não é acrescentar uma figura a um sujeito que continua o mesmo, mas passar a existir de modo mais intenso. Ibn Sīnā recusava essa união.
+Ṣadrā sustenta a **união do que intelige e do inteligido**: conhecer não é acrescentar uma figura a um sujeito que continua o mesmo, mas passar a existir de modo mais intenso. Ibn Sīnā recusava essa união no caso da alma humana.
 
 ### Questão
 
@@ -181,13 +181,13 @@ Se quem conhece se transforma no que conhece, o que garante que continue sendo a
  ("uniao-inteligente-inteligido","União do que intelige e do inteligido","Conhecer é uma transformação no modo de existir de quem conhece.")],
 "- Aprender uma língua não é só guardar palavras: muda o que se consegue perceber. A analogia é nossa, e tem limites.",
 ["O que muda em quem aprende?","A alma pode ter começo no corpo e não ter fim com ele?"],
-["ref.mulla.trono.alma"],["ref.avicena.nafs.1-1"],"ref.morris.throne.sel",
+["ref.mulla.trono.alma"],["ref.avicena.nafs.1-1","ref.avicena.nafs.5-6"],"ref.morris.throne.sel",
 [("Como Ṣadrā descreve a origem da alma?","Corpórea na origem, espiritual na subsistência."),("O que é conhecer, nessa teoria?","Uma união que transforma quem conhece.")],
 "Numa tradução de A sabedoria do trono, leia as partes sobre a alma e o retorno (divisões a conferir).",
 ("COMPARISON","Comparar Ṣadrā e Ibn Sīnā sobre a alma","- Compare origem, imaterialidade e modo de conhecer.",["c07","c04"]),
 [S("Dizer que a alma é «corpórea na origem e espiritual na subsistência» significa que ela:",["se forma no processo do corpo e se eleva a um modo espiritual de existir","é um corpo sutil que se dissolve com a morte","existe pronta antes do corpo","é só um nome para o cérebro"],"Tese central.","c04"),
  S("A união do que intelige e do inteligido implica que conhecer:",["transforma o modo de existir de quem conhece","deixa o sujeito exatamente como estava","é o mesmo que memorizar nomes","só ocorre depois da morte"],"Teoria do conhecimento.","c05","ARGUMENTATION"),
- V("Ibn Sīnā e Mullā Ṣadrā sustentam a mesma tese sobre a união do que intelige com o inteligido.",False,"Ibn Sīnā a recusava.","c07","KNOWLEDGE"),
+ V("Ibn Sīnā e Mullā Ṣadrā sustentam a mesma tese sobre a união, na alma humana, do que intelige com o inteligido.",False,"Ibn Sīnā a recusava.","c07","KNOWLEDGE"),
  S("A tese sobre a alma depende diretamente de qual outra?",["o movimento substancial","a primazia da essência","o atomismo","a negação de qualquer mudança"],"Encadeamento das teses.","c05","ARGUMENTATION")])
 u7=unit(MOD,7,"Walda Heywat: razão e vida comum",2,
 ["Situar a segunda *Hatata*.","Expor a ética do trabalho, da convivência e da educação.","Manter a ressalva sobre a autoria."],

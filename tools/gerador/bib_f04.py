@@ -69,11 +69,14 @@ W("kant.prolegomenos",["Immanuel Kant"],"Prolegômenos a toda metafísica futura
 def SEC(key,author,pt,orig,date,pub,loc,wt="OBRA"):
     B("book."+key,[author],pt,orig,"inglês",date,wt,S,"Historiografia da filosofia moderna","OUT","Século XXI",pub)
     R("ref."+key+".sel","book."+key,loc,S,WEB)
+X("avicena.nafs","5-6","V.6 (o intelecto e a recusa da união do que intelige com o inteligido; a conferir em edição)","Localização de memória; a conferir em edição")
 SEC("shapiro.correspondence","Lisa Shapiro (org. e trad.)","A correspondência entre Elisabeth da Boêmia e Descartes (título traduzido literalmente)","The Correspondence between Princess Elisabeth of Bohemia and René Descartes","2007","University of Chicago Press, 2007.","introdução")
 SEC("broad.women","Jacqueline Broad","Mulheres filósofas do século XVII (título traduzido literalmente)","Women Philosophers of the Seventeenth Century","2002","Cambridge University Press, 2002.","capítulos sobre Elisabeth, Cavendish e Astell")
 SEC("cantor.yacob","Lea Cantor e outros (orgs.)","Em busca de Zera Yacob (título traduzido literalmente)","In Search of Zär’a Yaʿəqob","2024","De Gruyter; disponível em acesso aberto (OAPEN). Organização e ano a conferir na folha de rosto.","introdução")
 SEC("sep.mulla","Stanford Encyclopedia of Philosophy","Verbete Mullā Ṣadrā","Mulla Sadra","séc. XXI","https://plato.stanford.edu/entries/mulla-sadra/","verbete inteiro","ENCICLOPEDIA")
 SEC("sep.wang","Stanford Encyclopedia of Philosophy","Verbete Wang Yangming","Wang Yangming","séc. XXI","https://plato.stanford.edu/entries/wang-yangming/","verbete inteiro","ENCICLOPEDIA")
 SEC("morris.throne","James Winston Morris","A sabedoria do trono: introdução à filosofia de Mulla Sadra (título traduzido literalmente)","The Wisdom of the Throne: An Introduction to the Philosophy of Mulla Sadra","1981","Princeton University Press; dados conferidos em catálogo de biblioteca pela web (2026-12-21)","introdução")
+for _b in books:
+    if _b["id"]=="book.morris.throne": _b["period"]="Século XX"; _b["notes"]="Contém tradução da al-Ḥikma al-ʿarshiyya, com introdução de estudo."
 dump('bibliography/f04.json',{"fileType":"bibliography","books":books,"editions":[],"references":refs})
 print(len(books),len(refs))
