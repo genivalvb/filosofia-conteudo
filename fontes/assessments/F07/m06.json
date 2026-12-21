@@ -154,7 +154,7 @@
         {
           "id": "q.f07.m06.u01.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Se encontrarmos fumaça sem fogo (por exemplo, gelo-seco), o que fica comprometido?",
+          "promptMarkdown": "Suponha que se encontrasse fumaça genuína sem fogo. O que ficaria comprometido? (Antes de concluir isso diante de um caso real, a tradição perguntaria se a marca foi bem identificada: a névoa do gelo-seco, por exemplo, não é fumaça.)",
           "options": [
             {
               "id": "a",
@@ -176,7 +176,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Um caso de marca sem propriedade desfaz a pervasão.",
+          "explanationMarkdown": "Um caso genuíno de marca sem propriedade desfaz a pervasão. Por isso a tradição exige identificar bem a marca, como faz a unidade ao falar em fumaça «do tipo que acompanha o fogo».",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -713,7 +713,7 @@
             },
             {
               "id": "b",
-              "text": "Dang (sorte)"
+              "text": "Pi (ilustração)"
             },
             {
               "id": "c",
@@ -850,15 +850,15 @@
         {
           "id": "q.f07.m06.u05.004",
           "type": "FALLACY_IDENTIFICATION",
-          "promptMarkdown": "«Um diamante falso é um diamante; logo, quem vende um diamante falso vende um diamante.» Qual é o problema?",
+          "promptMarkdown": "«Jocasta é a mãe de Édipo. Édipo quis casar com Jocasta. Logo, Édipo quis casar com a mãe.» Qual é o problema?",
           "options": [
             {
               "id": "a",
-              "text": "Paralelismo falho: «falso» muda o sentido"
+              "text": "Paralelo que falha com premissa verdadeira: «querer» depende da descrição sob a qual se pensa o objeto"
             },
             {
               "id": "b",
-              "text": "Petição de princípio"
+              "text": "Premissa falsa"
             },
             {
               "id": "c",
@@ -866,13 +866,13 @@
             },
             {
               "id": "d",
-              "text": "Nenhum"
+              "text": "Nenhum: a inferência é válida"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "«Falso» não restringe, anula a classe.",
+          "explanationMarkdown": "A premissa é verdadeira e o paralelo falha, como em «ladrões são pessoas, mas matar ladrões não é matar pessoas»: o contexto do verbo muda a inferência.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -1034,7 +1034,7 @@
           "promptMarkdown": "Compare a inferência em cinco membros do *Nyāya-sūtra* (1.1.32–39) com o silogismo categórico dos *Analíticos anteriores*. Trate da estrutura, do papel do exemplo e do contexto de uso, e avalie se o rótulo «silogismo indiano» é adequado.",
           "expectedPoints": [
             "Descreve corretamente os cinco membros e a estrutura do silogismo.",
-            "Identifica a correspondência entre a marca e o termo médio, e entre a terceira etapa e a premissa maior.",
+            "Identifica a correspondência entre a marca e o termo médio e discute em que medida a terceira etapa corresponde à premissa maior, distinguindo a formulação do sūtra e a formulação posterior.",
             "Discute o papel do exemplo, apresentando as leituras em debate.",
             "Avalia o rótulo «silogismo indiano» com argumentos, descrevendo cada tradição nos seus termos."
           ],

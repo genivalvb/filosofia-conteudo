@@ -492,34 +492,35 @@
         {
           "id": "q.f07.final.014",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Para os moístas tardios, a disputa (bian) consiste em:",
+          "promptMarkdown": "Duas pessoas discutem se um morcego é ave. Em termos moístas, trata-se de:",
           "options": [
             {
               "id": "a",
-              "text": "Vencer pela retórica"
+              "text": "Uma disputa (bian) sobre o tipo (lei), em que uma das afirmações será adequada (dang)"
             },
             {
               "id": "b",
-              "text": "Distinguir se algo é ou não é de um tipo"
+              "text": "Um paralelo (mou) que falha"
             },
             {
               "id": "c",
-              "text": "Deduzir de axiomas"
+              "text": "Uma pseudorrazão errática"
             },
             {
               "id": "d",
-              "text": "Calcular probabilidades"
+              "text": "Uma inferência para si"
             }
           ],
           "answerKey": [
-            "b"
+            "a"
           ],
-          "explanationMarkdown": "Distinguir shi e fei.",
+          "explanationMarkdown": "A disputa moísta distingue se algo é ou não é de um tipo.",
           "dimensions": [
-            "KNOWLEDGE"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c02",
+            "comp.c05"
           ],
           "neutralityChecked": false,
           "sequence": 14,
@@ -563,10 +564,30 @@
         },
         {
           "id": "q.f07.final.016",
-          "type": "TRUE_FALSE",
-          "promptMarkdown": "□(P ∨ ¬P) implica □P ∨ □¬P.",
-          "answerKey": false,
-          "explanationMarkdown": "A necessidade da disjunção não distribui.",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Necessariamente, amanhã haverá ou não haverá chuva; logo, ou é necessário que chova amanhã, ou é necessário que não chova.» O erro é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Passar de □(P ∨ ¬P) para □P ∨ □¬P"
+            },
+            {
+              "id": "b",
+              "text": "Negar a bivalência"
+            },
+            {
+              "id": "c",
+              "text": "Afirmar o consequente"
+            },
+            {
+              "id": "d",
+              "text": "Nenhum"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A necessidade da disjunção não se distribui pelos disjuntos; é a confusão discutida a propósito de *Da interpretação* 9.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -616,6 +637,189 @@
         },
         {
           "id": "q.f07.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na *Conceitografia* (1879), Frege substitui a análise em sujeito e predicado pela análise em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gênero e espécie"
+            },
+            {
+              "id": "b",
+              "text": "Função e argumento"
+            },
+            {
+              "id": "c",
+              "text": "Forma e matéria"
+            },
+            {
+              "id": "d",
+              "text": "Termo maior e menor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Inovação central do livro.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Locke (*Ensaio* IV.xvii.19–22), qual dos quatro tipos de argumento traz verdadeira instrução?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ad verecundiam"
+            },
+            {
+              "id": "b",
+              "text": "Ad ignorantiam"
+            },
+            {
+              "id": "c",
+              "text": "Ad hominem"
+            },
+            {
+              "id": "d",
+              "text": "Ad judicium"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O que recorre às provas tiradas da natureza das coisas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06",
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Nyāya-sūtra* 1.2.1–3, a discussão em que os participantes buscam a verdade com meios corretos chama-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Jalpa"
+            },
+            {
+              "id": "b",
+              "text": "Vitaṇḍā"
+            },
+            {
+              "id": "c",
+              "text": "Vāda"
+            },
+            {
+              "id": "d",
+              "text": "Hetvābhāsa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Vāda; o jalpa busca a vitória e a vitaṇḍā só ataca.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.021",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Ladrões são pessoas, mas matar ladrões não é matar pessoas» (Seleção Menor) é usado para mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Todo paralelo é válido"
+            },
+            {
+              "id": "b",
+              "text": "Um paralelo pode falhar mesmo com premissa verdadeira"
+            },
+            {
+              "id": "c",
+              "text": "Ladrões não são pessoas"
+            },
+            {
+              "id": "d",
+              "text": "A disputa não tem solução"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A forma superficial não garante a inferência por paralelo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.022",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Leibniz (*Monadologia* § 33) chama de verdades de fato aquelas cujo oposto é possível. Ruth Barcan Marcus (1961) sustenta que uma identidade verdadeira entre dois nomes genuínos é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Contingente, como as verdades de fato"
+            },
+            {
+              "id": "b",
+              "text": "Necessária"
+            },
+            {
+              "id": "c",
+              "text": "Sem valor de verdade"
+            },
+            {
+              "id": "d",
+              "text": "Uma verdade de fato por definição"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Tese da necessidade da identidade, com os nomes como etiquetas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.final.023",
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Escolha uma das teses abaixo e construa um argumento a favor ou contra ela, com premissas numeradas e conclusão. Indique se o seu argumento pretende ser dedutivo ou indutivo, apresente a objeção mais forte e responda a ela.\n\n- (a) Saber lógica torna uma pessoa menos vulnerável à manipulação.\n- (b) O problema da indução mostra que a ciência não produz conhecimento.\n- (c) Comparar tradições lógicas diferentes exige descrever cada uma nos seus próprios termos.",
           "expectedPoints": [
@@ -628,8 +832,7 @@
           "explanationMarkdown": "Qualquer tese e qualquer posição podem obter o nível máximo; avalia-se o raciocínio, não a conclusão.",
           "dimensions": [
             "ARGUMENTATION",
-            "CRITICAL_ANALYSIS",
-            "INTELLECTUAL_PRODUCTION"
+            "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c05",
@@ -637,7 +840,7 @@
             "comp.c12"
           ],
           "neutralityChecked": false,
-          "sequence": 18,
+          "sequence": 23,
           "reviewStatus": "IN_REVIEW"
         }
       ]

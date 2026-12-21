@@ -24,7 +24,7 @@ Na seção V, Hume oferece a sua solução, que ele chama de **cética**: o que 
 
 ### Dedução e indução
 
-Um argumento dedutivo válido garante a conclusão se as premissas forem verdadeiras. Um argumento indutivo, no máximo, torna a conclusão **provável**; ele é mais ou menos **forte**, e sua força pode mudar com novas informações. Por isso, criticar um bom argumento indutivo por «não ser válido» confunde os dois padrões.
+Um argumento dedutivo válido garante a conclusão se as premissas forem verdadeiras. Um argumento indutivo, no máximo, torna a conclusão **provável**; ele é mais ou menos **forte**, e sua força pode mudar com novas informações. Por isso, criticar um bom argumento indutivo por «não ser válido» confunde os dois padrões. Um problema parecido aparece na lógica indiana: como sabemos que a pervasão (*vyāpti*) entre fumaça e fogo vale em todos os casos? Ele é estudado no módulo 6.
 """,
 [("relacoes-ideias","Relações de ideias","Na terminologia de Hume, proposições conhecidas pelo pensamento, cuja negação implica contradição."),
  ("questoes-fato","Questões de fato","Na terminologia de Hume, proposições cuja negação é concebível sem contradição e que se conhecem pela experiência."),
@@ -57,10 +57,10 @@ a01=A(uid,"Avaliação — Hume e o problema da indução",[
  SC(uid,1,"Para Hume, «o Sol não nascerá amanhã» é:",["Uma contradição","Uma relação de ideias falsa","Uma questão de fato cuja negação é concebível","Uma proposição sem sentido"],"c","É inteligível sem contradição, como a afirmação contrária.",["c03"],("INTERPRETATION",)),
  SC(uid,2,"Qual é o núcleo do argumento de Hume contra a justificação racional da indução?",["A experiência é sempre enganosa","Todo raciocínio provável já pressupõe que o futuro se parece com o passado","A causalidade é uma relação de ideias","Só a matemática é conhecimento"],"b","Justificar a uniformidade pelo raciocínio provável seria circular.",["c05","c06"],("ARGUMENTATION",)),
  TF(uid,3,"Um argumento indutivo forte com premissas verdadeiras pode ter conclusão falsa.",True,"A força indutiva não garante a conclusão.",["c05"],("ARGUMENTATION",)),
- FI(uid,4,"«A teoria da evolução não é provada, porque não se deduz logicamente das observações; logo, é só uma opinião.» Qual é o problema principal?",["Ataque à pessoa","Exige de um argumento indutivo o padrão da validade dedutiva","Apelo à tradição","Nenhum problema"],"b","Confunde força indutiva com validade dedutiva.",["c06"]),
+ FI(uid,4,"«A teoria da tectônica de placas não é provada, porque não se deduz logicamente das observações; logo, é só uma opinião.» Qual é o problema principal?",["Ataque à pessoa","Exige de um argumento indutivo o padrão da validade dedutiva","Apelo à tradição","Nenhum problema"],"b","Confunde força indutiva com validade dedutiva.",["c06"]),
  DQ(uid,5,"ARGUMENT_CONSTRUCTION","Construa um argumento sobre a seguinte questão: o argumento de Hume mostra que nossas previsões científicas são irracionais? Defenda a posição que preferir, apresente a objeção mais forte e responda a ela.",
   ["Reconstrói com fidelidade o argumento do círculo.","Distingue «não justificável por raciocínio» de «irracional» ou discute essa distinção.","Apresenta premissas explícitas para a posição defendida.","Apresenta e responde a uma objeção relevante (por exemplo, a resposta naturalista ou a pragmática)."],
-  "rub.argumento","As duas posições podem obter o nível máximo; avalia-se o raciocínio, não a conclusão.",["c05","c13","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION"))],rubric="rub.argumento")
+  "rub.argumento","As duas posições podem obter o nível máximo; avalia-se o raciocínio, não a conclusão.",["c05","c13","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento")
 # ---------- u02
 uid=MOD+".u02"
 u02=U(MOD,2,"Mill e os métodos de investigação experimental",2,
@@ -142,7 +142,7 @@ No artigo «Deduction, Induction, and Hypothesis» (1878), o sexto da série *Il
 
 ### Hipótese e abdução
 
-A hipótese, diz Peirce, é a inferência de um caso a partir de uma regra geral e de um resultado; é a mais fraca das três, mas é ela que introduz ideias novas. Em escritos posteriores, Peirce passou a chamar esse modo de **abdução** e reviu a sua caracterização, que os intérpretes discutem. A literatura contemporânea fala também em **inferência à melhor explicação**: entre hipóteses rivais, aceita-se provisoriamente a que melhor explicaria os dados. Se as duas noções coincidem é debatido.
+A hipótese, diz Peirce em 1878, é a inferência de um caso a partir de uma regra geral e de um resultado, e é um tipo fraco de argumento. Em escritos posteriores, Peirce passou a chamar esse modo de **abdução**, reviu a sua caracterização (que os intérpretes discutem) e, já no século XX, descreveu-a como a única operação lógica que introduz uma ideia nova. Essa tese sobre a novidade é, portanto, posterior ao artigo de 1878. A literatura contemporânea fala também em **inferência à melhor explicação**: entre hipóteses rivais, aceita-se provisoriamente a que melhor explicaria os dados. Se as duas noções coincidem é debatido.
 
 ### Critérios para avaliar hipóteses
 
@@ -157,7 +157,7 @@ r"""
 - O médico observa febre, manchas e dor nas articulações e conjectura dengue: é uma hipótese no sentido de Peirce, a ser testada por exame.
 - O detetive encontra pegadas molhadas e uma janela aberta e supõe que alguém entrou pela janela durante a chuva. Outras hipóteses (alguém deixou a janela aberta e pisou na poça ao entrar pela porta) explicam os mesmos dados; o que as decide são novas evidências.
 """,
-["Por que Peirce diz que a hipótese é a inferência mais fraca e, ao mesmo tempo, a única que introduz ideias novas?",
+["Por que Peirce considera a hipótese, em 1878, o tipo mais fraco de inferência? E por que, mais tarde, ele a vê como a fonte das ideias novas?",
  "Pense num diagnóstico que você já fez (de um problema no carro, no computador): que hipóteses rivais havia?",
  "Simplicidade é um sinal de verdade ou só uma preferência prática?"],
 [("ref.peirce.ilustracoes.3-6","REQUIRED","INTERMEDIARIA"),("ref.aristoteles.analiticos.a1","COMPLEMENTARY","INTERMEDIARIA")],
@@ -178,7 +178,7 @@ r"""
 a03=A(uid,"Avaliação — Dedução, indução e hipótese",[
  SC(uid,1,"«Todos os feijões deste saco são brancos; estes feijões são brancos; logo, estes feijões são deste saco.» Segundo Peirce (1878), é:",["Dedução","Indução","Hipótese","Silogismo perfeito"],"c","Infere o caso a partir da regra e do resultado.",["c05"],("ARGUMENTATION",)),
  SC(uid,2,"«Estes feijões são deste saco; estes feijões são brancos; logo, todos os feijões deste saco são brancos.» É:",["Dedução","Indução","Hipótese","Analogia"],"b","Infere a regra a partir do caso e do resultado.",["c05"],("ARGUMENTATION",)),
- TF(uid,3,"Para Peirce, a hipótese é a inferência mais forte das três.",False,"Ele a considera a mais fraca, embora seja a que introduz ideias novas.",["c03"],("INTERPRETATION",)),
+ TF(uid,3,"Para Peirce, a hipótese é a inferência mais forte das três.",False,"Em 1878, Peirce a considera um tipo fraco de argumento. A tese de que a abdução é a única operação que introduz ideias novas vem de escritos posteriores.",["c03"],("INTERPRETATION",)),
  SC(uid,4,"Qual critério pergunta se a hipótese faz previsões que poderiam falhar?",["Simplicidade","Testabilidade","Coerência","Autoridade"],"b","Testabilidade.",["c06"],("KNOWLEDGE",)),
  FI(uid,5,"«A explicação X é a mais simples; logo, X é certamente verdadeira.» Qual é o problema?",["Nenhum: simplicidade garante verdade","Trata um critério de preferência entre hipóteses como prova conclusiva","Ataque à pessoa","Falso dilema"],"b","Inferência à melhor explicação é provisória.",["c06"])],kind="OBJECTIVE",instr=OBJ)
 # ---------- u04
@@ -209,7 +209,7 @@ Um modo seguro de raciocinar é contar casos. Em 100.000 pessoas, cerca de 100 t
  ("conjuncao","Regra da conjunção","A probabilidade de A e B não excede a probabilidade de A.")],
 r"""
 - Na roleta, depois de dez vermelhos seguidos, muitos apostam no preto. A roda não tem memória.
-- Um sistema de reconhecimento facial com 99% de acerto, aplicado a uma multidão em busca de poucos suspeitos, produz muito mais alarmes falsos que verdadeiros.
+- Um sistema de reconhecimento facial que reconhece 99% dos procurados e dá alarme falso em 1% dos inocentes, aplicado a uma multidão em busca de poucos suspeitos, produz muito mais alarmes falsos que verdadeiros.
 """,
 ["Por que, segundo Peirce, a probabilidade exige pensar além do próprio indivíduo?",
  "Que decisões públicas dependem de levar em conta a taxa de base?",
@@ -234,6 +234,6 @@ a04=A(uid,"Avaliação — Probabilidade e incerteza",[
  SC(uid,2,"Uma doença atinge 1 em 1.000 pessoas; um exame acerta 99% dos doentes e dá falso positivo em 1% dos saudáveis. Com resultado positivo, a probabilidade de estar doente é aproximadamente:",["99%","50%","9%","1%"],"c","99 doentes positivos contra 999 saudáveis positivos em 100.000.",["c05","c06"],("ARGUMENTATION",)),
  TF(uid,3,"«Ana é bancária e toca violino» pode ser mais provável que «Ana é bancária».",False,"A conjunção não excede nenhum dos componentes.",["c05"],("ARGUMENTATION",)),
  SC(uid,4,"Em «The Doctrine of Chances», Peirce conclui que a lógica está enraizada:",["No interesse próprio do indivíduo","No princípio social","Na revelação","Na intuição matemática"],"b","O raciocínio probabilístico exige identificar-se com uma comunidade indefinida.",["c03"],("INTERPRETATION",)),
- SC(uid,5,"Um sistema com 99% de acerto procura 10 suspeitos numa multidão de 100.000 pessoas. O que esperar?",["Quase todos os alarmes serão verdadeiros","A maioria dos alarmes será falsa","Nenhum alarme falso","Exatamente 10 alarmes"],"b","Cerca de 1.000 inocentes darão alarme contra cerca de 10 suspeitos.",["c06","c13"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"Um sistema reconhece 99% dos procurados e dá alarme falso em 1% dos inocentes. Ele procura 10 suspeitos numa multidão de 100.000 pessoas. O que esperar?",["Quase todos os alarmes serão verdadeiros","A maioria dos alarmes será falsa","Nenhum alarme falso","Exatamente 10 alarmes"],"b","Cerca de 1.000 inocentes darão alarme contra cerca de 10 suspeitos.",["c06","c13"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F07/modules/m04.json',M("f07",4,"Indução, abdução e probabilidade informal","O problema da indução em Hume, os métodos de Mill, a classificação de Peirce em dedução, indução e hipótese, e o raciocínio probabilístico com seus erros mais comuns.",[u01,u02,u03,u04]))
 json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_f07_m04.json','w'),ensure_ascii=False)

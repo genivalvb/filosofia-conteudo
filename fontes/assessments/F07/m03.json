@@ -649,7 +649,7 @@
         {
           "id": "q.f07.m03.u04.003",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "«Toda pessoa tem uma mãe» simbolizada como ∃y ∀x M(y, x) diria que:",
+          "promptMarkdown": "Com a legenda M(y, x): «y é mãe de x», e o domínio das pessoas, a frase «Toda pessoa tem uma mãe» simbolizada como ∃y ∀x M(y, x) diria que:",
           "options": [
             {
               "id": "a",
@@ -731,6 +731,186 @@
           "competencyIds": [
             "comp.c03",
             "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f07.m03.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m03.u05"
+      },
+      "title": "Avaliação — Interpretações e dedução natural na lógica de predicados",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m03.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na interpretação com domínio {1, 2, 3}, F = {1, 2} e G = {2, 3}, qual fórmula é verdadeira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "∀x F(x)"
+            },
+            {
+              "id": "b",
+              "text": "∃x (F(x) ∧ G(x))"
+            },
+            {
+              "id": "c",
+              "text": "∀x (F(x) → G(x))"
+            },
+            {
+              "id": "d",
+              "text": "∃x (¬F(x) ∧ ¬G(x))"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O objeto 2 está nas duas extensões.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual interpretação mostra que «∃x F(x), ∃x G(x) ⊢ ∃x (F(x) ∧ G(x))» é inválido?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Domínio {1}, F = {1}, G = {1}"
+            },
+            {
+              "id": "b",
+              "text": "Domínio {1, 2}, F = {1}, G = {2}"
+            },
+            {
+              "id": "c",
+              "text": "Domínio {1, 2}, F = {1, 2}, G = {1, 2}"
+            },
+            {
+              "id": "d",
+              "text": "Domínio {1}, F = {}, G = {}"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Premissas verdadeiras e conclusão falsa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Pela regra ∀I, de F(a) pode-se concluir ∀x F(x) mesmo que «a» apareça numa premissa.",
+          "answerKey": false,
+          "explanationMarkdown": "A restrição proíbe que o nome apareça em premissa ou suposição aberta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u05.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na regra ∃E, o nome usado na suposição deve ser:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Qualquer nome já usado"
+            },
+            {
+              "id": "b",
+              "text": "Um nome novo, que não aparece na conclusão obtida"
+            },
+            {
+              "id": "c",
+              "text": "O nome da primeira premissa"
+            },
+            {
+              "id": "d",
+              "text": "Uma variável livre"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Restrição de ∃E.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual inferência é válida?",
+          "options": [
+            {
+              "id": "a",
+              "text": "∀y ∃x R(x, y) ⊢ ∃x ∀y R(x, y)"
+            },
+            {
+              "id": "b",
+              "text": "∃x ∀y R(x, y) ⊢ ∀y ∃x R(x, y)"
+            },
+            {
+              "id": "c",
+              "text": "∃x F(x) ⊢ ∀x F(x)"
+            },
+            {
+              "id": "d",
+              "text": "F(a) ⊢ ∀x F(x), com «a» numa premissa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A recíproca não vale.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c06"
           ],
           "neutralityChecked": false,
           "sequence": 5,

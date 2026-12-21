@@ -35,7 +35,7 @@ Há um cuidado moderno: as relações de contrariedade, subcontrariedade e subal
  ("contrarias","Contrárias","Proposições que não podem ser ambas verdadeiras, mas podem ser ambas falsas (A e E)."),
  ("pressuposto-existencial","Pressuposto existencial","Suposição de que o termo sujeito não é vazio, necessária para parte das relações do quadrado.")],
 r"""
-- «Todo político é corrupto» e «Algum político não é corrupto» são contraditórias: para refutar a primeira basta um político honesto. Não é preciso provar que nenhum político é corrupto (a contrária).
+- «Todo remédio natural é inofensivo» e «Algum remédio natural não é inofensivo» são contraditórias: para refutar a primeira basta um remédio natural perigoso. Não é preciso provar que nenhum remédio natural é inofensivo (a contrária).
 - «Nenhum peixe é mamífero» converte-se em «nenhum mamífero é peixe». «Todo peixe é vertebrado» não se converte em «todo vertebrado é peixe».
 """,
 ["Por que, para refutar uma generalização universal, basta um contraexemplo?",
@@ -85,7 +85,7 @@ Um **silogismo categórico** tem duas premissas e uma conclusão, todas categór
 
 Em *Analíticos anteriores* I, 4–6, Aristóteles organiza os silogismos em **figuras** pela posição do termo médio: na primeira, ele é sujeito de uma premissa e predicado da outra; na segunda, predicado das duas; na terceira, sujeito das duas (uma quarta figura foi destacada mais tarde pela tradição). O **modo** é a sequência das formas (A, E, I, O) das três proposições. A tradição medieval deu nomes aos modos válidos, cujas vogais indicam as formas: **Barbara** (AAA na primeira figura) é o exemplo acima; **Celarent** (EAE) é «nenhum réptil tem pelos; toda cobra é réptil; logo nenhuma cobra tem pelos».
 
-Aristóteles considera **perfeitos** os silogismos da primeira figura, cuja validade seria evidente, e mostra a validade dos outros **reduzindo-os** à primeira figura por conversões ou por absurdo. Esse procedimento é um dos primeiros exemplos de demonstração metalógica: prova-se algo sobre o sistema de inferências, e não apenas dentro dele.
+Aristóteles considera **perfeitos** os silogismos da primeira figura, cuja validade seria evidente, e mostra a validade dos outros **reduzindo-os** à primeira figura por conversões ou por absurdo. Segundo uma leitura influente, esse procedimento é um dos primeiros exemplos de demonstração metalógica: prova-se algo sobre o sistema de inferências, e não apenas dentro dele. Os historiadores discutem se a silogística deve ser lida como sistema axiomático ou como sistema de dedução natural.
 
 ### Regras práticas
 
@@ -209,7 +209,7 @@ Com predicados de duas posições, a ordem dos quantificadores muda o sentido. �
 
 ### A inovação de Frege
 
-Na *Conceitografia*, Frege abandona a análise da frase em sujeito e predicado, herdada da gramática e da silogística, e analisa as frases em **função e argumento**. A generalidade é expressa por uma letra que marca o lugar que pode ser preenchido, com um sinal que indica o alcance dessa generalidade (§§ 11–12). Isso permite tratar frases com vários quantificadores encaixados, que a silogística não conseguia representar, e é por isso que os historiadores costumam ver em 1879 um marco da lógica moderna. Peirce e seus alunos chegaram de modo independente, na mesma época, a uma notação para quantificadores, e a notação que se usa hoje deve mais a essa linha do que aos diagramas de Frege.
+Na *Conceitografia*, Frege abandona a análise da frase em sujeito e predicado, herdada da gramática e da silogística, e analisa as frases em **função e argumento**. A generalidade é expressa por uma letra que marca o lugar que pode ser preenchido, com um sinal que indica o alcance dessa generalidade (§§ 11–12). Isso permite tratar frases com vários quantificadores encaixados, que a silogística não conseguia representar, e é por isso que os historiadores costumam ver em 1879 um marco da lógica moderna. Peirce e seus alunos chegaram de modo independente, na mesma época, a uma notação para quantificadores, e, segundo uma leitura historiográfica difundida, a notação que se usa hoje deve mais a essa linha do que aos diagramas de Frege.
 """,
 [("predicado","Predicado","Expressão que, aplicada a um ou mais nomes, forma uma frase: «x é mortal», «x ama y»."),
  ("quantificador-universal","Quantificador universal (∀)","«Para todo x»; usado com → para simbolizar «todo S é P»."),
@@ -240,8 +240,67 @@ r"""
 a04=A(uid,"Avaliação — Quantificadores e predicados",[
  SC(uid,1,"Qual é a simbolização correta de «Todo cão é mamífero»?",["∀x (C(x) ∧ M(x))","∀x (C(x) → M(x))","∃x (C(x) ∧ M(x))","∃x (C(x) → M(x))"],"b","Com o universal, usa-se o condicional.",["c05"],("ARGUMENTATION",)),
  SC(uid,2,"Qual é a simbolização de «Algum aluno não estudou»?",["∃x (A(x) ∧ ¬E(x))","∀x (A(x) → ¬E(x))","¬∃x (A(x) ∧ E(x))","∃x (A(x) → ¬E(x))"],"a","Forma O.",["c05"],("ARGUMENTATION",)),
- SC(uid,3,"«Toda pessoa tem uma mãe» simbolizada como ∃y ∀x M(y, x) diria que:",["Cada pessoa tem uma mãe","Existe alguém que é mãe de todas as pessoas","Ninguém tem mãe","Algumas pessoas têm mãe"],"b","A ordem ∃y ∀x põe uma mesma mãe para todos.",["c06","c05"],("CRITICAL_ANALYSIS",)),
+ SC(uid,3,"Com a legenda M(y, x): «y é mãe de x», e o domínio das pessoas, a frase «Toda pessoa tem uma mãe» simbolizada como ∃y ∀x M(y, x) diria que:",["Cada pessoa tem uma mãe","Existe alguém que é mãe de todas as pessoas","Ninguém tem mãe","Algumas pessoas têm mãe"],"b","A ordem ∃y ∀x põe uma mesma mãe para todos.",["c06","c05"],("CRITICAL_ANALYSIS",)),
  TF(uid,4,"«Todo homem é mortal; Sócrates é homem; logo Sócrates é mortal» é válido em lógica proposicional simples, sem predicados.",False,"Na lógica proposicional são três frases distintas sem relação de forma.",["c05"],("KNOWLEDGE",)),
  SC(uid,5,"Na *Conceitografia*, Frege substitui a análise em sujeito e predicado pela análise em:",["Termos e cópula","Função e argumento","Gênero e espécie","Forma e matéria"],"b","É a inovação central do livro de 1879.",["c03","c01"],("KNOWLEDGE",))],kind="OBJECTIVE",instr=OBJ)
-dump('disciplines/F07/modules/m03.json',M("f07",3,"Silogística e lógica de predicados elementar","Proposições categóricas, quadrado das oposições, silogismo, a álgebra da lógica e o antilogismo de Christine Ladd-Franklin, e a lógica de predicados com quantificadores, de Aristóteles a Frege.",[u01,u02,u03,u04]))
-json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_f07_m03.json','w'),ensure_ascii=False)
+
+# ---------- u05 (R1, F07-R-15: dedução natural e semântica para predicados)
+uid=MOD+".u05"
+u05=U(MOD,5,"Lógica de predicados: interpretações e dedução natural",2,
+["Avaliar a verdade de fórmulas quantificadas numa interpretação (domínio e extensões).",
+ "Mostrar a invalidade de argumentos quantificados com uma interpretação-contraexemplo.",
+ "Aplicar as regras de introdução e eliminação dos quantificadores (∀E, ∀I, ∃I, ∃E) e suas restrições."],
+r"""
+### Interpretações
+
+Na lógica proposicional, uma linha da tabela atribui V ou F a cada letra. Na lógica de predicados, o equivalente é uma **interpretação**: um **domínio** (o conjunto de coisas de que se fala), um objeto para cada nome e uma **extensão** (o conjunto dos objetos que têm a propriedade) para cada predicado. ∀x F(x) é verdadeira na interpretação se todo objeto do domínio está na extensão de F; ∃x F(x), se ao menos um está.
+
+Um argumento quantificado é **válido** quando não há interpretação que torne as premissas verdadeiras e a conclusão falsa. Ao contrário da lógica proposicional, não há tabela finita que percorra todas as interpretações; mas para mostrar **invalidade** basta encontrar uma. Exemplo: de ∃x F(x) e ∃x G(x) não se segue ∃x (F(x) ∧ G(x)). Interpretação: domínio {1, 2}, F = {1}, G = {2}. As premissas são verdadeiras e a conclusão é falsa.
+
+### Regras dos quantificadores
+
+- **∀E** (eliminação do universal): de ∀x A(x), conclua A(c) para qualquer nome c.
+- **∃I** (introdução do existencial): de A(c), conclua ∃x A(x).
+- **∀I** (introdução do universal): de A(c), conclua ∀x A(x), **desde que** c não apareça em nenhuma premissa ou suposição ainda aberta. O nome funciona como um objeto «qualquer».
+- **∃E** (eliminação do existencial): de ∃x A(x), suponha A(c) com um nome **novo** c; se dessa suposição chegar a uma fórmula B que não contém c, conclua B.
+
+As restrições impedem inferências inválidas. Sem a de ∀I, de «Sócrates é filósofo» se concluiria «todos são filósofos»; sem a de ∃E, de «alguém é filósofo» e «Sócrates é ateniense» se concluiria «algum ateniense é filósofo» por acaso de nomes.
+
+### O silogismo revisitado
+
+Com essas regras, Barbara vira uma prova: de ∀x (A(x) → M(x)) e ∀x (C(x) → A(x)), tome um c qualquer; por ∀E, A(c) → M(c) e C(c) → A(c); suponha C(c), obtenha A(c) e M(c); descarte a suposição, C(c) → M(c); como c não aparece nas premissas, por ∀I, ∀x (C(x) → M(x)).
+""",
+[("interpretacao","Interpretação","Domínio, objetos para os nomes e extensões para os predicados, que fixam a verdade das fórmulas."),
+ ("dominio","Domínio","Conjunto de objetos sobre o qual variam os quantificadores numa interpretação."),
+ ("extensao","Extensão","Conjunto dos objetos do domínio que têm a propriedade expressa por um predicado."),
+ ("regras-quantificadores","Regras dos quantificadores","Introdução e eliminação de ∀ e ∃, com restrições sobre os nomes usados.")],
+r"""
+- **Contraexemplo por interpretação**: «Alguns números são pares; alguns números são ímpares; logo, algum número é par e ímpar.» Domínio {1, 2}: as premissas são verdadeiras e a conclusão é falsa.
+- **Erro de ∀I**: «Este triângulo que desenhei tem os ângulos somando 180°; logo, todo triângulo tem.» Na geometria, a conclusão é legítima só se a prova não usou nada específico do triângulo desenhado: é a mesma ideia da restrição de ∀I.
+""",
+["Por que, na lógica de predicados, não há um procedimento de tabela que decida sempre a validade?",
+ "Qual é a intuição por trás da restrição de ∀I?",
+ "Que vantagem a prova de Barbara por dedução natural tem sobre a redução aristotélica, e o que se perde?"],
+[("ref.forallx.fol","REQUIRED","INTERMEDIARIA"),("ref.aristoteles.analiticos.a1-7","COMPLEMENTARY","INTERMEDIARIA")],
+[("O que é uma interpretação na lógica de predicados?","Um domínio, objetos para os nomes e extensões para os predicados."),
+ ("Como se mostra que um argumento quantificado é inválido?","Com uma interpretação que torna as premissas verdadeiras e a conclusão falsa."),
+ ("Qual é a restrição de ∀I?","O nome não pode aparecer em premissa nem em suposição aberta."),
+ ("Qual é a restrição de ∃E?","O nome da suposição deve ser novo e não aparecer na conclusão.")],
+[T(uid,1,"READING","Estudar interpretações e regras dos quantificadores no manual","Leitura das partes do forall x sobre interpretações e dedução natural na FOL.","Conhecer a semântica e as regras dos quantificadores.",
+ "- Estude no manual as seções sobre interpretações e sobre as regras de dedução natural para os quantificadores.\n- No caderno, faça um resumo de leitura com as quatro regras, suas restrições e um exemplo de interpretação.",
+ 100,["ref.forallx.fol"],"Resumo de leitura registrado.","Compreensão da semântica e das regras.",["c05","c04"],RS("READING_SUMMARY")),
+ T(uid,2,"LOGIC_EXERCISE","Construir interpretações-contraexemplo","Exercício com seis argumentos quantificados inválidos.","Mostrar invalidade por interpretação.",
+ "- Para seis argumentos quantificados inválidos, construa uma interpretação (domínio pequeno, extensões explícitas) que torne as premissas verdadeiras e a conclusão falsa.\n- Registre no caderno como nota.",
+ 70,["ref.forallx.fol"],"Seis interpretações registradas.","Domínio do método semântico.",["c05","c06"],RS("NOTE"),pre(uid,1,"Pressupõe o estudo das interpretações.")),
+ T(uid,3,"LOGIC_EXERCISE","Provas com quantificadores","Exercício de dedução natural na FOL.","Aplicar as quatro regras com as restrições.",
+ "- Faça oito provas com as regras dos quantificadores, incluindo Barbara, Celarent e a passagem de ∃x ∀y R(x, y) para ∀y ∃x R(x, y).\n- Para duas tentativas inválidas que você mesmo propuser, diga qual restrição seria violada.\n- Registre no caderno como nota.",
+ 120,["ref.forallx.fol"],"Oito provas registradas e duas violações explicadas.","Domínio da dedução natural na FOL.",["c05"],RS("NOTE"),pre(uid,1,"Pressupõe o estudo das regras.")),
+ T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar interpretações e regras dos quantificadores.","- Faça a avaliação depois das atividades.",40,[],"Avaliação da unidade enviada.","Evidência de domínio da lógica de predicados.",["c05"],{"assessmentId":"asmt."+uid},pre(uid,3,"A avaliação pressupõe as provas."))])
+a05=A(uid,"Avaliação — Interpretações e dedução natural na lógica de predicados",[
+ SC(uid,1,"Na interpretação com domínio {1, 2, 3}, F = {1, 2} e G = {2, 3}, qual fórmula é verdadeira?",["∀x F(x)","∃x (F(x) ∧ G(x))","∀x (F(x) → G(x))","∃x (¬F(x) ∧ ¬G(x))"],"b","O objeto 2 está nas duas extensões.",["c05"],("ARGUMENTATION",)),
+ SC(uid,2,"Qual interpretação mostra que «∃x F(x), ∃x G(x) ⊢ ∃x (F(x) ∧ G(x))» é inválido?",["Domínio {1}, F = {1}, G = {1}","Domínio {1, 2}, F = {1}, G = {2}","Domínio {1, 2}, F = {1, 2}, G = {1, 2}","Domínio {1}, F = {}, G = {}"],"b","Premissas verdadeiras e conclusão falsa.",["c05","c06"],("CRITICAL_ANALYSIS",)),
+ TF(uid,3,"Pela regra ∀I, de F(a) pode-se concluir ∀x F(x) mesmo que «a» apareça numa premissa.",False,"A restrição proíbe que o nome apareça em premissa ou suposição aberta.",["c05"],("KNOWLEDGE",)),
+ SC(uid,4,"Na regra ∃E, o nome usado na suposição deve ser:",["Qualquer nome já usado","Um nome novo, que não aparece na conclusão obtida","O nome da primeira premissa","Uma variável livre"],"b","Restrição de ∃E.",["c05"],("KNOWLEDGE",)),
+ SC(uid,5,"Qual inferência é válida?",["∀y ∃x R(x, y) ⊢ ∃x ∀y R(x, y)","∃x ∀y R(x, y) ⊢ ∀y ∃x R(x, y)","∃x F(x) ⊢ ∀x F(x)","F(a) ⊢ ∀x F(x), com «a» numa premissa"],"b","A recíproca não vale.",["c05","c06"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
+dump('disciplines/F07/modules/m03.json',M("f07",3,"Silogística e lógica de predicados elementar","Proposições categóricas, quadrado das oposições, silogismo, a álgebra da lógica e o antilogismo de Christine Ladd-Franklin, e a lógica de predicados com quantificadores, de Aristóteles a Frege, com interpretações e dedução natural para os quantificadores.",[u01,u02,u03,u04,u05]))
+json.dump([a01,a02,a03,a04,a05],open('/home/user/gen/asm_f07_m03.json','w'),ensure_ascii=False)

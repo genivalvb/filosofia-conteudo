@@ -111,7 +111,7 @@ Em 1895, Lewis Carroll publicou na revista *Mind* um diálogo curto. Aquiles apr
  ("regra-inferencia","Regra de inferência","Norma que autoriza passar de premissas de certa forma a uma conclusão; não é mais uma premissa do argumento.")],
 r"""
 - **Válido e não sólido**: «Se a Lua é feita de queijo, ela é comestível. A Lua é feita de queijo. Logo, é comestível.» A forma é válida; a segunda premissa é falsa.
-- **Inválido com conclusão verdadeira**: «Alguns brasileiros são médicos. Alguns médicos são mulheres. Logo, alguns brasileiros são mulheres.» A conclusão é verdadeira, mas não se segue: troque «mulheres» por «franceses» e verá.
+- **Inválido com conclusão verdadeira**: «Alguns brasileiros são médicos. Alguns médicos são mulheres. Logo, alguns brasileiros são mulheres.» A conclusão é verdadeira, mas não se segue: veja a mesma forma com outros termos: «Alguns cães são animais. Alguns animais são gatos. Logo, alguns cães são gatos.» Premissas verdadeiras, conclusão falsa.
 """,
 ["Por que é útil separar a pergunta sobre a validade da pergunta sobre a verdade das premissas?",
  "Você consegue lembrar de uma situação em que aceitou um argumento porque concordava com a conclusão?",
@@ -174,7 +174,7 @@ Neste curso, letras maiúsculas (P, Q, R) representam frases declarativas simple
  ("simbolizacao","Simbolização","Tradução de frases da linguagem comum para uma linguagem lógica, com letras e conectivos."),
  ("conceitografia","Conceitografia (Begriffsschrift)","Linguagem lógica criada por Frege (1879) para tornar explícitos todos os passos de uma inferência.")],
 r"""
-- «Nenhum aluno passou» e «Todo aluno não passou» são logicamente equivalentes, mas «Nem todo aluno passou» diz menos: basta um aluno reprovado.
+- «Nenhum aluno passou» e «Todo aluno não passou» (numa das suas leituras) são logicamente equivalentes, mas «Nem todo aluno passou» diz menos: basta um aluno reprovado.
 - «Você pode pedir sobremesa ou café» num restaurante costuma ser exclusivo (um dos dois); «Para entrar, apresente RG ou passaporte» é inclusivo (os dois também servem). A lógica escolhe um sentido (o inclusivo) e marca o outro explicitamente.
 """,
 ["Por que a lógica pode estudar argumentos sem estudar os assuntos de que eles tratam?",
@@ -201,5 +201,68 @@ a03=A(uid,"Avaliação — Forma lógica e linguagem natural",[
  SC(uid,3,"No Prefácio da *Conceitografia*, Frege compara sua linguagem formal ao microscópio porque:",["Ela substitui a linguagem comum em todos os usos","Para certos fins científicos ela é indispensável, embora a linguagem comum seja mais versátil","Ela foi inventada por biólogos","Ela só serve para observar objetos pequenos"],"b","O olho é mais versátil; o microscópio é indispensável para fins específicos.",["c03"],("INTERPRETATION",)),
  TF(uid,4,"Em lógica, «P ∨ Q» é verdadeira também quando P e Q são ambas verdadeiras.",True,"A disjunção da lógica é inclusiva.",["c04"],("KNOWLEDGE",)),
  SC(uid,5,"«Ninguém veio à reunião; logo, alguém chamado Ninguém esteve ausente.» O erro está em:",["Confundir uma expressão de quantidade com um nome próprio","Usar uma premissa falsa","Usar uma forma válida","Concluir algo provável"],"a","«Ninguém» tem a gramática de um nome, mas sua forma lógica é a de um quantificador negativo.",["c06","c04"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
-dump('disciplines/F07/modules/m01.json',M("f07",1,"Argumento, validade, solidez e forma lógica","O que é um argumento, a diferença entre dedução e outras formas de apoio, validade, solidez, o método do contraexemplo, forma lógica e simbolização, com Aristóteles, Lewis Carroll e Frege.",[u01,u02,u03]))
-json.dump([a01,a02,a03],open('/home/user/gen/asm_f07_m01.json','w'),ensure_ascii=False)
+
+# ---------- u04 (R1, F07-R-15: mapas de argumento)
+uid=MOD+".u04"
+u04=U(MOD,4,"Mapas de argumento",1,
+["Representar a estrutura de um argumento num mapa de premissas, subconclusões e conclusão.",
+ "Distinguir premissas ligadas (que só apoiam juntas) de premissas convergentes (que apoiam cada uma por si).",
+ "Marcar premissas implícitas e objeções num mapa.",
+ "Mapear um argumento de um texto filosófico clássico."],
+r"""
+### Por que mapear
+
+Argumentos reais raramente vêm em forma padrão. Têm razões para razões, objeções e respostas, e premissas que o autor não disse. Um **mapa de argumento** é um diagrama que mostra essa estrutura: cada afirmação recebe um número, e setas indicam qual apoia qual. A técnica foi difundida pelos manuais de lógica informal do século XX e hoje é usada no ensino de pensamento crítico.
+
+### Ligadas e convergentes
+
+- **Premissas ligadas** só apoiam a conclusão **juntas**: se uma cair, a outra não sustenta nada sozinha. «Todo metal conduz eletricidade» e «o cobre é um metal» apoiam juntas «o cobre conduz eletricidade». No mapa, ficam unidas por um traço antes da seta.
+- **Premissas convergentes** apoiam a conclusão **cada uma por si**: «o restaurante é barato» e «o restaurante é perto» dão duas razões independentes para jantar lá. No mapa, cada uma tem a sua seta.
+
+A diferença importa na avaliação. Derrubar uma premissa ligada derruba o argumento; derrubar uma convergente só o enfraquece.
+
+### Subargumentos, premissas implícitas e objeções
+
+Uma afirmação que é conclusão de umas premissas e premissa de outra conclusão é uma **subconclusão**; o mapa fica em vários níveis. Premissas implícitas, que o argumento precisa mas não diz, aparecem entre colchetes. Objeções podem ser representadas com uma seta de outra cor ou com a marca «mas»; as respostas a elas, com setas apontando para a objeção.
+
+### Caridade
+
+Mapear é interpretar. Quando o texto permite mais de um mapa, escolha o que torna o argumento mais forte, desde que fiel ao texto (o princípio de caridade estudado em F01).
+""",
+[("mapa-argumento","Mapa de argumento","Diagrama que mostra quais afirmações apoiam quais num argumento."),
+ ("premissas-ligadas","Premissas ligadas","Premissas que só apoiam a conclusão em conjunto."),
+ ("premissas-convergentes","Premissas convergentes","Premissas que apoiam a conclusão cada uma de modo independente."),
+ ("subconclusao","Subconclusão","Afirmação que é conclusão de algumas premissas e premissa de outra conclusão.")],
+r"""
+- **Ligadas**: (1) Quem está de plantão não pode sair do hospital. (2) Ana está de plantão. Logo, (3) Ana não pode sair do hospital. Mapa: 1 + 2 → 3.
+- **Convergentes**: (1) A bicicleta é barata de manter. (2) A bicicleta faz bem à saúde. Logo, (3) vale a pena ir de bicicleta ao trabalho. Mapa: 1 → 3; 2 → 3.
+- **Em níveis**: (1) Choveu a noite toda; logo, (2) o campo está encharcado; logo, (3) o jogo será adiado. Mapa: 1 → 2 → 3.
+""",
+["Por que derrubar uma premissa ligada é mais grave do que derrubar uma convergente?",
+ "Num texto que você leu recentemente, que premissa implícita o autor deixou de dizer?",
+ "Um mesmo texto pode admitir dois mapas diferentes? Como escolher entre eles?"],
+[("ref.platao.eutifron.10a","REQUIRED","INTERMEDIARIA"),("ref.forallx.tfl","COMPLEMENTARY","INTRODUTORIA")],
+[("O que são premissas ligadas?","Premissas que só apoiam a conclusão juntas."),
+ ("O que são premissas convergentes?","Premissas que apoiam a conclusão cada uma por si."),
+ ("Como se marca uma premissa implícita num mapa?","Entre colchetes, como afirmação que o argumento precisa e não diz."),
+ ("O que é uma subconclusão?","Uma afirmação que é conclusão de umas premissas e premissa de outra conclusão.")],
+[T(uid,1,"LOGIC_EXERCISE","Mapear argumentos curtos","Exercício com oito argumentos curtos.","Praticar a distinção entre premissas ligadas e convergentes.",
+ "- Numere as afirmações de oito argumentos curtos (cotidiano, ciência, jornais) e desenhe o mapa de cada um no caderno, em lista de setas (por exemplo, «1 + 2 → 3»).\n- Indique quais premissas são ligadas, quais são convergentes e quais estão implícitas.\n- Registre no caderno como argumento.",
+ 50,[],"Oito mapas registrados.","Domínio da notação de mapas.",["c05","c04"],RS("ARGUMENT")),
+ T(uid,2,"READING","Reler o dilema de Eutífron","Leitura de *Eutífron* 9e–11b.","Preparar o mapeamento de um argumento clássico.",
+ "- Releia *Eutífron* 9e–11b (o texto foi lido em F01).\n- Anote no caderno as afirmações de Sócrates que funcionam como premissas e a conclusão a que ele chega.",
+ 40,["ref.platao.eutifron.10a"],"Lista de premissas e conclusão registrada.","Identificação da estrutura do argumento no texto.",["c03","c05"],RS("READING_SUMMARY")),
+ T(uid,3,"LOGIC_EXERCISE","Mapear o argumento de Sócrates","Mapa de um argumento clássico em vários níveis.","Aplicar o mapa a um texto filosófico.",
+ "- Desenhe o mapa do argumento de Sócrates contra a definição «o piedoso é o que é amado pelos deuses», com subconclusões e premissas implícitas.\n- Indique a premissa que você considera mais vulnerável e uma objeção que Eutífron poderia ter feito.\n- Registre no caderno como argumento.",
+ 60,["ref.platao.eutifron.10a"],"Mapa do argumento registrado, com premissa vulnerável e objeção.","Mapeamento caridoso de um argumento clássico.",["c05","c13","c03"],RS("ARGUMENT"),pre(uid,2,"Pressupõe a releitura.")),
+ T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação objetiva.","Verificar o mapeamento de argumentos.","- Faça a avaliação depois das atividades.",30,[],"Avaliação da unidade enviada.","Evidência de domínio dos mapas de argumento.",["c05"],{"assessmentId":"asmt."+uid},pre(uid,1,"A avaliação pressupõe o exercício de mapeamento."))])
+a04=A(uid,"Avaliação — Mapas de argumento",[
+ SC(uid,1,"«O restaurante é barato e fica perto; logo, vamos jantar lá.» As duas premissas são:",["Ligadas","Convergentes","Implícitas","Subconclusões"],"b","Cada uma é uma razão independente.",["c05"],("ARGUMENTATION",)),
+ SC(uid,2,"«Todo metal conduz eletricidade; o cobre é um metal; logo, o cobre conduz eletricidade.» As premissas são:",["Ligadas","Convergentes","Irrelevantes","Objeções"],"a","Só apoiam a conclusão juntas.",["c05"],("ARGUMENTATION",)),
+ TF(uid,3,"Derrubar uma premissa convergente derruba o argumento inteiro.",False,"As outras premissas convergentes continuam apoiando a conclusão; o argumento só fica mais fraco.",["c05","c13"],("CRITICAL_ANALYSIS",)),
+ {**SC(uid,4,"Marque o papel de cada afirmação: «Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.»",[],"a","",["c05"]),"type":"ARGUMENT_MAPPING",
+  "options":[{"id":"p1","text":"Choveu a noite toda"},{"id":"p2","text":"O campo está encharcado"},{"id":"p3","text":"O jogo será adiado"}],
+  "answerKey":{"p1":"PREMISSA","p2":"PREMISSA","p3":"CONCLUSAO"},"explanationMarkdown":"«O campo está encharcado» é subconclusão: conclusão do primeiro passo e premissa do segundo. Na marcação por papéis, conta como premissa da conclusão final.","dimensions":["ARGUMENTATION"]},
+ SC(uid,5,"Quando um texto admite dois mapas fiéis, o princípio de caridade manda escolher:",["O mapa mais simples","O mapa que torna o argumento mais forte, desde que fiel ao texto","O mapa que favorece a nossa opinião","Qualquer um"],"b","Caridade dentro da fidelidade ao texto.",["c13","c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+dump('disciplines/F07/modules/m01.json',M("f07",1,"Argumento, validade, solidez e forma lógica","O que é um argumento, a diferença entre dedução e outras formas de apoio, validade, solidez, o método do contraexemplo, forma lógica e simbolização, com Aristóteles, Lewis Carroll e Frege, e mapas de argumento.",[u01,u02,u03,u04]))
+json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_f07_m01.json','w'),ensure_ascii=False)

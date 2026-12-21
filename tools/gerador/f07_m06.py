@@ -19,7 +19,7 @@ Nos sūtras 1.1.32–39, a inferência apresentada a outra pessoa tem cinco **me
 
 1. **Tese** (*pratijñā*): o que se quer provar.
 2. **Razão** (*hetu*): a marca que justifica a tese.
-3. **Exemplo** (*udāharaṇa*): um caso conhecido em que a marca e a propriedade a provar aparecem juntas (ou um contraexemplo em que ambas faltam).
+3. **Exemplo** (*udāharaṇa*): no sūtra (1.1.36–37), um caso familiar semelhante, em que a marca e a propriedade a provar aparecem juntas, ou dessemelhante, em que ambas faltam.
 4. **Aplicação** (*upanaya*): a marca está presente no caso em discussão.
 5. **Conclusão** (*nigamana*): a tese reafirmada como provada.
 
@@ -31,7 +31,9 @@ O exemplo que a tradição posterior tornou clássico é o do fogo na montanha:
 - A montanha tem fumaça (do tipo que acompanha o fogo).
 - Logo, a montanha tem fogo.
 
-Os comentadores chamam o lugar da inferência (a montanha) de *pakṣa*, a propriedade a provar (o fogo) de *sādhya* e a marca (a fumaça) de *hetu*. A relação de acompanhamento invariável entre marca e propriedade, que a terceira etapa expressa, foi chamada pela tradição posterior de **pervasão** (*vyāpti*) e se tornou o centro da teoria da inferência.
+Note que esta versão já é posterior ao sūtra. No *Nyāya-sūtra*, o terceiro membro é um **caso** (a cozinha) que se parece com o caso em discussão. A forma «onde há fumaça há fogo, como na cozinha», que junta ao exemplo uma regra geral, consolidou-se na Nyāya posterior, em diálogo com a lógica budista. Os comentadores chamam o lugar da inferência (a montanha) de *pakṣa*, a propriedade a provar (o fogo) de *sādhya* e a marca (a fumaça) de *hetu*. A relação de acompanhamento invariável entre marca e propriedade, que essa formulação posterior torna explícita, foi chamada de **pervasão** (*vyāpti*) e se tornou o centro da teoria da inferência.
+
+A tradição posterior ao sūtra distinguiu também a **inferência para si** (*svārtha*), o raciocínio privado, da **inferência para outrem** (*parārtha*), apresentada a outra pessoa com os cinco membros.
 """,
 [("pramana","Pramāṇa","Meio de conhecimento válido; a Nyāya aceita percepção, inferência, comparação e testemunho."),
  ("anumana","Anumāna","Inferência: conhecimento obtido a partir de uma marca ligada à propriedade a provar."),
@@ -39,7 +41,7 @@ Os comentadores chamam o lugar da inferência (a montanha) de *pakṣa*, a propr
  ("paksa-sadhya-hetu","Pakṣa, sādhya, hetu","Lugar da inferência, propriedade a provar e marca que a indica."),
  ("vyapti","Vyāpti (pervasão)","Relação de acompanhamento invariável entre a marca e a propriedade a provar.")],
 r"""
-- Outra inferência na forma dos cinco membros: «O som é impermanente (tese), porque é produzido (razão); tudo o que é produzido é impermanente, como um pote (exemplo); o som é produzido (aplicação); logo, o som é impermanente (conclusão).»
+- Na forma do sūtra, com exemplo por semelhança: «O som é impermanente (tese), porque é produzido (razão); como um pote, que é produzido e impermanente (exemplo); o som também é produzido (aplicação); logo, o som é impermanente (conclusão).» Na formulação posterior, o exemplo viria acompanhado da regra «tudo o que é produzido é impermanente».
 - Um caso cotidiano: «Choveu no bairro, porque as ruas estão molhadas; onde as ruas ficam molhadas assim choveu, como ontem...» Note como a qualidade da pervasão decide a força da inferência.
 """,
 ["Por que a inferência apresentada a outra pessoa precisa de mais membros que a inferência feita para si?",
@@ -67,7 +69,7 @@ a01=A(uid,"Avaliação — Inferência em cinco membros",[
  SC(uid,2,"Em «a montanha tem fogo, porque tem fumaça», o hetu é:",["A montanha","O fogo","A fumaça","A cozinha"],"c","A marca que indica a propriedade a provar.",["c02","c05"],("ARGUMENTATION",)),
  SC(uid,3,"A vyāpti é:",["Um tipo de percepção","A relação de acompanhamento invariável entre marca e propriedade","O nome do exemplo","Uma regra de debate"],"b","É a pervasão.",["c02"],("KNOWLEDGE",)),
  TF(uid,4,"Na inferência nyāya, o exemplo é um caso conhecido em que marca e propriedade aparecem juntas (ou faltam juntas).",True,"É a função do udāharaṇa.",["c02"],("INTERPRETATION",)),
- SC(uid,5,"Se encontrarmos fumaça sem fogo (por exemplo, gelo-seco), o que fica comprometido?",["A tese, mas não a razão","A pervasão entre fumaça e fogo","O pakṣa","Nada"],"b","Um caso de marca sem propriedade desfaz a pervasão.",["c06","c02"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"Suponha que se encontrasse fumaça genuína sem fogo. O que ficaria comprometido? (Antes de concluir isso diante de um caso real, a tradição perguntaria se a marca foi bem identificada: a névoa do gelo-seco, por exemplo, não é fumaça.)",["A tese, mas não a razão","A pervasão entre fumaça e fogo","O pakṣa","Nada"],"b","Um caso genuíno de marca sem propriedade desfaz a pervasão. Por isso a tradição exige identificar bem a marca, como faz a unidade ao falar em fumaça «do tipo que acompanha o fogo».",["c06","c02"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u02
 uid=MOD+".u02"
 u02=U(MOD,2,"Nyāya: debate e pseudorrazões",2,
@@ -168,7 +170,7 @@ r"""
  "- Leia as seções do verbete sobre a inferência e a pervasão.\n- No caderno, faça um resumo de leitura com o problema da definição e as razões que levam Gaṅgeśa a rejeitar definições anteriores.",
  70,["ref.sep.gangesa"],"Resumo de leitura registrado.","Compreensão do problema da pervasão.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"READING","Ler a seção sobre a pervasão na Tattvacintāmaṇi","Leitura do capítulo da inferência (em tradução).","Contato com a fonte primária.",
- "- Leia, numa tradução disponível, um trecho da seção sobre a pervasão no capítulo da inferência.\n- Anote no caderno uma definição discutida e o contraexemplo que a derruba.",
+ "- Leia, numa tradução acadêmica (a bibliografia do verbete da SEP indica traduções), o trecho do capítulo da inferência com as cinco definições de pervasão que Gaṅgeśa examina e rejeita (*vyāptipañcaka*).\n- Anote no caderno uma definição discutida e o contraexemplo que a derruba.",
  60,["ref.gangesa.joia.vyapti"],"Definição e contraexemplo registrados.","Contato direto com o método de Gaṅgeśa.",["c03","c02"],RS("NOTE"),pre(uid,1,"O verbete prepara a leitura.")),
  T(uid,3,"COMPARISON","Comparar pervasão e indução","Comparação com Hume.","Relacionar tradições diante de um mesmo problema.",
  "- Compare, em uma página, o problema do conhecimento da pervasão com o problema da indução de Hume.\n- Indique uma semelhança, uma diferença e o que cada tradição pode aprender com a outra.\n- Registre no caderno como comparação.",
@@ -219,7 +221,7 @@ r"""
  "- Leia as seções do verbete sobre disputa, nomes e tipos.\n- No caderno, faça um resumo de leitura.",
  70,["ref.sep.mohist-canons"],"Resumo de leitura registrado.","Compreensão da teoria moísta da disputa.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"READING","Ler cânones selecionados","Leitura de cânones e explicações em tradução.","Contato com a fonte primária.",
- "- Leia, numa tradução disponível, os cânones e explicações sobre disputa (bian) e tipos (lei).\n- Anote no caderno dois cânones com a sua interpretação e a explicação correspondente.",
+ "- Leia, numa tradução acadêmica (a bibliografia do verbete de Fraser indica traduções), os cânones e explicações sobre disputa (bian) e tipos (lei).\n- Anote no caderno dois cânones com a sua interpretação e a explicação correspondente.",
  50,["ref.mozi.canones.sel"],"Dois cânones interpretados.","Contato direto com a fonte.",["c03","c02"],RS("NOTE"),pre(uid,1,"O verbete prepara a leitura.")),
  T(uid,3,"LOGIC_EXERCISE","Analisar disputas sobre tipos","Exercício com seis disputas.","Aplicar a noção de bian.",
  "- Para seis disputas sobre classificação (jurídicas, científicas, culturais), diga o que está em jogo, que semelhanças contam e se há uma afirmação adequada.\n- Registre no caderno como nota.",
@@ -230,7 +232,7 @@ a04=A(uid,"Avaliação — Cânones moístas",[
  SC(uid,2,"Segundo os Cânones, numa disputa sobre se algo é boi:",["As duas afirmações podem ser adequadas","Uma das afirmações deve ser adequada, e ela vence","Nenhuma pode ser adequada","Vence quem fala por último"],"b","A adequação (dang) decide.",["c02"],("INTERPRETATION",)),
  TF(uid,3,"Os textos dialéticos moístas chegaram até nós em bom estado e sem divergências de leitura.",False,"Estão muito corrompidos e foram reconstruídos por estudiosos modernos.",["c02","c03"],("KNOWLEDGE",)),
  SC(uid,4,"Qual é a diferença central entre a teoria moísta e a silogística aristotélica, segundo a leitura de Fraser?",["Os moístas não raciocinavam","A teoria moísta organiza-se em torno de nomes, tipos e analogia, não da forma das proposições","A silogística não usa termos","Não há diferença"],"b","Raciocínio como distinção e analogia.",["c02","c07"],("CRITICAL_ANALYSIS",)),
- SC(uid,5,"Discutir se o tomate é fruta é, em termos moístas, uma disputa sobre:",["Lei (tipos)","Dang (sorte)","Pervasão","Modo do silogismo"],"a","É uma disputa sobre a que tipo algo pertence.",["c02","c05"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"Discutir se o tomate é fruta é, em termos moístas, uma disputa sobre:",["Lei (tipos)","Pi (ilustração)","Pervasão","Modo do silogismo"],"a","É uma disputa sobre a que tipo algo pertence.",["c02","c05"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u05
 uid=MOD+".u05"
 u05=U(MOD,5,"A Seleção Menor: analogia, paralelismo e seus perigos",2,
@@ -261,7 +263,7 @@ O caso mostra que a forma superficial de uma frase não basta para garantir a va
  ("paralelismo-falho","Paralelismo falho","Inferência por paralelo que falha porque o contexto muda o sentido.")],
 r"""
 - **Paralelo que funciona**: «Um carro elétrico é um carro; dirigir um carro elétrico é dirigir um carro.»
-- **Paralelo que falha**: «Um quadro falso de Van Gogh é um quadro; comprar um Van Gogh falso não é comprar um Van Gogh.» O adjetivo e o contexto mudam a inferência.
+- **Paralelo que falha com premissa verdadeira**: «Jocasta é a mãe de Édipo; Édipo quis casar com Jocasta; logo, Édipo quis casar com a mãe.» A premissa é verdadeira, mas «querer» é sensível à descrição: Édipo não sabia quem Jocasta era. Como no caso dos ladrões, o paralelo superficial não garante a inferência.
 """,
 ["Em que se parecem a extensão (tui) moísta e a redução ao absurdo?",
  "O argumento «matar ladrões não é matar pessoas» lhe parece um ponto lógico ou uma manobra? Por quê?",
@@ -272,7 +274,7 @@ r"""
  ("O que é tui?","Atribuir ao adversário o que ele rejeita por ser do mesmo tipo do que aceita."),
  ("Que lição lógica o caso ensina?","A forma superficial não garante a validade de um paralelo.")],
 [T(uid,1,"READING","Ler a Seleção Menor","Leitura do livro 45 do Mozi em tradução.","Conhecer a fonte.",
- "- Leia a Seleção Menor numa tradução disponível, com o apoio do verbete de Fraser.\n- No caderno, faça um resumo de leitura com os métodos e os exemplos de paralelo que funciona e que falha.",
+ "- Leia a Seleção Menor numa tradução acadêmica (a bibliografia do verbete de Fraser indica traduções), com o apoio do próprio verbete.\n- No caderno, faça um resumo de leitura com os métodos e os exemplos de paralelo que funciona e que falha.",
  60,["ref.mozi.xiaoqu","ref.sep.mohist-canons"],"Resumo de leitura registrado.","Compreensão da Seleção Menor.",["c03","c02"],RS("READING_SUMMARY")),
  T(uid,2,"LOGIC_EXERCISE","Testar paralelos","Exercício com dez pares de frases.","Distinguir paralelos válidos e falhos.",
  "- Para dez pares do tipo «A é B; fazer X a A é fazer X a B», diga se o paralelo funciona e explique por quê.\n- Registre no caderno como nota.",
@@ -285,7 +287,7 @@ a05=A(uid,"Avaliação — A Seleção Menor",[
  SC(uid,1,"O exemplo «ladrões são pessoas, mas matar ladrões não é matar pessoas» mostra que:",["Todo paralelo é válido","A forma superficial não garante a validade de um paralelo","Ladrões não são pessoas","A lógica moísta é contraditória por consenso dos estudiosos"],"b","O texto distingue paralelos que funcionam e que falham.",["c02","c06"],("CRITICAL_ANALYSIS",)),
  SC(uid,2,"«Você aceita X; Y é do mesmo tipo que X; logo, deve aceitar Y.» Qual método moísta?",["Pi","Mou","Tui","Yuan"],"c","Extensão.",["c02"],("ARGUMENTATION",)),
  TF(uid,3,"A coerência do argumento «matar ladrões não é matar pessoas» é debatida pelos intérpretes.",True,"Há leituras semânticas e leituras que veem nele uma manobra doutrinária.",["c02","c03"],("INTERPRETATION",)),
- FI(uid,4,"«Um diamante falso é um diamante; logo, quem vende um diamante falso vende um diamante.» Qual é o problema?",["Paralelismo falho: «falso» muda o sentido","Petição de princípio","Ataque à pessoa","Nenhum"],"a","«Falso» não restringe, anula a classe.",["c06"]),
+ FI(uid,4,"«Jocasta é a mãe de Édipo. Édipo quis casar com Jocasta. Logo, Édipo quis casar com a mãe.» Qual é o problema?",["Paralelo que falha com premissa verdadeira: «querer» depende da descrição sob a qual se pensa o objeto","Premissa falsa","Ataque à pessoa","Nenhum: a inferência é válida"],"a","A premissa é verdadeira e o paralelo falha, como em «ladrões são pessoas, mas matar ladrões não é matar pessoas»: o contexto do verbo muda a inferência.",["c06"]),
  SC(uid,5,"Uma analogia é forte quando:",["Os casos se parecem em muitos aspectos quaisquer","Os casos se parecem nos aspectos relevantes para a conclusão","Quem a usa é uma autoridade","Ela é vívida"],"b","Só as semelhanças relevantes contam.",["c06","c05"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u06
 uid=MOD+".u06"
@@ -296,7 +298,7 @@ u06=U(MOD,6,"Comparação: a inferência nyāya e o silogismo aristotélico",2,
 r"""
 ### Pontos de contato
 
-Tanto Aristóteles quanto o *Nyāya-sūtra* procuram distinguir inferências confiáveis das que só parecem confiáveis. Nos dois casos, há um termo médio ou uma marca que liga o sujeito à propriedade: a fumaça liga a montanha ao fogo como «animal» liga «cão» a «mortal». A terceira etapa nyāya (onde há fumaça há fogo) faz um papel semelhante ao da premissa maior universal.
+Tanto Aristóteles quanto o *Nyāya-sūtra* procuram distinguir inferências confiáveis das que só parecem confiáveis. Nos dois casos, há um termo médio ou uma marca que liga o sujeito à propriedade: a fumaça liga a montanha ao fogo como «animal» liga «cão» a «mortal». Na formulação **posterior** da Nyāya, a terceira etapa (onde há fumaça há fogo, como na cozinha) faz um papel semelhante ao da premissa maior universal. No *Nyāya-sūtra*, porém, o terceiro membro é um caso familiar, e não uma regra: a aproximação com a premissa maior só funciona plenamente depois da reformulação que a tradição fez em diálogo com a lógica budista. Comparar exige dizer de qual Nyāya se fala.
 
 ### Diferenças
 
@@ -319,7 +321,7 @@ r"""
  "O exemplo concreto torna a inferência mais fraca ou mais honesta?",
  "Como descrever uma tradição «nos seus termos» sem deixar de compará-la?"],
 [("ref.nyaya.sutra.1-1-32","REQUIRED","INTERMEDIARIA"),("ref.aristoteles.analiticos.a1-7","REQUIRED","INTERMEDIARIA"),("ref.sep.gangesa","COMPLEMENTARY","INTERMEDIARIA")],
-[("Qual etapa nyāya faz papel semelhante ao da premissa maior?","A terceira (onde há fumaça há fogo, como na cozinha)."),
+[("Em que medida a terceira etapa nyāya corresponde à premissa maior?","Só na formulação posterior, que junta ao exemplo a regra geral; no sūtra, ela é um caso familiar."),
  ("Qual é a principal diferença quanto ao exemplo?","A Nyāya exige um caso concreto conhecido."),
  ("Por que o rótulo «silogismo indiano» é criticado?","Porque mede a lógica indiana com a régua aristotélica."),
  ("Em que contexto servem os cinco membros?","Na inferência apresentada a outra pessoa, num debate.")],
@@ -338,7 +340,7 @@ a06=A(uid,"Avaliação — Nyāya e Aristóteles",[
  TF(uid,2,"O rótulo «silogismo indiano» foi criado pelos próprios autores do *Nyāya-sūtra*.",False,"É um rótulo de estudiosos europeus do século XIX.",["c02"],("KNOWLEDGE",)),
  SC(uid,3,"A repetição da tese na conclusão da inferência nyāya se explica sobretudo:",["Por erro de cópia","Pela função dialógica da inferência apresentada a outrem","Porque a Nyāya desconhecia a validade","Por exigência métrica"],"b","Os cinco membros servem ao debate.",["c02"],("INTERPRETATION",)),
  DQ(uid,4,"AUTHOR_COMPARISON","Compare a inferência em cinco membros do *Nyāya-sūtra* (1.1.32–39) com o silogismo categórico dos *Analíticos anteriores*. Trate da estrutura, do papel do exemplo e do contexto de uso, e avalie se o rótulo «silogismo indiano» é adequado.",
-  ["Descreve corretamente os cinco membros e a estrutura do silogismo.","Identifica a correspondência entre a marca e o termo médio, e entre a terceira etapa e a premissa maior.","Discute o papel do exemplo, apresentando as leituras em debate.","Avalia o rótulo «silogismo indiano» com argumentos, descrevendo cada tradição nos seus termos."],
+  ["Descreve corretamente os cinco membros e a estrutura do silogismo.","Identifica a correspondência entre a marca e o termo médio e discute em que medida a terceira etapa corresponde à premissa maior, distinguindo a formulação do sūtra e a formulação posterior.","Discute o papel do exemplo, apresentando as leituras em debate.","Avalia o rótulo «silogismo indiano» com argumentos, descrevendo cada tradição nos seus termos."],
   "rub.comparacao","Qualquer avaliação do rótulo pode obter o nível máximo; avalia-se a fidelidade às duas tradições e o raciocínio.",["c02","c07","c12"],("INTERPRETATION","CRITICAL_ANALYSIS","ARGUMENTATION"))],rubric="rub.comparacao")
 dump('disciplines/F07/modules/m06.json',M("f07",6,"Lógica e argumentação nas tradições indiana e chinesa","A inferência e o debate na Nyāya, a teoria da pervasão de Gaṅgeśa, os cânones moístas e a Seleção Menor, e uma comparação entre a inferência nyāya e o silogismo aristotélico.",[u01,u02,u03,u04,u05,u06]))
 json.dump([a01,a02,a03,a04,a05,a06],open('/home/user/gen/asm_f07_m06.json','w'),ensure_ascii=False)

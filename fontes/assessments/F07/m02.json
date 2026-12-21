@@ -167,7 +167,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "São as dezesseis combinações possíveis de valores para duas proposições.",
+          "explanationMarkdown": "Duas proposições têm 4 combinações de valores (4 linhas); as funções de verdade são as 2⁴ = 16 maneiras de atribuir V ou F a essas quatro linhas.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -672,7 +672,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "De um antecedente falso segue-se qualquer condicional.",
+          "explanationMarkdown": "De ¬P segue-se, pela definição do condicional material, qualquer condicional cujo antecedente é P.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -698,8 +698,7 @@
           "explanationMarkdown": "As duas posições podem obter o nível máximo; avalia-se o raciocínio.",
           "dimensions": [
             "ARGUMENTATION",
-            "CRITICAL_ANALYSIS",
-            "INTELLECTUAL_PRODUCTION"
+            "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c05",

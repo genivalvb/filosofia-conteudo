@@ -105,7 +105,7 @@
       "titlePt": "forall x: Calgary — uma introdução à lógica formal (tradução literal do título)",
       "titleOriginal": "forall x: Calgary. An Introduction to Formal Logic",
       "originalLanguage": "inglês",
-      "originalDate": "versão de Calgary, revista continuamente (edição impressa de 2025)",
+      "originalDate": "versão de Calgary, revista continuamente",
       "workType": "MANUAL",
       "sourceType": "SECONDARY",
       "tradition": "Manual de lógica formal (dedução natural no estilo de Fitch)",
@@ -281,7 +281,8 @@
       "sourceType": "PRIMARY",
       "tradition": "Lógica matemática",
       "region": "EUR",
-      "period": "Século XX"
+      "period": "Século XX",
+      "notes": "Versão revista da tese de doutorado de 1929 (Universidade de Viena)."
     },
     {
       "id": "book.sep.mohist-canons",
@@ -291,7 +292,7 @@
       "titlePt": "Cânones moístas (verbete)",
       "titleOriginal": "Mohist Canons",
       "originalLanguage": "inglês",
-      "originalDate": "2005 (revisões posteriores)",
+      "originalDate": "século XXI (verbete revisto periodicamente)",
       "workType": "ENCICLOPEDIA",
       "sourceType": "SECONDARY",
       "tradition": "Historiografia da filosofia chinesa",
@@ -307,7 +308,7 @@
       "titlePt": "Gaṅgeśa (verbete)",
       "titleOriginal": "Gaṅgeśa",
       "originalLanguage": "inglês",
-      "originalDate": "2020 (revisão de 2024)",
+      "originalDate": "século XXI (verbete revisto periodicamente)",
       "workType": "ENCICLOPEDIA",
       "sourceType": "SECONDARY",
       "tradition": "Historiografia da filosofia indiana",
@@ -438,7 +439,7 @@
     {
       "id": "ref.forallx.fol",
       "bookId": "book.forallx.calgary",
-      "locator": "partes sobre a lógica de primeira ordem (FOL): quantificadores, simbolização e dedução natural",
+      "locator": "partes sobre a lógica de primeira ordem (FOL): quantificadores, simbolização, interpretações e dedução natural",
       "sourceType": "SECONDARY",
       "verification": {
         "status": "PARTIAL",
@@ -470,6 +471,19 @@
         "status": "PARTIAL",
         "method": "outro",
         "source": "Studies in Logic (1883), cópia digital no Internet Archive (studiesinlogic00peiruoft); artigo da MAA Convergence sobre o antilogismo de Ladd-Franklin",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F07 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.diogenes.vidas.7-79",
+      "bookId": "book.diogenes.vidas",
+      "locator": "Livro VII, §§ 79–81 (os cinco indemonstráveis estoicos)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Divisão em livros e parágrafos usual nas edições (independente da edição)",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F07 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
@@ -508,7 +522,7 @@
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "Popular Science Monthly, vol. 13 (1878), no Wikisource; Chance, Love, and Logic (Projeto Gutenberg)",
+        "source": "Popular Science Monthly: artigo III no vol. 12 (março de 1878) e artigo VI no vol. 13 (agosto de 1878), no Wikisource; Chance, Love, and Logic (Projeto Gutenberg)",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F07 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
@@ -529,7 +543,7 @@
     {
       "id": "ref.stebbing.pensar.integral",
       "bookId": "book.stebbing.pensar",
-      "locator": "obra integral",
+      "locator": "obra integral (a atividade pede ao menos três capítulos, incluindo o primeiro)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -568,12 +582,12 @@
     {
       "id": "ref.gangesa.joia.vyapti",
       "bookId": "book.gangesa.joia",
-      "locator": "capítulo da inferência (Anumāna-khaṇḍa), seção sobre a pervasão (vyāpti)",
+      "locator": "capítulo da inferência (Anumāna-khaṇḍa), seções sobre a pervasão (vyāpti), entre elas as cinco definições rejeitadas (vyāptipañcaka) e a definição do autor (siddhānta-lakṣaṇa)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "Stanford Encyclopedia of Philosophy, verbete «Gaṅgeśa» (Stephen Phillips, rev. 2024)",
+        "source": "Stanford Encyclopedia of Philosophy, verbete «Gaṅgeśa» (Stephen Phillips); nomes das seções e tradução de referência a conferir em edição",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F07 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
@@ -581,7 +595,7 @@
     {
       "id": "ref.mozi.canones.sel",
       "bookId": "book.mozi.canones",
-      "locator": "Cânones e Explicações (livros 40–43), definições de disputa (bian) e de tipo (lei)",
+      "locator": "Cânones e Explicações (livros 40–43), passagens sobre disputa (bian) e tipo (lei); numeração canônica dos cânones (A. C. Graham) a conferir em edição",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -599,7 +613,7 @@
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "Stanford Encyclopedia of Philosophy, verbete «Mohist Canons» (Chris Fraser)",
+        "source": "Stanford Encyclopedia of Philosophy, verbete «Mohist Canons» (Chris Fraser); tradução de referência a conferir em edição",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F07 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }

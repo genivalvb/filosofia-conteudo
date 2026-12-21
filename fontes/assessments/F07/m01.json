@@ -546,6 +546,184 @@
           "reviewStatus": "IN_REVIEW"
         }
       ]
+    },
+    {
+      "id": "asmt.f07.m01.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f07.m01.u04"
+      },
+      "title": "Avaliação — Mapas de argumento",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f07.m01.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«O restaurante é barato e fica perto; logo, vamos jantar lá.» As duas premissas são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ligadas"
+            },
+            {
+              "id": "b",
+              "text": "Convergentes"
+            },
+            {
+              "id": "c",
+              "text": "Implícitas"
+            },
+            {
+              "id": "d",
+              "text": "Subconclusões"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Cada uma é uma razão independente.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Todo metal conduz eletricidade; o cobre é um metal; logo, o cobre conduz eletricidade.» As premissas são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ligadas"
+            },
+            {
+              "id": "b",
+              "text": "Convergentes"
+            },
+            {
+              "id": "c",
+              "text": "Irrelevantes"
+            },
+            {
+              "id": "d",
+              "text": "Objeções"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Só apoiam a conclusão juntas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Derrubar uma premissa convergente derruba o argumento inteiro.",
+          "answerKey": false,
+          "explanationMarkdown": "As outras premissas convergentes continuam apoiando a conclusão; o argumento só fica mais fraco.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u04.004",
+          "type": "ARGUMENT_MAPPING",
+          "promptMarkdown": "Marque o papel de cada afirmação: «Choveu a noite toda, então o campo está encharcado; por isso o jogo será adiado.»",
+          "options": [
+            {
+              "id": "p1",
+              "text": "Choveu a noite toda"
+            },
+            {
+              "id": "p2",
+              "text": "O campo está encharcado"
+            },
+            {
+              "id": "p3",
+              "text": "O jogo será adiado"
+            }
+          ],
+          "answerKey": {
+            "p1": "PREMISSA",
+            "p2": "PREMISSA",
+            "p3": "CONCLUSAO"
+          },
+          "explanationMarkdown": "«O campo está encharcado» é subconclusão: conclusão do primeiro passo e premissa do segundo. Na marcação por papéis, conta como premissa da conclusão final.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando um texto admite dois mapas fiéis, o princípio de caridade manda escolher:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O mapa mais simples"
+            },
+            {
+              "id": "b",
+              "text": "O mapa que torna o argumento mais forte, desde que fiel ao texto"
+            },
+            {
+              "id": "c",
+              "text": "O mapa que favorece a nossa opinião"
+            },
+            {
+              "id": "d",
+              "text": "Qualquer um"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Caridade dentro da fidelidade ao texto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
     }
   ]
 }

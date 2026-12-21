@@ -29,6 +29,10 @@ Uma **tabela de verdade** percorre todas as combinações de valores das letras.
 
 A definição do condicional surpreende: «se a Lua é de queijo, então 2 + 2 = 4» sai verdadeira (antecedente falso), e também «se 2 + 2 = 4, então Paris fica na França» (consequente verdadeiro), embora não haja relação entre as partes. O condicional da lógica clássica, chamado **material**, só exclui um caso: antecedente verdadeiro e consequente falso. Isso captura o núcleo do que prometemos com «se... então» (não pode acontecer P sem Q), mas deixa de fora a conexão de sentido ou de causa que muitas vezes queremos dizer. A distância entre o condicional material e o «se» da linguagem comum é um tema discutido em filosofia da lógica e volta na unidade 4.
 
+### Antes das tabelas: os estoicos
+
+A lógica das proposições ligadas por conectivos não começa no século XIX. Os estoicos, sobretudo Crisipo (século III a.C.), estudaram proposições compostas com «se», «e» e «ou» e listaram cinco formas de argumento que tomavam como **indemonstráveis**, isto é, básicas. Diógenes Laércio as resume (*Vidas* VII, 79–81): se o primeiro, o segundo; o primeiro; logo, o segundo (a forma que a tradição chamou *modus ponens*); se o primeiro, o segundo; não o segundo; logo, não o primeiro (*modus tollens*); e três formas com a conjunção negada e com a disjunção. Como os estoicos entendiam o condicional, e quanto essa lógica antecipa a moderna, é discutido pelos historiadores. A lógica estoica é retomada em F02 (escolas helenísticas); a lógica no mundo islâmico e a teoria escolástica das consequências, em F03; a epistemologia budista dos meios de conhecimento, em F08.
+
 ### Wittgenstein e as tabelas
 
 O *Tractatus logico-philosophicus* (1921) é um dos textos que popularizaram as tabelas de verdade como método. Em 4.31 Wittgenstein apresenta esquemas em que V e F são combinados para as proposições elementares, e em 5.101 lista as dezesseis funções de verdade possíveis de duas proposições. Para ele, as proposições compostas são funções de verdade das elementares, e as tabelas mostram isso. Você não precisa aderir à filosofia do *Tractatus* para usar o método; mas ler essas passagens mostra que uma técnica de cálculo nasceu de uma tese sobre a natureza da proposição.
@@ -44,7 +48,7 @@ r"""
 ["Por que «porque» não é um conectivo verofuncional?",
  "O condicional material lhe parece uma boa tradução de «se... então»? Dê um caso em que ele parece certo e um em que parece estranho.",
  "Que ganho há em transformar a análise de proposições num cálculo?"],
-[("ref.wittgenstein.tractatus.4-31","REQUIRED","INTERMEDIARIA"),("ref.forallx.tfl","COMPLEMENTARY","INTRODUTORIA")],
+[("ref.wittgenstein.tractatus.4-31","REQUIRED","INTERMEDIARIA"),("ref.forallx.tfl","COMPLEMENTARY","INTRODUTORIA"),("ref.diogenes.vidas.7-79","COMPLEMENTARY","INTERMEDIARIA")],
 [("Quando P → Q é falsa?","Só quando P é verdadeira e Q é falsa."),
  ("Quantas linhas tem a tabela de verdade de uma fórmula com três letras?","Oito (2³)."),
  ("O que é um conectivo verofuncional?","Aquele cujo valor de verdade depende só dos valores das componentes."),
@@ -64,7 +68,7 @@ a01=A(uid,"Avaliação — Conectivos e tabelas de verdade",[
  SC(uid,2,"Qual é o valor de ¬(P ∧ Q) ∨ R quando P = V, Q = V e R = F?",["V","F","Depende do contexto","Não está definido"],"b","P ∧ Q = V; ¬(P ∧ Q) = F; F ∨ F = F.",["c05"],("ARGUMENTATION",)),
  TF(uid,3,"«Porque» é um conectivo verofuncional.",False,"Duas frases verdadeiras não bastam para que «A porque B» seja verdadeira.",["c04"],("KNOWLEDGE",)),
  SC(uid,4,"Quantas linhas tem a tabela de verdade de (P ∧ Q) → (R ∨ S)?",["4","8","16","32"],"c","Quatro letras: 2⁴ = 16.",["c05"],("KNOWLEDGE",)),
- SC(uid,5,"Em *Tractatus* 5.101, Wittgenstein lista:",["As regras da dedução natural","As dezesseis funções de verdade de duas proposições","Os silogismos válidos","As falácias informais"],"b","São as dezesseis combinações possíveis de valores para duas proposições.",["c03"],("INTERPRETATION",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"Em *Tractatus* 5.101, Wittgenstein lista:",["As regras da dedução natural","As dezesseis funções de verdade de duas proposições","Os silogismos válidos","As falácias informais"],"b","Duas proposições têm 4 combinações de valores (4 linhas); as funções de verdade são as 2⁴ = 16 maneiras de atribuir V ou F a essas quatro linhas.",["c03"],("INTERPRETATION",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u02
 uid=MOD+".u02"
 u02=U(MOD,2,"Tautologia, contradição, equivalência e validade",1,
@@ -105,7 +109,7 @@ Um argumento é válido quando não há nenhuma linha em que todas as premissas 
  ("contraposicao","Contraposição","P → Q equivale a ¬Q → ¬P; não equivale à recíproca Q → P.")],
 r"""
 - «Se o alarme tocou, alguém entrou» equivale a «se ninguém entrou, o alarme não tocou». Não equivale a «se alguém entrou, o alarme tocou» (talvez o alarme estivesse desligado).
-- «Não é verdade que todos os políticos são honestos e competentes» não diz que todos são desonestos e incompetentes; pelas leis de De Morgan, aplicadas a um caso, diz apenas que falta uma das duas qualidades.
+- «Não é verdade que choveu e ventou» não diz que nem choveu nem ventou; pela lei de De Morgan, diz que não choveu ou não ventou (ou nenhum dos dois). Confundir ¬(P ∧ Q) com ¬P ∧ ¬Q é um erro frequente.
 """,
 ["Uma tautologia «não diz nada». Então para que servem as tautologias em lógica?",
  "Por que tantas pessoas confundem um condicional com sua recíproca?",
@@ -214,9 +218,9 @@ r"""
 
 - **¬I** (redução ao absurdo): suponha A; se dessa suposição se chega a uma contradição (B e ¬B), descarte A e conclua ¬A.
 - **¬E**: de A e ¬A, conclua ⊥ (a contradição, «o absurdo»).
-- **Explosão** (de ⊥, conclua qualquer fórmula) e **dupla negação** (de ¬¬A, conclua A) completam o sistema clássico apresentado no manual. A regra da dupla negação é aceita pela lógica clássica e recusada pela lógica **intuicionista**, que exige, para afirmar A, uma prova direta de A, e não apenas a refutação de ¬A. O debate entre as duas escolas é um debate filosófico sobre o que é provar e sobre a natureza da verdade matemática.
+- **Explosão** (de ⊥, conclua qualquer fórmula) e **dupla negação** (de ¬¬A, conclua A) completam o sistema clássico. (Algumas versões do manual tomam como básica a regra da prova indireta, da qual a dupla negação é derivada; confira a versão que você usar.) A regra da dupla negação é aceita pela lógica clássica e recusada pela lógica **intuicionista**, que exige, para afirmar A, uma prova direta de A, e não apenas a refutação de ¬A. O debate entre as duas escolas é um debate filosófico sobre o que é provar e sobre a natureza da verdade matemática.
 
-A redução ao absurdo é antiga: Euclides prova assim que não há um maior número primo. Supõe-se que haja um maior primo; multiplicam-se todos os primos até ele e soma-se 1; o número obtido não é divisível por nenhum deles, o que contradiz a suposição.
+A redução ao absurdo é antiga. A prova de Euclides de que os números primos são mais numerosos que qualquer quantidade dada (*Elementos* IX.20) costuma ser apresentada nessa forma, embora a classificação da prova original seja discutida (há quem a leia como construtiva). Na versão usual: suponha que haja só um número finito de primos; multiplique todos e some 1. O número obtido é maior que 1, logo é primo ou tem um fator primo (todo número maior que 1 tem); mas não é divisível por nenhum primo da lista, que deixa resto 1. Há, portanto, um primo fora da lista, o que contradiz a suposição.
 
 ### Estratégias
 
@@ -262,9 +266,9 @@ a04=A(uid,"Avaliação — Negação e estratégias de prova",[
  SC(uid,1,"Para provar ¬A por redução ao absurdo, você deve:",["Supor ¬A e chegar a A","Supor A e chegar a uma contradição","Provar A","Supor A e chegar a B"],"b","É a regra ¬I.",["c05"],("ARGUMENTATION",)),
  SC(uid,2,"Qual é a melhor estratégia inicial para provar uma conclusão da forma P → (Q ∧ R)?",["Supor ¬P","Supor P e procurar Q ∧ R","Provar Q primeiro, sem suposição","Usar ∨E"],"b","A forma principal é um condicional: →I.",["c05"],("ARGUMENTATION",)),
  TF(uid,3,"A lógica intuicionista aceita, como regra geral, concluir A a partir de ¬¬A.",False,"É justamente a regra que ela recusa.",["c04"],("KNOWLEDGE",)),
- SC(uid,4,"Qual destas é apresentada na unidade como um «paradoxo» do condicional material?",["P → Q, P ⊢ Q","¬P ⊢ P → Q","P ∧ Q ⊢ P","P ⊢ P ∨ Q"],"b","De um antecedente falso segue-se qualquer condicional.",["c04","c06"],("CRITICAL_ANALYSIS",)),
+ SC(uid,4,"Qual destas é apresentada na unidade como um «paradoxo» do condicional material?",["P → Q, P ⊢ Q","¬P ⊢ P → Q","P ∧ Q ⊢ P","P ⊢ P ∨ Q"],"b","De ¬P segue-se, pela definição do condicional material, qualquer condicional cujo antecedente é P.",["c04","c06"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"ARGUMENT_CONSTRUCTION","Construa um argumento, a favor ou contra a tese de que o condicional material é uma boa tradução do «se... então» da linguagem comum. Use ao menos um exemplo, apresente a objeção mais forte e responda a ela.",
   ["Enuncia a tese defendida com clareza.","Apresenta premissas explícitas, com ao menos um exemplo pertinente.","Mostra compreensão das condições de verdade do condicional material.","Apresenta e responde a uma objeção relevante (por exemplo, os paradoxos ou a resposta pragmática)."],
-  "rub.argumento","As duas posições podem obter o nível máximo; avalia-se o raciocínio.",["c05","c12","c13"],("ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION"))],rubric="rub.argumento")
+  "rub.argumento","As duas posições podem obter o nível máximo; avalia-se o raciocínio.",["c05","c12","c13"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento")
 dump('disciplines/F07/modules/m02.json',M("f07",2,"Lógica proposicional e dedução natural","Conectivos verofuncionais, tabelas de verdade, tautologia, equivalência e validade, e o sistema de dedução natural para a lógica proposicional, com o *Tractatus* de Wittgenstein e o debate sobre o condicional material.",[u01,u02,u03,u04]))
 json.dump([a01,a02,a03,a04],open('/home/user/gen/asm_f07_m02.json','w'),ensure_ascii=False)

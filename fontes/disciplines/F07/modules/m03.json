@@ -3,7 +3,7 @@
   "module": {
     "id": "mod.f07.m03",
     "title": "Silogística e lógica de predicados elementar",
-    "description": "Proposições categóricas, quadrado das oposições, silogismo, a álgebra da lógica e o antilogismo de Christine Ladd-Franklin, e a lógica de predicados com quantificadores, de Aristóteles a Frege.",
+    "description": "Proposições categóricas, quadrado das oposições, silogismo, a álgebra da lógica e o antilogismo de Christine Ladd-Franklin, e a lógica de predicados com quantificadores, de Aristóteles a Frege, com interpretações e dedução natural para os quantificadores.",
     "sequence": 3,
     "reviewStatus": "IN_REVIEW",
     "units": [
@@ -46,7 +46,7 @@
             "definitionMarkdown": "Suposição de que o termo sujeito não é vazio, necessária para parte das relações do quadrado."
           }
         ],
-        "examplesMarkdown": "- «Todo político é corrupto» e «Algum político não é corrupto» são contraditórias: para refutar a primeira basta um político honesto. Não é preciso provar que nenhum político é corrupto (a contrária).\n- «Nenhum peixe é mamífero» converte-se em «nenhum mamífero é peixe». «Todo peixe é vertebrado» não se converte em «todo vertebrado é peixe».",
+        "examplesMarkdown": "- «Todo remédio natural é inofensivo» e «Algum remédio natural não é inofensivo» são contraditórias: para refutar a primeira basta um remédio natural perigoso. Não é preciso provar que nenhum remédio natural é inofensivo (a contrária).\n- «Nenhum peixe é mamífero» converte-se em «nenhum mamífero é peixe». «Todo peixe é vertebrado» não se converte em «todo vertebrado é peixe».",
         "reflectionQuestions": [
           "Por que, para refutar uma generalização universal, basta um contraexemplo?",
           "A leitura moderna de «todo S é P» sem pressuposto existencial lhe parece natural? Em que casos ela importa?",
@@ -214,7 +214,7 @@
           "Testar a validade de silogismos por regras e por contraexemplo.",
           "Situar a teoria nos *Analíticos anteriores* I, 4–7."
         ],
-        "theoryMarkdown": "### A estrutura\n\nUm **silogismo categórico** tem duas premissas e uma conclusão, todas categóricas, com três termos, cada um aparecendo duas vezes. O **termo maior** é o predicado da conclusão; o **menor**, o sujeito da conclusão; o **médio** aparece nas duas premissas e não na conclusão. Ele é o que liga os outros dois.\n\n- Todo animal é mortal. (premissa maior: médio «animal», maior «mortal»)\n- Todo cão é animal. (premissa menor: menor «cão», médio «animal»)\n- Logo, todo cão é mortal.\n\n### Figuras e modos\n\nEm *Analíticos anteriores* I, 4–6, Aristóteles organiza os silogismos em **figuras** pela posição do termo médio: na primeira, ele é sujeito de uma premissa e predicado da outra; na segunda, predicado das duas; na terceira, sujeito das duas (uma quarta figura foi destacada mais tarde pela tradição). O **modo** é a sequência das formas (A, E, I, O) das três proposições. A tradição medieval deu nomes aos modos válidos, cujas vogais indicam as formas: **Barbara** (AAA na primeira figura) é o exemplo acima; **Celarent** (EAE) é «nenhum réptil tem pelos; toda cobra é réptil; logo nenhuma cobra tem pelos».\n\nAristóteles considera **perfeitos** os silogismos da primeira figura, cuja validade seria evidente, e mostra a validade dos outros **reduzindo-os** à primeira figura por conversões ou por absurdo. Esse procedimento é um dos primeiros exemplos de demonstração metalógica: prova-se algo sobre o sistema de inferências, e não apenas dentro dele.\n\n### Regras práticas\n\nA tradição condensou a teoria em regras. Entre as principais:\n\n1. O termo médio deve estar **distribuído** (tomado em toda a sua extensão) em pelo menos uma premissa. «Todo cão é animal; todo gato é animal; logo todo cão é gato» falha: «animal» não está distribuído em nenhuma.\n2. Um termo distribuído na conclusão deve estar distribuído na premissa.\n3. De duas premissas negativas nada se segue.\n4. Se uma premissa é negativa, a conclusão é negativa.\n\nUm termo está distribuído quando a proposição diz algo sobre **todos** os seus membros: o sujeito de A e E, e o predicado de E e O. O contraexemplo continua sendo o teste mais seguro para mostrar invalidade.",
+        "theoryMarkdown": "### A estrutura\n\nUm **silogismo categórico** tem duas premissas e uma conclusão, todas categóricas, com três termos, cada um aparecendo duas vezes. O **termo maior** é o predicado da conclusão; o **menor**, o sujeito da conclusão; o **médio** aparece nas duas premissas e não na conclusão. Ele é o que liga os outros dois.\n\n- Todo animal é mortal. (premissa maior: médio «animal», maior «mortal»)\n- Todo cão é animal. (premissa menor: menor «cão», médio «animal»)\n- Logo, todo cão é mortal.\n\n### Figuras e modos\n\nEm *Analíticos anteriores* I, 4–6, Aristóteles organiza os silogismos em **figuras** pela posição do termo médio: na primeira, ele é sujeito de uma premissa e predicado da outra; na segunda, predicado das duas; na terceira, sujeito das duas (uma quarta figura foi destacada mais tarde pela tradição). O **modo** é a sequência das formas (A, E, I, O) das três proposições. A tradição medieval deu nomes aos modos válidos, cujas vogais indicam as formas: **Barbara** (AAA na primeira figura) é o exemplo acima; **Celarent** (EAE) é «nenhum réptil tem pelos; toda cobra é réptil; logo nenhuma cobra tem pelos».\n\nAristóteles considera **perfeitos** os silogismos da primeira figura, cuja validade seria evidente, e mostra a validade dos outros **reduzindo-os** à primeira figura por conversões ou por absurdo. Segundo uma leitura influente, esse procedimento é um dos primeiros exemplos de demonstração metalógica: prova-se algo sobre o sistema de inferências, e não apenas dentro dele. Os historiadores discutem se a silogística deve ser lida como sistema axiomático ou como sistema de dedução natural.\n\n### Regras práticas\n\nA tradição condensou a teoria em regras. Entre as principais:\n\n1. O termo médio deve estar **distribuído** (tomado em toda a sua extensão) em pelo menos uma premissa. «Todo cão é animal; todo gato é animal; logo todo cão é gato» falha: «animal» não está distribuído em nenhuma.\n2. Um termo distribuído na conclusão deve estar distribuído na premissa.\n3. De duas premissas negativas nada se segue.\n4. Se uma premissa é negativa, a conclusão é negativa.\n\nUm termo está distribuído quando a proposição diz algo sobre **todos** os seus membros: o sujeito de A e E, e o predicado de E e O. O contraexemplo continua sendo o teste mais seguro para mostrar invalidade.",
         "concepts": [
           {
             "id": "concept.f07.silogismo-categorico",
@@ -596,7 +596,7 @@
           "Reconhecer a ambiguidade de escopo entre quantificadores.",
           "Situar a inovação de Frege (*Conceitografia* §§ 11–12) frente à análise em sujeito e predicado."
         ],
-        "theoryMarkdown": "### O que falta à lógica proposicional\n\n«Todo homem é mortal; Sócrates é homem; logo Sócrates é mortal.» Em lógica proposicional, são três frases diferentes, P, Q e R, e «P, Q; logo R» é inválido. A validade depende do que está **dentro** das frases: do predicado «mortal», do nome «Sócrates» e da palavra «todo». A **lógica de predicados** (ou de primeira ordem) analisa essa estrutura interna.\n\n### Predicados, nomes e quantificadores\n\n- **Nomes** (constantes): a, b, s (s = Sócrates).\n- **Predicados**: H(x) = x é homem; M(x) = x é mortal; A(x, y) = x ama y.\n- **Quantificador universal** ∀x: «para todo x». **Existencial** ∃x: «existe pelo menos um x».\n\nAs formas categóricas ficam assim: A, ∀x (S(x) → P(x)); E, ∀x (S(x) → ¬P(x)); I, ∃x (S(x) ∧ P(x)); O, ∃x (S(x) ∧ ¬P(x)). Note o conectivo: com ∀ usa-se → («todo x, se é S, é P»); com ∃, usa-se ∧. Trocar os dois é o erro de simbolização mais comum: ∀x (S(x) ∧ P(x)) diz que tudo é S e P.\n\n### Escopo\n\nCom predicados de duas posições, a ordem dos quantificadores muda o sentido. «Todo mundo ama alguém» pode ser ∀x ∃y A(x, y) (cada pessoa ama alguma pessoa, talvez diferente) ou ∃y ∀x A(x, y) (há alguém amado por todos). A segunda implica a primeira, não o contrário. Muitas confusões em argumentos reais nascem dessa ambiguidade: «toda pessoa tem uma mãe» não quer dizer que há uma mãe de todos.\n\n### A inovação de Frege\n\nNa *Conceitografia*, Frege abandona a análise da frase em sujeito e predicado, herdada da gramática e da silogística, e analisa as frases em **função e argumento**. A generalidade é expressa por uma letra que marca o lugar que pode ser preenchido, com um sinal que indica o alcance dessa generalidade (§§ 11–12). Isso permite tratar frases com vários quantificadores encaixados, que a silogística não conseguia representar, e é por isso que os historiadores costumam ver em 1879 um marco da lógica moderna. Peirce e seus alunos chegaram de modo independente, na mesma época, a uma notação para quantificadores, e a notação que se usa hoje deve mais a essa linha do que aos diagramas de Frege.",
+        "theoryMarkdown": "### O que falta à lógica proposicional\n\n«Todo homem é mortal; Sócrates é homem; logo Sócrates é mortal.» Em lógica proposicional, são três frases diferentes, P, Q e R, e «P, Q; logo R» é inválido. A validade depende do que está **dentro** das frases: do predicado «mortal», do nome «Sócrates» e da palavra «todo». A **lógica de predicados** (ou de primeira ordem) analisa essa estrutura interna.\n\n### Predicados, nomes e quantificadores\n\n- **Nomes** (constantes): a, b, s (s = Sócrates).\n- **Predicados**: H(x) = x é homem; M(x) = x é mortal; A(x, y) = x ama y.\n- **Quantificador universal** ∀x: «para todo x». **Existencial** ∃x: «existe pelo menos um x».\n\nAs formas categóricas ficam assim: A, ∀x (S(x) → P(x)); E, ∀x (S(x) → ¬P(x)); I, ∃x (S(x) ∧ P(x)); O, ∃x (S(x) ∧ ¬P(x)). Note o conectivo: com ∀ usa-se → («todo x, se é S, é P»); com ∃, usa-se ∧. Trocar os dois é o erro de simbolização mais comum: ∀x (S(x) ∧ P(x)) diz que tudo é S e P.\n\n### Escopo\n\nCom predicados de duas posições, a ordem dos quantificadores muda o sentido. «Todo mundo ama alguém» pode ser ∀x ∃y A(x, y) (cada pessoa ama alguma pessoa, talvez diferente) ou ∃y ∀x A(x, y) (há alguém amado por todos). A segunda implica a primeira, não o contrário. Muitas confusões em argumentos reais nascem dessa ambiguidade: «toda pessoa tem uma mãe» não quer dizer que há uma mãe de todos.\n\n### A inovação de Frege\n\nNa *Conceitografia*, Frege abandona a análise da frase em sujeito e predicado, herdada da gramática e da silogística, e analisa as frases em **função e argumento**. A generalidade é expressa por uma letra que marca o lugar que pode ser preenchido, com um sinal que indica o alcance dessa generalidade (§§ 11–12). Isso permite tratar frases com vários quantificadores encaixados, que a silogística não conseguia representar, e é por isso que os historiadores costumam ver em 1879 um marco da lógica moderna. Peirce e seus alunos chegaram de modo independente, na mesma época, a uma notação para quantificadores, e, segundo uma leitura historiográfica difundida, a notação que se usa hoje deve mais a essa linha do que aos diagramas de Frege.",
         "concepts": [
           {
             "id": "concept.f07.predicado",
@@ -769,6 +769,203 @@
             "expectedOutcome": "Evidência de domínio da lógica de predicados elementar.",
             "completionRequires": {
               "assessmentId": "asmt.f07.m03.u04"
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f07.m03.u05",
+        "title": "Lógica de predicados: interpretações e dedução natural",
+        "level": 2,
+        "estimatedMinutes": 330,
+        "learningObjectives": [
+          "Avaliar a verdade de fórmulas quantificadas numa interpretação (domínio e extensões).",
+          "Mostrar a invalidade de argumentos quantificados com uma interpretação-contraexemplo.",
+          "Aplicar as regras de introdução e eliminação dos quantificadores (∀E, ∀I, ∃I, ∃E) e suas restrições."
+        ],
+        "theoryMarkdown": "### Interpretações\n\nNa lógica proposicional, uma linha da tabela atribui V ou F a cada letra. Na lógica de predicados, o equivalente é uma **interpretação**: um **domínio** (o conjunto de coisas de que se fala), um objeto para cada nome e uma **extensão** (o conjunto dos objetos que têm a propriedade) para cada predicado. ∀x F(x) é verdadeira na interpretação se todo objeto do domínio está na extensão de F; ∃x F(x), se ao menos um está.\n\nUm argumento quantificado é **válido** quando não há interpretação que torne as premissas verdadeiras e a conclusão falsa. Ao contrário da lógica proposicional, não há tabela finita que percorra todas as interpretações; mas para mostrar **invalidade** basta encontrar uma. Exemplo: de ∃x F(x) e ∃x G(x) não se segue ∃x (F(x) ∧ G(x)). Interpretação: domínio {1, 2}, F = {1}, G = {2}. As premissas são verdadeiras e a conclusão é falsa.\n\n### Regras dos quantificadores\n\n- **∀E** (eliminação do universal): de ∀x A(x), conclua A(c) para qualquer nome c.\n- **∃I** (introdução do existencial): de A(c), conclua ∃x A(x).\n- **∀I** (introdução do universal): de A(c), conclua ∀x A(x), **desde que** c não apareça em nenhuma premissa ou suposição ainda aberta. O nome funciona como um objeto «qualquer».\n- **∃E** (eliminação do existencial): de ∃x A(x), suponha A(c) com um nome **novo** c; se dessa suposição chegar a uma fórmula B que não contém c, conclua B.\n\nAs restrições impedem inferências inválidas. Sem a de ∀I, de «Sócrates é filósofo» se concluiria «todos são filósofos»; sem a de ∃E, de «alguém é filósofo» e «Sócrates é ateniense» se concluiria «algum ateniense é filósofo» por acaso de nomes.\n\n### O silogismo revisitado\n\nCom essas regras, Barbara vira uma prova: de ∀x (A(x) → M(x)) e ∀x (C(x) → A(x)), tome um c qualquer; por ∀E, A(c) → M(c) e C(c) → A(c); suponha C(c), obtenha A(c) e M(c); descarte a suposição, C(c) → M(c); como c não aparece nas premissas, por ∀I, ∀x (C(x) → M(x)).",
+        "concepts": [
+          {
+            "id": "concept.f07.interpretacao",
+            "term": "Interpretação",
+            "definitionMarkdown": "Domínio, objetos para os nomes e extensões para os predicados, que fixam a verdade das fórmulas."
+          },
+          {
+            "id": "concept.f07.dominio",
+            "term": "Domínio",
+            "definitionMarkdown": "Conjunto de objetos sobre o qual variam os quantificadores numa interpretação."
+          },
+          {
+            "id": "concept.f07.extensao",
+            "term": "Extensão",
+            "definitionMarkdown": "Conjunto dos objetos do domínio que têm a propriedade expressa por um predicado."
+          },
+          {
+            "id": "concept.f07.regras-quantificadores",
+            "term": "Regras dos quantificadores",
+            "definitionMarkdown": "Introdução e eliminação de ∀ e ∃, com restrições sobre os nomes usados."
+          }
+        ],
+        "examplesMarkdown": "- **Contraexemplo por interpretação**: «Alguns números são pares; alguns números são ímpares; logo, algum número é par e ímpar.» Domínio {1, 2}: as premissas são verdadeiras e a conclusão é falsa.\n- **Erro de ∀I**: «Este triângulo que desenhei tem os ângulos somando 180°; logo, todo triângulo tem.» Na geometria, a conclusão é legítima só se a prova não usou nada específico do triângulo desenhado: é a mesma ideia da restrição de ∀I.",
+        "reflectionQuestions": [
+          "Por que, na lógica de predicados, não há um procedimento de tabela que decida sempre a validade?",
+          "Qual é a intuição por trás da restrição de ∀I?",
+          "Que vantagem a prova de Barbara por dedução natural tem sobre a redução aristotélica, e o que se perde?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.forallx.fol",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.analiticos.a1-7",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f07.m03.u05.01",
+            "promptMarkdown": "O que é uma interpretação na lógica de predicados?",
+            "answerHintMarkdown": "Um domínio, objetos para os nomes e extensões para os predicados."
+          },
+          {
+            "id": "rp.f07.m03.u05.02",
+            "promptMarkdown": "Como se mostra que um argumento quantificado é inválido?",
+            "answerHintMarkdown": "Com uma interpretação que torna as premissas verdadeiras e a conclusão falsa."
+          },
+          {
+            "id": "rp.f07.m03.u05.03",
+            "promptMarkdown": "Qual é a restrição de ∀I?",
+            "answerHintMarkdown": "O nome não pode aparecer em premissa nem em suposição aberta."
+          },
+          {
+            "id": "rp.f07.m03.u05.04",
+            "promptMarkdown": "Qual é a restrição de ∃E?",
+            "answerHintMarkdown": "O nome da suposição deve ser novo e não aparecer na conclusão."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f07.m03.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f07.m03.u05.t01",
+            "type": "READING",
+            "title": "Estudar interpretações e regras dos quantificadores no manual",
+            "description": "Leitura das partes do forall x sobre interpretações e dedução natural na FOL.",
+            "pedagogicalObjective": "Conhecer a semântica e as regras dos quantificadores.",
+            "instructionsMarkdown": "- Estude no manual as seções sobre interpretações e sobre as regras de dedução natural para os quantificadores.\n- No caderno, faça um resumo de leitura com as quatro regras, suas restrições e um exemplo de interpretação.",
+            "estimatedMinutes": 100,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.forallx.fol"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Compreensão da semântica e das regras.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c04"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m03.u05.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Construir interpretações-contraexemplo",
+            "description": "Exercício com seis argumentos quantificados inválidos.",
+            "pedagogicalObjective": "Mostrar invalidade por interpretação.",
+            "instructionsMarkdown": "- Para seis argumentos quantificados inválidos, construa uma interpretação (domínio pequeno, extensões explícitas) que torne as premissas verdadeiras e a conclusão falsa.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 70,
+            "prerequisites": [
+              {
+                "id": "task.f07.m03.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe o estudo das interpretações."
+              }
+            ],
+            "referenceIds": [
+              "ref.forallx.fol"
+            ],
+            "completionCriteria": "Seis interpretações registradas.",
+            "expectedOutcome": "Domínio do método semântico.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m03.u05.t03",
+            "type": "LOGIC_EXERCISE",
+            "title": "Provas com quantificadores",
+            "description": "Exercício de dedução natural na FOL.",
+            "pedagogicalObjective": "Aplicar as quatro regras com as restrições.",
+            "instructionsMarkdown": "- Faça oito provas com as regras dos quantificadores, incluindo Barbara, Celarent e a passagem de ∃x ∀y R(x, y) para ∀y ∃x R(x, y).\n- Para duas tentativas inválidas que você mesmo propuser, diga qual restrição seria violada.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 120,
+            "prerequisites": [
+              {
+                "id": "task.f07.m03.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe o estudo das regras."
+              }
+            ],
+            "referenceIds": [
+              "ref.forallx.fol"
+            ],
+            "completionCriteria": "Oito provas registradas e duas violações explicadas.",
+            "expectedOutcome": "Domínio da dedução natural na FOL.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f07.m03.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação objetiva.",
+            "pedagogicalObjective": "Verificar interpretações e regras dos quantificadores.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 40,
+            "prerequisites": [
+              {
+                "id": "task.f07.m03.u05.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe as provas."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de domínio da lógica de predicados.",
+            "completionRequires": {
+              "assessmentId": "asmt.f07.m03.u05"
             },
             "competencyIds": [
               "comp.c05"

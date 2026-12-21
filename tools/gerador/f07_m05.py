@@ -22,7 +22,7 @@ As duas imitam formas válidas (o *modus ponens* e o *modus tollens*), e por iss
 
 ### Aristóteles: as refutações aparentes
 
-As *Refutações sofísticas* são o primeiro tratado sistemático sobre argumentos enganosos. Nos capítulos 4 e 5, Aristóteles divide as refutações aparentes em **dependentes da linguagem** (seis: homonímia, anfibolia, composição, divisão, acento e forma da expressão) e **independentes da linguagem** (sete: acidente, uso de uma expressão em sentido absoluto ou relativo, ignorância da refutação, consequente, petição de princípio, tomar como causa o que não é causa, e reunir várias perguntas numa só). Várias dessas categorias sobrevivem nos manuais, às vezes com o sentido mudado: a «falácia do consequente» de Aristóteles inclui a afirmação do consequente, mas não se reduz a ela.
+As *Refutações sofísticas* são o primeiro tratado sistemático sobre argumentos enganosos. Nos capítulos 4 e 5, Aristóteles divide as refutações aparentes em **dependentes da linguagem** (seis: homonímia, anfibolia, composição, divisão, acento e forma da expressão) e **independentes da linguagem** (sete: acidente, uso de uma expressão em sentido absoluto ou relativo, ignorância da refutação, consequente, petição de princípio, tomar como causa o que não é causa, e reunir várias perguntas numa só). A tradição indiana também classificou razões defeituosas: as pseudorrazões (*hetvābhāsa*) do *Nyāya-sūtra*, estudadas no módulo 6. Várias das categorias aristotélicas sobrevivem nos manuais, às vezes com o sentido mudado: a «falácia do consequente» de Aristóteles inclui a afirmação do consequente, mas não se reduz a ela.
 """,
 [("falacia","Falácia","Argumento que parece bom sem ser."),
  ("falacia-formal","Falácia formal","Defeito na forma: todo argumento com aquela forma é inválido."),
@@ -89,7 +89,7 @@ Muitos esquemas informais são razoáveis com ressalvas. Confiar no médico é u
  ("peticao-principio","Petição de princípio","Pressupor nas premissas a conclusão que se pretende provar."),
  ("ad-judicium","Argumento ad judicium","Em Locke, argumento a partir das provas tiradas da natureza das coisas.")],
 r"""
-- **Espantalho**: «Os defensores da redução da jornada querem que ninguém trabalhe.» A posição real é outra.
+- **Espantalho**, nos dois sentidos de um mesmo debate: «Os defensores da redução da jornada querem que ninguém trabalhe» e «Os críticos da redução da jornada querem que ninguém descanse». Nos dois casos, a posição real do outro lado é outra.
 - **Falso dilema**: «Ou você apoia este projeto do jeito que está, ou é contra a educação.»
 - **Apelo legítimo à autoridade**: «A comunidade de climatologistas, em grande maioria, conclui X a partir de dados publicados.» A autoridade é competente, há consenso e as razões podem ser examinadas.
 """,
@@ -135,7 +135,7 @@ L. Susan Stebbing (1885–1943) foi uma das figuras centrais da filosofia analí
 - **Pensamento enlatado** («potted thinking»): crenças resumidas em fórmulas prontas, cômodas para repetir e que dispensam o exame das razões.
 - **Analogias enganosas** e **escolhas de palavras** que fazem o ouvinte aceitar uma conclusão sem perceber.
 
-Stebbing analisa discursos de políticos de vários lados e insiste que o mesmo rigor deve ser aplicado às nossas próprias crenças. Seu alvo não é uma posição, mas o modo de pensar que dispensa razões.
+Stebbing examina jornais, propaganda e discursos de governantes britânicos da sua época, e insiste que o mesmo rigor deve ser aplicado às nossas próprias crenças. Seu alvo declarado não é uma posição, mas o modo de pensar que dispensa razões.
 
 ### Por que estudar Stebbing
 
@@ -147,7 +147,7 @@ Além do seu interesse lógico, o livro é um precursor do que hoje se chama **p
  ("analogia-enganosa","Analogia enganosa","Comparação que transfere uma conclusão entre casos que não se parecem no aspecto relevante.")],
 r"""
 - «Esse projeto é uma **farra** com o dinheiro público» e «esse projeto é um **investimento** no futuro» podem descrever a mesma despesa. Nenhuma das duas frases é, sozinha, um argumento.
-- Slogans como «Quem não deve não teme» funcionam como pensamento enlatado: resumem uma posição complexa numa fórmula que parece dispensar razões.
+- Slogans como «Sempre foi assim» ou «Isso é coisa do passado» funcionam como pensamento enlatado: resumem uma posição complexa numa fórmula que parece dispensar razões.
 """,
 ["Que slogans você repete sem ter examinado as razões?",
  "Por que Stebbing pede o mesmo rigor para as nossas próprias crenças?",
@@ -160,18 +160,18 @@ r"""
  "- Leia ao menos três capítulos do livro, incluindo o primeiro.\n- No caderno, faça um resumo de leitura com as ferramentas de análise que Stebbing usa e um exemplo de cada.",
  120,["ref.stebbing.pensar.integral"],"Resumo de leitura registrado.","Compreensão do projeto de Stebbing.",["c03","c01"],RS("READING_SUMMARY")),
  T(uid,2,"INTERPRETATION","Analisar um discurso público à maneira de Stebbing","Análise de discurso real.","Aplicar as ferramentas de Stebbing a um texto atual.",
- "- Escolha um discurso, propaganda ou editorial atual. Se possível, escolha um de que você concorda.\n- Identifique a linguagem emotiva, os slogans e as falácias, reconstrua o argumento central e avalie-o.\n- Registre no caderno como argumento.",
+ "- Escolha um discurso, propaganda ou editorial atual. Se possível, escolha um com o qual você concorda.\n- Identifique a linguagem emotiva, os slogans e as falácias, reconstrua o argumento central e avalie-o.\n- Registre no caderno como argumento.",
  80,["ref.stebbing.pensar.integral"],"Análise registrada.","Aplicação crítica e imparcial da análise lógica.",["c06","c13","c04"],RS("ARGUMENT"),pre(uid,1,"Pressupõe a leitura.")),
  T(uid,3,"LOGIC_EXERCISE","Traduzir linguagem emotiva em proposições neutras","Exercício de reescrita.","Separar avaliação e descrição.",
  "- Reescreva dez frases carregadas (de lados variados) em linguagem descritiva neutra.\n- Diga o que mudou e se a frase original continha algum argumento.\n- Registre no caderno como nota.",
  40,[],"Dez frases reescritas.","Sensibilidade à linguagem emotiva.",["c06","c04"],RS("NOTE")),
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista.","Verificar a compreensão de Stebbing e a construção de argumento.","- Faça a avaliação depois das atividades.",50,[],"Avaliação da unidade enviada.","Evidência de análise crítica e argumentação.",["c06","c13"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a análise do discurso."))])
 a03=A(uid,"Avaliação — Stebbing e o pensamento crítico",[
- SC(uid,1,"*Thinking to Some Purpose* (1939) tem como alvo principal:",["Uma ideologia política específica","O modo de pensar que dispensa razões, em qualquer lado","A lógica formal matemática","A religião"],"b","Stebbing analisa discursos de vários lados e pede rigor também com as próprias crenças.",["c03"],("INTERPRETATION",)),
+ SC(uid,1,"*Thinking to Some Purpose* (1939) tem como alvo principal:",["Uma ideologia política específica","O modo de pensar que dispensa razões","A lógica formal matemática","A religião"],"b","Seu alvo declarado é o pensamento que dispensa razões; ela pede rigor também com as próprias crenças.",["c03"],("INTERPRETATION",)),
  FI(uid,2,"«Esse plano é uma farra irresponsável.» Como argumento contra o plano, o que falta?",["Nada; é um argumento completo","Razões: a frase só exprime reprovação com linguagem emotiva","Uma conclusão","Uma autoridade"],"b","Linguagem emotiva não substitui razões.",["c06"]),
  TF(uid,3,"Para Stebbing, o rigor crítico deve ser aplicado também às crenças com que concordamos.",True,"É um ponto central do livro.",["c13"],("CRITICAL_ANALYSIS",)),
  DQ(uid,4,"ARGUMENT_CONSTRUCTION","Construa um argumento sobre a tese de Stebbing de que a democracia depende da capacidade dos cidadãos de pensar com clareza. Você pode defendê-la, criticá-la ou qualificá-la. Use um exemplo concreto, apresente a objeção mais forte e responda a ela.",
-  ["Reconstrói com fidelidade a tese de Stebbing.","Apresenta premissas explícitas e um exemplo pertinente.","Apresenta e responde a uma objeção relevante (por exemplo, sobre o papel das instituições ou das emoções na política).","Mantém a análise imparcial quanto a partidos e ideologias."],
-  "rub.argumento","Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",["c13","c05","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION"))],rubric="rub.argumento")
+  ["Reconstrói com fidelidade a tese de Stebbing.","Apresenta premissas explícitas e um exemplo pertinente.","Apresenta e responde a uma objeção relevante (por exemplo, sobre o papel das instituições ou das emoções na política).","Apoia em evidências os juízos sobre atores políticos; filiação partidária ou ideológica não é tratada como razão."],
+  "rub.argumento","Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",["c13","c05","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento")
 dump('disciplines/F07/modules/m05.json',M("f07",5,"Falácias e argumentação na vida pública","Falácias formais e informais, a classificação das *Refutações sofísticas*, os quatro argumentos de Locke e a lógica aplicada de Susan Stebbing aos discursos públicos.",[u01,u02,u03]))
 json.dump([a01,a02,a03],open('/home/user/gen/asm_f07_m05.json','w'),ensure_ascii=False)

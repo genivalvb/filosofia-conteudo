@@ -18,11 +18,11 @@ Até aqui, usamos sistemas dedutivos para provar conclusões. A **metalógica** 
 - Um sistema é **correto** (*sound*) quando tudo o que ele prova é consequência semântica: se Γ ⊢ φ, então Γ ⊨ φ. O sistema não «prova demais».
 - Um sistema é **completo** quando prova toda consequência semântica: se Γ ⊨ φ, então Γ ⊢ φ. O sistema não «prova de menos».
 
-O sistema de dedução natural estudado no módulo 2 é correto e completo para a lógica proposicional. Para a lógica de primeira ordem, Kurt Gödel provou a completude de um sistema de axiomas na sua tese de doutorado, publicada em 1930 («Die Vollständigkeit der Axiome des logischen Funktionenkalküls»). O resultado garante que as regras capturam exatamente a validade de primeira ordem.
+O sistema de dedução natural estudado no módulo 2 é correto e completo para a lógica proposicional. Para a lógica de primeira ordem, Kurt Gödel provou a completude de um sistema de axiomas na sua tese de doutorado (1929), publicada em versão revista em 1930 («Die Vollständigkeit der Axiome des logischen Funktionenkalküls»). O resultado garante que as regras capturam exatamente a validade de primeira ordem.
 
 ### Completude e incompletude
 
-Não confunda esse teorema com os **teoremas de incompletude** do mesmo Gödel (1931), que tratam de outra coisa: teorias aritméticas suficientemente fortes e consistentes deixam sem decisão alguma sentença da sua linguagem. A completude de 1930 é sobre a **lógica**; a incompletude de 1931 é sobre **teorias** formuladas nela.
+Não confunda esse teorema com os **teoremas de incompletude** do mesmo Gödel (1931), que tratam de outra coisa: teorias aritméticas consistentes, efetivamente axiomatizadas (isto é, cujos axiomas podem ser reconhecidos por um procedimento mecânico) e suficientemente fortes deixam sem decisão alguma sentença da sua linguagem. A condição de axiomatização efetiva é essencial: o conjunto de todas as verdades aritméticas é consistente e completo, mas não é efetivamente axiomatizável. A completude de 1930 é sobre a **lógica**; a incompletude de 1931 é sobre **teorias** formuladas nela.
 
 ### Completude funcional
 
@@ -116,7 +116,7 @@ a02=A(uid,"Avaliação — Lógica modal e a batalha naval",[
  SC(uid,4,"Sobre a interpretação do cap. 9, é correto dizer que:",["Há consenso de que Aristóteles nega a bivalência","Há consenso de que ele a mantém","As duas leituras principais têm defensores sérios","O capítulo não trata do futuro"],"c","O debate continua.",["c03","c06"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"ARGUMENT_CONSTRUCTION","Construa um argumento sobre a questão: se hoje já é verdade que algo acontecerá amanhã, ele acontecerá necessariamente? Use a distinção entre necessidade da consequência e do consequente, apresente a objeção mais forte e responda a ela.",
   ["Reconstrói o argumento fatalista com fidelidade.","Usa corretamente a distinção entre □(P → Q) e P → □Q, ou entre □(P ∨ ¬P) e □P ∨ □¬P.","Apresenta premissas explícitas para a posição defendida.","Apresenta e responde a uma objeção relevante."],
-  "rub.argumento","Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",["c05","c13","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION"))],rubric="rub.argumento")
+  "rub.argumento","Qualquer posição pode obter o nível máximo; avalia-se o raciocínio.",["c05","c13","c12"],("ARGUMENTATION","CRITICAL_ANALYSIS"))],rubric="rub.argumento")
 # ---------- u03
 uid=MOD+".u03"
 u03=U(MOD,3,"Necessidade, mundos possíveis e identidade: de Leibniz a Ruth Barcan Marcus",2,
@@ -126,7 +126,7 @@ u03=U(MOD,3,"Necessidade, mundos possíveis e identidade: de Leibniz a Ruth Barc
 r"""
 ### Leibniz: dois princípios, duas verdades
 
-Na *Monadologia* (1714), Leibniz diz que nossos raciocínios se fundam em dois grandes princípios: o **de contradição**, pelo qual julgamos falso o que envolve contradição, e o **de razão suficiente**, pelo qual nenhum fato é verdadeiro sem uma razão suficiente para ser assim e não de outro modo (§§ 31–32). Há, correspondentemente, duas espécies de verdades (§ 33): as **de razão**, necessárias, cujo oposto é impossível, e as **de fato**, contingentes, cujo oposto é possível. As verdades necessárias podem ser analisadas até as primitivas (§ 35); as contingentes exigem uma razão suficiente que está fora da série das coisas contingentes (§ 36 e seguintes).
+Na *Monadologia* (1714), Leibniz diz que nossos raciocínios se fundam em dois grandes princípios: o **de contradição**, pelo qual julgamos falso o que envolve contradição, e o **de razão suficiente**, pelo qual nenhum fato é verdadeiro sem uma razão suficiente para ser assim e não de outro modo (§§ 31–32). Há, correspondentemente, duas espécies de verdades (§ 33): as **de razão**, necessárias, cujo oposto é impossível, e as **de fato**, contingentes, cujo oposto é possível. As verdades necessárias podem ser analisadas em ideias e verdades mais simples até chegar às primitivas (§ 33), que não precisam de prova (§ 35); as contingentes exigem uma razão suficiente que está fora da série das coisas contingentes (§ 36 e seguintes).
 
 No § 53, Leibniz afirma que há uma infinidade de universos possíveis nas ideias de Deus e que só um pode existir, de modo que é preciso uma razão suficiente para a escolha. A semântica modal do século XX, que interpreta □ como verdade em todos os mundos possíveis, retoma a imagem leibniziana, embora sem o seu quadro teológico; a filiação é mais inspiração que doutrina.
 
@@ -141,9 +141,9 @@ Ruth Barcan Marcus (1921–2012) foi uma das criadoras da lógica modal quantifi
  ("nomes-etiquetas","Nomes como etiquetas","Concepção de Barcan Marcus dos nomes próprios como referência direta, sem descrição.")],
 r"""
 - «2 + 2 = 4» é verdade de razão; «Leibniz nasceu em Leipzig» é verdade de fato: poderia ter sido diferente.
-- «Héspero é Fósforo»: os dois nomes designam o planeta Vênus. Se forem etiquetas, a identidade é necessária, embora tenha sido descoberta pela observação.
+- «Héspero é Fósforo»: os dois nomes designam o planeta Vênus. Se forem etiquetas, a identidade é necessária, segundo a tese de Barcan Marcus. A ideia de que ela seria, ao mesmo tempo, necessária e descoberta pela observação (necessária *a posteriori*) não está no artigo de 1961: foi desenvolvida depois por Saul Kripke, numa leitura influente e contestada.
 """,
-["Toda verdade necessária é conhecida *a priori*? O exemplo de Héspero e Fósforo ajuda a pensar?",
+["Segundo a leitura de Kripke, «Héspero é Fósforo» seria necessária e conhecida pela observação. Você aceita essa separação entre necessidade e aprioridade? Por quê?",
  "Que papel o princípio de razão suficiente desempenha na explicação das verdades de fato?",
  "Por que a imagem dos mundos possíveis é útil para a lógica, mesmo sem o quadro teológico de Leibniz?"],
 [("ref.leibniz.monadologia.31-53","REQUIRED","INTERMEDIARIA"),("ref.barcan.modalidades.integral","REQUIRED","AVANCADA")],
@@ -166,6 +166,6 @@ a03=A(uid,"Avaliação — Necessidade e identidade",[
  SC(uid,2,"O princípio de razão suficiente diz que:",["Tudo o que é possível existe","Nenhum fato é verdadeiro sem uma razão suficiente para ser assim e não de outro modo","Toda verdade é necessária","O que é contraditório é verdadeiro"],"b","§ 32.",["c03"],("KNOWLEDGE",)),
  TF(uid,3,"Segundo Barcan Marcus (1961), se «a = b» é verdadeira com dois nomes próprios genuínos, ela é necessariamente verdadeira.",True,"É a tese da necessidade da identidade.",["c03","c05"],("KNOWLEDGE",)),
  SC(uid,4,"Na concepção de Barcan Marcus, um nome próprio funciona como:",["Uma descrição abreviada","Uma etiqueta que se refere diretamente ao objeto","Um predicado","Um quantificador"],"b","Nomes como etiquetas.",["c03"],("INTERPRETATION",)),
- SC(uid,5,"«Héspero é Fósforo» foi descoberta pela observação. Se os nomes são etiquetas, o caso sugere que:",["Toda verdade necessária é conhecida a priori","Uma verdade necessária pode ser descoberta empiricamente","A identidade é contingente","Os nomes não têm referência"],"b","Necessidade e aprioridade se separam.",["c06","c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ SC(uid,5,"Segundo a leitura influente (e contestada) que Saul Kripke desenvolveu depois de Barcan Marcus, o caso «Héspero é Fósforo» mostraria que:",["Toda verdade necessária é conhecida a priori","Uma verdade necessária pode ser descoberta empiricamente","A identidade é contingente","Os nomes não têm referência"],"b","Para Kripke, necessidade e aprioridade se separam. A questão pede a tese dessa leitura, não a adesão a ela; a tese não está no artigo de 1961.",["c06","c05"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F07/modules/m07.json',M("f07",7,"Metalógica e lógica modal","Correção e completude, o teorema de Gödel de 1930, os operadores modais, a batalha naval de *Da interpretação* 9, Leibniz e os mundos possíveis, e a tese da necessidade da identidade de Ruth Barcan Marcus.",[u01,u02,u03]))
 json.dump([a01,a02,a03],open('/home/user/gen/asm_f07_m07.json','w'),ensure_ascii=False)

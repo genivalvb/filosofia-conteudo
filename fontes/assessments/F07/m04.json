@@ -111,7 +111,7 @@
         {
           "id": "q.f07.m04.u01.004",
           "type": "FALLACY_IDENTIFICATION",
-          "promptMarkdown": "«A teoria da evolução não é provada, porque não se deduz logicamente das observações; logo, é só uma opinião.» Qual é o problema principal?",
+          "promptMarkdown": "«A teoria da tectônica de placas não é provada, porque não se deduz logicamente das observações; logo, é só uma opinião.» Qual é o problema principal?",
           "options": [
             {
               "id": "a",
@@ -158,8 +158,7 @@
           "explanationMarkdown": "As duas posições podem obter o nível máximo; avalia-se o raciocínio, não a conclusão.",
           "dimensions": [
             "ARGUMENTATION",
-            "CRITICAL_ANALYSIS",
-            "INTELLECTUAL_PRODUCTION"
+            "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c05",
@@ -462,7 +461,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Para Peirce, a hipótese é a inferência mais forte das três.",
           "answerKey": false,
-          "explanationMarkdown": "Ele a considera a mais fraca, embora seja a que introduz ideias novas.",
+          "explanationMarkdown": "Em 1878, Peirce a considera um tipo fraco de argumento. A tese de que a abdução é a única operação que introduz ideias novas vem de escritos posteriores.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -691,7 +690,7 @@
         {
           "id": "q.f07.m04.u04.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Um sistema com 99% de acerto procura 10 suspeitos numa multidão de 100.000 pessoas. O que esperar?",
+          "promptMarkdown": "Um sistema reconhece 99% dos procurados e dá alarme falso em 1% dos inocentes. Ele procura 10 suspeitos numa multidão de 100.000 pessoas. O que esperar?",
           "options": [
             {
               "id": "a",
