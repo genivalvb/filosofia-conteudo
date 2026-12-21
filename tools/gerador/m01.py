@@ -9,7 +9,7 @@ u01=U(MOD,1,"O espanto e a pergunta filosófica",1,
 r"""
 ### De onde vem a palavra
 
-«Filosofia» vem do grego *philosophía*, formada de *phílos* (amigo, quem ama) e *sophía* (sabedoria). Ao pé da letra, filósofo é quem ama a sabedoria, e não quem já a possui. Diógenes Laércio, que escreveu uma história dos filósofos gregos séculos depois deles, relata que Pitágoras teria sido o primeiro a se chamar «filósofo», porque ninguém é sábio senão o deus. Diógenes atribui o relato a Heraclides Pôntico, e os historiadores não o tomam como fato seguro. O que importa para nós é a ideia que ela guarda: a filosofia começa pela consciência de não saber.
+«Filosofia» vem do grego *philosophía*, formada de *phílos* (amigo, quem ama) e *sophía* (sabedoria). Ao pé da letra, filósofo é quem ama a sabedoria, e não quem já a possui. Diógenes Laércio, que escreveu uma história dos filósofos gregos séculos depois deles, relata que Pitágoras teria sido o primeiro a se chamar «filósofo», porque ninguém é sábio senão o deus. Diógenes atribui o relato a Heraclides Pôntico, e os historiadores não o tomam como fato seguro. O que importa para nós é a ideia que ele guarda: a filosofia começa pela consciência de não saber.
 
 ### O espanto
 

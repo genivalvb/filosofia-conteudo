@@ -31,7 +31,7 @@ rubs.append({"id":"rub."+r,"title":"Rubrica de construção de argumento","appli
  crit(r,"ligacao","Ligação lógica","A conclusão decorre das premissas ou é fortemente apoiada por elas.","ARGUMENTATION",[
   "A conclusão não tem relação clara com as premissas.",
   "Há relação, mas a conclusão afirma mais do que as premissas permitem.",
-  "A conclusão decorre das premissas, sem passos faltando.",
+  "A conclusão decorre das premissas ou é apoiada por elas na força pretendida, sem passos faltando.",
   "Além do nível 3, a resposta deixa claro, em qualquer vocabulário metodológico, a força pretendida para a conclusão e não afirma mais do que as premissas sustentam, usando para isso ao menos um elemento que não está no material da unidade (por exemplo, um caso-limite ou uma distinção)."]),
  crit(r,"objecao","Objeção e resposta","O argumento enfrenta ao menos uma objeção.","CRITICAL_ANALYSIS",[
   "Nenhuma objeção é considerada.",
@@ -44,17 +44,17 @@ rubs.append({"id":"rub."+r,"title":"Rubrica de comparação entre autores e trad
   "Não há problema comum identificado; as posições são apenas descritas lado a lado.",
   "Um problema comum é nomeado, mas uma das posições não trata dele nos textos indicados.",
   "O problema comum é formulado e mostrado nos textos das duas posições.",
-  "Além do nível 3, a resposta indica em que medida o problema é formulado de modo diferente em cada uma."]),
+  "Além do nível 3, a resposta indica em que medida o problema é formulado de modo diferente em cada uma, com ao menos um elemento verificável que não está no material da unidade (outra passagem, fonte ou distinção)."]),
  crit(r,"fidelidade","Fidelidade às duas posições","Cada posição é apresentada como seus textos a sustentam.","INTERPRETATION",[
   "Uma das posições é apresentada de forma que seus textos não sustentam.",
   "As duas aparecem, mas uma delas é apresentada de forma vaga ou só por rótulos.",
   "As duas posições são apresentadas com apoio nos textos indicados.",
-  "Além do nível 3, cada posição é apresentada na sua versão mais forte, com o contexto em que foi formulada."]),
+  "Além do nível 3, cada posição é apresentada na sua versão mais forte, com o contexto em que foi formulada, usando ao menos um elemento verificável que não está no material da unidade."]),
  crit(r,"analise","Semelhanças e diferenças","A comparação aponta semelhanças e diferenças que importam para o problema.","CRITICAL_ANALYSIS",[
   "Só aparecem semelhanças ou só diferenças, sem relação com o problema.",
   "Aparecem semelhanças e diferenças, mas não se diz por que importam.",
   "Ao menos uma semelhança e uma diferença relevantes são explicadas.",
-  "Além do nível 3, a resposta evita tratar uma tradição como medida da outra e diz o que cada uma permite ver que a outra não vê."])]})
+  "Além do nível 3, a resposta evita tratar uma tradição como medida da outra e diz o que cada uma permite ver que a outra não vê, com ao menos um elemento verificável que não está no material da unidade."])]})
 r="ensaio-geral"
 E=[("correcao","Correção conceitual","KNOWLEDGE",["Algum conceito central é usado com sentido diferente do da obra estudada, sem sinalizar a mudança de sentido","Os conceitos centrais aparecem com o sentido certo, mas ao menos um é usado sem definição ou com imprecisão que muda o argumento","Cada conceito central é definido ou caracterizado na primeira ocorrência, de forma compatível com a obra","Além do nível 3, o texto distingue explicitamente ao menos um par de conceitos vizinhos que costumam ser confundidos"]),
 ("historia","Compreensão histórica","INTERPRETATION",["Atribui ao autor uma tese que a obra indicada não sustenta","Atribuições corretas, mas sem indicar obra ou contexto","Cada atribuição indica a obra e, quando relevante, o contexto do debate","Além do nível 3, usa localizadores (livro, capítulo, seção) e mostra como o contexto altera a leitura do argumento"]),
