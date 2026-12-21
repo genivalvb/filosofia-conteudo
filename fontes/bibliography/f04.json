@@ -308,6 +308,67 @@
       "notes": "A autoria é disputada: parte dos estudiosos a atribui a Giusto d’Urbino, missionário do século XIX."
     },
     {
+      "id": "book.wang.daxuewen",
+      "authors": [
+        "Wang Yangming"
+      ],
+      "titlePt": "Questões sobre o Grande Aprendizado",
+      "titleOriginal": "Daxue wen",
+      "originalLanguage": "chinês clássico",
+      "originalDate": "c. 1527",
+      "workType": "OBRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Chinesa (neoconfucionismo)",
+      "region": "CHN",
+      "period": "Dinastia Ming"
+    },
+    {
+      "id": "book.mulla.trono",
+      "authors": [
+        "Mullā Ṣadrā"
+      ],
+      "titlePt": "A sabedoria do trono",
+      "titleOriginal": "al-Ḥikma al-ʿarshiyya",
+      "originalLanguage": "árabe",
+      "originalDate": "séc. XVII",
+      "workType": "TRATADO",
+      "sourceType": "PRIMARY",
+      "tradition": "Islâmica (escola de Isfahan)",
+      "region": "IJB",
+      "period": "Período safávida"
+    },
+    {
+      "id": "book.walda.hatata",
+      "authors": [
+        "Walda Heywat (autoria debatida)"
+      ],
+      "titlePt": "Hatata de Walda Heywat",
+      "titleOriginal": "Ḥatäta Wäldä Ḥəywät",
+      "originalLanguage": "ge’ez",
+      "originalDate": "séc. XVII ou posterior (datação e autoria debatidas)",
+      "workType": "TRATADO",
+      "sourceType": "PRIMARY",
+      "tradition": "Etíope",
+      "region": "AFR",
+      "period": "Século XVII",
+      "notes": "A disputa de autoria da Hatata de Zera Yacob alcança também este texto."
+    },
+    {
+      "id": "book.sorjuana.sueno",
+      "authors": [
+        "Sor Juana Inés de la Cruz"
+      ],
+      "titlePt": "Primeiro sonho",
+      "titleOriginal": "Primero sueño",
+      "originalLanguage": "espanhol",
+      "originalDate": "1692",
+      "workType": "OBRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Nova Espanha",
+      "region": "LAT",
+      "period": "Século XVII"
+    },
+    {
       "id": "book.mulla.mashair",
       "authors": [
         "Mullā Ṣadrā"
@@ -431,6 +492,22 @@
       "region": "OUT",
       "period": "Século XXI",
       "notes": "https://plato.stanford.edu/entries/wang-yangming/"
+    },
+    {
+      "id": "book.morris.throne",
+      "authors": [
+        "James Winston Morris"
+      ],
+      "titlePt": "A sabedoria do trono: introdução à filosofia de Mulla Sadra (título traduzido literalmente)",
+      "titleOriginal": "The Wisdom of the Throne: An Introduction to the Philosophy of Mulla Sadra",
+      "originalLanguage": "inglês",
+      "originalDate": "1981",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Historiografia da filosofia moderna",
+      "region": "OUT",
+      "period": "Século XXI",
+      "notes": "Princeton University Press; dados conferidos em catálogo de biblioteca pela web (2026-12-21)"
     }
   ],
   "editions": [],
@@ -826,6 +903,58 @@
       }
     },
     {
+      "id": "ref.wang.daxuewen.um-corpo",
+      "bookId": "book.wang.daxuewen",
+      "locator": "primeira pergunta e resposta",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "A conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.mulla.trono.alma",
+      "bookId": "book.mulla.trono",
+      "locator": "partes sobre a alma e o retorno (divisões a conferir em edição)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "A conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.walda.hatata.etica",
+      "bookId": "book.walda.hatata",
+      "locator": "capítulos sobre trabalho, convivência e educação (numeração a conferir em edição)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "A conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sorjuana.sueno.integral",
+      "bookId": "book.sorjuana.sueno",
+      "locator": "poema inteiro",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "A conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
       "id": "ref.mulla.mashair.existencia",
       "bookId": "book.mulla.mashair",
       "locator": "capítulos iniciais sobre a realidade da existência (numeração a conferir)",
@@ -959,6 +1088,19 @@
       "id": "ref.sep.wang.sel",
       "bookId": "book.sep.wang",
       "locator": "verbete inteiro",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Existência conferida em catálogos e páginas de editora pela web (2026-12-21); trecho específico não conferido",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.morris.throne.sel",
+      "bookId": "book.morris.throne",
+      "locator": "introdução",
       "sourceType": "SECONDARY",
       "verification": {
         "status": "PARTIAL",

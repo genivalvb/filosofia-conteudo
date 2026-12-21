@@ -150,7 +150,7 @@ Se não há influxo, o acordo entre o que se passa em mônadas diferentes vem de
  ("harmonia-preestabelecida","Harmonia preestabelecida","Acordo entre as substâncias sem causalidade entre elas.")],
 "- Dois relógios ajustados de antemão marcam a mesma hora sem um agir no outro: imagem que o próprio Leibniz usa nos textos sobre o seu «sistema novo».",
 ["O que se ganha ao negar a causalidade entre substâncias?","Pode haver percepção sem consciência?"],
-["ref.leibniz.monadologia.1-30"],["ref.spinoza.etica.1"],None,
+["ref.leibniz.monadologia.1-30"],["ref.spinoza.etica.1","ref.descartes.meditacoes.m6"],None,
 [("O que é uma mônada?","Substância simples sem partes."),("Como se explica o acordo entre mônadas?","Pela harmonia preestabelecida.")],
 "Leia os §§ 1 a 30, 49 a 52 e 78 a 81 da Monadologia.",
 ("COMPARISON","Comparar três metafísicas","- Compare Descartes, Spinoza e Leibniz quanto ao número e à natureza das substâncias.",["c07","c04"]),

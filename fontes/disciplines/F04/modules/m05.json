@@ -319,7 +319,7 @@
             "title": "Ler a fonte: Mullā Ṣadrā: a primazia da existência",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia, numa tradução do Kitāb al-mashāʿir, os capítulos iniciais sobre a realidade da existência; consulte o verbete como guia.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia, numa tradução do Kitāb al-mashāʿir, os capítulos iniciais sobre a realidade da existência.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -541,7 +541,7 @@
             "title": "Ler a fonte: Zera Yacob: a razão diante das crenças",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Numa tradução, leia os capítulos em que o narrador compara as religiões reveladas e formula o critério da razão e da ordem da criação (numeração a conferir), e a introdução do volume de estudos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Numa tradução, leia os capítulos em que o narrador compara as religiões reveladas e formula o critério da razão e da ordem da criação (numeração a conferir).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -726,6 +726,11 @@
             "referenceId": "ref.astell.proposal.1",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.pizan.cidade.1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
           }
         ],
         "reviewPrompts": [
@@ -789,7 +794,8 @@
             ],
             "referenceIds": [
               "ref.sorjuana.resposta.integral",
-              "ref.astell.proposal.1"
+              "ref.astell.proposal.1",
+              "ref.pizan.cidade.1-1"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -857,6 +863,798 @@
             "expectedOutcome": "Evidência de compreensão.",
             "completionRequires": {
               "assessmentId": "asmt.f04.m05.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m05.u05",
+        "title": "Wang Yangming: um só corpo com todas as coisas",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Expor o argumento da criança à beira do poço nas *Questões sobre o Grande Aprendizado*.",
+          "Explicar a ideia de formar um só corpo com o mundo.",
+          "Avaliar o alcance do argumento."
+        ],
+        "theoryMarkdown": "### Um texto tardio\n\nAs *Questões sobre o Grande Aprendizado* (*Daxue wen*) são um texto breve, do fim da vida de Wang, em forma de perguntas e respostas sobre a abertura do clássico confuciano *Grande Aprendizado*.\n\n### O argumento\n\nA grande pessoa considera o céu, a terra e todas as coisas como **um só corpo**. A prova oferecida parte de reações: diante de uma criança prestes a cair num poço, o alarme e a compaixão surgem (exemplo vindo de Mêncio, F01). Wang estende o raciocínio a aves e animais em sofrimento, a plantas quebradas e até a telhas e pedras estilhaçadas: em cada caso há um pesar, sinal de um vínculo.\n\n### O obstáculo\n\nSe quase todos agem como se os outros fossem estranhos, é porque os desejos egoístas encobrem essa ligação. Cultivar-se é retirar o que encobre, não adquirir algo de fora.\n\n### Questão\n\nO pesar por uma pedra quebrada tem o mesmo peso que o pesar por uma criança? Wang admite ordem e graus no cuidado; como justificá-los é matéria de discussão.",
+        "concepts": [
+          {
+            "id": "concept.f04.um-so-corpo",
+            "term": "Um só corpo",
+            "definitionMarkdown": "Vínculo entre a pessoa e todas as coisas, mostrado por reações de compaixão e pesar."
+          },
+          {
+            "id": "concept.f04.obscurecimento",
+            "term": "Obscurecimento pelo egoísmo",
+            "definitionMarkdown": "Os desejos egoístas encobrem a ligação sem destruí-la."
+          }
+        ],
+        "examplesMarkdown": "- O mal-estar ao ver uma árvore derrubada sem motivo: para Wang, é indício do mesmo vínculo.",
+        "reflectionQuestions": [
+          "Uma reação espontânea prova um vínculo?",
+          "Cuidar de todos é compatível com cuidar mais de alguns?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.wang.daxuewen.um-corpo",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mengzi.2a6-6a",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m05.u05.01",
+            "promptMarkdown": "Que casos Wang encadeia?",
+            "answerHintMarkdown": "Criança, animais, plantas, telhas e pedras."
+          },
+          {
+            "id": "rp.f04.m05.u05.02",
+            "promptMarkdown": "O que impede perceber o vínculo?",
+            "answerHintMarkdown": "Os desejos egoístas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m05.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m05.u05.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Wang Yangming: um só corpo com todas as coisas",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Numa tradução das Questões sobre o Grande Aprendizado, leia a primeira pergunta e sua resposta.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.wang.daxuewen.um-corpo"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u05.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento da compaixão",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva premissas e conclusão do argumento e aponte a premissa mais discutível.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.wang.daxuewen.um-corpo",
+              "ref.mengzi.2a6-6a"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u05.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como é um texto de perguntas e respostas, diga o que a pergunta supõe e como a resposta a desloca.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.wang.daxuewen.um-corpo"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u05.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m05.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m05.u06",
+        "title": "Mullā Ṣadrā: a alma e o conhecer",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar que a alma nasce com o corpo e subsiste como espiritual.",
+          "Explicar a união do que conhece com o conhecido.",
+          "Contrastar com Ibn Sīnā."
+        ],
+        "theoryMarkdown": "### A sabedoria do trono\n\n*A sabedoria do trono* (*al-Ḥikma al-ʿarshiyya*) é uma obra condensada de Ṣadrā sobre Deus, a alma e o retorno. Foi estudada e traduzida para o inglês por James Winston Morris.\n\n### A alma\n\nCom o movimento substancial (unidade 2), a alma não é uma substância pronta unida de fora a um corpo. Ela é **corpórea em sua origem e espiritual em sua subsistência**: forma-se no processo da matéria e se eleva a graus mais intensos de existência.\n\nPara Ibn Sīnā, a alma racional é imaterial desde que começa a existir, e o exemplo do homem suspenso (F03) visava a mostrar que ela se percebe sem o corpo.\n\n### Conhecer\n\nṢadrā sustenta a **união do que intelige e do inteligido**: conhecer não é acrescentar uma figura a um sujeito que continua o mesmo, mas passar a existir de modo mais intenso. Ibn Sīnā recusava essa união.\n\n### Questão\n\nSe quem conhece se transforma no que conhece, o que garante que continue sendo a mesma pessoa?",
+        "concepts": [
+          {
+            "id": "concept.f04.alma-origem",
+            "term": "Origem corpórea, subsistência espiritual",
+            "definitionMarkdown": "A alma se forma com o corpo e se eleva a um modo espiritual de existir."
+          },
+          {
+            "id": "concept.f04.uniao-inteligente-inteligido",
+            "term": "União do que intelige e do inteligido",
+            "definitionMarkdown": "Conhecer é uma transformação no modo de existir de quem conhece."
+          }
+        ],
+        "examplesMarkdown": "- Aprender uma língua não é só guardar palavras: muda o que se consegue perceber. A analogia é nossa, e tem limites.",
+        "reflectionQuestions": [
+          "O que muda em quem aprende?",
+          "A alma pode ter começo no corpo e não ter fim com ele?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mulla.trono.alma",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.avicena.nafs.1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.morris.throne.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m05.u06.01",
+            "promptMarkdown": "Como Ṣadrā descreve a origem da alma?",
+            "answerHintMarkdown": "Corpórea na origem, espiritual na subsistência."
+          },
+          {
+            "id": "rp.f04.m05.u06.02",
+            "promptMarkdown": "O que é conhecer, nessa teoria?",
+            "answerHintMarkdown": "Uma união que transforma quem conhece."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m05.u06"
+        ],
+        "sequence": 6,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m05.u06.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Mullā Ṣadrā: a alma e o conhecer",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Numa tradução de A sabedoria do trono, leia as partes sobre a alma e o retorno (divisões a conferir).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mulla.trono.alma"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u06.t02",
+            "type": "COMPARISON",
+            "title": "Comparar Ṣadrā e Ibn Sīnā sobre a alma",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare origem, imaterialidade e modo de conhecer.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mulla.trono.alma",
+              "ref.avicena.nafs.1-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u06.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mulla.trono.alma"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u06.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u06.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.morris.throne.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u06.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u06.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m05.u06"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m05.u07",
+        "title": "Walda Heywat: razão e vida comum",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Situar a segunda *Hatata*.",
+          "Expor a ética do trabalho, da convivência e da educação.",
+          "Manter a ressalva sobre a autoria."
+        ],
+        "theoryMarkdown": "### A segunda investigação\n\nAo lado da *Hatata* de Zera Yacob transmitiu-se outra, atribuída a **Walda Heywat**, apresentado como seu discípulo. A disputa sobre a origem dos textos (unidade 3) alcança também este: quem atribui o primeiro a Giusto d'Urbino põe em causa o segundo.\n\n### O que muda\n\nA segunda obra se volta mais para o **ensino prático**: como viver, trabalhar, casar, educar, tratar os outros. Retoma o critério da razão dada pelo Criador e o aplica à conduta.\n\n### Trabalho e convivência\n\nValoriza o trabalho das próprias mãos e a ajuda mútua, e recusa uma santidade que despreze o que a ordem da criação pede.\n\n### Questão\n\nUm critério formulado para julgar crenças rivais basta para orientar a vida diária? O que ele decide, e o que deixa ao costume?",
+        "concepts": [
+          {
+            "id": "concept.f04.etica-hatata",
+            "term": "Ética prática da segunda Hatata",
+            "definitionMarkdown": "Aplicação do critério da razão ao trabalho, à família e à educação."
+          },
+          {
+            "id": "concept.f04.trabalho-ajuda",
+            "term": "Trabalho e ajuda mútua",
+            "definitionMarkdown": "Deveres para consigo e com os outros ligados à ordem da criação."
+          }
+        ],
+        "examplesMarkdown": "- Quem deixa de trabalhar para rezar e vive do trabalho alheio: o texto pede que se examine se isso é razoável.",
+        "reflectionQuestions": [
+          "A razão basta para orientar a conduta?",
+          "O que um discípulo acrescenta a um mestre?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.walda.hatata.etica",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.yacob.hatata.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.cantor.yacob.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m05.u07.01",
+            "promptMarkdown": "A quem se atribui a segunda Hatata?",
+            "answerHintMarkdown": "A Walda Heywat, apresentado como discípulo de Zera Yacob."
+          },
+          {
+            "id": "rp.f04.m05.u07.02",
+            "promptMarkdown": "Qual é o seu foco?",
+            "answerHintMarkdown": "A conduta: trabalho, família, educação."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m05.u07"
+        ],
+        "sequence": 7,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m05.u07.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Walda Heywat: razão e vida comum",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Numa tradução da Hatata de Walda Heywat, leia os capítulos sobre o trabalho, a convivência e a educação (numeração a conferir).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.walda.hatata.etica"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u07.t02",
+            "type": "REFLECTION",
+            "title": "Examinar um preceito pela razão",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escolha um preceito de conduta, examine-o pelo critério do texto e diga o que o critério não decide.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u07.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.walda.hatata.etica",
+              "ref.yacob.hatata.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u07.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como é um texto de instrução, diga a quem se dirige e que conduta recomenda.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u07.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.walda.hatata.etica"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u07.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u07.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.cantor.yacob.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u07.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u07.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m05.u07"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f04.m05.u08",
+        "title": "Sor Juana: o sonho do conhecimento",
+        "level": 2,
+        "estimatedMinutes": 335,
+        "learningObjectives": [
+          "Apresentar o percurso do *Primeiro sonho*.",
+          "Explicar as duas vias de conhecimento que o poema ensaia.",
+          "Relacionar poema e reflexão filosófica sem reduzir um à outra."
+        ],
+        "theoryMarkdown": "### Um poema sobre conhecer\n\nO *Primeiro sonho* é um longo poema em silva, publicado em 1692. Enquanto o corpo dorme, a alma se eleva e tenta compreender a criação inteira.\n\n### Duas vias\n\nPrimeiro busca abarcar tudo **de uma só vez**, numa intuição, e fica ofuscada pela multidão das coisas. Recua e tenta subir **passo a passo**, ordenando os seres por categorias, do mineral ao humano; também aí hesita: como entender o todo se uma fonte ou uma flor já excedem o entendimento?\n\n### A audácia\n\nA figura de Faetonte, que ousou conduzir o carro do Sol e caiu, aparece como exemplo que assusta e ao mesmo tempo atrai. O dia chega e o corpo desperta sem que a pergunta se feche.\n\n### Ler\n\nHá quem leia o poema como confissão do fracasso do saber e quem o leia como afirmação do desejo de saber apesar do limite. A linguagem poética é parte do que se diz.",
+        "concepts": [
+          {
+            "id": "concept.f04.intuicao-discurso",
+            "term": "Intuição e discurso",
+            "definitionMarkdown": "Conhecer de uma só vez ou passo a passo."
+          },
+          {
+            "id": "concept.f04.limite-desejo",
+            "term": "Limite e desejo de saber",
+            "definitionMarkdown": "O fracasso em abarcar o todo não extingue a busca."
+          }
+        ],
+        "examplesMarkdown": "- Querer entender de uma vez um assunto vasto e acabar confuso; recomeçar por partes: o movimento do poema é semelhante.",
+        "reflectionQuestions": [
+          "O que um poema pode pensar que um tratado não pode?",
+          "Reconhecer um limite é desistir?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sorjuana.sueno.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f04.m05.u08.01",
+            "promptMarkdown": "Que duas vias o poema ensaia?",
+            "answerHintMarkdown": "A intuição de tudo de uma vez e o avanço por categorias."
+          },
+          {
+            "id": "rp.f04.m05.u08.02",
+            "promptMarkdown": "Que figura representa a audácia?",
+            "answerHintMarkdown": "Faetonte."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f04.m05.u08"
+        ],
+        "sequence": 8,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f04.m05.u08.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Sor Juana: o sonho do conhecimento",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o Primeiro sonho por inteiro, uma vez sem interrupção e outra marcando as mudanças de tentativa.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sorjuana.sueno.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u08.t02",
+            "type": "REFLECTION",
+            "title": "Ler o poema como reflexão sobre o método",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Marque onde a alma muda de via e diga o que cada via promete e onde falha.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u08.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sorjuana.sueno.integral",
+              "ref.descartes.meditacoes.m1",
+              "ref.descartes.meditacoes.m2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u08.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como é um poema, mostre que imagens carregam o raciocínio.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u08.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sorjuana.sueno.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f04.m05.u08.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f04.m05.u08.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f04.m05.u08"
             },
             "competencyIds": [
               "comp.c03"

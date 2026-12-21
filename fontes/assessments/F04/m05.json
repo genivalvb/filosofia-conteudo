@@ -276,7 +276,7 @@
             },
             {
               "id": "d",
-              "text": "Ibn Rushd, sobre a dupla verdade"
+              "text": "Ibn Rushd, sobre a unidade do intelecto"
             }
           ],
           "answerKey": [
@@ -577,6 +577,563 @@
           "competencyIds": [
             "comp.c07",
             "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m05.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u05"
+      },
+      "title": "Avaliação — Wang Yangming: um só corpo com todas as coisas",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os casos da criança, do animal, da planta e da pedra servem para mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "há um vínculo que se manifesta em reações de compaixão e pesar"
+            },
+            {
+              "id": "b",
+              "text": "as pedras sentem dor como as crianças"
+            },
+            {
+              "id": "c",
+              "text": "o vínculo se adquire por contrato"
+            },
+            {
+              "id": "d",
+              "text": "só os seres humanos merecem atenção"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Argumento central.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para o texto, quem vê os outros como estranhos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "age segundo a sua verdadeira natureza"
+            },
+            {
+              "id": "b",
+              "text": "precisa apenas de mais informação"
+            },
+            {
+              "id": "c",
+              "text": "nunca teve o vínculo"
+            },
+            {
+              "id": "d",
+              "text": "tem o vínculo encoberto por desejos egoístas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Obscurecimento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u05.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O texto apresenta o cultivo como retirada do que encobre, e não como aquisição de algo exterior.",
+          "answerKey": true,
+          "explanationMarkdown": "Coerente com o liangzhi.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u05.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção ao argumento é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma reação de pesar não basta para estabelecer um dever igual para com todas as coisas"
+            },
+            {
+              "id": "b",
+              "text": "ele recusa a tradição confuciana"
+            },
+            {
+              "id": "c",
+              "text": "ele nega que haja compaixão"
+            },
+            {
+              "id": "d",
+              "text": "ele só trata de textos, nunca de reações"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Alcance do argumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m05.u06",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u06"
+      },
+      "title": "Avaliação — Mullā Ṣadrā: a alma e o conhecer",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u06.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que a alma é «corpórea na origem e espiritual na subsistência» significa que ela:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se forma no processo do corpo e se eleva a um modo espiritual de existir"
+            },
+            {
+              "id": "b",
+              "text": "é um corpo sutil que se dissolve com a morte"
+            },
+            {
+              "id": "c",
+              "text": "existe pronta antes do corpo"
+            },
+            {
+              "id": "d",
+              "text": "é só um nome para o cérebro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Tese central.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u06.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A união do que intelige e do inteligido implica que conhecer:",
+          "options": [
+            {
+              "id": "a",
+              "text": "deixa o sujeito exatamente como estava"
+            },
+            {
+              "id": "b",
+              "text": "só ocorre depois da morte"
+            },
+            {
+              "id": "c",
+              "text": "transforma o modo de existir de quem conhece"
+            },
+            {
+              "id": "d",
+              "text": "é o mesmo que memorizar nomes"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Teoria do conhecimento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u06.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Ibn Sīnā e Mullā Ṣadrā sustentam a mesma tese sobre a união do que intelige com o inteligido.",
+          "answerKey": false,
+          "explanationMarkdown": "Ibn Sīnā a recusava.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u06.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A tese sobre a alma depende diretamente de qual outra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a primazia da essência"
+            },
+            {
+              "id": "b",
+              "text": "o atomismo"
+            },
+            {
+              "id": "c",
+              "text": "a negação de qualquer mudança"
+            },
+            {
+              "id": "d",
+              "text": "o movimento substancial"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Encadeamento das teses.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m05.u07",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u07"
+      },
+      "title": "Avaliação — Walda Heywat: razão e vida comum",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u07.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em comparação com a primeira *Hatata*, a atribuída a Walda Heywat volta-se mais para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a lógica das proposições"
+            },
+            {
+              "id": "b",
+              "text": "a física dos corpos celestes"
+            },
+            {
+              "id": "c",
+              "text": "a defesa da vida sem trabalho"
+            },
+            {
+              "id": "d",
+              "text": "a orientação prática da conduta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Foco da obra.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u07.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica a uma santidade que despreze o trabalho apoia-se em que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o trabalho é castigo sem sentido"
+            },
+            {
+              "id": "b",
+              "text": "só importa a opinião da maioria"
+            },
+            {
+              "id": "c",
+              "text": "a ordem da criação, conhecida pela razão, pede que se cuide da vida e dos outros"
+            },
+            {
+              "id": "d",
+              "text": "nada se pode saber sobre a conduta"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Argumento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u07.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A disputa sobre a autoria da primeira *Hatata* não tem consequência alguma para a segunda.",
+          "answerKey": false,
+          "explanationMarkdown": "Alcança os dois textos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u07.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Aplicar um critério de exame de crenças à vida diária levanta a questão de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se existe alguma vida diária"
+            },
+            {
+              "id": "b",
+              "text": "se o texto é um tratado de geometria"
+            },
+            {
+              "id": "c",
+              "text": "quanto ele decide e quanto deixa ao costume e às circunstâncias"
+            },
+            {
+              "id": "d",
+              "text": "se o trabalho é proibido pelo texto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Alcance do critério.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f04.m05.u08",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f04.m05.u08"
+      },
+      "title": "Avaliação — Sor Juana: o sonho do conhecimento",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f04.m05.u08.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Primeiro sonho*, a primeira tentativa da alma consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "abarcar a criação inteira de uma só vez"
+            },
+            {
+              "id": "b",
+              "text": "negar que haja criação"
+            },
+            {
+              "id": "c",
+              "text": "estudar apenas o direito"
+            },
+            {
+              "id": "d",
+              "text": "contar as estrelas uma a uma"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Primeira via.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u08.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Depois do ofuscamento, a alma:",
+          "options": [
+            {
+              "id": "a",
+              "text": "passa a confiar só nos sentidos"
+            },
+            {
+              "id": "b",
+              "text": "acorda imediatamente sem tentar mais"
+            },
+            {
+              "id": "c",
+              "text": "tenta avançar gradualmente, ordenando os seres"
+            },
+            {
+              "id": "d",
+              "text": "desiste de pensar para sempre"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Segunda via.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u08.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O poema permite mais de uma leitura sobre se o resultado é fracasso ou afirmação do desejo de saber.",
+          "answerKey": true,
+          "explanationMarkdown": "Debate de interpretação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u08.004",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete as duas vias de conhecimento do *Primeiro sonho*: o que cada uma busca, onde encontra limite e o que o desfecho permite concluir.",
+          "expectedPoints": [
+            "Descreve a via intuitiva e seu limite.",
+            "Descreve a via gradual e seu limite.",
+            "Sustenta uma leitura do desfecho com elementos do poema.",
+            "Reconhece uma leitura alternativa."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c08"
           ],
           "neutralityChecked": false,
           "sequence": 4,

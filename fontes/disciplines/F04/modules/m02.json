@@ -840,6 +840,11 @@
             "referenceId": "ref.spinoza.etica.1",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
           }
         ],
         "reviewPrompts": [
@@ -903,7 +908,8 @@
             ],
             "referenceIds": [
               "ref.leibniz.monadologia.1-30",
-              "ref.spinoza.etica.1"
+              "ref.spinoza.etica.1",
+              "ref.descartes.meditacoes.m6"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
