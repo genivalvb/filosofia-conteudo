@@ -1,5 +1,5 @@
 #!/bin/sh
-# Regenera todas as fontes do pacote (F01 e F07 aprovadas + F02 em revisão). O JSON é saída; edite os scripts.
+# Regenera todas as fontes do pacote (F01, F07 e F02 aprovadas pela banca). O JSON é saída; edite os scripts.
 set -e
 cd "$(dirname "$0")"
 rm -rf /home/user/filosofia-conteudo/fontes/disciplines/F07 /home/user/filosofia-conteudo/fontes/assessments/F07 /home/user/filosofia-conteudo/fontes/disciplines/F02 /home/user/filosofia-conteudo/fontes/assessments/F02

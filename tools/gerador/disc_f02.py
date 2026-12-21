@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F02 aprovada pela banca (R1, R2 e conferência, 2026-12-21)
 from helpers import *
 import json
 dump('disciplines/F02/discipline.json',{"fileType":"discipline","discipline":{
@@ -37,7 +37,7 @@ fin=A(uid,"Avaliação final — Filosofia Antiga",[
  SC(uid,19,"«Ou é dia ou é noite; não é dia; logo, é noite» é um exemplo do:",["Primeiro indemonstrável","Segundo indemonstrável","Quarto indemonstrável","Quinto indemonstrável"],"d","Diógenes Laércio VII 81.",["c05"],("ARGUMENTATION",)),
  SC(uid,20,"Segundo Epicteto (*Manual* 5), o que perturba as pessoas é:",["As coisas","Os juízos sobre as coisas","Os deuses","O destino"],"b","Exemplo da morte.",["c03"],("KNOWLEDGE",)),
  SC(uid,21,"Para Sexto Empírico, a suspensão do juízo resulta:",["Da revelação","Da equipolência dos argumentos opostos","Da prova de que nada se sabe","Do medo"],"b","*HP* I 8–10.",["c04"],("INTERPRETATION",)),
- SC(uid,22,"Em *Bṛhadāraṇyaka* 3.8, o imperecível (akṣara), em que o espaço está tecido, é descrito:",["Como o fogo sempre vivo","Por negações: nem grosso nem fino, nem curto nem longo","Como a soma dos cinco agregados","Como a prakṛti em equilíbrio"],"b","Resposta de Yājñavalkya a Gārgī.",["c03"],("INTERPRETATION",)),
+ SC(uid,22,"Em *Bṛhadāraṇyaka* 3.8, o imperecível (akṣara), em que o espaço está tecido, é descrito:",["Como o fogo sempre vivo","Por negações: nem grosso nem fino, nem curto nem longo","Como a soma dos cinco agregados","Como a prakṛti em equilíbrio"],"b","Resposta de Yājñavalkya a Gārgī.",["c03"],("KNOWLEDGE",)),
  SC(uid,23,"No poema atribuído a Subhā (Thig 14.1), o gesto de entregar o olho responde:",["A uma ordem do Buda","À insistência do homem nos olhos dela, desfazendo o desejo dele","A uma doença","A um ritual védico"],"b","Thig 14.1, vv. 366–399.",["c03"],("INTERPRETATION",)),
  SC(uid,24,"No *Milindapañha*, o carro é usado para mostrar que «Nāgasena»:",["É o nome de uma parte do corpo","É uma designação dependente dos agregados","É um ātman permanente","Não tem uso algum na linguagem"],"b","Livro II, cap. 1, § 1; versos de Vajirā (SN 5.10).",["c03","c05"],("ARGUMENTATION",)),
  SC(uid,25,"Na escada de Diotima (*Banquete* 210a–211b), o degrau que vem logo depois da beleza das almas é:",["A beleza de um corpo","A beleza das práticas e das leis","O Belo mesmo","A beleza dos conhecimentos"],"b","210c.",["c03"],("KNOWLEDGE",)),

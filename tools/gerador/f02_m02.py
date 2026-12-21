@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F02 aprovada pela banca (R1, R2 e conferência, 2026-12-21)
 from helpers import *
 import json
 MOD="f02.m02"
