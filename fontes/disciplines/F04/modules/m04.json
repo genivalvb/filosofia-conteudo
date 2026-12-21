@@ -71,7 +71,7 @@
             "title": "Ler a fonte: Du Châtelet: hipóteses e razão suficiente",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o prefácio e o capítulo 4 das Instituições.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o prefácio, o capítulo 1 (os princípios do conhecimento) e o capítulo 4 (hipóteses) das Instituições.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -107,7 +107,8 @@
               }
             ],
             "referenceIds": [
-              "ref.chatelet.institutions.pref-4"
+              "ref.chatelet.institutions.pref-4",
+              "ref.leibniz.monadologia.31-90"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -188,7 +189,7 @@
         "id": "unit.f04.m04.u02",
         "title": "Rousseau: a origem da desigualdade",
         "level": 2,
-        "estimatedMinutes": 275,
+        "estimatedMinutes": 355,
         "learningObjectives": [
           "Distinguir desigualdade natural e moral.",
           "Explicar o papel da hipótese do estado de natureza.",
@@ -253,8 +254,8 @@
             "title": "Ler a fonte: Rousseau: a origem da desigualdade",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o prefácio e as duas partes do Discurso.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "instructionsMarkdown": "- Leia o prefácio, o exórdio, as duas partes e a nota sobre amor de si e amor-próprio (nota XV em muitas edições).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 200,
             "prerequisites": [],
             "referenceIds": [
               "ref.rousseau.desigualdade.1-2"
@@ -289,7 +290,8 @@
               }
             ],
             "referenceIds": [
-              "ref.rousseau.desigualdade.1-2"
+              "ref.rousseau.desigualdade.1-2",
+              "ref.locke.governo.2-9"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -370,13 +372,13 @@
         "id": "unit.f04.m04.u03",
         "title": "Rousseau: a vontade geral",
         "level": 2,
-        "estimatedMinutes": 275,
+        "estimatedMinutes": 305,
         "learningObjectives": [
           "Explicar o problema do contrato social.",
           "Distinguir vontade geral e vontade de todos.",
           "Discutir a tensão entre liberdade e obediência."
         ],
-        "theoryMarkdown": "### O problema\n\nComo encontrar uma forma de associação que defenda cada um com a força comum e na qual cada um, unindo-se a todos, obedeça apenas a si mesmo e permaneça tão livre quanto antes (I, 6)?\n\n### Vontade geral\n\nA resposta é a alienação de cada um à comunidade sob a direção da **vontade geral**, que visa o bem comum e não se confunde com a **vontade de todos**, soma de interesses particulares (II, 3). A soberania é do povo e não se representa nem se divide (II, 1–2).\n\n### A frase difícil\n\nQuem recusar obedecer à vontade geral será constrangido por todo o corpo: será **forçado a ser livre** (I, 7). Uns leem aí o germe do autoritarismo; outros, a tese de que a lei protege cada um contra a dependência pessoal.",
+        "theoryMarkdown": "### O problema\n\nComo encontrar uma forma de associação que defenda cada um com a força comum e na qual cada um, unindo-se a todos, obedeça apenas a si mesmo e permaneça tão livre quanto antes (I, 6)?\n\n### Vontade geral\n\nA resposta é a alienação de cada um à comunidade sob a direção da **vontade geral**, que visa o bem comum e não se confunde com a **vontade de todos**, soma de interesses particulares (II, 3). A soberania é do povo, inalienável e indivisível (II, 1–2), e não se representa (III, 15).\n\n### A frase difícil\n\nQuem recusar obedecer à vontade geral será constrangido por todo o corpo: será **forçado a ser livre** (I, 7). Uns leem aí o germe do autoritarismo; outros, a tese de que a lei protege cada um contra a dependência pessoal.",
         "concepts": [
           {
             "id": "concept.f04.vontade-geral",
@@ -430,7 +432,7 @@
             "title": "Ler a fonte: Rousseau: a vontade geral",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o livro I, capítulos 1 a 8, e o livro II, capítulos 1 a 4.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o livro I, capítulos 1 a 8, o livro II, capítulos 1 a 4, e o livro III, capítulo 15.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -466,7 +468,8 @@
               }
             ],
             "referenceIds": [
-              "ref.rousseau.contrato.1-2"
+              "ref.rousseau.contrato.1-2",
+              "ref.rousseau.desigualdade.1-2"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -521,7 +524,7 @@
             "description": "Avaliação da unidade.",
             "pedagogicalObjective": "Verificar a compreensão.",
             "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
-            "estimatedMinutes": 30,
+            "estimatedMinutes": 60,
             "prerequisites": [
               {
                 "id": "task.f04.m04.u03.t02",
@@ -547,7 +550,7 @@
         "id": "unit.f04.m04.u04",
         "title": "Wollstonecraft: razão, virtude e educação (ensaio)",
         "level": 2,
-        "estimatedMinutes": 380,
+        "estimatedMinutes": 560,
         "learningObjectives": [
           "Reconstruir o argumento de Wollstonecraft por uma mesma virtude.",
           "Examinar sua resposta a Rousseau.",
@@ -612,7 +615,7 @@
             "title": "Ler a fonte: Wollstonecraft: razão, virtude e educação (ensaio)",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia a introdução e os capítulos 1 e 2.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia a introdução e os capítulos 1 e 2; como complemento, a primeira seção do capítulo 5.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 150,
             "prerequisites": [],
             "referenceIds": [
@@ -648,7 +651,9 @@
               }
             ],
             "referenceIds": [
-              "ref.wollstonecraft.vindication.intro-2"
+              "ref.wollstonecraft.vindication.intro-2",
+              "ref.astell.proposal.1",
+              "ref.kant.esclarecimento.integral"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -703,7 +708,7 @@
             "description": "Avaliação da unidade.",
             "pedagogicalObjective": "Verificar a compreensão.",
             "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
-            "estimatedMinutes": 60,
+            "estimatedMinutes": 240,
             "prerequisites": [
               {
                 "id": "task.f04.m04.u04.t02",

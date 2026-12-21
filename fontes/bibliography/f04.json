@@ -62,6 +62,23 @@
       "period": "Modernidade"
     },
     {
+      "id": "book.lascasas.disputa",
+      "authors": [
+        "Bartolomé de las Casas",
+        "Domingo de Soto",
+        "Juan Ginés de Sepúlveda"
+      ],
+      "titlePt": "Aqui se contém uma disputa ou controvérsia",
+      "titleOriginal": "Aquí se contiene una disputa o controversia",
+      "originalLanguage": "espanhol",
+      "originalDate": "1552 (Sevilha)",
+      "workType": "OBRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Controvérsia das Índias",
+      "region": "EUR",
+      "period": "Modernidade"
+    },
+    {
       "id": "book.sepulveda.democrates",
       "authors": [
         "Juan Ginés de Sepúlveda"
@@ -291,6 +308,21 @@
       "notes": "A autoria é disputada: parte dos estudiosos a atribui a Giusto d’Urbino, missionário do século XIX."
     },
     {
+      "id": "book.mulla.mashair",
+      "authors": [
+        "Mullā Ṣadrā"
+      ],
+      "titlePt": "Livro das penetrações metafísicas",
+      "titleOriginal": "Kitāb al-mashāʿir",
+      "originalLanguage": "árabe",
+      "originalDate": "séc. XVII",
+      "workType": "TRATADO",
+      "sourceType": "PRIMARY",
+      "tradition": "Islâmica (escola de Isfahan)",
+      "region": "IJB",
+      "period": "Período safávida"
+    },
+    {
       "id": "book.kant.crp",
       "authors": [
         "Immanuel Kant"
@@ -406,7 +438,7 @@
     {
       "id": "ref.bacon.novum.1-38",
       "bookId": "book.bacon.novum",
-      "locator": "Livro I, aforismos 1–3 e 38–68 (os ídolos)",
+      "locator": "Livro I, aforismos 1–3, 38–68, 95 e 105; Livro II, aforismos 10–20",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -445,12 +477,25 @@
     {
       "id": "ref.lascasas.relacao.prologo",
       "bookId": "book.lascasas.relacao",
-      "locator": "prólogo e primeiras partes (a denúncia das conquistas)",
+      "locator": "argumento, prólogo, introdução e capítulo sobre a ilha Espanhola",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "Divisão própria da obra, independente da edição",
+        "source": "A conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.lascasas.disputa.replicas",
+      "bookId": "book.lascasas.disputa",
+      "locator": "sumário de Soto, objeções de Sepúlveda e réplicas de Las Casas (edição a conferir)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "A conferir em edição",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
@@ -536,7 +581,7 @@
     {
       "id": "ref.spinoza.etica.3-5",
       "bookId": "book.spinoza.etica",
-      "locator": "Parte III, prefácio e proposições 6–11; Parte V, proposições 1–6 e 36–42",
+      "locator": "Parte III, prefácio, definições 1–3, proposições 1, 3 e 6–11; prefácio da Parte IV; Parte V, proposições 1–6 e 36–42",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -547,9 +592,22 @@
       }
     },
     {
+      "id": "ref.descartes.meditacoes.objecoes",
+      "bookId": "book.descartes.meditacoes",
+      "locator": "Quartas objeções (Arnauld, AT VII 214) e resposta (AT VII 245–246)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Paginação Adam–Tannery; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
       "id": "ref.leibniz.monadologia.1-30",
       "bookId": "book.leibniz.monadologia",
-      "locator": "§§ 1–30 (as mônadas)",
+      "locator": "§§ 1–30, 49–52 e 78–81",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -575,7 +633,7 @@
     {
       "id": "ref.locke.ensaio.2-1",
       "bookId": "book.locke.ensaio",
-      "locator": "Livro II, cap. 1 (as ideias e sua origem) e cap. 8 (qualidades primárias e secundárias)",
+      "locator": "Livro I, caps. 2–3 (contra os princípios inatos); Livro II, cap. 1 (as ideias e sua origem) e cap. 8 (qualidades primárias e secundárias)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -588,7 +646,7 @@
     {
       "id": "ref.locke.governo.2-9",
       "bookId": "book.locke.governo",
-      "locator": "caps. 2 (estado de natureza), 5 (propriedade) e 9 (fins da sociedade política)",
+      "locator": "caps. 2, 5 e 9; §§ 149 e 221–222 (caps. 13 e 19, resistência)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -601,7 +659,7 @@
     {
       "id": "ref.astell.proposal.1",
       "bookId": "book.astell.proposal",
-      "locator": "Parte I (a educação das mulheres e o retiro de estudo)",
+      "locator": "Parte I; Parte II, cap. 3 (regras do pensar), complementar",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -653,7 +711,7 @@
     {
       "id": "ref.hume.tratado.1-4-6",
       "bookId": "book.hume.tratado",
-      "locator": "Livro I, parte 4, seção 6 (a identidade pessoal); e III.1.1 (do é ao deve)",
+      "locator": "Livro I, parte 4, seção 6; apêndice (identidade pessoal); Livro III, parte 1, seção 1",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -666,7 +724,7 @@
     {
       "id": "ref.chatelet.institutions.pref-4",
       "bookId": "book.chatelet.institutions",
-      "locator": "prefácio e cap. 4 (hipóteses)",
+      "locator": "prefácio, cap. 1 (princípios) e cap. 4 (hipóteses)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -679,7 +737,7 @@
     {
       "id": "ref.rousseau.desigualdade.1-2",
       "bookId": "book.rousseau.desigualdade",
-      "locator": "prefácio, primeira e segunda partes",
+      "locator": "prefácio, exórdio, primeira e segunda partes e nota sobre amor de si e amor-próprio (XV em muitas edições)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -692,7 +750,7 @@
     {
       "id": "ref.rousseau.contrato.1-2",
       "bookId": "book.rousseau.contrato",
-      "locator": "Livro I, caps. 1–8, e Livro II, caps. 1–4",
+      "locator": "Livro I, caps. 1–8; Livro II, caps. 1–4; Livro III, cap. 15",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -705,7 +763,7 @@
     {
       "id": "ref.wollstonecraft.vindication.intro-2",
       "bookId": "book.wollstonecraft.vindication",
-      "locator": "introdução e caps. 1–2",
+      "locator": "introdução, caps. 1–2 e cap. 5, seção 1",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -768,14 +826,14 @@
       }
     },
     {
-      "id": "ref.sorjuana.resposta.estudo",
-      "bookId": "book.sorjuana.resposta",
-      "locator": "trechos sobre o desejo de saber e o estudo das ciências como caminho à teologia",
+      "id": "ref.mulla.mashair.existencia",
+      "bookId": "book.mulla.mashair",
+      "locator": "capítulos iniciais sobre a realidade da existência (numeração a conferir)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
         "method": "outro",
-        "source": "A conferir em edição",
+        "source": "Existência da edição bilíngue (trad. S. H. Nasr, ed. I. Kalin, Brigham Young University Press) conferida em catálogos pela web (2026-12-21); capítulos a conferir",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F04 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
@@ -822,7 +880,7 @@
     {
       "id": "ref.kant.crp.antinomias",
       "bookId": "book.kant.crp",
-      "locator": "Dialética: antinomia da razão pura, primeira e terceira antinomias (B 454–479)",
+      "locator": "Dialética: primeira a terceira antinomias (B 454–479), explicação da solução (B 525–535) e solução da terceira (B 560–586)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",

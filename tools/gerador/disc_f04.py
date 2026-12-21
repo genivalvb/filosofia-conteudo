@@ -12,7 +12,7 @@ dump('disciplines/F04/discipline.json',{"fileType":"discipline","discipline":{
  "id":"disc.f04","code":"F04","axisId":"axis.i","title":"Filosofia Moderna",
  "syllabus":"Método e revolução científica (Bacon, Galileu, Cavendish); a controvérsia de Valladolid; racionalismo (Descartes, Elisabeth da Boêmia, Spinoza, Leibniz); empirismo (Locke, Astell, Berkeley, Hume); Iluminismo e seus críticos (Du Châtelet, Rousseau, Wollstonecraft); pensamento moderno fora da Europa (Wang Yangming, Mullā Ṣadrā, Zera Yacob, Sor Juana); Kant e a filosofia crítica.",
  "generalObjectives":["Conhecer os problemas, autores e correntes da filosofia moderna a partir das fontes primárias.","Interpretar e reconstruir argumentos de textos modernos, inclusive correspondências, diálogos e tratados.","Comparar posições dentro e fora da Europa, indicando os limites da periodização «moderna»."],
- "specificObjectives":["Reconstruir argumentos de Descartes, Spinoza, Leibniz, Locke, Berkeley, Hume e Kant.","Expor o problema da interação levantado por Elisabeth e a resposta de Hume e de Kant sobre causalidade.","Avaliar os argumentos da controvérsia de Valladolid.","Discutir as posições de Cavendish, Astell, Du Châtelet, Wollstonecraft e Sor Juana sobre saber e educação.","Explicar Wang Yangming e Mullā Ṣadrā e examinar o caso de Zera Yacob.","Escrever um ensaio de 1.000 a 1.500 palavras com tese própria e resposta a objeções."],
+ "specificObjectives":["Reconstruir argumentos de Descartes, Spinoza, Leibniz, Locke, Berkeley, Hume e Kant.","Expor o problema da interação levantado por Elisabeth.","Comparar as respostas de Hume e de Kant sobre a causalidade.","Avaliar os argumentos da controvérsia de Valladolid.","Discutir as posições de Cavendish, Astell, Du Châtelet, Wollstonecraft e Sor Juana sobre saber e educação.","Explicar Wang Yangming e Mullā Ṣadrā e examinar o caso de Zera Yacob.","Escrever um ensaio de 1.000 a 1.500 palavras com tese própria e resposta a objeções."],
  "competencyIds":["comp.c01","comp.c02","comp.c03","comp.c04","comp.c07","comp.c09"],
  "levelRange":[1,2],"estimatedHours":150,
  "traditions":["Renascimento e revolução científica","Racionalismo","Empirismo","Iluminismo","Chinesa (neoconfucionismo Ming)","Islâmica (Irã safávida)","Etíope","Novo-hispânica","Filosofia crítica"],
@@ -41,12 +41,24 @@ F=[("Para Bacon, os ídolos do teatro são:",["sistemas filosóficos recebidos",
 ("Wollstonecraft sustenta que a virtude:",["tem um só padrão, fundado na razão","difere por sexo","dispensa instrução","é só obediência"],"Caps. 1–2.","c12"),
 ("Para Wang Yangming, conhecer genuinamente:",["já inclui agir","precede e dispensa agir","exige só leitura","é impossível"],"Chuanxi lu.","c03"),
 ("A primazia da existência é tese de:",["Mullā Ṣadrā","Suhrawardī","Berkeley","Locke"],"Asfār.","c04"),
-("A autoria da Hatata é:",["debatida","incontestada","de Sor Juana","de Kant"],"Historiografia.","c01"),
+("A autoria da Hatata é:",["debatida","consensualmente etíope","consensualmente de d'Urbino","atribuída hoje, sem disputa, a um escriba do século XIX"],"Historiografia.","c01"),
 ("Sor Juana argumenta que o estudo profano:",["prepara a teologia","deve ser proibido","só cabe aos homens","é irrelevante"],"Resposta.","c05"),
 ("Para Kant, espaço e tempo são:",["formas da intuição sensível","coisas em si","conceitos empíricos","substâncias"],"Estética.","c04"),
 ("A segunda analogia trata da:",["causalidade como condição da sucessão objetiva","liberdade moral","existência de Deus","origem das ideias"],"B 232–256.","c05"),
 ("Nas antinomias dinâmicas, tese e antítese:",["podem ser ambas verdadeiras em sentidos diferentes","são sempre falsas","são idênticas","são empiricamente testáveis"],"Solução.","c06")]
-qs=[SC(uid,i,p,o,"a",e,[c],("KNOWLEDGE",)) for i,(p,o,e,c) in enumerate(F,1)]
+ARG={
+ 5:("«Posso duvidar de que tenho um corpo, mas não posso duvidar de que penso enquanto duvido.» O que esse raciocínio, sozinho, autoriza concluir?",["Que existo enquanto penso, sem decidir ainda o que sou quanto ao corpo","Que o corpo não existe","Que os sentidos nunca enganam","Que Deus não pode enganar"],"Alcance do cogito (Med. II).","c05"),
+ 6:("«Todo movimento requer impulso; o impulso requer contato e extensão; a alma não é extensa.» A conclusão que pressiona Descartes é:",["A alma, assim concebida, não poderia mover o corpo","O corpo não é extenso","A alma é um corpo sutil, como Descartes afirma","Não há movimento voluntário nem involuntário"],"Argumento de Elisabeth, 1643.","c05"),
+ 9:("Um empirista diz: «Se houvesse princípios inatos, todos os reconheceriam; crianças não os reconhecem.» A forma do argumento é:",["Negar o consequente (modus tollens)","Afirmar o consequente","Analogia","Indução por enumeração"],"Livro I do Ensaio.","c05"),
+ 12:("«Sempre que a primeira bola tocou a segunda, esta se moveu.» Segundo Hume, o que falta para que daí se deduza que ela tem de se mover?",["Não há dedução possível: o contrário é concebível sem contradição","Basta repetir o caso mais vezes","Falta observar o poder com um instrumento","Falta definir a palavra «bola»"],"Seções IV e VII.","c05"),
+ 14:("Uma hipótese prevê um fenômeno que a observação desmente. Para Du Châtelet, deve-se:",["abandoná-la ou corrigi-la","mantê-la, pois explica outros casos, sem exame","rejeitar toda hipótese daí em diante","preferir a autoridade de quem a propôs"],"Cap. 4.","c09"),
+ 23:("No rio, vejo o barco primeiro acima e depois abaixo, e não posso inverter a ordem. Kant usa o caso para sustentar que:",["a ordem objetiva supõe uma regra que determina a sucessão","toda ordem de percepções é arbitrária","a causalidade é hábito adquirido ao ver barcos","conhecemos o rio como coisa em si"],"B 232–238.","c05"),
+}
+qs=[]
+for i,(p,o,e,c) in enumerate(F,1):
+    if i in ARG:
+        p,o,e,c=ARG[i]; qs.append(SC(uid,i,p,o,"a",e,[c],("ARGUMENTATION",)))
+    else: qs.append(SC(uid,i,p,o,"a",e,[c],("INTERPRETATION" if i in (2,4,7,13,17,20) else "KNOWLEDGE",)))
 n=len(qs)+1
 qs.append(DQ(uid,n,"TEXT_INTERPRETATION","Escolha uma passagem e interprete-a: reconstrua o que o texto afirma, situe-o na obra e indique uma leitura debatida, marcando o que é interpretação sua.\n\n- (a) *Meditações* II (o eu pensante).\n- (b) *Ética* I, apêndice (causas finais).\n- (c) *Investigação* VII (conexão necessária).\n- (d) *Discurso sobre a desigualdade*, início da parte II.\n- (e) *Chuanxi lu*, sobre conhecer e agir.\n- (f) *Crítica da razão pura*, prefácio B (a analogia com Copérnico).",
   ["Reconstrói com fidelidade.","Situa na obra.","Apresenta uma leitura debatida sem tratá-la como consenso.","Usa localizadores e distingue texto de interpretação."],

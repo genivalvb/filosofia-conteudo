@@ -86,7 +86,7 @@
             "title": "Ler a fonte: Wang Yangming: conhecer e agir",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia as conversas indicadas da Parte I e as passagens sobre o conhecimento inato.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Numa tradução do Chuanxi lu, leia na Parte I a conversa com Xu Ai sobre a unidade de conhecer e agir e, na Parte III, as passagens sobre o conhecimento inato (numeração a conferir).\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -124,7 +124,8 @@
             ],
             "referenceIds": [
               "ref.wang.chuanxilu.1",
-              "ref.wang.chuanxilu.liangzhi"
+              "ref.wang.chuanxilu.liangzhi",
+              "ref.jinsilu.1-3"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -146,7 +147,7 @@
             "title": "Reler um trecho e fazer a ficha analítica",
             "description": "Releitura atenta de um trecho curto da fonte.",
             "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
-            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como é um registro de conversas, diga quem pergunta, quem responde e em que circunstância.\n- Registre no caderno como nota.",
             "estimatedMinutes": 50,
             "prerequisites": [
               {
@@ -244,7 +245,7 @@
           "Explicar a primazia e a gradação da existência.",
           "Comparar com Ibn Sīnā e Suhrawardī."
         ],
-        "theoryMarkdown": "### A obra\n\n**Mullā Ṣadrā** (c. 1571/2–c. 1635/6), do Irã safávida, reúne falsafa, a filosofia da iluminação, a mística e a teologia xiita na grande obra das *Quatro viagens*.\n\n### Existência\n\nContra a tese associada a Suhrawardī (F03), de que a existência é consideração da mente, defende a **primazia da existência** (*aṣālat al-wujūd*): o que é real é a existência, e as essências são o que a mente abstrai dos modos de ser.\n\n### Gradação\n\nA existência é uma só e se diz em graus (*tashkīk*), como a luz mais ou menos intensa. Com o **movimento substancial**, sustenta que a própria substância das coisas naturais está em transformação.\n\n### Cuidado\n\nA leitura «existencialista» é anacrônica: o problema é outro.",
+        "theoryMarkdown": "### A obra\n\n**Mullā Ṣadrā** (c. 1571/2–c. 1635/6), do Irã safávida, reúne falsafa, a filosofia da iluminação, a mística e a teologia xiita na grande obra das *Quatro viagens*. Acredita-se que morreu por volta de 1635; a data tradicional é 1640.\n\n### Existência\n\nPara Ibn Sīnā (F03), nos seres possíveis a essência não inclui a existência. A tradição posterior perguntou qual das duas é o real; Mīr Dāmād, mestre de Ṣadrā, sustentava a primazia da essência.\n\nContra a tese associada a Suhrawardī (F03), de que a existência é consideração da mente, defende a **primazia da existência** (*aṣālat al-wujūd*): o que é real é a existência, e as essências são o que a mente abstrai dos modos de ser.\n\n### Gradação\n\nA existência é uma só e se diz em graus (*tashkīk*), como a luz mais ou menos intensa. Com o **movimento substancial**, sustenta que a própria substância das coisas naturais está em transformação.\n\n### Cuidado\n\nA leitura «existencialista» é anacrônica: o problema é outro.",
         "concepts": [
           {
             "id": "concept.f04.asalat-wujud",
@@ -269,8 +270,13 @@
         ],
         "referenceLinks": [
           {
-            "referenceId": "ref.mulla.asfar.existencia",
+            "referenceId": "ref.mulla.mashair.existencia",
             "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mulla.asfar.existencia",
+            "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           },
           {
@@ -313,11 +319,11 @@
             "title": "Ler a fonte: Mullā Ṣadrā: a primazia da existência",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia, com o verbete como guia, as seções sobre primazia e gradação da existência.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia, numa tradução do Kitāb al-mashāʿir, os capítulos iniciais sobre a realidade da existência; consulte o verbete como guia.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.mulla.asfar.existencia"
+              "ref.mulla.mashair.existencia"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -349,7 +355,10 @@
               }
             ],
             "referenceIds": [
-              "ref.mulla.asfar.existencia"
+              "ref.mulla.mashair.existencia",
+              "ref.mulla.asfar.existencia",
+              "ref.avicena.ilahiyyat.1-5",
+              "ref.suhrawardi.ishraq.1"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -381,7 +390,7 @@
               }
             ],
             "referenceIds": [
-              "ref.mulla.asfar.existencia"
+              "ref.mulla.mashair.existencia"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -468,7 +477,7 @@
           "Expor o debate sobre autoria.",
           "Avaliar argumentos independentemente da disputa autoral."
         ],
-        "theoryMarkdown": "### A obra e a disputa\n\nA *Hatata* («investigação») é um texto em ge'ez atribuído a **Zera Yacob**, etíope do século XVII. A autoria é disputada: parte dos estudiosos a atribui a Giusto d'Urbino, missionário italiano do século XIX, a quem se devem os manuscritos; outros defendem a origem etíope. A questão não está resolvida.\n\n### O que o texto argumenta\n\nDiante de religiões que se contradizem e reivindicam revelação, o narrador pergunta como julgar. Propõe examinar pela razão que o Criador deu a cada um; recusa preceitos que contrariem a ordem da criação, como alguns jejuns e a desvalorização do casamento, e conclui pela existência de um Criador a partir da ordem.\n\n### Como estudar\n\nArgumentos se avaliam pelos seus méritos; a sua posição na história da filosofia africana, porém, depende da autoria. As duas coisas devem ser mantidas distintas.",
+        "theoryMarkdown": "### A obra e a disputa\n\nA *Hatata* («investigação») é um texto em ge'ez atribuído a **Zera Yacob**, etíope do século XVII. A autoria é disputada: parte dos estudiosos a atribui a Giusto d'Urbino, missionário italiano do século XIX, a quem se devem os manuscritos; outros defendem a origem etíope. A questão não está resolvida.\n\nContra a origem etíope pesaram os estudos de Carlo Conti Rossini (1920) e Eugen Mittwoch (1934), que apontam a transmissão dos manuscritos por d'Urbino e indícios de língua e conteúdo; a favor, Claude Sumner defendeu a autoria etíope com análise do texto e do seu contexto.\n\n### O que o texto argumenta\n\nDiante de religiões que se contradizem e reivindicam revelação, o narrador pergunta como julgar. Propõe examinar pela razão que o Criador deu a cada um; recusa preceitos que contrariem a ordem da criação, como alguns jejuns e a desvalorização do casamento, e conclui pela existência de um Criador a partir da ordem.\n\n### Como estudar\n\nArgumentos se avaliam pelos seus méritos; a sua posição na história da filosofia africana, porém, depende da autoria. As duas coisas devem ser mantidas distintas.",
         "concepts": [
           {
             "id": "concept.f04.hatata",
@@ -532,7 +541,7 @@
             "title": "Ler a fonte: Zera Yacob: a razão diante das crenças",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia os capítulos indicados numa tradução e a introdução do volume de estudos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Numa tradução, leia os capítulos em que o narrador compara as religiões reveladas e formula o critério da razão e da ordem da criação (numeração a conferir), e a introdução do volume de estudos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -568,7 +577,9 @@
               }
             ],
             "referenceIds": [
-              "ref.yacob.hatata.1"
+              "ref.yacob.hatata.1",
+              "ref.saadia.crencas.intro",
+              "ref.averroes.fasl.integral"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -681,7 +692,7 @@
         "id": "unit.f04.m05.u04",
         "title": "Sor Juana: o direito de saber",
         "level": 2,
-        "estimatedMinutes": 305,
+        "estimatedMinutes": 315,
         "learningObjectives": [
           "Situar a *Resposta a sóror Filoteia*.",
           "Reconstruir a defesa do estudo.",
@@ -742,7 +753,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia a carta inteira.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 130,
             "prerequisites": [],
             "referenceIds": [
               "ref.sorjuana.resposta.integral"
@@ -777,7 +788,8 @@
               }
             ],
             "referenceIds": [
-              "ref.sorjuana.resposta.integral"
+              "ref.sorjuana.resposta.integral",
+              "ref.astell.proposal.1"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -799,7 +811,7 @@
             "title": "Reler um trecho e fazer a ficha analítica",
             "description": "Releitura atenta de um trecho curto da fonte.",
             "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
-            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como é um texto de denúncia ou de defesa, diga a quem se dirige e o que quer obter.\n- Registre no caderno como nota.",
             "estimatedMinutes": 50,
             "prerequisites": [
               {

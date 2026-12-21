@@ -6,7 +6,7 @@ _NB={"LOGIC_EXERCISE":"ARGUMENT","COMPARISON":"COMPARISON","DEBATE":"DISAGREEMEN
 def S(p,opts,e,c="c03",d="INTERPRETATION"): return ("s",p,opts,e,c,d)
 def V(p,val,e,c="c03",d="KNOWLEDGE"): return ("v",p,val,e,c,d)
 def D(t,p,points,rubric,c,d=("INTERPRETATION","CRITICAL_ANALYSIS")): return ("d",t,p,points,rubric,c,d)
-def unit(mod,u,title,level,objectives,theory,concepts,example,reflection,req,comp,sec,prompts,read,task,questions,mins=(120,75)):
+def unit(mod,u,title,level,objectives,theory,concepts,example,reflection,req,comp,sec,prompts,read,task,questions,mins=(120,75),genre=""):
     uid=f"{mod}.u{u:02d}"
     tt,ttitle,tinstr,tcomps=task
     disc=any(q[0]=="d" for q in questions)
@@ -14,14 +14,14 @@ def unit(mod,u,title,level,objectives,theory,concepts,example,reflection,req,com
     tasks=[T(uid,1,"READING","Ler a fonte: "+title,"Leitura da fonte indicada.","Conhecer o texto na fonte.",
         f"- {read}\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",mins[0],refs,"Resumo de leitura registrado.","Conhecimento do texto.",["c03","c01"],RS("READING_SUMMARY")),
       T(uid,2,tt,ttitle,"Trabalho sobre o problema da unidade.","Exercitar análise, comparação ou posição própria.",
-        tinstr+f"\n- Registre no caderno.",mins[1],refs,"Registro no caderno.","Trabalho fundamentado no texto.",tcomps,RS(_NB[tt]),pre(uid,1,"Pressupõe a leitura.")),
+        tinstr+f"\n- Registre no caderno.",mins[1],req+[r for r in comp],"Registro no caderno.","Trabalho fundamentado no texto.",tcomps,RS(_NB[tt]),pre(uid,1,"Pressupõe a leitura.")),
       T(uid,3,"INTERPRETATION","Reler um trecho e fazer a ficha analítica","Releitura atenta de um trecho curto da fonte.","Interpretar com fidelidade, separando texto e comentário.",
-        "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",50,refs,"Ficha registrada com localizador.","Leitura analítica de um trecho.",["c03","c04"],RS("NOTE"),pre(uid,1,"Pressupõe a leitura."))]
+        "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta."+("\n- "+genre if genre else "")+"\n- Registre no caderno como nota.",50,refs,"Ficha registrada com localizador.","Leitura analítica de um trecho.",["c03","c04"],RS("NOTE"),pre(uid,1,"Pressupõe a leitura."))]
     if sec:
         tasks.append(T(uid,4,"RESEARCH","Confrontar sua leitura com um estudo","Leitura de fonte secundária sobre o tema.","Usar a literatura secundária sem substituir a fonte.",
           "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",45,[sec],"Confronto registrado.","Uso crítico de fonte secundária.",["c01","c02"],RS("NOTE"),pre(uid,1,"Pressupõe a leitura.")))
     n=len(tasks)+1
-    tasks.append(T(uid,n,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação da unidade.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",60 if disc else 30,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe o trabalho anterior.")))
+    tasks.append(T(uid,n,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação da unidade.","Verificar a compreensão.","- Faça a avaliação depois das atividades.",(240 if tt=="ESSAY" else 60) if disc else 30,[],"Avaliação da unidade enviada.","Evidência de compreensão.",["c03"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe o trabalho anterior.")))
     links=[(r,"REQUIRED","INTERMEDIARIA") for r in req]+[(r,"COMPLEMENTARY","INTERMEDIARIA") for r in comp]+([(sec,"COMPLEMENTARY","AVANCADA")] if sec else [])
     unit_=U(mod,u,title,level,objectives,theory,concepts,example,reflection,links,prompts,tasks)
     qs=[]; rub=None

@@ -30,12 +30,12 @@ Bacon propõe recolher e organizar observações e experimentos, comparar casos 
 ["Há um ídolo que você reconhece no seu próprio raciocínio?","É possível observar sem nenhuma hipótese?","Saber é poder em que sentido?"],
 ["ref.bacon.novum.1-38"],[],None,
 [("Quais são os quatro ídolos?","Tribo, caverna, foro e teatro."),("Que obra o título Novum Organum pretende substituir?","O Organon de Aristóteles."),("Por que a enumeração simples não basta?","Um caso contrário a derruba.")],
-"Leia os aforismos 1 a 3 e 38 a 68 do livro I.",
+"Leia os aforismos 1 a 3, 38 a 68, 95 e 105 do livro I e 10 a 20 do livro II.",
 ("CONCEPT_STUDY","Identificar ídolos em exemplos","- Para cada tipo de ídolo, dê um exemplo atual e diga como se poderia corrigi-lo.",["c04","c06"]),
 [S("Os enganos que nascem do uso das palavras são, para Bacon, ídolos:",["do foro","da tribo","da caverna","do teatro"],"I, 43 e 59–60.","c04","KNOWLEDGE"),
  S("Supor na natureza mais regularidade do que há é exemplo de ídolo:",["da tribo","da caverna","do teatro","do foro"],"I, 45.","c04"),
- S("A indução que Bacon propõe difere da enumeração simples porque:",["procede por comparação de casos e exclusão, subindo gradualmente","parte de definições evidentes e deduz delas","conta casos favoráveis até que sejam muitos","dispensa a experiência"],"Método das tabelas e exclusões.","c05","ARGUMENTATION"),
- V("Para Bacon, os sistemas filosóficos recebidos pertencem aos ídolos do teatro.",True,"I, 44 e 61.","c02")])
+ S("A indução que Bacon propõe difere da enumeração simples porque:",["procede por comparação de casos e exclusão, subindo gradualmente","parte de definições evidentes e deduz delas","conta casos favoráveis até que sejam muitos","dispensa a experiência"],"I, 105; II, 11–18.","c05","ARGUMENTATION"),
+ V("Para Bacon, os sistemas filosóficos recebidos pertencem aos ídolos do teatro.",True,"I, 44 e 61.","c02")],genre="Como o texto é em aforismos, mostre como o aforismo se articula com os vizinhos.")
 u2=unit(MOD,2,"Galileu: o livro da natureza",2,
 ["Explicar a tese de que a natureza está escrita em linguagem matemática.","Distinguir qualidades que pertencem aos corpos das que dependem de quem sente.","Discutir a relação entre matemática e experiência."],
 r"""
@@ -49,7 +49,7 @@ Contra quem busca a verdade na autoridade de um autor, Galileu diz que a filosof
 
 ### Qualidades
 
-No § 48, distingue o que não se pode separar da noção de um corpo (figura, tamanho, lugar, movimento, número) do que, como sabores, odores e cócegas, existe em quem sente: retirado o animal, restariam só nomes para essas qualidades. A distinção reaparece em Descartes e em Locke, com o vocabulário de qualidades **primárias** e **secundárias**.
+No § 48, distingue o que não se pode separar da noção de um corpo (figura, tamanho, lugar, movimento, número) do que, como sabores, odores e cócegas, existe em quem sente: retirado o animal, restariam só nomes para essas qualidades. A distinção reaparece em Descartes e, com o vocabulário de qualidades **primárias** e **secundárias**, em Boyle e Locke.
 
 ### Questões
 
@@ -92,7 +92,7 @@ Sua posição é às vezes aproximada de um vitalismo materialista ou de um panp
 ["Um instrumento pode enganar de um modo que o olho não engana?","Atribuir percepção à matéria explica ou apenas renomeia?"],
 ["ref.cavendish.observations.sel"],["ref.bacon.novum.1-38"],"ref.broad.women.sel",
 [("O que Cavendish objeta ao microscópio?","Pode deformar e não revela as causas internas."),("Que tese defende sobre a matéria?","Move-se por si e tem percepção.")],
-"Leia as seções iniciais indicadas das Observações.",
+"Nas Observações, leia as primeiras seções, em que ela discute o microscópio e os limites da observação artificial, e as que tratam da matéria que se move e percebe (numeração a conferir).",
 ("DEBATE","Debater o valor dos instrumentos","- Escreva o melhor argumento de um experimentalista contra Cavendish e a resposta dela.",["c13","c12"]),
 [S("A reserva de Cavendish ao microscópio é que ele:",["pode deformar e não mostra as causas internas","é proibido pela religião","mostra demasiadas causas","só serve para o céu"],"Observations.","c09"),
  S("Contra o mecanicismo, Cavendish sustenta que a matéria:",["se move por si e percebe","é inerte e movida só por choques","não existe","é pura extensão sem atividade"],"Tese central de sua filosofia natural.","c04"),
@@ -111,7 +111,7 @@ A *Brevíssima relação da destruição das Índias*, publicada em 1552, descre
 
 ### O que há de filosófico
 
-A denúncia pressupõe teses: os povos americanos são seres racionais, com sociedades próprias; a fé não se impõe pela força; uma guerra sem injúria prévia é injusta. Essas teses se apoiam na tradição escolástica do direito natural (F03). Las Casas também chegou a admitir, e depois rejeitou com arrependimento, o uso de africanos escravizados, o que complica qualquer retrato simples.
+A denúncia pressupõe teses, desenvolvidas mais longamente em outras obras de Las Casas: os povos americanos são seres racionais, com sociedades próprias; a fé não se impõe pela força; uma guerra sem injúria prévia é injusta. Essas teses se apoiam na tradição escolástica do direito natural (F03). Las Casas também chegou a admitir, e depois rejeitou com arrependimento, o uso de africanos escravizados, o que complica qualquer retrato simples.
 """,
 [("guerra-justa","Guerra justa","Doutrina das condições em que a guerra seria moralmente permitida."),
  ("denuncia","Texto de denúncia","Escrito que visa mover um destinatário a agir, e que se lê levando em conta esse fim.")],
@@ -119,12 +119,12 @@ A denúncia pressupõe teses: os povos americanos são seres racionais, com soci
 ["Um texto interessado pode ser verdadeiro?","Que ideia de humanidade a denúncia pressupõe?"],
 ["ref.lascasas.relacao.prologo"],["ref.tomas.st.1-2-94"],None,
 [("Em que ano foi publicada a Brevíssima relação?","1552."),("Que tese sobre a evangelização a denúncia pressupõe?","A fé não se impõe pela força.")],
-"Leia o prólogo e a primeira parte da Brevíssima relação.",
+"Leia o argumento, o prólogo, a introdução e o capítulo sobre a ilha Espanhola da Brevíssima relação.",
 ("REFLECTION","Refletir sobre testemunho e prova","- Escreva meia página sobre como avaliar o testemunho de um autor engajado.",["c15","c13"]),
 [S("A *Brevíssima relação* é principalmente:",["um texto de denúncia dirigido ao poder real","um tratado de lógica","um relato de um conquistador em defesa própria","um comentário a Aristóteles"],"Gênero e destinatário.","c01","KNOWLEDGE"),
  S("Uma tese pressuposta pela denúncia é que:",["a fé não se impõe pela força","os povos americanos não são racionais","toda conquista é permitida com autorização real","a guerra dispensa injúria prévia"],"Base jurídico-moral.","c03"),
- V("Ler a obra como denúncia implica negar a violência que ela descreve.",False,"Pede crítica das cifras, não negação dos fatos.","c13","CRITICAL_ANALYSIS"),
- S("Sobre a escravização de africanos, Las Casas:",["chegou a admiti-la e depois rejeitou-a","sempre a defendeu","nunca tratou do assunto","foi o primeiro a condená-la, sem jamais tê-la admitido"],"Ponto que complica o retrato.","c01","KNOWLEDGE")])
+ V("Ler a *Brevíssima relação* como denúncia pede criticar as suas cifras sem negar a violência que ela documenta.",True,"Gênero e finalidade do texto.","c13","CRITICAL_ANALYSIS"),
+ S("Sobre a escravização de africanos, Las Casas:",["chegou a admiti-la e depois rejeitou-a","sempre a defendeu","nunca tratou do assunto","foi o primeiro a condená-la, sem jamais tê-la admitido"],"Ponto que complica o retrato.","c01","KNOWLEDGE")],genre="Como é um texto de denúncia ou de defesa, diga a quem se dirige e o que quer obter.")
 u5=unit(MOD,5,"Valladolid: Sepúlveda e Las Casas sobre a guerra",2,
 ["Reconstruir os argumentos de Sepúlveda pela justiça da guerra.","Reconstruir as respostas de Las Casas.","Avaliar os argumentos sem projetar o desfecho sobre o debate."],
 r"""
@@ -148,13 +148,13 @@ Responde que «bárbaro» tem vários sentidos e que os povos americanos têm go
  ("barbaro","Sentidos de «bárbaro»","Distinção usada por Las Casas para negar que o rótulo justifique a sujeição.")],
 "- O argumento da proteção de inocentes reaparece em debates atuais sobre intervenção armada, o que convida a examiná-lo com cuidado.",
 ["Proteger inocentes justifica uma guerra? Em que condições?","Que pressuposto os dois partilham?"],
-["ref.sepulveda.democrates.causas","ref.lascasas.relacao.prologo"],["ref.aristoteles.politica.1-3"] if False else [],None,
+["ref.sepulveda.democrates.causas","ref.lascasas.disputa.replicas"],["ref.aristoteles.politica.1-3"] if False else [],None,
 [("Quando foi a junta de Valladolid?","1550–1551."),("Cite duas causas de guerra alegadas por Sepúlveda.","Barbárie/servidão natural e punição de pecados contra a lei natural.")],
-"Leia a exposição das causas de guerra no Democrates segundo e releia o prólogo de Las Casas.",
+"Leia a exposição das causas de guerra no Democrates segundo e, no impresso de 1552 sobre a disputa, o sumário de Domingo de Soto, as objeções de Sepúlveda e as réplicas de Las Casas.",
 ("DEBATE","Montar o debate de Valladolid","- Formule cada causa de Sepúlveda como argumento e dê a resposta de Las Casas.\n- Diga qual premissa é mais vulnerável.",["c05","c13"]),
 [S("Sepúlveda apoia parte de sua argumentação em:",["uma leitura da servidão natural em Aristóteles","o contrato social","o ceticismo pirrônico","a liberdade de consciência"],"*Política* I.","c02","KNOWLEDGE"),
  S("Contra a guerra para salvar vítimas de sacrifícios, Las Casas alega que:",["ela causaria males maiores que os evitados","não existe inocente","o rei não pode fazer guerra alguma","sacrifícios são permitidos pela lei natural"],"Argumento da proporção.","c05","ARGUMENTATION"),
  V("A junta de Valladolid proferiu uma sentença final clara a favor de Las Casas.",False,"Não houve decisão conclusiva.","c01"),
  D("TEXT_INTERPRETATION","Interprete o argumento de Sepúlveda pela justiça da guerra e a resposta de Las Casas a uma de suas causas. Indique o pressuposto que ambos partilham, se houver, e o que é interpretação sua.",
-   ["Reconstrói ao menos duas causas alegadas por Sepúlveda.","Reconstrói a resposta de Las Casas a uma delas.","Identifica um pressuposto partilhado ou argumenta que não há.","Distingue texto e interpretação."],"rub.interpretacao",["c03","c08"])])
+   ["Reconstrói ao menos duas causas alegadas por Sepúlveda.","Reconstrói a resposta de Las Casas a uma delas.","Identifica um pressuposto partilhado ou argumenta que não há.","Distingue texto e interpretação."],"rub.interpretacao",["c03","c08"])],genre="Como é um texto de denúncia ou de defesa, diga a quem se dirige e o que quer obter.")
 module(1,"Renascimento, revolução científica e método","Bacon, Galileu e Cavendish sobre o método e a natureza; Las Casas, Sepúlveda e a controvérsia de Valladolid.",[u1,u2,u3,u4,u5])

@@ -22,7 +22,7 @@ Primárias (solidez, extensão, figura, movimento) estão nos corpos e nossas id
 ["O que Locke precisa supor para recusar o inatismo?","Como saber que uma ideia se assemelha à coisa?"],
 ["ref.locke.ensaio.2-1"],["ref.galileu.ensaiador.6-48"],"ref.broad.women.sel" if False else None,
 [("Quais são as duas fontes das ideias?","Sensação e reflexão."),("O que são qualidades secundárias nos corpos?","Poderes de produzir sensações.")],
-"Leia o livro II, capítulos 1 e 8.",
+"Leia os capítulos 2 e 3 do livro I (contra os princípios inatos) e os capítulos 1 e 8 do livro II.",
 ("CONCEPT_STUDY","Classificar qualidades","- Classifique seis propriedades de um objeto e justifique cada escolha.",["c04","c09"]),
 [S("Para Locke, as duas fontes das ideias são:",["sensação e reflexão","inatismo e revelação","memória e linguagem","razão pura e hábito"],"II, 1.","c09","KNOWLEDGE"),
  S("Uma cor, como qualidade secundária, é no corpo:",["um poder de produzir em nós uma sensação","uma semelhança exata da ideia","uma substância separada","uma ideia inata"],"II, 8.","c04"),
@@ -53,12 +53,12 @@ A teoria foi usada para justificar a apropriação de terras na América; a rela
 ["A condição de deixar o bastante pode ser satisfeita hoje?","Que distingue liberdade de licença?"],
 ["ref.locke.governo.2-9"],["ref.tomas.st.1-2-94"],None,
 [("Que lei rege o estado de natureza?","A lei natural, que proíbe prejudicar outrem."),("Quais são as condições da apropriação?","Deixar o bastante e não desperdiçar.")],
-"Leia os capítulos 2, 5 e 9 do Segundo tratado.",
+"Leia os capítulos 2, 5 e 9 do Segundo tratado e os §§ 149 e 221 e 222 (capítulos 13 e 19).",
 ("DEBATE","Debater a apropriação","- Defenda e critique o argumento do trabalho; aplique as condições a um caso atual.",["c13","c08"]),
 [S("No estado de natureza de Locke:",["há liberdade regida por lei natural, não licença","há guerra de todos contra todos necessária","não há nenhuma obrigação","o rei já existe"],"Cap. 2.","c08"),
  S("Uma condição da apropriação é que:",["sobre o bastante e igualmente bom para os outros","o rei autorize cada coleta","o bem não tenha utilidade","ninguém mais trabalhe"],"Cap. 5.","c05","ARGUMENTATION"),
  S("Os seres humanos instituem governo, segundo o cap. 9, sobretudo para:",["preservar a propriedade em sentido amplo","abolir a lei natural","transferir todo poder sem condições","impor uma religião"],"Cap. 9.","c03"),
- V("Para Locke, o governo pode trair o seu fim sem que isso autorize resistência.",False,"Há direito de resistência.","c08","INTERPRETATION")])
+ V("Para Locke, o poder político é confiado, e o povo pode resistir quando ele trai o seu fim.",True,"Caps. 13 e 19.","c08","INTERPRETATION")])
 u3=unit(MOD,3,"Astell: por que educar as mulheres",2,
 ["Situar Mary Astell e a sua proposta.","Reconstruir o argumento contra atribuir à natureza o efeito da falta de instrução.","Relacionar sua posição com as de Descartes e Locke."],
 r"""
@@ -68,7 +68,7 @@ r"""
 
 ### O argumento
 
-A incapacidade atribuída às mulheres é, em grande parte, efeito da educação que recebem: se todas têm uma alma racional, têm o dever de cultivá-la. Astell usa ideias cartesianas sobre método e sobre o bom uso da razão.
+A incapacidade atribuída às mulheres é, em grande parte, efeito da educação que recebem: se todas têm uma alma racional, têm o dever de cultivá-la. Astell usa ideias cartesianas sobre método e sobre o bom uso da razão, desenvolvidas sobretudo na parte II da Proposta (1697).
 
 ### Astell e Locke
 
@@ -80,12 +80,12 @@ Ela criticou em outras obras posições associadas a Locke, entre elas a assimet
 ["A educação pode criar o que se toma por natureza?","Um argumento religioso e um racional podem apoiar a mesma conclusão?"],
 ["ref.astell.proposal.1"],["ref.pizan.cidade.1-1","ref.descartes.discurso.2"],"ref.broad.women.sel",
 [("O que propõe Astell?","Um retiro de estudo para mulheres."),("Qual é o argumento central?","A incapacidade atribuída vem em grande parte da educação.")],
-"Leia a parte I da Proposta.",
+"Leia a parte I da Proposta; como complemento, o capítulo 3 da parte II, sobre as regras do pensar.",
 ("COMPARISON","Comparar Astell e Pizan","- Compare como cada uma responde à tese da inferioridade intelectual.",["c07","c12"]),
 [S("Segundo Astell, a suposta inferioridade intelectual das mulheres vem, em grande parte:",["da educação que lhes é dada","de uma alma não racional","da lei natural","do clima"],"Proposta, parte I.","c03"),
  S("A proposta concreta da obra é:",["um retiro para estudo e virtude","um exército feminino","a abolição do casamento","uma nova religião"],"Proposta.","c01","KNOWLEDGE"),
  S("Astell recorre a ideias de:",["método e bom uso da razão de inspiração cartesiana","empirismo radical de Hume","ceticismo pirrônico","materialismo mecanicista"],"Influência cartesiana.","c02","KNOWLEDGE"),
- V("É ponto pacífico que Astell era feminista no sentido atual.",False,"Discute-se.","c13","CRITICAL_ANALYSIS")])
+ V("É ponto pacífico que Astell era feminista no sentido atual.",False,"Discute-se.","c13","CRITICAL_ANALYSIS")],mins=(150,75))
 u4=unit(MOD,4,"Berkeley: ser é ser percebido",2,
 ["Reconstruir o argumento contra a matéria.","Entender o papel de Deus no sistema.","Responder a objeções comuns."],
 r"""
@@ -115,7 +115,7 @@ A anedota de Samuel Johnson chutando uma pedra não refuta a tese, pois a resist
 ("LOGIC_EXERCISE","Reconstruir o argumento contra a matéria","- Forma padrão e a premissa mais disputável.",["c05","c13"]),
 [S("O princípio de que uma ideia só se assemelha a uma ideia serve para:",["negar que ideias copiem qualidades de uma matéria não percebida","afirmar a matéria","provar as ideias inatas","distinguir sensação de reflexão"],"§ 8.","c05","ARGUMENTATION"),
  S("As ideias dos sentidos, para Berkeley, têm origem:",["em Deus","na minha vontade","na matéria","no acaso"],"§§ 29–30.","c04"),
- V("Berkeley sustenta que o mundo sensível é pura ilusão.",False,"As ideias são reais e ordenadas.","c13","INTERPRETATION"),
+ V("Para Berkeley, as ideias dos sentidos são mais fortes e ordenadas que as da imaginação e não dependem da minha vontade.",True,"§§ 29–30.","c13","INTERPRETATION"),
  S("A resposta de chutar uma pedra falha porque:",["a resistência sentida também é percebida","Johnson não a chutou","pedras são ideias inatas","Berkeley negava o movimento"],"A objeção pressupõe o que discute.","c06","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","O argumento contra a matéria é sólido? Reconstrua-o, escolha a premissa que examinará e defenda uma posição.",
    ["Premissas e conclusão explícitas.","Escolhe e examina uma premissa.","Considera uma resposta de Berkeley.","Conclui."],"rub.argumento",["c05","c09"],("ARGUMENTATION","CRITICAL_ANALYSIS"))])
@@ -149,7 +149,7 @@ Para uns, Hume nega que haja causas na natureza; para outros (o «novo Hume»), 
  V("Há consenso de que Hume negava a existência de causas na natureza.",False,"É disputado.","c13","CRITICAL_ANALYSIS"),
  D("TEXT_INTERPRETATION","Interprete a seção VII: o que Hume procura, o que não encontra e onde acha a origem da ideia de necessidade. Indique uma leitura debatida.",
    ["Explica a busca pela impressão.","Mostra a falta de impressão de poder.","Explica o papel do hábito.","Apresenta uma leitura debatida sem tratá-la como consenso."],"rub.interpretacao",["c03","c09"])])
-u6=unit(MOD,6,"Hume: o eu, o ser e o dever",2,
+u6=unit(MOD,6,"Hume: o eu, o é e o deve",2,
 ["Expor a teoria do eu como feixe.","Explicar o problema do é e do deve.","Comparar com o não-eu budista sem forçar a semelhança."],
 r"""
 ### O eu
@@ -167,10 +167,10 @@ A análise lembra a doutrina budista do não-eu (F02), mas os fins diferem: a bu
 [("feixe","Teoria do feixe","O eu como coleção de percepções, sem substância subjacente."),
  ("is-ought","Passagem do é ao deve","Questão sobre como derivar prescrições de descrições.")],
 "- «Ele é seu irmão; logo, você deve ajudá-lo»: falta explicitar a premissa que liga os dois.",
-["O eu que procura não encontrar um eu é quem?","A premissa que falta pode ser moral?"],
+["Quem é o eu que procura um eu e não o encontra?","A premissa que falta pode ser moral?"],
 ["ref.hume.tratado.1-4-6"],["ref.astell.proposal.1"] if False else [],None,
 [("O que Hume encontra ao olhar para dentro?","Sempre alguma percepção particular."),("Que observação faz em III.1.1?","A passagem de é a deve sem justificativa.")],
-"Leia o Tratado I, 4, 6 e III, 1, 1.",
+"Leia o Tratado I, 4, 6, o trecho do apêndice sobre a identidade pessoal e III, 1, 1.",
 ("REFLECTION","Procurar o eu","- Faça o experimento de introspecção e compare com o relato de Hume.",["c15","c09"]),
 [S("Para Hume, o eu é:",["um feixe de percepções em fluxo","uma substância simples percebida diretamente","o corpo apenas","uma ideia inata"],"I, 4, 6.","c04"),
  S("A observação sobre «é» e «deve»:",["pede que se explique a nova relação","prova que não há moral","prova a lei natural","trata da geometria"],"III, 1, 1.","c05","ARGUMENTATION"),

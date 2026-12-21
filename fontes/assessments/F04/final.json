@@ -82,7 +82,7 @@
           ],
           "explanationMarkdown": "§ 6.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c03"
@@ -154,7 +154,7 @@
           ],
           "explanationMarkdown": "1550–1551.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c08"
@@ -166,34 +166,34 @@
         {
           "id": "q.f04.final.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O cogito estabelece que:",
+          "promptMarkdown": "«Posso duvidar de que tenho um corpo, mas não posso duvidar de que penso enquanto duvido.» O que esse raciocínio, sozinho, autoriza concluir?",
           "options": [
             {
               "id": "a",
-              "text": "existo como coisa que pensa enquanto penso"
+              "text": "Que existo enquanto penso, sem decidir ainda o que sou quanto ao corpo"
             },
             {
               "id": "b",
-              "text": "os sentidos são seguros"
+              "text": "Que Deus não pode enganar"
             },
             {
               "id": "c",
-              "text": "Deus não engana"
+              "text": "Que os sentidos nunca enganam"
             },
             {
               "id": "d",
-              "text": "os corpos existem"
+              "text": "Que o corpo não existe"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Meditação II.",
+          "explanationMarkdown": "Alcance do cogito (Med. II).",
           "dimensions": [
-            "KNOWLEDGE"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c09"
+            "comp.c05"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -202,34 +202,34 @@
         {
           "id": "q.f04.final.006",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A objeção de Elisabeth a Descartes diz respeito:",
+          "promptMarkdown": "«Todo movimento requer impulso; o impulso requer contato e extensão; a alma não é extensa.» A conclusão que pressiona Descartes é:",
           "options": [
             {
               "id": "a",
-              "text": "à interação entre alma imaterial e corpo"
+              "text": "A alma, assim concebida, não poderia mover o corpo"
             },
             {
               "id": "b",
-              "text": "à existência do mundo externo"
+              "text": "O corpo não é extenso"
             },
             {
               "id": "c",
-              "text": "à substância única"
+              "text": "Não há movimento voluntário nem involuntário"
             },
             {
               "id": "d",
-              "text": "à teoria das cores"
+              "text": "A alma é um corpo sutil, como Descartes afirma"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "1643.",
+          "explanationMarkdown": "Argumento de Elisabeth, 1643.",
           "dimensions": [
-            "KNOWLEDGE"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c03"
+            "comp.c05"
           ],
           "neutralityChecked": false,
           "sequence": 6,
@@ -262,7 +262,7 @@
           ],
           "explanationMarkdown": "Ética I, 14.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c04"
@@ -310,34 +310,34 @@
         {
           "id": "q.f04.final.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Para Locke, as ideias vêm:",
+          "promptMarkdown": "Um empirista diz: «Se houvesse princípios inatos, todos os reconheceriam; crianças não os reconhecem.» A forma do argumento é:",
           "options": [
             {
               "id": "a",
-              "text": "só da razão pura"
+              "text": "Analogia"
             },
             {
               "id": "b",
-              "text": "da autoridade"
+              "text": "Indução por enumeração"
             },
             {
               "id": "c",
-              "text": "de princípios inatos"
+              "text": "Afirmar o consequente"
             },
             {
               "id": "d",
-              "text": "da experiência: sensação e reflexão"
+              "text": "Negar o consequente (modus tollens)"
             }
           ],
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "II, 1.",
+          "explanationMarkdown": "Livro I do Ensaio.",
           "dimensions": [
-            "KNOWLEDGE"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c09"
+            "comp.c05"
           ],
           "neutralityChecked": false,
           "sequence": 9,
@@ -418,34 +418,34 @@
         {
           "id": "q.f04.final.012",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A origem da ideia de conexão necessária, para Hume, está:",
+          "promptMarkdown": "«Sempre que a primeira bola tocou a segunda, esta se moveu.» Segundo Hume, o que falta para que daí se deduza que ela tem de se mover?",
           "options": [
             {
               "id": "a",
-              "text": "numa demonstração"
+              "text": "Falta observar o poder com um instrumento"
             },
             {
               "id": "b",
-              "text": "na percepção de um poder"
+              "text": "Basta repetir o caso mais vezes"
             },
             {
               "id": "c",
-              "text": "no hábito e no sentimento da mente"
+              "text": "Não há dedução possível: o contrário é concebível sem contradição"
             },
             {
               "id": "d",
-              "text": "na definição"
+              "text": "Falta definir a palavra «bola»"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Seção VII.",
+          "explanationMarkdown": "Seções IV e VII.",
           "dimensions": [
-            "KNOWLEDGE"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c09"
+            "comp.c05"
           ],
           "neutralityChecked": false,
           "sequence": 12,
@@ -478,7 +478,7 @@
           ],
           "explanationMarkdown": "Tratado III.1.1.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c05"
@@ -490,31 +490,31 @@
         {
           "id": "q.f04.final.014",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Du Châtelet defende que as hipóteses:",
+          "promptMarkdown": "Uma hipótese prevê um fenômeno que a observação desmente. Para Du Châtelet, deve-se:",
           "options": [
             {
               "id": "a",
-              "text": "são dogmas"
+              "text": "preferir a autoridade de quem a propôs"
             },
             {
               "id": "b",
-              "text": "são sempre ilegítimas"
+              "text": "mantê-la, pois explica outros casos, sem exame"
             },
             {
               "id": "c",
-              "text": "são necessárias e se testam pela observação"
+              "text": "abandoná-la ou corrigi-la"
             },
             {
               "id": "d",
-              "text": "dispensam a experiência"
+              "text": "rejeitar toda hipótese daí em diante"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Instituições, cap. 4.",
+          "explanationMarkdown": "Cap. 4.",
           "dimensions": [
-            "KNOWLEDGE"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c09"
@@ -622,7 +622,7 @@
           ],
           "explanationMarkdown": "Chuanxi lu.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c03"
@@ -678,15 +678,15 @@
             },
             {
               "id": "b",
-              "text": "incontestada"
+              "text": "consensualmente etíope"
             },
             {
               "id": "c",
-              "text": "de Kant"
+              "text": "atribuída hoje, sem disputa, a um escriba do século XIX"
             },
             {
               "id": "d",
-              "text": "de Sor Juana"
+              "text": "consensualmente de d'Urbino"
             }
           ],
           "answerKey": [
@@ -730,7 +730,7 @@
           ],
           "explanationMarkdown": "Resposta.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c05"
@@ -814,34 +814,34 @@
         {
           "id": "q.f04.final.023",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Nas antinomias dinâmicas, tese e antítese:",
+          "promptMarkdown": "No rio, vejo o barco primeiro acima e depois abaixo, e não posso inverter a ordem. Kant usa o caso para sustentar que:",
           "options": [
             {
               "id": "a",
-              "text": "são sempre falsas"
+              "text": "toda ordem de percepções é arbitrária"
             },
             {
               "id": "b",
-              "text": "são idênticas"
+              "text": "a causalidade é hábito adquirido ao ver barcos"
             },
             {
               "id": "c",
-              "text": "podem ser ambas verdadeiras em sentidos diferentes"
+              "text": "a ordem objetiva supõe uma regra que determina a sucessão"
             },
             {
               "id": "d",
-              "text": "são empiricamente testáveis"
+              "text": "conhecemos o rio como coisa em si"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Solução.",
+          "explanationMarkdown": "B 232–238.",
           "dimensions": [
-            "KNOWLEDGE"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c06"
+            "comp.c05"
           ],
           "neutralityChecked": false,
           "sequence": 23,

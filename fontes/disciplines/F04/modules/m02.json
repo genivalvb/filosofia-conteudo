@@ -47,12 +47,22 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.descartes.meditacoes.m3",
+            "referenceId": "ref.descartes.meditacoes.m1",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
           {
             "referenceId": "ref.descartes.meditacoes.m2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.objecoes",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           }
@@ -86,11 +96,13 @@
             "title": "Ler a fonte: Descartes: o método e a dúvida",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia a parte II do Discurso e a Meditação Terceira.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia a parte II do Discurso e as Meditações Primeira, Segunda e Terceira; como complemento, a objeção de Arnauld sobre o círculo e a resposta.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
               "ref.descartes.discurso.2",
+              "ref.descartes.meditacoes.m1",
+              "ref.descartes.meditacoes.m2",
               "ref.descartes.meditacoes.m3"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
@@ -124,7 +136,10 @@
             ],
             "referenceIds": [
               "ref.descartes.discurso.2",
-              "ref.descartes.meditacoes.m3"
+              "ref.descartes.meditacoes.m1",
+              "ref.descartes.meditacoes.m2",
+              "ref.descartes.meditacoes.m3",
+              "ref.descartes.meditacoes.objecoes"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -157,6 +172,8 @@
             ],
             "referenceIds": [
               "ref.descartes.discurso.2",
+              "ref.descartes.meditacoes.m1",
+              "ref.descartes.meditacoes.m2",
               "ref.descartes.meditacoes.m3"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
@@ -212,7 +229,7 @@
           "Formular a objeção de Elisabeth sobre a interação.",
           "Avaliar as respostas de Descartes."
         ],
-        "theoryMarkdown": "### A distinção\n\nNa Meditação Sexta, Descartes argumenta que, como pode conceber clara e distintamente a mente sem o corpo e o corpo sem a mente, são substâncias realmente distintas: uma pensa, sem extensão; a outra é extensa, sem pensamento. Mas acrescenta que a mente não está no corpo como um piloto no navio: estão intimamente unidos.\n\n### A pergunta de Elisabeth\n\n**Elisabeth da Boêmia** (1618–1680), princesa palatina exilada nos Países Baixos, escreveu-lhe em maio de 1643: como pode a alma, sendo só substância pensante, mover o corpo, se todo movimento parece exigir impulso, contato e extensão?\n\n### A resposta\n\nDescartes recorre a noções primitivas: a extensão para o corpo, o pensamento para a alma e a **união** para os dois juntos, que se conheceria melhor pela vida comum e pelos sentidos que pela metafísica. Elisabeth não se dá por satisfeita e diz que lhe seria mais fácil conceder matéria à alma do que entender como um ser imaterial move um corpo.\n\n### Importância\n\nA correspondência mostra Elisabeth como interlocutora filosófica, não mera destinatária, e põe o problema da causalidade mental que ainda ocupa a filosofia da mente (F09, F14).",
+        "theoryMarkdown": "### A distinção\n\nNa Meditação Sexta, Descartes argumenta que, como pode conceber clara e distintamente a mente sem o corpo e o corpo sem a mente, são substâncias realmente distintas, com a premissa de que Deus pode produzir separado tudo o que concebo distintamente: uma pensa, sem extensão; a outra é extensa, sem pensamento. Mas acrescenta que a mente não está no corpo como um piloto no navio: estão intimamente unidos.\n\n### A pergunta de Elisabeth\n\n**Elisabeth da Boêmia** (1618–1680), princesa palatina exilada nos Países Baixos, escreveu-lhe em maio de 1643: como pode a alma, sendo só substância pensante, mover o corpo, se todo movimento parece exigir impulso, contato e extensão?\n\n### A resposta\n\nDescartes recorre a noções primitivas: a extensão para o corpo, o pensamento para a alma e a **união** para os dois juntos, que se conheceria melhor pela vida comum e pelos sentidos que pela metafísica. Elisabeth não se dá por satisfeita e diz que lhe seria mais fácil conceder matéria à alma do que entender como um ser imaterial move um corpo.\n\n### Importância\n\nA correspondência mostra Elisabeth como interlocutora filosófica, não mera destinatária, e põe o problema da causalidade mental que ainda ocupa a filosofia da mente (F09, F14).",
         "concepts": [
           {
             "id": "concept.f04.distincao-real",
@@ -336,7 +353,7 @@
             "title": "Reler um trecho e fazer a ficha analítica",
             "description": "Releitura atenta de um trecho curto da fonte.",
             "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
-            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como se trata de correspondência, diga quem escreve a quem, o que responde e que réplica provoca.\n- Registre no caderno como nota.",
             "estimatedMinutes": 50,
             "prerequisites": [
               {
@@ -434,7 +451,7 @@
           "Explicar por que há uma só substância.",
           "Entender «Deus ou Natureza» sem reduzir a fórmula a slogans."
         ],
-        "theoryMarkdown": "### Ordem geométrica\n\n**Baruch Spinoza** (1632–1677), nascido em Amsterdã numa família judaica de origem portuguesa e expulso da comunidade em 1656, escreveu a *Ética* «demonstrada à maneira dos geômetras», publicada postumamente em 1677.\n\n### Substância, atributos, modos\n\nSubstância é o que existe em si e se concebe por si; atributo, o que o intelecto percebe como constituindo a sua essência; modo, uma afecção da substância. Deus é a substância de infinitos atributos (I, def. 6) e, como não pode haver duas substâncias do mesmo atributo (I, 5), Deus é a única (I, 14). Tudo o que existe é em Deus (I, 15).\n\n### Contra as causas finais\n\nO apêndice da parte I critica a ideia de que Deus age em vista de fins, projeção do fato de que os humanos ignoram as causas e conhecem seus próprios apetites.\n\n### «Deus ou Natureza»\n\nA expressão *Deus sive Natura* aparece no prefácio da parte IV e em IV, 4. Se isso é panteísmo, ateísmo ou outra coisa é disputa antiga.",
+        "theoryMarkdown": "### Ordem geométrica\n\n**Baruch Spinoza** (1632–1677), nascido em Amsterdã numa família judaica de origem portuguesa e expulso da comunidade em 1656, escreveu a *Ética* «demonstrada à maneira dos geômetras», publicada postumamente em 1677.\n\n### Substância, atributos, modos\n\nSubstância é o que existe em si e se concebe por si; atributo, o que o intelecto percebe como constituindo a sua essência; modo, uma afecção da substância. Deus é a substância de infinitos atributos (I, def. 6) e existe necessariamente (I, 11). Como tem todos os atributos e não há duas substâncias com o mesmo atributo (I, 5), nenhuma outra pode existir (I, 14). Tudo o que existe é em Deus (I, 15).\n\n### Contra as causas finais\n\nO apêndice da parte I critica a ideia de que Deus age em vista de fins, projeção do fato de que os humanos ignoram as causas e conhecem seus próprios apetites.\n\n### «Deus ou Natureza»\n\nA expressão *Deus sive Natura* aparece no prefácio da parte IV e em IV, 4. Se isso é panteísmo, ateísmo ou outra coisa é disputa antiga.",
         "concepts": [
           {
             "id": "concept.f04.substancia-modo",
@@ -478,7 +495,7 @@
           {
             "id": "rp.f04.m02.u03.02",
             "promptMarkdown": "Por que há uma só substância?",
-            "answerHintMarkdown": "Deus tem infinitos atributos e não há duas substâncias com o mesmo atributo."
+            "answerHintMarkdown": "Deus existe necessariamente e tem infinitos atributos, e não há duas substâncias com o mesmo atributo."
           }
         ],
         "assessmentIds": [
@@ -529,7 +546,8 @@
               }
             ],
             "referenceIds": [
-              "ref.spinoza.etica.1"
+              "ref.spinoza.etica.1",
+              "ref.maimonides.guia.1-50"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -551,7 +569,7 @@
             "title": "Reler um trecho e fazer a ficha analítica",
             "description": "Releitura atenta de um trecho curto da fonte.",
             "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
-            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como o texto é em ordem geométrica, indique de que definições e proposições o trecho depende.\n- Registre no caderno como nota.",
             "estimatedMinutes": 50,
             "prerequisites": [
               {
@@ -616,7 +634,7 @@
           "Distinguir paixões e ações.",
           "Avaliar a ideia de liberdade como compreensão."
         ],
-        "theoryMarkdown": "### O esforço de perseverar\n\nCada coisa se esforça, quanto está em si, por perseverar no seu ser (III, 6); esse esforço é a sua essência atual (III, 7). O desejo, a alegria e a tristeza são os afetos fundamentais, pelos quais aumenta ou diminui a potência de agir (III, 11).\n\n### Paixões e ações\n\nSomos passivos quando sofremos afetos cuja causa adequada não somos nós; ativos quando entendemos adequadamente. Spinoza promete tratar as ações e apetites humanos como linhas, superfícies e corpos (III, prefácio): não rir, não lamentar, mas entender é o espírito da obra.\n\n### Liberdade\n\nNão há vontade livre sem causa. A liberdade é agir pela necessidade da própria natureza, e a mente a amplia ao formar ideias claras dos afetos (V, 3), culminando no amor intelectual de Deus (V, 36).\n\n### Uma pergunta\n\nSe tudo é necessário, o que significa progredir na liberdade? Intérpretes respondem de modos diferentes.",
+        "theoryMarkdown": "### O esforço de perseverar\n\nCada coisa se esforça, quanto está em si, por perseverar no seu ser (III, 6); esse esforço é a sua essência atual (III, 7). O desejo, a alegria e a tristeza são os afetos fundamentais, pelos quais aumenta ou diminui a potência de agir (III, 11).\n\n### Paixões e ações\n\nSomos passivos quando sofremos afetos cuja causa adequada não somos nós; ativos quando entendemos adequadamente. Spinoza promete tratar as ações e apetites humanos como linhas, superfícies e corpos (III, prefácio): a fórmula «não rir, não lamentar, mas entender» (próxima de *Tratado político* I, 4) resume o espírito do projeto.\n\n### Liberdade\n\nNão há vontade livre sem causa. A liberdade é agir pela necessidade da própria natureza, e a mente a amplia ao formar ideias claras dos afetos (V, 3), culminando no amor intelectual de Deus (V, 36).\n\n### Uma pergunta\n\nSe tudo é necessário, o que significa progredir na liberdade? Intérpretes respondem de modos diferentes.",
         "concepts": [
           {
             "id": "concept.f04.conatus",
@@ -670,7 +688,7 @@
             "title": "Ler a fonte: Spinoza: afetos, servidão e liberdade",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o prefácio e as proposições 6 a 11 da parte III e as proposições 1 a 6 e 36 a 42 da parte V.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia, na parte III, o prefácio, as definições 1 a 3 e as proposições 1, 3 e 6 a 11; o prefácio da parte IV; e, na parte V, as proposições 1 a 6 e 36 a 42.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -706,7 +724,8 @@
               }
             ],
             "referenceIds": [
-              "ref.spinoza.etica.3-5"
+              "ref.spinoza.etica.3-5",
+              "ref.spinoza.etica.1"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -728,7 +747,7 @@
             "title": "Reler um trecho e fazer a ficha analítica",
             "description": "Releitura atenta de um trecho curto da fonte.",
             "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
-            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como o texto é em ordem geométrica, indique de que definições e proposições o trecho depende.\n- Registre no caderno como nota.",
             "estimatedMinutes": 50,
             "prerequisites": [
               {
@@ -806,7 +825,7 @@
             "definitionMarkdown": "Acordo entre as substâncias sem causalidade entre elas."
           }
         ],
-        "examplesMarkdown": "- Dois relógios ajustados de antemão marcam a mesma hora sem um agir no outro: imagem usada na tradição para a harmonia.",
+        "examplesMarkdown": "- Dois relógios ajustados de antemão marcam a mesma hora sem um agir no outro: imagem que o próprio Leibniz usa nos textos sobre o seu «sistema novo».",
         "reflectionQuestions": [
           "O que se ganha ao negar a causalidade entre substâncias?",
           "Pode haver percepção sem consciência?"
@@ -847,7 +866,7 @@
             "title": "Ler a fonte: Leibniz: as mônadas",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia os §§ 1 a 30 da Monadologia.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia os §§ 1 a 30, 49 a 52 e 78 a 81 da Monadologia.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -883,7 +902,8 @@
               }
             ],
             "referenceIds": [
-              "ref.leibniz.monadologia.1-30"
+              "ref.leibniz.monadologia.1-30",
+              "ref.spinoza.etica.1"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -905,7 +925,7 @@
             "title": "Reler um trecho e fazer a ficha analítica",
             "description": "Releitura atenta de um trecho curto da fonte.",
             "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
-            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Como o texto é em aforismos, mostre como o aforismo se articula com os vizinhos.\n- Registre no caderno como nota.",
             "estimatedMinutes": 50,
             "prerequisites": [
               {
@@ -1060,7 +1080,8 @@
               }
             ],
             "referenceIds": [
-              "ref.leibniz.monadologia.31-90"
+              "ref.leibniz.monadologia.31-90",
+              "ref.tomas.st.1-2-3"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",

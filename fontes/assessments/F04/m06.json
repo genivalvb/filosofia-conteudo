@@ -9,13 +9,14 @@
         "id": "unit.f04.m06.u01"
       },
       "title": "Avaliação — Kant: o projeto crítico",
-      "kind": "OBJECTIVE",
-      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
+      "rubricId": "rub.interpretacao",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -140,6 +141,30 @@
           ],
           "neutralityChecked": false,
           "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u01.005",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete a proposta do prefácio B (B XVI–XVIII): o que se supõe, por analogia com quem, e o que isso muda sobre o que podemos conhecer a priori.",
+          "expectedPoints": [
+            "Expõe a hipótese sobre objetos e conhecimento.",
+            "Explica a analogia com Copérnico e seu limite.",
+            "Liga a hipótese aos juízos sintéticos a priori.",
+            "Distingue texto e interpretação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTERPRETATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -378,9 +403,9 @@
         {
           "id": "q.f04.m06.u03.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Para Kant, o princípio causal vale também para coisas em si.",
-          "answerKey": false,
-          "explanationMarkdown": "Vale para a experiência possível.",
+          "promptMarkdown": "Para Kant, o princípio causal vale para os objetos da experiência possível.",
+          "answerKey": true,
+          "explanationMarkdown": "Alcance da segunda analogia.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -544,9 +569,9 @@
         {
           "id": "q.f04.m06.u04.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A solução crítica prova teoricamente que somos livres.",
-          "answerKey": false,
-          "explanationMarkdown": "Permite pensar a liberdade, não conhecê-la.",
+          "promptMarkdown": "A solução da terceira antinomia permite pensar a liberdade sem que se possa conhecê-la teoricamente.",
+          "answerKey": true,
+          "explanationMarkdown": "Solução crítica.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],

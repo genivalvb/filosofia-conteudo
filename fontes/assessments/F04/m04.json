@@ -61,15 +61,15 @@
           "options": [
             {
               "id": "a",
-              "text": "ceticismo pirrônico e teologia"
+              "text": "vórtices cartesianos e recusa de toda metafísica"
             },
             {
               "id": "b",
-              "text": "empirismo de Berkeley e moísmo"
+              "text": "empirismo de Locke e recusa de hipóteses"
             },
             {
               "id": "c",
-              "text": "lógica estoica e alquimia"
+              "text": "ocasionalismo e física aristotélica"
             },
             {
               "id": "d",
@@ -293,13 +293,14 @@
         "id": "unit.f04.m04.u03"
       },
       "title": "Avaliação — Rousseau: a vontade geral",
-      "kind": "OBJECTIVE",
-      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
+      "rubricId": "rub.argumento",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -377,14 +378,14 @@
         {
           "id": "q.f04.m04.u03.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A leitura de «forçado a ser livre» é unânime.",
-          "answerKey": false,
-          "explanationMarkdown": "É disputada.",
+          "promptMarkdown": "Para Rousseau, a soberania não pode ser representada.",
+          "answerKey": true,
+          "explanationMarkdown": "Contrato III, 15.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c08"
           ],
           "neutralityChecked": false,
           "sequence": 3,
@@ -424,6 +425,30 @@
           ],
           "neutralityChecked": false,
           "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u03.005",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua o argumento pelo qual quem obedece à vontade geral é «forçado a ser livre», apresente a objeção mais forte e conclua.",
+          "expectedPoints": [
+            "Explicita premissas e conclusão.",
+            "Distingue vontade geral de vontade de todos.",
+            "Formula uma objeção.",
+            "Conclui com razões."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "ARGUMENTATION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -492,15 +517,15 @@
             },
             {
               "id": "b",
-              "text": "no Contrato social"
+              "text": "na tese de que a soberania é indivisível"
             },
             {
               "id": "c",
-              "text": "na teoria da música"
+              "text": "na origem da propriedade no segundo Discurso"
             },
             {
               "id": "d",
-              "text": "na botânica"
+              "text": "na crítica às artes e ciências"
             }
           ],
           "answerKey": [

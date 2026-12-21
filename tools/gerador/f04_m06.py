@@ -17,7 +17,7 @@ No prefácio da segunda edição (1787), Kant propõe supor que os objetos se re
 """,
 [("sintetico-priori","Juízo sintético a priori","Amplia o conhecimento sem depender da experiência."),
  ("virada-copernicana","Virada copernicana","Hipótese de que os objetos se regulam pelas formas do nosso conhecer.")],
-"- «Todo corpo é extenso» é analítico; «todo efeito tem uma causa» é, para Kant, sintético a priori.",
+"- «Todo corpo é extenso» é analítico; «tudo o que acontece tem uma causa» é, para Kant, sintético a priori (B 13).",
 ["A distinção analítico/sintético é nítida?","O que se perde com a virada?"],
 ["ref.kant.crp.prefacio-b","ref.kant.prolegomenos.prefacio"],["ref.hume.investigacao.7"],None,
 [("Que autor despertou Kant do sono dogmático?","Hume."),("Qual é a pergunta central da Crítica?","Como são possíveis juízos sintéticos a priori.")],
@@ -26,7 +26,8 @@ No prefácio da segunda edição (1787), Kant propõe supor que os objetos se re
 [S("Um juízo sintético:",["acrescenta ao conceito do sujeito algo que ele não contém","apenas explicita o conceito","é sempre a posteriori","é sempre falso"],"Introdução à CRP.","c04","KNOWLEDGE"),
  S("A analogia com Copérnico indica que:",["os objetos, enquanto conhecidos, se regulam pelas formas do conhecer","a Terra é o centro","a ciência dispensa o sujeito","a metafísica é impossível em todo sentido"],"Prefácio B.","c03"),
  V("Para Kant, todo juízo a priori é analítico.",False,"Há sintéticos a priori.","c09"),
- S("O problema da metafísica, segundo o prefácio, é que ela:",["não encontrou o caminho seguro de uma ciência","é idêntica à física","não tem perguntas","depende da astronomia"],"Prefácio B.","c01")])
+ S("O problema da metafísica, segundo o prefácio, é que ela:",["não encontrou o caminho seguro de uma ciência","é idêntica à física","não tem perguntas","depende da astronomia"],"Prefácio B.","c01"),
+ D("TEXT_INTERPRETATION","Interprete a proposta do prefácio B (B XVI–XVIII): o que se supõe, por analogia com quem, e o que isso muda sobre o que podemos conhecer a priori.",["Expõe a hipótese sobre objetos e conhecimento.","Explica a analogia com Copérnico e seu limite.","Liga a hipótese aos juízos sintéticos a priori.","Distingue texto e interpretação."],"rub.interpretacao",["c03","c09"])])
 u2=unit(MOD,2,"Kant: espaço, tempo e fenômeno",2,
 ["Explicar a estética transcendental.","Distinguir fenômeno e coisa em si.","Avaliar leituras da distinção."],
 r"""
@@ -53,7 +54,7 @@ Para a leitura dos «dois mundos», há dois conjuntos de objetos; para a dos «
 [S("Espaço e tempo, na Estética, são:",["formas da intuição sensível","propriedades das coisas em si","conceitos empíricos tirados da experiência","substâncias infinitas"],"B 37–53.","c04"),
  S("«Coisa em si» designa:",["o que se pensa à parte das condições da sensibilidade e não se conhece","o fenômeno visto com atenção","um átomo material","uma ideia de Berkeley"],"Distinção central.","c04"),
  V("A leitura dos «dois aspectos» é a única aceita.",False,"Há controvérsia.","c13","CRITICAL_ANALYSIS"),
- S("A matemática vale a priori para a experiência porque:",["trata das formas sob as quais tudo nos aparece","foi abstraída de muitos objetos","é convenção arbitrária","vem da coisa em si"],"Estética.","c05","ARGUMENTATION")])
+ S("A matemática vale a priori para a experiência porque:",["trata das formas sob as quais tudo nos aparece","foi abstraída de muitos objetos","é convenção arbitrária","vem da coisa em si"],"Estética.","c05","ARGUMENTATION")],mins=(240,75))
 u3=unit(MOD,3,"Kant: a causalidade em resposta a Hume",2,
 ["Situar a segunda analogia.","Reconstruir o argumento da ordem objetiva.","Comparar com Hume."],
 r"""
@@ -79,7 +80,7 @@ O princípio vale para a experiência possível, não para coisas em si. Se isso
 ("LOGIC_EXERCISE","Reconstruir a segunda analogia","- Forma padrão; indique a premissa que Hume contestaria.",["c05","c09"]),
 [S("No exemplo do barco, a ordem das percepções:",["é necessária, não posso invertê-la","é arbitrária como na casa","não existe","depende da minha vontade"],"B 237–238.","c03"),
  S("Segundo o argumento, a causalidade é:",["condição de distinguir sucessão objetiva de sucessão subjetiva","um hábito adquirido","uma inferência da observação repetida","uma propriedade das coisas em si"],"Segunda analogia.","c05","ARGUMENTATION"),
- V("Para Kant, o princípio causal vale também para coisas em si.",False,"Vale para a experiência possível.","c04"),
+ V("Para Kant, o princípio causal vale para os objetos da experiência possível.",True,"Alcance da segunda analogia.","c04"),
  S("Uma objeção é que o argumento:",["pressupõe a experiência objetiva que um cético poderia questionar","não menciona percepções","nega a sucessão temporal","é apenas indutivo"],"Crítica discutida.","c13","CRITICAL_ANALYSIS"),
  D("AUTHOR_COMPARISON","Compare Hume e Kant sobre a causalidade: o problema, a resposta de cada um e o que a resposta de Kant pressupõe.",
    ["Expõe Hume.","Expõe Kant com o exemplo.","Compara sob critério.","Discute o pressuposto."],"rub.comparacao",["c07","c09"])])
@@ -100,10 +101,10 @@ A distinção entre fenômeno e coisa em si desfaz o conflito: nas primeiras ant
 ["Uma disputa sem solução empírica é sem sentido?","A solução salva a liberdade ou só a adia?"],
 ["ref.kant.crp.antinomias"],["ref.maimonides.guia.2-13","ref.ghazali.tahafut.1"],None,
 [("O que é antinomia?","Conflito de teses com provas aparentes."),("Como resolve a terceira?","Liberdade e natureza podem valer em sentidos diferentes.")],
-"Leia a primeira e a terceira antinomias.",
+"Leia a primeira e a terceira antinomias (o intervalo B 454–479 traz também a segunda), a explicação da solução (B 525–535) e a solução da terceira (B 560–586).",
 ("COMPARISON","Comparar com o debate medieval","- Compare a primeira antinomia com o debate sobre a eternidade do mundo (F03).",["c07","c10"]),
 [S("Na solução kantiana, nas antinomias matemáticas:",["tese e antítese são falsas","ambas são verdadeiras","só a tese é verdadeira","só a antítese é verdadeira"],"Solução das antinomias.","c04"),
  S("A terceira antinomia opõe:",["liberdade e causalidade natural como única","espaço e tempo","Deus e matéria","fenômeno e sensação"],"B 472–479.","c08","KNOWLEDGE"),
- V("A solução crítica prova teoricamente que somos livres.",False,"Permite pensar a liberdade, não conhecê-la.","c09","CRITICAL_ANALYSIS"),
+ V("A solução da terceira antinomia permite pensar a liberdade sem que se possa conhecê-la teoricamente.",True,"Solução crítica.","c09","CRITICAL_ANALYSIS"),
  S("A origem da antinomia é a razão tomar:",["o mundo como totalidade dada","a sensação como único juiz","a matemática como arbitrária","a linguagem como fenômeno"],"Diagnóstico crítico.","c06","CRITICAL_ANALYSIS")])
 module(6,"Kant e a filosofia crítica","O projeto crítico, a Estética, a segunda analogia e as antinomias.",[u1,u2,u3,u4])

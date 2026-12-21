@@ -24,14 +24,14 @@ Na terceira meditação, Descartes prova a existência de Deus para garantir a r
  ("circulo-cartesiano","Círculo cartesiano","Objeção de que Deus e a regra da evidência se garantem mutuamente.")],
 "- Resolver um problema grande dividindo-o em partes e revisando cada passo é aplicação direta do segundo e do quarto preceitos.",
 ["A dúvida universal é possível de fato ou só um experimento?","O cogito é uma inferência ou uma intuição?"],
-["ref.descartes.discurso.2","ref.descartes.meditacoes.m3"],["ref.descartes.meditacoes.m2"],None,
+["ref.descartes.discurso.2","ref.descartes.meditacoes.m1","ref.descartes.meditacoes.m2","ref.descartes.meditacoes.m3"],["ref.descartes.meditacoes.objecoes"],None,
 [("Quais são os quatro preceitos?","Evidência, divisão, ordem e enumeração."),("O que o cogito estabelece?","Que eu, coisa pensante, existo enquanto penso."),("O que é o círculo cartesiano?","Usar a evidência para provar Deus e Deus para garantir a evidência.")],
-"Leia a parte II do Discurso e a Meditação Terceira.",
+"Leia a parte II do Discurso e as Meditações Primeira, Segunda e Terceira; como complemento, a objeção de Arnauld sobre o círculo e a resposta.",
 ("LOGIC_EXERCISE","Reconstruir o círculo","- Formule a objeção do círculo em forma padrão e uma resposta possível.",["c05","c06"]),
 [S("O primeiro preceito do método manda:",["não aceitar como verdadeiro o que não se apresente com evidência","seguir a autoridade dos antigos","começar pelo composto","confiar nos sentidos"],"*Discurso*, II.","c04","KNOWLEDGE"),
  S("O gênio maligno serve para:",["estender a dúvida até ao que parece evidente, como a matemática","provar que os sentidos nunca enganam","afirmar que Deus é enganador","substituir o argumento do sonho por uma tese metafísica definitiva"],"Meditação Primeira.","c09"),
  S("A objeção do círculo aponta que:",["a existência de Deus é usada para garantir a regra usada para prová-la","o cogito depende da existência dos corpos","o método dispensa a enumeração","a dúvida não pode começar"],"Objeção de Arnauld.","c06","ARGUMENTATION"),
- V("O cogito, por si só, já prova que há corpos.",False,"Os corpos só são tratados depois.","c09"),
+ V("Na ordem das *Meditações*, a certeza do *cogito* vem antes de estar provado que há corpos.",True,"Os corpos só são tratados depois.","c09"),
  D("ARGUMENT_CONSTRUCTION","A objeção do círculo é decisiva? Reconstrua o argumento, apresente a melhor resposta que puder e conclua.",
    ["Reconstrói a objeção com premissas explícitas.","Apresenta uma resposta (por exemplo, distinguindo intuição atual de lembrança).","Avalia a resposta.","Conclui com razões."],"rub.argumento",["c05","c09"],("ARGUMENTATION","CRITICAL_ANALYSIS"))])
 u2=unit(MOD,2,"Mente e corpo: Elisabeth pergunta a Descartes",2,
@@ -39,7 +39,7 @@ u2=unit(MOD,2,"Mente e corpo: Elisabeth pergunta a Descartes",2,
 r"""
 ### A distinção
 
-Na Meditação Sexta, Descartes argumenta que, como pode conceber clara e distintamente a mente sem o corpo e o corpo sem a mente, são substâncias realmente distintas: uma pensa, sem extensão; a outra é extensa, sem pensamento. Mas acrescenta que a mente não está no corpo como um piloto no navio: estão intimamente unidos.
+Na Meditação Sexta, Descartes argumenta que, como pode conceber clara e distintamente a mente sem o corpo e o corpo sem a mente, são substâncias realmente distintas, com a premissa de que Deus pode produzir separado tudo o que concebo distintamente: uma pensa, sem extensão; a outra é extensa, sem pensamento. Mas acrescenta que a mente não está no corpo como um piloto no navio: estão intimamente unidos.
 
 ### A pergunta de Elisabeth
 
@@ -64,10 +64,10 @@ A correspondência mostra Elisabeth como interlocutora filosófica, não mera de
 ("COMPARISON","Comparar argumento e objeção","- Alinhe cada premissa do argumento da distinção com o ponto que a objeção de Elisabeth pressiona.",["c07","c05"]),
 [S("A objeção de Elisabeth em 1643 é que:",["não se vê como algo sem extensão pode impulsionar um corpo","o corpo não existe","a mente é extensa por definição","a união de alma e corpo nunca é sentida"],"Carta de maio de 1643.","c03"),
  S("Para Descartes, a união é conhecida melhor:",["pela vida comum e pelos sentidos","pela geometria","pela revelação apenas","pela física dos choques"],"Carta de junho de 1643.","c04"),
- V("Elisabeth aceita a resposta como suficiente.",False,"Insiste na dificuldade.","c13","CRITICAL_ANALYSIS"),
+ V("Elisabeth declara que lhe seria mais fácil conceder matéria à alma do que entender como um ser imaterial move um corpo.",True,"Réplica de 1643.","c13","INTERPRETATION"),
  S("O argumento da distinção real parte de que:",["posso conceber clara e distintamente uma sem a outra","os sentidos mostram duas coisas","a alma é visível","os animais pensam"],"Meditação Sexta.","c05","ARGUMENTATION"),
  D("TEXT_INTERPRETATION","Interprete a troca de 1643: a pergunta de Elisabeth, a resposta de Descartes e a réplica. O que cada um pressupõe sobre causalidade? Indique o que é interpretação sua.",
-   ["Formula a pergunta e seu pressuposto sobre o movimento.","Expõe a resposta pelas noções primitivas.","Expõe a insatisfação de Elisabeth.","Marca o que é interpretação."],"rub.interpretacao",["c03","c04"])])
+   ["Formula a pergunta e seu pressuposto sobre o movimento.","Expõe a resposta pelas noções primitivas.","Expõe a insatisfação de Elisabeth.","Marca o que é interpretação."],"rub.interpretacao",["c03","c04"])],genre="Como se trata de correspondência, diga quem escreve a quem, o que responde e que réplica provoca.")
 u3=unit(MOD,3,"Spinoza: uma só substância",2,
 ["Ler definições, axiomas e proposições da parte I da *Ética*.","Explicar por que há uma só substância.","Entender «Deus ou Natureza» sem reduzir a fórmula a slogans."],
 r"""
@@ -77,7 +77,7 @@ r"""
 
 ### Substância, atributos, modos
 
-Substância é o que existe em si e se concebe por si; atributo, o que o intelecto percebe como constituindo a sua essência; modo, uma afecção da substância. Deus é a substância de infinitos atributos (I, def. 6) e, como não pode haver duas substâncias do mesmo atributo (I, 5), Deus é a única (I, 14). Tudo o que existe é em Deus (I, 15).
+Substância é o que existe em si e se concebe por si; atributo, o que o intelecto percebe como constituindo a sua essência; modo, uma afecção da substância. Deus é a substância de infinitos atributos (I, def. 6) e existe necessariamente (I, 11). Como tem todos os atributos e não há duas substâncias com o mesmo atributo (I, 5), nenhuma outra pode existir (I, 14). Tudo o que existe é em Deus (I, 15).
 
 ### Contra as causas finais
 
@@ -93,13 +93,13 @@ A expressão *Deus sive Natura* aparece no prefácio da parte IV e em IV, 4. Se 
 "- Uma onda é um modo do mar: a analogia ajuda a ver a relação entre modo e substância, mas não é de Spinoza e pode enganar se se imaginar o mar como coisa extensa apenas.",
 ["As definições já contêm a conclusão?","É possível negar os fins na natureza e manter responsabilidade?"],
 ["ref.spinoza.etica.1"],["ref.maimonides.guia.1-50"],"ref.nadler.sel" if False else None,
-[("O que é substância para Spinoza?","O que é em si e concebido por si."),("Por que há uma só substância?","Deus tem infinitos atributos e não há duas substâncias com o mesmo atributo.")],
+[("O que é substância para Spinoza?","O que é em si e concebido por si."),("Por que há uma só substância?","Deus existe necessariamente e tem infinitos atributos, e não há duas substâncias com o mesmo atributo.")],
 "Leia a parte I: definições, axiomas, proposições 1 a 15 e o apêndice.",
 ("LOGIC_EXERCISE","Traçar a demonstração de I, 14","- Faça um mapa das definições e proposições usadas para chegar a I, 14.",["c05","c04"]),
 [S("Um modo, na *Ética*, é:",["uma afecção da substância, que existe em outro","uma segunda substância criada","um atributo infinito","um fim de Deus"],"I, def. 5.","c04"),
  S("A recusa de duas substâncias com o mesmo atributo é usada para:",["concluir que Deus é a única substância","provar o livre-arbítrio","distinguir corpo e alma como substâncias","fundar as causas finais"],"I, 5 e 14.","c05","ARGUMENTATION"),
  S("O apêndice da parte I explica a crença em causas finais por:",["ignorarmos as causas e projetarmos nossos apetites","uma revelação mal interpretada apenas","um erro dos geômetras","um decreto divino"],"I, apêndice.","c08"),
- V("Há consenso de que Spinoza é simplesmente ateu.",False,"É disputa antiga.","c10","CRITICAL_ANALYSIS")])
+ V("Há consenso de que Spinoza é simplesmente ateu.",False,"É disputa antiga.","c10","CRITICAL_ANALYSIS")],genre="Como o texto é em ordem geométrica, indique de que definições e proposições o trecho depende.")
 u4=unit(MOD,4,"Spinoza: afetos, servidão e liberdade",2,
 ["Explicar o *conatus*.","Distinguir paixões e ações.","Avaliar a ideia de liberdade como compreensão."],
 r"""
@@ -109,7 +109,7 @@ Cada coisa se esforça, quanto está em si, por perseverar no seu ser (III, 6); 
 
 ### Paixões e ações
 
-Somos passivos quando sofremos afetos cuja causa adequada não somos nós; ativos quando entendemos adequadamente. Spinoza promete tratar as ações e apetites humanos como linhas, superfícies e corpos (III, prefácio): não rir, não lamentar, mas entender é o espírito da obra.
+Somos passivos quando sofremos afetos cuja causa adequada não somos nós; ativos quando entendemos adequadamente. Spinoza promete tratar as ações e apetites humanos como linhas, superfícies e corpos (III, prefácio): a fórmula «não rir, não lamentar, mas entender» (próxima de *Tratado político* I, 4) resume o espírito do projeto.
 
 ### Liberdade
 
@@ -125,12 +125,12 @@ Se tudo é necessário, o que significa progredir na liberdade? Intérpretes res
 ["Entender um afeto o transforma?","Liberdade sem escolha ainda é liberdade?"],
 ["ref.spinoza.etica.3-5"],["ref.spinoza.etica.1"],None,
 [("O que é o conatus?","O esforço de perseverar no próprio ser."),("Quando somos ativos?","Quando somos causa adequada do que fazemos.")],
-"Leia o prefácio e as proposições 6 a 11 da parte III e as proposições 1 a 6 e 36 a 42 da parte V.",
+"Leia, na parte III, o prefácio, as definições 1 a 3 e as proposições 1, 3 e 6 a 11; o prefácio da parte IV; e, na parte V, as proposições 1 a 6 e 36 a 42.",
 ("REFLECTION","Testar a tese num afeto seu","- Descreva um afeto e o que muda quando você o explica por causas.",["c15","c08"]),
 [S("Segundo III, 6, cada coisa:",["se esforça por perseverar no seu ser","tende a destruir-se","não tem essência","age sempre por fins externos"],"III, 6.","c03"),
  S("A liberdade, para Spinoza, é:",["agir pela necessidade da própria natureza, com compreensão adequada","escolher sem nenhuma causa","obedecer a um decreto arbitrário","não ter afetos"],"Ética I def. 7 e V.","c04"),
  S("A alegria é, na parte III, a passagem a:",["maior potência de agir","menor potência de agir","ausência de desejo","uma substância nova"],"III, 11.","c04","KNOWLEDGE"),
- V("Spinoza propõe condenar e lamentar os afetos em vez de explicá-los.",False,"III, prefácio.","c08","INTERPRETATION")])
+ V("Para Spinoza, os afetos devem ser explicados pelas mesmas leis que explicam o restante da natureza.",True,"III, prefácio.","c08","INTERPRETATION")],genre="Como o texto é em ordem geométrica, indique de que definições e proposições o trecho depende.")
 u5=unit(MOD,5,"Leibniz: as mônadas",2,
 ["Explicar o que é uma mônada.","Entender a percepção e a harmonia preestabelecida.","Comparar com o dualismo e com o monismo."],
 r"""
@@ -148,16 +148,16 @@ Se não há influxo, o acordo entre o que se passa em mônadas diferentes vem de
 """,
 [("monada","Mônada","Substância simples, sem partes, que percebe e apetece."),
  ("harmonia-preestabelecida","Harmonia preestabelecida","Acordo entre as substâncias sem causalidade entre elas.")],
-"- Dois relógios ajustados de antemão marcam a mesma hora sem um agir no outro: imagem usada na tradição para a harmonia.",
+"- Dois relógios ajustados de antemão marcam a mesma hora sem um agir no outro: imagem que o próprio Leibniz usa nos textos sobre o seu «sistema novo».",
 ["O que se ganha ao negar a causalidade entre substâncias?","Pode haver percepção sem consciência?"],
 ["ref.leibniz.monadologia.1-30"],["ref.spinoza.etica.1"],None,
 [("O que é uma mônada?","Substância simples sem partes."),("Como se explica o acordo entre mônadas?","Pela harmonia preestabelecida.")],
-"Leia os §§ 1 a 30 da Monadologia.",
+"Leia os §§ 1 a 30, 49 a 52 e 78 a 81 da Monadologia.",
 ("COMPARISON","Comparar três metafísicas","- Compare Descartes, Spinoza e Leibniz quanto ao número e à natureza das substâncias.",["c07","c04"]),
 [S("Dizer que as mônadas «não têm janelas» significa que:",["não recebem influxo causal umas das outras","não percebem nada","são corpos opacos","não mudam nunca"],"§ 7.","c03"),
  S("A harmonia preestabelecida explica:",["o acordo entre substâncias sem causalidade mútua","a extensão dos corpos","a origem dos afetos pela vontade","a dúvida metódica"],"Doutrina central.","c04"),
  S("As mônadas são simples porque:",["não têm partes","são átomos materiais indivisíveis","não têm qualidades","não existem fora do pensamento humano"],"§ 1.","c04","KNOWLEDGE"),
- V("Para Leibniz, toda percepção é consciente.",False,"§ 14 distingue percepção de apercepção.","c09","KNOWLEDGE")])
+ V("Para Leibniz, toda percepção é consciente.",False,"§ 14 distingue percepção de apercepção.","c09","KNOWLEDGE")],genre="Como o texto é em aforismos, mostre como o aforismo se articula com os vizinhos.")
 u6=unit(MOD,6,"Leibniz: razão suficiente e o melhor dos mundos",2,
 ["Distinguir os princípios de contradição e de razão suficiente.","Reconstruir o argumento da razão suficiente para Deus.","Avaliar a tese do melhor dos mundos possíveis."],
 r"""
