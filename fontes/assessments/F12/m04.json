@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quais são duas das marcas do estado místico em James?",
+          "options": [
+            {
+              "id": "a",
+              "text": "publicidade e repetição"
+            },
+            {
+              "id": "b",
+              "text": "inefabilidade e qualidade noética"
+            },
+            {
+              "id": "c",
+              "text": "utilidade e costume"
+            },
+            {
+              "id": "d",
+              "text": "cálculo e demonstração"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Quatro marcas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que argumento favorece a aparência experienciada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "só o que se mede é justificado"
+            },
+            {
+              "id": "b",
+              "text": "a experiência nunca justifica nada"
+            },
+            {
+              "id": "c",
+              "text": "sem razões contrárias, o que parece justifica"
+            },
+            {
+              "id": "d",
+              "text": "toda experiência é sempre falsa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Presunção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que meio-termo Tomás propõe entre univocidade e equivocidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a metáfora poética apenas"
+            },
+            {
+              "id": "b",
+              "text": "a negação de todo nome"
+            },
+            {
+              "id": "c",
+              "text": "a analogia"
+            },
+            {
+              "id": "d",
+              "text": "o silêncio completo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Nomes ditos de Deus.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o jardineiro de Flew preocupa o crente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o jardineiro de que se fala na parábola nunca chega a aparecer"
+            },
+            {
+              "id": "b",
+              "text": "Flew afirma que Deus não tem jardim"
+            },
+            {
+              "id": "c",
+              "text": "qualificações podem esvaziar a afirmação"
+            },
+            {
+              "id": "d",
+              "text": "a parábola prova que há um jardineiro"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Falseamento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +689,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o exclusivismo sustenta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma é plena e as outras participam"
+            },
+            {
+              "id": "b",
+              "text": "o Real em si é inacessível a todos"
+            },
+            {
+              "id": "c",
+              "text": "só uma tradição salva ou diz a verdade"
+            },
+            {
+              "id": "d",
+              "text": "todas dizem o mesmo com outras palavras"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Três posições.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual dificuldade aponta-se no Real em si?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele ser um conceito inteiramente claro, preciso e bem definido"
+            },
+            {
+              "id": "b",
+              "text": "falar dele apesar de dizê-lo além de conceitos"
+            },
+            {
+              "id": "c",
+              "text": "ele ser igual ao mundo observável"
+            },
+            {
+              "id": "d",
+              "text": "ele estar descrito em uma única escritura"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Autorreferência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

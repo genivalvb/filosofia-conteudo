@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o exemplo do pote pretende sugerir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o mundo não é um efeito"
+            },
+            {
+              "id": "b",
+              "text": "efeitos complexos pedem um agente inteligente"
+            },
+            {
+              "id": "c",
+              "text": "o barro é consciente por si"
+            },
+            {
+              "id": "d",
+              "text": "potes são eternos e sem causa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Analogia com o mundo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que uma causa permanente seria incapaz de efeitos sucessivos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que não muda não produz ora um, ora outro"
+            },
+            {
+              "id": "b",
+              "text": "porque as causas permanentes não existem em nada"
+            },
+            {
+              "id": "c",
+              "text": "porque só o efeito é que permanece"
+            },
+            {
+              "id": "d",
+              "text": "porque a sucessão é ilusão dos sentidos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Crítica de Dharmakīrti.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ocorre na superposição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o mundo passa a existir de verdade"
+            },
+            {
+              "id": "b",
+              "text": "atribui-se ao si o que é de outro"
+            },
+            {
+              "id": "c",
+              "text": "a escritura substitui a razão"
+            },
+            {
+              "id": "d",
+              "text": "o si e Brahman tornam-se diferentes"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Adhyāsa*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que leitura Rāmānuja rejeita sobre o mundo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que seja ilusão"
+            },
+            {
+              "id": "b",
+              "text": "que seja real"
+            },
+            {
+              "id": "c",
+              "text": "que dependa de Brahman"
+            },
+            {
+              "id": "d",
+              "text": "que tenha almas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Real e dependente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +689,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m05.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual a posição de Xunzi sobre o curso do Céu?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é um deus pessoal que ordena ritos"
+            },
+            {
+              "id": "b",
+              "text": "é constante e não se altera pelo governante"
+            },
+            {
+              "id": "c",
+              "text": "muda conforme as preces dos homens"
+            },
+            {
+              "id": "d",
+              "text": "premia o governante bom e castiga com desgraças o governante mau"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Céu sem vontade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Mozi infere da vontade do Céu?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que os ritos são o centro de tudo"
+            },
+            {
+              "id": "b",
+              "text": "que o Céu é inteiramente indiferente à justiça entre os homens"
+            },
+            {
+              "id": "c",
+              "text": "que se deve preocupar com todos sem parcialidade"
+            },
+            {
+              "id": "d",
+              "text": "que o bom governo não depende de nada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Norma celeste.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

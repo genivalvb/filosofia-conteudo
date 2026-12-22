@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de verdade sobre Deus a razão não alcança, para Tomás?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a que diz que existe algum ser necessário no mundo"
+            },
+            {
+              "id": "b",
+              "text": "a que excede a capacidade natural, como a Trindade"
+            },
+            {
+              "id": "c",
+              "text": "qualquer verdade sobre Deus, sem nenhuma exceção"
+            },
+            {
+              "id": "d",
+              "text": "a que diz que Deus é uma causa primeira de tudo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Há duas ordens de verdades.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que, segundo os dois autores, a verdade não se contradiz a si mesma?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que a razão demonstra não pode opor-se ao revelado"
+            },
+            {
+              "id": "b",
+              "text": "porque a lei religiosa proíbe qualquer demonstração"
+            },
+            {
+              "id": "c",
+              "text": "porque a razão nunca demonstra coisa alguma sobre nada"
+            },
+            {
+              "id": "d",
+              "text": "porque a fé e a razão tratam de assuntos sem contato"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Daí a interpretação do texto.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a definição de James deixa em segundo plano?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as instituições e a vida coletiva"
+            },
+            {
+              "id": "b",
+              "text": "a relação com o que é divino"
+            },
+            {
+              "id": "c",
+              "text": "os sentimentos do indivíduo"
+            },
+            {
+              "id": "d",
+              "text": "os atos da pessoa sozinha"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Recorte individual.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que se critica o conceito moderno de religião?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nunca foi usado por nenhum autor antigo nem por autor moderno algum"
+            },
+            {
+              "id": "b",
+              "text": "porque Durkheim o definiu como crença em um só deus"
+            },
+            {
+              "id": "c",
+              "text": "tem uma história e pode não servir a todas as culturas"
+            },
+            {
+              "id": "d",
+              "text": "porque a religião não pode ser objeto de estudo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Alcance limitado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

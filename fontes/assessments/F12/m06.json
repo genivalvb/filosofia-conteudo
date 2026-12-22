@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m06.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que distinção há entre ateísmo e agnosticismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "amar a religião × odiar a religião"
+            },
+            {
+              "id": "b",
+              "text": "crer em um deus × crer em vários"
+            },
+            {
+              "id": "c",
+              "text": "seguir a razão × seguir a fé"
+            },
+            {
+              "id": "d",
+              "text": "negar a existência × suspender o juízo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sentidos usuais.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a origem de uma crença não refuta seu conteúdo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda crença tem a mesma origem"
+            },
+            {
+              "id": "b",
+              "text": "falta mostrar que o conteúdo é falso"
+            },
+            {
+              "id": "c",
+              "text": "ninguém sabe nada sobre origens"
+            },
+            {
+              "id": "d",
+              "text": "a origem sempre prova a verdade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Falácia genética.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m06.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de argumento é a aposta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "argumento de desígnio pelo mundo"
+            },
+            {
+              "id": "b",
+              "text": "razão prática para apostar, não prova"
+            },
+            {
+              "id": "c",
+              "text": "prova de que a razão decide tudo"
+            },
+            {
+              "id": "d",
+              "text": "demonstração rigorosa e sem premissas discutíveis de que Deus existe"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Decisão sob incerteza.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que problema a sinceridade levanta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a aposta só vale para quem já crê"
+            },
+            {
+              "id": "b",
+              "text": "o ganho infinito é impossível de pensar"
+            },
+            {
+              "id": "c",
+              "text": "crer por interesse talvez não seja crer"
+            },
+            {
+              "id": "d",
+              "text": "apostar é sempre proibido pela lei"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Crença sob vontade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -546,6 +690,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m06.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que declarar o problema em termos que o opositor aceita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para tornar o texto mais longo"
+            },
+            {
+              "id": "b",
+              "text": "para não apresentar nenhum argumento"
+            },
+            {
+              "id": "c",
+              "text": "para que o opositor concorde com a tese"
+            },
+            {
+              "id": "d",
+              "text": "criticar o que ele de fato sustenta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Caridade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que separar o que o autor diz do que você conclui protege?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a escolha do tema"
+            },
+            {
+              "id": "b",
+              "text": "a simpatia do leitor"
+            },
+            {
+              "id": "c",
+              "text": "a fidelidade à fonte"
+            },
+            {
+              "id": "d",
+              "text": "a brevidade do ensaio"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Citação com localizador.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

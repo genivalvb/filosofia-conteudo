@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como se chama a versão que alega conflito lógico entre as teses?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a defesa do livre-arbítrio"
+            },
+            {
+              "id": "b",
+              "text": "o problema evidencial do mal"
+            },
+            {
+              "id": "c",
+              "text": "a teodiceia de Leibniz"
+            },
+            {
+              "id": "d",
+              "text": "o problema lógico do mal"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Lógico × evidencial.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que mostrar compatibilidade não encerra a discussão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o problema evidencial é o mesmo que o lógico"
+            },
+            {
+              "id": "b",
+              "text": "porque o sofrimento é sempre uma ilusão"
+            },
+            {
+              "id": "c",
+              "text": "o peso da evidência continua a pesar"
+            },
+            {
+              "id": "d",
+              "text": "porque a compatibilidade é impossível de mostrar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Tarefas diferentes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a defesa se propõe, em vez de explicar o mal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dar a causa de cada sofrimento"
+            },
+            {
+              "id": "b",
+              "text": "demonstrar que Deus existe sem dúvida"
+            },
+            {
+              "id": "c",
+              "text": "provar que o mal não existe no mundo"
+            },
+            {
+              "id": "d",
+              "text": "mostrar que não há contradição em permiti-lo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Defesa × teodiceia.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Weil quer assinalar com *malheur*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um erro de lógica na teodiceia"
+            },
+            {
+              "id": "b",
+              "text": "um sofrimento que atinge a pessoa inteira"
+            },
+            {
+              "id": "c",
+              "text": "uma dor passageira e comum, que atinge apenas uma parte do corpo"
+            },
+            {
+              "id": "d",
+              "text": "uma prova da existência de Deus"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Distinção do comum.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

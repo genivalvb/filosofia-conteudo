@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem quem nega Deus no argumento de Anselmo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não entende nenhuma das palavras da expressão que se lhe propõe"
+            },
+            {
+              "id": "b",
+              "text": "prova que existir é um predicado"
+            },
+            {
+              "id": "c",
+              "text": "entende a expressão e, assim, a tem no entendimento"
+            },
+            {
+              "id": "d",
+              "text": "já acredita em Deus sem saber disso"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ponto de partida.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que os cem táleres ilustram em Kant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Anselmo usou moedas no argumento"
+            },
+            {
+              "id": "b",
+              "text": "o dinheiro existente vale menos que o pensado"
+            },
+            {
+              "id": "c",
+              "text": "existir acrescenta uma nota ao conceito"
+            },
+            {
+              "id": "d",
+              "text": "o conceito real não muda por o objeto existir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Existir não é predicado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f12.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o argumento do kalām acrescenta à causalidade geral?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a premissa de que o Céu não tem vontade"
+            },
+            {
+              "id": "b",
+              "text": "a premissa de que o mundo é uma máquina perfeita"
+            },
+            {
+              "id": "c",
+              "text": "a premissa de que o mundo começou no tempo"
+            },
+            {
+              "id": "d",
+              "text": "a premissa de que todo ser é necessário"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Argumento temporal.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que resposta Filão dá a Cleantes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a analogia é fraca entre mundo e artefato"
+            },
+            {
+              "id": "b",
+              "text": "não há mundo algum para comparar"
+            },
+            {
+              "id": "c",
+              "text": "o mundo é certamente uma máquina pequena"
+            },
+            {
+              "id": "d",
+              "text": "a analogia prova um autor perfeito e único"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Objeção ao desígnio.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
