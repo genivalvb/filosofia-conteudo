@@ -17,7 +17,7 @@ def W(key,author,pt,orig,lang,date,wt,trad,region,ref,loc,source=A,period="Sécu
     R("ref."+key+"."+ref,"book."+key,loc,P,source)
 def X(key,ref,loc,source=A): R(f"ref.{key}.{ref}",f"book.{key}",loc,P,source)
 def SEC(key,author,pt,orig,date,pub,loc,wt="OBRA"):
-    B("book."+key,[author],pt,orig,"inglês",date,wt,S,"Historiografia e epistemologia contemporânea","OUT","Século XXI",pub)
+    B("book."+key,[author],pt,orig,"inglês",date,wt,S,"Historiografia e epistemologia contemporânea","EUR","Século XXI",pub)
     R("ref."+key+".sel","book."+key,loc,S,WEB)
 X("platao.menon","97-98","97a–98b (opinião verdadeira e ciência; o caminho para Larissa)","Paginação Stephanus")
 X("kant.crp","introducao","Introdução (2ª edição), §§ I–II (B 1–6)","Paginação B; a conferir em edição")

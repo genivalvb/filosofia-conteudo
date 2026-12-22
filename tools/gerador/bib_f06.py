@@ -33,7 +33,7 @@ W("fanon.peau",["Frantz Fanon"],"Pele negra, máscaras brancas","Peau noire, mas
 W("nishitani.religiao",["Keiji Nishitani"],"O que é a religião? (A religião e o nada)","Shūkyō to wa nanika","japonês","1961","OBRA","Escola de Kyoto","JPN","1","capítulo 1 (o que é a religião?)",notes="Tradução inglesa: Religion and Nothingness (1982).")
 X("nishitani.religiao","3","capítulo 3 (niilidade e śūnyatā)")
 for slug,k,t in (("kierkegaard","kierkegaard","Søren Kierkegaard"),("heidegger","heidegger","Martin Heidegger"),("sartre","sartre","Jean-Paul Sartre"),("beauvoir","beauvoir","Simone de Beauvoir"),("camus","camus","Albert Camus"),("frantz-fanon","fanon","Frantz Fanon"),("existentialism","existencialismo","Existentialism")):
-    B("book.sep.e-"+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","OUT","Século XXI")
+    B("book.sep.e-"+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","EUR","Século XXI")
     R("ref.sep.e-"+k+".sel","book.sep.e-"+k,"verbete inteiro",S,"URL https://plato.stanford.edu/entries/"+slug+"/ de memória; a conferir")
     refs[-1]["verification"]["status"]="UNVERIFIED"
 dump('bibliography/f06.json',{"fileType":"bibliography","books":books,"editions":[],"references":refs})

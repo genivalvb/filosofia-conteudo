@@ -11,7 +11,7 @@
         "id": "unit.f12.m04.u01",
         "title": "Experiência religiosa",
         "level": 2,
-        "estimatedMinutes": 425,
+        "estimatedMinutes": 485,
         "learningObjectives": [
           "Descrever marcas da experiência mística em James.",
           "Explicar o numinoso em Otto.",
@@ -82,7 +82,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia James XVI–XVII, as quintas moradas, capítulos 1 e 2, e os capítulos indicados de Otto.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 180,
+            "estimatedMinutes": 240,
             "prerequisites": [],
             "referenceIds": [
               "ref.james.varieties.16",
@@ -236,13 +236,13 @@
         "id": "unit.f12.m04.u02",
         "title": "Linguagem religiosa",
         "level": 2,
-        "estimatedMinutes": 425,
+        "estimatedMinutes": 485,
         "learningObjectives": [
           "Explicar a analogia em Tomás.",
           "Apresentar o desafio do falseamento.",
           "Avaliar leituras de Wittgenstein."
         ],
-        "theoryMarkdown": "### Analogia\n\nTomás (*Suma teológica* I, q. 13) sustenta que os nomes ditos de Deus e das criaturas não são **unívocos** nem puramente **equívocos**, mas **análogos**: significam algo que se diz em sentido proporcional. Rejeita a tese de que só se poderia dizer de Deus o que ele não é.\n\n### Falseamento\n\nNo debate *Teologia e falseamento* (1950–1955), Flew narra uma parábola: um jardineiro que ninguém vê, com o tempo, é qualificado até não se distinguir de nenhum jardineiro. A questão é o que teria de ocorrer para que a afirmação religiosa fosse falsa. Hare responde que há atitudes fundamentais (*bliks*) que orientam sem ser hipóteses; Mitchell, que o crente admite a tensão do mal sem abandonar a confiança, como quem acredita num estranho.\n\n### Wittgenstein\n\nNas conferências sobre crença religiosa, sugere que o crente e o descrente não se contradizem como quem discorda sobre um fato empírico: a crença funciona de outro modo na vida. Uns leem nisso um **fideísmo**; outros negam, porque o texto descreve o uso, sem proibir a crítica. O caráter de anotações de alunos aconselha cautela.",
+        "theoryMarkdown": "### Analogia\n\nTomás (*Suma teológica* I, q. 13) sustenta que os nomes ditos de Deus e das criaturas não são **unívocos** nem puramente **equívocos**, mas **análogos**: significam algo que se diz em sentido proporcional. Rejeita a tese de que só se poderia dizer de Deus o que ele não é.\n\n### Maimônides\n\nNo *Guia dos perplexos* (parte I, caps. 50–60), Maimônides (século XII) sustenta que atribuir qualidades positivas à essência de Deus compromete sua unidade: da essência se fala por negações, e o que a Escritura afirma positivamente pode ser entendido das ações divinas. Tomás discute essa posição, sob o nome de «Rabi Moisés», e a rejeita (ST I, q. 13, a. 2).\n\n### Falseamento\n\nNo debate *Teologia e falseamento* (1950–1955), Flew narra uma parábola: um jardineiro que ninguém vê, com o tempo, é qualificado até não se distinguir de nenhum jardineiro. A questão é o que teria de ocorrer para que a afirmação religiosa fosse falsa. Hare responde que há atitudes fundamentais (*bliks*) que orientam sem ser hipóteses; Mitchell, que o crente admite a tensão do mal sem abandonar a confiança, como quem acredita num estranho.\n\n### Wittgenstein\n\nNas conferências sobre crença religiosa, sugere que o crente e o descrente não se contradizem como quem discorda sobre um fato empírico: a crença funciona de outro modo na vida. Uns leem nisso um **fideísmo**; outros negam, porque o texto descreve o uso, sem proibir a crítica. O caráter de anotações de alunos aconselha cautela.",
         "concepts": [
           {
             "id": "concept.f12.analogia",
@@ -263,6 +263,16 @@
         "referenceLinks": [
           {
             "referenceId": "ref.tomas.st.1-13-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.tomas.st.1-13-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.maimonides.guia.1-50",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -306,11 +316,13 @@
             "title": "Ler a fonte: Linguagem religiosa",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia a Suma teológica I, q. 13, o debate de Flew, Hare e Mitchell e a primeira conferência de Wittgenstein.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 180,
+            "instructionsMarkdown": "- Leia a Suma teológica I, q. 13, aa. 2 e 5, o Guia dos perplexos, parte I, caps. 50–60, o debate de Flew, Hare e Mitchell e a primeira conferência de Wittgenstein.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 240,
             "prerequisites": [],
             "referenceIds": [
               "ref.tomas.st.1-13-2",
+              "ref.tomas.st.1-13-5",
+              "ref.maimonides.guia.1-50",
               "ref.flew.theology.debate",
               "ref.wittgenstein.crenca.1"
             ],
@@ -345,6 +357,8 @@
             ],
             "referenceIds": [
               "ref.tomas.st.1-13-2",
+              "ref.tomas.st.1-13-5",
+              "ref.maimonides.guia.1-50",
               "ref.flew.theology.debate",
               "ref.wittgenstein.crenca.1"
             ],
@@ -379,6 +393,8 @@
             ],
             "referenceIds": [
               "ref.tomas.st.1-13-2",
+              "ref.tomas.st.1-13-5",
+              "ref.maimonides.guia.1-50",
               "ref.flew.theology.debate",
               "ref.wittgenstein.crenca.1"
             ],
@@ -467,7 +483,7 @@
           "Explicar a hipótese de Hick.",
           "Avaliar as objeções ao pluralismo."
         ],
-        "theoryMarkdown": "### As três posições\n\nDiante da diversidade, há quem sustente que só uma tradição salva ou diz a verdade (**exclusivismo**), que uma é a plena e outras participam dela (**inclusivismo**), ou que várias são respostas legítimas a uma realidade última (**pluralismo**). As categorias são esquemáticas: a verdade das doutrinas e a salvação são questões distintas.\n\n### Hick\n\nEm *Uma interpretação da religião* (1989), Hick propõe distinguir o **Real em si** do Real como experimentado nas diversas tradições, de modo pessoal ou impessoal. Seu critério para avaliá-las é a transformação do centramento em si no centramento na realidade.\n\n### Objeções\n\nA proposta pode ser acusada de: falar do Real em si apesar de dizê-lo além de conceitos; reinterpretar as tradições de um modo que os próprios fiéis não aceitariam; privilegiar um critério ético que não é neutro. Há respostas e revisões dessas objeções. O estudante examina razões, sem supor que alguma posição é a correta.",
+        "theoryMarkdown": "### As três posições\n\nDiante da diversidade, há quem sustente que só uma tradição salva ou diz a verdade (**exclusivismo**), que uma é a plena e outras participam dela (**inclusivismo**), ou que várias são respostas legítimas a uma realidade última (**pluralismo**). As categorias são esquemáticas: a verdade das doutrinas e a salvação são questões distintas.\n\n### Hick\n\nEm *Uma interpretação da religião* (1989), Hick propõe distinguir o **Real em si** do Real como experimentado nas diversas tradições, de modo pessoal ou impessoal. Ele a apresenta como hipótese de segunda ordem sobre as religiões, e não como descrição do que cada fiel já crê. Seu critério para avaliá-las é a transformação do centramento em si no centramento na realidade.\n\n### Objeções\n\nA proposta pode ser acusada de: falar do Real em si apesar de dizê-lo além de conceitos; reinterpretar as tradições de um modo que os próprios fiéis não aceitariam; privilegiar um critério ético que não é neutro. Exclusivistas e inclusivistas também oferecem argumentos, por exemplo contra a acusação de que sua posição é arrogante. Há respostas e revisões dessas objeções. O estudante examina razões, sem supor que alguma posição é a correta.",
         "concepts": [
           {
             "id": "concept.f12.pluralismo",

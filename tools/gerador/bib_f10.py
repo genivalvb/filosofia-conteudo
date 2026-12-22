@@ -54,6 +54,6 @@ W("sutta.an6-63",["Cânone páli (discurso atribuído ao Buda)"],"Discurso penet
 X("kripke.naming","termos-naturais","conferência III (identidades teóricas, como água e H₂O)")
 TIT={"levinas":("levinas","Emmanuel Levinas"),"ethics-virtue":("virtudes","Virtue Ethics"),"ethics-deontological":("deontologia","Deontological Ethics"),"consequentialism":("consequencialismo","Consequentialism"),"contractualism":("contratualismo","Contractualism"),"metaethics":("metaetica","Metaethics"),"african-ethics":("africana","African Ethics"),"ethics-chinese":("chinesa","Chinese Ethics"),"ethics-indian-buddhism":("budista","Ethics in Indian and Tibetan Buddhism"),"feminism-ethics":("cuidado","Feminist Ethics")}
 for slug,(k,t) in TIT.items():
-    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","OUT","Século XXI")
+    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","EUR","Século XXI")
     R("ref.sep."+k+".sel","book.sep."+k,"verbete inteiro",S,"URL https://plato.stanford.edu/entries/"+slug+"/ de memória; a conferir")
 dump('bibliography/f10.json',{"fileType":"bibliography","books":books,"editions":[],"references":refs})

@@ -12,7 +12,7 @@ Nas partes X e XI dos *Diálogos*, Filão recorda a extensão do sofrimento e su
 
 ### Leibniz
 
-Na *Teodiceia*, Leibniz sustenta que Deus escolheu o **melhor dos mundos possíveis**, o que inclui bens que dependem de males permitidos. A objeção mais conhecida, popularizada por Voltaire, é a de que a tese parece justificar o injustificável; vale observar que Leibniz não diz que cada mal seja bom.
+Na *Teodiceia*, Leibniz sustenta que Deus escolheu o **melhor dos mundos possíveis**, o que inclui bens que dependem de males permitidos. A objeção mais conhecida, popularizada por Voltaire no *Cândido* (1759), é a de que a tese parece justificar o injustificável; vale observar que Leibniz não diz que cada mal seja bom.
 
 ### Critério
 
@@ -25,8 +25,8 @@ Para examinar uma resposta, pergunte: ela explica a compatibilidade lógica, ou 
 [("O que afirma o problema lógico?","Que há inconsistência."),("O que acrescenta o problema evidencial?","Que o mal pesa contra, sem contradição.")],
 "Leia Mackie, as partes X e XI dos Diálogos e o prefácio e os §§ 1–10 da parte I da Teodiceia.",
 ("LOGIC_EXERCISE","A inconsistência de Mackie","- Escreva as teses e as regras adicionais de Mackie.\n- Mostre qual regra um teísta poderia recusar.",["c08","c13"]),
-[S("Para Mackie, o conjunto das três teses é:",["inconsistente, dadas certas regras sobre bondade e poder","consistente sem qualquer premissa adicional","verdadeiro apenas em tradições não ocidentais","irrelevante para avaliar a crença religiosa"],"Artigo de 1955.","c04","INTERPRETATION"),
- S("A versão evidencial do problema sustenta que:",["o mal pesa como indício contra um autor bom","o mal é logicamente impossível de existir","não há sofrimento que precise de explicação","Deus não pode ser definido de modo algum"],"Filão.","c04","INTERPRETATION"),
+[S("Para Mackie, o conjunto das três teses é:",["inconsistente, dadas certas regras sobre bondade e poder","consistente sem qualquer premissa adicional","verdadeiro apenas em tradições não ocidentais","irrelevante para avaliar a crença religiosa"],"Artigo de 1955.","c04","ARGUMENTATION"),
+ S("A versão evidencial do problema sustenta que:",["o mal pesa como indício contra um autor bom","o mal é logicamente impossível de existir","não há sofrimento que precise de explicação","Deus não pode ser definido de modo algum"],"Filão.","c04","ARGUMENTATION"),
  V("Leibniz afirma que cada mal, tomado isoladamente, é um bem.",False,"Ele fala de permissão no melhor conjunto.","c13","CRITICAL_ANALYSIS"),
  V("Compatibilidade lógica e peso da evidência são questões distintas.",True,"Critério de exame.","c08","ARGUMENTATION"),
  S("Voltaire é lembrado porque sua sátira:",["popularizou a objeção ao otimismo do melhor dos mundos","provou a inconsistência lógica das três teses","defendeu a tese de Leibniz contra Mackie","substituiu o argumento do desígnio por outro"],"Recepção.","c04","KNOWLEDGE"),
@@ -35,11 +35,11 @@ u2=unit(MOD,2,"Livre-arbítrio, sofrimento e sentido: Plantinga, Ricœur e Weil"
 ["Explicar a defesa do livre-arbítrio.","Distinguir defesa e teodiceia.","Comparar respostas especulativas e práticas ao mal."],
 r"""### Plantinga
 
-A **defesa do livre-arbítrio** não pretende explicar por que há mal, mas mostrar que não é contraditório que um ser onipotente e bom o permita. Basta uma possibilidade: um mundo com criaturas livres que fazem o bem pode valer mais que um mundo de autômatos, e nem toda onipotência garante que essas criaturas escolham sempre o bem. Uma **teodiceia** pretende dizer a razão efetiva; a defesa só precisa de uma razão possível.
+A **defesa do livre-arbítrio** não pretende explicar por que há mal, mas mostrar que não é contraditório que um ser onipotente e bom o permita. Basta uma possibilidade: um mundo com criaturas livres que fazem o bem pode valer mais que um mundo de autômatos, e nem mesmo um ser onipotente pode garantir que criaturas livres escolham sempre o bem sem lhes retirar a liberdade. Uma **teodiceia** pretende dizer a razão efetiva; a defesa só precisa de uma razão possível.
 
 ### Limites
 
-A defesa responde ao problema lógico; o sofrimento sem relação com escolhas e a sua quantidade continuam a pesar no problema evidencial.
+A defesa responde ao problema lógico; o sofrimento sem relação com escolhas e a sua quantidade continuam a pesar no problema evidencial. Plantinga estende a defesa lógica ao mal natural, supondo possível que ele resulte da ação livre de seres não humanos.
 
 ### Ricœur
 
@@ -47,7 +47,7 @@ Em *O mal: um desafio* (1986), Ricœur percorre figuras do pensamento, do mito �
 
 ### Weil
 
-No texto sobre o amor de Deus e a infelicidade, Simone Weil distingue o sofrimento comum do *malheur*, que desorganiza a pessoa inteira, e evita uma justificação que o torne aceitável. A leitura pede cuidado: a linguagem é religiosa, e o argumento não é uma demonstração.""",
+No texto sobre o amor de Deus e a infelicidade, Simone Weil distingue o sofrimento comum do *malheur*, que desorganiza a pessoa inteira e que ela não minimiza. Não o apresenta como castigo nem como bem em si, mas lhe dá uma interpretação explicitamente religiosa: a alma que, na infelicidade, continua a voltar-se para o amor pode ser alcançada por ele. Se isso é ou não uma forma de justificação é questão a discutir; o texto não é uma demonstração.""",
 [("defesa","Defesa do livre-arbítrio","Argumento de que o mal permitido não contradiz os atributos divinos."),
  ("malheur","Infelicidade (malheur)","Sofrimento que desorganiza a pessoa inteira, em Weil.")],
 "Explicar uma tragédia a quem a vive pode ser pior que silenciar.",
@@ -56,7 +56,7 @@ No texto sobre o amor de Deus e a infelicidade, Simone Weil distingue o sofrimen
 [("Defesa e teodiceia diferem como?","A defesa só precisa de uma razão possível."),("O que Ricœur acrescenta?","Ação e trabalho do sentimento.")],
 "Leia as seções de Plantinga, o texto de Ricœur e o ensaio de Weil.",
 ("DEBATE","Explicar ou acompanhar","- Defenda que o mal pede uma explicação teórica e depois o contrário.\n- Diga o que cada lado perde.",["c08","c13"]),
-[S("A defesa do livre-arbítrio pretende mostrar que:",["não é contraditório que o mal seja permitido","cada mal particular tem uma razão conhecida","não há sofrimento causado por fenômenos naturais","o teísmo está provado pela existência do mal"],"Defesa, não teodiceia.","c04","INTERPRETATION"),
+[S("A defesa do livre-arbítrio pretende mostrar que:",["não é contraditório que o mal seja permitido","cada mal particular tem uma razão conhecida","não há sofrimento causado por fenômenos naturais","o teísmo está provado pela existência do mal"],"Defesa, não teodiceia.","c04","ARGUMENTATION"),
  S("Ricœur sustenta que a teoria especulativa do mal:",["encontra um limite e pede resposta prática e afetiva","resolve o problema por meio de uma dedução","é dispensável porque o mal não existe","deve ser substituída pela ciência natural"],"Texto de 1986.","c04","INTERPRETATION"),
  V("A defesa de Plantinga responde sozinha a todo o problema evidencial.",False,"Ela visa o problema lógico.","c13","CRITICAL_ANALYSIS"),
  V("Weil distingue o sofrimento comum do malheur.",True,"Ensaio sobre o amor de Deus.","c04","KNOWLEDGE"),

@@ -26,12 +26,16 @@ Uma experiência que parece de Deus é razão para crer? Alguns respondem que, n
  V("Otto reduz o numinoso a uma regra moral.",False,"É irredutível ao moral ou racional.","c04","INTERPRETATION"),
  V("Teresa descreve a dificuldade de exprimir a união.",True,"Quintas moradas.","c04","KNOWLEDGE"),
  S("Um motivo para duvidar da inferência da experiência a Deus é:",["a diversidade de conteúdos relatados em tradições","o fato de ninguém relatar experiências","a falta de qualquer linguagem humana","a impossibilidade de sentir emoções"],"Debate epistêmico.","c13","CRITICAL_ANALYSIS"),
- D("ARGUMENT_CONSTRUCTION","Uma experiência religiosa justifica crer? Argumente.",["Usa as marcas de James.","Expõe uma posição sobre justificação.","Considera a diversidade.","Conclui com condições."],"rub.argumento",["c10","c13"])],mins=(180,90))
+ D("ARGUMENT_CONSTRUCTION","Uma experiência religiosa justifica crer? Argumente.",["Usa as marcas de James.","Expõe uma posição sobre justificação.","Considera a diversidade.","Conclui com condições."],"rub.argumento",["c10","c13"])],mins=(240,90))
 u2=unit(MOD,2,"Linguagem religiosa",2,
 ["Explicar a analogia em Tomás.","Apresentar o desafio do falseamento.","Avaliar leituras de Wittgenstein."],
 r"""### Analogia
 
 Tomás (*Suma teológica* I, q. 13) sustenta que os nomes ditos de Deus e das criaturas não são **unívocos** nem puramente **equívocos**, mas **análogos**: significam algo que se diz em sentido proporcional. Rejeita a tese de que só se poderia dizer de Deus o que ele não é.
+
+### Maimônides
+
+No *Guia dos perplexos* (parte I, caps. 50–60), Maimônides (século XII) sustenta que atribuir qualidades positivas à essência de Deus compromete sua unidade: da essência se fala por negações, e o que a Escritura afirma positivamente pode ser entendido das ações divinas. Tomás discute essa posição, sob o nome de «Rabi Moisés», e a rejeita (ST I, q. 13, a. 2).
 
 ### Falseamento
 
@@ -44,16 +48,16 @@ Nas conferências sobre crença religiosa, sugere que o crente e o descrente nã
  ("falseamento","Desafio do falseamento","O que teria de ocorrer para negar a afirmação religiosa.")],
 "«Deus é pai» não se diz como «João é pai», nem sem relação alguma.",
 ["A linguagem religiosa afirma fatos?","Que experiência a falsearia?"],
-["ref.tomas.st.1-13-2","ref.flew.theology.debate","ref.wittgenstein.crenca.1"],[],"ref.sep.r-linguagem.sel",
+["ref.tomas.st.1-13-2","ref.tomas.st.1-13-5","ref.maimonides.guia.1-50","ref.flew.theology.debate","ref.wittgenstein.crenca.1"],[],"ref.sep.r-linguagem.sel",
 [("O que é predicação análoga?","Nem unívoca nem equívoca, proporcional."),("Que parábola usa Flew?","A do jardineiro invisível.")],
-"Leia a Suma teológica I, q. 13, o debate de Flew, Hare e Mitchell e a primeira conferência de Wittgenstein.",
+"Leia a Suma teológica I, q. 13, aa. 2 e 5, o Guia dos perplexos, parte I, caps. 50–60, o debate de Flew, Hare e Mitchell e a primeira conferência de Wittgenstein.",
 ("COMPARISON","Três respostas ao desafio","- Compare Hare, Mitchell e a leitura de Wittgenstein.\n- Diga qual mantém a afirmação como factual.",["c10","c08"]),
-[S("Segundo Tomás, o que se diz de Deus e das criaturas é:",["análogo, nem unívoco nem puramente equívoco","unívoco, com exatamente o mesmo sentido","equívoco, sem qualquer relação de sentido","sempre uma negação sem conteúdo algum"],"ST I, q. 13.","c04","KNOWLEDGE"),
+[S("Segundo Tomás, o que se diz de Deus e das criaturas é:",["análogo, nem unívoco nem puramente equívoco","unívoco, com exatamente o mesmo sentido","equívoco, sem qualquer relação de sentido","sempre uma negação sem conteúdo algum"],"ST I, q. 13.","c04","ARGUMENTATION"),
  S("O desafio de Flew pergunta:",["o que teria de ocorrer para a afirmação ser falsa","quantas pessoas sustentam a afirmação","se a afirmação foi dita em latim","se o jardim foi plantado por alguém vivo"],"Parábola.","c13","INTERPRETATION"),
  V("Hare descreve os bliks como hipóteses empíricas testáveis.",False,"São atitudes fundamentais, não hipóteses.","c04","INTERPRETATION"),
- V("A parábola do jardineiro ilustra a qualificação sucessiva de uma afirmação.",True,"Morte por mil qualificações.","c04","KNOWLEDGE"),
+ V("Para Maimônides, da essência divina se fala propriamente por negações.",True,"Guia I, 58.","c04","KNOWLEDGE"),
  S("A leitura «fideísta» de Wittgenstein é:",["contestada por quem vê ali descrição do uso, sem veto à crítica","aceita sem discussão por todos os intérpretes","refutada pela publicação de sua autobiografia","irrelevante porque o texto é sobre matemática"],"Controvérsia.","c10","CRITICAL_ANALYSIS"),
- D("ARGUMENT_CONSTRUCTION","Uma afirmação religiosa precisa ser falseável? Argumente.",["Expõe o desafio.","Considera Hare ou Mitchell.","Tese.","Objeção e resposta."],"rub.argumento",["c10","c13"])],mins=(180,90))
+ D("ARGUMENT_CONSTRUCTION","Uma afirmação religiosa precisa ser falseável? Argumente.",["Expõe o desafio.","Considera Hare ou Mitchell.","Tese.","Objeção e resposta."],"rub.argumento",["c10","c13"])],mins=(240,90))
 u3=unit(MOD,3,"Pluralismo religioso",3,
 ["Distinguir exclusivismo, inclusivismo e pluralismo.","Explicar a hipótese de Hick.","Avaliar as objeções ao pluralismo."],
 r"""### As três posições
@@ -62,11 +66,11 @@ Diante da diversidade, há quem sustente que só uma tradição salva ou diz a v
 
 ### Hick
 
-Em *Uma interpretação da religião* (1989), Hick propõe distinguir o **Real em si** do Real como experimentado nas diversas tradições, de modo pessoal ou impessoal. Seu critério para avaliá-las é a transformação do centramento em si no centramento na realidade.
+Em *Uma interpretação da religião* (1989), Hick propõe distinguir o **Real em si** do Real como experimentado nas diversas tradições, de modo pessoal ou impessoal. Ele a apresenta como hipótese de segunda ordem sobre as religiões, e não como descrição do que cada fiel já crê. Seu critério para avaliá-las é a transformação do centramento em si no centramento na realidade.
 
 ### Objeções
 
-A proposta pode ser acusada de: falar do Real em si apesar de dizê-lo além de conceitos; reinterpretar as tradições de um modo que os próprios fiéis não aceitariam; privilegiar um critério ético que não é neutro. Há respostas e revisões dessas objeções. O estudante examina razões, sem supor que alguma posição é a correta.""",
+A proposta pode ser acusada de: falar do Real em si apesar de dizê-lo além de conceitos; reinterpretar as tradições de um modo que os próprios fiéis não aceitariam; privilegiar um critério ético que não é neutro. Exclusivistas e inclusivistas também oferecem argumentos, por exemplo contra a acusação de que sua posição é arrogante. Há respostas e revisões dessas objeções. O estudante examina razões, sem supor que alguma posição é a correta.""",
 [("pluralismo","Pluralismo religioso","Várias tradições como respostas legítimas a uma realidade última."),
  ("real-em-si","Real em si","Realidade última além das formas experimentadas, em Hick.")],
 "Dois amigos de fés diferentes discordam, e nenhum pensa que o outro é tolo.",
@@ -78,7 +82,7 @@ A proposta pode ser acusada de: falar do Real em si apesar de dizê-lo além de 
 [S("O inclusivismo sustenta que:",["uma tradição é plena e outras participam dela","nenhuma tradição tem qualquer verdade","todas dizem exatamente as mesmas coisas","só a ciência pode salvar as pessoas"],"Classificação.","c04","KNOWLEDGE"),
  S("Hick distingue o Real em si:",["do Real como experimentado nas tradições","do mundo físico descrito pela ciência","da consciência de um único profeta","das regras morais de um só povo"],"Hipótese pluralista.","c04","INTERPRETATION"),
  V("A verdade das doutrinas e a questão da salvação são distintas.",True,"Delimitação.","c10","ARGUMENTATION"),
- V("Hick pretende que os fiéis de cada tradição já aceitem sua hipótese.",False,"A objeção é que muitos não a aceitariam.","c13","CRITICAL_ANALYSIS"),
+ V("Hick pretende que os fiéis de cada tradição já aceitem sua hipótese.",False,"Hick propõe uma hipótese de segunda ordem; não supõe que os fiéis já a aceitem.","c13","CRITICAL_ANALYSIS"),
  S("Uma objeção à noção de Real em si é que:",["diz algo dele apesar de situá-lo além de conceitos","prova a existência de um deus pessoal único","nega a diversidade de experiências relatadas","elimina qualquer critério ético de avaliação"],"Coerência.","c13","CRITICAL_ANALYSIS"),
  D("TEXT_INTERPRETATION","Explique a hipótese de Hick e avalie a objeção da coerência.",["Expõe a distinção.","Expõe o critério de transformação.","Examina a objeção.","Julga."],"rub.interpretacao",["c10","c13"])],mins=(180,90))
 module(4,"Experiência, linguagem e pluralismo","Misticismo, linguagem religiosa e diversidade.",[u1,u2,u3])

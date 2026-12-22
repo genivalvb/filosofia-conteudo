@@ -42,11 +42,11 @@ X("aristoteles.fisica","4-10-14","livro IV, caps. 10–14 (o tempo)")
 X("hume.investigacao","8","seção VIII (da liberdade e da necessidade)")
 X("aristoteles.de-anima","2-1-4","livro II, caps. 1–4")
 for slug,k,t in (("ibn-sina-metaphysics","avicena-metafisica","Ibn Sina's Metaphysics"),("ontological-commitment","compromisso","Ontological Commitment"),("functionalism","funcionalismo","Functionalism")):
-    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","OUT","Século XXI")
+    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","EUR","Século XXI")
     R("ref.sep."+k+".sel","book.sep."+k,"verbete inteiro",S,"URL https://plato.stanford.edu/entries/"+slug+"/ de memória; a conferir")
     refs[-1]["verification"]["status"]="UNVERIFIED"
 TIT={"categories":("categorias","Categories"),"properties":("universais","Properties"),"causation-metaphysics":("causalidade","The Metaphysics of Causation"),"time":("tempo","Time"),"identity-personal":("identidade","Personal Identity"),"dualism":("dualismo","Dualism"),"consciousness":("consciencia","Consciousness"),"freewill":("livrearbitrio","Free Will"),"compatibilism":("compatibilismo","Compatibilism"),"nagarjuna":("nagarjuna","Nāgārjuna"),"daoism":("daoismo","Daoism")}
 for slug,(k,t) in TIT.items():
-    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","OUT","Século XXI")
+    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","EUR","Século XXI")
     R("ref.sep."+k+".sel","book.sep."+k,"verbete inteiro",S,"URL https://plato.stanford.edu/entries/"+slug+"/ de memória; a conferir")
 dump('bibliography/f09.json',{"fileType":"bibliography","books":books,"editions":[],"references":refs})

@@ -26,6 +26,6 @@ W("aristoteles.topicos",["Aristóteles"],"Tópicos","Topika","grego antigo","sé
 X("aristoteles.topicos","8-5","livro VIII, caps. 5 e 14 (regras da discussão e o exercício dos dois lados)")
 TIT={"argument":("argumento","Argument and Argumentation"),"bounded-rationality":("vieses","Bounded Rationality"),"pseudo-science":("pseudociencia","Science and Pseudo-Science"),"bayes-theorem":("bayes","Bayes' Theorem"),"fallacies":("falacias","Fallacies"),"comparphil-chiwes":("comparada","Comparative Philosophy: Chinese and Western")}
 for slug,(k,t) in TIT.items():
-    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","OUT","Século XXI")
+    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","EUR","Século XXI")
     R("ref.sep."+k+".sel","book.sep."+k,"verbete inteiro",S,"URL https://plato.stanford.edu/entries/"+slug+"/ de memória; a conferir")
 dump('bibliography/f14.json',{"fileType":"bibliography","books":books,"editions":[],"references":refs})

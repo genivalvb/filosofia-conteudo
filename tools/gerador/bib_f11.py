@@ -22,10 +22,10 @@ X("locke.governo","2-8","Segundo tratado, cap. 8, §§ 95–99 e 116–122")
 X("fanon.damnes","5","capítulo 5 (guerra colonial e transtornos mentais)")
 W("wollstonecraft.rights-of-men",["Mary Wollstonecraft"],"Uma vindicação dos direitos dos homens","A Vindication of the Rights of Men","inglês","1790","OBRA","Iluminismo britânico","EUR","sel","trechos sobre herança e direitos; a localizar em edição",period="Século XVIII")
 W("arendt.violence",["Hannah Arendt"],"Sobre a violência","On Violence","inglês","1970","ENSAIO","Fenomenologia política","EUR","sel","trechos sobre justificação e legitimidade; a localizar em edição")
-B("book.olivelle.kautilya",["Patrick Olivelle"],"Rei, governo e lei na Índia antiga","King, Governance, and Law in Ancient India: Kauṭilya's Arthaśāstra","inglês","2013","OBRA",S,"Estudo acadêmico","OUT","Século XXI")
+B("book.olivelle.kautilya",["Patrick Olivelle"],"Rei, governo e lei na Índia antiga","King, Governance, and Law in Ancient India: Kauṭilya's Arthaśāstra","inglês","2013","OBRA",S,"Estudo acadêmico","EUR","Século XXI")
 R("ref.olivelle.kautilya.intro","book.olivelle.kautilya","introdução",S,"Dados de memória; a conferir")
 refs[-1]["verification"]["status"]="UNVERIFIED"
-B("book.sep.conservadorismo",["Stanford Encyclopedia of Philosophy"],"Verbete Conservatism","Conservatism","inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","OUT","Século XXI")
+B("book.sep.conservadorismo",["Stanford Encyclopedia of Philosophy"],"Verbete Conservatism","Conservatism","inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","EUR","Século XXI")
 R("ref.sep.conservadorismo.sel","book.sep.conservadorismo","verbete inteiro",S,"URL https://plato.stanford.edu/entries/conservatism/ de memória; a conferir")
 refs[-1]["verification"]["status"]="UNVERIFIED"
 W("agostinho.cidade",["Agostinho de Hipona"],"A cidade de Deus","De civitate Dei","latim","413–426","TRATADO","Patrística","EUR","19","livro XIV, cap. 28; livro XIX, caps. 13, 17, 21 e 24",period="Antiguidade tardia")
@@ -51,7 +51,7 @@ W("fanon.damnes",["Frantz Fanon"],"Os condenados da terra","Les damnés de la te
 W("quijano.coloniality",["Aníbal Quijano"],"Colonialidade do poder, eurocentrismo e América Latina","Colonialidad del poder, eurocentrismo y América Latina","espanhol","2000","CAPITULO","Giro decolonial","LAT","integral","texto inteiro")
 W("taiwo.decolonisation",["Olúfẹ́mi Táíwò"],"Contra a descolonização: levando a sério a agência africana","Against Decolonisation: Taking African Agency Seriously","inglês","2022","OBRA","Filosofia africana","AFR","intro","introdução e capítulo 1",period="Século XXI")
 for slug,k,t in (("justice","justica","Justice"),("contractarianism","contrato","Contractarianism"),("liberalism","liberalismo","Liberalism"),("republicanism","republicanismo","Republicanism"),("socialism","socialismo","Socialism"),("democracy","democracia","Democracy"),("rights-human","direitos","Human Rights"),("colonialism","colonialismo","Colonialism"),("chinese-social-political","chinesa-politica","Chinese Social and Political Philosophy"),("ibn-khaldun","khaldun","Ibn Khaldun")):
-    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","OUT","Século XXI")
+    B("book.sep."+k,["Stanford Encyclopedia of Philosophy"],"Verbete "+t,t,"inglês","séc. XXI","ENCICLOPEDIA",S,"Obra de referência","EUR","Século XXI")
     R("ref.sep."+k+".sel","book.sep."+k,"verbete inteiro",S,"URL https://plato.stanford.edu/entries/"+slug+"/ de memória; a conferir")
     refs[-1]["verification"]["status"]="UNVERIFIED"
 dump('bibliography/f11.json',{"fileType":"bibliography","books":books,"editions":[],"references":refs})

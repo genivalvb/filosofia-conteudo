@@ -4,11 +4,11 @@ from helpers import dump, ROOT
 import lotdisc, json
 K,I,A_,C,P="KNOWLEDGE","INTERPRETATION","ARGUMENTATION","CRITICAL_ANALYSIS","INTELLECTUAL_PRODUCTION"
 meta={"id":"disc.f12","code":"F12","axisId":"axis.iv","title":"Filosofia da Religião",
- "syllabus":"Fé e razão; argumentos sobre a existência de Deus e críticas; o mal; experiência, linguagem e pluralismo; tradições abraâmicas, indianas e chinesas; ateísmo, agnosticismo e fideísmo, sem pressupor resposta correta.",
+ "syllabus":"Fé e razão; argumentos sobre a existência de Deus e críticas; o mal; experiência, linguagem e pluralismo; tradições abraâmicas (judaica, cristã e islâmica), indianas e chinesas; ateísmo, agnosticismo e fideísmo, sem pressupor resposta correta.",
  "generalObjectives":["Compreender os problemas clássicos da filosofia da religião.","Interpretar fontes de tradições diversas.","Avaliar argumentos sem pressupor uma resposta correta."],
  "specificObjectives":["Explicar relações entre fé e razão.","Examinar argumentos sobre Deus e o problema do mal.","Analisar experiência, linguagem e diversidade religiosa.","Comparar argumentos de tradições abraâmicas, indianas e chinesas."],
  "competencyIds":["comp.c08","comp.c10","comp.c13","comp.c14"],"levelRange":[2,3],"estimatedHours":110,
- "traditions":["Escolástica cristã","Filosofia islâmica","Nyāya","Budismo","Vedānta","Confucionismo e moísmo","Crítica moderna da religião"],
+ "traditions":["Filosofia judaica","Escolástica cristã","Filosofia islâmica","Nyāya","Budismo","Vedānta","Confucionismo e moísmo","Crítica moderna da religião"],
  "approvalCriteria":"Domínio (MASTERED) de todas as unidades conforme ASSESSMENT_FRAMEWORK §6.2, aprovação no ensaio (f12.m06.u03: nível mínimo 2 em cada critério e média mínima 2,5 na rubrica de ensaio, por autoavaliação, ADR-021) e na avaliação final: mínimo de 70% nas questões objetivas e, nas discursivas, nível mínimo 2 em cada critério e média mínima 2,5.",
  "sequence":12}
 F=[("Averróis sustenta que a filosofia é, para quem tem capacidade:",["obrigatória pela própria lei religiosa","proibida pela lei religiosa","indiferente para a lei religiosa","reservada a quem não crê"],"Fasl.","c10",I),

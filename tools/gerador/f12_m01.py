@@ -28,7 +28,7 @@ Os dois rejeitam que a verdade se divida em duas contrárias. A atribuição a A
 [S("Para Tomás, a Trindade é exemplo de verdade que:",["excede a razão, sem contradizê-la","a razão demonstra por si mesma","contradiz a razão, mas deve ser crida","não tem qualquer relação com a fé"],"SCG I, 3.","c04","KNOWLEDGE"),
  S("No Tratado decisivo, o estudo filosófico é apresentado como:",["obrigatório para quem tem capacidade de fazê-lo","proibido a todos os fiéis sem exceção","opcional, sem relação alguma com a lei","reservado apenas aos governantes"],"Tese do Fasl.","c04","INTERPRETATION"),
  V("Averróis defende que duas verdades contrárias podem valer ao mesmo tempo.",False,"Ele recusa a contradição entre lei e demonstração.","c10","INTERPRETATION"),
- V("Os dois autores aceitam que a razão possa responder a objeções contra o que se crê.",True,"Ambos confiam na compatibilidade.","c08","ARGUMENTATION"),
+ V("Os dois autores negam que uma demonstração correta possa contradizer a verdade revelada.",True,"SCG I, 7; Tratado decisivo: a verdade não contradiz a verdade.","c08","ARGUMENTATION"),
  S("A expressão «dupla verdade», aplicada a Averróis, é:",["uma leitura posterior que seu texto não sustenta","o título do próprio Tratado decisivo","uma tese expressa na Suma contra os gentios","um conceito aristotélico sem polêmica"],"Cuidado historiográfico.","c13","CRITICAL_ANALYSIS"),
  D("AUTHOR_COMPARISON","Compare Tomás e Averróis sobre os limites da razão em matéria religiosa.",["Explica as duas ordens de verdade em Tomás.","Explica a interpretação em Averróis.","Declara o critério de comparação.","Indica um limite."],"rub.comparacao",["c08","c10"])],mins=(180,90))
 u2=unit(MOD,2,"O que é religião?",2,
@@ -43,7 +43,7 @@ Em *As variedades da experiência religiosa* (conferência II), William James di
 
 ### Durkheim
 
-Em *As formas elementares da vida religiosa* (1912), Durkheim define religião como um sistema solidário de crenças e práticas relativas a coisas **sagradas**, separadas e interditas, que une numa mesma comunidade moral, chamada Igreja, todos os que a elas aderem. Sua definição não exige a ideia de um deus, o que permite incluir formas como o budismo antigo.
+Em *As formas elementares da vida religiosa* (1912), Durkheim define religião como um sistema solidário de crenças e práticas relativas a coisas **sagradas**, separadas e interditas, que une numa mesma comunidade moral, chamada Igreja, todos os que a elas aderem. Sua definição não exige a ideia de um deus, o que permite incluir formas como o budismo antigo, na leitura de Durkheim, hoje debatida.
 
 ### Avaliação
 

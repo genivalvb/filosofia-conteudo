@@ -67,7 +67,7 @@ X("kant.crp","antinomias","Dialética: primeira a terceira antinomias (B 454–4
 W("kant.prolegomenos",["Immanuel Kant"],"Prolegômenos a toda metafísica futura","Prolegomena zu einer jeden künftigen Metaphysik","alemão","1783","TRATADO","Filosofia crítica","EUR","prefacio","Prefácio (o «sono dogmático») e §§ 1–5")
 # secundárias
 def SEC(key,author,pt,orig,date,pub,loc,wt="OBRA"):
-    B("book."+key,[author],pt,orig,"inglês",date,wt,S,"Historiografia da filosofia moderna","OUT","Século XXI",pub)
+    B("book."+key,[author],pt,orig,"inglês",date,wt,S,"Historiografia da filosofia moderna","EUR","Século XXI",pub)
     R("ref."+key+".sel","book."+key,loc,S,WEB)
 X("avicena.nafs","5-6","V.6 (o intelecto e a recusa da união do que intelige com o inteligido; a conferir em edição)","Localização de memória; a conferir em edição")
 SEC("shapiro.correspondence","Lisa Shapiro (org. e trad.)","A correspondência entre Elisabeth da Boêmia e Descartes (título traduzido literalmente)","The Correspondence between Princess Elisabeth of Bohemia and René Descartes","2007","University of Chicago Press, 2007.","introdução")
