@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que torna uma crença «básica»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ser verdadeira por definição do dicionário"
+            },
+            {
+              "id": "b",
+              "text": "ser a mais antiga que se formou na infância"
+            },
+            {
+              "id": "c",
+              "text": "ser aceita por todas as pessoas do lugar"
+            },
+            {
+              "id": "d",
+              "text": "estar justificada sem ser inferida de outra"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem inferência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dilema pressiona o fundacionismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o regresso é infinito e por isso não há problema"
+            },
+            {
+              "id": "b",
+              "text": "não há crença sem inferência, logo não há erro"
+            },
+            {
+              "id": "c",
+              "text": "as básicas são todas verdadeiras e por isso inúteis"
+            },
+            {
+              "id": "d",
+              "text": "poucas certezas bastam mal; muitas podem falhar"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Força × alcance.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que consiste a justificação para o coerentista?",
+          "options": [
+            {
+              "id": "a",
+              "text": "no contato de uma crença isolada com o mundo"
+            },
+            {
+              "id": "b",
+              "text": "no fato de cada crença ter uma base própria"
+            },
+            {
+              "id": "c",
+              "text": "na quantidade de vezes que se repete a crença"
+            },
+            {
+              "id": "d",
+              "text": "no apoio mútuo das crenças dentro do sistema"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Relações de apoio.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o alvo do dilema contra as fundações?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a experiência que justifica sem pedir justificação"
+            },
+            {
+              "id": "b",
+              "text": "a noção de inferência dedutiva"
+            },
+            {
+              "id": "c",
+              "text": "a existência de qualquer crença verdadeira"
+            },
+            {
+              "id": "d",
+              "text": "a coerência entre crenças que são incompatíveis umas com as outras"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Se afirma algo, pede razão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que torna confiável um processo, para Goldman?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é sempre acompanhado de certeza"
+            },
+            {
+              "id": "b",
+              "text": "nunca pode produzir nenhum erro"
+            },
+            {
+              "id": "c",
+              "text": "é o que o sujeito considera melhor"
+            },
+            {
+              "id": "d",
+              "text": "tende a produzir crenças verdadeiras"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Fiabilidade estatística.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o caso da vítima do gênio pressiona?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a ideia de que só o processo confiável justifica"
+            },
+            {
+              "id": "b",
+              "text": "a ideia de que a memória é uma fonte sempre confiável de crenças"
+            },
+            {
+              "id": "c",
+              "text": "a ideia de que animais podem saber algo"
+            },
+            {
+              "id": "d",
+              "text": "a ideia de que o mundo existe de fato"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ela parece justificada sem confiabilidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -556,6 +772,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m03.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o internalismo exige da justificação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que o que justifica seja acessível ao sujeito"
+            },
+            {
+              "id": "b",
+              "text": "que o processo seja confiável, saiba-se ou não"
+            },
+            {
+              "id": "c",
+              "text": "que outra pessoa confirme cada crença"
+            },
+            {
+              "id": "d",
+              "text": "que a crença nunca possa ser revista"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Acesso.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m03.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que exigência a posição externalista preserva?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a certeza sem nenhum erro possível"
+            },
+            {
+              "id": "b",
+              "text": "a consciência plena de cada razão"
+            },
+            {
+              "id": "c",
+              "text": "o contato efetivo com a verdade"
+            },
+            {
+              "id": "d",
+              "text": "a responsabilidade por cada argumento"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cada lado capta algo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

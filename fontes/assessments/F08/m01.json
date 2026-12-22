@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *Mênon*, por que Sócrates não despreza a opinião verdadeira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque é o mesmo que a ciência desde o começo"
+            },
+            {
+              "id": "b",
+              "text": "enquanto dura, guia a ação tão bem quanto a ciência"
+            },
+            {
+              "id": "c",
+              "text": "porque ela é sempre mais estável que a ciência"
+            },
+            {
+              "id": "d",
+              "text": "porque dispensa qualquer exame posterior do que se crê"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O problema é que ela tende a fugir.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m01.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que cuidado há ao ligar o *Teeteto* à «crença verdadeira justificada»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a noção de *logos* não coincide com a de justificação"
+            },
+            {
+              "id": "b",
+              "text": "a definição moderna nega toda verdade"
+            },
+            {
+              "id": "c",
+              "text": "o *Teeteto* não discute nenhuma definição de saber"
+            },
+            {
+              "id": "d",
+              "text": "a fórmula foi escrita pelo próprio Platão no diálogo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A ligação é útil, mas aproximada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a diferença entre definir a verdade e ter um critério dela?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há diferença, pois são o mesmo ato"
+            },
+            {
+              "id": "b",
+              "text": "o critério diz o que a verdade é em si mesma"
+            },
+            {
+              "id": "c",
+              "text": "definir diz o que é; o critério, como reconhecê-la"
+            },
+            {
+              "id": "d",
+              "text": "definir é sempre mais fácil que reconhecer a verdade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Coerência pode servir sem definir.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m01.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeção a coerência enfrenta como definição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "pode haver dois sistemas coerentes e incompatíveis"
+            },
+            {
+              "id": "b",
+              "text": "a coerência exige comparar crenças e fatos diretamente"
+            },
+            {
+              "id": "c",
+              "text": "nenhum conjunto de crenças pode ser coerente"
+            },
+            {
+              "id": "d",
+              "text": "a verdade não se relaciona com crenças"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Por isso não basta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -414,6 +558,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m01.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o armador de Clifford é culpado mesmo se o navio chegar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "formou a crença calando dúvidas que devia examinar"
+            },
+            {
+              "id": "b",
+              "text": "porque o navio chegou por pura sorte e nada mais, sem que o armador soubesse"
+            },
+            {
+              "id": "c",
+              "text": "porque os emigrantes pagaram a passagem adiantada"
+            },
+            {
+              "id": "d",
+              "text": "porque não crer em nada é sempre o dever"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O defeito está no modo de crer.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m01.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Onde está o limite da permissão de James?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa toda evidência em qualquer assunto"
+            },
+            {
+              "id": "b",
+              "text": "não autoriza crer contra a evidência que existe"
+            },
+            {
+              "id": "c",
+              "text": "autoriza crer em qualquer coisa que traga consolo a quem crê"
+            },
+            {
+              "id": "d",
+              "text": "vale para toda opção, viva ou morta"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Só em opções que a evidência não decide.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

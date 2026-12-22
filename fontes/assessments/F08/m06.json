@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m06.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que o *pramāṇa* serve como conceito?",
+          "options": [
+            {
+              "id": "a",
+              "text": "indica as quatro classes sociais da Índia"
+            },
+            {
+              "id": "b",
+              "text": "designa os objetos materiais do mundo"
+            },
+            {
+              "id": "c",
+              "text": "indica os meios pelos quais se conhece validamente"
+            },
+            {
+              "id": "d",
+              "text": "nomeia as regras do debate público"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Meios de conhecimento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m06.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a comparação é um meio distinto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "identifica algo por semelhança já informada"
+            },
+            {
+              "id": "b",
+              "text": "é a mesma coisa que ver com os próprios olhos"
+            },
+            {
+              "id": "c",
+              "text": "é a inferência da fumaça ao fogo"
+            },
+            {
+              "id": "d",
+              "text": "é o testemunho de um mestre famoso"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cada meio tem sua operação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa validade intrínseca?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a validade depende do êxito da ação"
+            },
+            {
+              "id": "b",
+              "text": "toda cognição é falsa até prova em contrário"
+            },
+            {
+              "id": "c",
+              "text": "a cognição só vale quando outra a confirma"
+            },
+            {
+              "id": "d",
+              "text": "a cognição vale a menos que algo a derrube"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Presunção a favor.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m06.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual regresso a tese evita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "traduzir o Veda em outras línguas"
+            },
+            {
+              "id": "b",
+              "text": "validar cada cognição por outra, sem fim"
+            },
+            {
+              "id": "c",
+              "text": "perceber o mesmo objeto várias vezes"
+            },
+            {
+              "id": "d",
+              "text": "causar o fogo pela fumaça, sem fim"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Por isso é intrínseca.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que os três requisitos da razão asseguram?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que a percepção seja conceitual"
+            },
+            {
+              "id": "b",
+              "text": "que a marca acompanhe só o que deve acompanhar"
+            },
+            {
+              "id": "c",
+              "text": "que os universais existam como coisas"
+            },
+            {
+              "id": "d",
+              "text": "que a conclusão seja sempre necessária em todos os casos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Presente onde deve, ausente onde não.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m06.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o *apoha* evita postular universais?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a percepção capta os universais diretamente"
+            },
+            {
+              "id": "b",
+              "text": "a inferência dispensa todo conceito"
+            },
+            {
+              "id": "c",
+              "text": "o termo significa excluindo o que não é"
+            },
+            {
+              "id": "d",
+              "text": "cada palavra nomeia uma coisa universal"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Exclusão em vez de entidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -592,6 +808,78 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m06.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dois vínculos Dharmakīrti reconhece para a razão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "percepção e testemunho"
+            },
+            {
+              "id": "b",
+              "text": "dúvida e certeza"
+            },
+            {
+              "id": "c",
+              "text": "memória e comparação"
+            },
+            {
+              "id": "d",
+              "text": "causalidade e identidade de natureza"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O fumaça–fogo e o śiṃśapā–árvore.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m06.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o critério de eficácia lembra o externalismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa toda ação guiada"
+            },
+            {
+              "id": "b",
+              "text": "avalia pelo êxito, ainda que o sujeito não o saiba"
+            },
+            {
+              "id": "c",
+              "text": "nega que exista erro na percepção"
+            },
+            {
+              "id": "d",
+              "text": "exige que o sujeito veja e saiba expor cada uma de suas razões"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "São pontes, não equivalências.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

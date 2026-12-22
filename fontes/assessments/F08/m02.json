@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como o cético chega à suspensão do juízo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "aceita a primeira opinião que lhe parece útil"
+            },
+            {
+              "id": "b",
+              "text": "opõe a cada argumento outro de força igual"
+            },
+            {
+              "id": "c",
+              "text": "prova que todo conhecimento é impossível"
+            },
+            {
+              "id": "d",
+              "text": "decide por decreto que nada é verdadeiro"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A equipolência leva à *epochē*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dificuldade a vida prática põe ao pirrônico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se o regresso ao infinito é um argumento válido"
+            },
+            {
+              "id": "b",
+              "text": "se a tranquilidade é um argumento dedutivo"
+            },
+            {
+              "id": "c",
+              "text": "se seguir aparências dispensa toda crença"
+            },
+            {
+              "id": "d",
+              "text": "se as aparências são as coisas em si"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É discutido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como a premissa do fechamento entra no argumento da cuba?",
+          "options": [
+            {
+              "id": "a",
+              "text": "liga saber que tenho mãos a saber que não sou cérebro em cuba"
+            },
+            {
+              "id": "b",
+              "text": "diz que o sonho é idêntico à vigília"
+            },
+            {
+              "id": "c",
+              "text": "diz que os sentidos nunca enganam ninguém"
+            },
+            {
+              "id": "d",
+              "text": "afirma que é impossível haver cérebros em cubas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a transmissão do saber pela implicação conhecida.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a resposta contextualista altera?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a verdade de que tenho mãos conforme quem fala"
+            },
+            {
+              "id": "b",
+              "text": "a existência da implicação lógica entre premissas"
+            },
+            {
+              "id": "c",
+              "text": "o número de premissas do argumento"
+            },
+            {
+              "id": "d",
+              "text": "o padrão exigido para «saber» conforme a situação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O padrão muda com o contexto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que nenhuma demonstração obriga a natureza a continuar igual?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o contrário pode ser concebido sem contradição"
+            },
+            {
+              "id": "b",
+              "text": "porque só o costume produz demonstrações"
+            },
+            {
+              "id": "c",
+              "text": "porque as relações de ideias são sempre falsas"
+            },
+            {
+              "id": "d",
+              "text": "porque a natureza mudou várias vezes no passado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Não é contraditório.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que apelar à experiência para justificar a indução é circular?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a experiência passada nunca mostrou repetição alguma"
+            },
+            {
+              "id": "b",
+              "text": "já supõe que o futuro se pareça com o passado"
+            },
+            {
+              "id": "c",
+              "text": "porque o costume não se observa nas pessoas"
+            },
+            {
+              "id": "d",
+              "text": "porque a indução é uma forma de dedução"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a suposição em questão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -556,6 +772,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m02.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Moore pretende mostrar erguendo as mãos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que a dúvida sobre as mãos não faz sentido"
+            },
+            {
+              "id": "b",
+              "text": "que sabe coisas que o cético nega saber"
+            },
+            {
+              "id": "c",
+              "text": "que as mãos são impressões da mente"
+            },
+            {
+              "id": "d",
+              "text": "que pode demonstrar cada premissa que usa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sabe, ainda que não demonstre.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m02.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa dizer que certas proposições são «dobradiças»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são provadas antes de qualquer investigação"
+            },
+            {
+              "id": "b",
+              "text": "são opiniões que se trocam a cada dia"
+            },
+            {
+              "id": "c",
+              "text": "são falsas até que se descubra o contrário"
+            },
+            {
+              "id": "d",
+              "text": "giram sobre elas a dúvida e a investigação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem elas, não há jogo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

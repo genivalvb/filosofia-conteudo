@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m04.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a crença de Smith no caso das moedas não parece saber?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque ele deduz mal a partir das premissas"
+            },
+            {
+              "id": "b",
+              "text": "acerta por sorte, partindo de algo falso"
+            },
+            {
+              "id": "c",
+              "text": "porque é falsa a conclusão que ele tira"
+            },
+            {
+              "id": "d",
+              "text": "porque ele não tem razão alguma para crer"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Justificada e verdadeira, mas por acaso.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pressuposto permite que a justificação passe para a conclusão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a verdade é sempre justificada por si"
+            },
+            {
+              "id": "b",
+              "text": "toda crença falsa é injustificada"
+            },
+            {
+              "id": "c",
+              "text": "a dedução transmite justificação"
+            },
+            {
+              "id": "d",
+              "text": "a dedução cria verdades novas do nada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Gettier o usa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m04.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel a cadeia causal tem na teoria de Goldman?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensar a verdade da proposição crida"
+            },
+            {
+              "id": "b",
+              "text": "trocar a crença por uma opinião"
+            },
+            {
+              "id": "c",
+              "text": "provar que a crença assim causada é sempre verdadeira"
+            },
+            {
+              "id": "d",
+              "text": "ligar o fato à crença de modo apropriado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Fato e crença conectados.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que os celeiros falsos sugerem exigir mais que causa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "falta causa entre o celeiro real e a visão"
+            },
+            {
+              "id": "b",
+              "text": "o celeiro visto é falso e não o verdadeiro"
+            },
+            {
+              "id": "c",
+              "text": "falta capacidade de discriminar o falso do real"
+            },
+            {
+              "id": "d",
+              "text": "a pessoa não crê no que está vendo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A sorte persiste.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m04.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que pede a condição de sensibilidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se p fosse falsa, S não creria que p"
+            },
+            {
+              "id": "b",
+              "text": "se p fosse verdadeira, S a creria sempre"
+            },
+            {
+              "id": "c",
+              "text": "se p fosse falsa, S continuaria crendo"
+            },
+            {
+              "id": "d",
+              "text": "se S cresse em p, p seria verdadeira"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A crença acompanha a falsidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que consequência a análise tem para o fechamento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "posso saber p sem saber o que p implica"
+            },
+            {
+              "id": "b",
+              "text": "nenhuma implicação pode ser conhecida"
+            },
+            {
+              "id": "c",
+              "text": "o ceticismo se torna inevitável"
+            },
+            {
+              "id": "d",
+              "text": "todo saber se transmite, sem exceção, por dedução lógica"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o preço aceito por Nozick.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -556,6 +772,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m04.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a fonte dos contraexemplos, segundo Zagzebski?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a condição que garante a verdade sem falha"
+            },
+            {
+              "id": "b",
+              "text": "a falsidade da própria proposição"
+            },
+            {
+              "id": "c",
+              "text": "a ausência de toda crença do sujeito"
+            },
+            {
+              "id": "d",
+              "text": "a condição que não garante a verdade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sorte ruim seguida de sorte boa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m04.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que custo tem exigir garantia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a impossibilidade de erro"
+            },
+            {
+              "id": "b",
+              "text": "o fim de toda justificação"
+            },
+            {
+              "id": "c",
+              "text": "o risco de saber muito pouco"
+            },
+            {
+              "id": "d",
+              "text": "o risco de saber todas as coisas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Caminho ao ceticismo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

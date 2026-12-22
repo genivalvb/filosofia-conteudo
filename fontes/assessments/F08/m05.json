@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que alternativa Merleau-Ponty propõe ao empirismo e ao intelectualismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a percepção como acesso de um corpo a um campo"
+            },
+            {
+              "id": "b",
+              "text": "a percepção como soma de átomos de sensação"
+            },
+            {
+              "id": "c",
+              "text": "a percepção como ilusão dos sentidos"
+            },
+            {
+              "id": "d",
+              "text": "a percepção como juízo de um entendimento puro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Corpo situado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que problema resta sobre a justificação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "como o vivido se relaciona com razões"
+            },
+            {
+              "id": "b",
+              "text": "se o corpo de quem percebe existe de fato em alguma parte"
+            },
+            {
+              "id": "c",
+              "text": "se há percepção sem nenhum campo"
+            },
+            {
+              "id": "d",
+              "text": "se Husserl escreveu o prefácio"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que distingue a leitura redutivista do testemunho?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o testemunho vale sem qualquer experiência"
+            },
+            {
+              "id": "b",
+              "text": "a confiança deriva da experiência de conformidade"
+            },
+            {
+              "id": "c",
+              "text": "a confiança é um princípio inato que não se corrige"
+            },
+            {
+              "id": "d",
+              "text": "a percepção depende do testemunho"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A razão é a experiência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Reid põe como correspondente à credulidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a dedução"
+            },
+            {
+              "id": "b",
+              "text": "a memória"
+            },
+            {
+              "id": "c",
+              "text": "a veracidade"
+            },
+            {
+              "id": "d",
+              "text": "a dúvida"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "São princípios que se ajustam.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a observação individual não justifica o testemunho, segundo Coady?",
+          "options": [
+            {
+              "id": "a",
+              "text": "cada um observou muito pouco por si"
+            },
+            {
+              "id": "b",
+              "text": "porque a memória não conta como fonte"
+            },
+            {
+              "id": "c",
+              "text": "porque a observação é sempre ilusória"
+            },
+            {
+              "id": "d",
+              "text": "porque o testemunho é sempre falso"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "E a linguagem da observação é herdada.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Numa rede de fontes anônimas, o que precisa ser especificado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que toda fonte anônima é falsa"
+            },
+            {
+              "id": "b",
+              "text": "que sinais derrubam a confiança inicial"
+            },
+            {
+              "id": "c",
+              "text": "que o relato nunca pode ser conferido"
+            },
+            {
+              "id": "d",
+              "text": "que a percepção substitui a leitura"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Derrotadores.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -556,6 +772,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m05.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem é lesado na injustiça testemunhal, e como?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem ouve, por receber informação falsa"
+            },
+            {
+              "id": "b",
+              "text": "quem fala, na sua condição de quem sabe"
+            },
+            {
+              "id": "c",
+              "text": "quem julga, por perder o poder de julgar"
+            },
+            {
+              "id": "d",
+              "text": "quem observa, por não poder falar"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É dano epistêmico e ético.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que separa a injustiça testemunhal de uma simples descrença?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a descrença é sempre errada"
+            },
+            {
+              "id": "b",
+              "text": "a pessoa que fala mente de fato"
+            },
+            {
+              "id": "c",
+              "text": "o ouvinte não conhece o assunto"
+            },
+            {
+              "id": "d",
+              "text": "o déficit vem de um preconceito"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O motivo importa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -698,6 +986,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f08.m05.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual a diferença entre a priori e necessário?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o primeiro é metafísico e o segundo é psicológico"
+            },
+            {
+              "id": "b",
+              "text": "um diz o que é útil; o outro, o que é belo"
+            },
+            {
+              "id": "c",
+              "text": "são sinônimos em toda a filosofia"
+            },
+            {
+              "id": "d",
+              "text": "um diz como se sabe; o outro, como poderia ser"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Eixos distintos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m05.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o exemplo do metro é discutido como a priori contingente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sabe-se sem medir, mas o bastão poderia diferir"
+            },
+            {
+              "id": "b",
+              "text": "é uma verdade necessária, porque o bastão jamais muda de comprimento"
+            },
+            {
+              "id": "c",
+              "text": "é falso em todos os mundos possíveis"
+            },
+            {
+              "id": "d",
+              "text": "só se sabe depois de muitas observações"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A fixação da referência explica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
