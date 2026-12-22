@@ -1,0 +1,173 @@
+# Segunda extração (itens não confirmados na primeira)
+
+Para cada item: livro em que os marcadores do próprio arquivo colocam o início, e trechos em torno de palavras-chave dentro do intervalo.
+Nos arquivos do Perseus para a Metafísica e a Ética, o marcador `section` dentro de `book` é o capítulo; na República, `book` é o livro. Símbolos `AUSENTE` indicam palavra não encontrada.
+
+## ref.platao.menon.70-86
+início em section:70a; livro do arquivo: obra em um só livro
+
+- [has no need to inquire] AUSENTE
+- [recollection] …—discover everything else, if we have courage and faint not in the search; since, it would seem, research and learning are wholly recollection. So we must not hearken to that captious argument: it would make us idle, and is pleasing only to the indolent ear, w…
+
+## ref.platao.menon.97-98
+início em section:97a; livro do arquivo: obra em um só livro
+
+- [Larisa|Larissa] …unless one has knowledge looks very like a mistake. Men. What do you mean by that? Soc. I will tell you. If a man knew the way to Larisa, or any other place you please, and walked there and led others, would he not give right and good guidance? Men. Certainly.…
+
+## ref.platao.fedon.85-88
+início em section:85e; livro do arquivo: obra em um só livro
+
+- [Simmias] …dy, is the first to perish in what is called death? Then Socrates, looking keenly at us, as he often used to do, smiled and said: Simmias raises a fair objection. Now if any of you is readier than I, why does he not reply to him? For he seems to score a good p…
+- [Cebes] … reply to him? For he seems to score a good point. However, I think before replying to him we ought to hear what fault our friend Cebes finds with our argument, that we may take time to consider what to say, and then when we have heard them, we can either agre…
+- [harmony] …e right. But tell me in what respect it is not satisfactory. Phaedo. In this, said he, that one might use the same argument about harmony and a lyre with its strings.One might say that the harmony is invisible and incorporeal, and very beautiful and divine in …
+- [weaver|cloak] …e. I think I may, like Simmias, best express myself in a figure. It seems to me that it is much as if one should say about an old weaver who had died, that the man had not perished but was safe and sound somewhere, and should offer as a proof of this the fact …
+
+## ref.platao.fedon.96-99
+início em section:96a; livro do arquivo: obra em um só livro
+
+- [Anaxagoras] …longer admit this method, but have another confused way of my own. Then one day I heard a man reading from a book, as he said, by Anaxagoras, that it is the mind that arranges and causes all things. I was pleased with this theory of cause, and it seemed to me …
+- [hope] …hing and of all things in common he would go on and explain what is best for each and what is good for all in common. I prized my hopes very highly, and I seized the books very eagerly and read them as fast as I could, that I might know as fast as I could abou…
+- [second] …r to learn of it from anyone else, do you wish me, Cebes, said he, to give you an account of the way in which I have conducted my second voyage in quest of the cause? I wish it with all my heart, he replied. After this, then, said he, since I had given up inve…
+
+## ref.platao.banquete.201-212
+início em section:201d; livro do arquivo: obra em um só livro
+
+- [Diotima] …crates And now I shall let you alone, and proceed with the discourse upon Love which I heard one day from a Mantinean woman named Diotima: in this subject she was skilled, and in many others too; for once, by bidding the Athenians offer sacrifices ten years be…
+
+## ref.platao.republica.1
+início em section:336b; livro do arquivo: 1
+
+- [Thrasymachus] …Now Thrasymachus, even while we were conversing, had been trying several times to break in and lay hold of the discussion but he was r…
+- [advantage of the stronger] …our answer. For I think that you will speak well. Hearken and hear then, said he. I affirm that the just is nothing else than the advantage of the stronger. Well, why don’t you applaud? Nay, you’ll do anything but that. Provided only I first understand your me…
+
+## ref.platao.republica.2-4
+início em section:368c; livro do arquivo: 2
+
+- [city] …t in the inquiry about justice? I will tell you, I said: there is a justice of one man, we say, and, I suppose, also of an entire city. Assuredly, said he. Is not the city larger than the man? It is larger, he said. Then, perhaps, there would be more justice i…
+
+## ref.platao.republica.4
+início em section:434d; livro do arquivo: 4
+
+- [three] …just city in respect of the very form of justice, but will be like it. Yes, like. But now the city was thought to be just because three natural kinds existing in it performed each its own function, and again it was sober, brave, and wise because of certain oth…
+
+## ref.platao.republica.4-441-444
+início em section:441d; livro do arquivo: 4
+
+- [justice] …is just by that which and in the way we have so often described. That is altogether necessary. Well then, said I, has our idea of justice in any way lost the edge of its contour so as to look like anything else than precisely what it showed itself to be in the…
+
+## ref.platao.republica.6-7
+início em section:506d; livro do arquivo: 6
+
+- [sun] …nd visible things to be seen? Why, the one that you too and other people mean, he said; for your question evidently refers to the sun. Is not this, then, the relation of vision to that divinity? What? Neither vision itself nor its vehicle, which we call the ey…
+- [line] …n the domain where truth and reality shine resplendent it apprehends and knows them and appears to possess reason; but when it inclines to that region which is mingled with darkness, the world of becoming and passing away, it opines only and its edge is blunte…
+- [cave] …are our nature in respect of education and its lack to such an experience as this. Picture men dwelling in a sort of subterranean cavern with a long entrance open to the light on its entire width. Conceive them as having their legs and necks fettered from chil…
+
+## ref.platao.republica.7-518-521
+início em section:518b; livro do arquivo: 7
+
+- [education] … the light above.” “That is a very fair statement,” he said. “Then, if this is true, our view of these matters must be this, that education is not in reality what some people proclaim it to be in their professions. What they aver is that they can put true know…
+- [turn] …e instrument whereby each of us apprehends is that of an eye that could not be converted to the light from the darkness except by turning the whole body. Even so this organ of knowledge must be turned around from the world of becoming together with the entire …
+- [compel|go down] …g they have been transported to the Islands of the Blest.” True, he said. “It is the duty of us, the founders, then,” said I, “to compel the best natures to attain the knowledge which we pronounced the greatest, and to win to the vision of the good, to scale t…
+
+## ref.platao.teeteto.151-152
+início em section:151d; livro do arquivo: obra em um só livro
+
+- [knowledge is nothing else than perception|perception] …y way to say what he can. I think, then, that he who knows anything perceives that which he knows, and, as it appears at present, knowledge is nothing else than perception. SOC. Good! Excellent, my boy! That is the way one ought to speak out. But come now, let…
+- [measure] …ne which Protagoras also used to give. Only, he has said the same thing in a different way. For he says somewhere that man is the measure of all things, of the existence of the things that are and the non-existence of the things that are not. You have read tha…
+
+## ref.platao.teeteto.201-210
+início em section:201c; livro do arquivo: obra em um só livro
+
+- [explanation] …by reason, but that unreasoning true opinion was outside of the sphere of knowledge; and matters of which there is not a rational explanation are unknowable—yes, that is what he called them—and those of which there is are knowable. SOC. I am glad you mentioned…
+- [rational] …ompanied by reason, but that unreasoning true opinion was outside of the sphere of knowledge; and matters of which there is not a rational explanation are unknowable—yes, that is what he called them—and those of which there is are knowable. SOC. I am glad you …
+
+## ref.platao.teeteto.200-210
+início em section:200d; livro do arquivo: obra em um só livro
+
+- [jur] AUSENTE
+- [explanation] …by reason, but that unreasoning true opinion was outside of the sphere of knowledge; and matters of which there is not a rational explanation are unknowable—yes, that is what he called them—and those of which there is are knowable. SOC. I am glad you mentioned…
+
+## ref.platao.fedro.264c
+início em section:264b; livro do arquivo: obra em um só livro
+
+- [living] …iscern his motives so accurately. Socrates. But I do think you will agree to this, that every discourse must be organized, like a living being, with a body of its own, as it were, so as not to be headless or footless, but to have a middle and members, composed…
+
+## ref.aristoteles.metafisica.a3
+início em book:1 > section:3; livro do arquivo: 1
+
+- [Thales] …s and from which all other things are generated. All are not agreed, however, as to the number and character of these principles. Thales, the founder of this school of philosophy, says the permanent entity is water (which is why he also propounded that the ear…
+- começo: It is clear that we must obtain knowledge of the primary causes, because it is when we think that we understand its primary cause that we claim to know each particular thing. Now there are four recognized kinds of cause. Of these we hold that one is 
+
+## ref.aristoteles.metafisica.a2
+início em book:1 > section:2; livro do arquivo: 1
+
+- [wonder] … is one of the causes. That it is not a productive science is clear from a consideration of the first philosophers. It is through wonder that men now begin and originally began to philosophize; wondering in the first place at obvious perplexities, and then by …
+- [jealous] …ilege, and man should only seek the knowledge which is within his reach. Indeed if the poets are right and the Deity is by nature jealous, it is probable that in this case He would be particularly jealous, and all those who excel in knowledge unfortunate. But …
+
+## ref.aristoteles.metafisica.4-12
+início em book:12 > section:6; livro do arquivo: 12
+
+- [unmoved|not moved|immovable] …in the same series; and that which is first in a class is always best or analogous to the best. That the final cause may apply to immovable things is shown by the distinction of its meanings. For the final cause is not only the good for something, but also the…
+- [moves] …sit an eternal actuality, for they say that there is always motion; but why there is, and what it is, they do not say; nor, if it moves in this or that particular way, what the cause is. For nothing is moved at haphazard, but in every case there must be some r…
+
+## ref.aristoteles.metafisica.4-7
+início em book:4 > section:7; livro do arquivo: 4
+
+- [false] …ts, but of one thing we must either assert or deny one thing, whatever it may be. This will be plain if we first define truth and falsehood. To say that what is is not, or that what is not is, is false; but to say that what is is, and what is not is not, is tr…
+- [intermediate] …Nor indeed can there be any intermediate between contrary statements, but of one thing we must either assert or deny one thing, whatever it may be. This will …
+
+## ref.aristoteles.metafisica.7-1-3
+início em book:7 > section:1; livro do arquivo: 7
+
+- [substrate] …ipal cases; for both the essence and the universal and the genus are held to be the substance of the particular, and fourthly the substrate. The substrate is that of which the rest are predicated, while it is not itself predicated of anything else. Hence we mu…
+- [matter] …on them; and soon back to the substance of the visible universe and sensible things. We must consider, then, with regard to these matters, which of the views expressed is right and which wrong; and what things are substances; and whether there are any substanc…
+- [shape|form] … For none of the other categories can exist separately, but substance alone; and it is primary also in definition, because in the formula of each thing the formula of substance must be inherent; and we assume that we know each particular thing most truly when …
+
+## ref.aristoteles.etica.1-2
+início em book:1 > section:7; livro do arquivo: 1
+
+- [happiness] …es and as means to that thing; and accordingly a thing chosen always as an end and never as a means we call absolutely final. Now happiness above all else appears to be absolutely final in this sense, since we always choose it for its own sake and never as a m…
+- [function] …l require a more explicit account of what constitutes happiness. Perhaps then we may arrive at this by ascertaining what is man’s function. For the goodness or efficiency of a flute-player or sculptor or craftsman of any sort, and in general of anybody who has…
+- [mean ] …al ends, the one among them which is the most final—will be the Good which we are seeking. In speaking of degrees of finality, we mean that a thing pursued as an end in itself is more final than one pursued as a means to something else, and that a thing never …
+
+## ref.aristoteles.etica-nicomaco.2-virtude
+início em book:2 > section:1; livro do arquivo: 2
+
+- [habit] …duced and increased by instruction, and therefore requires experience and time; whereas moral or ethical virtue is the product of habit (ethos), and has indeed derived its name, with a slight variation of form, from that word. And therefore it is clear that no…
+- [choice] …he following considerations also will give us further light on the same point. (5) There are three things that are the motives of choice and three that are the motives of avoidance; namely, the noble, the expedient, and the pleasant, and their opposites, the b…
+- [mean ] … the actions from which it was produced are also those in which it is exercised. A difficulty may however be raised as to what we mean by saying that in order to become just men must do just actions, and in order to become temperate they must do temperate acti…
+
+## ref.aristoteles.etica-nicomaco.6-phronesis
+início em book:6 > section:8; livro do arquivo: 6
+
+- [Prudence] …Prudence is indeed the same quality of mind as Political Science, though their essence is different. Of Prudence as regards the st…
+
+## ref.aristoteles.etica-nicomaco.8-amizade
+início em book:8 > section:4; livro do arquivo: 8
+
+- [friend] …This form of friendship is perfect both in point of duration and of the other attributes of friendship; and in all respects either party receiv…
+
+## ref.aristoteles.politica.1
+início em book:1 > page:1252b; livro do arquivo: 1
+
+- [political animal] …d, and a chief good. From these things therefore it is clear that the city-state is a natural growth, and that man is by nature a political animal, and a man that is by nature and not merely by fortune citiless is either low in the scale of humanity or above i…
+- começo: Thus the female and the slave are by nature distinct (for nature makes nothing as the cutlers make the Delphic knife, in a niggardly way, but one thing for one purpose; for so each tool will be turned out in the finest perfection, if it serves not ma
+
+## ref.aristoteles.politica.3
+início em book:3 > page:1274b; livro do arquivo: 3
+
+- [citizen] …er of the things that are wholes but consist of many parts; it is therefore clear that we must first inquire into the nature of a citizen; for a state is a collection of citizens, so that we have to consider who is entitled to the name of citizen, and what the…
+- [oligarchy] …a public act is spoken of by some people as the action of the state, others speak of it as the action not of the state but of the oligarchy or the tyrant in power; and we see that the activity of the statesman and lawgiver is entirely concerned with a state as…
+- [justice] …ace (for resident aliens and slaves share the domicile of citizens), nor are those citizens who participate in a common system of justice, conferring the right to defend an action and to bring one in the law-courts (for this right belongs also to the parties u…
+- começo: For the student of government, and of nature and characteristics of the various forms of constitution, almost the first question to consider is in regard to the state: what exactly is the essential nature of a state? As it is, this is a matter of dis
+
+## ref.diogenes.vidas.7-79
+início em book:7 > section:79; livro do arquivo: 7
+
+- [indemonstrable] … Arguments may also be divided into possible and impossible, necessary and not necessary. Further, there are statements which are indemonstrable because they do not need demonstration; they are employed in the construction of every argument. As to the number o…
+- [fifth] …remisses, and its conclusion is the contradictory of the other alternative; e.g. Either A or B; but A is, therefore B is not. The fifth kind is that in which the argument as a whole is constructed of a disjunctive proposition and the contradictory of one of th…
+
+## ref.epicuro.meneceu
+início em book:10 > section:121; livro do arquivo: 10
+
+- [Menoeceus] …ch cannot be augmented, the other admitting addition and subtraction of pleasures. We must now proceed to his letter. Epicurus to Menoeceus, greeting. Let no one be slow to seek wisdom when he is young nor weary in the search thereof when he is grown old. For …
