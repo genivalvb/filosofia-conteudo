@@ -5,11 +5,11 @@ u1=unit(MOD,1,"Liberalismo: Mill e Berlin",2,
 r"""
 ### O princípio do dano
 
-No capítulo 1 de *Sobre a liberdade*, Mill defende que o poder só pode ser exercido contra a vontade de um membro da comunidade civilizada para **evitar dano a outros**; o bem próprio não basta. Mill restringe o princípio a adultos e, em passagem muito criticada, a povos que ele considera «maduros», justificando o despotismo sobre os demais.
+No capítulo 1 de *Sobre a liberdade*, Mill defende que o poder só pode ser exercido contra a vontade de um membro da comunidade civilizada para **evitar dano a outros**; o bem próprio não basta. Mill restringe o princípio a adultos e, em passagem muito criticada, a povos que ele considera «maduros», justificando o despotismo sobre os demais, desde que o fim seja o aperfeiçoamento deles e os meios o alcancem.
 
 ### Berlin
 
-Em *Dois conceitos de liberdade*, Berlin distingue a liberdade **negativa** (ausência de interferência) da **positiva** (ser senhor de si). Teme que a segunda autorize coerção em nome de um eu verdadeiro.
+Em *Dois conceitos de liberdade*, Berlin distingue a liberdade **negativa** (ausência de interferência) da **positiva** (ser senhor de si). Teme que a segunda autorize coerção em nome de um eu verdadeiro. Há quem responda, como Charles Taylor (1979), que a liberdade envolve a capacidade de realizar fins próprios, e não só a falta de obstáculos, e que o risco de abuso não refuta a ideia.
 """,
 [("principio-dano","Princípio do dano","Só o dano a outros justifica coerção."),
  ("liberdade-negativa","Liberdade negativa","Ausência de interferência alheia.")],
@@ -34,7 +34,7 @@ Nas *Reflexões sobre a Revolução em França* (1790), Burke critica a reconstr
 
 ### Prudência
 
-Reformar é preferível a destruir: as instituições guardam um saber que nenhum indivíduo tem.
+Reformar é preferível a destruir: as instituições guardam um saber que nenhum indivíduo tem. Burke, um whig, passou a ser lido depois como referência do conservadorismo.
 
 ### Debate
 
@@ -44,11 +44,11 @@ Seu contemporâneo Thomas Paine e Mary Wollstonecraft responderam. A objeção c
  ("tradicao","Herança política","Direitos como patrimônio recebido.")],
 "- Um bairro que funciona por acordos informais pode piorar se um projeto «racional» os apaga.",
 ["O costume tem valor de evidência?","Como distinguir herança de privilégio?"],
-["ref.burke.reflections.sel"],["ref.wollstonecraft.vindication.intro-2"],"ref.sep.liberalismo.sel",
+["ref.burke.reflections.sel"],["ref.wollstonecraft.rights-of-men.sel"],"ref.sep.conservadorismo.sel",
 [("Que recusa Burke?","Reconstruir o Estado sobre abstrações."),("A sociedade é parceria entre quem?","Mortos, vivos e futuros.")],
 "Leia os trechos indicados das Reflexões.",
 ("REFLECTION","Testar a prudência","- Pense numa reforma e diga o que o critério de Burke pediria e o que deixaria sem resposta.",["c08","c13"]),
-[S("Burke critica sobretudo:",["reformas feitas a partir de abstrações","qualquer mudança em qualquer lei","a existência do Parlamento","toda forma de propriedade"],"Ele admite reformar, não recomeçar do zero.","c04","INTERPRETATION"),
+[S("Burke critica sobretudo:",["a reconstrução do Estado a partir de abstrações","qualquer mudança em qualquer lei","a existência do Parlamento","toda forma de propriedade"],"Ele admite reformar, não recomeçar do zero.","c04","INTERPRETATION"),
  S("A sociedade, para Burke, é parceria entre:",["mortos, vivos e os que nascerão","indivíduos que hoje votam","o rei e os ministros","os ricos e os pobres"],"A continuidade é parte do argumento.","c04","KNOWLEDGE"),
  S("A razão para preferir a reforma é que:",["as instituições guardam saber acumulado","o futuro é sempre pior que o passado","não há erro em instituições antigas","a razão individual é impossível"],"Há conhecimento disperso nos costumes.","c05","ARGUMENTATION"),
  V("Burke foi contestado por contemporâneos, entre eles Wollstonecraft.",True,"A resposta dela é uma das primeiras.","c02","KNOWLEDGE"),
@@ -68,6 +68,8 @@ Na *Crítica do programa de Gotha*, Marx distingue uma fase em que se distribui 
 ### Debate
 
 Há leitores que veem em Marx uma teoria normativa da justiça e outros que negam; a experiência dos regimes do século XX é tema de controvérsia sobre o que se segue dos textos.
+
+Críticos, como Mises e Hayek em relação ao planejamento, objetam que sem preços falta informação para alocar recursos, e outros temem o enfraquecimento de incentivos; defensores respondem que a fórmula supõe abundância e outra relação com o trabalho, e há socialismos que mantêm mercados.
 """,
 [("classe","Classe","Posição definida pela relação com os meios de produção."),
  ("necessidades","Princípio das necessidades","Distribuição segundo o que cada um precisa.")],

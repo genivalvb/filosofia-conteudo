@@ -76,7 +76,7 @@
             "title": "Ler a fonte: Rawls: justiça como equidade",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia os §§ 3 e 11 a 17 de Uma teoria da justiça.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia os §§ 3, 11 a 17, 24 e 26 de Uma teoria da justiça.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -232,7 +232,7 @@
           "Reconstruir o argumento de Wilt Chamberlain.",
           "Comparar com Rawls."
         ],
-        "theoryMarkdown": "### Titularidade\n\nNo capítulo 7 de *Anarquia, Estado e utopia*, a distribuição é justa se surge de **aquisição justa** e **transferência voluntária**, com correção de injustiças passadas. Não há padrão final a manter.\n\n### O exemplo\n\nMuitos pagam, por vontade própria, a um jogador famoso um valor extra. Se a distribuição anterior era justa, a resultante também parece ser; preservar um padrão exigiria intervir continuamente nas trocas.\n\n### Objeções\n\nA teoria supõe uma justiça de aquisição difícil de estabelecer em histórias marcadas por violência; e a voluntariedade pode ser afetada pela necessidade.",
+        "theoryMarkdown": "### Titularidade\n\nNo capítulo 7 de *Anarquia, Estado e utopia*, a distribuição é justa se surge de **aquisição justa** e **transferência voluntária**, com correção de injustiças passadas. Não há padrão final a manter. Para Nozick, só se justifica um Estado limitado à proteção contra força, roubo e fraude e à garantia dos contratos.\n\n### O exemplo\n\nMuitos pagam, por vontade própria, a um jogador famoso um valor extra. Se a distribuição anterior era justa, a resultante também parece ser; preservar um padrão exigiria intervir continuamente nas trocas.\n\n### Objeções\n\nA teoria supõe uma justiça de aquisição difícil de estabelecer em histórias marcadas por violência; e a voluntariedade pode ser afetada pela necessidade.",
         "concepts": [
           {
             "id": "concept.f11.titularidade",
@@ -258,6 +258,11 @@
           },
           {
             "referenceId": "ref.rawls.justice.3-11-17",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.nozick.anarchy3.3",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           },
@@ -328,7 +333,8 @@
             ],
             "referenceIds": [
               "ref.nozick.anarchy.7",
-              "ref.rawls.justice.3-11-17"
+              "ref.rawls.justice.3-11-17",
+              "ref.nozick.anarchy3.3"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",

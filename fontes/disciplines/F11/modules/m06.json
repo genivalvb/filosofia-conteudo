@@ -17,7 +17,7 @@
           "Distinguir descrever e justificar.",
           "Avaliar objeções."
         ],
-        "theoryMarkdown": "### O mundo dividido\n\nNo capítulo 1 de *Os condenados da terra* (1961), Fanon descreve o mundo colonial como um mundo **cindido**, mantido pela força; a descolonização é um processo de desordem radical.\n\n### Violência\n\nO texto trata da violência como fruto do colonialismo e como meio de libertação. O quanto o autor a **justifica** ou a **diagnostica** é objeto de disputa, e o último capítulo trata de seus danos psíquicos.\n\n### Contexto\n\nA obra é escrita durante a guerra de libertação da Argélia.",
+        "theoryMarkdown": "### O mundo dividido\n\nNo capítulo 1 de *Os condenados da terra* (1961), Fanon descreve o mundo colonial como um mundo **cindido**, mantido pela força; a descolonização é um processo de desordem radical.\n\n### Violência\n\nO texto trata da violência como fruto do colonialismo e como meio de libertação. O quanto o autor a **justifica** ou a **diagnostica** é objeto de disputa, e o capítulo 5 trata de seus danos psíquicos.\n\nA favor da violência anticolonial, argumenta-se que o domínio mantido pela força fecha outras vias; contra, que os meios violentos marcam a ordem que os sucede. Arendt, em *Sobre a violência*, sustenta que ela pode ser justificável, mas nunca legítima. Critérios usuais de avaliação são causa, último recurso, proporção e escolha dos alvos.\n\n### Contexto\n\nA obra é escrita durante a guerra de libertação da Argélia.",
         "concepts": [
           {
             "id": "concept.f11.colonialismo",
@@ -42,7 +42,12 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.arendt.truth.integral",
+            "referenceId": "ref.fanon.damnes.5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.arendt.violence.sel",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           },
@@ -76,11 +81,12 @@
             "title": "Ler a fonte: Fanon: colonialismo e violência",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o capítulo 1.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia os capítulos 1 e 5.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.fanon.damnes.1"
+              "ref.fanon.damnes.1",
+              "ref.fanon.damnes.5"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -113,7 +119,8 @@
             ],
             "referenceIds": [
               "ref.fanon.damnes.1",
-              "ref.arendt.truth.integral"
+              "ref.fanon.damnes.5",
+              "ref.arendt.violence.sel"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -145,7 +152,8 @@
               }
             ],
             "referenceIds": [
-              "ref.fanon.damnes.1"
+              "ref.fanon.damnes.1",
+              "ref.fanon.damnes.5"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -232,7 +240,7 @@
           "Distinguir de colonialismo.",
           "Avaliar a tese."
         ],
-        "theoryMarkdown": "### A tese\n\nAníbal Quijano sustenta que o padrão de poder surgido com a conquista da América combinou **classificação racial** da população e controle do trabalho, e que esse padrão persiste depois das independências.\n\n### Colonialidade\n\n**Colonialismo** é domínio político direto; **colonialidade** é o padrão que sobrevive a ele, também no saber (eurocentrismo).\n\n### Debate\n\nDiscute-se o alcance histórico da categoria e se ela explica demais, perdendo diferenças entre regiões e períodos.",
+        "theoryMarkdown": "### A tese\n\nAníbal Quijano sustenta que o padrão de poder surgido com a conquista da América combinou **classificação racial** da população e controle do trabalho, e que esse padrão persiste depois das independências.\n\n### Colonialidade\n\n**Colonialismo** é domínio político direto; **colonialidade** é o padrão que sobrevive a ele, também no saber (eurocentrismo).\n\n### Debate\n\nDiscute-se o alcance histórico da categoria e se ela explica demais, perdendo diferenças entre regiões e períodos. Defensores respondem que a categoria não apaga diferenças: indica um eixo comum que cada história local realiza de modo próprio.",
         "concepts": [
           {
             "id": "concept.f11.colonialidade",
@@ -447,7 +455,7 @@
           "Reconstruir o argumento sobre agência.",
           "Escrever um ensaio comparativo."
         ],
-        "theoryMarkdown": "### A tese\n\nEm *Against Decolonisation* (2022), Olúfẹ́mi Táíwò critica o uso ampliado de «descolonizar», que, segundo ele, trata quase toda herança como imposição colonial e apaga a **agência** de africanos que adotaram, transformaram e reivindicaram ideias.\n\n### O ponto\n\nRecusar um conceito porque veio da Europa pode negar que africanos o tenham tornado seu, como na luta por democracia e direitos.\n\n### Debate\n\nDefensores da perspectiva decolonial respondem que as condições de adoção não foram livres. As duas posições devem ser expostas com justiça.",
+        "theoryMarkdown": "### A tese\n\nEm *Against Decolonisation* (2022), Olúfẹ́mi Táíwò critica o uso ampliado de «descolonizar», que, segundo ele, trata quase toda herança como imposição colonial e apaga a **agência** de africanos que adotaram, transformaram e reivindicaram ideias.\n\n### O ponto\n\nRecusar um conceito porque veio da Europa pode negar que africanos o tenham tornado seu, como na luta por democracia e direitos.\n\n### Debate\n\nTáíwò distingue a descolonização como conquista do autogoverno (descolonização1) do repúdio de tudo o que se ligue ao passado colonial (descolonização2), e é a segunda que critica. Defensores da perspectiva decolonial respondem que a adoção de ideias sob dominação não foi livre e que hierarquias de saber persistem após a independência.",
         "concepts": [
           {
             "id": "concept.f11.agencia",

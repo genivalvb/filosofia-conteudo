@@ -30,15 +30,15 @@
             },
             {
               "id": "b",
-              "text": "esconder a lei dos cidadãos"
+              "text": "garantir que cada um defenda a concepção de bem que já tem"
             },
             {
               "id": "c",
-              "text": "manter a tradição intacta"
+              "text": "permitir que os mais talentosos orientem a escolha"
             },
             {
               "id": "d",
-              "text": "dispensar qualquer deliberação"
+              "text": "apurar a preferência da maioria existente"
             }
           ],
           "answerKey": [
@@ -130,14 +130,14 @@
         {
           "id": "q.f11.m04.u01.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Para Rawls, a utilidade total é o critério dos princípios.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele se opõe ao utilitarismo.",
+          "promptMarkdown": "No segundo princípio de Rawls, a abertura das posições exige mais que a ausência de barreiras legais.",
+          "answerKey": true,
+          "explanationMarkdown": "Exige igualdade equitativa de oportunidades.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c07"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -184,9 +184,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "O véu de ignorância é um bom teste de justiça? Argumente.",
           "expectedPoints": [
-            "Descrição.",
+            "Véu de ignorância e princípios.",
             "Tese.",
-            "Objeção."
+            "Objeção comunitarista, feminista, libertária ou sobre risco."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -263,11 +263,11 @@
           "options": [
             {
               "id": "a",
-              "text": "ninguém deve pagar a outros"
+              "text": "a maioria pode redistribuir o que foi pago por vontade própria"
             },
             {
               "id": "b",
-              "text": "as trocas voluntárias são impossíveis"
+              "text": "a distribuição inicial é irrelevante, mesmo injusta"
             },
             {
               "id": "c",
@@ -275,7 +275,7 @@
             },
             {
               "id": "d",
-              "text": "todo esporte é injusto"
+              "text": "o talento deve ser tratado como bem comum"
             }
           ],
           "answerKey": [
@@ -331,9 +331,9 @@
         {
           "id": "q.f11.m04.u02.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A teoria de Nozick dispensa qualquer correção de injustiças passadas.",
-          "answerKey": false,
-          "explanationMarkdown": "Há um princípio de retificação.",
+          "promptMarkdown": "Na teoria de Nozick, a retificação de injustiças passadas pode exigir transferências que os atuais detentores não fariam por vontade própria.",
+          "answerKey": true,
+          "explanationMarkdown": "A titularidade depende de uma história justa; o princípio de retificação corrige as violações.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -385,9 +385,9 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Compare Rawls e Nozick sobre a redistribuição e diga qual premissa os separa.",
           "expectedPoints": [
-            "Posições.",
-            "Premissa.",
-            "Juízo."
+            "Princípios de Rawls.",
+            "Titularidade em Nozick.",
+            "Premissa que separa (por exemplo, o estatuto dos talentos) e juízo."
           ],
           "rubricId": "rub.comparacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -468,15 +468,15 @@
             },
             {
               "id": "b",
-              "text": "não há comunicação"
+              "text": "os órgãos estatais tomam as decisões vinculantes"
             },
             {
               "id": "c",
-              "text": "só o mercado funciona"
+              "text": "preferências privadas são somadas em voto secreto"
             },
             {
               "id": "d",
-              "text": "o governo decide em segredo"
+              "text": "peritos decidem sem contestação externa"
             }
           ],
           "answerKey": [
@@ -586,9 +586,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A deliberação melhora decisões? Argumente e considere a objeção agonística.",
           "expectedPoints": [
-            "Tese.",
-            "Argumento.",
-            "Objeção."
+            "Deliberação e esfera pública.",
+            "Razões.",
+            "Conflito persistente e desigualdade de voz."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -629,7 +629,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a ausência de qualquer lei no mundo"
+              "text": "o excesso de direitos que os Estados dão a estrangeiros"
             },
             {
               "id": "b",
@@ -637,11 +637,11 @@
             },
             {
               "id": "c",
-              "text": "a perfeição dos direitos universais"
+              "text": "a eficácia das declarações mesmo sem apoio estatal"
             },
             {
               "id": "d",
-              "text": "o fim das nações por decreto"
+              "text": "a proteção dos refugiados por um governo mundial"
             }
           ],
           "answerKey": [
@@ -749,34 +749,34 @@
         {
           "id": "q.f11.m04.u04.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A obra é de:",
+          "promptMarkdown": "A situação dos apátridas revela, para Arendt, que:",
           "options": [
             {
               "id": "a",
-              "text": "1971"
+              "text": "só quem comete crimes fica sem proteção de direitos"
             },
             {
               "id": "b",
-              "text": "1762"
+              "text": "os direitos naturais bastam quando há declaração solene"
             },
             {
               "id": "c",
-              "text": "1789"
+              "text": "a perda da nacionalidade atinge bens, mas não a proteção legal"
             },
             {
               "id": "d",
-              "text": "1951"
+              "text": "os direitos ditos inalienáveis dependiam de pertencer a um corpo político"
             }
           ],
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Foi publicada no pós-guerra.",
+          "explanationMarkdown": "Sem comunidade política, os direitos ficavam sem garantidor.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -787,9 +787,9 @@
           "type": "ESSAY",
           "promptMarkdown": "Ensaio: o que torna um direito efetivo? Defenda uma tese, considere a melhor objeção e responda.",
           "expectedPoints": [
-            "Tese.",
-            "Arendt fiel.",
-            "Objeção.",
+            "Apátridas e pertença.",
+            "Tese sobre efetividade.",
+            "Melhor objeção (instituições supranacionais ou direitos independentes do Estado).",
             "Resposta."
           ],
           "rubricId": "rub.ensaio-geral",

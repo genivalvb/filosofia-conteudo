@@ -2,6 +2,81 @@
   "fileType": "bibliography",
   "books": [
     {
+      "id": "book.wollstonecraft.rights-of-men",
+      "authors": [
+        "Mary Wollstonecraft"
+      ],
+      "titlePt": "Uma vindicação dos direitos dos homens",
+      "titleOriginal": "A Vindication of the Rights of Men",
+      "originalLanguage": "inglês",
+      "originalDate": "1790",
+      "workType": "OBRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Iluminismo britânico",
+      "region": "EUR",
+      "period": "Século XVIII"
+    },
+    {
+      "id": "book.arendt.violence",
+      "authors": [
+        "Hannah Arendt"
+      ],
+      "titlePt": "Sobre a violência",
+      "titleOriginal": "On Violence",
+      "originalLanguage": "inglês",
+      "originalDate": "1970",
+      "workType": "ENSAIO",
+      "sourceType": "PRIMARY",
+      "tradition": "Fenomenologia política",
+      "region": "EUR",
+      "period": "Século XX"
+    },
+    {
+      "id": "book.nozick.anarchy3",
+      "authors": [
+        "Robert Nozick"
+      ],
+      "titlePt": "Anarquia, Estado e utopia (parte I)",
+      "titleOriginal": "Anarchy, State, and Utopia",
+      "originalLanguage": "inglês",
+      "originalDate": "1974",
+      "workType": "OBRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Libertarismo",
+      "region": "EUR",
+      "period": "Século XX"
+    },
+    {
+      "id": "book.olivelle.kautilya",
+      "authors": [
+        "Patrick Olivelle"
+      ],
+      "titlePt": "Rei, governo e lei na Índia antiga",
+      "titleOriginal": "King, Governance, and Law in Ancient India: Kauṭilya's Arthaśāstra",
+      "originalLanguage": "inglês",
+      "originalDate": "2013",
+      "workType": "OBRA",
+      "sourceType": "SECONDARY",
+      "tradition": "Estudo acadêmico",
+      "region": "OUT",
+      "period": "Século XXI"
+    },
+    {
+      "id": "book.sep.conservadorismo",
+      "authors": [
+        "Stanford Encyclopedia of Philosophy"
+      ],
+      "titlePt": "Verbete Conservatism",
+      "titleOriginal": "Conservatism",
+      "originalLanguage": "inglês",
+      "originalDate": "séc. XXI",
+      "workType": "ENCICLOPEDIA",
+      "sourceType": "SECONDARY",
+      "tradition": "Obra de referência",
+      "region": "OUT",
+      "period": "Século XXI"
+    },
+    {
       "id": "book.agostinho.cidade",
       "authors": [
         "Agostinho de Hipona"
@@ -425,9 +500,126 @@
       }
     },
     {
+      "id": "ref.platao.republica.2-4",
+      "bookId": "book.platao.republica",
+      "locator": "livro II, 368c–369b; livro IV, 427d–445e",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.aristoteles.politica.1-caps",
+      "bookId": "book.aristoteles.politica",
+      "locator": "livro I, caps. 2–7 e 12–13",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.locke.governo.2-8",
+      "bookId": "book.locke.governo",
+      "locator": "Segundo tratado, cap. 8, §§ 95–99 e 116–122",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.fanon.damnes.5",
+      "bookId": "book.fanon.damnes",
+      "locator": "capítulo 5 (guerra colonial e transtornos mentais)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.wollstonecraft.rights-of-men.sel",
+      "bookId": "book.wollstonecraft.rights-of-men",
+      "locator": "trechos sobre herança e direitos; a localizar em edição",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.arendt.violence.sel",
+      "bookId": "book.arendt.violence",
+      "locator": "trechos sobre justificação e legitimidade; a localizar em edição",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.nozick.anarchy3.3",
+      "bookId": "book.nozick.anarchy3",
+      "locator": "parte I, cap. 3 (o Estado mínimo)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.olivelle.kautilya.intro",
+      "bookId": "book.olivelle.kautilya",
+      "locator": "introdução",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "UNVERIFIED",
+        "method": "outro",
+        "source": "Dados de memória; a conferir",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sep.conservadorismo.sel",
+      "bookId": "book.sep.conservadorismo",
+      "locator": "verbete inteiro",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "UNVERIFIED",
+        "method": "outro",
+        "source": "URL https://plato.stanford.edu/entries/conservatism/ de memória; a conferir",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F11 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
       "id": "ref.agostinho.cidade.19",
       "bookId": "book.agostinho.cidade",
-      "locator": "livro XIX (os fins das duas cidades; a paz)",
+      "locator": "livro XIV, cap. 28; livro XIX, caps. 13, 17, 21 e 24",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -440,7 +632,7 @@
     {
       "id": "ref.hobbes.leviathan.13-17",
       "bookId": "book.hobbes.leviathan",
-      "locator": "parte I, cap. 13 a parte II, cap. 17 (condição natural; a geração do Estado)",
+      "locator": "parte I, cap. 13 a parte II, cap. 18; e cap. 21 (condição natural; a geração do Estado; a liberdade dos súditos)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -518,7 +710,7 @@
     {
       "id": "ref.burke.reflections.sel",
       "bookId": "book.burke.reflections",
-      "locator": "trechos sobre herança, prudência e direitos; a localizar em edição",
+      "locator": "passagens sobre a herança dos direitos (entailed inheritance), os «direitos reais dos homens», o preconceito e a sociedade como contrato entre gerações",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -570,7 +762,7 @@
     {
       "id": "ref.rawls.justice.3-11-17",
       "bookId": "book.rawls.justice",
-      "locator": "§§ 3 e 11–17 (posição original e princípios)",
+      "locator": "§§ 3, 11–17, 24 e 26 (posição original, véu de ignorância e princípios)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -596,7 +788,7 @@
     {
       "id": "ref.habermas.facticity.7",
       "bookId": "book.habermas.facticity",
-      "locator": "capítulo 7 (política deliberativa)",
+      "locator": "capítulos 7 e 8 (política deliberativa; sociedade civil e esfera pública)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -622,7 +814,7 @@
     {
       "id": "ref.kautilya.arthasastra.1",
       "bookId": "book.kautilya.arthasastra",
-      "locator": "livro I (a formação do rei; a ciência política)",
+      "locator": "livro I, inclusive 1.19 (formação do rei, ministros, espiões e a felicidade dos súditos)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -633,9 +825,9 @@
       }
     },
     {
-      "id": "ref.mengzi.1b8-7a",
+      "id": "ref.mengzi.1b8-7b14",
       "bookId": "book.mengzi",
-      "locator": "1B.8 e 7B.14 (a deposição do tirano; o povo como o mais precioso)",
+      "locator": "1B.8, 5A.5 e 7B.14 (o tirano deposto; o Céu e o povo; o povo como o mais precioso)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -648,7 +840,7 @@
     {
       "id": "ref.khaldun.muqaddima.2",
       "bookId": "book.khaldun.muqaddima",
-      "locator": "capítulos 2 e 3 (solidariedade de grupo e dinastia; seções a localizar em edição)",
+      "locator": "introdução e preliminares do livro I (crítica dos relatos); capítulos 2 e 3 (solidariedade de grupo e dinastia), a localizar em edição",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",

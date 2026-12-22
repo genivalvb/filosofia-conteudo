@@ -98,15 +98,15 @@
           "options": [
             {
               "id": "a",
-              "text": "ela negue que existam pessoas"
+              "text": "ela reduza a liberdade à falta de obstáculos externos"
             },
             {
               "id": "b",
-              "text": "ela proíba qualquer lei"
+              "text": "ela torne impossível qualquer autogoverno"
             },
             {
               "id": "c",
-              "text": "ela seja idêntica à negativa"
+              "text": "ela proteja tanto o indivíduo que o Estado nada possa"
             },
             {
               "id": "d",
@@ -184,9 +184,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "O princípio do dano justifica proibir algum risco a si mesmo? Argumente.",
           "expectedPoints": [
-            "Princípio.",
-            "Caso.",
-            "Objeção."
+            "Princípio do dano a outros.",
+            "Caso de risco próprio.",
+            "Paternalismo contra autonomia."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -231,7 +231,7 @@
             },
             {
               "id": "b",
-              "text": "reformas feitas a partir de abstrações"
+              "text": "a reconstrução do Estado a partir de abstrações"
             },
             {
               "id": "c",
@@ -299,15 +299,15 @@
           "options": [
             {
               "id": "a",
-              "text": "não há erro em instituições antigas"
+              "text": "instituições antigas, por serem antigas, não erram"
             },
             {
               "id": "b",
-              "text": "a razão individual é impossível"
+              "text": "os direitos derivam só de princípios universais"
             },
             {
               "id": "c",
-              "text": "o futuro é sempre pior que o passado"
+              "text": "cada geração deve refazer o pacto por conta própria"
             },
             {
               "id": "d",
@@ -385,9 +385,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Quando o costume é razão para conservar? Argumente.",
           "expectedPoints": [
-            "Critério.",
+            "Herança e saber acumulado.",
             "Exemplo.",
-            "Objeção."
+            "Objeção de que se herdam injustiças."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -552,11 +552,11 @@
           "options": [
             {
               "id": "a",
-              "text": "o trabalho não produz nada"
+              "text": "ele mantém a desigualdade ao pagar mais a quem trabalha mais"
             },
             {
               "id": "b",
-              "text": "só há um tipo de bem"
+              "text": "ele faz a distribuição depender do preço de mercado"
             },
             {
               "id": "c",
@@ -564,7 +564,7 @@
             },
             {
               "id": "d",
-              "text": "não existem pessoas com necessidades"
+              "text": "ele supõe que as necessidades de todos são idênticas"
             }
           ],
           "answerKey": [
@@ -586,9 +586,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Qual critério de distribuição é mais defensável? Justifique e responda a uma objeção.",
           "expectedPoints": [
-            "Critérios.",
-            "Escolha.",
-            "Objeção."
+            "Distribuição por trabalho e por necessidades.",
+            "Escolha entre estes ou outro critério.",
+            "Objeção e resposta."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -705,15 +705,15 @@
             },
             {
               "id": "b",
-              "text": "ignorar relações de poder"
+              "text": "exigir a participação em assembleias como a própria liberdade"
             },
             {
               "id": "c",
-              "text": "negar que haja leis"
+              "text": "definir a liberdade como domínio dos próprios desejos"
             },
             {
               "id": "d",
-              "text": "recusar o conceito de cidadão"
+              "text": "contar toda lei como perda de liberdade, controlada ou não"
             }
           ],
           "answerKey": [
@@ -753,7 +753,7 @@
           "options": [
             {
               "id": "a",
-              "text": "ninguém pode ter empregado"
+              "text": "o Estado deve extinguir toda relação de emprego"
             },
             {
               "id": "b",
@@ -761,11 +761,11 @@
             },
             {
               "id": "c",
-              "text": "a lei não pode existir"
+              "text": "toda lei protetora é dominação, ainda que contestável"
             },
             {
               "id": "d",
-              "text": "o Estado deve abolir toda regra"
+              "text": "poderes privados ficam fora do ideal, que só alcança o Estado"
             }
           ],
           "answerKey": [
@@ -787,9 +787,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A não dominação é melhor conceito de liberdade que a não interferência? Argumente.",
           "expectedPoints": [
-            "Distinção.",
-            "Tese.",
-            "Objeção."
+            "Não dominação e não interferência.",
+            "Caso que as separa.",
+            "Objeção de redundância ou excesso de exigência."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

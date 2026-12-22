@@ -11,6 +11,8 @@ O *Arthaśāstra*, atribuído a Kauṭilya, é um tratado sobre governo, economi
 
 O livro I trata da **formação** do governante: estudo, autodomínio, conselheiros. A ciência do governo (*daṇḍanīti*, o manejo da sanção) sustenta a ordem.
 
+O livro I trata também de ministros, provas de lealdade e espiões, e afirma (1.19) que na felicidade dos súditos está a do rei.
+
 ### Debate
 
 É comum compará-lo a Maquiavel; a comparação é instrutiva e também enganosa, pois o horizonte inclui deveres e ordem social próprios.
@@ -19,7 +21,7 @@ O livro I trata da **formação** do governante: estudo, autodomínio, conselhei
  ("arthashastra","Arthaśāstra","Ciência dos fins materiais e do governo.")],
 "- Um rei sem autodomínio não governa bem, mesmo com exército forte.",
 ["A eficácia pode ser virtude?","Que limita o rei?"],
-["ref.kautilya.arthasastra.1"],["ref.hanfeizi.5-49"],"ref.sep.chinesa-politica.sel",
+["ref.kautilya.arthasastra.1"],["ref.hanfeizi.5-49"],"ref.olivelle.kautilya.intro",
 [("Datação do texto?","Debatida."),("Que forma o rei no livro I?","Estudo e autodomínio.")],
 "Leia o livro I, partes sobre o treinamento do rei.",
 ("SUMMARY","Resumir o programa","- Resuma o que o texto exige do governante.",["c02","c04"]),
@@ -40,6 +42,10 @@ Mêncio afirma que o **povo** é o mais precioso, depois os altares do solo e do
 
 Ao ser perguntado sobre o fim de um tirano, responde que quem violenta a humanidade e a justiça é um «mero homem»; punir tal pessoa não é regicídio (1B.8).
 
+### O Céu
+
+Em 5A.5, é o Céu que concede o governo, e o Céu vê e ouve como o povo vê e ouve.
+
 ### Limite
 
 Não se trata de direitos individuais no sentido moderno, mas de legitimidade ligada ao governar com **benevolência**.
@@ -48,9 +54,9 @@ Não se trata de direitos individuais no sentido moderno, mas de legitimidade li
  ("renzheng","Governo benevolente","Política que cuida do povo.")],
 "- Um príncipe que taxa até a fome perde o que o faz príncipe.",
 ["Isso funda um direito de resistência?","Quem julga o tirano?"],
-["ref.mengzi.1b8-7a"],["ref.locke.governo.2-19"],"ref.sep.chinesa-politica.sel",
+["ref.mengzi.1b8-7b14"],["ref.locke.governo.2-19"],"ref.sep.chinesa-politica.sel",
 [("Quem pesa mais?","O povo."),("Que diz sobre o tirano?","Punir um mero homem não é regicídio.")],
-"Leia 1B.8 e 7B.14.",
+"Leia 1B.8, 5A.5 e 7B.14.",
 ("COMPARISON","Comparar com Locke","- Compare a legitimidade em Mêncio e Locke e declare o limite.",["c07","c02"]),
 [S("Em 7B.14, o mais precioso é:",["o povo","o rei","o exército","o tesouro"],"A ordem coloca o povo em primeiro.","c04","INTERPRETATION"),
  S("Sobre o tirano, Mêncio diz que:",["puni-lo é punir um mero homem","ele é sagrado em qualquer caso","só o filho pode julgá-lo","a punição é sempre regicídio"],"Ele perdeu o título ao violar a humanidade.","c05","ARGUMENTATION"),
@@ -114,6 +120,6 @@ Han Feizi não funda a autoridade em um pacto entre iguais; chamá-lo de hobbesi
  S("Para Han Feizi, instrumentos centrais são:",["leis, recompensas e punições","poesia e música","consenso e deliberação","herança familiar"],"São meios de governo previsível.","c04","KNOWLEDGE"),
  S("Chamar Han Feizi de «hobbesiano» é problemático porque:",["ele não funda a autoridade em um pacto","ele nega qualquer conflito","ele é anterior a todo pensamento","Hobbes não trata de ordem"],"A justificação é diferente.","c07","ARGUMENTATION"),
  V("Os três autores respondem ao problema da disputa entre desejos.",True,"É o problema comum que permite comparar.","c07","ARGUMENTATION"),
- S("O critério comparativo deve ser:",["explicitado antes de julgar","a data de nascimento","o número de capítulos","a fama do autor"],"Sem critério, a comparação é arbitrária.","c13","CRITICAL_ANALYSIS"),
+ S("Em qual ponto Xunzi e Han Feizi mais se separam?",["no peso da formação moral diante das leis e sanções","só Han Feizi vê nos desejos uma fonte de disputa","só Xunzi admite o uso de punições","só Han Feizi aceita a figura do governante"],"Xunzi confia na educação pelos ritos; Han Feizi, em leis e sanções.","c07","ARGUMENTATION"),
  D("AUTHOR_COMPARISON","Qual resposta à desordem é mais defensável? Compare por um critério.",["Fidelidade.","Critério.","Juízo.","Limite."],"rub.comparacao",["c07","c13"])])
 module(5,"Pensamento político clássico não europeu","Kauṭilya, Mêncio, Ibn Khaldūn e o debate chinês sobre a ordem.",[u1,u2,u3,u4])

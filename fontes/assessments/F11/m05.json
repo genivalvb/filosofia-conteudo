@@ -150,7 +150,7 @@
           "options": [
             {
               "id": "a",
-              "text": "recusar qualquer leitura"
+              "text": "trocar cada termo pelo equivalente moderno mais próximo"
             },
             {
               "id": "b",
@@ -158,11 +158,11 @@
             },
             {
               "id": "c",
-              "text": "supor que o autor conhece a democracia moderna"
+              "text": "tomar Maquiavel como chave do sentido dos termos"
             },
             {
               "id": "d",
-              "text": "julgar com o vocabulário atual apenas"
+              "text": "medir o texto pelos direitos que ele não formula"
             }
           ],
           "answerKey": [
@@ -184,9 +184,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A eficácia do governo pode ser critério político suficiente? Argumente.",
           "expectedPoints": [
-            "Critério.",
-            "Texto.",
-            "Objeção."
+            "Critério de eficácia.",
+            "Deveres do rei no texto (autodomínio, bem dos súditos).",
+            "Objeção sem anacronismo."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -385,9 +385,9 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Compare a legitimidade do poder em Mêncio e Locke.",
           "expectedPoints": [
-            "Posições.",
-            "Critério.",
-            "Limite."
+            "Benevolência e povo.",
+            "Consentimento e direitos em Locke.",
+            "Limite da comparação."
           ],
           "rubricId": "rub.comparacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -552,15 +552,15 @@
           "options": [
             {
               "id": "a",
-              "text": "é impossível haver dinastia"
+              "text": "ele atribui o declínio só à vontade dos reis"
             },
             {
               "id": "b",
-              "text": "ele nega qualquer causa"
+              "text": "ele supõe que a coesão cresce com o luxo"
             },
             {
               "id": "c",
-              "text": "não há sociedades"
+              "text": "ele explica a conquista sem recorrer à coesão"
             },
             {
               "id": "d",
@@ -586,9 +586,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A coesão explica o poder político? Argumente com um exemplo e um limite.",
           "expectedPoints": [
-            "Tese.",
+            "ʿAsabiyya e ciclo dinástico.",
             "Exemplo.",
-            "Limite."
+            "Fator que ela não explica."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -749,34 +749,34 @@
         {
           "id": "q.f11.m05.u04.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O critério comparativo deve ser:",
+          "promptMarkdown": "Em qual ponto Xunzi e Han Feizi mais se separam?",
           "options": [
             {
               "id": "a",
-              "text": "o número de capítulos"
+              "text": "só Xunzi admite o uso de punições"
             },
             {
               "id": "b",
-              "text": "a fama do autor"
+              "text": "só Han Feizi aceita a figura do governante"
             },
             {
               "id": "c",
-              "text": "explicitado antes de julgar"
+              "text": "no peso da formação moral diante das leis e sanções"
             },
             {
               "id": "d",
-              "text": "a data de nascimento"
+              "text": "só Han Feizi vê nos desejos uma fonte de disputa"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Sem critério, a comparação é arbitrária.",
+          "explanationMarkdown": "Xunzi confia na educação pelos ritos; Han Feizi, em leis e sanções.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c07"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -787,8 +787,8 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Qual resposta à desordem é mais defensável? Compare por um critério.",
           "expectedPoints": [
-            "Fidelidade.",
-            "Critério.",
+            "Três mecanismos de ordem.",
+            "Critério declarado.",
             "Juízo.",
             "Limite."
           ],

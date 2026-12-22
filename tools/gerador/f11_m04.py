@@ -21,12 +21,12 @@ Comunitaristas, libertários e feministas criticam a ideia de um sujeito sem ví
 ["Escolher sem saber quem sou é escolher justamente?","A aversão ao risco está pressuposta?"],
 ["ref.rawls.justice.3-11-17"],["ref.locke.governo.2-9"],"ref.sep.justica.sel",
 [("Que é o véu?","Não saber a própria posição ao escolher."),("Princípio da diferença?","Desigualdades só em benefício dos piores situados.")],
-"Leia os §§ 3 e 11 a 17 de Uma teoria da justiça.",
+"Leia os §§ 3, 11 a 17, 24 e 26 de Uma teoria da justiça.",
 ("LOGIC_EXERCISE","Reconstruir a escolha","- Formule o argumento pelo princípio da diferença e sua premissa sobre risco.",["c05","c08"]),
 [S("O véu de ignorância serve para:",["impedir que interesses próprios moldem os princípios","esconder a lei dos cidadãos","manter a tradição intacta","dispensar qualquer deliberação"],"Sem saber a posição, não se pode favorecer a si mesmo.","c05","ARGUMENTATION"),
  S("O primeiro princípio trata de:",["liberdades básicas iguais","igualdade total de renda","mérito como critério único","herança de propriedades"],"Ele tem prioridade sobre o segundo.","c04","KNOWLEDGE"),
  S("O princípio da diferença admite desigualdades que:",["beneficiem os menos favorecidos","premiem os mais antigos","aumentem a soma total apenas","agradem à maioria"],"A referência são os piores situados.","c04","INTERPRETATION"),
- V("Para Rawls, a utilidade total é o critério dos princípios.",False,"Ele se opõe ao utilitarismo.","c07","ARGUMENTATION"),
+ V("No segundo princípio de Rawls, a abertura das posições exige mais que a ausência de barreiras legais.",True,"Exige igualdade equitativa de oportunidades.","c04","KNOWLEDGE"),
  S("Uma crítica comunitarista diz que o sujeito do véu:",["é abstraído de vínculos que o constituem","conhece demais sua posição","é incapaz de escolher","ignora toda lógica"],"Os fins são parte de quem escolhe.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","O véu de ignorância é um bom teste de justiça? Argumente.",["Descrição.","Tese.","Objeção."],"rub.argumento",["c08","c12"])])
 u2=unit(MOD,2,"Nozick: titularidade e Estado mínimo",3,
@@ -34,7 +34,7 @@ u2=unit(MOD,2,"Nozick: titularidade e Estado mínimo",3,
 r"""
 ### Titularidade
 
-No capítulo 7 de *Anarquia, Estado e utopia*, a distribuição é justa se surge de **aquisição justa** e **transferência voluntária**, com correção de injustiças passadas. Não há padrão final a manter.
+No capítulo 7 de *Anarquia, Estado e utopia*, a distribuição é justa se surge de **aquisição justa** e **transferência voluntária**, com correção de injustiças passadas. Não há padrão final a manter. Para Nozick, só se justifica um Estado limitado à proteção contra força, roubo e fraude e à garantia dos contratos.
 
 ### O exemplo
 
@@ -48,14 +48,14 @@ A teoria supõe uma justiça de aquisição difícil de estabelecer em história
  ("padronizada","Teoria padronizada","Distribuição que segue uma fórmula a preservar.")],
 "- Um grupo doa a um artista; o artista fica rico sem que ninguém tenha sido coagido.",
 ["A justiça depende do processo ou do resultado?","Que corrigir de injustiças antigas?"],
-["ref.nozick.anarchy.7"],["ref.rawls.justice.3-11-17"],"ref.sep.justica.sel",
+["ref.nozick.anarchy.7"],["ref.rawls.justice.3-11-17","ref.nozick.anarchy3.3"],"ref.sep.justica.sel",
 [("Dois princípios?","Aquisição justa e transferência voluntária."),("O exemplo mostra o quê?","Padrões são rompidos por trocas livres.")],
 "Leia a primeira seção do capítulo 7.",
 ("COMPARISON","Comparar Rawls e Nozick","- Aplique as duas teorias ao mesmo caso.",["c07","c13"]),
 [S("Para Nozick, uma distribuição é justa se:",["resulta de aquisição e transferência justas","segue a maior igualdade possível","segue o mérito moral de cada um","atende à maioria dos votos"],"Importa a história, não um padrão final.","c04","KNOWLEDGE"),
  S("O exemplo do jogador pretende mostrar que:",["manter um padrão exige interferir nas trocas","todo esporte é injusto","ninguém deve pagar a outros","as trocas voluntárias são impossíveis"],"A liberdade perturba padrões.","c05","ARGUMENTATION"),
  S("Nozick é associado ao:",["Estado mínimo","Estado de bem-estar amplo","anarquismo sem lei","socialismo de planejamento"],"Ele defende funções limitadas de proteção.","c02","KNOWLEDGE"),
- V("A teoria de Nozick dispensa qualquer correção de injustiças passadas.",False,"Há um princípio de retificação.","c04","INTERPRETATION"),
+ V("Na teoria de Nozick, a retificação de injustiças passadas pode exigir transferências que os atuais detentores não fariam por vontade própria.",True,"A titularidade depende de uma história justa; o princípio de retificação corrige as violações.","c04","INTERPRETATION"),
  S("Uma objeção séria é que a necessidade pode:",["afetar a voluntariedade das trocas","tornar toda troca impossível","provar a igualdade total","eliminar a propriedade"],"Consentir sob pressão é questionável.","c13","CRITICAL_ANALYSIS"),
  D("AUTHOR_COMPARISON","Compare Rawls e Nozick sobre a redistribuição e diga qual premissa os separa.",["Posições.","Premissa.","Juízo."],"rub.comparacao",["c07","c08"])])
 u3=unit(MOD,3,"Habermas: democracia deliberativa",3,
@@ -114,6 +114,6 @@ Alguns leem a tese como defesa do Estado-nação; outros, como exigência de ins
  S("O «direito a ter direitos» é:",["pertencer a uma comunidade política","ter muito dinheiro","votar em qualquer país","não obedecer a leis"],"É condição dos demais direitos.","c04","KNOWLEDGE"),
  S("Um debate sobre a tese é se ela:",["defende o Estado-nação ou pede algo além dele","trata de matemática","nega a existência de pessoas","dispensa instituições"],"Há leituras divergentes.","c13","CRITICAL_ANALYSIS"),
  V("Para Arendt, proclamar direitos universais basta para protegê-los.",False,"Faltava quem os garantisse.","c05","ARGUMENTATION"),
- S("A obra é de:",["1951","1762","1789","1971"],"Foi publicada no pós-guerra.","c02","KNOWLEDGE"),
+ S("A situação dos apátridas revela, para Arendt, que:",["os direitos ditos inalienáveis dependiam de pertencer a um corpo político","os direitos naturais bastam quando há declaração solene","a perda da nacionalidade atinge bens, mas não a proteção legal","só quem comete crimes fica sem proteção de direitos"],"Sem comunidade política, os direitos ficavam sem garantidor.","c04","INTERPRETATION"),
  D("ESSAY","Ensaio: o que torna um direito efetivo? Defenda uma tese, considere a melhor objeção e responda.",["Tese.","Arendt fiel.","Objeção.","Resposta."],"rub.ensaio-geral",["c14","c12"])],mins=(120,150))
 module(4,"Democracia, direitos e justiça distributiva","Rawls, Nozick, Habermas e Arendt.",[u1,u2,u3,u4])

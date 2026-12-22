@@ -76,7 +76,7 @@
             "title": "Ler a fonte: Hobbes: estado de natureza e soberania",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia os capítulos 13 a 17 do Leviatã.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia os capítulos 13 a 18 e o capítulo 21 do Leviatã.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -257,6 +257,11 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
+            "referenceId": "ref.locke.governo.2-8",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
             "referenceId": "ref.locke.governo.2-9",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
@@ -301,11 +306,12 @@
             "title": "Ler a fonte: Locke: propriedade, consentimento e resistência",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia os capítulos 5, 9 e 19 do Segundo tratado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia os capítulos 5, 8 (§§ 95–99 e 116–122), 9 e 19 do Segundo tratado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
               "ref.locke.governo.2-5",
+              "ref.locke.governo.2-8",
               "ref.locke.governo.2-9",
               "ref.locke.governo.2-19"
             ],
@@ -340,6 +346,7 @@
             ],
             "referenceIds": [
               "ref.locke.governo.2-5",
+              "ref.locke.governo.2-8",
               "ref.locke.governo.2-9",
               "ref.locke.governo.2-19",
               "ref.hobbes.leviathan.13-17"
@@ -375,6 +382,7 @@
             ],
             "referenceIds": [
               "ref.locke.governo.2-5",
+              "ref.locke.governo.2-8",
               "ref.locke.governo.2-9",
               "ref.locke.governo.2-19"
             ],
@@ -678,7 +686,7 @@
           "Explicar a distinção entre contrato social e sexual.",
           "Avaliar o alcance da crítica."
         ],
-        "theoryMarkdown": "### A tese\n\nEm *O contrato sexual*, Carole Pateman argumenta que as histórias do contrato social contam a origem da liberdade civil dos homens e **silenciam** um contrato anterior ou paralelo que estabelece a subordinação das mulheres.\n\n### O ponto\n\nO contrato não é o oposto da dominação: pode ser o meio pelo qual ela se institui, como em certas formas do casamento.\n\n### Resposta\n\nContratualistas contemporâneos argumentam que o procedimento pode ser corrigido com igualdade de posição; críticas de Pateman respondem que a própria figura do indivíduo contratante já é marcada.",
+        "theoryMarkdown": "### A tese\n\nEm *O contrato sexual*, Carole Pateman argumenta que as histórias do contrato social contam a origem da liberdade civil dos homens e **silenciam** a outra dimensão do pacto original, o contrato sexual, que estabelece a subordinação das mulheres.\n\n### O ponto\n\nO contrato não é o oposto da dominação: pode ser o meio pelo qual ela se institui, como em certas formas do casamento.\n\n### Resposta\n\nContratualistas contemporâneos argumentam que o procedimento pode ser corrigido com igualdade de posição; críticas de Pateman respondem que a própria figura do indivíduo contratante já é marcada.",
         "concepts": [
           {
             "id": "concept.f11.contrato-sexual",
@@ -704,6 +712,16 @@
           },
           {
             "referenceId": "ref.rousseau.contrato.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hobbes.leviathan.13-17",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.locke.governo.2-9",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           },
@@ -774,7 +792,9 @@
             ],
             "referenceIds": [
               "ref.pateman.contract.1",
-              "ref.rousseau.contrato.1-2"
+              "ref.rousseau.contrato.1-2",
+              "ref.hobbes.leviathan.13-17",
+              "ref.locke.governo.2-9"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",

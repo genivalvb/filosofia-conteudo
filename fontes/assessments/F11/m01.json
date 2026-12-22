@@ -62,11 +62,11 @@
           "options": [
             {
               "id": "a",
-              "text": "a política é a única ciência"
+              "text": "só na cidade, por ser maior, pode haver justiça"
             },
             {
               "id": "b",
-              "text": "a cidade existe antes dos homens"
+              "text": "a justiça da alma é mera cópia das leis escritas"
             },
             {
               "id": "c",
@@ -74,7 +74,7 @@
             },
             {
               "id": "d",
-              "text": "a alma não admite justiça alguma"
+              "text": "os governantes a veem na cidade, mas ninguém a vê na alma"
             }
           ],
           "answerKey": [
@@ -130,14 +130,14 @@
         {
           "id": "q.f11.m01.u01.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A leitura de que o projeto platônico é autoritário é aceita sem disputa pelos intérpretes.",
-          "answerKey": false,
-          "explanationMarkdown": "Há quem a sustente e quem responda que o foco é a alma.",
+          "promptMarkdown": "Na *República* IV, a sabedoria e a coragem residem cada uma numa parte da cidade, ao passo que a moderação se estende a todas.",
+          "answerKey": true,
+          "explanationMarkdown": "É a distinção feita entre as virtudes da cidade.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -150,15 +150,15 @@
           "options": [
             {
               "id": "a",
-              "text": "não menciona a razão em momento algum"
+              "text": "reduz a justiça ao cumprimento das leis em vigor"
             },
             {
               "id": "b",
-              "text": "trata só de deuses e não de cidades"
+              "text": "exige que todos exerçam as funções em rodízio"
             },
             {
               "id": "c",
-              "text": "torna a injustiça logicamente impossível"
+              "text": "separa a justiça da cidade da justiça da alma"
             },
             {
               "id": "d",
@@ -184,9 +184,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A justiça como «fazer o próprio» respeita a liberdade? Argumente e responda a uma objeção.",
           "expectedPoints": [
-            "Definição correta.",
-            "Tese.",
-            "Objeção respondida."
+            "Fazer o próprio na cidade e na alma.",
+            "Tese sobre a liberdade.",
+            "Objeção da fixação de funções ou leitura psicológica."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -351,11 +351,11 @@
           "options": [
             {
               "id": "a",
-              "text": "o cidadão não precisa deliberar"
+              "text": "a deliberação define o cidadão, mas nenhum regime correto a admite"
             },
             {
               "id": "b",
-              "text": "os regimes não se distinguem"
+              "text": "o número de governantes decide sozinho se o regime é correto"
             },
             {
               "id": "c",
@@ -363,7 +363,7 @@
             },
             {
               "id": "d",
-              "text": "a cidade não tem fim algum"
+              "text": "a cidade nasce para a vida e por isso dispensa a virtude"
             }
           ],
           "answerKey": [
@@ -385,9 +385,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "O critério do interesse comum basta para julgar um regime? Argumente.",
           "expectedPoints": [
-            "Critério.",
-            "Caso.",
-            "Limite."
+            "Interesse comum contra interesse dos governantes.",
+            "Caso aplicado.",
+            "Limite: quem conta como parte do comum."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -532,9 +532,9 @@
         {
           "id": "q.f11.m01.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Cada cidade, no texto, corresponde a um Estado histórico determinado.",
-          "answerKey": false,
-          "explanationMarkdown": "As duas estão misturadas na história.",
+          "promptMarkdown": "Em XIX.24, Agostinho propõe definir o povo pela concórdia quanto às coisas que ama, e não pelo consenso sobre o direito.",
+          "answerKey": true,
+          "explanationMarkdown": "A definição revê a que ele discute em XIX.21.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -556,15 +556,15 @@
             },
             {
               "id": "b",
-              "text": "se o livro tem capítulos"
+              "text": "se o texto distingue de fato duas cidades"
             },
             {
               "id": "c",
-              "text": "se a paz é mencionada no texto"
+              "text": "se a paz é apresentada como um bem"
             },
             {
               "id": "d",
-              "text": "se Agostinho escreveu em latim"
+              "text": "se a cidade terrena busca alguma paz"
             }
           ],
           "answerKey": [
@@ -586,9 +586,9 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Compare a finalidade política em Aristóteles e Agostinho, com critério declarado.",
           "expectedPoints": [
-            "Posições fiéis.",
-            "Critério.",
-            "Juízo."
+            "Vida boa na pólis e paz como ordem, com as duas cidades.",
+            "Critério declarado.",
+            "Semelhança e diferença."
           ],
           "rubricId": "rub.comparacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

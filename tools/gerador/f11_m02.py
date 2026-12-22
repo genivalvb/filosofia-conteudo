@@ -21,7 +21,7 @@ Trocar o risco do vizinho por um poder absoluto parece trocar um mal por outro.
 ["O estado de natureza precisa ter existido?","O soberano pode ser injusto para com os súditos?"],
 ["ref.hobbes.leviathan.13-17"],["ref.locke.governo.2-9"],"ref.sep.contrato.sel",
 [("Por que há guerra?","Igualdade, competição e desconfiança sem poder comum."),("Quando cessa a obrigação?","Quando o soberano deixa de proteger.")],
-"Leia os capítulos 13 a 17 do Leviatã.",
+"Leia os capítulos 13 a 18 e o capítulo 21 do Leviatã.",
 ("LOGIC_EXERCISE","Reconstruir o argumento","- Numere premissas e conclusão do capítulo 13.",["c05","c08"]),
 [S("No capítulo 13, a condição de guerra é:",["disposição conhecida para a luta sem segurança","combate armado sem nenhuma interrupção","conflito apenas entre nações vizinhas","punição imposta por um deus aos homens"],"Como o mau tempo, é uma tendência, não um só temporal.","c04","INTERPRETATION"),
  S("O pacto institui:",["um soberano autorizado a agir por todos","uma democracia direta obrigatória","a abolição de toda propriedade","um conselho sem poder coercitivo"],"A autorização torna os atos do soberano atos dos súditos.","c04","KNOWLEDGE"),
@@ -52,9 +52,9 @@ A relação de Locke com o colonialismo e a escravidão é objeto de estudos cr�
  ("resistencia","Resistência","Direito do povo diante de governo que trai seu fim.")],
 "- Quem usa uma estrada do país consente tacitamente? Locke diz que sim, num sentido limitado.",
 ["Consentimento tácito é consentimento?","Que conta como trair o fim do governo?"],
-["ref.locke.governo.2-5","ref.locke.governo.2-9","ref.locke.governo.2-19"],["ref.hobbes.leviathan.13-17"],"ref.sep.contrato.sel",
+["ref.locke.governo.2-5","ref.locke.governo.2-8","ref.locke.governo.2-9","ref.locke.governo.2-19"],["ref.hobbes.leviathan.13-17"],"ref.sep.contrato.sel",
 [("Para que existe o governo?","Para preservar a propriedade (vida, liberdade, bens)."),("Dois limites da apropriação?","Não desperdiçar; deixar o suficiente aos outros.")],
-"Leia os capítulos 5, 9 e 19 do Segundo tratado.",
+"Leia os capítulos 5, 8 (§§ 95–99 e 116–122), 9 e 19 do Segundo tratado.",
 ("DEBATE","Debater o consentimento","- Defenda e critique a ideia de consentimento tácito.",["c13","c12"]),
 [S("O fim do governo, para Locke, é:",["preservar vida, liberdade e bens","aumentar o poder do monarca","impor uma religião única","distribuir terras por igual"],"A propriedade em sentido amplo inclui essas três.","c04","KNOWLEDGE"),
  S("Um limite à apropriação é:",["deixar o suficiente e de igual qualidade","pedir autorização a cada pessoa","entregar tudo ao soberano","produzir somente para troca"],"É a chamada ressalva lockiana.","c04","ARGUMENTATION"),
@@ -96,7 +96,7 @@ u4=unit(MOD,4,"Pateman: o contrato sexual",3,
 r"""
 ### A tese
 
-Em *O contrato sexual*, Carole Pateman argumenta que as histórias do contrato social contam a origem da liberdade civil dos homens e **silenciam** um contrato anterior ou paralelo que estabelece a subordinação das mulheres.
+Em *O contrato sexual*, Carole Pateman argumenta que as histórias do contrato social contam a origem da liberdade civil dos homens e **silenciam** a outra dimensão do pacto original, o contrato sexual, que estabelece a subordinação das mulheres.
 
 ### O ponto
 
@@ -110,7 +110,7 @@ Contratualistas contemporâneos argumentam que o procedimento pode ser corrigido
  ("dominacao","Dominação","Sujeição à vontade de outro.")],
 "- Um contrato de trabalho «livre» assinado sob extrema necessidade ainda é livre?",
 ["O contrato pode produzir subordinação?","A figura do indivíduo é neutra?"],
-["ref.pateman.contract.1"],["ref.rousseau.contrato.1-2"],"ref.sep.contrato.sel",
+["ref.pateman.contract.1"],["ref.rousseau.contrato.1-2","ref.hobbes.leviathan.13-17","ref.locke.governo.2-9"],"ref.sep.contrato.sel",
 [("Tese central?","O contrato social silencia a subordinação das mulheres."),("Contrato e dominação?","O contrato pode instituir a dominação.")],
 "Leia o capítulo 1 de O contrato sexual.",
 ("COMPARISON","Comparar crítica e teoria","- Compare a figura do contratante em Hobbes ou Locke com a crítica de Pateman.",["c07","c13"]),
@@ -118,6 +118,6 @@ Contratualistas contemporâneos argumentam que o procedimento pode ser corrigido
  S("Para Pateman, o contrato:",["pode ser meio de instituir dominação","é sempre o oposto de dominação","só existe em relações comerciais","não tem efeitos sociais"],"Consentir formalmente não exclui sujeição.","c05","ARGUMENTATION"),
  S("Uma resposta contratualista possível é:",["corrigir o procedimento com igualdade de posição","abandonar toda ideia de justiça","negar que existam mulheres cidadãs","trocar o contrato por herança"],"Tenta-se reformar a teoria por dentro.","c13","CRITICAL_ANALYSIS"),
  V("Pateman propõe apenas mais contratos, sem revisar a figura do indivíduo contratante.",False,"Ela questiona a própria figura.","c04","KNOWLEDGE"),
- S("O livro de Pateman é de:",["1988","1651","1762","1848"],"É uma obra de teoria política do fim do século XX.","c02","KNOWLEDGE"),
+ S("A relação entre contrato social e contrato sexual em Pateman indica que:",["a liberdade civil narrada supõe um direito dos homens sobre as mulheres","o segundo é posterior e corrige as falhas do primeiro","o primeiro trata do Estado e o segundo apenas do comércio","o primeiro é uma ficção e o segundo, um documento histórico"],"O contrato sexual é a dimensão silenciada do pacto.","c04","INTERPRETATION"),
  D("ARGUMENT_CONSTRUCTION","A crítica de Pateman atinge o contratualismo como um todo? Argumente.",["Crítica fiel.","Alcance.","Objeção."],"rub.argumento",["c08","c13"])])
 module(2,"Soberania e contrato social","Hobbes, Locke, Rousseau e a crítica de Pateman.",[u1,u2,u3,u4])

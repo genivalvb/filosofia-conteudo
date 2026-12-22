@@ -26,11 +26,11 @@
           "options": [
             {
               "id": "a",
-              "text": "harmonioso e voluntário"
+              "text": "dividido, mas unido por trocas voluntárias"
             },
             {
               "id": "b",
-              "text": "sem qualquer conflito"
+              "text": "hierárquico por costume aceito pelos dois lados"
             },
             {
               "id": "c",
@@ -38,7 +38,7 @@
             },
             {
               "id": "d",
-              "text": "governado por consenso"
+              "text": "plural e regido por um direito comum"
             }
           ],
           "answerKey": [
@@ -130,14 +130,14 @@
         {
           "id": "q.f11.m06.u01.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "É possível descrever a violência sem, com isso, justificá-la.",
+          "promptMarkdown": "Pela leitura que vê em Fanon um diagnóstico, o capítulo sobre os transtornos mentais da guerra conta contra tomar o livro como simples elogio da violência.",
           "answerKey": true,
-          "explanationMarkdown": "São atos distintos de argumentar.",
+          "explanationMarkdown": "É o argumento dessa leitura; a outra enfatiza o capítulo 1.",
           "dimensions": [
-            "ARGUMENTATION"
+            "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
-            "comp.c05"
+            "comp.c13"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -150,15 +150,15 @@
           "options": [
             {
               "id": "a",
-              "text": "o número de páginas"
+              "text": "a origem social de quem a pratica, por si só"
             },
             {
               "id": "b",
-              "text": "a fama do autor"
+              "text": "o êxito obtido, qualquer que seja o custo"
             },
             {
               "id": "c",
-              "text": "a língua do texto"
+              "text": "a intensidade do ressentimento que a move"
             },
             {
               "id": "d",
@@ -184,9 +184,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A violência contra a dominação colonial pode ser justificada? Argumente com critérios.",
           "expectedPoints": [
-            "Critérios.",
+            "Descrever contra justificar.",
+            "Critérios (último recurso, proporção, alvos).",
             "Argumento.",
-            "Objeção."
+            "Melhor objeção."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -303,15 +304,15 @@
             },
             {
               "id": "b",
-              "text": "falar uma língua europeia"
+              "text": "reconhecer que certas instituições surgiram na Europa"
             },
             {
               "id": "c",
-              "text": "estudar a Europa"
+              "text": "escrever em língua europeia sobre outras sociedades"
             },
             {
               "id": "d",
-              "text": "visitar museus"
+              "text": "comparar regiões por um critério declarado"
             }
           ],
           "answerKey": [
@@ -355,15 +356,15 @@
             },
             {
               "id": "b",
-              "text": "não mencione poder"
+              "text": "reduza o poder a leis escritas e tratados"
             },
             {
               "id": "c",
-              "text": "negue a história"
+              "text": "suponha que o padrão cessou com as independências"
             },
             {
               "id": "d",
-              "text": "trate apenas de matemática"
+              "text": "trate o trabalho como separado da raça"
             }
           ],
           "answerKey": [
@@ -385,9 +386,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A noção de colonialidade é útil? Argumente e considere a crítica de amplitude.",
           "expectedPoints": [
-            "Conceito.",
-            "Uso.",
-            "Objeção."
+            "Noção de colonialidade.",
+            "Aplicação com evidência.",
+            "Crítica de amplitude e resposta possível."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -532,14 +533,14 @@
         {
           "id": "q.f11.m06.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Expor com justiça as duas posições é condição de uma boa avaliação.",
+          "promptMarkdown": "Para Táíwò, a origem europeia de uma ideia não impede que africanos a tenham adotado como sua.",
           "answerKey": true,
-          "explanationMarkdown": "A avaliação é do raciocínio, não da adesão.",
+          "explanationMarkdown": "É o núcleo do argumento da agência.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -548,34 +549,34 @@
         {
           "id": "q.f11.m06.u03.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A obra é de:",
+          "promptMarkdown": "A «descolonização2» criticada por Táíwò é:",
           "options": [
             {
               "id": "a",
-              "text": "2022"
+              "text": "o repúdio de toda ideia ou prática ligada ao passado colonial"
             },
             {
               "id": "b",
-              "text": "1848"
+              "text": "a devolução negociada de bens levados pelos colonizadores"
             },
             {
               "id": "c",
-              "text": "1961"
+              "text": "a conquista da independência política e do autogoverno"
             },
             {
               "id": "d",
-              "text": "1790"
+              "text": "a tradução de obras europeias para línguas africanas"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "É uma contribuição recente.",
+          "explanationMarkdown": "É esse uso amplo que ele critica.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -586,10 +587,10 @@
           "type": "ESSAY",
           "promptMarkdown": "Ensaio: «descolonizar» é um bom programa para a filosofia? Defenda uma tese, considere a melhor objeção e responda.",
           "expectedPoints": [
-            "Posições.",
-            "Tese.",
-            "Objeção.",
-            "Resposta."
+            "Posição decolonial.",
+            "Crítica de Táíwò.",
+            "Tese própria.",
+            "Objeção mais forte ao lado escolhido e resposta."
           ],
           "rubricId": "rub.ensaio-geral",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

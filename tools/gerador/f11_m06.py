@@ -9,7 +9,9 @@ No capítulo 1 de *Os condenados da terra* (1961), Fanon descreve o mundo coloni
 
 ### Violência
 
-O texto trata da violência como fruto do colonialismo e como meio de libertação. O quanto o autor a **justifica** ou a **diagnostica** é objeto de disputa, e o último capítulo trata de seus danos psíquicos.
+O texto trata da violência como fruto do colonialismo e como meio de libertação. O quanto o autor a **justifica** ou a **diagnostica** é objeto de disputa, e o capítulo 5 trata de seus danos psíquicos.
+
+A favor da violência anticolonial, argumenta-se que o domínio mantido pela força fecha outras vias; contra, que os meios violentos marcam a ordem que os sucede. Arendt, em *Sobre a violência*, sustenta que ela pode ser justificável, mas nunca legítima. Critérios usuais de avaliação são causa, último recurso, proporção e escolha dos alvos.
 
 ### Contexto
 
@@ -19,14 +21,14 @@ A obra é escrita durante a guerra de libertação da Argélia.
  ("mundo-cindido","Mundo cindido","Separação rígida entre colonizador e colonizado.")],
 "- Uma cidade com bairros separados, um armado e outro vigiado, mostra a divisão em concreto.",
 ["Há violência legítima?","Descrever é justificar?"],
-["ref.fanon.damnes.1"],["ref.arendt.truth.integral"],"ref.sep.colonialismo.sel",
+["ref.fanon.damnes.1","ref.fanon.damnes.5"],["ref.arendt.violence.sel"],"ref.sep.colonialismo.sel",
 [("Como Fanon descreve o mundo colonial?","Cindido e mantido pela força."),("Disputa?","Diagnóstico ou justificação da violência.")],
-"Leia o capítulo 1.",
+"Leia os capítulos 1 e 5.",
 ("DEBATE","Debater a violência","- Apresente uma leitura diagnóstica e uma justificadora e avalie.",["c13","c12"]),
 [S("Fanon descreve o mundo colonial como:",["cindido e mantido pela força","harmonioso e voluntário","sem qualquer conflito","governado por consenso"],"A separação é o ponto de partida.","c04","INTERPRETATION"),
  S("A obra é escrita no contexto:",["da guerra de libertação da Argélia","da Revolução Francesa","da Guerra do Peloponeso","da Reforma"],"Fanon participou da luta argelina.","c02","KNOWLEDGE"),
  S("Sobre a violência, há disputa sobre:",["diagnóstico ou justificação","se o livro existe","se há colônias na obra","se o texto é poesia"],"Os leitores divergem.","c13","CRITICAL_ANALYSIS"),
- V("É possível descrever a violência sem, com isso, justificá-la.",True,"São atos distintos de argumentar.","c05","ARGUMENTATION"),
+ V("Pela leitura que vê em Fanon um diagnóstico, o capítulo sobre os transtornos mentais da guerra conta contra tomar o livro como simples elogio da violência.",True,"É o argumento dessa leitura; a outra enfatiza o capítulo 1.","c13","CRITICAL_ANALYSIS"),
  S("Um critério para avaliar uma justificativa de violência é:",["proporção e alternativas disponíveis","a fama do autor","o número de páginas","a língua do texto"],"São exigências usadas em ética política.","c08","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","A violência contra a dominação colonial pode ser justificada? Argumente com critérios.",["Critérios.","Argumento.","Objeção."],"rub.argumento",["c08","c12"])])
 u2=unit(MOD,2,"Quijano: colonialidade do poder",2,
@@ -42,7 +44,7 @@ Aníbal Quijano sustenta que o padrão de poder surgido com a conquista da Amér
 
 ### Debate
 
-Discute-se o alcance histórico da categoria e se ela explica demais, perdendo diferenças entre regiões e períodos.
+Discute-se o alcance histórico da categoria e se ela explica demais, perdendo diferenças entre regiões e períodos. Defensores respondem que a categoria não apaga diferenças: indica um eixo comum que cada história local realiza de modo próprio.
 """,
 [("colonialidade","Colonialidade do poder","Padrão de poder que persiste após o colonialismo."),
  ("eurocentrismo","Eurocentrismo","Tomar a experiência europeia como medida universal.")],
@@ -71,7 +73,7 @@ Recusar um conceito porque veio da Europa pode negar que africanos o tenham torn
 
 ### Debate
 
-Defensores da perspectiva decolonial respondem que as condições de adoção não foram livres. As duas posições devem ser expostas com justiça.
+Táíwò distingue a descolonização como conquista do autogoverno (descolonização1) do repúdio de tudo o que se ligue ao passado colonial (descolonização2), e é a segunda que critica. Defensores da perspectiva decolonial respondem que a adoção de ideias sob dominação não foi livre e que hierarquias de saber persistem após a independência.
 """,
 [("agencia","Agência","Capacidade de agir e apropriar-se de ideias."),
  ("descolonizacao-ampla","Descolonização ampliada","Uso que trata a herança toda como imposição.")],
@@ -84,7 +86,7 @@ Defensores da perspectiva decolonial respondem que as condições de adoção n�
 [S("Táíwò critica o uso de «descolonizar» que:",["apaga a agência dos africanos","defende a escravidão","propõe recolonizar","nega que houve colônias"],"Ele parte da própria capacidade de apropriação.","c04","INTERPRETATION"),
  S("O argumento supõe que a origem de uma ideia:",["não decide por si sua validade","a torna sempre falsa","a torna sempre verdadeira","é a única razão"],"Evita a falácia genética.","c05","ARGUMENTATION"),
  S("A resposta decolonial enfatiza:",["as condições desiguais de adoção","que não houve dominação","que toda ideia é europeia","que a agência não existe"],"A liberdade da adoção é o ponto contestado.","c13","CRITICAL_ANALYSIS"),
- V("Expor com justiça as duas posições é condição de uma boa avaliação.",True,"A avaliação é do raciocínio, não da adesão.","c13","CRITICAL_ANALYSIS"),
- S("A obra é de:",["2022","1961","1848","1790"],"É uma contribuição recente.","c02","KNOWLEDGE"),
+ V("Para Táíwò, a origem europeia de uma ideia não impede que africanos a tenham adotado como sua.",True,"É o núcleo do argumento da agência.","c04","INTERPRETATION"),
+ S("A «descolonização2» criticada por Táíwò é:",["o repúdio de toda ideia ou prática ligada ao passado colonial","a conquista da independência política e do autogoverno","a devolução negociada de bens levados pelos colonizadores","a tradução de obras europeias para línguas africanas"],"É esse uso amplo que ele critica.","c04","INTERPRETATION"),
  D("ESSAY","Ensaio: «descolonizar» é um bom programa para a filosofia? Defenda uma tese, considere a melhor objeção e responda.",["Posições.","Tese.","Objeção.","Resposta."],"rub.ensaio-geral",["c14","c13"])],mins=(120,150))
 module(6,"Crítica colonial e decolonial","Fanon, Quijano e a crítica de Táíwò.",[u1,u2,u3])
