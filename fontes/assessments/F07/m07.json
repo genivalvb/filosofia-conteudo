@@ -179,6 +179,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m07.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que garante a correção de um sistema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que prove tudo o que é consequência semântica"
+            },
+            {
+              "id": "b",
+              "text": "que não tenha nenhuma regra de inferência"
+            },
+            {
+              "id": "c",
+              "text": "que nada prove que não seja consequência semântica"
+            },
+            {
+              "id": "d",
+              "text": "que tenha apenas um conectivo primitivo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Não prova demais.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m07.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que {∧, ∨} não é funcionalmente completo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não se exprime com eles a negação"
+            },
+            {
+              "id": "b",
+              "text": "não se exprime com eles a conjunção"
+            },
+            {
+              "id": "c",
+              "text": "têm sinais diferentes dos usados em tabelas"
+            },
+            {
+              "id": "d",
+              "text": "não se exprime com eles a disjunção"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Falta a negação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m07.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que não confundir completude com os teoremas de incompletude?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o segundo vale só para lógica proposicional"
+            },
+            {
+              "id": "b",
+              "text": "um foi demonstrado em 1930 e o outro continua apenas conjecturado"
+            },
+            {
+              "id": "c",
+              "text": "falam de propriedades diferentes de coisas diferentes"
+            },
+            {
+              "id": "d",
+              "text": "são o mesmo teorema com nomes diferentes"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Um é sobre a lógica; outro, sobre teorias aritméticas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -349,6 +457,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m07.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que difere □(P ∨ ¬P) de □P ∨ □¬P?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a primeira afirma que P é necessário"
+            },
+            {
+              "id": "b",
+              "text": "a segunda é uma tautologia e a primeira não"
+            },
+            {
+              "id": "c",
+              "text": "não há diferença alguma entre elas"
+            },
+            {
+              "id": "d",
+              "text": "a segunda afirma que um dos lados é necessário"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O escopo do operador muda tudo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m07.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a preocupação com os futuros contingentes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se são falsos, nenhuma batalha pode ocorrer"
+            },
+            {
+              "id": "b",
+              "text": "se são contingentes, o passado muda"
+            },
+            {
+              "id": "c",
+              "text": "se já são verdadeiros, tudo pareceria necessário"
+            },
+            {
+              "id": "d",
+              "text": "se o tempo não existe, não há frases"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o problema da bivalência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m07.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o cap. 9 segue em debate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "há leituras diferentes da exceção à bivalência"
+            },
+            {
+              "id": "b",
+              "text": "Aristóteles não trata de futuros em nenhum lugar"
+            },
+            {
+              "id": "c",
+              "text": "a lógica modal não usa operador algum"
+            },
+            {
+              "id": "d",
+              "text": "o texto do capítulo se perdeu por completo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Há leituras rivais.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -530,6 +746,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m07.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que relação há entre os mundos de Leibniz e a semântica modal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Leibniz já formulou, na *Monadologia*, a própria fórmula de Barcan"
+            },
+            {
+              "id": "b",
+              "text": "os mundos possíveis são os corpos celestes"
+            },
+            {
+              "id": "c",
+              "text": "a ideia de muitos universos possíveis é retomada"
+            },
+            {
+              "id": "d",
+              "text": "a semântica moderna nega que haja possíveis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É uma retomada com outro fim.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m07.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se um nome apenas designa o objeto, o que se segue para «a = b» verdadeira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é necessária"
+            },
+            {
+              "id": "b",
+              "text": "é contingente"
+            },
+            {
+              "id": "c",
+              "text": "é sempre falsa"
+            },
+            {
+              "id": "d",
+              "text": "não tem valor"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o ponto de Barcan Marcus.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m07.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a atribuição de ideias a Kripke e Marcus pede cuidado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kripke rejeitou toda lógica modal"
+            },
+            {
+              "id": "b",
+              "text": "a prioridade e a leitura são discutidas"
+            },
+            {
+              "id": "c",
+              "text": "nenhum dos dois escreveu sobre nomes"
+            },
+            {
+              "id": "d",
+              "text": "Marcus viveu antes de Leibniz"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A leitura é contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

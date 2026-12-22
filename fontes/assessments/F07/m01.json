@@ -177,6 +177,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m01.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao pôr um argumento em forma padrão, o que se ganha?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a transformação de qualquer texto num silogismo válido"
+            },
+            {
+              "id": "b",
+              "text": "a eliminação de toda premissa implícita"
+            },
+            {
+              "id": "c",
+              "text": "a garantia de que todas as premissas passam a ser verdadeiras"
+            },
+            {
+              "id": "d",
+              "text": "as premissas e a conclusão ficam separadas e numeradas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A forma mostra a estrutura, não a verdade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando convém acrescentar uma premissa implícita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando sem ela a conclusão não se segue e o autor a pressupõe"
+            },
+            {
+              "id": "b",
+              "text": "quando o argumento já é válido sem qualquer acréscimo"
+            },
+            {
+              "id": "c",
+              "text": "sempre que o leitor discorde da conclusão do autor"
+            },
+            {
+              "id": "d",
+              "text": "apenas se o texto usar a palavra «porque»"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Reconstrói-se o que o autor precisa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um texto diz «a rua molhou porque choveu». Para decidir se é argumento, pergunta-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a chuva é um fenômeno conhecido por todos"
+            },
+            {
+              "id": "b",
+              "text": "se quer convencer de que a rua molhou ou só dizer por que molhou"
+            },
+            {
+              "id": "c",
+              "text": "se a frase tem mais de dez palavras"
+            },
+            {
+              "id": "d",
+              "text": "se a palavra «porque» aparece no começo, no meio ou no fim da frase analisada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Explicar não é o mesmo que provar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -364,6 +472,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um argumento sólido é aquele que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é válido, ainda que uma premissa seja falsa"
+            },
+            {
+              "id": "b",
+              "text": "é válido e tem todas as premissas verdadeiras"
+            },
+            {
+              "id": "c",
+              "text": "tem conclusão verdadeira, mesmo que seja inválido"
+            },
+            {
+              "id": "d",
+              "text": "é convincente para a maioria das pessoas que o ouvem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Solidez soma verdade à validade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o diálogo de Carroll mostra sobre as regras de inferência?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a lógica é apenas um jogo sem nenhuma aplicação"
+            },
+            {
+              "id": "b",
+              "text": "pô-las como premissas não dispensa o ato de inferir"
+            },
+            {
+              "id": "c",
+              "text": "toda regra de inferência pode ser reduzida a uma premissa sem resto"
+            },
+            {
+              "id": "d",
+              "text": "Aquiles vence a Tartaruga com mais uma premissa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A regressão não termina.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que não encontrar contraexemplo não prova validade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque contraexemplos só servem para argumentos indutivos"
+            },
+            {
+              "id": "b",
+              "text": "porque a validade depende do assunto tratado"
+            },
+            {
+              "id": "c",
+              "text": "pode haver um que ainda não se imaginou"
+            },
+            {
+              "id": "d",
+              "text": "porque todo argumento tem um contraexemplo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A ausência não demonstra.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -544,6 +760,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m01.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na frase «todos os alunos não fizeram a prova», qual é o problema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não é uma frase declarativa e não tem forma"
+            },
+            {
+              "id": "b",
+              "text": "usa um nome próprio como se fosse predicado"
+            },
+            {
+              "id": "c",
+              "text": "é uma contradição em qualquer contexto possível e por isso não tem sentido"
+            },
+            {
+              "id": "d",
+              "text": "admite duas leituras: nenhum fez ou nem todos fizeram"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ambiguidade estrutural.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «casou e teve filhos» difere de «teve filhos e casou»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nenhuma das duas frases tem valor de verdade"
+            },
+            {
+              "id": "b",
+              "text": "o «e» da língua pode indicar ordem no tempo"
+            },
+            {
+              "id": "c",
+              "text": "porque «e» significa «ou» nessas frases"
+            },
+            {
+              "id": "d",
+              "text": "porque a conjunção lógica depende da ordem das partes"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A lógica do ∧ não guarda a ordem.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento que usa «banco» em dois sentidos parece válido porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a validade independe de o termo ter um sentido só"
+            },
+            {
+              "id": "b",
+              "text": "a conclusão repete a primeira premissa por inteiro"
+            },
+            {
+              "id": "c",
+              "text": "a mesma palavra esconde dois termos diferentes"
+            },
+            {
+              "id": "d",
+              "text": "as premissas são sempre verdadeiras sobre bancos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a falácia do equívoco.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -724,6 +1048,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m01.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como se reconhece um apoio por premissas ligadas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "retirada uma delas, a outra nada sustenta sozinha"
+            },
+            {
+              "id": "b",
+              "text": "cada uma já basta sozinha para sustentar a mesma conclusão do argumento"
+            },
+            {
+              "id": "c",
+              "text": "as duas são conclusões uma da outra"
+            },
+            {
+              "id": "d",
+              "text": "uma é sempre uma objeção à outra"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Só juntas apoiam.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é uma subconclusão num mapa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma conclusão que o autor rejeita"
+            },
+            {
+              "id": "b",
+              "text": "a premissa mais fraca de todo o argumento"
+            },
+            {
+              "id": "c",
+              "text": "conclusão de umas premissas e premissa de outra conclusão"
+            },
+            {
+              "id": "d",
+              "text": "uma objeção solta, que não se liga a nenhuma outra afirmação do diagrama"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O mapa ganha níveis.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m01.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Diante de dois mapas fiéis ao texto, por que preferir o que fortalece o argumento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "criticar a versão fraca não atinge o autor"
+            },
+            {
+              "id": "b",
+              "text": "porque o mapa mais forte é sempre o verdadeiro"
+            },
+            {
+              "id": "c",
+              "text": "porque fidelidade ao texto não tem importância"
+            },
+            {
+              "id": "d",
+              "text": "porque o autor nunca erra em nenhum ponto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Princípio de caridade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

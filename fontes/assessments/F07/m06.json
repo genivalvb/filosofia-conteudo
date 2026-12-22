@@ -187,6 +187,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m06.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na versão clássica, qual membro contém o caso da cozinha?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o exemplo"
+            },
+            {
+              "id": "b",
+              "text": "a tese"
+            },
+            {
+              "id": "c",
+              "text": "a conclusão"
+            },
+            {
+              "id": "d",
+              "text": "a aplicação"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o *udāharaṇa*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o exemplo ajuda a sustentar a razão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "substitui a presença da marca no caso discutido"
+            },
+            {
+              "id": "b",
+              "text": "prova dedutivamente a tese sem nenhuma premissa"
+            },
+            {
+              "id": "c",
+              "text": "mostra um caso em que marca e propriedade andam juntas"
+            },
+            {
+              "id": "d",
+              "text": "apresenta a autoridade de um mestre antigo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o apoio na experiência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que serve distinguir inferência para si e para outrem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "transforma a inferência em mero testemunho"
+            },
+            {
+              "id": "b",
+              "text": "separa o raciocínio privado da exposição a outro"
+            },
+            {
+              "id": "c",
+              "text": "mostra que a primeira não usa marca alguma"
+            },
+            {
+              "id": "d",
+              "text": "indica que só a segunda pode ser verdadeira"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A forma de cinco membros serve à segunda.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -377,6 +485,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m06.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é uma pseudorrazão errática?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a marca aparece também onde a propriedade falta"
+            },
+            {
+              "id": "b",
+              "text": "a marca contradiz a própria tese que devia servir para provar"
+            },
+            {
+              "id": "c",
+              "text": "a razão precisa ela mesma ser provada"
+            },
+            {
+              "id": "d",
+              "text": "a razão é apresentada quando já não vale"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "*Savyabhicāra*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue o *vāda* das disputas que visam só vencer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "busca a verdade com meios de conhecimento e argumento"
+            },
+            {
+              "id": "b",
+              "text": "dispensa qualquer razão para as teses"
+            },
+            {
+              "id": "c",
+              "text": "é uma conversa sem regras entre amigos"
+            },
+            {
+              "id": "d",
+              "text": "é a recitação dos sūtras em público"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a discussão pela verdade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a comparação com falácias ocidentais tem limite?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as classificações partem de pressupostos diferentes"
+            },
+            {
+              "id": "b",
+              "text": "a Nyāya não tem teoria alguma de argumento"
+            },
+            {
+              "id": "c",
+              "text": "porque nenhuma falácia ocidental trata de provas"
+            },
+            {
+              "id": "d",
+              "text": "as pseudorrazões não são defeitos de razão"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A aproximação ajuda, mas não iguala.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -557,6 +773,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m06.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a pervasão exige da fumaça em relação ao fogo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que o fogo nunca ocorra sem fumaça"
+            },
+            {
+              "id": "b",
+              "text": "que a fumaça e o fogo sejam a mesma coisa"
+            },
+            {
+              "id": "c",
+              "text": "que a fumaça nunca ocorra sem o fogo"
+            },
+            {
+              "id": "d",
+              "text": "que a fumaça cause o fogo na montanha"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A marca é pervadida pela propriedade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Gaṅgeśa examina e rejeita definições anteriores?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nenhuma usava a palavra «fumaça»"
+            },
+            {
+              "id": "b",
+              "text": "porque a tradição proibia definir relações"
+            },
+            {
+              "id": "c",
+              "text": "porque todas negavam a existência do fogo"
+            },
+            {
+              "id": "d",
+              "text": "cada uma falha diante de algum caso"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o método do contraexemplo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ganho têm os delimitadores de relações da Navya-Nyāya?",
+          "options": [
+            {
+              "id": "a",
+              "text": "provar a tese sem nenhuma marca"
+            },
+            {
+              "id": "b",
+              "text": "dispensar toda experiência na inferência"
+            },
+            {
+              "id": "c",
+              "text": "trocar a linguagem natural por números"
+            },
+            {
+              "id": "d",
+              "text": "precisar sob qual aspecto algo qualifica outro"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Vocabulário técnico de precisão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -738,6 +1062,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m06.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em torno de que a teoria moísta se organiza?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nomes, tipos e adequação entre nomes e coisas"
+            },
+            {
+              "id": "b",
+              "text": "formas das proposições e figuras do silogismo"
+            },
+            {
+              "id": "c",
+              "text": "frequências e probabilidades em longo prazo"
+            },
+            {
+              "id": "d",
+              "text": "regras de introdução e eliminação de conectivos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Leitura de Fraser.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando duas pessoas disputam se algo é boi, o que os Cânones esperam?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que uma acerte ao dizer *shi* e a outra *fei*"
+            },
+            {
+              "id": "b",
+              "text": "que ambas estejam certas em sentidos diferentes"
+            },
+            {
+              "id": "c",
+              "text": "que a disputa seja abandonada por inútil"
+            },
+            {
+              "id": "d",
+              "text": "que se apele a um mestre mais antigo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Uma das duas acerta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o estado dos textos pede cautela ao interpretá-los?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são difíceis de estabelecer e há divergências"
+            },
+            {
+              "id": "b",
+              "text": "foram escritos em sânscrito e traduzidos"
+            },
+            {
+              "id": "c",
+              "text": "são inteiramente conservados e sem lacunas"
+            },
+            {
+              "id": "d",
+              "text": "foram compostos pela escola de Aristóteles"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O texto moísta é corrompido em partes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -919,6 +1351,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m06.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que consiste o método *tui*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ilustrar uma coisa obscura por meio de outra que é mais conhecida"
+            },
+            {
+              "id": "b",
+              "text": "pôr duas frases lado a lado para andarem juntas"
+            },
+            {
+              "id": "c",
+              "text": "estender a outro caso do mesmo tipo o que já se aceita"
+            },
+            {
+              "id": "d",
+              "text": "repetir as palavras do adversário como citação"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Extensão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o exemplo do cavalo branco e do ladrão pretende mostrar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que matar ladrões é matar pessoas sem dúvida"
+            },
+            {
+              "id": "b",
+              "text": "que a forma superficial não garante o paralelo"
+            },
+            {
+              "id": "c",
+              "text": "que nenhum animal pode ser chamado de cavalo"
+            },
+            {
+              "id": "d",
+              "text": "que todo paralelismo entre frases é sempre válido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O sentido do verbo muda o resultado.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que decide se uma analogia é forte?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o número de palavras repetidas nas duas frases que são comparadas"
+            },
+            {
+              "id": "b",
+              "text": "a antiguidade do exemplo escolhido"
+            },
+            {
+              "id": "c",
+              "text": "a simpatia do ouvinte pelo orador que a usa"
+            },
+            {
+              "id": "d",
+              "text": "a relevância das semelhanças para o que se conclui"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Semelhança pertinente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1053,6 +1593,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m06.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que função dialógica têm os cinco membros?",
+          "options": [
+            {
+              "id": "a",
+              "text": "substituir o debate pelo silêncio"
+            },
+            {
+              "id": "b",
+              "text": "demonstrar a validade de uma forma abstrata"
+            },
+            {
+              "id": "c",
+              "text": "registrar a opinião privada do pensador"
+            },
+            {
+              "id": "d",
+              "text": "expor a outra pessoa a prova em ordem"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Servem ao debate.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m06.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que chamar a inferência nyāya de «silogismo indiano» é criticado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o nome foi posto pelo próprio *Nyāya-sūtra*"
+            },
+            {
+              "id": "b",
+              "text": "o silogismo não tem termo médio"
+            },
+            {
+              "id": "c",
+              "text": "a Nyāya não usava nenhuma inferência"
+            },
+            {
+              "id": "d",
+              "text": "mede a tradição pela régua de outra"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Comparar sem subordinar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

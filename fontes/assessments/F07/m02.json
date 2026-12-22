@@ -177,6 +177,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m02.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando a disjunção inclusiva é falsa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando exatamente uma componente é verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "quando as duas componentes são verdadeiras"
+            },
+            {
+              "id": "c",
+              "text": "sempre que as componentes tratem de assuntos diferentes"
+            },
+            {
+              "id": "d",
+              "text": "só quando as duas componentes são falsas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Inclusiva admite ambas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma fórmula com três letras tem quantas linhas na tabela?",
+          "options": [
+            {
+              "id": "a",
+              "text": "três"
+            },
+            {
+              "id": "b",
+              "text": "seis"
+            },
+            {
+              "id": "c",
+              "text": "nove"
+            },
+            {
+              "id": "d",
+              "text": "oito"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Duas elevado a três.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «se a Lua é de queijo, 2 + 2 = 4» sai verdadeira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a Lua é de fato feita de queijo em algum sentido"
+            },
+            {
+              "id": "b",
+              "text": "o condicional só é falso com antecedente V e consequente F"
+            },
+            {
+              "id": "c",
+              "text": "porque o condicional verofuncional exige relação de assunto"
+            },
+            {
+              "id": "d",
+              "text": "porque toda frase sobre números é verdadeira"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O antecedente falso basta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -358,6 +466,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m02.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que uma tautologia «não diz nada sobre o mundo», segundo o *Tractatus*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "depende de fatos que ninguém pode observar"
+            },
+            {
+              "id": "b",
+              "text": "é falsa em qualquer situação que se imagine"
+            },
+            {
+              "id": "c",
+              "text": "é verdadeira seja qual for a situação"
+            },
+            {
+              "id": "d",
+              "text": "é verdadeira só quando as letras são todas verdadeiras"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Não exclui nenhuma possibilidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para mostrar que um argumento é inválido por tabela, busca-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma linha em que a conclusão seja verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "uma coluna em que só apareça a letra V"
+            },
+            {
+              "id": "c",
+              "text": "uma linha em que todas as fórmulas, premissas e conclusão, sejam falsas"
+            },
+            {
+              "id": "d",
+              "text": "uma linha com premissas verdadeiras e conclusão falsa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Basta uma.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que erro comete quem troca «se P, então Q» por «se Q, então P»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "confunde o condicional com a recíproca"
+            },
+            {
+              "id": "b",
+              "text": "aplica corretamente a regra da contraposição à frase original"
+            },
+            {
+              "id": "c",
+              "text": "usa a dupla negação duas vezes"
+            },
+            {
+              "id": "d",
+              "text": "transforma a frase numa tautologia"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Recíproca não equivale.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -539,6 +755,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m02.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que serve abrir uma subprova na regra →I?",
+          "options": [
+            {
+              "id": "a",
+              "text": "acrescentar premissas verdadeiras sem justificar"
+            },
+            {
+              "id": "b",
+              "text": "tornar o consequente uma premissa do argumento"
+            },
+            {
+              "id": "c",
+              "text": "supor o antecedente e raciocinar até o consequente"
+            },
+            {
+              "id": "d",
+              "text": "provar que o antecedente é falso no mundo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A suposição é depois descartada.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "De A ∨ B, para concluir C por casos, é preciso:",
+          "options": [
+            {
+              "id": "a",
+              "text": "supor que A e B são falsas ao mesmo tempo"
+            },
+            {
+              "id": "b",
+              "text": "derivar A e B a partir de C"
+            },
+            {
+              "id": "c",
+              "text": "derivar C a partir de A e também a partir de B"
+            },
+            {
+              "id": "d",
+              "text": "derivar C apenas a partir de A, ignorando inteiramente o que se segue de B"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cada caso deve levar a C.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a dedução natural oferece além da tabela de verdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostra os passos que ligam premissas e conclusão"
+            },
+            {
+              "id": "b",
+              "text": "dispensa a leitura das premissas do argumento"
+            },
+            {
+              "id": "c",
+              "text": "torna válido um argumento que era inválido"
+            },
+            {
+              "id": "d",
+              "text": "decide sem erro toda e qualquer fórmula de qualquer sistema de lógica"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Mostra o porquê.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -708,6 +1032,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m02.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a regra ¬I permite concluir ao chegar a uma contradição a partir de A?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a conjunção de A com a contradição"
+            },
+            {
+              "id": "b",
+              "text": "a própria A"
+            },
+            {
+              "id": "c",
+              "text": "a negação de A"
+            },
+            {
+              "id": "d",
+              "text": "que A é verdadeira em todas as linhas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Redução ao absurdo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o primeiro passo para provar A → B?",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar A e procurar B"
+            },
+            {
+              "id": "b",
+              "text": "supor B e procurar A"
+            },
+            {
+              "id": "c",
+              "text": "supor A e procurar B"
+            },
+            {
+              "id": "d",
+              "text": "provar A e B separadamente"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Planejar a partir da conclusão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m02.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «¬P ⊢ P → Q» parece paradoxal na leitura comum?",
+          "options": [
+            {
+              "id": "a",
+              "text": "obriga Q a ser falsa quando P é falsa"
+            },
+            {
+              "id": "b",
+              "text": "permite concluir um condicional sem relação entre as partes"
+            },
+            {
+              "id": "c",
+              "text": "impede que se use a regra ¬I em provas"
+            },
+            {
+              "id": "d",
+              "text": "mostra que a lógica clássica é contraditória em si mesma e deve ser abandonada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Falta a relevância.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

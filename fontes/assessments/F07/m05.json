@@ -177,6 +177,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m05.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que as duas falácias formais clássicas têm em comum?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são defeitos do assunto e não da forma"
+            },
+            {
+              "id": "b",
+              "text": "só aparecem em argumentos sobre o tempo que faz"
+            },
+            {
+              "id": "c",
+              "text": "imitam formas válidas parecidas com elas"
+            },
+            {
+              "id": "d",
+              "text": "têm sempre premissas falsas e conclusão falsa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O teste é o contraexemplo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Se estuda, passa; não estudou; logo, não passa.» Que forma é?",
+          "options": [
+            {
+              "id": "a",
+              "text": "negação do antecedente"
+            },
+            {
+              "id": "b",
+              "text": "afirmação do consequente"
+            },
+            {
+              "id": "c",
+              "text": "modus ponens"
+            },
+            {
+              "id": "d",
+              "text": "modus tollens"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Nega-se o antecedente.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que distinguir as dependentes da linguagem nas *Refutações*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nelas as premissas são sempre verdadeiras"
+            },
+            {
+              "id": "b",
+              "text": "o engano nasce da própria expressão verbal"
+            },
+            {
+              "id": "c",
+              "text": "porque só elas são formalmente inválidas"
+            },
+            {
+              "id": "d",
+              "text": "porque são as únicas sobre animais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Homonímia é o exemplo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -355,6 +463,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m05.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando um apelo à autoridade é razoável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nunca, porque toda autoridade é por si falaciosa"
+            },
+            {
+              "id": "b",
+              "text": "apenas quando substitui todas as razões do caso"
+            },
+            {
+              "id": "c",
+              "text": "sempre que a pessoa citada for conhecida e admirada pelo público em geral"
+            },
+            {
+              "id": "d",
+              "text": "a autoridade é competente e há acordo entre os especialistas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Depende de condições.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que serve o argumento *ad hominem* no sentido de Locke?",
+          "options": [
+            {
+              "id": "a",
+              "text": "atacar o caráter pessoal de quem sustenta uma tese"
+            },
+            {
+              "id": "b",
+              "text": "apelar à reverência por um nome famoso"
+            },
+            {
+              "id": "c",
+              "text": "expor incoerência a partir das premissas do outro"
+            },
+            {
+              "id": "d",
+              "text": "provar que a tese é verdadeira em si mesma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Não prova a tese.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como se distingue o espantalho de uma crítica legítima?",
+          "options": [
+            {
+              "id": "a",
+              "text": "supõe nas premissas o que pretende provar"
+            },
+            {
+              "id": "b",
+              "text": "ataca uma versão distorcida, não a posição dita"
+            },
+            {
+              "id": "c",
+              "text": "usa palavras duras e ofensivas contra o autor da posição criticada"
+            },
+            {
+              "id": "d",
+              "text": "apresenta duas opções como as únicas possíveis"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A fidelidade ao alvo conta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -487,6 +703,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Stebbing chama de «pensamento enlatado»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "raciocínios feitos apenas por lógica formal rigorosa"
+            },
+            {
+              "id": "b",
+              "text": "crenças em fórmulas prontas que dispensam razões"
+            },
+            {
+              "id": "c",
+              "text": "a recusa de toda analogia no discurso público"
+            },
+            {
+              "id": "d",
+              "text": "o hábito de ler jornais antes de votar"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "São cômodas de repetir.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m05.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a linguagem emotiva pode enganar, segundo a unidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "impede que se saiba o que é um conectivo"
+            },
+            {
+              "id": "b",
+              "text": "obriga o ouvinte a discordar do orador"
+            },
+            {
+              "id": "c",
+              "text": "torna toda frase falsa automaticamente"
+            },
+            {
+              "id": "d",
+              "text": "carrega aprovação sem que haja argumento"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A reação ocupa o lugar da análise.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

@@ -197,6 +197,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m03.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a contraditória de «Nenhum pássaro é mamífero»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "«Algum pássaro é mamífero»"
+            },
+            {
+              "id": "b",
+              "text": "«Algum pássaro não é mamífero»"
+            },
+            {
+              "id": "c",
+              "text": "«Nenhum mamífero é pássaro»"
+            },
+            {
+              "id": "d",
+              "text": "«Todo pássaro é mamífero»"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "E e I se contradizem.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a subalternação falha com termo sujeito vazio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a universal passa a ser falsa por não haver sujeito"
+            },
+            {
+              "id": "b",
+              "text": "a conversão simples deixa de valer"
+            },
+            {
+              "id": "c",
+              "text": "a universal fica verdadeira e a particular falsa"
+            },
+            {
+              "id": "d",
+              "text": "as duas proposições se tornam contraditórias entre si"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "«Algum» afirma existência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «todo S é P» não converte simplesmente em «todo P é S»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a primeira nada diz sobre todos os P"
+            },
+            {
+              "id": "b",
+              "text": "as duas são sempre falsas juntas"
+            },
+            {
+              "id": "c",
+              "text": "a conversão simples vale para A, e não para E"
+            },
+            {
+              "id": "d",
+              "text": "a primeira diz que há S e a segunda não"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Todo cão é animal, mas nem todo animal é cão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -376,6 +484,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m03.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem o termo médio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o predicado da conclusão do silogismo e aparece na premissa maior"
+            },
+            {
+              "id": "b",
+              "text": "aparece só na conclusão e em nenhuma premissa"
+            },
+            {
+              "id": "c",
+              "text": "é sempre o sujeito da conclusão"
+            },
+            {
+              "id": "d",
+              "text": "liga o menor ao maior nas premissas e não vai à conclusão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o elo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «todo cão é animal; todo gato é animal; logo, todo cão é gato» falha?",
+          "options": [
+            {
+              "id": "a",
+              "text": "há duas premissas negativas no argumento"
+            },
+            {
+              "id": "b",
+              "text": "o médio não está distribuído em nenhuma premissa"
+            },
+            {
+              "id": "c",
+              "text": "a conclusão é particular e as premissas universais"
+            },
+            {
+              "id": "d",
+              "text": "o termo maior não aparece na premissa maior"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "«Animal» não é tomado todo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual teste continua o mais seguro para mostrar a invalidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a autoridade de um lógico conhecido"
+            },
+            {
+              "id": "b",
+              "text": "a contagem de palavras das premissas"
+            },
+            {
+              "id": "c",
+              "text": "a impressão de que a conclusão é estranha"
+            },
+            {
+              "id": "d",
+              "text": "um contraexemplo da mesma forma"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Premissas verdadeiras, conclusão falsa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -555,6 +771,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m03.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Numa tríade inconsistente ligada a um silogismo válido, entram:",
+          "options": [
+            {
+              "id": "a",
+              "text": "duas conclusões e uma das premissas"
+            },
+            {
+              "id": "b",
+              "text": "apenas três premissas sem conclusão"
+            },
+            {
+              "id": "c",
+              "text": "as premissas e a própria conclusão"
+            },
+            {
+              "id": "d",
+              "text": "as premissas e a negação da conclusão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Se não podem ser verdadeiras juntas, o argumento vale.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o método de Ladd ganha ao examinar o conjunto das três?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma única forma comum para os silogismos válidos"
+            },
+            {
+              "id": "b",
+              "text": "a prova de que todo silogismo é inválido"
+            },
+            {
+              "id": "c",
+              "text": "a redução da lógica à gramática das frases"
+            },
+            {
+              "id": "d",
+              "text": "a dispensa de premissas universais"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Unifica o teste.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o caso do diploma de Ladd-Franklin mostra sobre a história da lógica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que ela não chegou a concluir os requisitos acadêmicos do curso de doutorado"
+            },
+            {
+              "id": "b",
+              "text": "que barreiras institucionais atrasaram o reconhecimento"
+            },
+            {
+              "id": "c",
+              "text": "que a álgebra da lógica foi proibida"
+            },
+            {
+              "id": "d",
+              "text": "que o antilogismo foi obra de Peirce e não dela"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Recebeu o título só em 1926.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -735,6 +1059,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m03.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a simbolização de «Nenhum gato é réptil»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "∀x (G(x) ∧ ¬R(x))"
+            },
+            {
+              "id": "b",
+              "text": "∀x (G(x) → ¬R(x))"
+            },
+            {
+              "id": "c",
+              "text": "¬∀x (G(x) → R(x))"
+            },
+            {
+              "id": "d",
+              "text": "∃x (G(x) ∧ ¬R(x))"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Com «todo» usa-se →.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que diferença há entre ∀x ∃y A(x, y) e ∃y ∀x A(x, y)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a primeira é falsa sempre que a segunda é verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "não há diferença alguma entre elas"
+            },
+            {
+              "id": "c",
+              "text": "na primeira há um mesmo y para todos os x"
+            },
+            {
+              "id": "d",
+              "text": "na segunda há um mesmo y para todos os x"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A ordem importa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a análise em função e argumento alcança o que a silogística não alcançava?",
+          "options": [
+            {
+              "id": "a",
+              "text": "trata relações e quantificadores encadeados"
+            },
+            {
+              "id": "b",
+              "text": "elimina a diferença entre ∀ e ∃"
+            },
+            {
+              "id": "c",
+              "text": "dispensa o uso de qualquer nome próprio"
+            },
+            {
+              "id": "d",
+              "text": "reduz toda frase ao par sujeito e predicado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Frege abandona sujeito e predicado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -915,6 +1347,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m03.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é uma interpretação em lógica de predicados?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma leitura pessoal e livre que alguém faz de um texto literário"
+            },
+            {
+              "id": "b",
+              "text": "a lista das regras de dedução natural"
+            },
+            {
+              "id": "c",
+              "text": "uma linha de tabela com letras V e F apenas"
+            },
+            {
+              "id": "d",
+              "text": "um domínio e um sentido fixado para nomes e predicados"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Análogo à linha da tabela.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que ∀I exige que o nome não apareça em premissas abertas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o nome deve sempre ser o do sujeito"
+            },
+            {
+              "id": "b",
+              "text": "porque toda premissa é falsa antes da regra"
+            },
+            {
+              "id": "c",
+              "text": "porque nomes nunca podem ser usados em provas"
+            },
+            {
+              "id": "d",
+              "text": "senão de um caso particular se concluiria o geral"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A restrição barra a generalização indevida.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m03.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para mostrar a invalidade de um argumento quantificado, basta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma prova longa, com muitas regras, que não chega à conclusão desejada"
+            },
+            {
+              "id": "b",
+              "text": "uma frase em língua natural parecida"
+            },
+            {
+              "id": "c",
+              "text": "um domínio em que tudo seja verdadeiro"
+            },
+            {
+              "id": "d",
+              "text": "uma interpretação com premissas V e conclusão F"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Basta um contraexemplo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

@@ -168,6 +168,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m04.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que consiste a diferença entre relações de ideias e questões de fato?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as duas se conhecem somente pelo hábito"
+            },
+            {
+              "id": "b",
+              "text": "as primeiras se conhecem pelo pensamento; negá-las contradiz"
+            },
+            {
+              "id": "c",
+              "text": "as segundas não podem jamais ser negadas sem contradição"
+            },
+            {
+              "id": "d",
+              "text": "as primeiras dependem sempre da experiência sensível"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O contrário de um fato é concebível.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o argumento de que o futuro se parecerá com o passado é circular, segundo Hume?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque usa apenas relações de ideias"
+            },
+            {
+              "id": "b",
+              "text": "porque o futuro nunca acontece"
+            },
+            {
+              "id": "c",
+              "text": "pressupõe aquilo que o raciocínio experimental quer provar"
+            },
+            {
+              "id": "d",
+              "text": "porque é um argumento dedutivo que tem a conclusão falsa em todo caso"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A indução não se justifica por indução.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a «solução cética» oferece em lugar da justificação racional?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma explicação de como o hábito nos leva a inferir"
+            },
+            {
+              "id": "b",
+              "text": "um método dedutivo para prever os fatos"
+            },
+            {
+              "id": "c",
+              "text": "uma demonstração rigorosa de que as causas não existem na natureza"
+            },
+            {
+              "id": "d",
+              "text": "a recusa de toda expectativa sobre o futuro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Explica sem justificar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -365,6 +473,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o método das variações concomitantes observa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que vários casos têm uma só coisa em comum"
+            },
+            {
+              "id": "b",
+              "text": "que resta um efeito depois de subtraídos os outros"
+            },
+            {
+              "id": "c",
+              "text": "que dois casos diferem em uma só coisa"
+            },
+            {
+              "id": "d",
+              "text": "que um fenômeno varia junto com outro"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Liga variação a causa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o método da diferença se aproxima do experimento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa toda comparação entre situações"
+            },
+            {
+              "id": "b",
+              "text": "reúnem-se muitos casos sem nenhuma diferença relevante entre si"
+            },
+            {
+              "id": "c",
+              "text": "basta um único caso de um fenômeno"
+            },
+            {
+              "id": "d",
+              "text": "muda-se uma só circunstância e observa-se o resultado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É como o grupo de controle.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que perigo há na concordância quando um fator oculto acompanha a circunstância comum?",
+          "options": [
+            {
+              "id": "a",
+              "text": "apontar como causa o que não é"
+            },
+            {
+              "id": "b",
+              "text": "descobrir duas causas onde há uma só"
+            },
+            {
+              "id": "c",
+              "text": "concluir que o fenômeno nunca ocorreu"
+            },
+            {
+              "id": "d",
+              "text": "provar a pluralidade das causas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O método supõe a lista completa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -543,6 +759,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m04.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na hipótese de Peirce, parte-se de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma regra e um resultado para inferir o caso"
+            },
+            {
+              "id": "b",
+              "text": "duas regras para inferir um caso geral"
+            },
+            {
+              "id": "c",
+              "text": "uma regra e um caso para inferir o resultado"
+            },
+            {
+              "id": "d",
+              "text": "um caso e um resultado para inferir a regra"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Do efeito à explicação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual das três formas de inferir garante a conclusão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a indução e a hipótese juntas"
+            },
+            {
+              "id": "b",
+              "text": "a hipótese"
+            },
+            {
+              "id": "c",
+              "text": "a indução"
+            },
+            {
+              "id": "d",
+              "text": "a dedução"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "As outras são ampliativas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a testabilidade pesa na escolha de uma hipótese?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a testável dispensa a simplicidade"
+            },
+            {
+              "id": "b",
+              "text": "uma testável é sempre verdadeira por isso"
+            },
+            {
+              "id": "c",
+              "text": "a testável é a que explica menos dados"
+            },
+            {
+              "id": "d",
+              "text": "uma que nada proíbe não pode ser posta à prova"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ela precisa poder falhar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -723,6 +1047,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f07.m04.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No exemplo do exame com 99% de acerto, por que a maioria dos positivos é sadia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a doença é rara e há muitos sadios testados"
+            },
+            {
+              "id": "b",
+              "text": "porque o número de pessoas testadas é pequeno"
+            },
+            {
+              "id": "c",
+              "text": "o exame erra quase sempre quando há doença"
+            },
+            {
+              "id": "d",
+              "text": "porque cada resultado positivo conta duas vezes"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a taxa de base.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «A e B» não pode ser mais provável que A?",
+          "options": [
+            {
+              "id": "a",
+              "text": "todo caso de «A e B» é também um caso de A"
+            },
+            {
+              "id": "b",
+              "text": "porque a conjunção soma as duas probabilidades"
+            },
+            {
+              "id": "c",
+              "text": "porque B é sempre um evento improvável por si"
+            },
+            {
+              "id": "d",
+              "text": "porque A e B são sempre independentes entre si"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A história detalhada engana.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f07.m04.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Onde está o erro do apostador que espera coroa depois de cinco caras?",
+          "options": [
+            {
+              "id": "a",
+              "text": "supõe que a moeda é viciada a favor da cara"
+            },
+            {
+              "id": "b",
+              "text": "trata jogadas independentes como se compensassem"
+            },
+            {
+              "id": "c",
+              "text": "esquece que a chance de coroa é de um terço"
+            },
+            {
+              "id": "d",
+              "text": "conta somente as jogadas que deram coroa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A moeda não tem memória.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
