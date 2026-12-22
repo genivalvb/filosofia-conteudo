@@ -509,6 +509,320 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rub.producao-curta",
+      "title": "Rubrica de texto curto de produção",
+      "appliesTo": [
+        "ESSAY",
+        "SHORT_ANSWER",
+        "TEXT_INTERPRETATION"
+      ],
+      "neutralityChecked": false,
+      "reviewStatus": "IN_REVIEW",
+      "criteria": [
+        {
+          "id": "crit.producao-curta.tarefa",
+          "title": "Atendimento ao enunciado",
+          "description": "O texto faz o que o enunciado pede.",
+          "dimension": "INTELLECTUAL_PRODUCTION",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "O texto não faz o que foi pedido"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Faz parte do que foi pedido"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Faz tudo o que foi pedido"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, justifica as escolhas feitas"
+            }
+          ]
+        },
+        {
+          "id": "crit.producao-curta.clareza",
+          "title": "Clareza e organização",
+          "description": "O texto é claro e ordenado.",
+          "dimension": "INTELLECTUAL_PRODUCTION",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Não é possível entender o que se afirma"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Entende-se com releitura"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "É claro e ordenado"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, é econômico, sem repetições"
+            }
+          ]
+        },
+        {
+          "id": "crit.producao-curta.rigor",
+          "title": "Rigor e fidelidade",
+          "description": "Afirmações e atribuições são sustentadas.",
+          "dimension": "CRITICAL_ANALYSIS",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Há atribuição falsa ou contradição"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Há afirmação central sem apoio"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Afirmações centrais têm razão ou referência"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, distingue o que é fonte, comentário e juízo próprio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rub.ensaio-f15",
+      "title": "Rubrica do ensaio final de síntese (F15)",
+      "appliesTo": [
+        "ESSAY"
+      ],
+      "neutralityChecked": false,
+      "reviewStatus": "IN_REVIEW",
+      "criteria": [
+        {
+          "id": "crit.ensaio-f15.correcao",
+          "title": "Correção conceitual",
+          "description": "Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",
+          "dimension": "KNOWLEDGE",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Algum conceito central é usado com sentido diferente do da obra estudada, sem sinalizar a mudança de sentido"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Os conceitos centrais aparecem com o sentido certo, mas ao menos um é usado sem definição ou com imprecisão que muda o argumento"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Cada conceito central é definido ou caracterizado na primeira ocorrência, de forma compatível com a obra"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, o texto distingue explicitamente ao menos um par de conceitos vizinhos que costumam ser confundidos"
+            }
+          ]
+        },
+        {
+          "id": "crit.ensaio-f15.historia",
+          "title": "Compreensão histórica",
+          "description": "Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",
+          "dimension": "INTERPRETATION",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Atribui ao autor uma tese que a obra indicada não sustenta"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Atribuições corretas, mas sem indicar obra ou contexto"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Cada atribuição indica a obra e, quando relevante, o contexto do debate"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, usa localizadores (livro, capítulo, seção) e mostra como o contexto altera a leitura do argumento"
+            }
+          ]
+        },
+        {
+          "id": "crit.ensaio-f15.coerencia",
+          "title": "Coerência",
+          "description": "Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",
+          "dimension": "ARGUMENTATION",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Há ao menos uma contradição entre afirmações do texto"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Sem contradições, mas há passagens cuja ligação com a tese não é dita"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Cada parágrafo tem função identificável em relação à tese, sem contradições"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, o texto deixa claro, em qualquer vocabulário metodológico, o grau de certeza ou a força pretendida para a conclusão, e não afirma mais do que as razões apresentadas sustentam"
+            }
+          ]
+        },
+        {
+          "id": "crit.ensaio-f15.fundamentacao",
+          "title": "Fundamentação",
+          "description": "Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",
+          "dimension": "ARGUMENTATION",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Afirmações centrais sem nenhuma razão ou texto de apoio"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Apoio presente, mas principalmente por autoridade («X disse»)"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Cada passo central tem uma razão explícita ou um texto citado com referência"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, ao menos uma razão vem de fonte primária com localizador e é discutida, não só citada"
+            }
+          ]
+        },
+        {
+          "id": "crit.ensaio-f15.argumentativa",
+          "title": "Capacidade argumentativa",
+          "description": "Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",
+          "dimension": "ARGUMENTATION",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Não há posição defendida reconhecível"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "A posição aparece, mas só no fim ou de forma ambígua"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Os argumentos a favor da tese são apresentados em ordem e cada um é desenvolvido"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, o texto antecipa os limites da própria posição (casos em que não vale)"
+            }
+          ]
+        },
+        {
+          "id": "crit.ensaio-f15.critica",
+          "title": "Análise crítica",
+          "description": "Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",
+          "dimension": "CRITICAL_ANALYSIS",
+          "weight": 1,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Nenhuma objeção é mencionada"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "Uma objeção é mencionada, mas não respondida"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "Ao menos uma objeção relevante é apresentada e respondida"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "A objeção apresentada é formulada na sua versão mais forte (leitura caridosa) e a resposta enfrenta essa versão"
+            }
+          ]
+        },
+        {
+          "id": "crit.ensaio-f15.producao",
+          "title": "Produção intelectual (tese e clareza)",
+          "description": "Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",
+          "dimension": "INTELLECTUAL_PRODUCTION",
+          "weight": 3,
+          "levels": [
+            {
+              "level": 1,
+              "label": "Insuficiente",
+              "descriptor": "Não há frase que enuncie a tese; o texto é difícil de seguir"
+            },
+            {
+              "level": 2,
+              "label": "Em desenvolvimento",
+              "descriptor": "A tese existe, mas é vaga ou ampla demais; a organização exige releitura"
+            },
+            {
+              "level": 3,
+              "label": "Proficiente",
+              "descriptor": "A tese aparece em uma frase explícita no início; a organização é clara"
+            },
+            {
+              "level": 4,
+              "label": "Avançado",
+              "descriptor": "Além do nível 3, a tese tem escopo delimitado e o texto é econômico (sem repetições nem digressões)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

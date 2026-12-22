@@ -16,7 +16,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -58,9 +58,9 @@
         {
           "id": "q.f15.m05.u01.002",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A primeira versão deve preencher as lacunas com referências plausíveis, a conferir depois.",
-          "answerKey": false,
-          "explanationMarkdown": "Lacunas ficam visíveis; referência não se inventa.",
+          "promptMarkdown": "A primeira versão pode deixar lacunas marcadas, desde que nenhuma referência seja inventada.",
+          "answerKey": true,
+          "explanationMarkdown": "Lacuna visível é preferível a dado inventado.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -153,7 +153,7 @@
             "Plano.",
             "Objeção prevista."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -179,6 +179,7 @@
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
+            "ARGUMENTATION",
             "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
@@ -198,7 +199,7 @@
             "Tese provisória.",
             "Plano."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -221,13 +222,13 @@
       },
       "title": "Avaliação — Ensaio final: três revisões e versão definitiva",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Nas objetivas, responda normalmente. Na questão do ensaio, cole a versão final (após as três revisões) e avalie-a pela rubrica, com evidências do próprio texto. Nas demais questões de escrita, responda antes de ver os pontos esperados.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -325,7 +326,7 @@
           "options": [
             {
               "id": "a",
-              "text": "é proibida em textos acadêmicos sérios"
+              "text": "deve ir para uma nota que o leitor pode ignorar"
             },
             {
               "id": "b",
@@ -364,7 +365,7 @@
             "Razão de cada uma.",
             "Limite restante."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -388,7 +389,7 @@
             "Melhor objeção em termos justos e resposta.",
             "Declara limites; não apoia a conclusão em autoridade."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.ensaio-f15",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -410,7 +411,7 @@
             "Razão do limite.",
             "Caminho para investigar."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"

@@ -29,9 +29,9 @@ Ensaístas como Virginia Woolf, em *Um teto todo seu*, mostram que o percurso po
  V("Uma introdução adequada deve adiar a tese até a conclusão, para surpreender o leitor.",False,"O leitor precisa saber o que se defende.","c14","ARGUMENTATION"),
  S("Se um «portanto» pode ser apagado sem mudar o sentido, convém:",["verificar se há de fato relação de consequência","manter a palavra para soar mais rigoroso","repeti-la no parágrafo seguinte do texto","substituí-la por um adjetivo elogioso ao autor"],"Conectivos.","c05","ARGUMENTATION"),
  S("O ensaio de Woolf ilustra que:",["forma livre não dispensa que se saiba o que se defende","o argumento é impossível quando há narrativa","toda narrativa substitui as razões apresentadas","só o tratado sistemático pode ser filosófico"],"Forma ensaística.","c14","CRITICAL_ANALYSIS"),
- D("TEXT_INTERPRETATION","Analise a função de duas partes de um ensaio que você leu.",["Identifica o ensaio.","Descreve a função de cada parte.","Relaciona com a tese.","Aponta um limite."],"rub.interpretacao",["c14","c13"]),
- D("SHORT_ANSWER","Apresente o plano do seu ensaio e justifique a ordem das partes.",["Plano com funções.","Justificação da ordem.","Lugar da objeção.","Conclusão prevista."],"rub.interpretacao",["c14","c11"]),
- D("ESSAY","Escreva a introdução de um ensaio com problema, tese e plano.",["Problema.", "Tese.", "Plano."],"rub.ensaio-geral",["c14","c15"])],mins=(450,540))
+ D("TEXT_INTERPRETATION","Analise a função de duas partes de um ensaio que você leu.",["Identifica o ensaio.","Descreve a função de cada parte.","Relaciona com a tese.","Aponta um limite."],"rub.producao-curta",["c14","c13"],("INTERPRETATION",)),
+ D("SHORT_ANSWER","Apresente o plano do seu ensaio e justifique a ordem das partes.",["Plano com funções.","Justificação da ordem.","Lugar da objeção.","Conclusão prevista."],"rub.producao-curta",["c14","c11"]),
+ D("ESSAY","Escreva a introdução de um ensaio com problema, tese e plano.",["Problema.", "Tese.", "Plano."],"rub.producao-curta",["c14","c15"])],mins=(300,600))
 u2=unit(MOD,2,"Objeções e respostas",3,
 ["Construir a melhor objeção.","Responder sem caricaturar.","Reconhecer quando recuar."],
 r"""### A melhor objeção
@@ -48,7 +48,7 @@ Você pode mostrar que a objeção se apoia em algo falso, que não atinge a tes
 
 ### Como se testa
 
-Peça a alguém que leia a objeção sem ler a resposta e diga se reconhece uma posição que alguém defenderia. Na disputa indiana e na escolástica, apresentar o adversário com fidelidade era parte da regra do debate, e isso continua a ser um bom critério de honestidade.""",
+Peça a alguém que leia a objeção sem ler a resposta e diga se reconhece uma posição que alguém defenderia. Na forma escolástica da questão disputada, as objeções são apresentadas antes da resposta; no debate indiano, o Nyāya distingue a discussão em busca da verdade (*vāda*) de formas que visam apenas vencer. Apresentar o adversário com fidelidade é um bom critério de honestidade para o primeiro tipo.""",
 [("objecao","Objeção","Razão contra premissa, inferência ou conclusão."),
  ("restricao","Restrição da tese","Reduzir o alcance para responder à objeção.")],
 "Se a resposta vence porque o adversário foi mal descrito, não venceu.",
@@ -61,7 +61,7 @@ Peça a alguém que leia a objeção sem ler a resposta e diga se reconhece uma 
  V("Uma objeção pode atingir a inferência sem negar as premissas.",True,"Três tipos.","c05","ARGUMENTATION"),
  S("Restringir a tese em resposta a uma objeção é:",["uma forma legítima de responder","sempre um sinal de que o ensaio fracassou","proibido em qualquer texto filosófico sério","o mesmo que ignorar a objeção apresentada"],"Resposta.","c12","ARGUMENTATION"),
  S("Uma objeção bem construída é aquela que:",["um opositor reconheceria como sua","se refuta em uma única frase curta","depende de um erro evidente do adversário","não se refere a nenhuma premissa declarada"],"Critério.","c13","CRITICAL_ANALYSIS"),
- D("ARGUMENT_CONSTRUCTION","Apresente a melhor objeção à sua tese e responda, dizendo o que ela atinge.",["Objeção forte.","Identifica alvo.","Resposta.","Declara o que cede."],"rub.argumento",["c13","c12"]),
- D("SHORT_ANSWER","Explique por que a objeção fraca não testa a tese.",["Define objeção fraca.","Exemplo.","Contraste com a forte.","Consequência."],"rub.interpretacao",["c13","c05"]),
- D("ESSAY","Escreva um diálogo curto entre você e um opositor sobre a sua tese.",["Opositor reconhecível.", "Objeção forte.", "Resposta ou concessão."],"rub.ensaio-geral",["c14","c15"])],mins=(450,540))
+ D("ARGUMENT_CONSTRUCTION","Apresente a melhor objeção à sua tese e responda, dizendo o que ela atinge.",["Objeção forte.","Identifica alvo.","Resposta.","Declara o que cede."],"rub.argumento",["c13","c12"],("ARGUMENTATION","INTELLECTUAL_PRODUCTION")),
+ D("SHORT_ANSWER","Explique por que a objeção fraca não testa a tese.",["Define objeção fraca.","Exemplo.","Contraste com a forte.","Consequência."],"rub.producao-curta",["c13","c05"]),
+ D("ESSAY","Escreva um diálogo curto entre você e um opositor sobre a sua tese.",["Opositor reconhecível.", "Objeção forte.", "Resposta ou concessão."],"rub.producao-curta",["c14","c15"])],mins=(300,600))
 module(3,"Estrutura do ensaio e objeções","Organizar, objetar e responder.",[u1,u2])

@@ -16,7 +16,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -153,10 +153,10 @@
             "Relaciona com a tese.",
             "Aponta um limite."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
-            "INTELLECTUAL_PRODUCTION"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c14",
@@ -176,7 +176,7 @@
             "Lugar da objeção.",
             "Conclusão prevista."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -198,7 +198,7 @@
             "Tese.",
             "Plano."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -227,7 +227,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -367,6 +367,7 @@
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
+            "ARGUMENTATION",
             "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
@@ -387,7 +388,7 @@
             "Contraste com a forte.",
             "Consequência."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -409,7 +410,7 @@
             "Objeção forte.",
             "Resposta ou concessão."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"

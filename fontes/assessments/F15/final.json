@@ -30,11 +30,11 @@
             },
             {
               "id": "b",
-              "text": "Uma ação determinada por causas pode ser livre?"
+              "text": "Liberdade, moral e sociedade em geral"
             },
             {
               "id": "c",
-              "text": "Liberdade, moral e sociedade em geral"
+              "text": "Uma ação determinada por causas pode ser livre?"
             },
             {
               "id": "d",
@@ -42,7 +42,7 @@
             }
           ],
           "answerKey": [
-            "b"
+            "c"
           ],
           "explanationMarkdown": "Pergunta com respostas opostas.",
           "dimensions": [
@@ -62,7 +62,7 @@
           "options": [
             {
               "id": "a",
-              "text": "apenas anuncia o assunto"
+              "text": "afirma e nega algo que se pode discutir"
             },
             {
               "id": "b",
@@ -74,11 +74,11 @@
             },
             {
               "id": "d",
-              "text": "afirma e nega algo que se pode discutir"
+              "text": "apenas anuncia o assunto"
             }
           ],
           "answerKey": [
-            "d"
+            "a"
           ],
           "explanationMarkdown": "Discutível.",
           "dimensions": [
@@ -102,7 +102,7 @@
             },
             {
               "id": "b",
-              "text": "antes da resposta, apresentando a disputa"
+              "text": "só depois que a conclusão final já foi apresentada"
             },
             {
               "id": "c",
@@ -110,11 +110,11 @@
             },
             {
               "id": "d",
-              "text": "só depois que a conclusão final já foi apresentada"
+              "text": "antes da resposta, apresentando a disputa"
             }
           ],
           "answerKey": [
-            "b"
+            "d"
           ],
           "explanationMarkdown": "Estrutura.",
           "dimensions": [
@@ -134,7 +134,7 @@
           "options": [
             {
               "id": "a",
-              "text": "dispensa referência por usar palavras suas"
+              "text": "dispensa referência quando as palavras são todas suas"
             },
             {
               "id": "b",
@@ -142,11 +142,11 @@
             },
             {
               "id": "c",
-              "text": "só vale em textos sem argumentos"
+              "text": "só precisa de referência quando o autor ainda está vivo"
             },
             {
               "id": "d",
-              "text": "é sempre plágio"
+              "text": "só precisa de referência se mantiver a ordem das frases"
             }
           ],
           "answerKey": [
@@ -174,7 +174,7 @@
             },
             {
               "id": "b",
-              "text": "omitida do texto e da lista"
+              "text": "indicada como citada indiretamente"
             },
             {
               "id": "c",
@@ -182,11 +182,11 @@
             },
             {
               "id": "d",
-              "text": "indicada como citada indiretamente"
+              "text": "omitida do texto e da lista"
             }
           ],
           "answerKey": [
-            "d"
+            "b"
           ],
           "explanationMarkdown": "Honestidade.",
           "dimensions": [
@@ -210,7 +210,7 @@
             },
             {
               "id": "b",
-              "text": "o opositor reconheceria como sua"
+              "text": "se vence com uma só frase"
             },
             {
               "id": "c",
@@ -218,11 +218,11 @@
             },
             {
               "id": "d",
-              "text": "se vence com uma só frase"
+              "text": "o opositor reconheceria como sua"
             }
           ],
           "answerKey": [
-            "b"
+            "d"
           ],
           "explanationMarkdown": "Critério.",
           "dimensions": [
@@ -242,11 +242,11 @@
           "options": [
             {
               "id": "a",
-              "text": "não muda em nada aquilo que o texto afirma"
+              "text": "pode ser uma resposta legítima"
             },
             {
               "id": "b",
-              "text": "pode ser uma resposta legítima"
+              "text": "não muda em nada aquilo que o texto afirma"
             },
             {
               "id": "c",
@@ -254,11 +254,11 @@
             },
             {
               "id": "d",
-              "text": "é proibido"
+              "text": "equivale a abandonar a tese inteira"
             }
           ],
           "answerKey": [
-            "b"
+            "a"
           ],
           "explanationMarkdown": "Resposta.",
           "dimensions": [
@@ -282,11 +282,11 @@
             },
             {
               "id": "b",
-              "text": "ver o plano que o texto de fato tem"
+              "text": "aumentar o número de citações em cada parágrafo"
             },
             {
               "id": "c",
-              "text": "aumentar o número de citações em cada parágrafo"
+              "text": "ver o plano que o texto de fato tem"
             },
             {
               "id": "d",
@@ -294,7 +294,7 @@
             }
           ],
           "answerKey": [
-            "b"
+            "c"
           ],
           "explanationMarkdown": "Revisão.",
           "dimensions": [
@@ -314,7 +314,7 @@
           "options": [
             {
               "id": "a",
-              "text": "não esconder o que se afirma"
+              "text": "usar palavras raras"
             },
             {
               "id": "b",
@@ -326,13 +326,13 @@
             },
             {
               "id": "d",
-              "text": "usar palavras raras"
+              "text": "não esconder o que se afirma"
             }
           ],
           "answerKey": [
-            "a"
+            "d"
           ],
-          "explanationMarkdown": "Orwell.",
+          "explanationMarkdown": "Definição da unidade, a partir de Orwell.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -394,17 +394,17 @@
             },
             {
               "id": "c",
-              "text": "dispensado por proibição"
+              "text": "recomendado, mas não obrigatório"
             },
             {
               "id": "d",
-              "text": "recomendado, mas não obrigatório"
+              "text": "dispensado por proibição"
             }
           ],
           "answerKey": [
-            "d"
+            "c"
           ],
-          "explanationMarkdown": "ADR-021.",
+          "explanationMarkdown": "É recomendado pelo curso, mas não é condição para concluir.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -422,7 +422,7 @@
           "options": [
             {
               "id": "a",
-              "text": "dez fontes secundárias"
+              "text": "três revisões registradas"
             },
             {
               "id": "b",
@@ -434,11 +434,11 @@
             },
             {
               "id": "d",
-              "text": "três revisões registradas"
+              "text": "dez fontes secundárias"
             }
           ],
           "answerKey": [
-            "d"
+            "a"
           ],
           "explanationMarkdown": "Requisito.",
           "dimensions": [
@@ -494,7 +494,7 @@
           "options": [
             {
               "id": "a",
-              "text": "diz o que se ganhou e o que fica em aberto"
+              "text": "retoma a introdução e resume cada parte na mesma ordem"
             },
             {
               "id": "b",
@@ -502,15 +502,15 @@
             },
             {
               "id": "c",
-              "text": "dispensa qualquer relação com a tese"
+              "text": "abre um problema novo, sem retomar a tese"
             },
             {
               "id": "d",
-              "text": "repete a introdução palavra por palavra, sem nada acrescentar"
+              "text": "diz o que se ganhou e o que fica em aberto"
             }
           ],
           "answerKey": [
-            "a"
+            "d"
           ],
           "explanationMarkdown": "Estrutura.",
           "dimensions": [
@@ -530,23 +530,23 @@
           "options": [
             {
               "id": "a",
-              "text": "inventar os dados que faltam"
+              "text": "mantê-la e completar de memória o que falta"
             },
             {
               "id": "b",
-              "text": "marcá-la como não verificada ou retirá-la"
-            },
-            {
-              "id": "c",
               "text": "citar como se conferida"
             },
             {
+              "id": "c",
+              "text": "marcá-la como não verificada ou retirá-la"
+            },
+            {
               "id": "d",
-              "text": "trocar o autor citado por outro mais famoso do tema"
+              "text": "citá-la pela fonte secundária como se a tivesse lido"
             }
           ],
           "answerKey": [
-            "b"
+            "c"
           ],
           "explanationMarkdown": "Integridade.",
           "dimensions": [
@@ -570,7 +570,7 @@
             },
             {
               "id": "b",
-              "text": "problema, dado, teste, lei e teoria"
+              "text": "tese, razão, exemplo, aplicação e conclusão"
             },
             {
               "id": "c",
@@ -578,11 +578,11 @@
             },
             {
               "id": "d",
-              "text": "tese, razão, exemplo, aplicação e conclusão"
+              "text": "problema, dado, teste, lei e teoria"
             }
           ],
           "answerKey": [
-            "d"
+            "b"
           ],
           "explanationMarkdown": "Argumento.",
           "dimensions": [
@@ -598,7 +598,7 @@
         {
           "id": "q.f15.final.017",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O que distingue um conectivo como «portanto»?",
+          "promptMarkdown": "Que função cumpre um conectivo como «portanto»?",
           "options": [
             {
               "id": "a",
@@ -606,7 +606,7 @@
             },
             {
               "id": "b",
-              "text": "ele marca uma relação real de consequência"
+              "text": "ele substitui as premissas do argumento"
             },
             {
               "id": "c",
@@ -614,11 +614,11 @@
             },
             {
               "id": "d",
-              "text": "ele substitui as premissas do argumento"
+              "text": "ele marca uma relação real de consequência"
             }
           ],
           "answerKey": [
-            "b"
+            "d"
           ],
           "explanationMarkdown": "Argumento.",
           "dimensions": [
@@ -634,15 +634,15 @@
         {
           "id": "q.f15.final.018",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O prefácio de Ibn al-Haytham inspira a revisão porque pede:",
+          "promptMarkdown": "O prefácio de Ibn al-Haytham inspira, por extensão, a revisão porque pede ao investigador:",
           "options": [
             {
               "id": "a",
-              "text": "evitar escrever"
+              "text": "suspeitar também de si ao criticar"
             },
             {
               "id": "b",
-              "text": "criticar também o que se escreve"
+              "text": "adiar o juízo sem examinar os textos"
             },
             {
               "id": "c",
@@ -654,9 +654,9 @@
             }
           ],
           "answerKey": [
-            "b"
+            "a"
           ],
-          "explanationMarkdown": "Crítica de si.",
+          "explanationMarkdown": "Autocrítica ao examinar; a aplicação à revisão é extensão do curso.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -680,6 +680,7 @@
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
           "dimensions": [
+            "ARGUMENTATION",
             "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
@@ -700,7 +701,7 @@
             "Explica a razão.",
             "Avalia o efeito."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"

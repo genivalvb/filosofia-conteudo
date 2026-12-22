@@ -65,4 +65,12 @@ E=[("correcao","Correção conceitual","KNOWLEDGE",["Algum conceito central é u
 ("producao","Produção intelectual (tese e clareza)","INTELLECTUAL_PRODUCTION",["Não há frase que enuncie a tese; o texto é difícil de seguir","A tese existe, mas é vaga ou ampla demais; a organização exige releitura","A tese aparece em uma frase explícita no início; a organização é clara","Além do nível 3, a tese tem escopo delimitado e o texto é econômico (sem repetições nem digressões)"])]
 rubs.append({"id":"rub."+r,"title":"Rubrica geral de ensaio (ASSESSMENT_FRAMEWORK §5.2)","appliesTo":["ESSAY"],"neutralityChecked":True,"reviewStatus":ST,"criteria":[
  crit(r,k,t,"Critério da rubrica geral de ensaio (BL §10).",dim,d) for k,t,dim,d in E]})
+r="producao-curta"
+rubs.append({"id":"rub."+r,"title":"Rubrica de texto curto de produção","appliesTo":["ESSAY","SHORT_ANSWER","TEXT_INTERPRETATION"],"neutralityChecked":False,"reviewStatus":"IN_REVIEW","criteria":[
+ crit(r,"tarefa","Atendimento ao enunciado","O texto faz o que o enunciado pede.","INTELLECTUAL_PRODUCTION",["O texto não faz o que foi pedido","Faz parte do que foi pedido","Faz tudo o que foi pedido","Além do nível 3, justifica as escolhas feitas"]),
+ crit(r,"clareza","Clareza e organização","O texto é claro e ordenado.","INTELLECTUAL_PRODUCTION",["Não é possível entender o que se afirma","Entende-se com releitura","É claro e ordenado","Além do nível 3, é econômico, sem repetições"]),
+ crit(r,"rigor","Rigor e fidelidade","Afirmações e atribuições são sustentadas.","CRITICAL_ANALYSIS",["Há atribuição falsa ou contradição","Há afirmação central sem apoio","Afirmações centrais têm razão ou referência","Além do nível 3, distingue o que é fonte, comentário e juízo próprio"])]})
+r="ensaio-f15"
+rubs.append({"id":"rub."+r,"title":"Rubrica do ensaio final de síntese (F15)","appliesTo":["ESSAY"],"neutralityChecked":False,"reviewStatus":"IN_REVIEW","criteria":[
+ crit(r,k,t,"Critério da rubrica geral de ensaio, com peso 3 para a produção em F15.",dim,d,3 if k=="producao" else 1) for k,t,dim,d in E]})
 dump('rubrics.json',{"fileType":"rubrics","rubrics":rubs})

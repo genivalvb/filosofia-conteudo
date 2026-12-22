@@ -16,7 +16,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -58,8 +58,8 @@
         {
           "id": "q.f15.m02.u01.002",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Uma obra classificada como secundária nunca pode servir de fonte primária em outra pesquisa.",
-          "answerKey": false,
+          "promptMarkdown": "A mesma obra pode ser fonte secundária numa pesquisa e primária em outra.",
+          "answerKey": true,
           "explanationMarkdown": "A classificação depende da pergunta.",
           "dimensions": [
             "ARGUMENTATION"
@@ -82,7 +82,7 @@
             },
             {
               "id": "b",
-              "text": "o título, o preço, o formato e o número de páginas do livro"
+              "text": "os dados de catálogo da obra e o sumário dos capítulos"
             },
             {
               "id": "c",
@@ -153,7 +153,7 @@
             "Indica secundárias.",
             "Declara limites de acesso ou edição."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -176,10 +176,10 @@
             "Separa a conclusão própria.",
             "Formula uma dúvida."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
-            "INTELLECTUAL_PRODUCTION"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c05",
@@ -198,7 +198,7 @@
             "Relação com a fonte primária.",
             "Lugar da sua pergunta."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -227,7 +227,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -237,7 +237,7 @@
           "options": [
             {
               "id": "a",
-              "text": "autorização escrita dos herdeiros do autor"
+              "text": "referência apenas quando a ideia for polêmica"
             },
             {
               "id": "b",
@@ -257,10 +257,10 @@
           ],
           "explanationMarkdown": "Regra.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c05"
+            "comp.c13"
           ],
           "neutralityChecked": false,
           "sequence": 1,
@@ -269,9 +269,9 @@
         {
           "id": "q.f15.m02.u02.002",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Trocar algumas palavras de uma frase alheia sem referência continua sendo plágio.",
-          "answerKey": true,
-          "explanationMarkdown": "Ideia alheia apresentada como própria.",
+          "promptMarkdown": "Trocar algumas palavras de uma frase alheia basta para dispensar a referência.",
+          "answerKey": false,
+          "explanationMarkdown": "A ideia continua sendo alheia.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -364,7 +364,7 @@
             "Comentário reconhecível.",
             "Indica a fronteira."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -390,6 +390,7 @@
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
+            "ARGUMENTATION",
             "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
@@ -409,7 +410,7 @@
             "Três vozes identificadas.",
             "Referências conferíveis."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"

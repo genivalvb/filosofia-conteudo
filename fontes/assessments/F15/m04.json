@@ -16,7 +16,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -58,9 +58,9 @@
         {
           "id": "q.f15.m04.u01.002",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "O esboço reverso é o plano escrito antes do texto e nunca consultado depois.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele é feito depois de escrever, para ver o plano real.",
+          "promptMarkdown": "O esboço reverso é feito depois de escrever, para revelar o plano que o texto de fato tem.",
+          "answerKey": true,
+          "explanationMarkdown": "Ele mostra o plano real.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -153,7 +153,7 @@
             "Propõe a mudança.",
             "Explica o efeito no argumento."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -179,6 +179,7 @@
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
+            "ARGUMENTATION",
             "INTELLECTUAL_PRODUCTION"
           ],
           "competencyIds": [
@@ -198,7 +199,7 @@
             "Problema identificado.",
             "Parágrafos revisados."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -227,7 +228,7 @@
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
-      "rubricId": "rub.ensaio-geral",
+      "rubricId": "rub.producao-curta",
       "reviewStatus": "IN_REVIEW",
       "questions": [
         {
@@ -269,9 +270,9 @@
         {
           "id": "q.f15.m04.u02.002",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A autoavaliação deve se apoiar em trechos do próprio texto como evidência.",
-          "answerKey": true,
-          "explanationMarkdown": "Uso da rubrica.",
+          "promptMarkdown": "Na autoavaliação, basta a impressão geral de qualidade, sem apontar trechos do próprio texto.",
+          "answerKey": false,
+          "explanationMarkdown": "A rubrica pede evidências.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -325,7 +326,7 @@
           "options": [
             {
               "id": "a",
-              "text": "proibido, por desfigurar o trabalho original do autor"
+              "text": "desnecessário, porque a primeira versão já fixa a tese"
             },
             {
               "id": "b",
@@ -343,7 +344,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "ADR-021.",
+          "explanationMarkdown": "É recomendado pelo curso, mas não é condição para concluir.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -364,7 +365,7 @@
             "Razões das mudanças.",
             "Nada de conteúdo perdido."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"
@@ -387,10 +388,10 @@
             "Indica nível.",
             "Diz o que melhorar."
           ],
-          "rubricId": "rub.interpretacao",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
-            "INTELLECTUAL_PRODUCTION"
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c14",
@@ -409,7 +410,7 @@
             "O que ficou aberto.",
             "Linguagem precisa."
           ],
-          "rubricId": "rub.ensaio-geral",
+          "rubricId": "rub.producao-curta",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
             "INTELLECTUAL_PRODUCTION"

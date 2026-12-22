@@ -11,7 +11,7 @@
         "id": "unit.f15.m05.u01",
         "title": "Ensaio final: projeto e primeira versão",
         "level": 3,
-        "estimatedMinutes": 1160,
+        "estimatedMinutes": 1040,
         "learningObjectives": [
           "Definir o projeto de ensaio de síntese.",
           "Integrar ao menos duas disciplinas.",
@@ -50,6 +50,11 @@
             "referenceId": "ref.platao.fedro.264c",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.montaigne.ensaios.seletos",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
           }
         ],
         "reviewPrompts": [
@@ -76,8 +81,8 @@
             "title": "Ler a fonte: Ensaio final: projeto e primeira versão",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Releia suas fichas e os trechos indicados de Eco e Booth.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 480,
+            "instructionsMarkdown": "- Releia suas fichas e, de Eco e Booth, os capítulos indicados nas referências.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 360,
             "prerequisites": [],
             "referenceIds": [
               "ref.eco.tese.fontes",
@@ -103,7 +108,7 @@
             "title": "Projeto e versão 1",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Escreva o projeto (pergunta, tese, fontes, plano, objeção).\n- Escreva a versão 1, de 3.000 a 4.000 palavras, e registre no caderno com a data.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Escreva o projeto (pergunta, tese, fontes, plano, objeção).\n- Escreva a versão 1, de 3.000 a 4.000 palavras, no recurso de Ensaios, ligada a esta atividade.\n- Registre no caderno.",
             "estimatedMinutes": 600,
             "prerequisites": [
               {
@@ -115,14 +120,13 @@
             "referenceIds": [
               "ref.eco.tese.fontes",
               "ref.booth.craft.perguntas",
-              "ref.platao.fedro.264c"
+              "ref.platao.fedro.264c",
+              "ref.montaigne.ensaios.seletos"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
             "completionRequires": {
-              "notebookEntryTypes": [
-                "OWN_IDEA"
-              ]
+              "essay": true
             },
             "competencyIds": [
               "comp.c14",
@@ -170,7 +174,7 @@
             "title": "Fazer a avaliação da unidade",
             "description": "Avaliação da unidade.",
             "pedagogicalObjective": "Verificar a compreensão.",
-            "instructionsMarkdown": "- Faça a avaliação. Na questão de ensaio, envie a versão revisada do ensaio escrito na atividade anterior.",
+            "instructionsMarkdown": "- Faça a avaliação. Nas questões de escrita, responda ao que cada enunciado pede, aproveitando o que escreveu nas atividades.",
             "estimatedMinutes": 30,
             "prerequisites": [
               {
@@ -197,7 +201,7 @@
         "id": "unit.f15.m05.u02",
         "title": "Ensaio final: três revisões e versão definitiva",
         "level": 3,
-        "estimatedMinutes": 950,
+        "estimatedMinutes": 1310,
         "learningObjectives": [
           "Realizar ao menos três revisões registradas.",
           "Incorporar objeções e leitura externa quando houver.",
@@ -285,40 +289,6 @@
           },
           {
             "id": "task.f15.m05.u02.t02",
-            "type": "REFLECTION",
-            "title": "Nota sobre o que aprendi a escrever",
-            "description": "Trabalho sobre o problema da unidade.",
-            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Escreva uma nota sobre o que mudou na sua maneira de argumentar.\n- Registre no caderno.",
-            "estimatedMinutes": 600,
-            "prerequisites": [
-              {
-                "id": "task.f15.m05.u02.t01",
-                "strength": "RECOMMENDED",
-                "rationale": "Pressupõe a leitura."
-              }
-            ],
-            "referenceIds": [
-              "ref.weston.rulebook.ensaio",
-              "ref.orwell.politics.integral",
-              "ref.haytham.doubts.prefacio"
-            ],
-            "completionCriteria": "Registro no caderno.",
-            "expectedOutcome": "Trabalho fundamentado no texto.",
-            "completionRequires": {
-              "notebookEntryTypes": [
-                "REFLECTION"
-              ]
-            },
-            "competencyIds": [
-              "comp.c15",
-              "comp.c12"
-            ],
-            "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
-          },
-          {
-            "id": "task.f15.m05.u02.t03",
             "type": "INTERPRETATION",
             "title": "Reler um trecho e fazer a ficha analítica",
             "description": "Releitura atenta de um trecho curto da fonte.",
@@ -347,20 +317,20 @@
               "comp.c03",
               "comp.c04"
             ],
-            "sequence": 3,
+            "sequence": 2,
             "reviewStatus": "IN_REVIEW"
           },
           {
-            "id": "task.f15.m05.u02.t04",
+            "id": "task.f15.m05.u02.t03",
             "type": "REFLECTION",
             "title": "Revisão 1: argumento e estrutura",
             "description": "Uma das três revisões obrigatórias do ensaio final.",
             "pedagogicalObjective": "Revisar com foco e registrar.",
-            "instructionsMarkdown": "- Faça o esboço reverso da versão 1 e revise argumento e estrutura.\n- Registre a versão 2 no caderno e anote o que mudou e por quê.",
+            "instructionsMarkdown": "- Faça o esboço reverso da versão 1 e revise argumento e estrutura.\n- Salve a versão 2 no recurso de Ensaios, ligada a esta atividade, e anote o que mudou e por quê.",
             "estimatedMinutes": 300,
             "prerequisites": [
               {
-                "id": "task.f15.m05.u02.t01",
+                "id": "task.f15.m05.u02.t02",
                 "strength": "RECOMMENDED",
                 "rationale": "Pressupõe a etapa anterior."
               }
@@ -368,12 +338,40 @@
             "referenceIds": [
               "ref.weston.rulebook.ensaio"
             ],
-            "completionCriteria": "Versão registrada no caderno com nota de mudanças.",
+            "completionCriteria": "Versão salva no recurso de Ensaios com nota de mudanças.",
             "expectedOutcome": "Versão revisada.",
             "completionRequires": {
-              "notebookEntryTypes": [
-                "NOTE"
-              ]
+              "essay": true
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c15"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m05.u02.t04",
+            "type": "REFLECTION",
+            "title": "Revisão 2: objeções e fontes",
+            "description": "Uma das três revisões obrigatórias do ensaio final.",
+            "pedagogicalObjective": "Revisar com foco e registrar.",
+            "instructionsMarkdown": "- Fortaleça a melhor objeção, responda e confira cada citação e localizador.\n- Salve a versão 3 no recurso de Ensaios, ligada a esta atividade, e anote o que mudou e por quê.",
+            "estimatedMinutes": 300,
+            "prerequisites": [
+              {
+                "id": "task.f15.m05.u02.t03",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a etapa anterior."
+              }
+            ],
+            "referenceIds": [
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Versão salva no recurso de Ensaios com nota de mudanças.",
+            "expectedOutcome": "Versão revisada.",
+            "completionRequires": {
+              "essay": true
             },
             "competencyIds": [
               "comp.c14",
@@ -385,10 +383,10 @@
           {
             "id": "task.f15.m05.u02.t05",
             "type": "REFLECTION",
-            "title": "Revisão 2: objeções e fontes",
+            "title": "Revisão 3: linguagem e coerência",
             "description": "Uma das três revisões obrigatórias do ensaio final.",
             "pedagogicalObjective": "Revisar com foco e registrar.",
-            "instructionsMarkdown": "- Fortaleça a melhor objeção, responda e confira cada citação e localizador.\n- Registre a versão 3 no caderno e anote o que mudou e por quê.",
+            "instructionsMarkdown": "- Revise clareza, repetições e referências; se houver leitura externa, responda a ela.\n- Salve a versão final no recurso de Ensaios, ligada a esta atividade, e anote o que mudou e por quê.\n- O aplicativo confere que há um ensaio ligado, mas não conta as versões: conferir as três é responsabilidade sua.",
             "estimatedMinutes": 300,
             "prerequisites": [
               {
@@ -400,12 +398,10 @@
             "referenceIds": [
               "ref.weston.rulebook.ensaio"
             ],
-            "completionCriteria": "Versão registrada no caderno com nota de mudanças.",
+            "completionCriteria": "Versão salva no recurso de Ensaios com nota de mudanças.",
             "expectedOutcome": "Versão revisada.",
             "completionRequires": {
-              "notebookEntryTypes": [
-                "NOTE"
-              ]
+              "essay": true
             },
             "competencyIds": [
               "comp.c14",
@@ -417,31 +413,33 @@
           {
             "id": "task.f15.m05.u02.t06",
             "type": "REFLECTION",
-            "title": "Revisão 3: linguagem e coerência",
-            "description": "Uma das três revisões obrigatórias do ensaio final.",
-            "pedagogicalObjective": "Revisar com foco e registrar.",
-            "instructionsMarkdown": "- Revise clareza, repetições e referências; se houver leitura externa, responda a ela.\n- Registre a versão final no caderno e anote o que mudou e por quê.",
-            "estimatedMinutes": 300,
+            "title": "Nota sobre o que aprendi a escrever",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva uma nota sobre o que mudou na sua maneira de argumentar.\n- Registre no caderno.",
+            "estimatedMinutes": 60,
             "prerequisites": [
               {
                 "id": "task.f15.m05.u02.t05",
                 "strength": "RECOMMENDED",
-                "rationale": "Pressupõe a etapa anterior."
+                "rationale": "Depois das três revisões."
               }
             ],
             "referenceIds": [
-              "ref.weston.rulebook.ensaio"
+              "ref.weston.rulebook.ensaio",
+              "ref.orwell.politics.integral",
+              "ref.haytham.doubts.prefacio"
             ],
-            "completionCriteria": "Versão registrada no caderno com nota de mudanças.",
-            "expectedOutcome": "Versão revisada.",
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
             "completionRequires": {
               "notebookEntryTypes": [
-                "NOTE"
+                "REFLECTION"
               ]
             },
             "competencyIds": [
-              "comp.c14",
-              "comp.c15"
+              "comp.c15",
+              "comp.c12"
             ],
             "sequence": 6,
             "reviewStatus": "IN_REVIEW"
@@ -456,9 +454,9 @@
             "estimatedMinutes": 60,
             "prerequisites": [
               {
-                "id": "task.f15.m05.u02.t02",
+                "id": "task.f15.m05.u02.t06",
                 "strength": "RECOMMENDED",
-                "rationale": "A avaliação pressupõe o trabalho anterior."
+                "rationale": "A avaliação pressupõe as revisões."
               }
             ],
             "referenceIds": [],

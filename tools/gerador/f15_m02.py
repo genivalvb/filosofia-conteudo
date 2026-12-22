@@ -26,12 +26,12 @@ Cada ficha separa três coisas: **o que o texto diz** (com localizador), **o que
 "Leia os capítulos indicados de Eco.",
 ("RESEARCH","Plano de pesquisa","- Monte o plano para sua pergunta: fontes primárias, dois ou três estudos e calendário.\n- Faça uma ficha de um trecho com localizador.",["c11","c15"]),
 [S("Uma fonte primária, na unidade, é:",["o texto do próprio autor que se estuda","qualquer livro publicado recentemente sobre o tema","o resumo de um manual introdutório confiável","a opinião de um colega que leu a obra"],"Definição.","c11","INTERPRETATION"),
- V("Uma obra classificada como secundária nunca pode servir de fonte primária em outra pesquisa.",False,"A classificação depende da pergunta.","c05","ARGUMENTATION"),
- S("A ficha bem feita separa:",["o que o texto diz, o que se entende e o que se pergunta","o título, o preço e o número de páginas do livro","a biografia do autor e a capa da edição usada","as citações que agradam e as que desagradam"],"Fichamento.","c05","ARGUMENTATION"),
+ V("A mesma obra pode ser fonte secundária numa pesquisa e primária em outra.",True,"A classificação depende da pergunta.","c05","ARGUMENTATION"),
+ S("A ficha bem feita separa:",["o que o texto diz, o que se entende e o que se pergunta","os dados de catálogo da obra e o sumário dos capítulos","a biografia do autor e a capa da edição usada","as citações que agradam e as que desagradam"],"Fichamento.","c05","ARGUMENTATION"),
  S("Ao citar uma obra que você só conhece por outra, deve-se:",["indicar que a conhece indiretamente","citá-la como se a tivesse lido inteira","omitir a fonte intermediária usada","inventar uma página plausível para ela"],"Honestidade.","c13","CRITICAL_ANALYSIS"),
- D("SHORT_ANSWER","Descreva seu plano de pesquisa e justifique a escolha das fontes primárias.",["Enuncia a pergunta.","Lista primárias com razão.","Indica secundárias.","Declara limites de acesso ou edição."],"rub.interpretacao",["c11","c15"]),
- D("TEXT_INTERPRETATION","Faça a ficha de um trecho curto e explique a diferença entre o que ele diz e o que você conclui.",["Localiza o trecho.","Parafraseia fielmente.","Separa a conclusão própria.","Formula uma dúvida."],"rub.interpretacao",["c05","c13"]),
- D("ESSAY","Escreva uma nota que situe sua pergunta em relação a dois estudos, sem substituir a fonte primária.",["Posição de cada estudo.", "Relação com a fonte primária.", "Lugar da sua pergunta."],"rub.ensaio-geral",["c14","c15"])],mins=(450,540))
+ D("SHORT_ANSWER","Descreva seu plano de pesquisa e justifique a escolha das fontes primárias.",["Enuncia a pergunta.","Lista primárias com razão.","Indica secundárias.","Declara limites de acesso ou edição."],"rub.producao-curta",["c11","c15"]),
+ D("TEXT_INTERPRETATION","Faça a ficha de um trecho curto e explique a diferença entre o que ele diz e o que você conclui.",["Localiza o trecho.","Parafraseia fielmente.","Separa a conclusão própria.","Formula uma dúvida."],"rub.producao-curta",["c05","c13"],("INTERPRETATION",)),
+ D("ESSAY","Escreva uma nota que situe sua pergunta em relação a dois estudos, sem substituir a fonte primária.",["Posição de cada estudo.", "Relação com a fonte primária.", "Lugar da sua pergunta."],"rub.producao-curta",["c14","c15"])],mins=(300,600))
 u2=unit(MOD,2,"Citação e honestidade intelectual",3,
 ["Citar, parafrasear e referenciar corretamente.","Reconhecer formas de plágio.","Evitar atribuições não verificadas."],
 r"""### Três modos
@@ -53,15 +53,15 @@ Pergunte se um leitor, com o seu texto nas mãos, consegue distinguir o que é d
  ("parafrase","Paráfrase","Reescrever com as próprias palavras, mantendo a referência.")],
 "Trocar três palavras de uma frase alheia não a torna sua.",
 ["Seu leitor distingue as vozes?","Que referência você não verificou?"],
-["ref.eco.tese.fontes","ref.haytham.doubts.prefacio"],[],None,
+["ref.eco.tese.citacao","ref.haytham.doubts.prefacio"],[],None,
 [("Paráfrase precisa de referência?","Sim."),("O que fazer com referência não verificada?","Marcar como tal ou não usar.")],
-"Releia os capítulos sobre citação de Eco e o prefácio de Ibn al-Haytham.",
+"Leia o capítulo de Eco sobre citação, paráfrase e plágio e releia o prefácio de Ibn al-Haytham.",
 ("LOGIC_EXERCISE","Citar, parafrasear, comentar","- Reescreva um trecho curto nas três formas.\n- Mostre onde o leitor reconhece cada voz.",["c05","c13"]),
-[S("Parafrasear um autor exige:",["referência, mesmo que as palavras sejam suas","nenhuma indicação, pois o texto foi reescrito","aspas em todas as palavras utilizadas","autorização escrita dos herdeiros do autor"],"Regra.","c05","ARGUMENTATION"),
- V("Trocar algumas palavras de uma frase alheia sem referência continua sendo plágio.",True,"Ideia alheia apresentada como própria.","c13","CRITICAL_ANALYSIS"),
+[S("Parafrasear um autor exige:",["referência, mesmo que as palavras sejam suas","nenhuma indicação, pois o texto foi reescrito","aspas em todas as palavras utilizadas","referência apenas quando a ideia for polêmica"],"Regra.","c13","KNOWLEDGE"),
+ V("Trocar algumas palavras de uma frase alheia basta para dispensar a referência.",False,"A ideia continua sendo alheia.","c13","CRITICAL_ANALYSIS"),
  S("Uma referência não verificada deve ser:",["marcada como não verificada ou deixada de fora","completada com o ano e a página mais prováveis","repetida em várias partes para parecer sólida","atribuída a um autor mais conhecido do tema"],"Honestidade.","c13","CRITICAL_ANALYSIS"),
  S("Declarar o apoio de um programa na escrita:",["não transfere a responsabilidade de conferir o texto","dispensa conferir as referências indicadas","torna o texto automaticamente plagiado","substitui o argumento do autor do ensaio"],"Responsabilidade.","c12","INTERPRETATION"),
- D("SHORT_ANSWER","Explique com um exemplo seu a diferença entre citação, paráfrase e comentário.",["Exemplo de citação com localizador.","Paráfrase fiel.","Comentário reconhecível.","Indica a fronteira."],"rub.interpretacao",["c05","c13"]),
- D("ARGUMENT_CONSTRUCTION","Argumente por que a honestidade intelectual importa para a validade de uma discussão filosófica.",["Tese.","Razão ligada à verificabilidade.","Objeção.","Resposta."],"rub.argumento",["c12","c15"]),
- D("ESSAY","Revise um parágrafo seu, marcando o que é citação, paráfrase e juízo próprio.",["Parágrafo revisado.", "Três vozes identificadas.", "Referências conferíveis."],"rub.ensaio-geral",["c14","c15"])],mins=(450,540))
+ D("SHORT_ANSWER","Explique com um exemplo seu a diferença entre citação, paráfrase e comentário.",["Exemplo de citação com localizador.","Paráfrase fiel.","Comentário reconhecível.","Indica a fronteira."],"rub.producao-curta",["c05","c13"]),
+ D("ARGUMENT_CONSTRUCTION","Argumente por que a honestidade intelectual importa para a validade de uma discussão filosófica.",["Tese.","Razão ligada à verificabilidade.","Objeção.","Resposta."],"rub.argumento",["c12","c15"],("ARGUMENTATION","INTELLECTUAL_PRODUCTION")),
+ D("ESSAY","Revise um parágrafo seu, marcando o que é citação, paráfrase e juízo próprio.",["Parágrafo revisado.", "Três vozes identificadas.", "Referências conferíveis."],"rub.producao-curta",["c14","c15"])],mins=(300,600))
 module(2,"Pesquisa, fontes e citação","Pesquisar, fichar e citar com honestidade.",[u1,u2])

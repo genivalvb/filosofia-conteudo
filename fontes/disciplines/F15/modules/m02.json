@@ -11,7 +11,7 @@
         "id": "unit.f15.m02.u01",
         "title": "Fontes primárias e secundárias",
         "level": 3,
-        "estimatedMinutes": 1100,
+        "estimatedMinutes": 1010,
         "learningObjectives": [
           "Distinguir fonte primária e secundária.",
           "Montar um plano de pesquisa.",
@@ -72,7 +72,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Leia os capítulos indicados de Eco.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 450,
+            "estimatedMinutes": 300,
             "prerequisites": [],
             "referenceIds": [
               "ref.eco.tese.fontes"
@@ -98,7 +98,7 @@
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
             "instructionsMarkdown": "- Monte o plano para sua pergunta: fontes primárias, dois ou três estudos e calendário.\n- Faça uma ficha de um trecho com localizador.\n- Registre no caderno.",
-            "estimatedMinutes": 540,
+            "estimatedMinutes": 600,
             "prerequisites": [
               {
                 "id": "task.f15.m02.u01.t01",
@@ -189,7 +189,7 @@
         "id": "unit.f15.m02.u02",
         "title": "Citação e honestidade intelectual",
         "level": 3,
-        "estimatedMinutes": 1100,
+        "estimatedMinutes": 1010,
         "learningObjectives": [
           "Citar, parafrasear e referenciar corretamente.",
           "Reconhecer formas de plágio.",
@@ -215,7 +215,7 @@
         ],
         "referenceLinks": [
           {
-            "referenceId": "ref.eco.tese.fontes",
+            "referenceId": "ref.eco.tese.citacao",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -249,11 +249,11 @@
             "title": "Ler a fonte: Citação e honestidade intelectual",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Releia os capítulos sobre citação de Eco e o prefácio de Ibn al-Haytham.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 450,
+            "instructionsMarkdown": "- Leia o capítulo de Eco sobre citação, paráfrase e plágio e releia o prefácio de Ibn al-Haytham.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 300,
             "prerequisites": [],
             "referenceIds": [
-              "ref.eco.tese.fontes",
+              "ref.eco.tese.citacao",
               "ref.haytham.doubts.prefacio"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
@@ -277,7 +277,7 @@
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
             "instructionsMarkdown": "- Reescreva um trecho curto nas três formas.\n- Mostre onde o leitor reconhece cada voz.\n- Registre no caderno.",
-            "estimatedMinutes": 540,
+            "estimatedMinutes": 600,
             "prerequisites": [
               {
                 "id": "task.f15.m02.u02.t01",
@@ -286,7 +286,7 @@
               }
             ],
             "referenceIds": [
-              "ref.eco.tese.fontes",
+              "ref.eco.tese.citacao",
               "ref.haytham.doubts.prefacio"
             ],
             "completionCriteria": "Registro no caderno.",
@@ -319,7 +319,7 @@
               }
             ],
             "referenceIds": [
-              "ref.eco.tese.fontes",
+              "ref.eco.tese.citacao",
               "ref.haytham.doubts.prefacio"
             ],
             "completionCriteria": "Ficha registrada com localizador.",

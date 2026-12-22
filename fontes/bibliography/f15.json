@@ -92,6 +92,21 @@
       "tradition": "Argumentação",
       "region": "EUR",
       "period": "Século XX"
+    },
+    {
+      "id": "book.montaigne.ensaios",
+      "authors": [
+        "Michel de Montaigne"
+      ],
+      "titlePt": "Ensaios",
+      "titleOriginal": "Essais",
+      "originalLanguage": "francês",
+      "originalDate": "1580",
+      "workType": "ENSAIO",
+      "sourceType": "PRIMARY",
+      "tradition": "Humanismo",
+      "region": "EUR",
+      "period": "Renascimento"
     }
   ],
   "editions": [],
@@ -138,7 +153,7 @@
     {
       "id": "ref.eco.tese.fontes",
       "bookId": "book.eco.tese",
-      "locator": "capítulos sobre pesquisa de material, fontes e fichamento; a localizar em edição",
+      "locator": "capítulos III e IV (procura do material; plano de trabalho e fichamento), numeração a conferir em edição",
       "sourceType": "SECONDARY",
       "verification": {
         "status": "PARTIAL",
@@ -151,7 +166,7 @@
     {
       "id": "ref.booth.craft.perguntas",
       "bookId": "book.booth.craft",
-      "locator": "partes sobre perguntas, problemas, teses e argumentos",
+      "locator": "partes II e III (perguntas e problemas; tese e argumento), numeração a conferir em edição",
       "sourceType": "SECONDARY",
       "verification": {
         "status": "PARTIAL",
@@ -164,7 +179,33 @@
     {
       "id": "ref.weston.rulebook.ensaio",
       "bookId": "book.weston.rulebook",
-      "locator": "capítulos sobre o ensaio argumentativo; a localizar em edição",
+      "locator": "capítulos sobre a redação do ensaio argumentativo (creio serem os capítulos VII a IX), a conferir em edição",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F15 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.montaigne.ensaios.seletos",
+      "bookId": "book.montaigne.ensaios",
+      "locator": "ensaios escolhidos, por exemplo III.2 (\"Do arrependimento\"), numeração a conferir em edição",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F15 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.eco.tese.citacao",
+      "bookId": "book.eco.tese",
+      "locator": "capítulo sobre a redação: citações, paráfrase e plágio (creio ser o capítulo V; conferir em edição)",
       "sourceType": "SECONDARY",
       "verification": {
         "status": "PARTIAL",
