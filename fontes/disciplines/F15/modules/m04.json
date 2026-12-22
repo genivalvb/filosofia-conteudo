@@ -1,0 +1,370 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f15.m04",
+    "title": "Revisão, clareza e autoavaliação",
+    "description": "Revisar, reescrever e avaliar.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f15.m04.u01",
+        "title": "Revisão de estrutura e de argumento",
+        "level": 3,
+        "estimatedMinutes": 1100,
+        "learningObjectives": [
+          "Distinguir revisar de corrigir.",
+          "Fazer o esboço reverso.",
+          "Testar cada premissa."
+        ],
+        "theoryMarkdown": "### Revisar não é corrigir\n\n**Corrigir** ajusta ortografia e pontuação. **Revisar** reexamina o que o texto faz: a tese ainda é a mesma? o argumento a sustenta? algo sobra ou falta?\n\n### O esboço reverso\n\nDepois de escrever, resuma cada parágrafo em uma frase e leia só essas frases. O que sobrar de plano é o plano real. Repetições, saltos e parágrafos sem função aparecem logo.\n\n### O leitor hostil\n\nReleia como quem discorda: onde pararia e por quê? Cada premissa merece a pergunta: que razão dou? O prefácio de Ibn al-Haytham às *Dúvidas sobre Ptolomeu* recomenda ser crítico também do que se escreve, e não só dos autores lidos.\n\n### Intervalo\n\nA distância ajuda: reler no dia seguinte permite ver o que o texto diz, e não o que se quis dizer. Guarde cada versão numerada e anote, em poucas linhas, o que mudou e por quê; é a evidência de que houve revisão, não só de que houve retoque.",
+        "concepts": [
+          {
+            "id": "concept.f15.esboco-reverso",
+            "term": "Esboço reverso",
+            "definitionMarkdown": "Resumir cada parágrafo para ver o plano real."
+          },
+          {
+            "id": "concept.f15.versao",
+            "term": "Versão registrada",
+            "definitionMarkdown": "Cópia numerada com nota sobre mudanças."
+          }
+        ],
+        "examplesMarkdown": "Um parágrafo que não consegue ser resumido numa frase provavelmente tem duas ideias ou nenhuma.",
+        "reflectionQuestions": [
+          "Sua tese mudou durante a escrita?",
+          "Que parágrafo pode sair?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.haytham.doubts.prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.weston.rulebook.ensaio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m04.u01.01",
+            "promptMarkdown": "Revisar e corrigir diferem como?",
+            "answerHintMarkdown": "Revisar reexamina o argumento."
+          },
+          {
+            "id": "rp.f15.m04.u01.02",
+            "promptMarkdown": "Que faz o esboço reverso?",
+            "answerHintMarkdown": "Mostra o plano real."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Revisão de estrutura e de argumento",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Releia o prefácio das Dúvidas e os capítulos de Weston.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.haytham.doubts.prefacio",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m04.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Esboço reverso",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique o esboço reverso a um texto seu.\n- Liste três mudanças de estrutura ou argumento.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.haytham.doubts.prefacio",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.haytham.doubts.prefacio",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m04.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f15.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f15.m04.u02",
+        "title": "Clareza de linguagem e autoavaliação por rubrica",
+        "level": 3,
+        "estimatedMinutes": 1100,
+        "learningObjectives": [
+          "Escrever com clareza.",
+          "Usar a rubrica de ensaio para avaliar o próprio texto.",
+          "Reconhecer os limites da autoavaliação."
+        ],
+        "theoryMarkdown": "### Clareza\n\nGeorge Orwell, em *A política e a língua inglesa* (1946), critica metáforas gastas, palavras pretensiosas e construções vagas que dispensam pensar. As recomendações valem com adaptação: prefira a palavra precisa à ornamental e a frase que diz quem faz o quê. Clareza não é simplificar o problema; é não esconder o que se afirma.\n\n### A rubrica\n\nA rubrica geral de ensaio do curso avalia critérios como tese, argumento, uso de fontes e objeções, em quatro níveis. Aplique-a **citando trechos do seu texto** como evidência de cada nível, e não por impressão geral.\n\n### Limites\n\nA autoavaliação é útil para revisar, mas tem vieses: conhecemos a intenção e lemos o que quisemos dizer. Por isso o curso recomenda, no ensaio final, um **avaliador externo**, sem torná-lo obrigatório. Se houver um leitor, peça que reconstrua a sua tese antes de opinar; a diferença entre o que ele reconstrói e o que você pretendia é informação valiosa.",
+        "concepts": [
+          {
+            "id": "concept.f15.clareza",
+            "term": "Clareza",
+            "definitionMarkdown": "Dizer o que se afirma sem esconder o pensamento."
+          },
+          {
+            "id": "concept.f15.rubrica",
+            "term": "Rubrica",
+            "definitionMarkdown": "Critérios e níveis que descrevem a qualidade."
+          }
+        ],
+        "examplesMarkdown": "«A problemática da questão em tela» pode significar apenas «a questão».",
+        "reflectionQuestions": [
+          "Que frase sua não diz quem faz o quê?",
+          "Que evidência mostra o nível que você se atribui?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.orwell.politics.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.weston.rulebook.ensaio",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m04.u02.01",
+            "promptMarkdown": "O que Orwell critica?",
+            "answerHintMarkdown": "Vagueza, clichês e pretensão."
+          },
+          {
+            "id": "rp.f15.m04.u02.02",
+            "promptMarkdown": "Qual é o risco da autoavaliação?",
+            "answerHintMarkdown": "Ler a intenção no lugar do texto."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Clareza de linguagem e autoavaliação por rubrica",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o ensaio de Orwell.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.orwell.politics.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m04.u02.t02",
+            "type": "REFLECTION",
+            "title": "Avaliar pela rubrica",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique a rubrica de ensaio a um texto seu, citando evidência para cada critério.\n- Diga o que um leitor externo poderia ver que você não vê.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.orwell.politics.integral",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c15"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.orwell.politics.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m04.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f15.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

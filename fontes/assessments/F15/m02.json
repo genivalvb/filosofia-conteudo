@@ -1,0 +1,428 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f15",
+  "assessments": [
+    {
+      "id": "asmt.f15.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m02.u01"
+      },
+      "title": "Avaliação — Fontes primárias e secundárias",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma fonte primária, na unidade, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a opinião de um colega que leu a obra"
+            },
+            {
+              "id": "b",
+              "text": "qualquer livro publicado recentemente sobre o tema"
+            },
+            {
+              "id": "c",
+              "text": "o resumo de um manual introdutório confiável"
+            },
+            {
+              "id": "d",
+              "text": "o texto do próprio autor que se estuda"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Definição.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma obra classificada como secundária nunca pode servir de fonte primária em outra pesquisa.",
+          "answerKey": false,
+          "explanationMarkdown": "A classificação depende da pergunta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A ficha bem feita separa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a biografia do autor e a capa da edição usada"
+            },
+            {
+              "id": "b",
+              "text": "o título, o preço, o formato e o número de páginas do livro"
+            },
+            {
+              "id": "c",
+              "text": "as citações que agradam e as que desagradam"
+            },
+            {
+              "id": "d",
+              "text": "o que o texto diz, o que se entende e o que se pergunta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Fichamento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao citar uma obra que você só conhece por outra, deve-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "inventar uma página plausível para ela"
+            },
+            {
+              "id": "b",
+              "text": "citá-la como se a tivesse lido inteira"
+            },
+            {
+              "id": "c",
+              "text": "omitir a fonte intermediária usada"
+            },
+            {
+              "id": "d",
+              "text": "indicar que a conhece indiretamente"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.005",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Descreva seu plano de pesquisa e justifique a escolha das fontes primárias.",
+          "expectedPoints": [
+            "Enuncia a pergunta.",
+            "Lista primárias com razão.",
+            "Indica secundárias.",
+            "Declara limites de acesso ou edição."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c11",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Faça a ficha de um trecho curto e explique a diferença entre o que ele diz e o que você conclui.",
+          "expectedPoints": [
+            "Localiza o trecho.",
+            "Parafraseia fielmente.",
+            "Separa a conclusão própria.",
+            "Formula uma dúvida."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Escreva uma nota que situe sua pergunta em relação a dois estudos, sem substituir a fonte primária.",
+          "expectedPoints": [
+            "Posição de cada estudo.",
+            "Relação com a fonte primária.",
+            "Lugar da sua pergunta."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f15.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m02.u02"
+      },
+      "title": "Avaliação — Citação e honestidade intelectual",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Parafrasear um autor exige:",
+          "options": [
+            {
+              "id": "a",
+              "text": "autorização escrita dos herdeiros do autor"
+            },
+            {
+              "id": "b",
+              "text": "aspas em todas as palavras utilizadas"
+            },
+            {
+              "id": "c",
+              "text": "nenhuma indicação, pois o texto foi reescrito"
+            },
+            {
+              "id": "d",
+              "text": "referência, mesmo que as palavras sejam suas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Regra.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Trocar algumas palavras de uma frase alheia sem referência continua sendo plágio.",
+          "answerKey": true,
+          "explanationMarkdown": "Ideia alheia apresentada como própria.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma referência não verificada deve ser:",
+          "options": [
+            {
+              "id": "a",
+              "text": "repetida em várias partes para parecer sólida"
+            },
+            {
+              "id": "b",
+              "text": "completada com o ano e a página mais prováveis"
+            },
+            {
+              "id": "c",
+              "text": "marcada como não verificada ou deixada de fora"
+            },
+            {
+              "id": "d",
+              "text": "atribuída a um autor mais conhecido do tema"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Declarar o apoio de um programa na escrita:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa conferir as referências que ele indicar no texto"
+            },
+            {
+              "id": "b",
+              "text": "torna o texto automaticamente plagiado"
+            },
+            {
+              "id": "c",
+              "text": "não transfere a responsabilidade de conferir o texto"
+            },
+            {
+              "id": "d",
+              "text": "substitui o argumento do autor do ensaio"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Responsabilidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.005",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Explique com um exemplo seu a diferença entre citação, paráfrase e comentário.",
+          "expectedPoints": [
+            "Exemplo de citação com localizador.",
+            "Paráfrase fiel.",
+            "Comentário reconhecível.",
+            "Indica a fronteira."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Argumente por que a honestidade intelectual importa para a validade de uma discussão filosófica.",
+          "expectedPoints": [
+            "Tese.",
+            "Razão ligada à verificabilidade.",
+            "Objeção.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c12",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Revise um parágrafo seu, marcando o que é citação, paráfrase e juízo próprio.",
+          "expectedPoints": [
+            "Parágrafo revisado.",
+            "Três vozes identificadas.",
+            "Referências conferíveis."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

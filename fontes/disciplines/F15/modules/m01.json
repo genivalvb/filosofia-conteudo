@@ -1,0 +1,372 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f15.m01",
+    "title": "Problema, pergunta e tese",
+    "description": "Do tema à tese defensável.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f15.m01.u01",
+        "title": "Do tema ao problema",
+        "level": 3,
+        "estimatedMinutes": 1100,
+        "learningObjectives": [
+          "Distinguir tema, pergunta e problema.",
+          "Formular uma pergunta que admita respostas opostas.",
+          "Justificar por que a pergunta importa."
+        ],
+        "theoryMarkdown": "### Tema não é problema\n\n«Justiça» é um tema. «O que a justiça exige quando dois direitos colidem?» é uma pergunta. Um **problema** filosófico aparece quando há razões em favor de respostas incompatíveis, e nenhuma se impõe sem argumento. Um bom problema permite discordância informada.\n\n### Como afunilar\n\nTrês movimentos ajudam: **delimitar** os conceitos, escolhendo em que sentido serão usados; **situar** quem já respondeu, com localizador; e **declarar o que está em jogo**, isto é, o que muda se uma resposta for verdadeira. Os autores de *A arte da pesquisa* sugerem a fórmula: estou estudando X porque quero saber Y, para que o leitor compreenda Z.\n\n### Perguntas ruins\n\nHá perguntas que se resolvem por consulta a um fato, perguntas que já contêm a resposta e perguntas tão amplas que nada as delimita. Distinguir esses casos economiza esforço. Na *Suma teológica* de Tomás, cada artigo começa por uma pergunta delimitada, seguida de objeções antes da resposta: a forma obriga a reconhecer a disputa antes de decidir.",
+        "concepts": [
+          {
+            "id": "concept.f15.problema",
+            "term": "Problema filosófico",
+            "definitionMarkdown": "Questão com razões sérias para respostas incompatíveis."
+          },
+          {
+            "id": "concept.f15.delimitacao",
+            "term": "Delimitação",
+            "definitionMarkdown": "Escolha explícita do sentido dos conceitos e do alcance."
+          }
+        ],
+        "examplesMarkdown": "De «liberdade» passa-se a «uma escolha determinada por causas pode ser livre?».",
+        "reflectionQuestions": [
+          "Sua pergunta admite respostas opostas?",
+          "O que muda se a resposta for sim?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.booth.craft.perguntas",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.tomas.st.1-2-3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m01.u01.01",
+            "promptMarkdown": "Tema, pergunta e problema diferem como?",
+            "answerHintMarkdown": "Problema tem razões opostas em disputa."
+          },
+          {
+            "id": "rp.f15.m01.u01.02",
+            "promptMarkdown": "Que três movimentos afunilam?",
+            "answerHintMarkdown": "Delimitar, situar e declarar o que está em jogo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Do tema ao problema",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os trechos sobre perguntas e problemas de Booth e o artigo 3 da questão 2 de Tomás.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.booth.craft.perguntas",
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m01.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Três perguntas e uma escolhida",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva três perguntas sobre um tema que lhe interesse.\n- Escolha uma, delimite os conceitos e diga o que está em jogo.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.booth.craft.perguntas",
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c11",
+              "comp.c15"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.booth.craft.perguntas",
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m01.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f15.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f15.m01.u02",
+        "title": "Da pergunta à tese",
+        "level": 3,
+        "estimatedMinutes": 1100,
+        "learningObjectives": [
+          "Formular uma tese discutível e precisa.",
+          "Explicitar premissas e o que as sustenta.",
+          "Antecipar o que refutaria a tese."
+        ],
+        "theoryMarkdown": "### A tese\n\nUma **tese** é uma resposta que se pode defender e atacar. «A liberdade é importante» não é tese: ninguém a contesta de modo interessante. «A responsabilidade moral não exige que a ação tenha podido ser outra» é: diz o que afirma e o que nega.\n\n### Precisão\n\nQuantificadores e modalidades mudam tudo. «Todo», «em geral», «pode», «deve»: cada um pede uma defesa de força diferente. Prefira uma tese modesta bem sustentada a uma ambiciosa que desmorona.\n\n### Premissas\n\nEscreva as premissas uma a uma e pergunte, a cada qual: por que alguém a aceitaria? Onde estaria o ponto fraco? A tradição do **Nyāya** organizava o argumento em cinco membros (tese, razão, exemplo, aplicação e conclusão), mostrando que a razão precisa de um caso que a ligue à tese.\n\n### A prova do contrário\n\nPergunte o que, se fosse verdadeiro, derrubaria a sua resposta. Se nada a derrubaria, ela talvez não diga coisa alguma. Essa pergunta orienta a escolha da melhor objeção, que será o centro do ensaio.",
+        "concepts": [
+          {
+            "id": "concept.f15.tese",
+            "term": "Tese",
+            "definitionMarkdown": "Resposta precisa, discutível e defensável."
+          },
+          {
+            "id": "concept.f15.premissa",
+            "term": "Premissa",
+            "definitionMarkdown": "Razão declarada que sustenta a conclusão."
+          }
+        ],
+        "examplesMarkdown": "«Às vezes mentir é permitido» é tese quando diz quando e por quê.",
+        "reflectionQuestions": [
+          "Que palavra de sua tese é a mais arriscada?",
+          "O que a derrubaria?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nyaya.sutra.1-1-32",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.weston.rulebook.ensaio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m01.u02.01",
+            "promptMarkdown": "O que distingue tese de opinião geral?",
+            "answerHintMarkdown": "Ela afirma e nega algo discutível."
+          },
+          {
+            "id": "rp.f15.m01.u02.02",
+            "promptMarkdown": "Que membros tem o argumento no Nyāya?",
+            "answerHintMarkdown": "Tese, razão, exemplo, aplicação e conclusão."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Da pergunta à tese",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o sūtra indicado do Nyāya e os capítulos de Weston sobre ensaio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1-32",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m01.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Tese em premissas",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva sua tese e três premissas.\n- Marque a mais fraca e o que a derrubaria.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1-32",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c11"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1-32",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m01.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f15.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

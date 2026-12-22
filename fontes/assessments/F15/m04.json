@@ -1,0 +1,428 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f15",
+  "assessments": [
+    {
+      "id": "asmt.f15.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m04.u01"
+      },
+      "title": "Avaliação — Revisão de estrutura e de argumento",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Revisar um ensaio, na unidade, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "acrescentar mais citações no final do texto"
+            },
+            {
+              "id": "b",
+              "text": "trocar apenas a fonte e o espaçamento"
+            },
+            {
+              "id": "c",
+              "text": "corrigir somente os erros de ortografia"
+            },
+            {
+              "id": "d",
+              "text": "reexaminar tese e argumento do texto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Distinção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O esboço reverso é o plano escrito antes do texto e nunca consultado depois.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele é feito depois de escrever, para ver o plano real.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Guardar versões numeradas serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "impedir que se volte a mudar o texto"
+            },
+            {
+              "id": "b",
+              "text": "esconder os erros das primeiras tentativas"
+            },
+            {
+              "id": "c",
+              "text": "mostrar o que mudou e por quê"
+            },
+            {
+              "id": "d",
+              "text": "aumentar o número de páginas entregues"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Evidência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ler como leitor hostil significa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "atacar o autor sem examinar as razões dadas"
+            },
+            {
+              "id": "b",
+              "text": "procurar onde alguém que discorda pararia"
+            },
+            {
+              "id": "c",
+              "text": "ler depressa para não perder a confiança"
+            },
+            {
+              "id": "d",
+              "text": "aceitar cada premissa sem perguntar o porquê"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.005",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Descreva uma mudança de argumento que você faria num texto seu e por quê.",
+          "expectedPoints": [
+            "Identifica o texto.",
+            "Diz o defeito.",
+            "Propõe a mudança.",
+            "Explica o efeito no argumento."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua o argumento principal de um texto seu e indique a premissa que você revisaria.",
+          "expectedPoints": [
+            "Premissas.",
+            "Conclusão.",
+            "Premissa fraca com razão.",
+            "Proposta de reforço."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Entregue o esboço reverso de um texto seu e a versão reestruturada de dois parágrafos.",
+          "expectedPoints": [
+            "Frase por parágrafo.",
+            "Problema identificado.",
+            "Parágrafos revisados."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f15.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m04.u02"
+      },
+      "title": "Avaliação — Clareza de linguagem e autoavaliação por rubrica",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m04.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Orwell critica sobretudo a linguagem que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "explica os termos técnicos no momento em que aparecem"
+            },
+            {
+              "id": "b",
+              "text": "declara com precisão quem faz o quê"
+            },
+            {
+              "id": "c",
+              "text": "encobre o que se pensa com vagueza e clichê"
+            },
+            {
+              "id": "d",
+              "text": "usa frases curtas e palavras concretas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ensaio de 1946.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A autoavaliação deve se apoiar em trechos do próprio texto como evidência.",
+          "answerKey": true,
+          "explanationMarkdown": "Uso da rubrica.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um limite da autoavaliação é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o autor desconhece o próprio argumento"
+            },
+            {
+              "id": "b",
+              "text": "lemos facilmente o que quisemos dizer"
+            },
+            {
+              "id": "c",
+              "text": "rubricas só servem para textos de outros"
+            },
+            {
+              "id": "d",
+              "text": "ela nunca pode ser registrada por escrito"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Viés.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O avaliador externo, no curso, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "proibido, por desfigurar o trabalho original do autor"
+            },
+            {
+              "id": "b",
+              "text": "obrigatório para toda unidade da disciplina"
+            },
+            {
+              "id": "c",
+              "text": "necessário apenas para questões objetivas"
+            },
+            {
+              "id": "d",
+              "text": "recomendado no ensaio final, sem ser obrigatório"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "ADR-021.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.005",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Reescreva um parágrafo obscuro e explique as mudanças.",
+          "expectedPoints": [
+            "Original.",
+            "Versão clara.",
+            "Razões das mudanças.",
+            "Nada de conteúdo perdido."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Aplique a rubrica de ensaio a um trecho seu, com evidência para cada critério.",
+          "expectedPoints": [
+            "Cita trecho.",
+            "Julga cada critério.",
+            "Indica nível.",
+            "Diz o que melhorar."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Reescreva a conclusão de um texto seu para dizer com clareza o que ficou provado e o que ficou aberto.",
+          "expectedPoints": [
+            "O que se ganhou.",
+            "O que ficou aberto.",
+            "Linguagem precisa."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

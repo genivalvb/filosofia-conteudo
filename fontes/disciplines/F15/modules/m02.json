@@ -1,0 +1,370 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f15.m02",
+    "title": "Pesquisa, fontes e citação",
+    "description": "Pesquisar, fichar e citar com honestidade.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f15.m02.u01",
+        "title": "Fontes primárias e secundárias",
+        "level": 3,
+        "estimatedMinutes": 1100,
+        "learningObjectives": [
+          "Distinguir fonte primária e secundária.",
+          "Montar um plano de pesquisa.",
+          "Fichar uma fonte com localizador."
+        ],
+        "theoryMarkdown": "### Primária e secundária\n\nA **fonte primária** é o texto do autor que se estuda; a **secundária** o comenta. A mesma obra pode ser primária numa pesquisa e secundária noutra: o que importa é a relação com a pergunta. A secundária ajuda a localizar o debate, mas não substitui a leitura do autor.\n\n### Tradução e edição\n\nRegistre a edição e o tradutor que você usa. Termos de peso mudam de tradução para tradução; quando um argumento depende deles, compare ao menos duas ou diga que só consultou uma.\n\n### O plano\n\nUm plano de pesquisa tem a pergunta, as fontes primárias indispensáveis, um pequeno número de estudos, e um calendário. Umberto Eco, em *Como se faz uma tese*, insiste em fichas com indicação precisa de onde veio cada ideia; o que se perde sem isso é a possibilidade de verificar.\n\n### Fichamento\n\nCada ficha separa três coisas: **o que o texto diz** (com localizador), **o que você entende** e **o que você pergunta**. Misturá-las é a origem de muitas atribuições erradas. Uma obra que você não leu não deve ser citada como lida: indique que a conhece por outra.",
+        "concepts": [
+          {
+            "id": "concept.f15.primaria",
+            "term": "Fonte primária",
+            "definitionMarkdown": "Texto do autor estudado."
+          },
+          {
+            "id": "concept.f15.ficha",
+            "term": "Ficha",
+            "definitionMarkdown": "Registro que separa texto, entendimento e pergunta."
+          }
+        ],
+        "examplesMarkdown": "Citar Platão a partir de um manual não é o mesmo que citar Platão.",
+        "reflectionQuestions": [
+          "Que edição você usa?",
+          "O que é seu e o que é do autor na sua ficha?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.eco.tese.fontes",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.haytham.doubts.prefacio",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m02.u01.01",
+            "promptMarkdown": "Primária e secundária dependem de quê?",
+            "answerHintMarkdown": "Da relação com a pergunta."
+          },
+          {
+            "id": "rp.f15.m02.u01.02",
+            "promptMarkdown": "Três partes da ficha?",
+            "answerHintMarkdown": "Texto, entendimento e pergunta."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Fontes primárias e secundárias",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos indicados de Eco.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.eco.tese.fontes"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m02.u01.t02",
+            "type": "RESEARCH",
+            "title": "Plano de pesquisa",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Monte o plano para sua pergunta: fontes primárias, dois ou três estudos e calendário.\n- Faça uma ficha de um trecho com localizador.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.eco.tese.fontes",
+              "ref.haytham.doubts.prefacio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c11",
+              "comp.c15"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.eco.tese.fontes"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m02.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f15.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f15.m02.u02",
+        "title": "Citação e honestidade intelectual",
+        "level": 3,
+        "estimatedMinutes": 1100,
+        "learningObjectives": [
+          "Citar, parafrasear e referenciar corretamente.",
+          "Reconhecer formas de plágio.",
+          "Evitar atribuições não verificadas."
+        ],
+        "theoryMarkdown": "### Três modos\n\n**Citar** é transcrever, com aspas e localizador. **Parafrasear** é dizer com as próprias palavras, também com referência. **Comentar** é acrescentar o seu juízo, que deve ser reconhecível como seu.\n\n### Plágio\n\nApresentar como próprias palavras ou ideias alheias é **plágio**, mesmo quando se trocam algumas palavras. Também é falta inventar referências, atribuir a um autor o que ele não escreveu, ou citar fora de contexto de modo a inverter o sentido. Referência não verificada deve ser marcada como tal ou não usada.\n\n### Ferramentas e apoio\n\nQuando um texto recebe ajuda de outra pessoa ou de um programa, convém declarar o que foi usado e conferir cada afirmação e cada referência: a responsabilidade é de quem assina.\n\n### Critério\n\nPergunte se um leitor, com o seu texto nas mãos, consegue distinguir o que é do autor, o que é de um comentador e o que é seu, e se consegue **verificar** cada passagem. Se não consegue, o texto ainda não está pronto. A crítica das autoridades, como no prefácio de Ibn al-Haytham, começa por saber o que elas disseram.",
+        "concepts": [
+          {
+            "id": "concept.f15.plagio",
+            "term": "Plágio",
+            "definitionMarkdown": "Apresentar como próprio o que é de outrem."
+          },
+          {
+            "id": "concept.f15.parafrase",
+            "term": "Paráfrase",
+            "definitionMarkdown": "Reescrever com as próprias palavras, mantendo a referência."
+          }
+        ],
+        "examplesMarkdown": "Trocar três palavras de uma frase alheia não a torna sua.",
+        "reflectionQuestions": [
+          "Seu leitor distingue as vozes?",
+          "Que referência você não verificou?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.eco.tese.fontes",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.haytham.doubts.prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m02.u02.01",
+            "promptMarkdown": "Paráfrase precisa de referência?",
+            "answerHintMarkdown": "Sim."
+          },
+          {
+            "id": "rp.f15.m02.u02.02",
+            "promptMarkdown": "O que fazer com referência não verificada?",
+            "answerHintMarkdown": "Marcar como tal ou não usar."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Citação e honestidade intelectual",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Releia os capítulos sobre citação de Eco e o prefácio de Ibn al-Haytham.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.eco.tese.fontes",
+              "ref.haytham.doubts.prefacio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m02.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Citar, parafrasear, comentar",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Reescreva um trecho curto nas três formas.\n- Mostre onde o leitor reconhece cada voz.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.eco.tese.fontes",
+              "ref.haytham.doubts.prefacio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.eco.tese.fontes",
+              "ref.haytham.doubts.prefacio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m02.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f15.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f15",
+  "assessments": [
+    {
+      "id": "asmt.f15.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f15"
+      },
+      "title": "Avaliação final — Produção Filosófica",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva as respostas discursivas; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual destes é um problema filosófico, e não só um tema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A liberdade na história do pensamento"
+            },
+            {
+              "id": "b",
+              "text": "Uma ação determinada por causas pode ser livre?"
+            },
+            {
+              "id": "c",
+              "text": "Liberdade, moral e sociedade em geral"
+            },
+            {
+              "id": "d",
+              "text": "Grandes autores que escreveram sobre a liberdade ao longo da história"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pergunta com respostas opostas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma boa tese é a que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas anuncia o assunto"
+            },
+            {
+              "id": "b",
+              "text": "ninguém contesta de modo algum, por ser evidente a todos"
+            },
+            {
+              "id": "c",
+              "text": "repete a opinião da maioria"
+            },
+            {
+              "id": "d",
+              "text": "afirma e nega algo que se pode discutir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Discutível.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No artigo de Tomás, as objeções aparecem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "somente nas notas do editor"
+            },
+            {
+              "id": "b",
+              "text": "antes da resposta, apresentando a disputa"
+            },
+            {
+              "id": "c",
+              "text": "em nenhuma parte do texto"
+            },
+            {
+              "id": "d",
+              "text": "só depois que a conclusão final já foi apresentada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Estrutura.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A paráfrase de um autor:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa referência por usar palavras suas"
+            },
+            {
+              "id": "b",
+              "text": "precisa de referência mesmo sem aspas"
+            },
+            {
+              "id": "c",
+              "text": "só vale em textos sem argumentos"
+            },
+            {
+              "id": "d",
+              "text": "é sempre plágio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma fonte que só se conhece por um comentador deve ser:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apresentada como se tivesse sido lida por inteiro"
+            },
+            {
+              "id": "b",
+              "text": "omitida do texto e da lista"
+            },
+            {
+              "id": "c",
+              "text": "completada com páginas prováveis"
+            },
+            {
+              "id": "d",
+              "text": "indicada como citada indiretamente"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A melhor objeção é aquela que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignora as premissas da tese"
+            },
+            {
+              "id": "b",
+              "text": "o opositor reconheceria como sua"
+            },
+            {
+              "id": "c",
+              "text": "atribui ao adversário um erro óbvio"
+            },
+            {
+              "id": "d",
+              "text": "se vence com uma só frase"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Critério.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Restringir a tese diante de uma objeção:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não muda em nada aquilo que o texto afirma"
+            },
+            {
+              "id": "b",
+              "text": "pode ser uma resposta legítima"
+            },
+            {
+              "id": "c",
+              "text": "é sempre derrota"
+            },
+            {
+              "id": "d",
+              "text": "é proibido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Resposta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O esboço reverso serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "corrigir a ortografia"
+            },
+            {
+              "id": "b",
+              "text": "ver o plano que o texto de fato tem"
+            },
+            {
+              "id": "c",
+              "text": "aumentar o número de citações em cada parágrafo"
+            },
+            {
+              "id": "d",
+              "text": "escolher o título"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Revisão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Clareza, segundo a unidade, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não esconder o que se afirma"
+            },
+            {
+              "id": "b",
+              "text": "simplificar o problema até não haver disputa"
+            },
+            {
+              "id": "c",
+              "text": "evitar exemplos"
+            },
+            {
+              "id": "d",
+              "text": "usar palavras raras"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Orwell.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A autoavaliação por rubrica fica mais confiável quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignora os níveis descritos"
+            },
+            {
+              "id": "b",
+              "text": "cita trechos do texto como evidência"
+            },
+            {
+              "id": "c",
+              "text": "é feita antes de escrever"
+            },
+            {
+              "id": "d",
+              "text": "se baseia na impressão geral que o autor tem do texto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Evidência.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No ensaio final, o avaliador externo é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "substituto da autoavaliação objetiva"
+            },
+            {
+              "id": "b",
+              "text": "obrigatório para concluir"
+            },
+            {
+              "id": "c",
+              "text": "dispensado por proibição"
+            },
+            {
+              "id": "d",
+              "text": "recomendado, mas não obrigatório"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "ADR-021.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ensaio final exige ao menos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dez fontes secundárias"
+            },
+            {
+              "id": "b",
+              "text": "uma única correção de ortografia"
+            },
+            {
+              "id": "c",
+              "text": "um leitor que concorde"
+            },
+            {
+              "id": "d",
+              "text": "três revisões registradas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Requisito.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um aluno diz que mudou só a fonte e o título em três versões. O correto é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "isso não conta como revisão do argumento"
+            },
+            {
+              "id": "b",
+              "text": "a disciplina não pede revisão"
+            },
+            {
+              "id": "c",
+              "text": "a última versão entregue é sempre a melhor das três"
+            },
+            {
+              "id": "d",
+              "text": "são três revisões completas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Revisão é do argumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A conclusão de um bom ensaio:",
+          "options": [
+            {
+              "id": "a",
+              "text": "diz o que se ganhou e o que fica em aberto"
+            },
+            {
+              "id": "b",
+              "text": "introduz um argumento novo e decisivo"
+            },
+            {
+              "id": "c",
+              "text": "dispensa qualquer relação com a tese"
+            },
+            {
+              "id": "d",
+              "text": "repete a introdução palavra por palavra, sem nada acrescentar"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Estrutura.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Diante de uma referência que não consegue confirmar, o ensaio deve:",
+          "options": [
+            {
+              "id": "a",
+              "text": "inventar os dados que faltam"
+            },
+            {
+              "id": "b",
+              "text": "marcá-la como não verificada ou retirá-la"
+            },
+            {
+              "id": "c",
+              "text": "citar como se conferida"
+            },
+            {
+              "id": "d",
+              "text": "trocar o autor citado por outro mais famoso do tema"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Integridade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os cinco membros do Nyāya incluem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "autor, obra, ano, página e tradutor"
+            },
+            {
+              "id": "b",
+              "text": "problema, dado, teste, lei e teoria"
+            },
+            {
+              "id": "c",
+              "text": "título, resumo, corpo do texto, notas finais e índice"
+            },
+            {
+              "id": "d",
+              "text": "tese, razão, exemplo, aplicação e conclusão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Argumento.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue um conectivo como «portanto»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele indica citação"
+            },
+            {
+              "id": "b",
+              "text": "ele marca uma relação real de consequência"
+            },
+            {
+              "id": "c",
+              "text": "ele só enfeita o texto"
+            },
+            {
+              "id": "d",
+              "text": "ele substitui as premissas do argumento"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Argumento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O prefácio de Ibn al-Haytham inspira a revisão porque pede:",
+          "options": [
+            {
+              "id": "a",
+              "text": "evitar escrever"
+            },
+            {
+              "id": "b",
+              "text": "criticar também o que se escreve"
+            },
+            {
+              "id": "c",
+              "text": "publicar a primeira versão sem revisão"
+            },
+            {
+              "id": "d",
+              "text": "confiar sempre nos antigos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Crítica de si.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.019",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua o argumento central de seu ensaio final e responda à objeção mais forte que você encontrou.",
+          "expectedPoints": [
+            "Premissas e conclusão.",
+            "Objeção forte.",
+            "Resposta ou restrição.",
+            "Limite."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.final.020",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Que mudança de argumento, feita durante as revisões, mais alterou o ensaio? Explique.",
+          "expectedPoints": [
+            "Identifica a versão.",
+            "Descreve a mudança.",
+            "Explica a razão.",
+            "Avalia o efeito."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c15",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

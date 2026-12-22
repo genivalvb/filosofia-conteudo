@@ -1,0 +1,429 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f15",
+  "assessments": [
+    {
+      "id": "asmt.f15.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m05.u01"
+      },
+      "title": "Avaliação — Ensaio final: projeto e primeira versão",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ensaio de síntese deve integrar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhuma leitura anterior do curso"
+            },
+            {
+              "id": "b",
+              "text": "apenas um autor e uma única obra lida"
+            },
+            {
+              "id": "c",
+              "text": "somente a disciplina de lógica formal"
+            },
+            {
+              "id": "d",
+              "text": "ao menos duas disciplinas do curso"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Requisito.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A primeira versão deve preencher as lacunas com referências plausíveis, a conferir depois.",
+          "answerKey": false,
+          "explanationMarkdown": "Lacunas ficam visíveis; referência não se inventa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O projeto de ensaio é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um resumo de todo o curso em uma página"
+            },
+            {
+              "id": "b",
+              "text": "uma lista de citações sem pergunta"
+            },
+            {
+              "id": "c",
+              "text": "um texto definitivo que não se altera"
+            },
+            {
+              "id": "d",
+              "text": "um compromisso que pode ser revisto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Projeto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Antes de polir, convém:",
+          "options": [
+            {
+              "id": "a",
+              "text": "escrever o argumento inteiro até o fim"
+            },
+            {
+              "id": "b",
+              "text": "aperfeiçoar a introdução por várias semanas"
+            },
+            {
+              "id": "c",
+              "text": "trocar de tema a cada parágrafo escrito"
+            },
+            {
+              "id": "d",
+              "text": "reunir citações sem tese em vista"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.005",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Apresente o seu projeto em até 300 palavras.",
+          "expectedPoints": [
+            "Pergunta e tese.",
+            "Fontes.",
+            "Plano.",
+            "Objeção prevista."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c11",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua o argumento central da sua versão 1 em premissas e conclusão.",
+          "expectedPoints": [
+            "Premissas.",
+            "Conclusão.",
+            "Ligação entre elas.",
+            "Premissa a reforçar."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Escreva a introdução da sua versão 1, com problema, tese e plano.",
+          "expectedPoints": [
+            "Problema preciso.",
+            "Tese provisória.",
+            "Plano."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f15.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m05.u02"
+      },
+      "title": "Avaliação — Ensaio final: três revisões e versão definitiva",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo a unidade, três retoques de ortografia:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não contam como três revisões"
+            },
+            {
+              "id": "b",
+              "text": "bastam para cumprir o requisito"
+            },
+            {
+              "id": "c",
+              "text": "substituem a resposta às objeções"
+            },
+            {
+              "id": "d",
+              "text": "dispensam o registro no caderno"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Regra.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma opinião externa contrária obriga a mudar a tese do ensaio.",
+          "answerKey": false,
+          "explanationMarkdown": "Obriga a responder ou registrar por que não.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O foco da segunda revisão é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a contagem de palavras de cada parágrafo"
+            },
+            {
+              "id": "b",
+              "text": "objeções e conferência das fontes"
+            },
+            {
+              "id": "c",
+              "text": "a escolha de um novo tema para o ensaio"
+            },
+            {
+              "id": "d",
+              "text": "apenas a capa e a formatação do arquivo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Roteiro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma nota sobre o que ainda não se sabe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é proibida em textos acadêmicos sérios"
+            },
+            {
+              "id": "b",
+              "text": "é sinal de que o ensaio deve ser recusado"
+            },
+            {
+              "id": "c",
+              "text": "substitui a conclusão e a tese declarada"
+            },
+            {
+              "id": "d",
+              "text": "faz parte de um pensamento fundamentado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Entrega.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.005",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Descreva o que mudou entre a versão 1 e a versão final e por quê.",
+          "expectedPoints": [
+            "Três revisões registradas.",
+            "Mudanças de argumento.",
+            "Razão de cada uma.",
+            "Limite restante."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio final de síntese (3.000 a 4.000 palavras, versão após três revisões): defenda uma tese sobre o seu problema, integrando ao menos duas disciplinas, com localizadores, a melhor objeção e resposta.",
+          "expectedPoints": [
+            "Problema e tese precisos.",
+            "Argumento com fontes e localizadores.",
+            "Integra ao menos duas disciplinas.",
+            "Melhor objeção em termos justos e resposta.",
+            "Declara limites; não apoia a conclusão em autoridade."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Escreva a nota final sobre o que o ensaio ainda não resolve e por quê.",
+          "expectedPoints": [
+            "Limite identificado.",
+            "Razão do limite.",
+            "Caminho para investigar."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

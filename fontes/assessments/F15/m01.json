@@ -1,0 +1,428 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f15",
+  "assessments": [
+    {
+      "id": "asmt.f15.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m01.u01"
+      },
+      "title": "Avaliação — Do tema ao problema",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um problema filosófico, no sentido da unidade, é uma questão:",
+          "options": [
+            {
+              "id": "a",
+              "text": "tão ampla que não admite delimitação alguma"
+            },
+            {
+              "id": "b",
+              "text": "cuja resposta já está contida no enunciado"
+            },
+            {
+              "id": "c",
+              "text": "que se resolve consultando um dado disponível em um livro"
+            },
+            {
+              "id": "d",
+              "text": "em que há razões sérias para respostas incompatíveis"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Definição da unidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Delimitar um conceito é usá-lo em todos os sentidos possíveis, para que nenhum leitor discorde.",
+          "answerKey": false,
+          "explanationMarkdown": "Delimitar é escolher e declarar um sentido.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A forma do artigo de Tomás é útil porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa qualquer exame das razões contrárias"
+            },
+            {
+              "id": "b",
+              "text": "substitui o argumento da resposta por uma autoridade que encerra a disputa"
+            },
+            {
+              "id": "c",
+              "text": "apresenta objeções antes da resposta e obriga a reconhecer a disputa"
+            },
+            {
+              "id": "d",
+              "text": "proíbe que o leitor discorde da conclusão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Estrutura da questão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«A liberdade» é melhor descrita como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma tese pronta para ser defendida no ensaio sem mais trabalho"
+            },
+            {
+              "id": "b",
+              "text": "um argumento com premissas já explicitadas"
+            },
+            {
+              "id": "c",
+              "text": "uma objeção a ser respondida no fim do texto"
+            },
+            {
+              "id": "d",
+              "text": "um tema ainda sem pergunta nem problema formulado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Distinção básica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.005",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Formule um problema a partir de um tema e diga por que há razões para respostas opostas.",
+          "expectedPoints": [
+            "Formula uma pergunta delimitada.",
+            "Apresenta razão para um lado.",
+            "Apresenta razão para o outro.",
+            "Declara o que está em jogo."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c11",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Argumente que sua pergunta é boa, respondendo a quem a julga trivial ou ampla demais.",
+          "expectedPoints": [
+            "Enuncia a pergunta.",
+            "Dá razão contra a acusação de trivialidade.",
+            "Dá razão contra a de amplitude ou reformula.",
+            "Conclui."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Escreva um parágrafo que apresente seu problema a um leitor que não conhece o debate.",
+          "expectedPoints": [
+            "Situa o tema.",
+            "Formula a pergunta.",
+            "Mostra por que há disputa."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f15.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f15.m01.u02"
+      },
+      "title": "Avaliação — Da pergunta à tese",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f15.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma tese, no sentido da unidade, deve ser:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma frase tão geral que ninguém a contesta"
+            },
+            {
+              "id": "b",
+              "text": "a citação de um autor respeitado, sem comentário algum"
+            },
+            {
+              "id": "c",
+              "text": "uma resposta precisa que se pode defender e atacar"
+            },
+            {
+              "id": "d",
+              "text": "a mera escolha de um tema para estudar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Definição.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.002",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O quantificador usado muda a força que a defesa precisa ter.",
+          "answerKey": true,
+          "explanationMarkdown": "Precisão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os cinco membros do Nyāya mostram, entre outras coisas, que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a razão pede um exemplo que a ligue à tese"
+            },
+            {
+              "id": "b",
+              "text": "toda discussão termina pela autoridade do mestre"
+            },
+            {
+              "id": "c",
+              "text": "o exemplo substitui a tese quando ela é fraca"
+            },
+            {
+              "id": "d",
+              "text": "a conclusão dispensa qualquer razão declarada"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Estrutura do argumento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma pergunta útil para testar a tese é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quantas páginas o texto terá ao final?"
+            },
+            {
+              "id": "b",
+              "text": "o que, sendo verdadeiro, a derrubaria?"
+            },
+            {
+              "id": "c",
+              "text": "que palavra soa mais erudita no título?"
+            },
+            {
+              "id": "d",
+              "text": "quem concorda comigo entre os colegas?"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prova do contrário.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.005",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua sua tese em premissas e conclusão e identifique a premissa mais disputável.",
+          "expectedPoints": [
+            "Tese precisa.",
+            "Premissas declaradas.",
+            "Ligação com a conclusão.",
+            "Premissa disputável com razão."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.006",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Diga o que refutaria sua tese e como você responderia.",
+          "expectedPoints": [
+            "Nomeia um refutador possível.",
+            "Explica por que ele a atingiria.",
+            "Responde ou restringe a tese.",
+            "Mantém coerência."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c13",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.007",
+          "type": "ESSAY",
+          "promptMarkdown": "Redija duas versões da sua tese, uma forte e uma modesta, e escolha uma com razões.",
+          "expectedPoints": [
+            "Versão forte.",
+            "Versão modesta.",
+            "Escolha justificada."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

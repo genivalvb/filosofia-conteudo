@@ -68,9 +68,10 @@
       "description": "Pensamento crítico e produção filosófica própria.",
       "sequence": 5,
       "disciplineIds": [
-        "disc.f14"
+        "disc.f14",
+        "disc.f15"
       ],
-      "reviewStatus": "APPROVED"
+      "reviewStatus": "IN_REVIEW"
     }
   ],
   "competencies": [
@@ -211,9 +212,17 @@
     "disc.f05",
     "disc.f06",
     "disc.f13",
-    "disc.f12"
+    "disc.f12",
+    "disc.f15"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f15.from-f14",
+      "subjectId": "disc.f15",
+      "requiresId": "disc.f14",
+      "strength": "STRONG",
+      "rationale": "Produção exige pensamento crítico; recomenda-se ao menos 8 disciplinas concluídas (CURRICULUM §4)."
+    },
     {
       "id": "prq.f12.from-f03",
       "subjectId": "disc.f12",

@@ -1,0 +1,384 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f15.m03",
+    "title": "Estrutura do ensaio e objeções",
+    "description": "Organizar, objetar e responder.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f15.m03.u01",
+        "title": "A estrutura do ensaio",
+        "level": 3,
+        "estimatedMinutes": 1070,
+        "learningObjectives": [
+          "Organizar o ensaio por sua função argumentativa.",
+          "Escrever introdução e conclusão que façam trabalho.",
+          "Revisar a unidade do texto."
+        ],
+        "theoryMarkdown": "### Um corpo organizado\n\nNo *Fedro*, Sócrates compara o bom discurso a um ser vivo, que não é sem cabeça nem sem pés, com partes que convêm umas às outras. O ensaio filosófico não precisa de uma forma única, mas cada parte deve ter uma **função** em relação à tese.\n\n### Um esquema útil\n\nIntrodução: problema, tese e plano, em poucas linhas, sem história universal do tema. Desenvolvimento: conceitos necessários, argumento principal, melhor objeção, resposta. Conclusão: o que se ganhou, o que fica aberto, sem novidades de última hora.\n\n### Parágrafos\n\nUm parágrafo, uma ideia: a primeira frase diz o que ele faz. Palavras como «portanto», «porém» e «pois» precisam corresponder a relações reais; se você apagá-las e o sentido não mudar, talvez não haja relação.\n\n### O ensaio como exploração\n\nEnsaístas como Virginia Woolf, em *Um teto todo seu*, mostram que o percurso pode incluir narrativa e exemplo sem perder o argumento. A liberdade de forma não dispensa que o leitor saiba o que se defende e por quê.",
+        "concepts": [
+          {
+            "id": "concept.f15.funcao",
+            "term": "Função das partes",
+            "definitionMarkdown": "Cada seção trabalha para a tese."
+          },
+          {
+            "id": "concept.f15.plano",
+            "term": "Plano do ensaio",
+            "definitionMarkdown": "Anúncio curto da ordem do argumento."
+          }
+        ],
+        "examplesMarkdown": "Uma introdução que só conta a biografia do autor não ajuda o argumento.",
+        "reflectionQuestions": [
+          "O que cada parágrafo faz?",
+          "Sua conclusão diz o que ficou aberto?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.platao.fedro.264c",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.woolf.teto.cap1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.weston.rulebook.ensaio",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m03.u01.01",
+            "promptMarkdown": "Que comparação usa o Fedro?",
+            "answerHintMarkdown": "O discurso como ser vivo."
+          },
+          {
+            "id": "rp.f15.m03.u01.02",
+            "promptMarkdown": "O que a introdução deve conter?",
+            "answerHintMarkdown": "Problema, tese e plano."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: A estrutura do ensaio",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia Fedro 264b–266c e o capítulo 1 de Woolf.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.platao.fedro.264c",
+              "ref.woolf.teto.cap1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m03.u01.t02",
+            "type": "ESSAY",
+            "title": "Esboço do ensaio",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o plano de um ensaio com a função de cada parte.\n- Redija a introdução e a conclusão provisórias.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.fedro.264c",
+              "ref.woolf.teto.cap1",
+              "ref.weston.rulebook.ensaio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c11"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.platao.fedro.264c",
+              "ref.woolf.teto.cap1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m03.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação. Na questão de ensaio, envie a versão revisada do ensaio escrito na atividade anterior.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f15.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f15.m03.u02",
+        "title": "Objeções e respostas",
+        "level": 3,
+        "estimatedMinutes": 1100,
+        "learningObjectives": [
+          "Construir a melhor objeção.",
+          "Responder sem caricaturar.",
+          "Reconhecer quando recuar."
+        ],
+        "theoryMarkdown": "### A melhor objeção\n\nA melhor objeção é a que um opositor inteligente faria, nos termos que ele aceitaria. Em *Sobre a liberdade* (cap. 2), Mill afirma que quem conhece apenas o próprio lado do caso pouco conhece dele. Atacar a versão mais fraca não prova nada.\n\n### Três tipos\n\nObjeções podem atingir uma **premissa** (é falsa ou não justificada), a **inferência** (não se segue) ou a **conclusão** (há um contraexemplo ou consequência inaceitável). Saber qual tipo está em jogo orienta a resposta.\n\n### Responder\n\nVocê pode mostrar que a objeção se apoia em algo falso, que não atinge a tese, ou **restringir** a tese. Restringir é um ganho, não uma derrota. Também pode admitir que a objeção permanece em aberto.\n\n### Como se testa\n\nPeça a alguém que leia a objeção sem ler a resposta e diga se reconhece uma posição que alguém defenderia. Na disputa indiana e na escolástica, apresentar o adversário com fidelidade era parte da regra do debate, e isso continua a ser um bom critério de honestidade.",
+        "concepts": [
+          {
+            "id": "concept.f15.objecao",
+            "term": "Objeção",
+            "definitionMarkdown": "Razão contra premissa, inferência ou conclusão."
+          },
+          {
+            "id": "concept.f15.restricao",
+            "term": "Restrição da tese",
+            "definitionMarkdown": "Reduzir o alcance para responder à objeção."
+          }
+        ],
+        "examplesMarkdown": "Se a resposta vence porque o adversário foi mal descrito, não venceu.",
+        "reflectionQuestions": [
+          "Seu adversário reconheceria a objeção?",
+          "O que você cederia?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mill.liberty.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.tomas.st.1-2-3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.nyaya.sutra.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f15.m03.u02.01",
+            "promptMarkdown": "Três alvos de objeção?",
+            "answerHintMarkdown": "Premissa, inferência e conclusão."
+          },
+          {
+            "id": "rp.f15.m03.u02.02",
+            "promptMarkdown": "Restringir a tese é derrota?",
+            "answerHintMarkdown": "Não."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f15.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f15.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Objeções e respostas",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 2 de Sobre a liberdade e revisite o artigo de Tomás.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 450,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mill.liberty.2",
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m03.u02.t02",
+            "type": "DEBATE",
+            "title": "Defender o adversário",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva a melhor objeção à sua tese como se a defendesse.\n- Responda em separado, marcando o que cede.\n- Registre no caderno.",
+            "estimatedMinutes": 540,
+            "prerequisites": [
+              {
+                "id": "task.f15.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.2",
+              "ref.tomas.st.1-2-3",
+              "ref.nyaya.sutra.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f15.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.2",
+              "ref.tomas.st.1-2-3"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f15.m03.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f15.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f15.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}
