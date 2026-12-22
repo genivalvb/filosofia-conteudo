@@ -25,15 +25,15 @@
           "options": [
             {
               "id": "a",
-              "text": "a tradução de um só termo"
+              "text": "a equivalência entre os termos centrais"
             },
             {
               "id": "b",
-              "text": "a superioridade de uma cultura"
+              "text": "a hipótese de uma influência histórica"
             },
             {
               "id": "c",
-              "text": "a data de cada autor"
+              "text": "o conjunto das doutrinas de cada tradição"
             },
             {
               "id": "d",
@@ -69,11 +69,11 @@
             },
             {
               "id": "c",
-              "text": "refutação"
+              "text": "caridade bem aplicada"
             },
             {
               "id": "d",
-              "text": "ancoragem"
+              "text": "reconhecimento de um resíduo"
             }
           ],
           "answerKey": [
@@ -113,11 +113,11 @@
           "options": [
             {
               "id": "a",
-              "text": "esconder diferenças"
+              "text": "tornar a comparação neutra e indiscutível"
             },
             {
               "id": "b",
-              "text": "dispensar a leitura"
+              "text": "garantir que as duas posições coincidam"
             },
             {
               "id": "c",
@@ -167,7 +167,7 @@
           "options": [
             {
               "id": "a",
-              "text": "só há o eu"
+              "text": "nada existe"
             },
             {
               "id": "b",
@@ -175,11 +175,11 @@
             },
             {
               "id": "c",
-              "text": "não há sofrimento"
+              "text": "só a consciência é o eu"
             },
             {
               "id": "d",
-              "text": "o carro é eterno"
+              "text": "o eu é a soma dos cinco agregados"
             }
           ],
           "answerKey": [
@@ -203,7 +203,7 @@
           "options": [
             {
               "id": "a",
-              "text": "em que só o budismo usa exemplos"
+              "text": "em que só Hume parte do exame da experiência"
             },
             {
               "id": "b",
@@ -211,7 +211,7 @@
             },
             {
               "id": "c",
-              "text": "em que um deles não argumenta"
+              "text": "em que só o budismo analisa a experiência em componentes"
             },
             {
               "id": "d",
@@ -235,8 +235,8 @@
         {
           "id": "q.f14.m05.u02.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A semelhança entre as duas análises prova influência histórica entre elas.",
-          "answerKey": false,
+          "promptMarkdown": "Duas análises podem ter argumentos parecidos sem que tenha havido influência histórica entre elas.",
+          "answerKey": true,
           "explanationMarkdown": "Semelhança de argumento não demonstra contato.",
           "dimensions": [
             "ARGUMENTATION"
@@ -251,29 +251,29 @@
         {
           "id": "q.f14.m05.u02.004",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Uma objeção a ambos é:",
+          "promptMarkdown": "Uma dificuldade que as duas análises precisam enfrentar é:",
           "options": [
             {
               "id": "a",
-              "text": "como explicar a unidade da memória e da responsabilidade"
+              "text": "como explicar o que une percepções ou agregados numa mesma vida"
             },
             {
               "id": "b",
-              "text": "que não existem percepções"
+              "text": "como negar que haja percepções sem se contradizer"
             },
             {
               "id": "c",
-              "text": "que carros não andam"
+              "text": "como nomear coisas que não têm partes"
             },
             {
               "id": "d",
-              "text": "que nenhum dá razões"
+              "text": "como provar que o eu observado é uma substância"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "É a dificuldade que o próprio Hume reconhece no apêndice.",
+          "explanationMarkdown": "Hume declara no apêndice não saber explicar o que une as percepções; a tradição budista oferece respostas próprias, que podem ser examinadas.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -309,7 +309,7 @@
           "options": [
             {
               "id": "a",
-              "text": "não vale nada"
+              "text": "só vale quando reconduzido a uma inferência"
             },
             {
               "id": "b",
@@ -317,11 +317,11 @@
             },
             {
               "id": "c",
-              "text": "é sempre infalível"
+              "text": "dispensa a confiabilidade da fonte"
             },
             {
               "id": "d",
-              "text": "é idêntico à percepção"
+              "text": "é um caso de percepção"
             }
           ],
           "answerKey": [
@@ -345,7 +345,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Reid nega a experiência"
+              "text": "Reid dá peso próprio ao relato; o Nyāya o reduz à inferência"
             },
             {
               "id": "b",
@@ -353,11 +353,11 @@
             },
             {
               "id": "c",
-              "text": "só Reid fala de confiança"
+              "text": "o Nyāya aceita qualquer falante; Reid, só peritos"
             },
             {
               "id": "d",
-              "text": "só o Nyāya dá exemplos"
+              "text": "Reid trata de escrituras; o Nyāya, só do cotidiano"
             }
           ],
           "answerKey": [
@@ -377,9 +377,9 @@
         {
           "id": "q.f14.m05.u03.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Aceitar o testemunho como fonte própria obriga a crer em todo relato.",
-          "answerKey": false,
-          "explanationMarkdown": "Razões contrárias derrotam a confiança.",
+          "promptMarkdown": "Aceitar o testemunho como fonte própria é compatível com rejeitar um relato quando há razões contrárias.",
+          "answerKey": true,
+          "explanationMarkdown": "A confiança pode ser derrotada por razões.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -397,11 +397,11 @@
           "options": [
             {
               "id": "a",
-              "text": "se existem relatos"
+              "text": "se o relato de alguém confiável pode ensinar algo"
             },
             {
               "id": "b",
-              "text": "se Reid escreveu em sânscrito"
+              "text": "se a percepção é um meio de conhecimento"
             },
             {
               "id": "c",
@@ -409,7 +409,7 @@
             },
             {
               "id": "d",
-              "text": "se o silogismo tem cinco membros"
+              "text": "se testemunho e percepção são a mesma faculdade"
             }
           ],
           "answerKey": [
@@ -452,15 +452,15 @@
           "options": [
             {
               "id": "a",
-              "text": "cita só um lado"
+              "text": "parte da equivalência entre os termos"
             },
             {
               "id": "b",
-              "text": "dispensa localizadores"
+              "text": "apoia-se num manual comparativo em lugar das fontes"
             },
             {
               "id": "c",
-              "text": "declara vencedor sem critério"
+              "text": "lista semelhanças sem propor avaliação"
             },
             {
               "id": "d",
@@ -496,11 +496,11 @@
             },
             {
               "id": "c",
-              "text": "enfraquece o ensaio e deve ser evitado"
+              "text": "mostra que a comparação nada permite concluir"
             },
             {
               "id": "d",
-              "text": "é opcional quando a tese é forte"
+              "text": "serve para blindar a tese contra objeções"
             }
           ],
           "answerKey": [
@@ -546,7 +546,8 @@
           "rubricId": "rub.ensaio-geral",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
-            "INTELLECTUAL_PRODUCTION"
+            "INTELLECTUAL_PRODUCTION",
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c07",

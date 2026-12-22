@@ -21,11 +21,11 @@ Um dado apoia uma hipótese quando é mais esperado se ela for verdadeira do que
 ["Por que a intuição erra nesses casos?","Uma evidência pode aumentar a probabilidade sem torná-la alta?"],
 ["ref.tversky.judgment.integral"],["ref.peirce.ilustracoes.3-6"],"ref.sep.bayes.sel",
 [("Que é taxa de base?","A frequência antes da evidência."),("Quando um dado apoia uma hipótese?","Quando é mais esperado se ela for verdadeira.")],
-"Leia o artigo de Tversky e Kahneman, com atenção à parte sobre representatividade.",
-("LOGIC_EXERCISE","Calcular com frequências","- Refaça o exemplo com taxa de base de 100 em 1.000 e explique a diferença.",["c06","c05"]),
-[S("No exemplo, entre os positivos a proporção com a condição é baixa porque:",["a condição é rara e há muitos falsos positivos","o teste nunca acerta","não há taxa de base","o cálculo ignora os doentes"],"Cerca de 50 falsos positivos superam 9 verdadeiros.","c06","ARGUMENTATION"),
+"Leia o artigo de Tversky e Kahneman, com atenção à parte sobre representatividade. O cálculo com falsos positivos é desenvolvido na teoria e, como complemento, no verbete sobre Bayes.",
+("LOGIC_EXERCISE","Calcular com frequências","- Refaça o exemplo com 100 casos em 1.000, mantendo a detecção de 90% e os 5% de falsos positivos, e explique a diferença.",["c06","c05"]),
+[S("Em 1.000 pessoas, 10 têm a condição; o teste detecta 9 delas e dá positivo em 5% das demais. Entre os positivos, a proporção com a condição é baixa porque:",["a condição é rara e há muitos falsos positivos","o teste nunca acerta","não há taxa de base","o cálculo ignora os doentes"],"Cerca de 50 falsos positivos superam 9 verdadeiros.","c06","ARGUMENTATION"),
  S("Um dado apoia uma hipótese quando:",["é mais esperado se ela for verdadeira do que se for falsa","confirma o que já queríamos","é raro em qualquer caso","é citado por muitos"],"É a comparação entre as duas condições.","c13","ARGUMENTATION"),
- V("A probabilidade de positivo dado que há doença é sempre igual à de doença dado o positivo.",False,"As duas diferem e dependem da taxa de base.","c06"),
+ V("Um teste pode detectar 90% dos doentes e, ainda assim, a maioria dos positivos não ter a doença.",True,"Com condição rara, os falsos positivos podem superar os verdadeiros.","c06"),
  S("Julgar que alguém é bibliotecário só porque «parece bibliotecário», sem olhar quantos há, é:",["ignorar a taxa de base","aplicar o teorema corretamente","uma dedução válida","um argumento de autoridade"],"É o caso clássico da representatividade.","c06","CRITICAL_ANALYSIS")])
 u2=unit(MOD,2,"Heurísticas e vieses",2,
 ["Descrever três heurísticas.","Reconhecer os vieses associados.","Discutir o alcance filosófico."],
@@ -37,6 +37,8 @@ Tversky e Kahneman descrevem a **representatividade** (julgar pela semelhança),
 ### Úteis e falhos
 
 Os atalhos costumam funcionar, mas produzem **erros sistemáticos**. Saber disso não nos imuniza.
+
+Há debate (por exemplo, em Gerd Gigerenzer e colaboradores) sobre quando esses resultados revelam erro e quando refletem o formato do problema ou a adaptação do atalho ao ambiente.
 
 ### Cuidado
 
@@ -53,7 +55,7 @@ Chamar de «viés» a posição do adversário, sem examinar os argumentos, é t
 [S("Julgar a frequência de algo pela facilidade com que exemplos vêm à mente é:",["disponibilidade","ancoragem","representatividade","dedução"],"A lembrança fácil substitui a contagem.","c06","KNOWLEDGE"),
  S("Estimar um preço depois de ouvir um número alto e ficar perto dele ilustra:",["ancoragem","disponibilidade","modus ponens","caridade"],"O ajuste a partir do ponto inicial é insuficiente.","c06"),
  V("Conhecer a existência de um viés garante que não se cairá nele.",False,"O conhecimento ajuda pouco sem procedimentos de checagem.","c13"),
- S("Dizer que o oponente «só pensa assim por viés» e parar aí:",["não examina as razões dele","refuta o argumento","é evidência direta","é caridade interpretativa"],"A origem de uma crença não decide, por si, sua verdade.","c13")])
+ S("Dizer que o oponente «só pensa assim por viés» e parar aí:",["não examina as razões dele","refuta o argumento","é evidência direta","é caridade interpretativa"],"A origem de uma crença não decide, por si, sua verdade.","c13")],mins=(60,135))
 u3=unit(MOD,3,"Demarcação: ciência, pseudociência e refutabilidade",2,
 ["Expor o critério de Popper.","Aplicá-lo a afirmações.","Examinar objeções."],
 r"""
@@ -67,7 +69,7 @@ O critério separa científico de não científico, não verdadeiro de falso, ne
 
 ### Objeções
 
-Testes envolvem **hipóteses auxiliares**: diante de um resultado contrário, pode-se rever uma delas. Discute-se se há um critério único.
+Testes envolvem **hipóteses auxiliares** (ponto associado a Duhem e Quine): diante de um resultado contrário, pode-se rever uma delas. Discute-se se há um critério único.
 """,
 [("refutabilidade","Refutabilidade","Possibilidade de observações contradizerem a teoria."),
  ("hipotese-auxiliar","Hipótese auxiliar","Suposição adicional usada para extrair previsões.")],
@@ -91,6 +93,12 @@ Entre «certo» e «não sei nada» há graus. Uma boa afirmação diz **quão**
 ### Três situações
 
 **Risco**: conhecemos probabilidades. **Ignorância**: não as temos. **Controvérsia**: especialistas divergem, e é preciso saber sobre o quê.
+
+A distinção entre risco e incerteza é costumeiramente associada a Frank Knight; o que aqui se chama ignorância corresponde à falta de probabilidades conhecidas.
+
+### Clifford
+
+Clifford conta o caso de um armador que abafa as próprias dúvidas sobre um navio e passa a crer que ele é seguro. Para Clifford, ele seria culpado mesmo que o navio chegasse ao destino, porque não tinha direito de crer com a evidência que tinha. A tese é debatida (William James a contesta em *A vontade de crer*).
 
 ### Honestidade
 

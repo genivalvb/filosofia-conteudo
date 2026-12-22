@@ -76,7 +76,7 @@
             "title": "Ler a fonte: Evidência e probabilidade",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o artigo de Tversky e Kahneman, com atenção à parte sobre representatividade.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o artigo de Tversky e Kahneman, com atenção à parte sobre representatividade. O cálculo com falsos positivos é desenvolvido na teoria e, como complemento, no verbete sobre Bayes.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
@@ -102,7 +102,7 @@
             "title": "Calcular com frequências",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Refaça o exemplo com taxa de base de 100 em 1.000 e explique a diferença.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Refaça o exemplo com 100 casos em 1.000, mantendo a detecção de 90% e os 5% de falsos positivos, e explique a diferença.\n- Registre no caderno.",
             "estimatedMinutes": 75,
             "prerequisites": [
               {
@@ -232,7 +232,7 @@
           "Reconhecer os vieses associados.",
           "Discutir o alcance filosófico."
         ],
-        "theoryMarkdown": "### Três atalhos\n\nTversky e Kahneman descrevem a **representatividade** (julgar pela semelhança), a **disponibilidade** (pela facilidade de lembrar) e a **ancoragem** (ajustar pouco a partir de um número inicial).\n\n### Úteis e falhos\n\nOs atalhos costumam funcionar, mas produzem **erros sistemáticos**. Saber disso não nos imuniza.\n\n### Cuidado\n\nChamar de «viés» a posição do adversário, sem examinar os argumentos, é também um atalho.",
+        "theoryMarkdown": "### Três atalhos\n\nTversky e Kahneman descrevem a **representatividade** (julgar pela semelhança), a **disponibilidade** (pela facilidade de lembrar) e a **ancoragem** (ajustar pouco a partir de um número inicial).\n\n### Úteis e falhos\n\nOs atalhos costumam funcionar, mas produzem **erros sistemáticos**. Saber disso não nos imuniza.\n\nHá debate (por exemplo, em Gerd Gigerenzer e colaboradores) sobre quando esses resultados revelam erro e quando refletem o formato do problema ou a adaptação do atalho ao ambiente.\n\n### Cuidado\n\nChamar de «viés» a posição do adversário, sem examinar os argumentos, é também um atalho.",
         "concepts": [
           {
             "id": "concept.f14.heuristica",
@@ -292,7 +292,7 @@
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
             "instructionsMarkdown": "- Releia o artigo, agora nas partes sobre disponibilidade e ancoragem.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 120,
+            "estimatedMinutes": 60,
             "prerequisites": [],
             "referenceIds": [
               "ref.tversky.judgment.integral"
@@ -318,7 +318,7 @@
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
             "instructionsMarkdown": "- Descreva um julgamento seu, o atalho provável e um procedimento para testá-lo.\n- Registre no caderno.",
-            "estimatedMinutes": 75,
+            "estimatedMinutes": 135,
             "prerequisites": [
               {
                 "id": "task.f14.m02.u02.t01",
@@ -447,7 +447,7 @@
           "Aplicá-lo a afirmações.",
           "Examinar objeções."
         ],
-        "theoryMarkdown": "### Refutabilidade\n\nPopper propõe que o que distingue uma teoria científica é que ela **proíbe** algo: há observações possíveis que a contradiriam. Uma teoria que acomoda qualquer resultado não arrisca nada.\n\n### Não é verdade nem sentido\n\nO critério separa científico de não científico, não verdadeiro de falso, nem com sentido de sem sentido.\n\n### Objeções\n\nTestes envolvem **hipóteses auxiliares**: diante de um resultado contrário, pode-se rever uma delas. Discute-se se há um critério único.",
+        "theoryMarkdown": "### Refutabilidade\n\nPopper propõe que o que distingue uma teoria científica é que ela **proíbe** algo: há observações possíveis que a contradiriam. Uma teoria que acomoda qualquer resultado não arrisca nada.\n\n### Não é verdade nem sentido\n\nO critério separa científico de não científico, não verdadeiro de falso, nem com sentido de sem sentido.\n\n### Objeções\n\nTestes envolvem **hipóteses auxiliares** (ponto associado a Duhem e Quine): diante de um resultado contrário, pode-se rever uma delas. Discute-se se há um critério único.",
         "concepts": [
           {
             "id": "concept.f14.refutabilidade",
@@ -662,7 +662,7 @@
           "Distinguir ignorância, risco e controvérsia.",
           "Comunicar limites sem omitir o que se sabe."
         ],
-        "theoryMarkdown": "### Graus\n\nEntre «certo» e «não sei nada» há graus. Uma boa afirmação diz **quão** confiante está e **por quê**.\n\n### Três situações\n\n**Risco**: conhecemos probabilidades. **Ignorância**: não as temos. **Controvérsia**: especialistas divergem, e é preciso saber sobre o quê.\n\n### Honestidade\n\nFabricar dúvida sobre o que está bem estabelecido e afirmar com certeza o que é aberto são erros opostos.",
+        "theoryMarkdown": "### Graus\n\nEntre «certo» e «não sei nada» há graus. Uma boa afirmação diz **quão** confiante está e **por quê**.\n\n### Três situações\n\n**Risco**: conhecemos probabilidades. **Ignorância**: não as temos. **Controvérsia**: especialistas divergem, e é preciso saber sobre o quê.\n\nA distinção entre risco e incerteza é costumeiramente associada a Frank Knight; o que aqui se chama ignorância corresponde à falta de probabilidades conhecidas.\n\n### Clifford\n\nClifford conta o caso de um armador que abafa as próprias dúvidas sobre um navio e passa a crer que ele é seguro. Para Clifford, ele seria culpado mesmo que o navio chegasse ao destino, porque não tinha direito de crer com a evidência que tinha. A tese é debatida (William James a contesta em *A vontade de crer*).\n\n### Honestidade\n\nFabricar dúvida sobre o que está bem estabelecido e afirmar com certeza o que é aberto são erros opostos.",
         "concepts": [
           {
             "id": "concept.f14.calibracao",

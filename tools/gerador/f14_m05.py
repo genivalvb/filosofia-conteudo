@@ -32,11 +32,13 @@ u2=unit(MOD,2,"O eu: Hume e o budismo",3,
 r"""
 ### Hume
 
-No *Tratado* (I, 4, 6), ao olhar para dentro encontra sempre alguma percepção particular e nunca um eu separado; a mente é comparada a um **feixe** ou a um teatro sem palco.
+No *Tratado* (I, 4, 6), ao olhar para dentro encontra sempre alguma percepção particular e nunca um eu separado; a mente é comparada a um **feixe** ou a um teatro cujo lugar desconhecemos.
 
 ### O discurso budista
 
-No SN 22.59, forma, sensação, percepção, formações e consciência não são o eu, pois mudam e não obedecem ao querer. O *Milindapañha* usa a imagem do **carro**: o nome não designa uma peça única.
+No SN 22.59, forma, sensação, percepção, formações e consciência não são o eu, pois mudam e não obedecem ao querer. O *Milindapañha* usa a imagem do **carro**: o nome não designa uma das peças, nem a simples soma delas, nem algo à parte; é uma designação convencional.
+
+Se o discurso nega qualquer eu ou apenas recusa que os agregados sejam o eu é questão debatida entre intérpretes.
 
 ### Comparar
 
@@ -48,12 +50,12 @@ Há semelhança de análise; os **fins** diferem: descrição da mente e, no bud
 ["Sem eu, quem lembra?","A semelhança de argumento implica a mesma doutrina?"],
 ["ref.hume.tratado.1-4-6","ref.sutta.sn22-59","ref.milindapanha.2-1-1"],[],None,
 [("O que Hume encontra ao olhar para dentro?","Percepções, nunca um eu separado."),("Que imagem usa o Milindapañha?","O carro.")],
-"Leia o trecho do Tratado, o SN 22.59 e o trecho do Milindapañha.",
+"Leia Tratado I.4.6 e o trecho do apêndice sobre identidade pessoal (III.1.1 não é necessário aqui), o SN 22.59 e o trecho do Milindapañha.",
 ("COMPARISON","Comparar duas análises do eu","- Critério, semelhança, diferença de fim e limite.",["c07","c03"]),
 [S("No argumento do SN 22.59, a mudança e a falta de controle servem para concluir que:",["os agregados não são o eu","não há sofrimento","o carro é eterno","só há o eu"],"O que muda e não obedece não se toma por eu.","c03","INTERPRETATION"),
  S("Hume e o budismo, nesses textos, diferem sobretudo:",["no fim a que a análise serve","em que só Hume nega um eu separado","em que só o budismo usa exemplos","em que um deles não argumenta"],"Um descreve a mente; o outro visa à libertação.","c07"),
- V("A semelhança entre as duas análises prova influência histórica entre elas.",False,"Semelhança de argumento não demonstra contato.","c13"),
- S("Uma objeção a ambos é:",["como explicar a unidade da memória e da responsabilidade","que não existem percepções","que carros não andam","que nenhum dá razões"],"É a dificuldade que o próprio Hume reconhece no apêndice.","c13")])
+ V("Duas análises podem ter argumentos parecidos sem que tenha havido influência histórica entre elas.",True,"Semelhança de argumento não demonstra contato.","c13"),
+ S("Uma dificuldade que as duas análises precisam enfrentar é:",["como explicar o que une percepções ou agregados numa mesma vida","como negar que haja percepções sem se contradizer","como nomear coisas que não têm partes","como provar que o eu observado é uma substância"],"Hume declara no apêndice não saber explicar o que une as percepções; a tradição budista oferece respostas próprias, que podem ser examinadas.","c13")])
 u3=unit(MOD,3,"Testemunho: Nyāya e Reid",3,
 ["Expor a palavra confiável no Nyāya.","Expor a credulidade em Reid.","Comparar."],
 r"""
@@ -79,7 +81,7 @@ Ambos recusam reduzir o relato a mera inferência, com vocabulários diferentes:
 ("COMPARISON","Comparar duas defesas do testemunho","- Aplique o método da unidade 1.",["c07","c02"]),
 [S("Nyāya e Reid concordam em que o testemunho:",["é fonte com peso próprio","é sempre infalível","é idêntico à percepção","não vale nada"],"Nenhum o reduz a simples inferência.","c07","INTERPRETATION"),
  S("Uma diferença de enquadramento é que:",["o Nyāya classifica meios de conhecimento; Reid descreve disposições da natureza humana","só Reid fala de confiança","só o Nyāya dá exemplos","Reid nega a experiência"],"A pergunta de partida difere.","c07"),
- V("Aceitar o testemunho como fonte própria obriga a crer em todo relato.",False,"Razões contrárias derrotam a confiança.","c13"),
+ V("Aceitar o testemunho como fonte própria é compatível com rejeitar um relato quando há razões contrárias.",True,"A confiança pode ser derrotada por razões.","c13"),
  S("Uma pergunta que a comparação deixa aberta é:",["que sinais bastam para julgar a confiabilidade","se existem relatos","se Reid escreveu em sânscrito","se o silogismo tem cinco membros"],"Os dois precisam de critérios de confiança.","c13")])
 u4=unit(MOD,4,"Ensaio comparativo",3,
 ["Comparar uma tradição europeia e uma não europeia sobre um problema.","Sustentar tese própria.","Declarar limites."],
@@ -100,7 +102,7 @@ Use as unidades anteriores ou outras disciplinas já cursadas, sempre com as fon
  ("limite-da-comparacao","Limite declarado","O que a comparação não autoriza concluir.")],
 "- Tese comparativa: «as duas análises do eu têm argumentos parecidos e respondem a perguntas diferentes».",
 ["Sua tese resiste à leitura de um especialista de cada lado?","O que você não sabe sobre as duas tradições?"],
-["ref.hume.tratado.1-4-6","ref.sutta.sn22-59"],["ref.nyaya.sutra.1-1","ref.reid.inquiry.6-24","ref.confucio.analectos.ren-li"],"ref.sep.comparada.sel",
+["ref.hume.tratado.1-4-6","ref.sutta.sn22-59"],["ref.nyaya.sutra.1-1","ref.reid.inquiry.6-24","ref.confucio.analectos.ren-li","ref.aristoteles.etica-nicomaco.2-virtude"],"ref.sep.comparada.sel",
 [("Que é tese comparativa?","Afirmação sobre o que a comparação mostra."),("Por que declarar limites?","Para não concluir além das fontes.")],
 "Releia as fontes do problema escolhido.",
 ("ESSAY","Ensaio: uma tradição europeia e uma não europeia","- Escreva o ensaio de 1.500 a 2.000 palavras conforme as instruções.",["c05","c07","c15"]),

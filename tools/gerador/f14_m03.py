@@ -38,6 +38,8 @@ Arendt distingue **verdade racional** (como a matemática) e **verdade factual**
 
 A opinião é legítima e plural quando **se informa** pelos fatos; quando os fatos são tratados como mera opinião, perde-se o chão comum da discussão.
 
+Arendt admite que os fatos são selecionados e narrados, mas nega que isso apague a diferença entre fato e interpretação: ela lembra a resposta atribuída a Clemenceau, de que ninguém dirá que a Bélgica invadiu a Alemanha.
+
 ### Lugar de quem diz a verdade
 
 Quem busca dizer os fatos ocupa posições fora da disputa, como o historiador, o juiz e o repórter.
@@ -53,7 +55,7 @@ Quem busca dizer os fatos ocupa posições fora da disputa, como o historiador, 
 [S("Para Arendt, a verdade factual é frágil porque:",["depende de testemunhos e registros que podem ser apagados","é demonstrada como um teorema","é irrelevante para a política","não admite erro"],"Diferente da verdade racional, não se reconstrói pelo raciocínio.","c03","INTERPRETATION"),
  S("Segundo a distinção apresentada, a opinião legítima:",["pode divergir, mas deve respeitar os fatos","substitui os fatos","é o mesmo que um teorema","dispensa qualquer informação"],"Sem fatos comuns não há debate.","c13"),
  V("Tratar um acontecimento documentado como questão de gosto elimina o chão comum da discussão.",True,"É o risco que o ensaio descreve.","c13"),
- S("A dificuldade que permanece é:",["separar fato de interpretação em casos em que a descrição já avalia","saber se há números","provar um silogismo","decidir o gênero do ensaio"],"Muitas descrições já vêm carregadas de avaliação.","c13")])
+ S("Uma dificuldade na aplicação da distinção entre fato e opinião é:",["separar fato de interpretação em casos em que a descrição já avalia","saber se há números","provar um silogismo","decidir o gênero do ensaio"],"Muitas descrições já vêm carregadas de avaliação.","c13")])
 u3=unit(MOD,3,"Ensaio: análise crítica de um texto",2,
 ["Reconstruir a tese de um texto.","Avaliar premissas e inferências.","Escrever com tese própria."],
 r"""

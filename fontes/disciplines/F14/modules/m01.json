@@ -17,7 +17,7 @@
           "Distinguir premissas explícitas e implícitas.",
           "Verificar se a reconstrução é fiel."
         ],
-        "theoryMarkdown": "### Três passos\n\nPrimeiro, **o que se quer sustentar** (a conclusão). Segundo, **o que se oferece em apoio** (premissas). Terceiro, **o que falta** para que o apoio chegue à conclusão (premissas implícitas).\n\n### Fidelidade e força\n\nUma premissa acrescentada deve ser a mais plausível que o autor aceitaria e que baste para a ligação. Não se deve pôr na boca dele algo mais fraco só para derrubá-lo.\n\n### O esquema de Toulmin\n\nToulmin propõe olhar para **dados**, **conclusão**, **garantia** (o que autoriza passar de uns a outra), **apoio** da garantia, **qualificador** («provavelmente») e condições de **refutação**. O esquema serve a argumentos que não são dedutivos.",
+        "theoryMarkdown": "### Três passos\n\nPrimeiro, **o que se quer sustentar** (a conclusão). Segundo, **o que se oferece em apoio** (premissas). Terceiro, **o que falta** para que o apoio chegue à conclusão (premissas implícitas).\n\n### Fidelidade e força\n\nUma premissa acrescentada deve ser a mais plausível que o autor aceitaria e que baste para a ligação. Não se deve pôr na boca dele uma premissa menos plausível só para derrubá-lo.\n\n### O esquema de Toulmin\n\nToulmin propõe olhar para **dados**, **conclusão**, **garantia** (o que autoriza passar de uns a outra), **apoio** da garantia, **qualificador** («provavelmente») e condições de **refutação**. O esquema é especialmente útil para argumentos que não são dedutivos.",
         "concepts": [
           {
             "id": "concept.f14.premissa-implicita",
@@ -30,7 +30,7 @@
             "definitionMarkdown": "Regra ou princípio que autoriza passar dos dados à conclusão."
           }
         ],
-        "examplesMarkdown": "- «Ele é servidor, logo declarou o bem»: a garantia implícita é «servidores declaram bens», e ela admite exceções.",
+        "examplesMarkdown": "- «Ele é servidor, logo declarou seus bens»: a garantia implícita é «servidores declaram seus bens», e ela admite exceções.",
         "reflectionQuestions": [
           "Quando uma premissa acrescentada deixa de ser fiel?",
           "Todo argumento cabe num esquema dedutivo?"
@@ -232,7 +232,7 @@
           "Aplicá-la a um texto difícil.",
           "Distinguir caridade de concordância."
         ],
-        "theoryMarkdown": "### Interpretar maximizando o sentido\n\nDavidson argumenta que só se pode reconhecer um desacordo **contra um fundo de acordo**: se quase tudo o que o outro diz nos parece absurdo, o mais provável é que o estejamos traduzindo mal.\n\n### Na prática\n\nEntre leituras possíveis, prefira a que torna o texto mais coerente e mais plausível, **sem** ultrapassar o que ele diz. Depois critique essa versão.\n\n### Limite\n\nCaridade não é concordar nem corrigir o autor em silêncio; há textos incoerentes, e a leitura deve poder mostrá-lo.",
+        "theoryMarkdown": "### Interpretar maximizando o sentido\n\nDavidson argumenta que só se pode reconhecer um desacordo **contra um fundo de acordo**: se quase tudo o que o outro diz nos parece absurdo, o mais provável é que o estejamos traduzindo mal.\n\n### Na prática\n\nDavidson trata das condições para interpretar falantes. A regra a seguir é uma extensão didática dessa ideia à leitura de textos.\n\nEntre leituras possíveis, prefira a que torna o texto mais coerente e mais plausível, **sem** ultrapassar o que ele diz. Depois critique essa versão.\n\n### Limite\n\nCaridade não é concordar nem corrigir o autor em silêncio; há textos incoerentes, e a leitura deve poder mostrá-lo.",
         "concepts": [
           {
             "id": "concept.f14.caridade-interpretativa",
@@ -475,6 +475,11 @@
             "referenceId": "ref.aristoteles.refutacoes.1-3",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.falacias.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
           }
         ],
         "reviewPrompts": [
@@ -538,7 +543,8 @@
             ],
             "referenceIds": [
               "ref.aristoteles.refutacoes.4-5",
-              "ref.aristoteles.refutacoes.1-3"
+              "ref.aristoteles.refutacoes.1-3",
+              "ref.sep.falacias.sel"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",

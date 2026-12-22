@@ -9,23 +9,23 @@ Primeiro, **o que se quer sustentar** (a conclusão). Segundo, **o que se oferec
 
 ### Fidelidade e força
 
-Uma premissa acrescentada deve ser a mais plausível que o autor aceitaria e que baste para a ligação. Não se deve pôr na boca dele algo mais fraco só para derrubá-lo.
+Uma premissa acrescentada deve ser a mais plausível que o autor aceitaria e que baste para a ligação. Não se deve pôr na boca dele uma premissa menos plausível só para derrubá-lo.
 
 ### O esquema de Toulmin
 
-Toulmin propõe olhar para **dados**, **conclusão**, **garantia** (o que autoriza passar de uns a outra), **apoio** da garantia, **qualificador** («provavelmente») e condições de **refutação**. O esquema serve a argumentos que não são dedutivos.
+Toulmin propõe olhar para **dados**, **conclusão**, **garantia** (o que autoriza passar de uns a outra), **apoio** da garantia, **qualificador** («provavelmente») e condições de **refutação**. O esquema é especialmente útil para argumentos que não são dedutivos.
 """,
 [("premissa-implicita","Premissa implícita","Suposição não dita, necessária à passagem para a conclusão."),
  ("garantia-toulmin","Garantia","Regra ou princípio que autoriza passar dos dados à conclusão.")],
-"- «Ele é servidor, logo declarou o bem»: a garantia implícita é «servidores declaram bens», e ela admite exceções.",
+"- «Ele é servidor, logo declarou seus bens»: a garantia implícita é «servidores declaram seus bens», e ela admite exceções.",
 ["Quando uma premissa acrescentada deixa de ser fiel?","Todo argumento cabe num esquema dedutivo?"],
 ["ref.toulmin.uses.3"],["ref.stebbing.pensar.integral"],"ref.sep.argumento.sel",
 [("O que é a garantia em Toulmin?","O que autoriza passar dos dados à conclusão."),("Como escolher a premissa implícita?","A mais plausível que baste e que o autor aceitaria.")],
 "Leia o capítulo 3 de Toulmin.",
 ("LOGIC_EXERCISE","Reconstruir um argumento público","- Escolha um parágrafo de opinião (sem atribuir a pessoas), reconstrua-o nos dois modos (premissas e conclusão; esquema de Toulmin) e compare.",["c05","c06"]),
-[S("«A ponte está fechada, porque há rachaduras.» A premissa implícita mais adequada é:",["pontes com rachaduras devem ser fechadas","toda ponte está fechada","rachaduras não existem","quem fecha pontes erra"],"Liga o dado à conclusão sem exagerar o que o falante precisa supor.","c05","ARGUMENTATION"),
+[S("«A ponte deve ser fechada, porque há rachaduras.» A premissa implícita mais adequada é:",["pontes com rachaduras devem ser fechadas","toda ponte está fechada","rachaduras não existem","quem fecha pontes erra"],"Liga o dado à conclusão sem exagerar o que o falante precisa supor.","c05","ARGUMENTATION"),
  S("No esquema de Toulmin, «provavelmente» é:",["o qualificador","a garantia","o apoio","o dado"],"Ele indica a força com que a conclusão é afirmada.","c05","KNOWLEDGE"),
- V("Ao reconstruir, convém escolher a premissa implícita mais fraca possível para facilitar a refutação.",False,"A premissa deve ser a mais plausível que o autor aceitaria.","c13"),
+ V("Ao reconstruir, convém escolher a premissa implícita menos plausível, para facilitar a refutação.",False,"A premissa deve ser a mais plausível que o autor aceitaria.","c13"),
  S("Um argumento com conclusão provável e condições de exceção:",["pode ser bom sem ser dedutivamente válido","é sempre falacioso","não tem conclusão","só vale na matemática"],"Argumentos revisáveis têm força sem garantir a verdade.","c05","ARGUMENTATION")])
 u2=unit(MOD,2,"O princípio de caridade",2,
 ["Explicar a caridade interpretativa.","Aplicá-la a um texto difícil.","Distinguir caridade de concordância."],
@@ -35,6 +35,8 @@ r"""
 Davidson argumenta que só se pode reconhecer um desacordo **contra um fundo de acordo**: se quase tudo o que o outro diz nos parece absurdo, o mais provável é que o estejamos traduzindo mal.
 
 ### Na prática
+
+Davidson trata das condições para interpretar falantes. A regra a seguir é uma extensão didática dessa ideia à leitura de textos.
 
 Entre leituras possíveis, prefira a que torna o texto mais coerente e mais plausível, **sem** ultrapassar o que ele diz. Depois critique essa versão.
 
@@ -73,7 +75,7 @@ Dar a uma falha um nome de falácia não substitui mostrar **onde** o passo falh
  ("equivoco","Equívoco","Uso de um termo em sentidos diferentes dentro do mesmo argumento.")],
 "- «O fim de uma coisa é a sua perfeição; a morte é o fim da vida; logo a morte é a perfeição da vida»: «fim» muda de sentido.",
 ["Todo argumento ambíguo é mau?","Nomear a falácia ajuda ou atrapalha o debate?"],
-["ref.aristoteles.refutacoes.4-5"],["ref.aristoteles.refutacoes.1-3"],None,
+["ref.aristoteles.refutacoes.4-5"],["ref.aristoteles.refutacoes.1-3","ref.sep.falacias.sel"],None,
 [("O que é uma refutação aparente?","Parece refutar, mas não refuta."),("Qual o teste do equívoco?","Ver se o termo mantém o sentido.")],
 "Leia os capítulos 4 e 5 das Refutações sofísticas.",
 ("LOGIC_EXERCISE","Diagnosticar três argumentos","- Para três argumentos (um ambíguo, um inválido e um com premissa duvidosa), diga onde está a falha.",["c06","c05"]),

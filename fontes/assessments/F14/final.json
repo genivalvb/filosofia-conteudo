@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "o jogo causou a chuva"
+              "text": "o jogo só é adiado quando chove"
             },
             {
               "id": "b",
@@ -34,11 +34,11 @@
             },
             {
               "id": "c",
-              "text": "todo jogo é adiado"
+              "text": "sempre que o jogo é adiado, choveu"
             },
             {
               "id": "d",
-              "text": "nunca chove em jogos"
+              "text": "a chuva de hoje não era prevista"
             }
           ],
           "answerKey": [
@@ -98,11 +98,11 @@
           "options": [
             {
               "id": "a",
-              "text": "ignorar contradições"
+              "text": "a leitura mais próxima da nossa opinião"
             },
             {
               "id": "b",
-              "text": "concordar com o autor"
+              "text": "supor coerência mesmo contra o texto"
             },
             {
               "id": "c",
@@ -142,11 +142,11 @@
             },
             {
               "id": "c",
-              "text": "trocar os termos"
+              "text": "aceitar as premissas e recusar a conclusão"
             },
             {
               "id": "d",
-              "text": "encerrar o assunto"
+              "text": "procurar o erro apenas na forma lógica"
             }
           ],
           "answerKey": [
@@ -206,11 +206,11 @@
           "options": [
             {
               "id": "a",
-              "text": "dedução"
+              "text": "representatividade"
             },
             {
               "id": "b",
-              "text": "caridade"
+              "text": "insensibilidade ao tamanho da amostra"
             },
             {
               "id": "c",
@@ -238,29 +238,29 @@
         {
           "id": "q.f14.final.007",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Uma teoria compatível com qualquer resultado:",
+          "promptMarkdown": "Diante de um resultado contrário, um pesquisador acrescenta que o efeito só falha quando alguém tenta medi-lo. Do ponto de vista de Popper, o problema é que:",
           "options": [
             {
               "id": "a",
-              "text": "é necessariamente falsa"
+              "text": "um único resultado prova a teoria falsa com certeza"
             },
             {
               "id": "b",
-              "text": "é demonstrativa"
+              "text": "a teoria já havia sido confirmada antes"
             },
             {
               "id": "c",
-              "text": "é a mais comprovada"
+              "text": "hipóteses auxiliares nunca podem ser acrescentadas"
             },
             {
               "id": "d",
-              "text": "não se expõe a teste"
+              "text": "a ressalva protege a teoria e não pode ser testada"
             }
           ],
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Nada proíbe, então nada pode contradizê-la.",
+          "explanationMarkdown": "A revisão que apenas blinda a teoria reduz o que ela proíbe.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -278,15 +278,15 @@
           "options": [
             {
               "id": "a",
-              "text": "negar que haja verdade"
+              "text": "mostrar que toda opinião contém a mesma parte de verdade"
             },
             {
               "id": "b",
-              "text": "proibir opiniões erradas"
+              "text": "justificar que se suprima o comprovadamente falso"
             },
             {
               "id": "c",
-              "text": "provar a infalibilidade do Estado"
+              "text": "mostrar que nenhuma opinião pode ser verdadeira"
             },
             {
               "id": "d",
@@ -314,7 +314,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a lógica"
+              "text": "a verdade filosófica"
             },
             {
               "id": "b",
@@ -322,7 +322,7 @@
             },
             {
               "id": "c",
-              "text": "o silogismo"
+              "text": "a opinião sobre valores"
             },
             {
               "id": "d",
@@ -390,15 +390,15 @@
             },
             {
               "id": "b",
-              "text": "quem pergunta"
+              "text": "quem contesta primeiro"
             },
             {
               "id": "c",
-              "text": "quem ouve"
+              "text": "quem defende a posição minoritária"
             },
             {
               "id": "d",
-              "text": "ninguém"
+              "text": "quem arbitra a disputa"
             }
           ],
           "answerKey": [
@@ -418,34 +418,34 @@
         {
           "id": "q.f14.final.012",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Diante de boa objeção, restringir a tese é:",
+          "promptMarkdown": "Para o *Nyāya-sūtra* (1.1), a palavra (*śabda*) como meio de conhecimento é:",
           "options": [
             {
               "id": "a",
-              "text": "falácia"
+              "text": "qualquer enunciado que se ouve"
             },
             {
               "id": "b",
-              "text": "revisão racional"
+              "text": "a instrução de alguém confiável"
             },
             {
               "id": "c",
-              "text": "derrota sem valor"
+              "text": "um caso particular de inferência"
             },
             {
               "id": "d",
-              "text": "mudança de assunto"
+              "text": "uma forma de percepção auditiva"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A tese restrita pode sobreviver à objeção.",
+          "explanationMarkdown": "O sūtra a lista ao lado de percepção, inferência e comparação.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c15"
+            "comp.c03"
           ],
           "neutralityChecked": false,
           "sequence": 12,
@@ -494,7 +494,7 @@
           "options": [
             {
               "id": "a",
-              "text": "um vencedor prévio"
+              "text": "equivalência entre os termos"
             },
             {
               "id": "b",
@@ -502,11 +502,11 @@
             },
             {
               "id": "c",
-              "text": "mesma língua"
+              "text": "influência histórica comprovada"
             },
             {
               "id": "d",
-              "text": "mesma época"
+              "text": "mesma língua e mesma época"
             }
           ],
           "answerKey": [
@@ -530,7 +530,7 @@
           "options": [
             {
               "id": "a",
-              "text": "um rito"
+              "text": "uma substância que dura sob as percepções"
             },
             {
               "id": "b",
@@ -538,11 +538,11 @@
             },
             {
               "id": "c",
-              "text": "um carro puxado"
+              "text": "um carro e as suas peças"
             },
             {
               "id": "d",
-              "text": "uma substância simples observada"
+              "text": "uma tábula rasa que as recebe"
             }
           ],
           "answerKey": [
@@ -566,15 +566,15 @@
           "options": [
             {
               "id": "a",
-              "text": "designa a roda"
+              "text": "designa a soma das peças"
             },
             {
               "id": "b",
-              "text": "é sem sentido"
+              "text": "é um som sem uso algum"
             },
             {
               "id": "c",
-              "text": "designa uma alma eterna"
+              "text": "designa uma essência à parte das peças"
             },
             {
               "id": "d",
@@ -598,34 +598,34 @@
         {
           "id": "q.f14.final.017",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Uma semelhança entre argumentos de duas tradições:",
+          "promptMarkdown": "Para Reid, em relação à credulidade, a experiência:",
           "options": [
             {
               "id": "a",
-              "text": "não prova, sozinha, influência histórica"
+              "text": "a limita e a corrige"
             },
             {
               "id": "b",
-              "text": "prova identidade de doutrina"
+              "text": "a torna infalível"
             },
             {
               "id": "c",
-              "text": "prova contato"
+              "text": "a cria a partir do zero"
             },
             {
               "id": "d",
-              "text": "é irrelevante"
+              "text": "não exerce efeito algum"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Influência pede evidência histórica.",
+          "explanationMarkdown": "A confiança precede a verificação, e a experiência a restringe.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c03"
           ],
           "neutralityChecked": false,
           "sequence": 17,
@@ -714,7 +714,7 @@
             },
             {
               "id": "b",
-              "text": "a popularidade"
+              "text": "o acordo com o consenso"
             },
             {
               "id": "c",
@@ -722,7 +722,7 @@
             },
             {
               "id": "d",
-              "text": "o número de adjetivos"
+              "text": "o número de autores citados"
             }
           ],
           "answerKey": [
@@ -742,7 +742,7 @@
         {
           "id": "q.f14.final.021",
           "type": "ARGUMENT_CONSTRUCTION",
-          "promptMarkdown": "Receba de você mesmo um argumento sobre um tema público, sem identificar pessoas: reconstrua-o, avalie a evidência, proponha a melhor objeção e diga com que confiança sustentaria a conclusão.",
+          "promptMarkdown": "Escolha um argumento sobre um tema público, sem identificar pessoas: reconstrua-o, avalie a evidência, proponha a melhor objeção e diga com que confiança sustentaria a conclusão.",
           "expectedPoints": [
             "Reconstrução com premissas implícitas.",
             "Avaliação da evidência.",

@@ -21,19 +21,19 @@
         {
           "id": "q.f14.m02.u01.001",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "No exemplo, entre os positivos a proporção com a condição é baixa porque:",
+          "promptMarkdown": "Em 1.000 pessoas, 10 têm a condição; o teste detecta 9 delas e dá positivo em 5% das demais. Entre os positivos, a proporção com a condição é baixa porque:",
           "options": [
             {
               "id": "a",
-              "text": "não há taxa de base"
+              "text": "o teste deixa de detectar a maior parte dos doentes"
             },
             {
               "id": "b",
-              "text": "o teste nunca acerta"
+              "text": "erro de 5% significa que só 5% dos positivos têm a condição"
             },
             {
               "id": "c",
-              "text": "o cálculo ignora os doentes"
+              "text": "1.000 pessoas é amostra pequena demais para o cálculo"
             },
             {
               "id": "d",
@@ -61,15 +61,15 @@
           "options": [
             {
               "id": "a",
-              "text": "confirma o que já queríamos"
+              "text": "é muito provável se a hipótese for verdadeira, seja qual for a probabilidade se for falsa"
             },
             {
               "id": "b",
-              "text": "é citado por muitos"
+              "text": "torna a hipótese mais provável que a sua negação"
             },
             {
               "id": "c",
-              "text": "é raro em qualquer caso"
+              "text": "é compatível com a hipótese, isto é, não a contradiz"
             },
             {
               "id": "d",
@@ -93,9 +93,9 @@
         {
           "id": "q.f14.m02.u01.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A probabilidade de positivo dado que há doença é sempre igual à de doença dado o positivo.",
-          "answerKey": false,
-          "explanationMarkdown": "As duas diferem e dependem da taxa de base.",
+          "promptMarkdown": "Um teste pode detectar 90% dos doentes e, ainda assim, a maioria dos positivos não ter a doença.",
+          "answerKey": true,
+          "explanationMarkdown": "Com condição rara, os falsos positivos podem superar os verdadeiros.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -113,15 +113,15 @@
           "options": [
             {
               "id": "a",
-              "text": "uma dedução válida"
+              "text": "ancorar-se num número inicial"
             },
             {
               "id": "b",
-              "text": "aplicar o teorema corretamente"
+              "text": "julgar pela facilidade de lembrar casos"
             },
             {
               "id": "c",
-              "text": "um argumento de autoridade"
+              "text": "atualizar corretamente a probabilidade com nova evidência"
             },
             {
               "id": "d",
@@ -171,7 +171,7 @@
             },
             {
               "id": "b",
-              "text": "dedução"
+              "text": "insensibilidade ao tamanho da amostra"
             },
             {
               "id": "c",
@@ -203,7 +203,7 @@
           "options": [
             {
               "id": "a",
-              "text": "modus ponens"
+              "text": "representatividade"
             },
             {
               "id": "b",
@@ -215,7 +215,7 @@
             },
             {
               "id": "d",
-              "text": "caridade"
+              "text": "insensibilidade à taxa de base"
             }
           ],
           "answerKey": [
@@ -255,11 +255,11 @@
           "options": [
             {
               "id": "a",
-              "text": "é evidência direta"
+              "text": "basta, se o viés estiver documentado"
             },
             {
               "id": "b",
-              "text": "refuta o argumento"
+              "text": "refuta a tese, embora não o argumento"
             },
             {
               "id": "c",
@@ -267,7 +267,7 @@
             },
             {
               "id": "d",
-              "text": "é caridade interpretativa"
+              "text": "equivale a apontar uma premissa falsa"
             }
           ],
           "answerKey": [
@@ -317,11 +317,11 @@
             },
             {
               "id": "c",
-              "text": "é aceita pela maioria"
+              "text": "há observações que a confirmam e nenhuma rival disponível"
             },
             {
               "id": "d",
-              "text": "não pode ser testada"
+              "text": "cada uma das suas afirmações já foi verificada"
             }
           ],
           "answerKey": [
@@ -345,7 +345,7 @@
           "options": [
             {
               "id": "a",
-              "text": "é sempre desonesto"
+              "text": "refuta o critério, pois toda falha deve eliminar a teoria"
             },
             {
               "id": "b",
@@ -353,11 +353,11 @@
             },
             {
               "id": "c",
-              "text": "mostra que não há ciência"
+              "text": "é ilegítimo, pois só a teoria pode ser revista"
             },
             {
               "id": "d",
-              "text": "prova a teoria"
+              "text": "é legítimo sempre que a teoria tiver muitos êxitos"
             }
           ],
           "answerKey": [
@@ -397,7 +397,7 @@
           "options": [
             {
               "id": "a",
-              "text": "é demonstrativa"
+              "text": "é a mais bem corroborada"
             },
             {
               "id": "b",
@@ -405,7 +405,7 @@
             },
             {
               "id": "c",
-              "text": "é a mais forte possível"
+              "text": "é sem sentido"
             },
             {
               "id": "d",
@@ -452,7 +452,7 @@
           "options": [
             {
               "id": "a",
-              "text": "depende do tom de voz"
+              "text": "declara a maior confiança que o público aceita"
             },
             {
               "id": "b",
@@ -460,11 +460,11 @@
             },
             {
               "id": "c",
-              "text": "é sempre categórica"
+              "text": "suspende o juízo sempre que falta certeza"
             },
             {
               "id": "d",
-              "text": "evita qualquer compromisso"
+              "text": "dá o mesmo peso às posições a favor e contra"
             }
           ],
           "answerKey": [
@@ -488,15 +488,15 @@
           "options": [
             {
               "id": "a",
-              "text": "o assunto é popular"
+              "text": "há opiniões opostas amplamente divulgadas"
             },
             {
               "id": "b",
-              "text": "alguém nega sem argumento"
+              "text": "uma minoria nega o resultado sem apresentar razões"
             },
             {
               "id": "c",
-              "text": "ninguém estudou"
+              "text": "ainda não há certeza absoluta sobre o tema"
             },
             {
               "id": "d",

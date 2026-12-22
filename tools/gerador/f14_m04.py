@@ -11,7 +11,7 @@ A tradição do Nyāya distingue a discussão que busca a verdade (**vāda**), a
 
 Nos *Tópicos*, a dialética argumenta a partir de opiniões aceitas; serve ao exercício, à conversa e ao exame filosófico.
 
-### Regras mínimas
+### Regras mínimas (formulação didática contemporânea, não extraída do Nyāya nem dos *Tópicos*)
 
 Dizer a tese; aceitar o ônus da prova do que se afirma; responder ao que foi dito; poder conceder.
 """,

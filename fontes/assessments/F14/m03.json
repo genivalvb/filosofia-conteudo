@@ -25,15 +25,15 @@
           "options": [
             {
               "id": "a",
-              "text": "garante a certeza"
+              "text": "é legítimo quando a maioria tem certeza da falsidade"
             },
             {
               "id": "b",
-              "text": "só prejudica quem fala"
+              "text": "só é um mal se a opinião se revelar verdadeira"
             },
             {
               "id": "c",
-              "text": "é sempre inofensivo"
+              "text": "nada custa à opinião correta já estabelecida"
             },
             {
               "id": "d",
@@ -61,11 +61,11 @@
           "options": [
             {
               "id": "a",
-              "text": "discute demais"
+              "text": "duvida de tudo e por isso tolera tudo"
             },
             {
               "id": "b",
-              "text": "escreve pouco"
+              "text": "supõe que a verdade está sempre no meio"
             },
             {
               "id": "c",
@@ -73,7 +73,7 @@
             },
             {
               "id": "d",
-              "text": "nunca tem opinião"
+              "text": "discute a opinião antes de rejeitá-la"
             }
           ],
           "answerKey": [
@@ -113,15 +113,15 @@
           "options": [
             {
               "id": "a",
-              "text": "quem imprimiu o livro"
+              "text": "se é possível recusar de saída o valor da verdade"
             },
             {
               "id": "b",
-              "text": "se o capítulo é longo"
+              "text": "se quem parte de outra doutrina aceitaria a liberdade"
             },
             {
               "id": "c",
-              "text": "por que ele nasceu no século XIX"
+              "text": "se Mill praticou na vida o que escreveu"
             },
             {
               "id": "d",
@@ -167,11 +167,11 @@
           "options": [
             {
               "id": "a",
-              "text": "é irrelevante para a política"
+              "text": "é apenas a opinião da maioria sobre o passado"
             },
             {
               "id": "b",
-              "text": "não admite erro"
+              "text": "pode ser deduzida de novo, mas com dificuldade"
             },
             {
               "id": "c",
@@ -179,7 +179,7 @@
             },
             {
               "id": "d",
-              "text": "é demonstrada como um teorema"
+              "text": "é necessária e por isso incomoda o poder"
             }
           ],
           "answerKey": [
@@ -203,15 +203,15 @@
           "options": [
             {
               "id": "a",
-              "text": "dispensa qualquer informação"
+              "text": "pode escolher os fatos que lhe convêm"
             },
             {
               "id": "b",
-              "text": "substitui os fatos"
+              "text": "vale tanto quanto o registro do acontecimento"
             },
             {
               "id": "c",
-              "text": "é o mesmo que um teorema"
+              "text": "só é legítima quando unânime"
             },
             {
               "id": "d",
@@ -251,15 +251,15 @@
         {
           "id": "q.f14.m03.u02.004",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A dificuldade que permanece é:",
+          "promptMarkdown": "Uma dificuldade na aplicação da distinção entre fato e opinião é:",
           "options": [
             {
               "id": "a",
-              "text": "saber se há números"
+              "text": "decidir se verdades matemáticas dependem de testemunhas"
             },
             {
               "id": "b",
-              "text": "decidir o gênero do ensaio"
+              "text": "saber se opiniões devem existir na política"
             },
             {
               "id": "c",
@@ -267,7 +267,7 @@
             },
             {
               "id": "d",
-              "text": "provar um silogismo"
+              "text": "provar fatos passados por demonstração"
             }
           ],
           "answerKey": [
@@ -314,15 +314,15 @@
             },
             {
               "id": "b",
-              "text": "resume só as frases fracas"
+              "text": "começa pela objeção e resume só o que ela atinge"
             },
             {
               "id": "c",
-              "text": "omite o texto"
+              "text": "corrige em silêncio as falhas do autor"
             },
             {
               "id": "d",
-              "text": "declara a posição errada"
+              "text": "reproduz o texto parágrafo a parágrafo"
             }
           ],
           "answerKey": [
@@ -346,15 +346,15 @@
           "options": [
             {
               "id": "a",
-              "text": "a que xinga o autor"
+              "text": "a que contesta um exemplo dispensável"
             },
             {
               "id": "b",
-              "text": "a que não toca a conclusão"
+              "text": "a que rejeita a conclusão sem indicar premissa"
             },
             {
               "id": "c",
-              "text": "a mais fácil de responder"
+              "text": "a que se responde mais facilmente"
             },
             {
               "id": "d",
@@ -404,7 +404,8 @@
           "rubricId": "rub.ensaio-geral",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
           "dimensions": [
-            "INTELLECTUAL_PRODUCTION"
+            "INTELLECTUAL_PRODUCTION",
+            "INTERPRETATION"
           ],
           "competencyIds": [
             "comp.c05",

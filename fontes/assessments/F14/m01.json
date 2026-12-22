@@ -21,19 +21,19 @@
         {
           "id": "q.f14.m01.u01.001",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "«A ponte está fechada, porque há rachaduras.» A premissa implícita mais adequada é:",
+          "promptMarkdown": "«A ponte deve ser fechada, porque há rachaduras.» A premissa implícita mais adequada é:",
           "options": [
             {
               "id": "a",
-              "text": "quem fecha pontes erra"
+              "text": "toda ponte fechada ao trânsito tem rachaduras"
             },
             {
               "id": "b",
-              "text": "rachaduras não existem"
+              "text": "rachaduras são o único motivo para fechar uma ponte"
             },
             {
               "id": "c",
-              "text": "toda ponte está fechada"
+              "text": "toda ponte deve ser fechada para ser inspecionada"
             },
             {
               "id": "d",
@@ -93,7 +93,7 @@
         {
           "id": "q.f14.m01.u01.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Ao reconstruir, convém escolher a premissa implícita mais fraca possível para facilitar a refutação.",
+          "promptMarkdown": "Ao reconstruir, convém escolher a premissa implícita menos plausível, para facilitar a refutação.",
           "answerKey": false,
           "explanationMarkdown": "A premissa deve ser a mais plausível que o autor aceitaria.",
           "dimensions": [
@@ -113,15 +113,15 @@
           "options": [
             {
               "id": "a",
-              "text": "só vale na matemática"
+              "text": "torna-se dedutivamente válido quando se declaram as exceções"
             },
             {
               "id": "b",
-              "text": "não tem conclusão"
+              "text": "só é aceitável depois de eliminadas todas as exceções"
             },
             {
               "id": "c",
-              "text": "é sempre falacioso"
+              "text": "é defeituoso, pois as premissas deveriam garantir a conclusão"
             },
             {
               "id": "d",
@@ -167,11 +167,11 @@
           "options": [
             {
               "id": "a",
-              "text": "concluir que a pessoa não tem crenças"
+              "text": "concluir que ela segue uma lógica que não podemos conhecer"
             },
             {
               "id": "b",
-              "text": "encerrar a conversa"
+              "text": "atribuir-lhe um esquema conceitual inteiramente diverso"
             },
             {
               "id": "c",
@@ -179,7 +179,7 @@
             },
             {
               "id": "d",
-              "text": "aceitar tudo sem exame"
+              "text": "manter a tradução e atribuir-lhe erro em quase tudo"
             }
           ],
           "answerKey": [
@@ -203,7 +203,7 @@
           "options": [
             {
               "id": "a",
-              "text": "ignorar passagens difíceis"
+              "text": "preferir a leitura mais próxima das nossas convicções"
             },
             {
               "id": "b",
@@ -211,11 +211,11 @@
             },
             {
               "id": "c",
-              "text": "substituir o que o autor disse pelo que achamos"
+              "text": "supor coerência mesmo contra o que o texto diz"
             },
             {
               "id": "d",
-              "text": "concordar com a conclusão"
+              "text": "tomar cada frase isolada no sentido mais literal"
             }
           ],
           "answerKey": [
@@ -255,15 +255,15 @@
           "options": [
             {
               "id": "a",
-              "text": "ler o texto duas vezes"
+              "text": "apontar uma incoerência que o texto de fato contém"
             },
             {
               "id": "b",
-              "text": "entender demais o texto"
+              "text": "manter no resumo uma tese estranha que o autor sustenta"
             },
             {
               "id": "c",
-              "text": "citar com localizador"
+              "text": "justificar pelo texto a leitura preferida entre duas"
             },
             {
               "id": "d",
@@ -310,7 +310,7 @@
           "options": [
             {
               "id": "a",
-              "text": "falar de morte"
+              "text": "partir de uma premissa empiricamente falsa sobre a morte"
             },
             {
               "id": "b",
@@ -318,11 +318,11 @@
             },
             {
               "id": "c",
-              "text": "a conclusão ser desagradável"
+              "text": "afirmar o consequente de uma condicional"
             },
             {
               "id": "d",
-              "text": "não haver premissas"
+              "text": "generalizar a partir de um único caso"
             }
           ],
           "answerKey": [
@@ -346,7 +346,7 @@
           "options": [
             {
               "id": "a",
-              "text": "mudar de assunto"
+              "text": "mostrar que a conclusão não decorre das premissas"
             },
             {
               "id": "b",
@@ -354,11 +354,11 @@
             },
             {
               "id": "c",
-              "text": "chamá-lo de sofisma"
+              "text": "mostrar que quem o propõe tem interesse na conclusão"
             },
             {
               "id": "d",
-              "text": "dizer que a conclusão é estranha, apenas"
+              "text": "mostrar que a conclusão contraria a opinião comum, sem tocar nas premissas"
             }
           ],
           "answerKey": [
