@@ -181,6 +181,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a escolha de cada um propõe uma imagem do humano?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem escolhe afirma o que julga digno de escolher"
+            },
+            {
+              "id": "b",
+              "text": "porque o conselheiro decide por todos os outros"
+            },
+            {
+              "id": "c",
+              "text": "porque os valores já estão fixados antes de qualquer ato"
+            },
+            {
+              "id": "d",
+              "text": "porque toda escolha é ordenada por uma natureza dada"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Daí a angústia.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o conselho não livra o jovem de responder por si?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nenhum conselheiro fala a verdade a ninguém"
+            },
+            {
+              "id": "b",
+              "text": "escolher a quem perguntar já é uma escolha sua"
+            },
+            {
+              "id": "c",
+              "text": "porque o conselho é sempre uma ordem obrigatória"
+            },
+            {
+              "id": "d",
+              "text": "porque a moral geral decide o caso sem ele"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A responsabilidade permanece.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a noção de má-fé permite responder sobre a arbitrariedade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "há um código de valores que a razão descobre no mundo"
+            },
+            {
+              "id": "b",
+              "text": "há juízos sobre quem foge da própria liberdade"
+            },
+            {
+              "id": "c",
+              "text": "há escolhas que não dependem de ninguém"
+            },
+            {
+              "id": "d",
+              "text": "há uma natureza humana que julga por todos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A crítica mostra a fuga.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +471,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa a má-fé jogar com facticidade e transcendência?",
+          "options": [
+            {
+              "id": "a",
+              "text": "reduz toda ação ao corpo de quem a faz"
+            },
+            {
+              "id": "b",
+              "text": "nega que exista qualquer situação para o sujeito"
+            },
+            {
+              "id": "c",
+              "text": "afirma sempre que o passado não existiu"
+            },
+            {
+              "id": "d",
+              "text": "troca de lado conforme convém para não decidir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ora «sou assim», ora «nada me prende».",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o censor inconsciente não resolveria o enigma?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a mentira não supõe que alguém saiba"
+            },
+            {
+              "id": "b",
+              "text": "porque Freud nunca escreveu sobre nenhuma censura"
+            },
+            {
+              "id": "c",
+              "text": "porque o inconsciente é sempre mais lento que a consciência"
+            },
+            {
+              "id": "d",
+              "text": "ele precisaria saber o que censura, e o problema volta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O problema se desloca.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que resposta os defensores da psicanálise dão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a sinceridade total é a cura para a má-fé"
+            },
+            {
+              "id": "b",
+              "text": "a mentira comum e a má-fé são a mesma coisa"
+            },
+            {
+              "id": "c",
+              "text": "o garçom prova que não há inconsciente algum"
+            },
+            {
+              "id": "d",
+              "text": "a objeção simplifica a teoria que pretende refutar"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A disputa continua.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +761,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m03.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como a opressão muda o que se diz sobre a liberdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela transforma toda pessoa em puro objeto para sempre"
+            },
+            {
+              "id": "b",
+              "text": "ela limita a situação em que se pode agir"
+            },
+            {
+              "id": "c",
+              "text": "ela não toca a liberdade, que é igual em toda parte"
+            },
+            {
+              "id": "d",
+              "text": "ela faz da liberdade algo sem relação com os outros"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Há situações que fecham o futuro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que se segue de o homem ter sido posto como sujeito?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a mulher é definida como o Outro em relação a ele"
+            },
+            {
+              "id": "b",
+              "text": "o feminino fica fixado pela biologia de cada uma"
+            },
+            {
+              "id": "c",
+              "text": "a mulher nunca pode tomar qualquer decisão própria"
+            },
+            {
+              "id": "d",
+              "text": "o homem e a mulher são iguais em toda situação"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a tese da introdução.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que limite de alcance algumas leitoras apontam na análise?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nega a existência de qualquer tipo de opressão"
+            },
+            {
+              "id": "b",
+              "text": "não diz coisa alguma sobre o corpo de ninguém"
+            },
+            {
+              "id": "c",
+              "text": "toma experiências de certas mulheres como medida"
+            },
+            {
+              "id": "d",
+              "text": "afirma que a situação não importa à liberdade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A discussão prossegue.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

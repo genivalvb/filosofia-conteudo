@@ -181,6 +181,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue o esquema histórico-racial de uma natureza?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é produzido por relatos e relações, e não dado"
+            },
+            {
+              "id": "b",
+              "text": "é uma propriedade biológica que não se altera"
+            },
+            {
+              "id": "c",
+              "text": "é a escolha livre de cada um sobre si"
+            },
+            {
+              "id": "d",
+              "text": "é a consciência do corpo sem olhar de ninguém"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É efeito de relações.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Fanon recusa a leitura de Sartre sobre a negritude?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque Sartre negava que houvesse racismo"
+            },
+            {
+              "id": "b",
+              "text": "porque a negritude não existia em 1952"
+            },
+            {
+              "id": "c",
+              "text": "trata como etapa o que ele está vivendo"
+            },
+            {
+              "id": "d",
+              "text": "porque Sartre não falava de dialética alguma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A etapa retira o vivido.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel a vergonha diante do olhar tem na comparação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "reduz o problema a um descuido de quem espia"
+            },
+            {
+              "id": "b",
+              "text": "mostra como o sujeito passa a ver-se como objeto"
+            },
+            {
+              "id": "c",
+              "text": "prova que o racismo não altera o olhar de ninguém"
+            },
+            {
+              "id": "d",
+              "text": "mostra que o olhar do outro nunca tem efeito"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sartre a toma como geral.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +471,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Fanon descreve o mundo colonial como dividido em dois?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque há só dois países envolvidos na guerra"
+            },
+            {
+              "id": "b",
+              "text": "porque tem duas línguas oficiais iguais"
+            },
+            {
+              "id": "c",
+              "text": "é separado e mantido pela força"
+            },
+            {
+              "id": "d",
+              "text": "porque colonos e colonizados têm os mesmos direitos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A força o sustenta.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a premissa do raciocínio sobre a resposta do colonizado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a descolonização não envolve conflito"
+            },
+            {
+              "id": "b",
+              "text": "a ordem colonial já é ela mesma violência"
+            },
+            {
+              "id": "c",
+              "text": "o colonizado nunca interioriza inferioridade"
+            },
+            {
+              "id": "d",
+              "text": "a violência é sempre um bem em qualquer contexto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o passo a examinar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que separar descrever, explicar e justificar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o prefácio de Sartre resolve a questão"
+            },
+            {
+              "id": "b",
+              "text": "porque explicar um ato é sempre aprová-lo"
+            },
+            {
+              "id": "c",
+              "text": "porque nada no texto de Fanon descreve fatos"
+            },
+            {
+              "id": "d",
+              "text": "um relato de causas não é por si um aval moral"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "São operações distintas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -546,6 +762,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m05.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando a pergunta religiosa volta, segundo o capítulo 1?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando as utilidades das coisas perdem o sentido"
+            },
+            {
+              "id": "b",
+              "text": "quando a religião se mostra útil à sociedade"
+            },
+            {
+              "id": "c",
+              "text": "quando a consciência domina todos os objetos"
+            },
+            {
+              "id": "d",
+              "text": "quando desaparece toda relação com a morte"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A utilidade cala.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue a niilidade da vacuidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a segunda é o retorno ao campo da consciência"
+            },
+            {
+              "id": "b",
+              "text": "as duas são nomes para a mesma ausência"
+            },
+            {
+              "id": "c",
+              "text": "a primeira é um campo de sujeito e objeto em oposição"
+            },
+            {
+              "id": "d",
+              "text": "a primeira nega; na segunda as coisas se mostram"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Há um passo além da negação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que aproximar Nishitani de Heidegger pede cautela?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nishitani nunca leu nenhum autor europeu"
+            },
+            {
+              "id": "b",
+              "text": "temas parecidos partem de tradições diferentes"
+            },
+            {
+              "id": "c",
+              "text": "Heidegger era budista e escreveu em japonês"
+            },
+            {
+              "id": "d",
+              "text": "a niilidade não aparece em nenhum dos dois"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Semelhança não é identidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

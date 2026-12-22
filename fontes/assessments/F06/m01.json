@@ -181,6 +181,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o esteta corre o risco do tédio e do desespero?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque se compromete demais cedo com um dever escolhido para a vida inteira"
+            },
+            {
+              "id": "b",
+              "text": "porque não sente nada diante das coisas belas"
+            },
+            {
+              "id": "c",
+              "text": "troca de possibilidade sem se comprometer com nenhuma"
+            },
+            {
+              "id": "d",
+              "text": "porque vive sempre segundo a distinção entre bem e mal"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O interessante se esgota.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que o «querer escolher» de Wilhelm difere de preferir um bem a outro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "põe a vida sob a distinção entre bem e mal"
+            },
+            {
+              "id": "b",
+              "text": "é escolher entre duas obras de arte igualmente belas e interessantes"
+            },
+            {
+              "id": "c",
+              "text": "é recusar toda escolha em nome da liberdade"
+            },
+            {
+              "id": "d",
+              "text": "é seguir sem exame o gosto do momento"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A escolha fundamental é anterior.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que consequência a pseudonímia tem para a interpretação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não se pode tomar o assessor como porta-voz do autor"
+            },
+            {
+              "id": "b",
+              "text": "o esteta é seguramente o que Kierkegaard defende"
+            },
+            {
+              "id": "c",
+              "text": "o leitor pode ignorar o texto inteiro como mera ficção sem ideia"
+            },
+            {
+              "id": "d",
+              "text": "a obra dá o veredito final sobre o melhor modo de vida"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Convoca a decidir.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +471,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Silentio põe o ético do lado do universal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque é o que o herói trágico rejeita por completo"
+            },
+            {
+              "id": "b",
+              "text": "vale para todos e pode ser justificado diante de todos"
+            },
+            {
+              "id": "c",
+              "text": "porque é a relação privada de cada indivíduo com o absoluto, que não se diz"
+            },
+            {
+              "id": "d",
+              "text": "porque é um conjunto de costumes sem alguma obrigação"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O universal é dizível.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o herói trágico ainda pode ser compreendido?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque age sem nenhum motivo que alguém possa conhecer"
+            },
+            {
+              "id": "b",
+              "text": "porque Deus lhe ordenou em segredo e a ninguém mais"
+            },
+            {
+              "id": "c",
+              "text": "porque não sacrifica nada de valor"
+            },
+            {
+              "id": "d",
+              "text": "age por um dever mais alto que os outros reconhecem"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Agamêmnon troca um dever por outro.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual resposta leitores dão à preocupação com o abuso da noção?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o problema é resolvido pelo herói trágico"
+            },
+            {
+              "id": "b",
+              "text": "o texto descreve a fé e não dá licença a ninguém"
+            },
+            {
+              "id": "c",
+              "text": "a ordem divina alegada vale sempre como justificativa pública"
+            },
+            {
+              "id": "d",
+              "text": "Silentio afirma que compreende Abraão por completo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Descrever não é autorizar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +761,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m01.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a angústia é chamada de «vertigem da liberdade»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a liberdade não tem relação com escolha"
+            },
+            {
+              "id": "b",
+              "text": "porque o medo de um perigo concreto faz o corpo tremer e cair"
+            },
+            {
+              "id": "c",
+              "text": "porque é um mal do ouvido interno descrito pelo médico"
+            },
+            {
+              "id": "d",
+              "text": "diante do possível, o indivíduo se vê capaz de agir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Possibilidade sem objeto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Climacus quer evitar ao falar do «como»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que alguém tenha alguma crença religiosa"
+            },
+            {
+              "id": "b",
+              "text": "que se investigue qualquer fato histórico"
+            },
+            {
+              "id": "c",
+              "text": "que se fale de verdade sem perguntar como se vive"
+            },
+            {
+              "id": "d",
+              "text": "que a matemática se torne uma questão de paixão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O como da existência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a acusação de relativismo não se segue do texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o texto nega que exista alguma verdade objetiva"
+            },
+            {
+              "id": "b",
+              "text": "a tese não diz que a intensidade torne verdadeiro"
+            },
+            {
+              "id": "c",
+              "text": "porque Climacus recusa toda pergunta sobre o conteúdo"
+            },
+            {
+              "id": "d",
+              "text": "porque o livro só trata de matemática e de física"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A distinção protege a objetividade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

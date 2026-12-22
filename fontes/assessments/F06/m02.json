@@ -181,6 +181,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o martelo quebrado aparece como simplesmente presente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "interrompe o uso e passa a ser notado como coisa"
+            },
+            {
+              "id": "b",
+              "text": "porque remete ao prego e à tábua com mais clareza"
+            },
+            {
+              "id": "c",
+              "text": "porque só então adquire forma e peso de objeto"
+            },
+            {
+              "id": "d",
+              "text": "deixa de ser uma coisa e passa a ser um sujeito que pensa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Quebra o uso.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a análise do ser-no-mundo contesta no ponto de partida cartesiano?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que o uso de um martelo seja uma prática"
+            },
+            {
+              "id": "b",
+              "text": "que o Dasein compreenda de algum modo o ser"
+            },
+            {
+              "id": "c",
+              "text": "que o conhecimento teórico seja um modo de estar"
+            },
+            {
+              "id": "d",
+              "text": "que haja um sujeito fechado a buscar o mundo lá fora"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A unidade precede.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual objeção se pode fazer à primazia do uso?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a adesão política do autor resolve a questão teórica"
+            },
+            {
+              "id": "b",
+              "text": "o martelo não pode ser objeto de qualquer conhecimento"
+            },
+            {
+              "id": "c",
+              "text": "a prática ainda precisa de algum saber e de reflexão"
+            },
+            {
+              "id": "d",
+              "text": "o uso nunca se interrompe e por isso nada se vê"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O ponto é discutido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +471,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o impessoal indica sobre o cotidiano?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que ninguém nunca faz o que os outros fazem"
+            },
+            {
+              "id": "b",
+              "text": "que o indivíduo vive sempre em completa solidão"
+            },
+            {
+              "id": "c",
+              "text": "que se age como «se» age, sem escolher de fato"
+            },
+            {
+              "id": "d",
+              "text": "que há um grupo secreto que decide por todos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Uma forma de ser.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a angústia abre ao Dasein, segundo o texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a certeza de uma ameaça vinda de um ente determinado"
+            },
+            {
+              "id": "b",
+              "text": "um código de regras morais para decidir o que fazer"
+            },
+            {
+              "id": "c",
+              "text": "a possibilidade de existir como o seu próprio si"
+            },
+            {
+              "id": "d",
+              "text": "a saída do mundo compartilhado para sempre"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O familiar perde o sentido.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m02.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o vocabulário da autenticidade é discutido?",
+          "options": [
+            {
+              "id": "a",
+              "text": "soa como juízo de valor, embora se diga descritivo"
+            },
+            {
+              "id": "b",
+              "text": "porque autêntico significa apenas verdadeiro por lógica"
+            },
+            {
+              "id": "c",
+              "text": "porque o cuidado não se liga de modo algum à existência"
+            },
+            {
+              "id": "d",
+              "text": "porque o texto proíbe o uso da palavra «próprio»"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Descrição e valoração.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +761,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m02.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a antecipação da morte faz com as demais possibilidades?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as faz depender da opinião do impessoal"
+            },
+            {
+              "id": "b",
+              "text": "as transforma em fatos que acontecem aos outros"
+            },
+            {
+              "id": "c",
+              "text": "permite ordená-las à luz do fim"
+            },
+            {
+              "id": "d",
+              "text": "as elimina todas, porque nada mais vale a pena"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Não é esperar nem provocar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m02.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que ninguém pode morrer a morte de outro, no sentido do texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "cada um tem de assumir sozinho o próprio fim"
+            },
+            {
+              "id": "b",
+              "text": "porque a morte não acontece a ninguém em particular"
+            },
+            {
+              "id": "c",
+              "text": "porque o impessoal morre por todos nós"
+            },
+            {
+              "id": "d",
+              "text": "porque o falecimento não pode ser observado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Irrelacionável.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m02.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o alcance da crítica de que a decisão não tem conteúdo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "poderia servir a qualquer causa, inclusive má"
+            },
+            {
+              "id": "b",
+              "text": "mostraria que a morte não é certa para ninguém"
+            },
+            {
+              "id": "c",
+              "text": "provaria que o chamado vem de um grupo determinado"
+            },
+            {
+              "id": "d",
+              "text": "tornaria desnecessária qualquer situação de ação"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o centro da objeção.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

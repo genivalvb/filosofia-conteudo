@@ -181,6 +181,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o absurdo não está só no mundo nem só no homem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o homem é irracional e o mundo racional"
+            },
+            {
+              "id": "b",
+              "text": "nasce do confronto entre os dois"
+            },
+            {
+              "id": "c",
+              "text": "porque o mundo é claro e o homem não quer saber"
+            },
+            {
+              "id": "d",
+              "text": "porque é um nome vazio, sem referência alguma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É uma relação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o salto para uma explicação total é uma saída recusada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque mantém o absurdo com toda a lucidez"
+            },
+            {
+              "id": "b",
+              "text": "porque nega que haja qualquer desejo de clareza"
+            },
+            {
+              "id": "c",
+              "text": "suprime um dos termos, o mundo que não responde"
+            },
+            {
+              "id": "d",
+              "text": "porque mata o homem que se faz a pergunta"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Suprime o problema.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta a passagem do absurdo à revolta deixa aberta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "por que a revolta e não a indiferença"
+            },
+            {
+              "id": "b",
+              "text": "por que Sísifo não existiu realmente"
+            },
+            {
+              "id": "c",
+              "text": "por que o mundo responde a todas as perguntas"
+            },
+            {
+              "id": "d",
+              "text": "por que a pedra volta sempre para o alto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Não se segue sem mais.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -364,6 +472,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f06.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a passagem de «eu» a «nós» mostra na revolta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o valor defendido vale também para os outros"
+            },
+            {
+              "id": "b",
+              "text": "o revoltado passa a mandar em todos"
+            },
+            {
+              "id": "c",
+              "text": "o absurdo desaparece completamente"
+            },
+            {
+              "id": "d",
+              "text": "a revolta é um protesto só individual"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Daí a solidariedade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "De onde vem o limite da revolta fiel a si mesma?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a história já decidiu o fim de cada luta"
+            },
+            {
+              "id": "b",
+              "text": "porque a revolta não admite nenhum meio violento jamais"
+            },
+            {
+              "id": "c",
+              "text": "porque os meios não têm relação com os fins"
+            },
+            {
+              "id": "d",
+              "text": "quem defende um valor para todos não pode aniquilá-los"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A coerência limita.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual era o ponto de Sartre e Jeanson contra Camus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a revolta era sempre um crime a ser punido"
+            },
+            {
+              "id": "b",
+              "text": "a moral abstrata não enfrentava a opressão concreta"
+            },
+            {
+              "id": "c",
+              "text": "o fim histórico não justifica nenhum meio"
+            },
+            {
+              "id": "d",
+              "text": "o absurdo não existe em nenhum lugar do mundo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A polêmica de 1952.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
