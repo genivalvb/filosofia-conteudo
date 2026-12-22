@@ -96,7 +96,7 @@
             "id": "task.f07.m01.u01.t01",
             "type": "READING",
             "title": "Ler a definição de silogismo",
-            "description": "Leitura de *Analíticos anteriores* I, 1.",
+            "description": "Leitura de Analíticos anteriores I, 1.",
             "pedagogicalObjective": "Conhecer a primeira definição sistemática de inferência necessária.",
             "instructionsMarkdown": "- Leia o capítulo 1 do Livro I, com atenção a 24b18–20.\n- No caderno, faça um resumo de leitura: o que Aristóteles chama de premissa, de termo e de silogismo, e o que significa «seguir-se necessariamente».",
             "estimatedMinutes": 60,
@@ -403,7 +403,7 @@
         "learningObjectives": [
           "Explicar o que é a forma lógica de um argumento e por que a validade depende dela.",
           "Reconhecer ambiguidades da linguagem comum que afetam a validade.",
-          "Explicar o propósito de Frege ao criar uma linguagem lógica (Prefácio da *Conceitografia*).",
+          "Explicar o propósito de Frege ao criar uma linguagem lógica (Prefácio da Conceitografia).",
           "Simbolizar frases simples com letras e conectivos."
         ],
         "theoryMarkdown": "### A validade está na forma\n\nCompare: «Se chove, a rua molha; chove; logo, a rua molha» e «Se o número é par, é divisível por 2; o número é par; logo, é divisível por 2». Os assuntos são diferentes, mas a estrutura é a mesma: **se P, então Q; P; logo, Q**. É essa estrutura, a **forma lógica**, que faz os dois argumentos válidos. Por isso a lógica pode estudar a validade sem estudar chuva nem números: ela substitui as frases por letras (variáveis) e examina as formas. Um argumento é formalmente válido quando **toda** substituição que torne as premissas verdadeiras torna a conclusão verdadeira.\n\n### Por que a linguagem comum atrapalha\n\nA linguagem do dia a dia não mostra a forma com clareza.\n\n- **Ambiguidade lexical**: «banco» (de sentar ou de dinheiro). Um argumento que usa a palavra em sentidos diferentes nas premissas pode parecer válido sem ser (é a falácia do equívoco, módulo 5).\n- **Ambiguidade estrutural**: «Todos os alunos não fizeram a prova» quer dizer que nenhum fez, ou que nem todos fizeram?\n- **Conectivos enganosos**: «e» às vezes indica ordem temporal («casou e teve filhos» não é o mesmo que «teve filhos e casou»); «ou» às vezes exclui as duas alternativas, às vezes não.\n- **Formas gramaticais iguais, formas lógicas diferentes**: «Ninguém veio» tem a gramática de «João veio», mas «ninguém» não é o nome de alguém.\n\n### O projeto de Frege\n\nEm 1879, Gottlob Frege publicou a *Conceitografia*, uma «linguagem de fórmulas do pensamento puro, modelada na da aritmética». No Prefácio, ele explica o motivo: queria verificar até onde se pode chegar na aritmética só por inferências, sem apelo à intuição, e para isso precisava que nenhuma premissa entrasse despercebida numa cadeia de raciocínio. A linguagem comum, diz ele, não basta para esse fim, porque não deixa ver todos os passos. Frege compara a relação entre sua conceitografia e a linguagem comum à que há entre o microscópio e o olho: o olho é mais versátil, mas para certos fins científicos o instrumento é indispensável. A comparação também diz o limite do projeto: a linguagem formal não substitui a comum, serve a fins específicos.\n\n### Simbolizar\n\nNeste curso, letras maiúsculas (P, Q, R) representam frases declarativas simples, e os conectivos serão: **¬** (não), **∧** (e), **∨** (ou, no sentido inclusivo), **→** (se... então) e **↔** (se e somente se). «Se chover e fizer frio, não saio» fica (C ∧ F) → ¬S, com C = chove, F = faz frio, S = saio. Simbolizar já é interpretar: é preciso decidir o que a frase quer dizer antes de escrevê-la, e às vezes há mais de uma simbolização razoável. O módulo 2 estuda esses conectivos com precisão.",
@@ -695,7 +695,7 @@
             "id": "task.f07.m01.u04.t02",
             "type": "READING",
             "title": "Reler o dilema de Eutífron",
-            "description": "Leitura de *Eutífron* 9e–11b.",
+            "description": "Leitura de Eutífron 9e–11b.",
             "pedagogicalObjective": "Preparar o mapeamento de um argumento clássico.",
             "instructionsMarkdown": "- Releia *Eutífron* 9e–11b (o texto foi lido em F01).\n- Anote no caderno as afirmações de Sócrates que funcionam como premissas e a conclusão a que ele chega.",
             "estimatedMinutes": 40,

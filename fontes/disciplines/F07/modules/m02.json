@@ -3,7 +3,7 @@
   "module": {
     "id": "mod.f07.m02",
     "title": "Lógica proposicional e dedução natural",
-    "description": "Conectivos verofuncionais, tabelas de verdade, tautologia, equivalência e validade, e o sistema de dedução natural para a lógica proposicional, com o *Tractatus* de Wittgenstein e o debate sobre o condicional material.",
+    "description": "Conectivos verofuncionais, tabelas de verdade, tautologia, equivalência e validade, e o sistema de dedução natural para a lógica proposicional, com o Tractatus de Wittgenstein e o debate sobre o condicional material.",
     "sequence": 2,
     "reviewStatus": "APPROVED",
     "units": [
@@ -15,7 +15,7 @@
         "learningObjectives": [
           "Definir os cinco conectivos verofuncionais pelas suas condições de verdade.",
           "Calcular o valor de verdade de fórmulas compostas.",
-          "Reconhecer o que Wittgenstein propõe com as tabelas de verdade no *Tractatus* (4.31, 5.101)."
+          "Reconhecer o que Wittgenstein propõe com as tabelas de verdade no Tractatus (4.31, 5.101)."
         ],
         "theoryMarkdown": "### Verofuncionalidade\n\nUm conectivo é **verofuncional** quando o valor de verdade da frase composta depende só dos valores de verdade das frases componentes. «Não», «e», «ou», «se... então» e «se e somente se», tomados no sentido da lógica clássica, são verofuncionais. «Porque» não é: «a rua molhou porque choveu» pode ser falsa mesmo que as duas frases sejam verdadeiras (talvez a rua tenha sido lavada).\n\n### As condições de verdade\n\nEscreva V para verdadeiro e F para falso.\n\n- **Negação** (¬P): verdadeira quando P é falsa, e falsa quando P é verdadeira.\n- **Conjunção** (P ∧ Q): verdadeira só quando P e Q são ambas verdadeiras.\n- **Disjunção** (P ∨ Q): falsa só quando P e Q são ambas falsas (sentido inclusivo).\n- **Condicional** (P → Q): falsa só quando P é verdadeira e Q é falsa. P é o **antecedente**; Q, o **consequente**.\n- **Bicondicional** (P ↔ Q): verdadeira quando P e Q têm o mesmo valor.\n\nUma **tabela de verdade** percorre todas as combinações de valores das letras. Com duas letras há quatro linhas (VV, VF, FV, FF); com três, oito; com n letras, 2ⁿ. Para calcular uma fórmula composta, calcule primeiro as partes mais internas. Exemplo, ¬(P ∧ Q) ∨ R na linha P = V, Q = V, R = F: P ∧ Q = V; ¬(P ∧ Q) = F; F ∨ R = F ∨ F = F.\n\n### O condicional material\n\nA definição do condicional surpreende: «se a Lua é de queijo, então 2 + 2 = 4» sai verdadeira (antecedente falso), e também «se 2 + 2 = 4, então Paris fica na França» (consequente verdadeiro), embora não haja relação entre as partes. O condicional da lógica clássica, chamado **material**, só exclui um caso: antecedente verdadeiro e consequente falso. Isso captura o núcleo do que prometemos com «se... então» (não pode acontecer P sem Q), mas deixa de fora a conexão de sentido ou de causa que muitas vezes queremos dizer. A distância entre o condicional material e o «se» da linguagem comum é um tema discutido em filosofia da lógica e volta na unidade 4.\n\n### Antes das tabelas: os estoicos\n\nA lógica das proposições ligadas por conectivos não começa no século XIX. Os estoicos, sobretudo Crisipo (século III a.C.), estudaram proposições compostas com «se», «e» e «ou» e listaram cinco formas de argumento que tomavam como **indemonstráveis**, isto é, básicas. Diógenes Laércio as resume (*Vidas* VII, 79–81): se o primeiro, o segundo; o primeiro; logo, o segundo (a forma que a tradição chamou *modus ponens*); se o primeiro, o segundo; não o segundo; logo, não o primeiro (*modus tollens*); e três formas com a conjunção negada e com a disjunção, que nos estoicos é exclusiva. Diógenes é um relato doxográfico tardio (século III d.C.); há também o testemunho de Sexto Empírico. Como os estoicos entendiam o condicional, e quanto essa lógica antecipa a moderna, é discutido pelos historiadores. A lógica estoica é retomada em F02 (escolas helenísticas); a lógica no mundo islâmico e a teoria escolástica das consequências, em F03; a epistemologia budista dos meios de conhecimento, em F08.\n\n### Wittgenstein e as tabelas\n\nO *Tractatus logico-philosophicus* (1921) é um dos textos que popularizaram as tabelas de verdade como método. Em 4.31 Wittgenstein apresenta esquemas em que V e F são combinados para as proposições elementares, e em 5.101 lista as dezesseis funções de verdade possíveis de duas proposições. Para ele, as proposições compostas são funções de verdade das elementares, e as tabelas mostram isso. Você não precisa aderir à filosofia do *Tractatus* para usar o método; mas ler essas passagens mostra que uma técnica de cálculo nasceu de uma tese sobre a natureza da proposição.",
         "concepts": [
@@ -95,7 +95,7 @@
             "id": "task.f07.m02.u01.t01",
             "type": "READING",
             "title": "Ler as passagens do Tractatus sobre funções de verdade",
-            "description": "Leitura de *Tractatus* 4.31–4.442 e 5.101.",
+            "description": "Leitura de Tractatus 4.31–4.442 e 5.101.",
             "pedagogicalObjective": "Ver a origem filosófica do método das tabelas.",
             "instructionsMarkdown": "- Leia 4.31 a 4.442 e 5.101.\n- No caderno, faça um resumo de leitura: o que é uma proposição elementar, o que é uma função de verdade e como os esquemas de V e F as representam.",
             "estimatedMinutes": 60,
@@ -211,7 +211,7 @@
           "Classificar fórmulas como tautologias, contradições ou contingências.",
           "Testar a equivalência entre fórmulas e reconhecer equivalências úteis (De Morgan, contraposição).",
           "Testar a validade de argumentos pelo método das tabelas.",
-          "Interpretar o que o *Tractatus* diz sobre tautologia e contradição (4.46–4.4661)."
+          "Interpretar o que o Tractatus diz sobre tautologia e contradição (4.46–4.4661)."
         ],
         "theoryMarkdown": "### Três tipos de fórmula\n\nOlhando a última coluna de uma tabela de verdade:\n\n- **Tautologia**: verdadeira em todas as linhas. Ex.: P ∨ ¬P.\n- **Contradição**: falsa em todas as linhas. Ex.: P ∧ ¬P.\n- **Contingência**: verdadeira em algumas linhas e falsa em outras. Ex.: P → Q.\n\nNo *Tractatus* (4.46–4.4661), Wittgenstein diz que tautologia e contradição são casos-limite: a tautologia é verdadeira em qualquer situação e por isso não diz nada sobre como o mundo é; a contradição não é verdadeira em situação nenhuma. Ambas «carecem de sentido» (*sinnlos*) no vocabulário dele, sem por isso serem disparates. É uma tese discutida, mas aponta algo que você pode verificar nas tabelas: «chove ou não chove» não informa sobre o tempo.\n\n### Equivalência\n\nDuas fórmulas são **equivalentes** quando têm o mesmo valor em todas as linhas. Algumas equivalências são usadas o tempo todo:\n\n- **De Morgan**: ¬(P ∧ Q) equivale a ¬P ∨ ¬Q; ¬(P ∨ Q) equivale a ¬P ∧ ¬Q. «Não é verdade que ele é rico e feliz» = «ele não é rico ou não é feliz».\n- **Contraposição**: P → Q equivale a ¬Q → ¬P. «Se é cão, é mamífero» = «se não é mamífero, não é cão».\n- **Condicional como disjunção**: P → Q equivale a ¬P ∨ Q.\n- **Dupla negação**: ¬¬P equivale a P.\n\nAtenção: P → Q **não** equivale a Q → P (a **recíproca**) nem a ¬P → ¬Q (a **inversa**). Confundi-las está na origem de duas falácias formais (módulo 5).\n\n### Validade pelo método das tabelas\n\nUm argumento é válido quando não há nenhuma linha em que todas as premissas sejam verdadeiras e a conclusão falsa. O método: (1) faça uma tabela com todas as letras; (2) calcule cada premissa e a conclusão; (3) procure uma linha com premissas todas V e conclusão F. Se houver, o argumento é inválido, e essa linha é um contraexemplo; se não houver, é válido. Para o modus tollens (P → Q; ¬Q; logo ¬P), a única linha em que as duas premissas são verdadeiras é P = F, Q = F, e nela a conclusão ¬P é verdadeira: válido. O método é mecânico e sempre termina, mas cresce depressa: com dez letras são 1.024 linhas. Por isso, na prática, usamos também a dedução natural (próximas unidades).",
         "concepts": [
@@ -291,7 +291,7 @@
             "id": "task.f07.m02.u02.t01",
             "type": "READING",
             "title": "Ler o Tractatus sobre tautologia e contradição",
-            "description": "Leitura de *Tractatus* 4.46–4.4661.",
+            "description": "Leitura de Tractatus 4.46–4.4661.",
             "pedagogicalObjective": "Conhecer uma interpretação filosófica influente das tautologias.",
             "instructionsMarkdown": "- Leia 4.46 a 4.4661.\n- No caderno, faça um resumo de leitura: o que são tautologia e contradição, por que «não dizem nada» e a diferença entre *sinnlos* e disparate.",
             "estimatedMinutes": 45,
@@ -300,7 +300,7 @@
               "ref.wittgenstein.tractatus.4-31"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
-            "expectedOutcome": "Compreensão da tese do *Tractatus* sobre tautologias.",
+            "expectedOutcome": "Compreensão da tese do Tractatus sobre tautologias.",
             "completionRequires": {
               "notebookEntryTypes": [
                 "READING_SUMMARY"
@@ -482,7 +482,7 @@
             "id": "task.f07.m02.u03.t01",
             "type": "READING",
             "title": "Estudar as regras básicas no manual",
-            "description": "Leitura das partes do *forall x: Calgary* sobre dedução natural para a lógica verofuncional.",
+            "description": "Leitura das partes do forall x: Calgary sobre dedução natural para a lógica verofuncional.",
             "pedagogicalObjective": "Aprender as regras e a notação de prova.",
             "instructionsMarkdown": "- Leia, no manual, a apresentação das regras básicas da dedução natural (conjunção, condicional, disjunção) e os exemplos resolvidos.\n- No caderno, faça uma nota com cada regra, sua forma e um exemplo seu.",
             "estimatedMinutes": 80,

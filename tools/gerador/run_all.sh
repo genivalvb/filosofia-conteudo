@@ -1,5 +1,5 @@
 #!/bin/sh
-# Regenera todas as fontes do pacote (F01, F07, F02, F03, F04, F08, F10 e F14 aprovadas pela banca). O JSON é saída; edite os scripts.
+# Regenera todas as fontes do pacote (as quinze disciplinas). O JSON é saída; edite os scripts.
 set -e
 cd "$(dirname "$0")"
 rm -rf /home/user/filosofia-conteudo/fontes/disciplines/F07 /home/user/filosofia-conteudo/fontes/assessments/F07 /home/user/filosofia-conteudo/fontes/disciplines/F02 /home/user/filosofia-conteudo/fontes/assessments/F02 /home/user/filosofia-conteudo/fontes/disciplines/F03 /home/user/filosofia-conteudo/fontes/assessments/F03 /home/user/filosofia-conteudo/fontes/disciplines/F04 /home/user/filosofia-conteudo/fontes/assessments/F04 /home/user/filosofia-conteudo/fontes/disciplines/F08 /home/user/filosofia-conteudo/fontes/assessments/F08 /home/user/filosofia-conteudo/fontes/disciplines/F10 /home/user/filosofia-conteudo/fontes/assessments/F10 /home/user/filosofia-conteudo/fontes/disciplines/F14 /home/user/filosofia-conteudo/fontes/assessments/F14 /home/user/filosofia-conteudo/fontes/disciplines/F09 /home/user/filosofia-conteudo/fontes/assessments/F09 /home/user/filosofia-conteudo/fontes/disciplines/F11 /home/user/filosofia-conteudo/fontes/assessments/F11 /home/user/filosofia-conteudo/fontes/disciplines/F05 /home/user/filosofia-conteudo/fontes/assessments/F05 /home/user/filosofia-conteudo/fontes/disciplines/F06 /home/user/filosofia-conteudo/fontes/assessments/F06 /home/user/filosofia-conteudo/fontes/disciplines/F13 /home/user/filosofia-conteudo/fontes/assessments/F13 /home/user/filosofia-conteudo/fontes/disciplines/F12 /home/user/filosofia-conteudo/fontes/assessments/F12 /home/user/filosofia-conteudo/fontes/disciplines/F15 /home/user/filosofia-conteudo/fontes/assessments/F15
@@ -9,4 +9,5 @@ done
 python3 banco.py
 python3 banca_p11.py
 python3 apply_verification.py
+python3 plain.py
 echo "fontes regeneradas"

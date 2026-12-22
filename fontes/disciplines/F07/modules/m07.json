@@ -3,7 +3,7 @@
   "module": {
     "id": "mod.f07.m07",
     "title": "Metalógica e lógica modal",
-    "description": "Correção e completude, o teorema de Gödel de 1930, os operadores modais, a batalha naval de *Da interpretação* 9, Leibniz e os mundos possíveis, e a tese da necessidade da identidade de Ruth Barcan Marcus.",
+    "description": "Correção e completude, o teorema de Gödel de 1930, os operadores modais, a batalha naval de Da interpretação 9, Leibniz e os mundos possíveis, e a tese da necessidade da identidade de Ruth Barcan Marcus.",
     "sequence": 7,
     "reviewStatus": "APPROVED",
     "units": [
@@ -211,7 +211,7 @@
         "learningObjectives": [
           "Usar os operadores de necessidade (□) e possibilidade (◇) e a dualidade entre eles.",
           "Distinguir a necessidade da consequência e a necessidade do consequente.",
-          "Interpretar o argumento da batalha naval (*Da interpretação* 9) e as leituras em debate."
+          "Interpretar o argumento da batalha naval (Da interpretação 9) e as leituras em debate."
         ],
         "theoryMarkdown": "### Necessidade e possibilidade\n\nA **lógica modal** acrescenta operadores para «é necessário que» (□) e «é possível que» (◇). Eles são **duais**: ◇P equivale a ¬□¬P (é possível que P se e só se não é necessário que não P). Na semântica mais usada hoje, desenvolvida no século XX, □P é verdadeira quando P é verdadeira em todos os **mundos possíveis** acessíveis, e ◇P quando é verdadeira em algum.\n\n### Duas necessidades\n\nÉ preciso distinguir **□(P ∨ ¬P)**, que é verdadeira (é necessário que chova ou não chova), de **□P ∨ □¬P**, que diz que a chuva é necessária ou a falta dela é necessária. A diferença lembra a ambiguidade de escopo dos quantificadores. A tradição medieval falou em necessidade **da consequência** (□(P → Q)) e necessidade **do consequente** (P → □Q).\n\n### A batalha naval\n\nEm *Da interpretação* 9, Aristóteles pergunta se as afirmações sobre eventos futuros contingentes («amanhã haverá uma batalha naval») já são verdadeiras ou falsas hoje. Se fossem, parece que tudo aconteceria por necessidade e que deliberar seria inútil. Aristóteles responde que é necessário que amanhã haja ou não haja batalha naval, mas não é necessário que haja, nem que não haja.\n\nComo ler essa resposta é um dos debates mais longos da história da lógica. Segundo uma leitura tradicional, Aristóteles abre uma exceção ao princípio de bivalência para os futuros contingentes (a afirmação ainda não é verdadeira nem falsa). Segundo outra, ele mantém a bivalência e só denuncia a confusão entre □(P ∨ ¬P) e □P ∨ □¬P. As duas leituras têm defensores sérios.",
         "concepts": [
@@ -407,7 +407,7 @@
         "level": 2,
         "estimatedMinutes": 215,
         "learningObjectives": [
-          "Explicar a distinção de Leibniz entre verdades de razão e verdades de fato (*Monadologia* §§ 31–36).",
+          "Explicar a distinção de Leibniz entre verdades de razão e verdades de fato (Monadologia §§ 31–36).",
           "Situar a ideia de uma infinidade de mundos possíveis (§ 53) como antecedente da semântica modal.",
           "Apresentar a tese da necessidade da identidade e a ideia de nomes como «etiquetas» em Ruth Barcan Marcus (1961)."
         ],

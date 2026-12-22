@@ -25,7 +25,7 @@ comps=[
 dump('curriculum.json',{
  "fileType":"curriculum","curriculumVersion":"0.1",
  "course":{"id":"course.jornada","title":"Filosofia — Jornada do Pensamento",
-  "description":"Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03, F04, F08, F10, F14 e F09).",
+  "description":"Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote reúne as quinze disciplinas do currículo.",
   "disclaimer":"Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."},
  "axes":[{"id":"axis.i","code":"I","title":"Fundamentos históricos","description":"A história da filosofia como história de problemas, autores e tradições, das origens à modernidade.","sequence":1,"disciplineIds":["disc.f01","disc.f02","disc.f03","disc.f04"],"reviewStatus":"APPROVED"},
   {"id":"axis.ii","code":"II","title":"Desenvolvimento do pensamento","description":"A filosofia contemporânea e suas correntes.","sequence":2,"disciplineIds":["disc.f05","disc.f06"],"reviewStatus":"APPROVED"},
