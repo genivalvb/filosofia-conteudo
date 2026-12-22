@@ -1,0 +1,370 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f13",
+  "assessments": [
+    {
+      "id": "asmt.f13.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m01.u01"
+      },
+      "title": "Avaliação — Hume e o problema da indução",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma questão de fato é aquela cujo contrário:",
+          "options": [
+            {
+              "id": "a",
+              "text": "implica contradição lógica"
+            },
+            {
+              "id": "b",
+              "text": "não pode sequer ser pensado"
+            },
+            {
+              "id": "c",
+              "text": "pode ser concebido sem contradição"
+            },
+            {
+              "id": "d",
+              "text": "é sempre falso quando confrontado com a experiência"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Distinção com relações de ideias.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Usar o raciocínio provável para justificar a indução é inadequado porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele não usa nenhuma premissa tirada da experiência passada"
+            },
+            {
+              "id": "b",
+              "text": "ele pressupõe a regularidade que se quer provar"
+            },
+            {
+              "id": "c",
+              "text": "ele só se aplica a relações de ideias"
+            },
+            {
+              "id": "d",
+              "text": "ele é demonstrativo demais para os fatos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Circularidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Hume, o costume explica a expectativa sem constituir uma demonstração.",
+          "answerKey": true,
+          "explanationMarkdown": "Explicar não é demonstrar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O fracasso de uma previsão seria, para Hume, uma contradição lógica.",
+          "answerKey": false,
+          "explanationMarkdown": "O contrário de uma questão de fato é concebível.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A disputa sobre a leitura de Hume opõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "teísmo e ateísmo sobre milagres"
+            },
+            {
+              "id": "b",
+              "text": "empirismo e negação de qualquer papel à experiência sensível"
+            },
+            {
+              "id": "c",
+              "text": "ceticismo sobre a indução e descrição naturalista"
+            },
+            {
+              "id": "d",
+              "text": "lógica silogística e lógica modal"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a controvérsia do texto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O hábito pode justificar previsões? Argumente.",
+          "expectedPoints": [
+            "Reconstrói o dilema.",
+            "Distingue explicar de justificar.",
+            "Defende uma tese com argumento.",
+            "Responde a uma objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f13.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m01.u02"
+      },
+      "title": "Avaliação — Respostas ao problema da indução",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A justificação de Reichenbach é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma prova de que a natureza é uniforme"
+            },
+            {
+              "id": "b",
+              "text": "uma demonstração a priori da indução"
+            },
+            {
+              "id": "c",
+              "text": "uma rejeição de qualquer previsão"
+            },
+            {
+              "id": "d",
+              "text": "condicional ao êxito de algum método"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É uma aposta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à aposta pragmática é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "outras regras também convergem no limite"
+            },
+            {
+              "id": "b",
+              "text": "ela exige uma prova de uniformidade"
+            },
+            {
+              "id": "c",
+              "text": "ela pressupõe que ocorram milagres na natureza"
+            },
+            {
+              "id": "d",
+              "text": "ela recusa o cálculo de frequências"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ela não seleciona a regra.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Strawson sustenta que a pergunta sobre a razoabilidade geral da indução é mal posta.",
+          "answerKey": true,
+          "explanationMarkdown": "Comparação com a legalidade da lei.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Reichenbach, a aposta garante que a natureza é uniforme.",
+          "answerKey": false,
+          "explanationMarkdown": "Nada garante a uniformidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica à dissolução pergunta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a lei pode ser declarada ilegal"
+            },
+            {
+              "id": "b",
+              "text": "se a palavra razoável existe na língua inglesa usada pelo autor"
+            },
+            {
+              "id": "c",
+              "text": "se Hume escreveu sobre probabilidade"
+            },
+            {
+              "id": "d",
+              "text": "se o uso da palavra razoável garante o sucesso das regras"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Descrever não é garantir.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u02.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Reichenbach e Strawson sobre o que seria justificar a indução.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade a cada autor.",
+            "Critério.",
+            "Limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

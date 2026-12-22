@@ -1,0 +1,552 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f13",
+  "assessments": [
+    {
+      "id": "asmt.f13.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m03.u01"
+      },
+      "title": "Avaliação — Kuhn: ciência normal, crise e revolução",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A ciência normal se caracteriza por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "decidir tudo por voto público"
+            },
+            {
+              "id": "b",
+              "text": "rejeitar qualquer pressuposto teórico partilhado pela área"
+            },
+            {
+              "id": "c",
+              "text": "refutar o quadro a cada experimento"
+            },
+            {
+              "id": "d",
+              "text": "resolver enigmas dentro de um quadro partilhado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Descrição do cap. 2 a 4.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma crise se instala sobretudo quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se encerra o financiamento de um laboratório importante"
+            },
+            {
+              "id": "b",
+              "text": "um cientista muda de opinião"
+            },
+            {
+              "id": "c",
+              "text": "surge qualquer resultado inesperado"
+            },
+            {
+              "id": "d",
+              "text": "anomalias centrais resistem e se acumulam"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Caps. 6 a 8.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Kuhn aceitava a leitura de que a escolha entre paradigmas é irracional.",
+          "answerKey": false,
+          "explanationMarkdown": "Rejeitou a acusação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "No posfácio de 1969, Kuhn distingue sentidos do termo paradigma.",
+          "answerKey": true,
+          "explanationMarkdown": "Matriz e exemplo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os critérios de escolha que Kuhn menciona:",
+          "options": [
+            {
+              "id": "a",
+              "text": "podem ser ponderados de modo diferente por cientistas"
+            },
+            {
+              "id": "b",
+              "text": "são apenas preferências estéticas"
+            },
+            {
+              "id": "c",
+              "text": "formam um algoritmo que decide sem exigir qualquer juízo"
+            },
+            {
+              "id": "d",
+              "text": "são exclusivamente experimentais"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Há razões sem algoritmo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A incomensurabilidade impede que se fale em progresso? Argumente.",
+          "expectedPoints": [
+            "Explica incomensurabilidade.",
+            "Distingue tradução de comparação.",
+            "Objeção em termos justos.",
+            "Conclui."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f13.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m03.u02"
+      },
+      "title": "Avaliação — Lakatos e Feyerabend: programas e método",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um programa progressivo é aquele cujos ajustes:",
+          "options": [
+            {
+              "id": "a",
+              "text": "proíbem a introdução de qualquer hipótese auxiliar"
+            },
+            {
+              "id": "b",
+              "text": "mudam o núcleo duro a cada teste"
+            },
+            {
+              "id": "c",
+              "text": "preveem fatos novos que se confirmam"
+            },
+            {
+              "id": "d",
+              "text": "apenas acomodam o já conhecido"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Critério de Lakatos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O «núcleo duro» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a opinião da comunidade externa"
+            },
+            {
+              "id": "b",
+              "text": "o conjunto central protegido por decisão metodológica"
+            },
+            {
+              "id": "c",
+              "text": "o registro de dados experimentais"
+            },
+            {
+              "id": "d",
+              "text": "o cinturão de hipóteses auxiliares que se ajustam às anomalias"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Estrutura do programa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Feyerabend, «tudo vale» é uma receita para aceitar qualquer afirmação.",
+          "answerKey": false,
+          "explanationMarkdown": "É crítica a regras universais.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A avaliação de programas em Lakatos tem caráter em parte retrospectivo.",
+          "answerKey": true,
+          "explanationMarkdown": "Ele o admite.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção recorrente ao critério de Lakatos é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele exige abandonar o núcleo à primeira anomalia"
+            },
+            {
+              "id": "b",
+              "text": "ele proíbe comparar programas"
+            },
+            {
+              "id": "c",
+              "text": "ele nega que haja fatos novos"
+            },
+            {
+              "id": "d",
+              "text": "não há prazo fixo para abandonar um programa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Força normativa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u02.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Lakatos e Feyerabend quanto à possibilidade de regras metodológicas.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade a cada autor.",
+            "Critério.",
+            "Limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f13.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m03.u03"
+      },
+      "title": "Avaliação — Bachelard e Canguilhem: obstáculo e norma",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um obstáculo epistemológico, em Bachelard, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um erro de cálculo isolado"
+            },
+            {
+              "id": "b",
+              "text": "uma proibição política imposta à pesquisa de um tema"
+            },
+            {
+              "id": "c",
+              "text": "um entrave interior ao próprio ato de conhecer"
+            },
+            {
+              "id": "d",
+              "text": "a falta de instrumentos de medida"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cap. 1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Canguilhem, a saúde relaciona-se com:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a coincidência exata com a média estatística de toda a população"
+            },
+            {
+              "id": "b",
+              "text": "a ausência de qualquer variação"
+            },
+            {
+              "id": "c",
+              "text": "a quantidade de dados clínicos"
+            },
+            {
+              "id": "d",
+              "text": "a capacidade de instituir novas normas diante de mudanças"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Normatividade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Bachelard, o conhecimento científico prolonga sem ruptura a experiência primeira.",
+          "answerKey": false,
+          "explanationMarkdown": "Há ruptura.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Canguilhem distingue a norma vital da simples média estatística.",
+          "answerKey": true,
+          "explanationMarkdown": "Tese central.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao comparar Bachelard e Kuhn, convém:",
+          "options": [
+            {
+              "id": "a",
+              "text": "tratar só das datas"
+            },
+            {
+              "id": "b",
+              "text": "afirmar que são a mesma teoria com nomes diferentes"
+            },
+            {
+              "id": "c",
+              "text": "ignorar o contexto de cada um"
+            },
+            {
+              "id": "d",
+              "text": "notar afinidades sem presumir influência documentada"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cautela comparativa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Saúde pode ser definida por uma média? Argumente a partir de Canguilhem.",
+          "expectedPoints": [
+            "Distingue norma e média.",
+            "Usa um exemplo.",
+            "Objeção do estatístico.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

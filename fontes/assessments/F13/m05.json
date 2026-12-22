@@ -1,0 +1,371 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f13",
+  "assessments": [
+    {
+      "id": "asmt.f13.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m05.u01"
+      },
+      "title": "Avaliação — Realismo e empirismo construtivo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento do milagre sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sem verdade aproximada, o êxito científico seria inexplicável"
+            },
+            {
+              "id": "b",
+              "text": "a ciência não precisa explicar o êxito de nenhuma das suas teorias"
+            },
+            {
+              "id": "c",
+              "text": "toda teoria antiga era verdadeira"
+            },
+            {
+              "id": "d",
+              "text": "o observável é ilusório"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Inferência à melhor explicação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Aceitar uma teoria, para van Fraassen, envolve crer que ela é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "falsa mas útil"
+            },
+            {
+              "id": "b",
+              "text": "verdadeira em todos os aspectos"
+            },
+            {
+              "id": "c",
+              "text": "certa por demonstração"
+            },
+            {
+              "id": "d",
+              "text": "empiricamente adequada"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Empirismo construtivo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A réplica darwiniana dispensa que teorias bem-sucedidas sejam verdadeiras.",
+          "answerKey": true,
+          "explanationMarkdown": "Seleção de teorias.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para o empirismo construtivo, só a matemática é ciência.",
+          "answerKey": false,
+          "explanationMarkdown": "Não é a tese.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A principal dificuldade da distinção observável e inobservável é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a inexistência de instrumentos"
+            },
+            {
+              "id": "b",
+              "text": "o fato de ninguém jamais observar coisa alguma"
+            },
+            {
+              "id": "c",
+              "text": "justificar a escolha da medida de observação"
+            },
+            {
+              "id": "d",
+              "text": "a falta de teorias físicas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Fronteira contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O êxito da ciência apoia o realismo? Argumente.",
+          "expectedPoints": [
+            "Reconstrói o argumento.",
+            "Expõe a réplica.",
+            "Tese.",
+            "Limite."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f13.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m05.u02"
+      },
+      "title": "Avaliação — Contra o realismo convergente e o realismo das entidades",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A indução pessimista parte de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "experimentos sem teoria"
+            },
+            {
+              "id": "b",
+              "text": "definições matemáticas"
+            },
+            {
+              "id": "c",
+              "text": "teorias bem-sucedidas cujos termos centrais não referiam"
+            },
+            {
+              "id": "d",
+              "text": "teorias que nunca tiveram êxito algum, nem em previsões simples"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Argumento de Laudan.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resposta realista seletiva sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas as partes nunca testadas sobrevivem nas sucessoras"
+            },
+            {
+              "id": "b",
+              "text": "as partes responsáveis pelo êxito sobrevivem"
+            },
+            {
+              "id": "c",
+              "text": "o êxito é irrelevante"
+            },
+            {
+              "id": "d",
+              "text": "toda teoria antiga era verdadeira"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Realismo seletivo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Hacking, manipular uma entidade dá razão para crer nela.",
+          "answerKey": true,
+          "explanationMarkdown": "Intervenção.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O realismo de entidades exige crer em todas as teorias sobre a entidade manipulada.",
+          "answerKey": false,
+          "explanationMarkdown": "Pode haver dúvida teórica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma limitação apontada é que o critério de manipulação:",
+          "options": [
+            {
+              "id": "a",
+              "text": "vale apenas para entidades puramente matemáticas"
+            },
+            {
+              "id": "b",
+              "text": "não alcança domínios em que não se intervém"
+            },
+            {
+              "id": "c",
+              "text": "nega a existência de elétrons"
+            },
+            {
+              "id": "d",
+              "text": "dispensa experimentos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Cosmologia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u02.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): o êxito da ciência justifica o realismo? Reconstrua o argumento do milagre e a objeção de Laudan com localizador, defenda uma tese, apresente a melhor objeção e responda.",
+          "expectedPoints": [
+            "Reconstrói o argumento do milagre com localizador.",
+            "Reconstrói a indução pessimista.",
+            "Declara tese e critério.",
+            "Melhor objeção.",
+            "Resposta e limite."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

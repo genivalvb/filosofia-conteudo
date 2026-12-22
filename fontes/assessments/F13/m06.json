@@ -1,0 +1,553 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f13",
+  "assessments": [
+    {
+      "id": "asmt.f13.m06.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m06.u01"
+      },
+      "title": "Avaliação — Longino: valores e objetividade social",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m06.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Valores contextuais são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "medidas de instrumentos"
+            },
+            {
+              "id": "b",
+              "text": "regras lógicas que governam a inferência dedutiva válida"
+            },
+            {
+              "id": "c",
+              "text": "constantes físicas"
+            },
+            {
+              "id": "d",
+              "text": "sociais e culturais, e podem orientar hipóteses"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Distinção de Longino.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Longino, a objetividade é sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "intuição de um único pesquisador"
+            },
+            {
+              "id": "b",
+              "text": "decisão por maioria simples"
+            },
+            {
+              "id": "c",
+              "text": "propriedade de práticas de crítica da comunidade"
+            },
+            {
+              "id": "d",
+              "text": "a ausência total de qualquer pessoa na produção do saber"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cap. 4.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A tese de Longino autoriza falsificar dados quando o valor é bom.",
+          "answerKey": false,
+          "explanationMarkdown": "Nada disso se segue.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Pressupostos de fundo mediam a relação entre dado e hipótese.",
+          "answerKey": true,
+          "explanationMarkdown": "Tese central.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção discutida é o risco de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "eliminar a linguagem"
+            },
+            {
+              "id": "b",
+              "text": "proibir qualquer experimento"
+            },
+            {
+              "id": "c",
+              "text": "fazer do consenso o critério de verdade"
+            },
+            {
+              "id": "d",
+              "text": "negar que existam comunidades científicas organizadas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Objeção clássica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A presença de valores compromete a objetividade? Argumente.",
+          "expectedPoints": [
+            "Distingue os dois tipos de valor.",
+            "Usa a condição de crítica.",
+            "Objeção.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f13.m06.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m06.u02"
+      },
+      "title": "Avaliação — Ibn al-Haytham: crítica das autoridades e método",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m06.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No prefácio das Dúvidas, o buscador da verdade é quem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "examina criticamente o que lê, inclusive as próprias ideias"
+            },
+            {
+              "id": "b",
+              "text": "depende apenas da revelação"
+            },
+            {
+              "id": "c",
+              "text": "aceita os autores antigos justamente por serem antigos e respeitados"
+            },
+            {
+              "id": "d",
+              "text": "rejeita toda leitura"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ideal de crítica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A óptica de Ibn al-Haytham combina:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas especulação filosófica sobre a beleza"
+            },
+            {
+              "id": "b",
+              "text": "geometria, observação e experimento"
+            },
+            {
+              "id": "c",
+              "text": "astrologia e poesia"
+            },
+            {
+              "id": "d",
+              "text": "somente autoridade dos textos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Método do Livro de óptica.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Chamá-lo de «pai do método científico» é uma descrição sem risco de anacronismo.",
+          "answerKey": false,
+          "explanationMarkdown": "A fórmula projeta categorias posteriores.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Ibn al-Haytham esteve ativo no Cairo sob os fatímidas.",
+          "answerKey": true,
+          "explanationMarkdown": "Contexto histórico.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar Ibn al-Haytham e Popper é legítimo se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se supõe de antemão que ambos disseram exatamente o mesmo"
+            },
+            {
+              "id": "b",
+              "text": "se declara o critério e os limites da analogia"
+            },
+            {
+              "id": "c",
+              "text": "se usa só o título das obras"
+            },
+            {
+              "id": "d",
+              "text": "se ignora o contexto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prudência comparativa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u02.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete o ideal do buscador da verdade e diga o que ele exige do leitor.",
+          "expectedPoints": [
+            "Localiza a passagem.",
+            "Explica a autocrítica.",
+            "Aponta um limite.",
+            "Relaciona com a disciplina."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f13.m06.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f13.m06.u03"
+      },
+      "title": "Avaliação — Ciência fora da Europa: a pergunta de Needham",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.m06.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta de Needham é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando a China deixou de desenvolver qualquer técnica própria"
+            },
+            {
+              "id": "b",
+              "text": "quem inventou a matemática"
+            },
+            {
+              "id": "c",
+              "text": "por que a ciência moderna surgiu na Europa e não na China"
+            },
+            {
+              "id": "d",
+              "text": "como medir a Terra"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Formulação clássica.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um pressuposto da pergunta que se pode contestar é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que havia técnicas na Europa"
+            },
+            {
+              "id": "b",
+              "text": "que a China existiu"
+            },
+            {
+              "id": "c",
+              "text": "que os historiadores modernos leem textos antigos"
+            },
+            {
+              "id": "d",
+              "text": "que há um único percurso rumo à ciência moderna"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Enquadramento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A unidade se apoia diretamente em textos chineses antigos.",
+          "answerKey": false,
+          "explanationMarkdown": "A leitura é secundária.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Discute-se o papel da circulação de saberes entre regiões.",
+          "answerKey": true,
+          "explanationMarkdown": "Astronomia e matemática.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Separar fato, explicação e enquadramento serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "evitar toda afirmação sobre fatos históricos"
+            },
+            {
+              "id": "b",
+              "text": "reduzir a história à biografia"
+            },
+            {
+              "id": "c",
+              "text": "dar a última palavra a um autor"
+            },
+            {
+              "id": "d",
+              "text": "avaliar cada passo com o critério próprio"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Uso crítico.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u03.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): a pergunta de Needham é bem formulada? Defenda uma tese, identifique o pressuposto em jogo, considere a melhor objeção e responda.",
+          "expectedPoints": [
+            "Formula a pergunta com localizador.",
+            "Identifica o pressuposto.",
+            "Tese.",
+            "Melhor objeção.",
+            "Resposta e limite da fonte secundária."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

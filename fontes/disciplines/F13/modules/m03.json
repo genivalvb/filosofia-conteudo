@@ -1,0 +1,669 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f13.m03",
+    "title": "Paradigmas, programas e epistemologia histórica",
+    "description": "Kuhn, Lakatos, Feyerabend, Bachelard e Canguilhem.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f13.m03.u01",
+        "title": "Kuhn: ciência normal, crise e revolução",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar paradigma e ciência normal.",
+          "Descrever a passagem de anomalia a crise.",
+          "Avaliar a tese da incomensurabilidade."
+        ],
+        "theoryMarkdown": "### A ciência normal\n\nKuhn, em *A estrutura das revoluções científicas* (1962), descreve a maior parte da pesquisa como **ciência normal**: trabalho dentro de um quadro partilhado, que fixa problemas, métodos e critérios de solução. Seu principal nome para esse quadro é **paradigma**, termo usado em sentidos diversos; no posfácio de 1969 ele distingue a matriz disciplinar e o exemplo compartilhado.\n\n### Anomalia e crise\n\nA ciência normal resolve enigmas e, por isso mesmo, encontra o que não se encaixa. Uma anomalia isolada é comum e geralmente adiada; o acúmulo e a centralidade delas podem gerar **crise** e a disputa entre candidatos a novo quadro.\n\n### Revolução\n\nA mudança de paradigma não se decide só por um teste: envolve critérios como precisão, alcance, simplicidade e fecundidade, que os cientistas podem ponderar de modos diferentes. A **incomensurabilidade** indica que os conceitos de quadros rivais não se traduzem ponto por ponto.\n\n### Leituras\n\nCríticos como Lakatos viram aí um convite ao irracionalismo, a «psicologia das massas»; Kuhn rejeitou essa interpretação e sustentou que há boas razões, embora não um algoritmo. Também se discute o que o exemplo histórico permite concluir sobre como se deveria proceder.",
+        "concepts": [
+          {
+            "id": "concept.f13.paradigma",
+            "term": "Paradigma",
+            "definitionMarkdown": "Quadro partilhado que orienta a ciência normal."
+          },
+          {
+            "id": "concept.f13.incomensurabilidade",
+            "term": "Incomensurabilidade",
+            "definitionMarkdown": "Falta de medida comum ponto por ponto entre quadros rivais."
+          }
+        ],
+        "examplesMarkdown": "A mecânica newtoniana guiou gerações de enigmas antes de ser posta em questão.",
+        "reflectionQuestions": [
+          "Uma anomalia basta para abandonar um quadro?",
+          "Há progresso entre paradigmas?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kuhn.structure.normal",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kuhn.structure.revolucao",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-kuhn.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m03.u01.01",
+            "promptMarkdown": "O que é ciência normal?",
+            "answerHintMarkdown": "Pesquisa dentro de um quadro partilhado."
+          },
+          {
+            "id": "rp.f13.m03.u01.02",
+            "promptMarkdown": "O que é uma crise?",
+            "answerHintMarkdown": "Situação em que anomalias abalam o quadro."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kuhn: ciência normal, crise e revolução",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 2 a 4 e 6 a 10.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kuhn.structure.normal",
+              "ref.kuhn.structure.revolucao"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Paradigma em dois sentidos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Explique a matriz disciplinar e o exemplo compartilhado.\n- Dê um exemplo escolar de cada.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kuhn.structure.normal",
+              "ref.kuhn.structure.revolucao"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kuhn.structure.normal",
+              "ref.kuhn.structure.revolucao"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-kuhn.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f13.m03.u02",
+        "title": "Lakatos e Feyerabend: programas e método",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar núcleo duro e cinturão protetor.",
+          "Contrastar programas progressivos e degenerativos.",
+          "Avaliar o «tudo vale» de Feyerabend."
+        ],
+        "theoryMarkdown": "### Lakatos\n\nLakatos propõe avaliar não teorias isoladas, mas **programas de pesquisa** ao longo do tempo. Cada um tem um **núcleo duro**, protegido por decisão metodológica, e um **cinturão protetor** de hipóteses auxiliares que se ajusta às dificuldades. O programa é **progressivo** quando os ajustes preveem fatos novos que se confirmam, e **degenerativo** quando apenas acomodam o que já se sabia.\n\n### Uma dificuldade\n\nQuando um programa degenerativo pode se recuperar, não há prazo fixo para abandoná-lo. O próprio Lakatos admite que a avaliação é retrospectiva, o que alguns julgam enfraquecer a força normativa do critério.\n\n### Feyerabend\n\nEm *Contra o método* (1975), Feyerabend argumenta, com casos como o de Galileu, que as regras metodológicas propostas foram violadas em momentos de avanço. A fórmula «tudo vale» é apresentada como o que restaria a quem quisesse um princípio que não inibisse o progresso, não como receita para aceitar qualquer afirmação.\n\n### Leitura cuidadosa\n\nO argumento pode ser lido como anarquismo epistemológico ou como crítica ao dogmatismo metodológico. Os casos históricos escolhidos são discutidos pelos historiadores da ciência.",
+        "concepts": [
+          {
+            "id": "concept.f13.nucleo",
+            "term": "Núcleo duro",
+            "definitionMarkdown": "Hipóteses centrais de um programa, não postas à prova diretamente."
+          },
+          {
+            "id": "concept.f13.progressivo",
+            "term": "Programa progressivo",
+            "definitionMarkdown": "Programa cujos ajustes antecipam fatos novos."
+          }
+        ],
+        "examplesMarkdown": "Uma nova auxiliar que prevê um planeta desconhecido pesa mais que uma inventada depois do fato.",
+        "reflectionQuestions": [
+          "Quando abandonar um programa?",
+          "Nenhuma regra vale sempre: o que se segue?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.lakatos.research.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.feyerabend.method.intro",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-kuhn.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m03.u02.01",
+            "promptMarkdown": "Quando um programa é degenerativo?",
+            "answerHintMarkdown": "Quando só acomoda o já sabido."
+          },
+          {
+            "id": "rp.f13.m03.u02.02",
+            "promptMarkdown": "O que Feyerabend contesta?",
+            "answerHintMarkdown": "Regras metodológicas universais."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Lakatos e Feyerabend: programas e método",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções indicadas de Lakatos e a introdução e os capítulos iniciais de Feyerabend.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.lakatos.research.sel",
+              "ref.feyerabend.method.intro"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u02.t02",
+            "type": "COMPARISON",
+            "title": "Popper, Kuhn, Lakatos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare como cada um trata uma anomalia.\n- Aponte o que Lakatos herda de cada um.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.lakatos.research.sel",
+              "ref.feyerabend.method.intro"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.lakatos.research.sel",
+              "ref.feyerabend.method.intro"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-kuhn.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f13.m03.u03",
+        "title": "Bachelard e Canguilhem: obstáculo e norma",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar obstáculo epistemológico.",
+          "Distinguir norma e média em Canguilhem.",
+          "Comparar a epistemologia histórica com Kuhn."
+        ],
+        "theoryMarkdown": "### Bachelard\n\nEm *A formação do espírito científico* (1938), Bachelard sustenta que o conhecimento avança contra um conhecimento anterior. O **obstáculo epistemológico** não é a falta de informação, mas algo interior ao próprio ato de conhecer: a experiência primeira, o fascínio pelas imagens, as generalizações fáceis. O espírito científico começa por formular **problemas** claramente.\n\n### Canguilhem\n\nEm *O normal e o patológico* (tese de 1943), Canguilhem questiona que o patológico seja apenas variação quantitativa do normal. A norma não se confunde com a média estatística: o ser vivo estabelece normas em relação com o ambiente, e saúde é a capacidade de instituir novas normas diante das mudanças. A distinção importa para a biologia e a medicina.\n\n### Uma tradição\n\nBachelard e Canguilhem praticam uma **epistemologia histórica**: estudam como conceitos se formam e se corrigem, com atenção à história das ciências e sem supor um método único. Há afinidades com Kuhn, como a ideia de ruptura, mas os contextos e os objetivos diferem; a comparação não deve supor influência que não esteja documentada.",
+        "concepts": [
+          {
+            "id": "concept.f13.obstaculo",
+            "term": "Obstáculo epistemológico",
+            "definitionMarkdown": "Entrave interno ao ato de conhecer que precisa ser superado."
+          },
+          {
+            "id": "concept.f13.normatividade",
+            "term": "Normatividade vital",
+            "definitionMarkdown": "Capacidade do ser vivo de instituir normas."
+          }
+        ],
+        "examplesMarkdown": "Chamar o calor de fluido por parecer «óbvio» pode travar a pergunta certa.",
+        "reflectionQuestions": [
+          "Que imagem sua atrapalha um conceito?",
+          "Uma média define saúde?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.bachelard.formation.cap1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.canguilhem.normal.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kuhn.structure.normal",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-social.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m03.u03.01",
+            "promptMarkdown": "O que é um obstáculo epistemológico?",
+            "answerHintMarkdown": "Um entrave interior ao conhecer."
+          },
+          {
+            "id": "rp.f13.m03.u03.02",
+            "promptMarkdown": "Norma é o mesmo que média?",
+            "answerHintMarkdown": "Não, para Canguilhem."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Bachelard e Canguilhem: obstáculo e norma",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o discurso preliminar e o capítulo 1 de Bachelard e os trechos indicados de Canguilhem.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.bachelard.formation.cap1",
+              "ref.canguilhem.normal.sel"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u03.t02",
+            "type": "REFLECTION",
+            "title": "Meu obstáculo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Identifique uma imagem intuitiva que você usa sobre um fenômeno.\n- Mostre por que ela pode atrapalhar.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bachelard.formation.cap1",
+              "ref.canguilhem.normal.sel",
+              "ref.kuhn.structure.normal"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.bachelard.formation.cap1",
+              "ref.canguilhem.normal.sel"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-social.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m03.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f13.m05",
+    "title": "Realismo e antirrealismo científicos",
+    "description": "Milagre, adequação empírica, indução pessimista e entidades.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f13.m05.u01",
+        "title": "Realismo e empirismo construtivo",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Formular o argumento do milagre.",
+          "Explicar o empirismo construtivo.",
+          "Avaliar a distinção observável e inobservável."
+        ],
+        "theoryMarkdown": "### A disputa\n\nO **realismo científico** sustenta, em linhas gerais, que teorias bem-sucedidas são aproximadamente verdadeiras, inclusive no que dizem sobre entidades inobserváveis. O antirrealismo nega que o êxito autorize tanto.\n\n### O milagre\n\nUm argumento associado a Putnam diz que o realismo é a única filosofia que não faz do êxito da ciência um milagre. É uma inferência à melhor explicação aplicada à própria ciência.\n\n### Van Fraassen\n\nEm *A imagem científica* (1980), van Fraassen propõe o **empirismo construtivo**: a ciência visa teorias **empiricamente adequadas**, isto é, verdadeiras quanto ao que é observável; aceitar uma teoria envolve crer nisso, não em tudo o que ela afirma. Ao argumento do milagre responde com uma analogia darwiniana: teorias que sobrevivem são as que foram bem-sucedidas, sem que isso exija que sejam verdadeiras.\n\n### O ponto difícil\n\nA fronteira entre observável e inobservável é contestada: o que se vê ao microscópio conta? O autor responde que a observabilidade é relativa a nós enquanto organismos, e a objeção é que a escolha dessa medida precisa de razões.",
+        "concepts": [
+          {
+            "id": "concept.f13.realismo",
+            "term": "Realismo científico",
+            "definitionMarkdown": "Tese de que o êxito das teorias indica verdade aproximada."
+          },
+          {
+            "id": "concept.f13.adequacao",
+            "term": "Adequação empírica",
+            "definitionMarkdown": "Verdade quanto ao que é observável."
+          }
+        ],
+        "examplesMarkdown": "Um modelo prevê bem sem que se saiba se suas partes internas existem.",
+        "reflectionQuestions": [
+          "O êxito exige verdade?",
+          "Onde termina o observável?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.vanfraassen.image.cap2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.putnam.mathematics.cap4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-realismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m05.u01.01",
+            "promptMarkdown": "O que afirma o argumento do milagre?",
+            "answerHintMarkdown": "Que o êxito seria milagre sem verdade aproximada."
+          },
+          {
+            "id": "rp.f13.m05.u01.02",
+            "promptMarkdown": "O que é adequação empírica?",
+            "answerHintMarkdown": "Verdade sobre o observável."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Realismo e empirismo construtivo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 2 de van Fraassen e o trecho de Putnam sobre o êxito da ciência.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.vanfraassen.image.cap2",
+              "ref.putnam.mathematics.cap4"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u01.t02",
+            "type": "DEBATE",
+            "title": "O êxito é um milagre?",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Defenda o argumento e sua crítica com as melhores razões.\n- Diga o que decidiria a questão para você.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.vanfraassen.image.cap2",
+              "ref.putnam.mathematics.cap4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.vanfraassen.image.cap2",
+              "ref.putnam.mathematics.cap4"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-realismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f13.m05.u02",
+        "title": "Contra o realismo convergente e o realismo das entidades",
+        "level": 3,
+        "estimatedMinutes": 455,
+        "learningObjectives": [
+          "Reconstruir a indução pessimista de Laudan.",
+          "Explicar o realismo de entidades de Hacking.",
+          "Escrever um ensaio sobre realismo."
+        ],
+        "theoryMarkdown": "### A indução pessimista\n\nLaudan, em *Uma refutação do realismo convergente* (1981), examina teorias do passado que foram bem-sucedidas e cujos termos centrais, como o éter luminífero, não se referiam a nada, segundo a ciência posterior. Se o êxito coexistiu com falsidade profunda, não é seguro inferir verdade do êxito.\n\n### Respostas\n\nRealistas respondem de modo seletivo: apenas as **partes** da teoria que contribuem para o êxito sobrevivem nas sucessoras; a tarefa é então identificá-las sem usar a teoria posterior como juiz.\n\n### Hacking\n\nEm *Representar e intervir* (1983), Hacking desloca a atenção da teoria para a experimentação. Quando manipulamos entidades como elétrons para produzir outros efeitos, temos razões para crer nelas, mesmo com dúvidas sobre as teorias. A fórmula «se você pode borrifá-los, são reais» resume o ponto.\n\n### Limites\n\nCríticos dizem que manipular exige alguma teoria sobre o que se manipula, e que o critério não se aplica à cosmologia, em que não intervimos. A posição não dispensa a crítica do que se infere da manipulação.",
+        "concepts": [
+          {
+            "id": "concept.f13.pessimista",
+            "term": "Indução pessimista",
+            "definitionMarkdown": "Argumento, da história das teorias, contra inferir verdade do êxito."
+          },
+          {
+            "id": "concept.f13.entidades",
+            "term": "Realismo de entidades",
+            "definitionMarkdown": "Crença justificada em entidades que se manipulam."
+          }
+        ],
+        "examplesMarkdown": "Uma teoria errada sobre a natureza da luz ainda fez previsões notáveis.",
+        "reflectionQuestions": [
+          "O passado dos erros prevê erros atuais?",
+          "Manipular é conhecer?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.laudan.confutation.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hacking.representing.exp",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.vanfraassen.image.cap2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-realismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m05.u02.01",
+            "promptMarkdown": "Qual é o argumento de Laudan?",
+            "answerHintMarkdown": "Êxito passado com termos sem referência."
+          },
+          {
+            "id": "rp.f13.m05.u02.02",
+            "promptMarkdown": "Que razão Hacking dá para crer em elétrons?",
+            "answerHintMarkdown": "Podemos manipulá-los."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Contra o realismo convergente e o realismo das entidades",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Laudan e os capítulos sobre experimentação de Hacking.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.laudan.confutation.integral",
+              "ref.hacking.representing.exp"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u02.t02",
+            "type": "ESSAY",
+            "title": "Ensaio sobre realismo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Releia van Fraassen, Laudan e Hacking.\n- Escreva um ensaio de 1.000 a 1.500 palavras defendendo uma posição sobre o realismo, com localizadores, objeção e resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 180,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.laudan.confutation.integral",
+              "ref.hacking.representing.exp",
+              "ref.vanfraassen.image.cap2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.laudan.confutation.integral",
+              "ref.hacking.representing.exp"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-realismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m05.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação. Na questão de ensaio, envie a versão revisada do ensaio escrito na atividade anterior.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f13.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

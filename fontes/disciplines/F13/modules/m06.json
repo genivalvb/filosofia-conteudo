@@ -1,0 +1,618 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f13.m06",
+    "title": "Ciência, valores e tradições",
+    "description": "Objetividade social, ciência árabe e a pergunta de Needham.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f13.m06.u01",
+        "title": "Longino: valores e objetividade social",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Distinguir valores constitutivos e contextuais.",
+          "Explicar a objetividade como crítica comunitária.",
+          "Avaliar riscos da tese."
+        ],
+        "theoryMarkdown": "### A pergunta\n\nSe valores influenciam a pesquisa, a ciência deixa de ser objetiva? Longino, em *Ciência como conhecimento social* (1990), distingue valores **constitutivos**, que derivam do que conta como boa prática, e valores **contextuais**, sociais e culturais, que podem orientar hipóteses e o que se toma como evidência.\n\n### A tese\n\nA relação entre dado e hipótese depende de **pressupostos de fundo**. Por isso, o caminho não é negar a influência de valores, mas submeter os pressupostos à crítica. A objetividade é uma propriedade da **comunidade**: exige vias públicas de crítica, resposta à crítica, critérios partilhados e certa igualdade de autoridade intelectual.\n\n### Riscos\n\nObjeções: a proposta pode tornar o consenso critério de verdade, ou abrir espaço a crítica sem competência. Longino responde que o objetivo é melhorar o exame, não decidir por maioria. Outros autores pedem critérios sobre quais valores são legítimos.\n\n### O que não se segue\n\nReconhecer valores não transforma qualquer crença em ciência, nem autoriza falsificar dados.",
+        "concepts": [
+          {
+            "id": "concept.f13.contextual",
+            "term": "Valor contextual",
+            "definitionMarkdown": "Valor social ou cultural que pode orientar a pesquisa."
+          },
+          {
+            "id": "concept.f13.critica",
+            "term": "Objetividade social",
+            "definitionMarkdown": "Crítica pública e responsiva na comunidade."
+          }
+        ],
+        "examplesMarkdown": "Pressupostos sobre papéis sexuais podem orientar o que se conta como evidência num estudo.",
+        "reflectionQuestions": [
+          "Que pressupostos podem passar sem exame?",
+          "Quem pode criticar?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.longino.social.cap4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-social.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m06.u01.01",
+            "promptMarkdown": "O que é objetividade para Longino?",
+            "answerHintMarkdown": "Uma propriedade da crítica comunitária."
+          },
+          {
+            "id": "rp.f13.m06.u01.02",
+            "promptMarkdown": "Reconhecer valores autoriza inventar dados?",
+            "answerHintMarkdown": "Não."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m06.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Longino: valores e objetividade social",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 4.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.longino.social.cap4"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u01.t02",
+            "type": "REFLECTION",
+            "title": "Pressupostos de fundo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escolha um estudo ou notícia sobre ciência.\n- Indique um pressuposto de fundo e como ele poderia ser criticado.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.longino.social.cap4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c10",
+              "comp.c09"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.longino.social.cap4"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-social.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f13.m06.u02",
+        "title": "Ibn al-Haytham: crítica das autoridades e método",
+        "level": 3,
+        "estimatedMinutes": 380,
+        "learningObjectives": [
+          "Contextualizar Ibn al-Haytham.",
+          "Explicar o ideal do buscador da verdade.",
+          "Avaliar o risco de anacronismo."
+        ],
+        "theoryMarkdown": "### Contexto\n\nIbn al-Haytham (c. 965 – c. 1040), ativo no Cairo sob os fatímidas, escreveu o *Livro de óptica* e, entre outros trabalhos, *Dúvidas sobre Ptolomeu*. Sua óptica combina geometria, observação e experimento controlado para explicar a visão pela luz que chega aos olhos.\n\n### O buscador da verdade\n\nNo prefácio das *Dúvidas*, o investigador é descrito como quem não confia sem exame nos escritos dos antigos, mas se faz crítico do que lê, e também de si próprio, para não cair em preconceito ou indulgência. A crítica das autoridades é uma tarefa dirigida inclusive contra as próprias conclusões.\n\n### Método e anacronismo\n\nÉ comum chamá-lo de «pai do método científico». A fórmula projeta uma categoria posterior sobre seu contexto e pode apagar antecessores e colegas. Vale descrever o que ele de fato faz: raciocínio demonstrativo, verificação empírica em arranjos controlados e exame de hipóteses.\n\n### Por que estudá-lo aqui\n\nO caso mostra que o ideal de crítica não nasceu em uma única tradição, e permite comparar, com prudência, as exigências de prova em épocas diferentes.",
+        "concepts": [
+          {
+            "id": "concept.f13.buscador",
+            "term": "Buscador da verdade",
+            "definitionMarkdown": "Ideal de quem examina criticamente os textos e a si mesmo."
+          },
+          {
+            "id": "concept.f13.anacronismo",
+            "term": "Anacronismo",
+            "definitionMarkdown": "Projeção de categorias posteriores sobre um autor antigo."
+          }
+        ],
+        "examplesMarkdown": "Ler um mestre com respeito não é aceitar tudo o que ele diz.",
+        "reflectionQuestions": [
+          "Criticar a si mesmo é possível?",
+          "O que é «método» antes da ciência moderna?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.haytham.doubts.prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.haytham.optics.1-prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m06.u02.01",
+            "promptMarkdown": "Que atitude o buscador da verdade deve ter?",
+            "answerHintMarkdown": "Examinar os antigos e a si mesmo."
+          },
+          {
+            "id": "rp.f13.m06.u02.02",
+            "promptMarkdown": "Por que evitar «pai do método»?",
+            "answerHintMarkdown": "É um rótulo anacrônico."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ibn al-Haytham: crítica das autoridades e método",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prefácio das Dúvidas sobre Ptolomeu e o prefácio do livro I da Óptica.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.haytham.doubts.prefacio",
+              "ref.haytham.optics.1-prefacio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u02.t02",
+            "type": "COMPARISON",
+            "title": "Crítica das autoridades",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare o ideal do prefácio com a falseabilidade de Popper.\n- Marque o que a comparação não autoriza concluir.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.haytham.doubts.prefacio",
+              "ref.haytham.optics.1-prefacio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.haytham.doubts.prefacio",
+              "ref.haytham.optics.1-prefacio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f13.m06.u03",
+        "title": "Ciência fora da Europa: a pergunta de Needham",
+        "level": 3,
+        "estimatedMinutes": 455,
+        "learningObjectives": [
+          "Formular a pergunta de Needham.",
+          "Identificar os pressupostos da pergunta.",
+          "Escrever uma síntese sobre ciência e tradições."
+        ],
+        "theoryMarkdown": "### A pergunta\n\nJoseph Needham, historiador da ciência e tecnologia na China, formulou a questão: por que a revolução científica moderna surgiu na Europa e não na China, que por séculos esteve à frente em várias técnicas? Ensaios como os de *A grande titulação* (1969) discutem fatores sociais e econômicos.\n\n### Pressupostos\n\nA pergunta vale ser examinada. Ela supõe que há um percurso único rumo à «ciência moderna» e que a ausência de um resultado exige explicação. Alguns historiadores sugerem perguntar o que cada tradição buscava, sem medi-las apenas pela semelhança com a europeia. Também se discute o peso da circulação de saberes entre regiões, como na astronomia e na matemática.\n\n### Uso crítico da fonte\n\nAqui a leitura é **secundária**: trabalhamos com o que um historiador do século XX afirma, não com textos chineses antigos. Isso limita o que se pode concluir sobre pensadores chineses. O estudante deve separar a descrição dos fatos, a explicação proposta e a avaliação do próprio enquadramento.",
+        "concepts": [
+          {
+            "id": "concept.f13.pergunta-needham",
+            "term": "Pergunta de Needham",
+            "definitionMarkdown": "Por que a ciência moderna surgiu na Europa e não na China."
+          },
+          {
+            "id": "concept.f13.secundaria",
+            "term": "Fonte secundária",
+            "definitionMarkdown": "Texto que interpreta fontes, não a própria fonte."
+          }
+        ],
+        "examplesMarkdown": "Perguntar «por que não houve X» já supõe que X era o destino esperado.",
+        "reflectionQuestions": [
+          "A pergunta é justa?",
+          "Que evidência mudaria sua resposta?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.needham.titration.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.haytham.doubts.prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-social.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m06.u03.01",
+            "promptMarkdown": "Qual é a pergunta de Needham?",
+            "answerHintMarkdown": "Por que a ciência moderna surgiu na Europa e não na China."
+          },
+          {
+            "id": "rp.f13.m06.u03.02",
+            "promptMarkdown": "Qual é o limite de ler só Needham?",
+            "answerHintMarkdown": "Não se lê diretamente os textos chineses."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ciência fora da Europa: a pergunta de Needham",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os ensaios indicados de A grande titulação.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.needham.titration.sel",
+              "ref.haytham.doubts.prefacio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u03.t02",
+            "type": "ESSAY",
+            "title": "Ensaio: a pergunta bem posta",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Releia os ensaios de Needham, o prefácio de Ibn al-Haytham e suas fichas.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre como se deve perguntar pela ciência em diferentes tradições, com tese, objeção e resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 180,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.needham.titration.sel",
+              "ref.haytham.doubts.prefacio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.needham.titration.sel",
+              "ref.haytham.doubts.prefacio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-social.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m06.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação. Na questão de ensaio, envie a versão revisada do ensaio escrito na atividade anterior.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f13.m06.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

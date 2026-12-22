@@ -1,0 +1,444 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f13.m02",
+    "title": "Demarcação e falsificacionismo",
+    "description": "Falseabilidade, confirmação e demarcação.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f13.m02.u01",
+        "title": "Popper: falseabilidade e demarcação",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar o critério de falseabilidade.",
+          "Distinguir falseabilidade e verdade.",
+          "Avaliar objeções ao critério."
+        ],
+        "theoryMarkdown": "### O problema da demarcação\n\nComo distinguir teorias científicas de afirmações que não o são? Popper, em *A lógica da pesquisa científica* (1934), rejeita que a indução seja o método da ciência e propõe como critério a **falseabilidade**: uma teoria é científica se proíbe algum acontecimento observável, de modo que se possa conceber uma observação que a contradiga.\n\n### Assimetria\n\nEnunciados universais não são verificáveis por número finito de casos, mas uma única ocorrência contrária os contradiz dedutivamente (*modus tollens*). A ciência progride por conjecturas ousadas e tentativas severas de refutá-las. Uma teoria que sobrevive não fica provada; fica **corroborada** até aqui.\n\n### O que o critério não é\n\nFalseável não quer dizer falsa, nem refutada, nem importante. Uma afirmação não falseável pode ter sentido e interesse; Popper não a considera, por isso, sem significado. Ele recusava o rótulo de positivista nesse ponto.\n\n### Objeções\n\nNa prática, uma observação contrária atinge um conjunto de hipóteses (a teoria, as auxiliares, os instrumentos), não uma afirmação isolada: é a questão que se liga aos nomes de Duhem e Quine. Popper responde com regras metodológicas que proíbem salvar a teoria por ajustes feitos só para isso. A suficiência dessas regras é discutida.",
+        "concepts": [
+          {
+            "id": "concept.f13.falseabilidade",
+            "term": "Falseabilidade",
+            "definitionMarkdown": "Propriedade de proibir alguma observação possível."
+          },
+          {
+            "id": "concept.f13.corroboracao",
+            "term": "Corroboração",
+            "definitionMarkdown": "Sobrevivência a testes severos, sem prova."
+          }
+        ],
+        "examplesMarkdown": "«Todo metal se dilata ao ser aquecido» pode ser contrariado por um único caso.",
+        "reflectionQuestions": [
+          "Uma teoria pode ser científica e falsa?",
+          "O que fazer diante de uma anomalia?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.popper.logic.1-4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.popper.conjectures.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-popper.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m02.u01.01",
+            "promptMarkdown": "O que torna uma teoria falseável?",
+            "answerHintMarkdown": "Ela proíbe alguma observação possível."
+          },
+          {
+            "id": "rp.f13.m02.u01.02",
+            "promptMarkdown": "Sobreviver a testes prova a teoria?",
+            "answerHintMarkdown": "Não; apenas a corrobora."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Popper: falseabilidade e demarcação",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1 e 4 de A lógica da pesquisa científica e o capítulo 1 de Conjecturas e refutações.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.popper.logic.1-4",
+              "ref.popper.conjectures.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Falseável, falso, refutado",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Dê um exemplo de cada um dos três.\n- Explique por que os conceitos não coincidem.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.popper.logic.1-4",
+              "ref.popper.conjectures.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.popper.logic.1-4",
+              "ref.popper.conjectures.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-popper.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f13.m02.u02",
+        "title": "Verificacionismo, testabilidade e o debate da demarcação",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Expor o programa de testabilidade de Carnap.",
+          "Comparar verificação, confirmação e falseamento.",
+          "Avaliar se a demarcação é um problema legítimo."
+        ],
+        "theoryMarkdown": "### O empirismo lógico\n\nMembros do Círculo de Viena buscaram separar os enunciados com conteúdo empírico dos que não o têm. Uma versão forte exigia **verificação** conclusiva, o que excluiria as próprias leis científicas, universais demais para serem verificadas por casos.\n\n### Carnap\n\nEm *Testabilidade e significado* (1936–1937), Carnap substitui a verificação pela **confirmação**: um enunciado pode ser mais ou menos apoiado pela observação, mesmo sem prova. Distingue testabilidade de confirmabilidade e trata a escolha da linguagem como proposta, sujeita a avaliação por sua utilidade.\n\n### Contraste com Popper\n\nPara Popper, o problema é demarcar a ciência, não definir significado; e o que importa não é o grau de confirmação, mas a severidade dos testes. Para Carnap, a pergunta era sobretudo sobre linguagem e conhecimento empírico.\n\n### A demarcação hoje\n\nAlguns autores, como Laudan em escritos dos anos 1980, duvidaram de que exista um critério único e sugeriram avaliar teorias caso a caso. Outros mantêm que distinguir ciência de pseudociência continua tendo relevância pública. A questão é aberta: a dificuldade de um critério necessário e suficiente não implica que tudo seja igualmente confiável.",
+        "concepts": [
+          {
+            "id": "concept.f13.confirmacao",
+            "term": "Confirmação",
+            "definitionMarkdown": "Apoio gradual da observação a um enunciado, sem prova."
+          },
+          {
+            "id": "concept.f13.demarcacao",
+            "term": "Demarcação",
+            "definitionMarkdown": "Distinção entre o que é ciência e o que não é."
+          }
+        ],
+        "examplesMarkdown": "Um horóscopo que se ajusta a qualquer resultado não corre risco de ser contrariado.",
+        "reflectionQuestions": [
+          "Há um critério único de ciência?",
+          "A ciência precisa de certeza?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.carnap.testability.intro",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.popper.logic.1-4",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-popper.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m02.u02.01",
+            "promptMarkdown": "O que Carnap põe no lugar da verificação?",
+            "answerHintMarkdown": "A confirmação gradual."
+          },
+          {
+            "id": "rp.f13.m02.u02.02",
+            "promptMarkdown": "A dificuldade da demarcação implica relativismo?",
+            "answerHintMarkdown": "Não necessariamente."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Verificacionismo, testabilidade e o debate da demarcação",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a introdução e a primeira parte de Testabilidade e significado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.carnap.testability.intro"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u02.t02",
+            "type": "DEBATE",
+            "title": "Há um critério de ciência?",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Defenda que sim e que não, com as melhores razões.\n- Diga o que sobra do problema se não houver critério único.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.carnap.testability.intro",
+              "ref.popper.logic.1-4"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.carnap.testability.intro"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-popper.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m02.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

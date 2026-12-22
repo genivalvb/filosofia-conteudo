@@ -1,0 +1,792 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f13",
+  "assessments": [
+    {
+      "id": "asmt.f13.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f13"
+      },
+      "title": "Avaliação final — Filosofia da Ciência",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva as respostas discursivas; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f13.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O dilema de Hume sobre a indução conclui que o raciocínio provável:",
+          "options": [
+            {
+              "id": "a",
+              "text": "demonstra por si só qualquer questão de fato observada"
+            },
+            {
+              "id": "b",
+              "text": "pressupõe a regularidade que deveria justificar"
+            },
+            {
+              "id": "c",
+              "text": "só vale em matemática"
+            },
+            {
+              "id": "d",
+              "text": "dispensa toda experiência"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Circularidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Reichenbach defende a indução dizendo que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela não precisa de razão alguma"
+            },
+            {
+              "id": "b",
+              "text": "a natureza é certamente uniforme, como mostra a própria experiência passada"
+            },
+            {
+              "id": "c",
+              "text": "se algum método encontra a frequência limite, ela também encontra"
+            },
+            {
+              "id": "d",
+              "text": "ela é uma verdade lógica"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Aposta condicional.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Popper, «corroborada» significa que a teoria:",
+          "options": [
+            {
+              "id": "a",
+              "text": "foi provada verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "é útil, mas falsa"
+            },
+            {
+              "id": "c",
+              "text": "não pode mais ser contrariada por nenhuma observação futura"
+            },
+            {
+              "id": "d",
+              "text": "sobreviveu a testes severos até agora"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem prova.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Carnap propõe substituir a verificação conclusiva por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "confirmação em graus"
+            },
+            {
+              "id": "b",
+              "text": "autoridade dos cientistas"
+            },
+            {
+              "id": "c",
+              "text": "demonstração lógica"
+            },
+            {
+              "id": "d",
+              "text": "intuição"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "1936–1937.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em Kuhn, a ciência normal:",
+          "options": [
+            {
+              "id": "a",
+              "text": "trabalha dentro de um paradigma partilhado"
+            },
+            {
+              "id": "b",
+              "text": "busca refutar o paradigma a cada novo experimento realizado"
+            },
+            {
+              "id": "c",
+              "text": "não tem problemas definidos"
+            },
+            {
+              "id": "d",
+              "text": "é anterior a qualquer teoria"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Resolução de enigmas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um programa de pesquisa degenerativo é o que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não tem núcleo duro"
+            },
+            {
+              "id": "b",
+              "text": "antecipa fatos novos que depois vêm a ser confirmados"
+            },
+            {
+              "id": "c",
+              "text": "abandona qualquer hipótese"
+            },
+            {
+              "id": "d",
+              "text": "apenas acomoda resultados já conhecidos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Lakatos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O obstáculo epistemológico, em Bachelard:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é um erro de impressão ou de registro dos dados"
+            },
+            {
+              "id": "b",
+              "text": "é a falta de verbas"
+            },
+            {
+              "id": "c",
+              "text": "é interno ao ato de conhecer"
+            },
+            {
+              "id": "d",
+              "text": "é externo à mente"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Imagem e experiência primeira.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O modelo de Hempel e Oppenheim explica um fato:",
+          "options": [
+            {
+              "id": "a",
+              "text": "consultando a opinião"
+            },
+            {
+              "id": "b",
+              "text": "medindo apenas correlações entre os dados observados"
+            },
+            {
+              "id": "c",
+              "text": "deduzindo-o de leis e condições"
+            },
+            {
+              "id": "d",
+              "text": "contando uma história"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "DN.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O predicado «verdul» mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a evidência não basta para escolher a hipótese pela forma"
+            },
+            {
+              "id": "b",
+              "text": "o tempo não passa"
+            },
+            {
+              "id": "c",
+              "text": "nenhuma cor existe"
+            },
+            {
+              "id": "d",
+              "text": "a indução se reduz a uma forma de dedução a partir da evidência colhida"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Goodman.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A abordagem intervencionista separa causa de correlação porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pergunta o que mudaria sob uma intervenção adequada"
+            },
+            {
+              "id": "b",
+              "text": "usa só a lógica"
+            },
+            {
+              "id": "c",
+              "text": "conta apenas a ordem temporal entre os dois acontecimentos registrados"
+            },
+            {
+              "id": "d",
+              "text": "rejeita experimentos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Woodward.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A adequação empírica, em van Fraassen, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "verdade sobre tudo"
+            },
+            {
+              "id": "b",
+              "text": "mera utilidade social e prática das teorias"
+            },
+            {
+              "id": "c",
+              "text": "verdade quanto ao observável"
+            },
+            {
+              "id": "d",
+              "text": "certeza matemática"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Empirismo construtivo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A indução pessimista de Laudan usa a história para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "contestar a passagem do êxito à verdade"
+            },
+            {
+              "id": "b",
+              "text": "defender a lógica indutiva"
+            },
+            {
+              "id": "c",
+              "text": "provar o realismo"
+            },
+            {
+              "id": "d",
+              "text": "negar que tenha havido teorias com êxito no passado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "1981.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Hacking, há razão para crer em entidades quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nunca são testadas"
+            },
+            {
+              "id": "b",
+              "text": "as manipulamos para produzir efeitos"
+            },
+            {
+              "id": "c",
+              "text": "são postuladas por teorias elegantes"
+            },
+            {
+              "id": "d",
+              "text": "alguém as nomeia"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Realismo experimental.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Longino, a objetividade depende de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "voto da maioria"
+            },
+            {
+              "id": "b",
+              "text": "isolamento do pesquisador em relação a críticas externas"
+            },
+            {
+              "id": "c",
+              "text": "ausência de pressupostos"
+            },
+            {
+              "id": "d",
+              "text": "crítica pública na comunidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cap. 4.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ibn al-Haytham recomenda que o investigador:",
+          "options": [
+            {
+              "id": "a",
+              "text": "siga as autoridades reconhecidas sem examiná-las"
+            },
+            {
+              "id": "b",
+              "text": "evite escrever"
+            },
+            {
+              "id": "c",
+              "text": "abandone a observação"
+            },
+            {
+              "id": "d",
+              "text": "critique os antigos e a si mesmo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Dúvidas sobre Ptolomeu.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um bom exame da pergunta de Needham começa por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorar toda história"
+            },
+            {
+              "id": "b",
+              "text": "rejeitar o uso de fontes"
+            },
+            {
+              "id": "c",
+              "text": "identificar o pressuposto de um percurso único"
+            },
+            {
+              "id": "d",
+              "text": "aceitar sem discussão que a China fracassou em fazer ciência"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Enquadramento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Duhem e Quine são lembrados porque uma observação contrária:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é impossível"
+            },
+            {
+              "id": "b",
+              "text": "atinge um conjunto de hipóteses"
+            },
+            {
+              "id": "c",
+              "text": "prova a teoria"
+            },
+            {
+              "id": "d",
+              "text": "refuta sempre uma frase isolada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Holismo do teste.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparando Popper e Kuhn, uma anomalia:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não existe em Kuhn"
+            },
+            {
+              "id": "b",
+              "text": "é irrelevante em ambos"
+            },
+            {
+              "id": "c",
+              "text": "é sempre ignorada em Popper e decisiva apenas no quadro de Kuhn"
+            },
+            {
+              "id": "d",
+              "text": "refuta no primeiro e é normalmente adiada no segundo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Contraste esquemático a matizar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um aluno afirma: «sem certeza, a ciência não merece confiança». A melhor resposta é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só a autoridade dá confiança"
+            },
+            {
+              "id": "b",
+              "text": "razoabilidade pode vir de testes e crítica, sem certeza"
+            },
+            {
+              "id": "c",
+              "text": "toda crença vale o mesmo"
+            },
+            {
+              "id": "d",
+              "text": "a certeza já é obtida pela indução, desde que haja casos em número bastante"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Falibilismo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Distinguir valores constitutivos e contextuais serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "examinar como valores afetam a pesquisa"
+            },
+            {
+              "id": "b",
+              "text": "reduzir a ciência a um ramo da moral aplicada"
+            },
+            {
+              "id": "c",
+              "text": "eliminar todo valor"
+            },
+            {
+              "id": "d",
+              "text": "substituir experimentos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Longino.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha um problema da filosofia da ciência. Defenda uma tese, apresente a melhor objeção e responda, usando ao menos dois autores.",
+          "expectedPoints": [
+            "Problema definido.",
+            "Tese.",
+            "Argumento com dois autores.",
+            "Objeção em termos justos.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.final.022",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare dois autores sobre o que torna uma crença científica confiável, com critério e limites declarados.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade a cada autor, com localizador.",
+            "Critério.",
+            "Limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c09",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -50,6 +50,17 @@
       "reviewStatus": "APPROVED"
     },
     {
+      "id": "axis.iv",
+      "code": "IV",
+      "title": "Investigação temática",
+      "description": "Áreas temáticas: ciência e religião.",
+      "sequence": 4,
+      "disciplineIds": [
+        "disc.f13"
+      ],
+      "reviewStatus": "IN_REVIEW"
+    },
+    {
       "id": "axis.v",
       "code": "V",
       "title": "Produção intelectual",
@@ -197,9 +208,24 @@
     "disc.f09",
     "disc.f11",
     "disc.f05",
-    "disc.f06"
+    "disc.f06",
+    "disc.f13"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f13.from-f08",
+      "subjectId": "disc.f13",
+      "requiresId": "disc.f08",
+      "strength": "STRONG",
+      "rationale": "Epistemologia como base (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f13.from-f07",
+      "subjectId": "disc.f13",
+      "requiresId": "disc.f07",
+      "strength": "RECOMMENDED",
+      "rationale": "Lógica ajuda na análise de argumentos científicos."
+    },
     {
       "id": "prq.f06.from-f04",
       "subjectId": "disc.f06",

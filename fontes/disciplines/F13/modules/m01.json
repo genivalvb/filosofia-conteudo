@@ -1,0 +1,444 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f13.m01",
+    "title": "O problema da indução",
+    "description": "De Hume às respostas do século XX.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f13.m01.u01",
+        "title": "Hume e o problema da indução",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Formular o problema da indução.",
+          "Distinguir relações de ideias e questões de fato.",
+          "Avaliar a resposta pelo hábito."
+        ],
+        "theoryMarkdown": "### A pergunta\n\nQue razão temos para esperar que o futuro se pareça com o passado? Na *Investigação sobre o entendimento humano*, Hume distingue **relações de ideias**, cujo contrário implica contradição, e **questões de fato**, cujo contrário é concebível sem contradição. O que dizemos sobre o que ainda não observamos pertence ao segundo grupo.\n\n### O dilema\n\nAs inferências da experiência não podem ser demonstrativas: é concebível que o pão que nutriu ontem não nutra amanhã. Tampouco podem ser justificadas por um raciocínio provável, pois todo raciocínio provável já supõe que o futuro se conforma ao passado, e usá-lo para provar essa suposição seria circular.\n\n### O que Hume propõe\n\nA inferência, segundo ele, procede do **costume** ou hábito: depois de ver repetidamente uma conjunção, a mente passa a esperar o segundo termo. O hábito explica a expectativa, mas não é uma prova.\n\n### Alcance\n\nHá discordância sobre o resultado. Uma leitura o apresenta como ceticismo sobre a indução; outra, como descrição naturalista do funcionamento da mente, que não pretende recomendar que abandonemos as previsões. A distinção entre explicar uma crença e justificá-la é o fio para avaliar ambas.\n\n### Por que importa\n\nAs ciências generalizam a partir de casos observados. Se o problema não tem solução, a pergunta passa a ser o que mais, além da prova, pode tornar razoável confiar nelas.",
+        "concepts": [
+          {
+            "id": "concept.f13.questao-de-fato",
+            "term": "Questão de fato",
+            "definitionMarkdown": "Afirmação cujo contrário é concebível sem contradição."
+          },
+          {
+            "id": "concept.f13.habito",
+            "term": "Costume",
+            "definitionMarkdown": "Disposição a esperar o que acompanhou repetidamente o observado."
+          }
+        ],
+        "examplesMarkdown": "Mil cisnes brancos não garantem, por dedução, que o próximo seja branco.",
+        "reflectionQuestions": [
+          "O hábito pode justificar algo?",
+          "O que muda se o problema não se resolve?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.investigacao.4-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-inducao.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m01.u01.01",
+            "promptMarkdown": "Por que o raciocínio provável não resolve?",
+            "answerHintMarkdown": "Porque supõe o que se quer provar."
+          },
+          {
+            "id": "rp.f13.m01.u01.02",
+            "promptMarkdown": "O que Hume põe no lugar?",
+            "answerHintMarkdown": "O costume."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Hume e o problema da indução",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções 4 e 5 da Investigação.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "O dilema em premissas",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Reconstrua o argumento do dilema em premissas numeradas.\n- Marque qual premissa você contestaria.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-inducao.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f13.m01.u02",
+        "title": "Respostas ao problema da indução",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar a resposta pragmática de Reichenbach.",
+          "Explicar a dissolução proposta por Strawson.",
+          "Comparar as duas estratégias."
+        ],
+        "theoryMarkdown": "### Duas estratégias\n\nDepois de Hume, algumas respostas tentam justificar a indução de outro modo, outras negam que o pedido de justificação faça sentido.\n\n### A justificação pragmática\n\nReichenbach, em *Experiência e previsão* (1938), não promete que a natureza seja uniforme. Argumenta que, **se** há um método capaz de encontrar a frequência limite dos acontecimentos, a indução o encontrará, por correções sucessivas. É uma aposta condicional: não há o que perder ao adotá-la. A objeção mais conhecida é que muitas outras regras, que diferem da indução simples no curto prazo, também convergem no limite; o argumento não escolhe entre elas.\n\n### A dissolução\n\nStrawson, em *Introdução à teoria lógica* (1952), sustenta que perguntar se a indução é razoável é como perguntar se a lei é legal. Proporcionar a confiança à evidência indutiva é parte do que **significa** ser razoável. Críticos respondem que isso descreve nosso vocabulário, mas não mostra que as regras sejam bem-sucedidas.\n\n### Comparação\n\nA primeira estratégia busca uma razão instrumental a favor da regra; a segunda contesta a forma da pergunta. Ambas deixam um resíduo que o estudante deve identificar, sem presumir que uma delas já venceu o debate.",
+        "concepts": [
+          {
+            "id": "concept.f13.pragmatica",
+            "term": "Justificação pragmática",
+            "definitionMarkdown": "Argumento de que, se algum método funciona, a indução funciona."
+          },
+          {
+            "id": "concept.f13.dissolucao",
+            "term": "Dissolução",
+            "definitionMarkdown": "Tese de que o pedido de justificação geral é mal formulado."
+          }
+        ],
+        "examplesMarkdown": "Um pescador sem saber se há peixes lança a rede porque, se houver, só assim os apanhará.",
+        "reflectionQuestions": [
+          "Uma aposta pode justificar uma regra?",
+          "Razoável é sinônimo de bem-sucedido?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.reichenbach.experience.inducao",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.strawson.logical-theory.cap9",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.4-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.d-inducao.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f13.m01.u02.01",
+            "promptMarkdown": "Qual é a aposta de Reichenbach?",
+            "answerHintMarkdown": "Se algum método encontra o limite, a indução encontra."
+          },
+          {
+            "id": "rp.f13.m01.u02.02",
+            "promptMarkdown": "Qual é a tese de Strawson?",
+            "answerHintMarkdown": "Confiar na indução é parte de ser razoável."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f13.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f13.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Respostas ao problema da indução",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 9, parte II, de Strawson e as seções sobre indução de Reichenbach.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.reichenbach.experience.inducao",
+              "ref.strawson.logical-theory.cap9"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u02.t02",
+            "type": "COMPARISON",
+            "title": "Aposta e dissolução",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare as duas respostas quanto ao que prometem.\n- Aponte o resíduo de cada uma, com localizador.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.reichenbach.experience.inducao",
+              "ref.strawson.logical-theory.cap9",
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c09",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.reichenbach.experience.inducao",
+              "ref.strawson.logical-theory.cap9"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.d-inducao.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f13.m01.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f13.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f13.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}
