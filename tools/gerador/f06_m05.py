@@ -45,19 +45,17 @@ O raciocínio é que a ordem colonial já é violência, e que a resposta do col
 
 ### Leituras
 
-É preciso separar três coisas: o que o texto **descreve**, o que ele **explica** como consequência e o que **justifica**. O prefácio de Sartre enfatiza a violência redentora e influenciou a recepção; outros leitores sustentam que Fanon é mais ambivalente, sobretudo pelos capítulos sobre os riscos das elites nacionais e pelos casos clínicos. Críticos, como Arendt em *Sobre a violência*, contestam a ideia de que a violência produza por si a liberdade.
+É preciso separar três coisas: o que o texto **descreve**, o que ele **explica** como consequência e o que **justifica**. O prefácio de Sartre enfatiza a violência redentora e influenciou a recepção; outros leitores sustentam que Fanon é mais ambivalente, sobretudo pelos capítulos sobre os riscos das elites nacionais e pelos casos clínicos. Críticos, como Arendt em *Sobre a violência*, contestam a ideia de que a violência produza por si a liberdade. Arendt dirige parte da crítica sobretudo à leitura de Sartre e observa que Fanon é mais reservado quanto à violência do que seus admiradores.
 
 ### Cuidado
 
-O assunto envolve sofrimento real. A tarefa aqui é analisar razões e não endossar ou condenar em bloco: a avaliação premia o argumento, não a posição.
-
-Arendt dirige parte da crítica sobretudo à leitura de Sartre e observa que Fanon é mais reservado quanto à violência do que seus admiradores.""",
+O assunto envolve sofrimento real. A tarefa aqui é analisar razões e não endossar ou condenar em bloco: a avaliação premia o argumento, não a posição.""",
 [("maniqueismo","Mundo dividido","Organização colonial em dois campos, sustentada pela força."),
  ("justificacao","Descrição e justificação","Dizer o que ocorre não é dizer que é correto.")],
 "Explicar por que alguém reage com força não equivale a aprovar o que faz.",
 ["A violência pode libertar?","O que o prefácio acrescenta ao texto?"],
 ["ref.fanon.damnes.1"],["ref.arendt.violence.sel"],"ref.sep.e-fanon.sel",
-[("Contexto?","Guerra da Argélia."),("Três níveis?","Descrever, explicar, justificar.")],
+[("Em que contexto Fanon escreve Os condenados da terra?","A guerra de independência da Argélia."),("Três níveis?","Descrever, explicar, justificar.")],
 "Leia o capítulo 1.",
 ("DEBATE","Descrever não é justificar","- Separe no capítulo descrição, explicação e justificação, com localizadores.\n- Apresente a melhor objeção à tese da libertação pela luta e responda.",["c08","c13"]),
 [S("No capítulo 1, a ordem colonial é descrita como:",["um mundo dividido, mantido pela força","uma parceria entre iguais","uma etapa natural da economia","uma questão de gosto cultural"],"É a descrição inicial.","c04","KNOWLEDGE"),

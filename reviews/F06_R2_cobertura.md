@@ -28,10 +28,10 @@ Todas as 285 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 211 |
-| APPROVED | 3479 |
+| IN_REVIEW | 0 |
+| APPROVED | 3690 |
 
-Questões e rubricas sem checagem de neutralidade: 106.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 

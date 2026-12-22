@@ -22,7 +22,7 @@ Pergunta-se se o absurdo dá razão para a revolta mais que para a indiferença,
 "Quem pergunta por que trabalhar e não recebe resposta pode saltar, desistir ou continuar lúcido.",
 ["O absurdo obriga a alguma atitude?","Sísifo pode ser feliz?"],
 ["ref.camus.sisifo.sel"],[],"ref.sep.e-camus.sel",
-[("Absurdo?","Desejo de clareza × mundo silencioso."),("Resposta?","Revolta lúcida.")],
+[("Absurdo?","Desejo de clareza × mundo silencioso."),("Qual é a resposta de Camus ao absurdo?","Viver sem salto, em revolta lúcida.")],
 "Leia «Um raciocínio absurdo» e o capítulo final.",
 ("REFLECTION","Imaginar Sísifo","- Reconstrua o argumento pelo qual Sísifo pode ser feliz.\n- Diga se você o aceita e por quê.",["c12","c08"]),
 [S("O absurdo, para Camus, nasce:",["do confronto entre o anseio humano e o mundo que não responde","de um mundo que é em si mesmo contraditório","de um defeito psicológico individual","da falta de ciência de uma época"],"É uma relação.","c04","KNOWLEDGE"),
@@ -39,7 +39,7 @@ r"""### Do absurdo à revolta
 
 ### O limite
 
-Camus critica as revoluções que, em nome de um fim histórico, justificam meios ilimitados. A revolta fiel a si mesma traz um **limite**: se o valor que defende vale para todos, não pode aniquilar aqueles em nome de quem se levanta. Ele chama essa medida de «medida», tema do que chama de «pensamento do meio-dia».
+Camus critica as revoluções que, em nome de um fim histórico, justificam meios ilimitados. A revolta fiel a si mesma traz um **limite**: se o valor que defende vale para todos, não pode aniquilar aqueles em nome de quem se levanta. Ele chama esse limite de «medida», tema central do «pensamento do meio-dia».
 
 ### A polêmica
 
@@ -53,9 +53,9 @@ Compare o que o absurdo e a revolta permitem afirmar sobre valores. Há continui
 "Quem recusa a humilhação de si já reconhece o que não deveria ser feito a ninguém.",
 ["A revolta pode autorizar qualquer meio?","Há valores sem fundamento?"],
 ["ref.camus.revoltado.intro","ref.camus.sisifo.sel"],[],"ref.sep.e-camus.sel",
-[("Revolta?","Não que afirma um valor."),("Limite?","A medida.")],
+[("Revolta?","Não que afirma um valor."),("Que limite a revolta impõe a si mesma?","A medida: não aniquilar aqueles em nome de quem se levanta.")],
 "Leia a introdução, a parte I e a parte V de O homem revoltado.",
-("ESSAY","Ensaio: do absurdo à revolta","- Releia a leitura de O mito de Sísifo e a introdução e as partes I e V de O homem revoltado.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre a passagem do absurdo à revolta, com localizador, tese, objeção e resposta.",["c14","c08"]),
+("ESSAY","Ensaio: do absurdo à revolta","- Releia os trechos lidos de O mito de Sísifo e, de O homem revoltado, a introdução e as partes I e V.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre a passagem do absurdo à revolta, com localizador, tese, objeção e resposta.",["c14","c08"]),
 [S("Ao dizer «não», o revoltado:",["afirma também um valor que não quer ver violado","nega toda espécie de valor","busca apenas o próprio proveito","aceita qualquer meio para vencer"],"A negação implica uma afirmação.","c04","KNOWLEDGE"),
  S("«Eu me revolto, logo somos» marca:",["a passagem da experiência solitária à solidária","a dedução lógica do eu","a negação do sofrimento alheio","o primado da ciência"],"A revolta é partilhada.","c04","INTERPRETATION"),
  V("A polêmica com Sartre envolveu o julgamento de meios e fins em lutas históricas.",True,"Foi o centro da disputa.","c13","CRITICAL_ANALYSIS"),

@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F06 aprovada pela banca (R1 e R2, 2026-12-22)
 from helpers import *
 from helpers import dump, ROOT
 import lotdisc, json
@@ -15,7 +15,7 @@ F=[("Um leitor conclui que Wilhelm é o porta-voz direto de Kierkegaard. O princ
 ("Em Temor e tremor, o que torna Abraão diferente do herói trágico?",["Não pode justificar-se por um dever universal","Ele não ama o filho","Ele age em favor da cidade","Ele calcula as consequências"],"Ver o Problema I.","c04",I),
 ("Segundo o Pós-escrito, em questões de existência importa sobretudo:",["como o indivíduo se relaciona com o que afirma","quantas pessoas concordam","a demonstração geométrica","a utilidade da crença"],"É a verdade subjetiva.","c04",I),
 ("Um utensílio que falha revela, na analítica de Heidegger:",["a rede de remissões antes despercebida","a irrealidade do mundo","a superioridade da contemplação pura","a inutilidade da técnica"],"A falha torna visível o mundo.","c04",I),
-("O impessoal é:",["um modo cotidiano de existir sem resposta própria","um partido político","uma classe social","um método científico"],"É o «se» faz.","c04",I),
+("O impessoal é:",["um modo cotidiano de existir sem resposta própria","um partido político","uma classe social","um método científico"],"É o impessoal: o que «se» faz.","c04",I),
 ("Antecipar a morte, em Ser e tempo, é:",["viver à luz da própria possibilidade de morrer","desejar o fim","esperar passivamente","fugir do assunto"],"Não é espera nem busca.","c04",I),
 ("«A existência precede a essência» significa que:",["o homem se define pelo que faz","a matéria precede o espírito","tudo tem fim natural","a alma preexiste"],"Conferência de 1945, publicada em 1946.","c04",I),
 ("A má-fé é paradoxal porque:",["o enganador e o enganado são a mesma consciência","ninguém pode mentir","só ocorre em sonhos","depende de um censor externo"],"Capítulo sobre a má-fé.","c04",I),
