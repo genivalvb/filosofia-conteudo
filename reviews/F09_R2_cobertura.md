@@ -25,10 +25,10 @@ Todas as 223 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 316 |
-| APPROVED | 2478 |
+| IN_REVIEW | 0 |
+| APPROVED | 2794 |
 
-Questões e rubricas sem checagem de neutralidade: 154.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
@@ -40,7 +40,7 @@ Questões e rubricas sem checagem de neutralidade: 154.
 | PARTIAL | 333 | 0 |
 | UNVERIFIED | 3 | 0 |
 
-Leituras obrigatórias: 256 referência(s); UNVERIFIED: 0; PARTIAL com edição: 0; PARTIAL sem localizador: 0.
+Leituras obrigatórias: 257 referência(s); UNVERIFIED: 0; PARTIAL com edição: 0; PARTIAL sem localizador: 0.
 
 ## 5. Diversidade de tradições (CURRICULUM §6)
 
@@ -61,7 +61,7 @@ Metas medidas sobre o curso inteiro; com 9 de 15 disciplinas, os percentuais sã
 | D-4 F08 | 4 unidade(s) comparativa(s) ou D-1/D-2 | ≥ 1 | atingida |
 | D-4 F09 | 5 unidade(s) comparativa(s) ou D-1/D-2 | ≥ 1 | atingida |
 | D-4 F10 | 6 unidade(s) comparativa(s) ou D-1/D-2 | ≥ 1 | atingida |
-| D-8 | 24 de 183 obras primárias obrigatórias (13.1%) | ≥ 10% | atingida |
+| D-8 | 25 de 184 obras primárias obrigatórias (13.6%) | ≥ 10% | atingida |
 
 Para o revisor (D-5, D-6, D-7 e módulos com várias tradições): unidades por grupo de tradição.
 
@@ -238,7 +238,7 @@ Para o revisor (D-5, D-6, D-7 e módulos com várias tradições): unidades por 
 | unit.f09.m03.u03 | EUR | EUR×2 |  |
 | unit.f09.m03.u04 | EUR | EUR×1 |  |
 | unit.f09.m04.u01 | EUR | EUR×1 |  |
-| unit.f09.m04.u02 | EUR | EUR×2 |  |
+| unit.f09.m04.u02 | EUR | EUR×3 |  |
 | unit.f09.m04.u03 | EUR | EUR×2 |  |
 | unit.f09.m04.u04 | EUR | EUR×2 |  |
 | unit.f09.m05.u01 | EUR | EUR×1 |  |

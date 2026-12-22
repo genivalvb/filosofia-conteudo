@@ -56,7 +56,7 @@ A força do argumento cartesiano depende de a concebibilidade provar possibilida
  ("problema-interacao","Problema da interação","Como mente imaterial e corpo se afetam.")],
 "- Quero mexer o braço, e ele se mexe: o que une as duas coisas?",
 ["Conceber separado garante poder existir separado?","O monismo de Conway resolve ou desloca o problema?"],
-["ref.descartes.meditacoes.m6","ref.elisabeth.correspondencia.1643"],["ref.conway.principles.6-9"],"ref.sep.dualismo.sel",
+["ref.descartes.meditacoes.m6","ref.elisabeth.correspondencia.1643","ref.conway.principles.6-9"],[],"ref.sep.dualismo.sel",
 [("Qual é a objeção de Elisabeth?","Como o imaterial move o corpo sem extensão ou contato."),("Que propõe Conway?","Espírito e corpo como graus de uma mesma substância.")],
 "Leia a sexta meditação, as cartas de 1643 e o trecho de Conway.",
 ("DEBATE","Debater a interação","- Escreva a posição de Elisabeth, a resposta de Descartes e sua avaliação.",["c13","c07"]),

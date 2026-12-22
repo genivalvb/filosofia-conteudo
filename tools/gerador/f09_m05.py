@@ -83,9 +83,7 @@ Suspendemos o ressentimento quando há desculpa (foi sem querer) ou quando trata
 
 ### O argumento
 
-Strawson responde que a pergunta por uma justificação externa do conjunto dessas atitudes está mal posta; se a resposta basta, é disputado.
-
-Nenhuma tese geral sobre determinismo nos faria abandonar essas atitudes em todos os casos, porque isso seria abandonar as relações humanas comuns. Há quem responda que isso descreve o que fazemos e não mostra que **devemos** fazê-lo.
+Nenhuma tese geral sobre o determinismo, segundo Strawson, nos faria abandonar essas atitudes em todos os casos, porque isso seria abandonar as relações humanas comuns. Quanto a exigir uma justificação externa para o conjunto delas, ele sustenta que a pergunta está mal posta. Há quem responda que isso descreve o que fazemos e não mostra que **devemos** fazê-lo; se a resposta de Strawson basta é disputado.
 """,
 [("atitudes-reativas","Atitudes reativas","Sentimentos que respondem à vontade de outros."),
  ("atitude-objetiva","Atitude objetiva","Tratar alguém como objeto de cuidado ou manejo, não de ressentimento.")],

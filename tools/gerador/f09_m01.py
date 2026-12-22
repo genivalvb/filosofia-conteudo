@@ -48,7 +48,7 @@ O que existe **necessariamente por si** não pode não existir. O **possível po
 
 ### Alcance
 
-A distinção marcou o debate posterior em árabe e em latim. Há discussão sobre se a existência é um **acréscimo** real à essência ou apenas uma distinção do pensamento, leitura que se liga a Averróis e à recepção latina.
+A distinção marcou o debate posterior em árabe e em latim. Há discussão sobre se a existência é um **acréscimo** real à essência ou apenas uma distinção do pensamento. Averróis atribuiu a Avicena a primeira posição e a criticou, e essa leitura pesou na recepção latina; há intérpretes atuais que a contestam.
 
 ### Uma objeção
 
