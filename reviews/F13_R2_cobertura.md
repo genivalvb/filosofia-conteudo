@@ -29,20 +29,20 @@ Todas as 300 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 222 |
-| APPROVED | 3690 |
+| IN_REVIEW | 0 |
+| APPROVED | 3912 |
 
-Questões e rubricas sem checagem de neutralidade: 112.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
-372 obra(s) (262 primárias), 0 edição(ões), 475 referência(s).
+373 obra(s) (263 primárias), 0 edição(ões), 476 referência(s).
 
 | Verificação | Referências | Edições |
 |---|---|---|
 | VERIFIED | 0 | 0 |
 | PARTIAL | 427 | 0 |
-| UNVERIFIED | 48 | 0 |
+| UNVERIFIED | 49 | 0 |
 
 Leituras obrigatórias: 347 referência(s); UNVERIFIED: 0; PARTIAL com edição: 0; PARTIAL sem localizador: 0.
 

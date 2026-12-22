@@ -52,7 +52,7 @@ O argumento pode ser lido como anarquismo epistemológico ou como crítica ao do
  ("progressivo","Programa progressivo","Programa cujos ajustes antecipam fatos novos.")],
 "Uma nova auxiliar que prevê um planeta desconhecido pesa mais que uma inventada depois do fato.",
 ["Quando abandonar um programa?","Nenhuma regra vale sempre: o que se segue?"],
-["ref.lakatos.research.sel","ref.feyerabend.method.intro"],[],"ref.sep.d-lakatos.sel",
+["ref.lakatos.research.sel","ref.feyerabend.method.intro"],["ref.sep.d-feyerabend.sel"],"ref.sep.d-lakatos.sel",
 [("Quando um programa é degenerativo?","Quando só acomoda o já sabido."),("O que Feyerabend contesta?","Regras metodológicas universais.")],
 "Leia as seções indicadas de Lakatos e, de Feyerabend, a introdução, os capítulos iniciais e um dos capítulos sobre Galileu.",
 ("COMPARISON","Popper, Kuhn, Lakatos","- Compare como cada um trata uma anomalia.\n- Aponte o que Lakatos herda de cada um.",["c09","c10"]),

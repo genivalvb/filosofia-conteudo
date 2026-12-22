@@ -5,7 +5,7 @@
     "title": "Paradigmas, programas e epistemologia histórica",
     "description": "Kuhn, Lakatos, Feyerabend, Bachelard e Canguilhem.",
     "sequence": 3,
-    "reviewStatus": "IN_REVIEW",
+    "reviewStatus": "APPROVED",
     "units": [
       {
         "id": "unit.f13.m03.u01",
@@ -73,7 +73,7 @@
           "asmt.f13.m03.u01"
         ],
         "sequence": 1,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f13.m03.u01.t01",
@@ -101,7 +101,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u01.t02",
@@ -135,7 +135,7 @@
               "comp.c10"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u01.t03",
@@ -169,7 +169,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u01.t04",
@@ -201,7 +201,7 @@
               "comp.c02"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u01.t05",
@@ -228,7 +228,7 @@
               "comp.c03"
             ],
             "sequence": 5,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -272,6 +272,11 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
+            "referenceId": "ref.sep.d-feyerabend.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
             "referenceId": "ref.sep.d-lakatos.sel",
             "role": "COMPLEMENTARY",
             "readingClass": "AVANCADA"
@@ -293,7 +298,7 @@
           "asmt.f13.m03.u02"
         ],
         "sequence": 2,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f13.m03.u02.t01",
@@ -320,7 +325,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u02.t02",
@@ -339,7 +344,8 @@
             ],
             "referenceIds": [
               "ref.lakatos.research.sel",
-              "ref.feyerabend.method.intro"
+              "ref.feyerabend.method.intro",
+              "ref.sep.d-feyerabend.sel"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -353,7 +359,7 @@
               "comp.c10"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u02.t03",
@@ -386,7 +392,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u02.t04",
@@ -418,7 +424,7 @@
               "comp.c02"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u02.t05",
@@ -445,7 +451,7 @@
               "comp.c03"
             ],
             "sequence": 5,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -510,7 +516,7 @@
           "asmt.f13.m03.u03"
         ],
         "sequence": 3,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f13.m03.u03.t01",
@@ -537,7 +543,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u03.t02",
@@ -571,7 +577,7 @@
               "comp.c03"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u03.t03",
@@ -604,7 +610,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f13.m03.u03.t04",
@@ -631,7 +637,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       }

@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F13 aprovada pela banca (R1 e R2, 2026-12-22)
 from helpers import *
 from helpers import dump, ROOT
 import lotdisc, json
@@ -19,7 +19,7 @@ F=[("O dilema de Hume sobre a indução conclui que o raciocínio provável:",["
 ("Um programa de pesquisa degenerativo é o que:",["apenas acomoda resultados já conhecidos","prevê fatos novos confirmados","não tem núcleo duro","abandona qualquer hipótese"],"Lakatos.","c04",I),
 ("O obstáculo epistemológico, em Bachelard:",["é interno ao ato de conhecer","é a falta de verbas","é um erro de impressão","é externo à mente"],"Imagem e experiência primeira.","c04",I),
 ("O modelo de Hempel e Oppenheim explica um fato:",["deduzindo-o de leis e condições","contando uma história","consultando a opinião","medindo correlações apenas"],"DN.","c04",K),
-("O predicado «verdul» mostra que:",["a forma lógica das hipóteses não basta para decidir qual delas a evidência confirma","nenhuma cor existe","a indução é dedutiva","o tempo não passa"],"Goodman.","c10",C),
+("O predicado «verdul» mostra que:",["a forma lógica das hipóteses não basta para decidir qual delas a evidência confirma","nenhuma cor observada corresponde a uma propriedade real das coisas","a indução se reduz, no fim das contas, a uma forma de dedução válida","a passagem do tempo torna falsa toda generalização já confirmada"],"Goodman.","c10",C),
 ("A abordagem intervencionista separa causa de correlação porque:",["pergunta o que mudaria sob uma intervenção adequada","conta apenas a ordem temporal","rejeita experimentos","usa só a lógica"],"Woodward.","c04",A_),
 ("A adequação empírica, em van Fraassen, é:",["verdade quanto ao observável","verdade sobre tudo","mera utilidade social","certeza matemática"],"Empirismo construtivo.","c04",K),
 ("A indução pessimista de Laudan usa a história para:",["contestar a passagem do êxito à verdade","provar o realismo","negar que houve teorias bem-sucedidas","defender a lógica indutiva"],"1981.","c10",C),
@@ -28,7 +28,7 @@ F=[("O dilema de Hume sobre a indução conclui que o raciocínio provável:",["
 ("Ibn al-Haytham recomenda que o investigador:",["critique os antigos e a si mesmo","siga a autoridade sem exame","abandone a observação","evite escrever"],"Dúvidas sobre Ptolomeu.","c04",I),
 ("Um bom exame da pergunta de Needham começa por:",["identificar o pressuposto de um percurso único","aceitar sem discussão que a China falhou","ignorar toda história","rejeitar o uso de fontes"],"Enquadramento.","c10",C),
 ("Um astrônomo observa uma órbita diferente da prevista e suspeita do telescópio antes de abandonar a teoria. Isso ilustra que uma observação contrária:",["atinge um conjunto de hipóteses, incluindo os instrumentos","refuta sempre uma frase isolada","é impossível quando há instrumentos","prova a teoria que previu a órbita"],"Holismo do teste.","c10",C),
-("Comparando Popper e Kuhn, uma anomalia:",["pode refutar no primeiro, se for um efeito reprodutível, e no segundo é normalmente tratada como enigma ou adiada","é irrelevante em ambos","é sempre ignorada em Popper","não existe em Kuhn"],"Para Popper, um enunciado isolado não basta; para Kuhn, uma anomalia só leva à crise em certas condições.","c09",C),
+("Comparando Popper e Kuhn, uma anomalia:",["pode refutar no primeiro, se for um efeito reprodutível, e no segundo é normalmente tratada como enigma ou adiada","é irrelevante para a avaliação das teorias nos dois autores, que só olham êxitos","é sempre ignorada em Popper e decisiva de imediato no quadro descrito por Kuhn","não chega a existir em Kuhn, pois o paradigma antecipa todos os resultados"],"Para Popper, um enunciado isolado não basta; para Kuhn, uma anomalia só leva à crise em certas condições.","c09",C),
 ("Um aluno afirma: «sem certeza, a ciência não merece confiança». A melhor resposta é que:",["razoabilidade pode vir de testes e crítica, sem certeza","a certeza é obtida por indução","toda crença vale o mesmo","só a autoridade dá confiança"],"Falibilismo.","c09",A_),
 ("Distinguir valores constitutivos e contextuais serve para:",["examinar como valores afetam a pesquisa","eliminar todo valor","substituir experimentos","reduzir ciência a moral"],"Longino.","c10",C)]
 DISC=[("ARGUMENT_CONSTRUCTION","Escolha um problema da filosofia da ciência. Defenda uma tese, apresente a melhor objeção e responda, usando ao menos dois autores.",["Problema definido.","Tese.","Argumento com dois autores.","Objeção em termos justos.","Resposta."],"rub.argumento","Avalia-se o raciocínio, não a posição.",["c09","c10"],(P,)),
