@@ -1,0 +1,811 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f05",
+  "assessments": [
+    {
+      "id": "asmt.f05.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m02.u01"
+      },
+      "title": "Avaliação — Schopenhauer: mundo como representação e vontade",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A primeira frase da obra afirma que o mundo é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um plano divino"
+            },
+            {
+              "id": "b",
+              "text": "uma ilusão moral"
+            },
+            {
+              "id": "c",
+              "text": "um dado neutro"
+            },
+            {
+              "id": "d",
+              "text": "minha representação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o ponto de partida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O acesso à vontade se dá:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pela estatística"
+            },
+            {
+              "id": "b",
+              "text": "pelo corpo próprio"
+            },
+            {
+              "id": "c",
+              "text": "pela lógica formal"
+            },
+            {
+              "id": "d",
+              "text": "pela autoridade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O corpo é conhecido de dentro e de fora.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Querer, para Schopenhauer, implica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "carência e satisfação passageira"
+            },
+            {
+              "id": "b",
+              "text": "ausência de sofrimento"
+            },
+            {
+              "id": "c",
+              "text": "liberdade absoluta"
+            },
+            {
+              "id": "d",
+              "text": "felicidade estável"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Daí o tom pessimista.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A extensão da vontade a toda a natureza por analogia é aceita sem contestação.",
+          "answerKey": false,
+          "explanationMarkdown": "É um ponto disputado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os livros III e IV, fora da leitura, tratam de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "gramática"
+            },
+            {
+              "id": "b",
+              "text": "direito comercial"
+            },
+            {
+              "id": "c",
+              "text": "teoria dos conjuntos"
+            },
+            {
+              "id": "d",
+              "text": "arte e compaixão como alívio"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A obra indica saídas parciais.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A analogia do corpo autoriza falar de uma vontade do mundo? Argumente.",
+          "expectedPoints": [
+            "Analogia reconstruída.",
+            "Avaliação.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m02.u02"
+      },
+      "title": "Avaliação — Marx: o trabalho alienado",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Não é uma das formas de alienação citadas:",
+          "options": [
+            {
+              "id": "a",
+              "text": "em relação aos outros"
+            },
+            {
+              "id": "b",
+              "text": "alienação em relação ao passado"
+            },
+            {
+              "id": "c",
+              "text": "em relação ao produto"
+            },
+            {
+              "id": "d",
+              "text": "em relação à atividade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "São produto, atividade, ser genérico e outros homens.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Trabalho alienado e propriedade privada:",
+          "options": [
+            {
+              "id": "a",
+              "text": "opõem-se sempre"
+            },
+            {
+              "id": "b",
+              "text": "são a mesma palavra"
+            },
+            {
+              "id": "c",
+              "text": "não têm relação"
+            },
+            {
+              "id": "d",
+              "text": "se condicionam mutuamente"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a relação afirmada.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ser genérico refere-se a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "atividade livre e consciente"
+            },
+            {
+              "id": "b",
+              "text": "espécie animal qualquer"
+            },
+            {
+              "id": "c",
+              "text": "classe social"
+            },
+            {
+              "id": "d",
+              "text": "raça biológica"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o que o trabalho alienado perverte.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os Manuscritos foram publicados em vida de Marx.",
+          "answerKey": false,
+          "explanationMarkdown": "Saíram em 1932.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um debate interpretativo é se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Marx escreveu sobre trabalho"
+            },
+            {
+              "id": "b",
+              "text": "existe propriedade"
+            },
+            {
+              "id": "c",
+              "text": "há capitalismo"
+            },
+            {
+              "id": "d",
+              "text": "o Marx maduro abandona a essência humana"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Há leituras divergentes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A crítica da alienação precisa de uma natureza humana? Argumente.",
+          "expectedPoints": [
+            "Conceito.",
+            "Tese.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m02.u03"
+      },
+      "title": "Avaliação — Nietzsche: genealogia da moral",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A genealogia pergunta sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "onde fica a mente"
+            },
+            {
+              "id": "b",
+              "text": "como contar silogismos"
+            },
+            {
+              "id": "c",
+              "text": "de onde vêm os valores e o que fazem"
+            },
+            {
+              "id": "d",
+              "text": "que é o número"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A origem e a função entram no exame.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A avaliação nobre opõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "verdadeiro e falso"
+            },
+            {
+              "id": "b",
+              "text": "bom e ruim"
+            },
+            {
+              "id": "c",
+              "text": "justo e injusto"
+            },
+            {
+              "id": "d",
+              "text": "bom e mau"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O par bom/mau é o do ressentimento.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Deduzir que um valor é falso só por sua origem é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "definir a virtude"
+            },
+            {
+              "id": "b",
+              "text": "refutar o ressentimento"
+            },
+            {
+              "id": "c",
+              "text": "cometer falácia genética"
+            },
+            {
+              "id": "d",
+              "text": "aplicar a genealogia"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Origem e validade são questões distintas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A reconstrução histórica de Nietzsche é especulativa e exige leitura crítica.",
+          "answerKey": true,
+          "explanationMarkdown": "Não é história documentada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ressentimento, no texto, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "virtude racional"
+            },
+            {
+              "id": "b",
+              "text": "alegria do forte"
+            },
+            {
+              "id": "c",
+              "text": "reação que inverte valores"
+            },
+            {
+              "id": "d",
+              "text": "lei natural"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Os valores do outro são condenados.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Conhecer a origem de um valor muda sua autoridade? Argumente.",
+          "expectedPoints": [
+            "Falácia genética.",
+            "Tese.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m02.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m02.u04"
+      },
+      "title": "Avaliação — Nietzsche: a morte de Deus e o eterno retorno",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m02.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No § 125, quem anuncia a morte de Deus é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um louco"
+            },
+            {
+              "id": "b",
+              "text": "um professor"
+            },
+            {
+              "id": "c",
+              "text": "um sábio profeta"
+            },
+            {
+              "id": "d",
+              "text": "um monarca"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A figura importa: o anúncio não é entendido.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O sentido central do anúncio é a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "crise do fundamento dos valores"
+            },
+            {
+              "id": "b",
+              "text": "demonstração lógica do ateísmo"
+            },
+            {
+              "id": "c",
+              "text": "descrição de um culto"
+            },
+            {
+              "id": "d",
+              "text": "história de uma guerra"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Importam as consequências culturais.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O § 341 propõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "refutar a ciência"
+            },
+            {
+              "id": "b",
+              "text": "negar o passado"
+            },
+            {
+              "id": "c",
+              "text": "contar anos"
+            },
+            {
+              "id": "d",
+              "text": "imaginar a mesma vida repetida sem fim"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o peso maior.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "É indiscutível que o eterno retorno é uma tese cosmológica.",
+          "answerKey": false,
+          "explanationMarkdown": "Há quem o leia como experimento ético.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção ao teste é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há vida alguma"
+            },
+            {
+              "id": "b",
+              "text": "nada pode ser repetido por palavras"
+            },
+            {
+              "id": "c",
+              "text": "o tempo não existe nunca"
+            },
+            {
+              "id": "d",
+              "text": "o sim à vida poderia ser dito por quem faz o mal"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Afirmar a vida não garante ética.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u04.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio: o eterno retorno é um bom critério para a vida? Defenda uma tese, considere a melhor objeção e responda.",
+          "expectedPoints": [
+            "Tese.",
+            "Texto fiel.",
+            "Objeção.",
+            "Resposta."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

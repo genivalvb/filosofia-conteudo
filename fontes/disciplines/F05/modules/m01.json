@@ -1,0 +1,872 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f05.m01",
+    "title": "Hegel e o idealismo alemão",
+    "description": "Do ponto de partida de Fichte à eticidade de Hegel.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f05.m01.u01",
+        "title": "Fichte: idealismo ou dogmatismo",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a alternativa posta por Fichte.",
+          "Entender o ponto de partida no eu.",
+          "Avaliar a ideia de uma escolha entre sistemas."
+        ],
+        "theoryMarkdown": "### Duas vias\n\nNa *Primeira introdução* à *Doutrina da ciência* (1797), Fichte sustenta que só há dois sistemas coerentes: o **idealismo**, que parte da inteligência (o eu), e o **dogmatismo**, que parte da coisa em si.\n\n### A escolha\n\nNenhum pode refutar o outro por argumentos, porque divergem no princípio. A escolha depende, em parte, **do tipo de pessoa que se é**: quem se sente livre tende ao idealismo.\n\n### Debate\n\nHá quem veja nisso um convite ao subjetivismo; outros entendem que Fichte oferece ainda razões: o dogmatismo não explica a consciência.",
+        "concepts": [
+          {
+            "id": "concept.f05.idealismo-fichte",
+            "term": "Idealismo (Fichte)",
+            "definitionMarkdown": "Explicação da experiência a partir da inteligência."
+          },
+          {
+            "id": "concept.f05.dogmatismo",
+            "term": "Dogmatismo",
+            "definitionMarkdown": "Explicação a partir da coisa em si."
+          }
+        ],
+        "examplesMarkdown": "- Perguntar por que há experiência: partir das coisas ou do sujeito que as representa?",
+        "reflectionQuestions": [
+          "Uma escolha de princípio pode ser racional?",
+          "Que o idealismo explica que o outro não explica?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.fichte.introducao.1-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.crp.prefacio-b",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-fichte.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m01.u01.01",
+            "promptMarkdown": "Quais são os dois sistemas?",
+            "answerHintMarkdown": "Idealismo e dogmatismo."
+          },
+          {
+            "id": "rp.f05.m01.u01.02",
+            "promptMarkdown": "Do que depende a escolha?",
+            "answerHintMarkdown": "Em parte, do tipo de pessoa que se é."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Fichte: idealismo ou dogmatismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções 1 a 6 da Primeira introdução.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.fichte.introducao.1-6"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a alternativa",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule o argumento de que há só duas vias e diga a premissa contestável.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.fichte.introducao.1-6",
+              "ref.kant.crp.prefacio-b"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c01"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.fichte.introducao.1-6"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-fichte.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m01.u02",
+        "title": "Hegel: o verdadeiro é o todo",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a crítica ao saber imediato.",
+          "Entender a substância como sujeito.",
+          "Distinguir processo e resultado."
+        ],
+        "theoryMarkdown": "### Contra o começo pronto\n\nNo prefácio da *Fenomenologia*, Hegel recusa que a verdade se diga numa tese isolada ou numa intuição imediata. «**O verdadeiro é o todo**»: o resultado só tem sentido com o caminho que o produziu.\n\n### Substância e sujeito\n\nA verdade deve ser apreendida não só como **substância**, mas também como **sujeito**: algo que se desenvolve por negação de suas formas parciais.\n\n### Debate\n\nInterpretações vão da metafísica do espírito a leituras que veem uma teoria das normas e das práticas de justificação.",
+        "concepts": [
+          {
+            "id": "concept.f05.totalidade",
+            "term": "O todo",
+            "definitionMarkdown": "A verdade inclui o processo de sua formação."
+          },
+          {
+            "id": "concept.f05.negacao-determinada",
+            "term": "Negação determinada",
+            "definitionMarkdown": "A superação que conserva algo do que nega."
+          }
+        ],
+        "examplesMarkdown": "- A flor nega o botão sem torná-lo um erro: o exemplo está no prefácio.",
+        "reflectionQuestions": [
+          "Uma tese isolada pode ser verdadeira?",
+          "O que se conserva ao superar?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hegel.fenomenologia.prefacio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.fichte.introducao.1-6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-hegel.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m01.u02.01",
+            "promptMarkdown": "Que é o verdadeiro?",
+            "answerHintMarkdown": "O todo."
+          },
+          {
+            "id": "rp.f05.m01.u02.02",
+            "promptMarkdown": "Substância e sujeito?",
+            "answerHintMarkdown": "A verdade se desenvolve."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Hegel: o verdadeiro é o todo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prefácio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hegel.fenomenologia.prefacio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u02.t02",
+            "type": "SUMMARY",
+            "title": "Resumir o método",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Explique com um exemplo seu a negação que conserva.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hegel.fenomenologia.prefacio",
+              "ref.fichte.introducao.1-6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hegel.fenomenologia.prefacio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-hegel.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m01.u03",
+        "title": "Hegel: dominação e servidão",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Descrever a luta por reconhecimento.",
+          "Explicar a inversão entre senhor e servo.",
+          "Avaliar leituras posteriores."
+        ],
+        "theoryMarkdown": "### Reconhecimento\n\nNa seção sobre a autoconsciência, a consciência de si se satisfaz apenas em **outra** consciência que a reconheça. O encontro vira luta, e uma delas teme a morte e se submete.\n\n### A inversão\n\nO senhor depende do trabalho e do reconhecimento de quem não reconhece como igual; o servo, pelo **trabalho** e pelo medo vividos, forma uma consciência de si.\n\n### Depois\n\nA passagem foi retomada por Kojève, por marxistas e por Fanon. Essas leituras acentuam aspectos diversos e não devem ser confundidas com o texto.",
+        "concepts": [
+          {
+            "id": "concept.f05.reconhecimento",
+            "term": "Reconhecimento",
+            "definitionMarkdown": "Ser tomado como sujeito por outro sujeito."
+          },
+          {
+            "id": "concept.f05.trabalho-formativo",
+            "term": "Trabalho formativo",
+            "definitionMarkdown": "O trabalho que transforma o objeto e quem trabalha."
+          }
+        ],
+        "examplesMarkdown": "- Um chefe que só recebe elogios forçados não sabe o que vale: o elogio não vem de quem ele respeita.",
+        "reflectionQuestions": [
+          "Pode haver reconhecimento desigual?",
+          "O servo se liberta pelo trabalho?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hegel.fenomenologia.dominacao",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.marx.manuscritos.alienado",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-hegel.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m01.u03.01",
+            "promptMarkdown": "Onde se satisfaz a consciência de si?",
+            "answerHintMarkdown": "Em outra consciência."
+          },
+          {
+            "id": "rp.f05.m01.u03.02",
+            "promptMarkdown": "Que forma a consciência do servo?",
+            "answerHintMarkdown": "O medo e o trabalho."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m01.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m01.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Hegel: dominação e servidão",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a seção sobre dominação e servidão.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hegel.fenomenologia.dominacao"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u03.t02",
+            "type": "REFLECTION",
+            "title": "Testar a inversão",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Descreva uma relação em que o dominante depende do dominado.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hegel.fenomenologia.dominacao",
+              "ref.marx.manuscritos.alienado"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hegel.fenomenologia.dominacao"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-hegel.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m01.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m01.u04",
+        "title": "Hegel: eticidade e Estado",
+        "level": 3,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Distinguir moralidade e eticidade.",
+          "Situar família, sociedade civil e Estado.",
+          "Avaliar a relação entre liberdade e instituições."
+        ],
+        "theoryMarkdown": "### Eticidade\n\nNa *Filosofia do direito*, a **eticidade** (*Sittlichkeit*) é a liberdade realizada em instituições: **família**, **sociedade civil** e **Estado**.\n\n### O Estado\n\nPara Hegel, o Estado é a efetividade da ideia ética; nele os interesses particulares devem reconciliar-se com o universal.\n\n### Debate\n\nFoi lido como apologia do Estado prussiano e, por outros, como teoria de liberdade institucional. A divergência continua.",
+        "concepts": [
+          {
+            "id": "concept.f05.eticidade",
+            "term": "Eticidade",
+            "definitionMarkdown": "Liberdade concretizada em instituições."
+          },
+          {
+            "id": "concept.f05.sociedade-civil",
+            "term": "Sociedade civil",
+            "definitionMarkdown": "Esfera das necessidades e interesses particulares."
+          }
+        ],
+        "examplesMarkdown": "- Ter direitos sem uma família, um ofício e um tribunal onde se apliquem é uma liberdade vazia.",
+        "reflectionQuestions": [
+          "As instituições limitam ou realizam a liberdade?",
+          "O indivíduo pode opor-se ao Estado?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hegel.direito.142-157",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.rousseau.contrato.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-hegel.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m01.u04.01",
+            "promptMarkdown": "Três momentos da eticidade?",
+            "answerHintMarkdown": "Família, sociedade civil, Estado."
+          },
+          {
+            "id": "rp.f05.m01.u04.02",
+            "promptMarkdown": "Que é o Estado?",
+            "answerHintMarkdown": "Efetividade da ideia ética."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m01.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m01.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Hegel: eticidade e Estado",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os parágrafos indicados.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hegel.direito.142-157"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u04.t02",
+            "type": "COMPARISON",
+            "title": "Comparar com Rousseau",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare liberdade em Rousseau e em Hegel.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hegel.direito.142-157",
+              "ref.rousseau.contrato.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hegel.direito.142-157"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-hegel.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m01.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m01.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m01.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

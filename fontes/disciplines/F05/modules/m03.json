@@ -1,0 +1,657 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f05.m03",
+    "title": "Fenomenologia e hermenêutica",
+    "description": "Husserl, Merleau-Ponty e Gadamer.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f05.m03.u01",
+        "title": "Husserl: intencionalidade e redução",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a intencionalidade.",
+          "Descrever a suspensão do juízo.",
+          "Avaliar o ideal de rigor."
+        ],
+        "theoryMarkdown": "### Voltar ao que se dá\n\nA fenomenologia de Husserl quer descrever a experiência tal como se apresenta. Toda consciência é consciência **de** algo: é a **intencionalidade**.\n\n### Redução\n\nNas *Meditações cartesianas*, propõe suspender a crença na existência do mundo para examinar o que se dá e como se dá (**epoché**), retomando e corrigindo Descartes.\n\n### Debate\n\nDiscípulos e críticos perguntam se é possível suspender tudo; Heidegger e Merleau-Ponty seguem caminhos próprios.",
+        "concepts": [
+          {
+            "id": "concept.f05.intencionalidade",
+            "term": "Intencionalidade",
+            "definitionMarkdown": "A consciência é sempre consciência de algo."
+          },
+          {
+            "id": "concept.f05.epoche",
+            "term": "Epoché",
+            "definitionMarkdown": "Suspensão do juízo sobre a existência do mundo."
+          }
+        ],
+        "examplesMarkdown": "- Posso descrever a experiência de ver uma árvore sem decidir se a árvore existe.",
+        "reflectionQuestions": [
+          "É possível suspender o mundo?",
+          "Que ganha a descrição?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.husserl.meditacoes.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-husserl.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m03.u01.01",
+            "promptMarkdown": "Que é intencionalidade?",
+            "answerHintMarkdown": "Consciência de algo."
+          },
+          {
+            "id": "rp.f05.m03.u01.02",
+            "promptMarkdown": "Que é epoché?",
+            "answerHintMarkdown": "Suspensão da tese de existência."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Husserl: intencionalidade e redução",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as duas primeiras meditações.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.husserl.meditacoes.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u01.t02",
+            "type": "SUMMARY",
+            "title": "Descrever uma experiência",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Descreva um ato de percepção sem afirmar a existência do objeto.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.husserl.meditacoes.1-2",
+              "ref.descartes.meditacoes.m1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.husserl.meditacoes.1-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-husserl.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m03.u02",
+        "title": "Merleau-Ponty: o mundo antes da reflexão",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Caracterizar a fenomenologia no prefácio.",
+          "Explicar a crítica à redução completa.",
+          "Relacionar com Husserl."
+        ],
+        "theoryMarkdown": "### Prefácio\n\nNa *Fenomenologia da percepção* (1945), Merleau-Ponty apresenta a fenomenologia como retorno às coisas mesmas e à experiência vivida, anterior à ciência.\n\n### A redução incompleta\n\nO maior ensinamento da redução é a **impossibilidade de uma redução completa**: estamos no mundo antes de refletir sobre ele.\n\n### Relação\n\nEle se declara herdeiro de Husserl, interpretando-o a seu modo.",
+        "concepts": [
+          {
+            "id": "concept.f05.mundo-vivido",
+            "term": "Mundo vivido",
+            "definitionMarkdown": "O mundo como experimentado antes da teoria."
+          },
+          {
+            "id": "concept.f05.reducao-incompleta",
+            "term": "Redução incompleta",
+            "definitionMarkdown": "Não se sai inteiramente do mundo para descrevê-lo."
+          }
+        ],
+        "examplesMarkdown": "- Antes de um mapa, há o caminho que se conhece andando.",
+        "reflectionQuestions": [
+          "A ciência se funda na experiência vivida?",
+          "Que significa estar no mundo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.merleau.fenomenologia.prefacio-f05",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.husserl.meditacoes.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-husserl.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m03.u02.01",
+            "promptMarkdown": "Ensinamento da redução?",
+            "answerHintMarkdown": "Sua impossibilidade de ser completa."
+          },
+          {
+            "id": "rp.f05.m03.u02.02",
+            "promptMarkdown": "Mundo vivido?",
+            "answerHintMarkdown": "Anterior à teoria."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Merleau-Ponty: o mundo antes da reflexão",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prefácio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.merleau.fenomenologia.prefacio-f05"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar com Husserl",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare a redução nos dois textos.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.merleau.fenomenologia.prefacio-f05",
+              "ref.husserl.meditacoes.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.merleau.fenomenologia.prefacio-f05"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-husserl.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m03.u03",
+        "title": "Gadamer: preconceito e compreensão",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Reabilitar o conceito de preconceito.",
+          "Explicar a fusão de horizontes.",
+          "Avaliar o risco de relativismo."
+        ],
+        "theoryMarkdown": "### Preconceito\n\nEm *Verdade e método* (1960), Gadamer sustenta que todo compreender parte de **juízos prévios**; o erro do Iluminismo teria sido rejeitar todo preconceito. Os juízos prévios podem ser **corrigidos** pelo confronto com o texto.\n\n### Horizontes\n\nCompreender é uma **fusão de horizontes**: o do intérprete e o da tradição que fala.\n\n### Debate\n\nHabermas perguntou se a tradição não esconde relações de poder, que a hermenêutica sozinha não revelaria.",
+        "concepts": [
+          {
+            "id": "concept.f05.preconceito-gadamer",
+            "term": "Juízo prévio",
+            "definitionMarkdown": "Antecipação que torna possível compreender e pode ser revista."
+          },
+          {
+            "id": "concept.f05.fusao-horizontes",
+            "term": "Fusão de horizontes",
+            "definitionMarkdown": "Encontro entre a perspectiva do intérprete e a da tradição."
+          }
+        ],
+        "examplesMarkdown": "- Ao ler uma carta antiga, trago expectativas e sou corrigido por frases que não cabem nelas.",
+        "reflectionQuestions": [
+          "Há compreensão sem pressupostos?",
+          "Como saber que um juízo foi corrigido?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.gadamer.verdade.preconceitos",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.husserl.meditacoes.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-hermeneutica.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m03.u03.01",
+            "promptMarkdown": "Que são preconceitos para Gadamer?",
+            "answerHintMarkdown": "Juízos prévios, condição do compreender."
+          },
+          {
+            "id": "rp.f05.m03.u03.02",
+            "promptMarkdown": "Fusão de horizontes?",
+            "answerHintMarkdown": "Encontro de perspectivas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Gadamer: preconceito e compreensão",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções indicadas de Verdade e método.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.gadamer.verdade.preconceitos"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u03.t02",
+            "type": "REFLECTION",
+            "title": "Rever um juízo prévio",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Descreva um caso em que um texto corrigiu sua expectativa.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.gadamer.verdade.preconceitos",
+              "ref.husserl.meditacoes.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.gadamer.verdade.preconceitos"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-hermeneutica.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m03.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

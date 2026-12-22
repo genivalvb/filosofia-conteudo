@@ -23,6 +23,17 @@
       "reviewStatus": "APPROVED"
     },
     {
+      "id": "axis.ii",
+      "code": "II",
+      "title": "Desenvolvimento do pensamento",
+      "description": "A filosofia contemporânea e suas correntes.",
+      "sequence": 2,
+      "disciplineIds": [
+        "disc.f05"
+      ],
+      "reviewStatus": "IN_REVIEW"
+    },
+    {
       "id": "axis.iii",
       "code": "III",
       "title": "Fundamentos teóricos",
@@ -183,9 +194,17 @@
     "disc.f10",
     "disc.f14",
     "disc.f09",
-    "disc.f11"
+    "disc.f11",
+    "disc.f05"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f05.from-f04",
+      "subjectId": "disc.f05",
+      "requiresId": "disc.f04",
+      "strength": "STRONG",
+      "rationale": "Kant e o idealismo como ponto de partida (CURRICULUM §4)."
+    },
     {
       "id": "prq.f11.from-f10",
       "subjectId": "disc.f11",

@@ -1,0 +1,1103 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f05.m04",
+    "title": "Filosofia analítica, virada linguística e pragmatismo",
+    "description": "Frege, Russell, Wittgenstein, Peirce, Dewey e Quine.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f05.m04.u01",
+        "title": "Frege: sentido e referência",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Distinguir sentido e referência.",
+          "Resolver o enigma da identidade.",
+          "Avaliar os limites."
+        ],
+        "theoryMarkdown": "### O enigma\n\n«A estrela da manhã é a estrela da manhã» é trivial; «A estrela da manhã é a estrela da tarde» informa. Se os nomes só tivessem referência, não haveria diferença.\n\n### A solução\n\nFrege distingue **referência** (o objeto) e **sentido** (o modo de apresentação). A frase verdadeira tem como referência o verdadeiro; seu sentido é o **pensamento**.\n\n### Alcance\n\nNomes sem referência (como num romance) têm sentido. A teoria foi discutida por Russell e, mais tarde, por Kripke.",
+        "concepts": [
+          {
+            "id": "concept.f05.sentido",
+            "term": "Sentido (Sinn)",
+            "definitionMarkdown": "O modo de apresentação do objeto."
+          },
+          {
+            "id": "concept.f05.referencia",
+            "term": "Referência (Bedeutung)",
+            "definitionMarkdown": "O objeto designado."
+          }
+        ],
+        "examplesMarkdown": "- «O autor de Dom Casmurro» e «o marido de Carolina»: modos diversos de chegar à mesma pessoa.",
+        "reflectionQuestions": [
+          "O sentido é privado ou público?",
+          "Que valor tem uma frase com nome vazio?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.frege.sinn.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.frege.conceitografia.prefacio",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-frege.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m04.u01.01",
+            "promptMarkdown": "Sentido x referência?",
+            "answerHintMarkdown": "Modo de apresentação x objeto."
+          },
+          {
+            "id": "rp.f05.m04.u01.02",
+            "promptMarkdown": "Referência de uma frase?",
+            "answerHintMarkdown": "Seu valor de verdade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Frege: sentido e referência",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo inteiro.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.frege.sinn.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Analisar identidades",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Dê dois pares de identidade e explique a diferença informativa.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.frege.sinn.integral",
+              "ref.frege.conceitografia.prefacio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.frege.sinn.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-frege.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m04.u02",
+        "title": "Russell: descrições definidas",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Parafrasear uma descrição.",
+          "Resolver o caso do rei da França.",
+          "Comparar com Frege."
+        ],
+        "theoryMarkdown": "### O caso\n\n«O atual rei da França é careca.» Não há rei: a frase é falsa, ou sem valor?\n\n### A análise\n\nEm *Sobre a denotação* (1905), Russell mostra que descrições definidas não são nomes: a frase diz que **existe** um, **só um**, atual rei da França, **e** ele é careca. Como a primeira parte é falsa, a frase é falsa.\n\n### Alcance\n\nA distinção de escopos explica negações ambíguas. Strawson (1950) contestou, defendendo que a frase pode carecer de valor por falta de pressuposição.",
+        "concepts": [
+          {
+            "id": "concept.f05.descricao",
+            "term": "Descrição definida",
+            "definitionMarkdown": "Expressão do tipo «o tal e tal»."
+          },
+          {
+            "id": "concept.f05.escopo",
+            "term": "Escopo",
+            "definitionMarkdown": "Alcance de um operador na frase."
+          }
+        ],
+        "examplesMarkdown": "- «Não é o caso que o rei é careca» e «O rei não é careca» não dizem o mesmo.",
+        "reflectionQuestions": [
+          "A frase é falsa ou sem valor?",
+          "A análise respeita a fala comum?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.russell.denoting.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.frege.sinn.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-descricoes.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m04.u02.01",
+            "promptMarkdown": "Análise de «o rei é careca»?",
+            "answerHintMarkdown": "Existe um único rei e é careca."
+          },
+          {
+            "id": "rp.f05.m04.u02.02",
+            "promptMarkdown": "Crítico célebre?",
+            "answerHintMarkdown": "Strawson."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Russell: descrições definidas",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.russell.denoting.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Formalizar",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formalize uma descrição definida e sua negação em dois escopos.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.russell.denoting.integral",
+              "ref.frege.sinn.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.russell.denoting.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-descricoes.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m04.u03",
+        "title": "Wittgenstein: significado como uso",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar os jogos de linguagem.",
+          "Reconstruir o argumento da linguagem privada.",
+          "Avaliar interpretações."
+        ],
+        "theoryMarkdown": "### Contra o quadro\n\nAs *Investigações filosóficas* (1953) criticam a ideia de que toda palavra nomeia um objeto. O significado, para muitos casos, é o **uso** na linguagem (§ 43), em **jogos de linguagem** ligados a formas de vida.\n\n### Linguagem privada\n\nNos §§ 243 e seguintes, pergunta se poderia haver linguagem compreensível só para quem sente. Sem critério de correção, não haveria diferença entre acertar e parecer acertar.\n\n### Debate\n\nHá divergência sobre o que o argumento prova, desde a leitura de Kripke sobre seguir regras até leituras que a recusam.",
+        "concepts": [
+          {
+            "id": "concept.f05.jogo-linguagem",
+            "term": "Jogo de linguagem",
+            "definitionMarkdown": "Uso da linguagem ligado a uma atividade."
+          },
+          {
+            "id": "concept.f05.linguagem-privada",
+            "term": "Linguagem privada",
+            "definitionMarkdown": "Linguagem só compreensível a um sujeito, discutida e recusada no texto."
+          }
+        ],
+        "examplesMarkdown": "- «Tijolo!» num canteiro de obras é uma ordem completa: o sentido está na prática.",
+        "reflectionQuestions": [
+          "Toda palavra tem uso ou objeto?",
+          "Sensações escapam à linguagem pública?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.wittgenstein.investigacoes.1-43",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.wittgenstein.investigacoes.243-275",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.wittgenstein.tractatus.4-31",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-wittgenstein.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m04.u03.01",
+            "promptMarkdown": "§ 43?",
+            "answerHintMarkdown": "Significado como uso em muitos casos."
+          },
+          {
+            "id": "rp.f05.m04.u03.02",
+            "promptMarkdown": "Linguagem privada?",
+            "answerHintMarkdown": "Sem critério de correção."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Wittgenstein: significado como uso",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os §§ 1–43 e 243–275.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.wittgenstein.investigacoes.1-43",
+              "ref.wittgenstein.investigacoes.243-275"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar com o Tractatus",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare a teoria figurativa com o uso.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.wittgenstein.investigacoes.1-43",
+              "ref.wittgenstein.investigacoes.243-275",
+              "ref.wittgenstein.tractatus.4-31"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.wittgenstein.investigacoes.1-43",
+              "ref.wittgenstein.investigacoes.243-275"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-wittgenstein.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m04.u04",
+        "title": "Peirce e Dewey: pragmatismo",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Enunciar a máxima pragmática.",
+          "Ligar democracia e educação.",
+          "Comparar com o empirismo."
+        ],
+        "theoryMarkdown": "### Máxima\n\nEm *Como tornar claras as nossas ideias* (1878), Peirce propõe que o sentido de um conceito está nos **efeitos práticos** concebíveis que lhe atribuímos ao seu objeto.\n\n### Dewey\n\nEm *Democracia e educação* (1916), cap. 7, a democracia é mais que governo: é um **modo de vida associada**, de experiência comunicada e partilhada.\n\n### Debate\n\nO pragmatismo foi acusado de confundir verdade com utilidade; Peirce não reduz a verdade à conveniência de cada um.",
+        "concepts": [
+          {
+            "id": "concept.f05.maxima-pragmatica",
+            "term": "Máxima pragmática",
+            "definitionMarkdown": "Clareza pelos efeitos práticos concebíveis."
+          },
+          {
+            "id": "concept.f05.vida-associada",
+            "term": "Vida associada",
+            "definitionMarkdown": "Democracia como experiência partilhada."
+          }
+        ],
+        "examplesMarkdown": "- Dizer que algo é duro significa que não será riscado por muitas coisas.",
+        "reflectionQuestions": [
+          "Conceito sem efeito prático é vazio?",
+          "Democracia é um procedimento ou um modo de vida?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.peirce.clear.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.dewey.democracy.7",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.james.pragmatism.6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-pragmatismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m04.u04.01",
+            "promptMarkdown": "Máxima pragmática?",
+            "answerHintMarkdown": "Efeitos práticos concebíveis."
+          },
+          {
+            "id": "rp.f05.m04.u04.02",
+            "promptMarkdown": "Democracia para Dewey?",
+            "answerHintMarkdown": "Modo de vida associada."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m04.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m04.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Peirce e Dewey: pragmatismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Peirce e o capítulo 7 de Dewey.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.peirce.clear.integral",
+              "ref.dewey.democracy.7"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u04.t02",
+            "type": "COMPARISON",
+            "title": "Aplicar a máxima",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique a máxima a dois conceitos e diga o resultado.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.peirce.clear.integral",
+              "ref.dewey.democracy.7",
+              "ref.james.pragmatism.6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c07"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.peirce.clear.integral",
+              "ref.dewey.democracy.7"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-pragmatismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m04.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f05.m04.u05",
+        "title": "Quine: os dois dogmas",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a crítica à distinção analítico-sintético.",
+          "Descrever o holismo.",
+          "Avaliar as respostas."
+        ],
+        "theoryMarkdown": "### Os dogmas\n\nEm *Dois dogmas do empirismo* (1951), Quine ataca a distinção nítida entre verdades **analíticas** e **sintéticas** e o **reducionismo**, a ideia de que cada enunciado significativo se traduz em termos de experiência.\n\n### Holismo\n\nNossos enunciados sobre o mundo enfrentam a experiência **como um corpo** e não um a um. Nenhum é imune à revisão.\n\n### Debate\n\nGrice e Strawson responderam que a distinção continua a ter uso, mesmo sem definição estrita.",
+        "concepts": [
+          {
+            "id": "concept.f05.holismo",
+            "term": "Holismo",
+            "definitionMarkdown": "As crenças se testam em conjunto."
+          },
+          {
+            "id": "concept.f05.analitico",
+            "term": "Analítico e sintético",
+            "definitionMarkdown": "Distinção entre verdade por significado e por fatos, criticada por Quine."
+          }
+        ],
+        "examplesMarkdown": "- Um resultado inesperado pode ser absorvido revendo uma hipótese auxiliar.",
+        "reflectionQuestions": [
+          "Há verdades imunes à experiência?",
+          "A lógica pode ser revista?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.quine.dogmas.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.crp.introducao",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.c-analitico.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f05.m04.u05.01",
+            "promptMarkdown": "Dois dogmas?",
+            "answerHintMarkdown": "Analítico-sintético e reducionismo."
+          },
+          {
+            "id": "rp.f05.m04.u05.02",
+            "promptMarkdown": "Holismo?",
+            "answerHintMarkdown": "Enunciados são testados em conjunto."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f05.m04.u05"
+        ],
+        "sequence": 5,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f05.m04.u05.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Quine: os dois dogmas",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.quine.dogmas.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u05.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o holismo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule um argumento contra testar uma frase isolada.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.quine.dogmas.integral",
+              "ref.kant.crp.introducao"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u05.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.quine.dogmas.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u05.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u05.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.c-analitico.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f05.m04.u05.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f05.m04.u05.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f05.m04.u05"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

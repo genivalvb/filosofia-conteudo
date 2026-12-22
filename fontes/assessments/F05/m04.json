@@ -1,0 +1,1011 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f05",
+  "assessments": [
+    {
+      "id": "asmt.f05.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m04.u01"
+      },
+      "title": "Avaliação — Frege: sentido e referência",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Frege, o sentido é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o objeto mesmo"
+            },
+            {
+              "id": "b",
+              "text": "o som da palavra"
+            },
+            {
+              "id": "c",
+              "text": "a imagem de quem fala"
+            },
+            {
+              "id": "d",
+              "text": "o modo de apresentação do objeto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Difere da referência e da representação privada.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A identidade informativa explica-se porque os termos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não têm sentido"
+            },
+            {
+              "id": "b",
+              "text": "diferem em referência"
+            },
+            {
+              "id": "c",
+              "text": "são sinônimos exatos"
+            },
+            {
+              "id": "d",
+              "text": "diferem em sentido e coincidem em referência"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Mesmo objeto, modos diferentes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A referência de uma frase declarativa é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o falante"
+            },
+            {
+              "id": "b",
+              "text": "seu valor de verdade"
+            },
+            {
+              "id": "c",
+              "text": "a emoção"
+            },
+            {
+              "id": "d",
+              "text": "seu número de palavras"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Frege trata o verdadeiro e o falso como objetos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Um nome sem referência pode ter sentido.",
+          "answerKey": true,
+          "explanationMarkdown": "É o caso dos nomes de ficção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Kripke é lembrado por criticar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a ideia de que o nome tem sentido descritivo"
+            },
+            {
+              "id": "b",
+              "text": "o uso da lógica"
+            },
+            {
+              "id": "c",
+              "text": "a existência de objetos"
+            },
+            {
+              "id": "d",
+              "text": "o valor de verdade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ele defende referência direta por cadeia causal.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O enigma da identidade exige postular o sentido? Argumente.",
+          "expectedPoints": [
+            "Enigma.",
+            "Solução.",
+            "Alternativa."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m04.u02"
+      },
+      "title": "Avaliação — Russell: descrições definidas",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m04.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Russell, «o atual rei da França é careca» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma ordem"
+            },
+            {
+              "id": "b",
+              "text": "verdadeira"
+            },
+            {
+              "id": "c",
+              "text": "sem sentido"
+            },
+            {
+              "id": "d",
+              "text": "falsa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A existência afirmada não se dá.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A paráfrase inclui:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só o predicado"
+            },
+            {
+              "id": "b",
+              "text": "uma causa"
+            },
+            {
+              "id": "c",
+              "text": "existência, unicidade e predicado"
+            },
+            {
+              "id": "d",
+              "text": "só o nome"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "São três condições.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Strawson sustentou que a frase:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é sempre verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "pode não ter valor de verdade"
+            },
+            {
+              "id": "c",
+              "text": "é uma falácia"
+            },
+            {
+              "id": "d",
+              "text": "não é gramatical"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Falha a pressuposição.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Na análise de Russell, uma descrição definida funciona como nome próprio lógico.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela se analisa em quantificadores.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A distinção de escopos serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "desambiguar a negação"
+            },
+            {
+              "id": "b",
+              "text": "provar o rei"
+            },
+            {
+              "id": "c",
+              "text": "negar a lógica"
+            },
+            {
+              "id": "d",
+              "text": "contar palavras"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A negação pode incidir em partes diferentes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u02.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Russell e Strawson sobre a frase do rei.",
+          "expectedPoints": [
+            "Posições.",
+            "Critério.",
+            "Juízo."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m04.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m04.u03"
+      },
+      "title": "Avaliação — Wittgenstein: significado como uso",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m04.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O § 43 liga o significado, em muitos casos, a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o objeto nomeado"
+            },
+            {
+              "id": "b",
+              "text": "o som"
+            },
+            {
+              "id": "c",
+              "text": "o uso na linguagem"
+            },
+            {
+              "id": "d",
+              "text": "a imagem mental"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A ressalva «em muitos casos» é do texto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Jogo de linguagem designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma brincadeira infantil"
+            },
+            {
+              "id": "b",
+              "text": "uma lei"
+            },
+            {
+              "id": "c",
+              "text": "uma lista de sinônimos"
+            },
+            {
+              "id": "d",
+              "text": "uso ligado a uma atividade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A palavra vale dentro da prática.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sem critério de correção, na linguagem privada:",
+          "options": [
+            {
+              "id": "a",
+              "text": "tudo é falso"
+            },
+            {
+              "id": "b",
+              "text": "não há corpo"
+            },
+            {
+              "id": "c",
+              "text": "não há sensações"
+            },
+            {
+              "id": "d",
+              "text": "acertar e parecer acertar não se distinguem"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o núcleo do argumento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há um único entendimento aceito do que o argumento prova.",
+          "answerKey": false,
+          "explanationMarkdown": "Há disputas, como a leitura de Kripke.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "As Investigações foram publicadas:",
+          "options": [
+            {
+              "id": "a",
+              "text": "em 1879"
+            },
+            {
+              "id": "b",
+              "text": "antes do Tractatus"
+            },
+            {
+              "id": "c",
+              "text": "postumamente, em 1953"
+            },
+            {
+              "id": "d",
+              "text": "em 1905"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Wittgenstein morreu em 1951.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Sensações podem ter linguagem privada? Reconstrua e avalie.",
+          "expectedPoints": [
+            "Argumento.",
+            "Avaliação.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m04.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m04.u04"
+      },
+      "title": "Avaliação — Peirce e Dewey: pragmatismo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m04.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A máxima de Peirce liga o sentido a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "emoções do falante"
+            },
+            {
+              "id": "b",
+              "text": "efeitos práticos concebíveis"
+            },
+            {
+              "id": "c",
+              "text": "número de sílabas"
+            },
+            {
+              "id": "d",
+              "text": "autoridade da tradição"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Clarear ideias é traçar consequências.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Dewey, a democracia é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um modo de vida associada"
+            },
+            {
+              "id": "b",
+              "text": "apenas o voto periódico"
+            },
+            {
+              "id": "c",
+              "text": "a regra de um partido"
+            },
+            {
+              "id": "d",
+              "text": "ausência de escola"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É experiência partilhada.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma acusação ao pragmatismo é a de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusar a lógica"
+            },
+            {
+              "id": "b",
+              "text": "negar a experiência"
+            },
+            {
+              "id": "c",
+              "text": "proibir o debate"
+            },
+            {
+              "id": "d",
+              "text": "confundir verdade e utilidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A crítica tem respostas no próprio pragmatismo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Peirce reduz a verdade ao que convém a cada pessoa.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele liga a verdade à investigação da comunidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A obra de Dewey citada é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1916"
+            },
+            {
+              "id": "b",
+              "text": "1953"
+            },
+            {
+              "id": "c",
+              "text": "1878"
+            },
+            {
+              "id": "d",
+              "text": "1807"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Educação e democracia estão ligadas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u04.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Conceitos sem consequências práticas têm sentido? Argumente.",
+          "expectedPoints": [
+            "Máxima.",
+            "Tese.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m04.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m04.u05"
+      },
+      "title": "Avaliação — Quine: os dois dogmas",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m04.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um dos dogmas atacados é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a vontade livre"
+            },
+            {
+              "id": "b",
+              "text": "a distinção analítico-sintético"
+            },
+            {
+              "id": "c",
+              "text": "a existência de Deus"
+            },
+            {
+              "id": "d",
+              "text": "a lei do terceiro excluído"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o primeiro alvo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo o holismo, a experiência confronta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "cada frase sozinha"
+            },
+            {
+              "id": "b",
+              "text": "só os nomes"
+            },
+            {
+              "id": "c",
+              "text": "o conjunto das crenças"
+            },
+            {
+              "id": "d",
+              "text": "só a lógica"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O teste é coletivo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u05.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Grice e Strawson responderam que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há linguagem"
+            },
+            {
+              "id": "b",
+              "text": "toda frase é analítica"
+            },
+            {
+              "id": "c",
+              "text": "o holismo é impossível"
+            },
+            {
+              "id": "d",
+              "text": "a distinção ainda tem uso"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A falta de definição não a elimina.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u05.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Quine, há enunciados imunes a qualquer revisão.",
+          "answerKey": false,
+          "explanationMarkdown": "Nenhum é imune.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O reducionismo é a ideia de que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a matemática é falsa"
+            },
+            {
+              "id": "b",
+              "text": "cada enunciado se traduz em experiência"
+            },
+            {
+              "id": "c",
+              "text": "só há enunciados morais"
+            },
+            {
+              "id": "d",
+              "text": "a ciência não usa linguagem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o segundo dogma.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u05.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A distinção analítico-sintético sobrevive? Argumente.",
+          "expectedPoints": [
+            "Crítica.",
+            "Tese.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

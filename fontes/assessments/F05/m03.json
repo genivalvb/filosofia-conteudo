@@ -1,0 +1,609 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f05",
+  "assessments": [
+    {
+      "id": "asmt.f05.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m03.u01"
+      },
+      "title": "Avaliação — Husserl: intencionalidade e redução",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Intencionalidade significa que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda ação é voluntária"
+            },
+            {
+              "id": "b",
+              "text": "a consciência é sempre de algo"
+            },
+            {
+              "id": "c",
+              "text": "o mundo é irreal"
+            },
+            {
+              "id": "d",
+              "text": "só há intenções morais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a marca da consciência.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A epoché consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "suspender o juízo sobre a existência"
+            },
+            {
+              "id": "b",
+              "text": "contar percepções"
+            },
+            {
+              "id": "c",
+              "text": "provar o mundo exterior"
+            },
+            {
+              "id": "d",
+              "text": "negar a existência do mundo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Suspender não é negar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Husserl retoma Descartes para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "corrigir e radicalizar o método"
+            },
+            {
+              "id": "b",
+              "text": "refutar toda dúvida"
+            },
+            {
+              "id": "c",
+              "text": "repetir sem mudança"
+            },
+            {
+              "id": "d",
+              "text": "abandonar a consciência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O título indica a herança e a revisão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Suspender o juízo sobre o mundo equivale a afirmar que o mundo não existe.",
+          "answerKey": false,
+          "explanationMarkdown": "São atitudes diferentes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção de sucessores é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Descartes não existiu"
+            },
+            {
+              "id": "b",
+              "text": "a consciência não pensa"
+            },
+            {
+              "id": "c",
+              "text": "não há descrição possível"
+            },
+            {
+              "id": "d",
+              "text": "não se pode suspender inteiramente o mundo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A existência já está envolvida na descrição.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u01.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Explique a diferença entre suspender e negar a existência, com um exemplo seu.",
+          "expectedPoints": [
+            "Distinção.",
+            "Exemplo.",
+            "Consequência."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m03.u02"
+      },
+      "title": "Avaliação — Merleau-Ponty: o mundo antes da reflexão",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Merleau-Ponty, o ensinamento da redução é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que ela nunca se completa"
+            },
+            {
+              "id": "b",
+              "text": "que a ciência basta"
+            },
+            {
+              "id": "c",
+              "text": "que só há lógica"
+            },
+            {
+              "id": "d",
+              "text": "que o mundo é nada"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Estamos sempre já no mundo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A ciência, no prefácio, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "expressão segunda da experiência do mundo"
+            },
+            {
+              "id": "b",
+              "text": "sem relação com a vida"
+            },
+            {
+              "id": "c",
+              "text": "a única realidade"
+            },
+            {
+              "id": "d",
+              "text": "anterior à percepção"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ela se funda no mundo vivido.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A obra é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1807"
+            },
+            {
+              "id": "b",
+              "text": "1945"
+            },
+            {
+              "id": "c",
+              "text": "1927"
+            },
+            {
+              "id": "d",
+              "text": "1975"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Foi publicada no pós-guerra.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Merleau-Ponty rompe por completo com o vocabulário fenomenológico de Husserl.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele o retoma e interpreta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção é que a ideia de experiência «anterior» à teoria:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa o corpo"
+            },
+            {
+              "id": "b",
+              "text": "pode ignorar que a experiência já é informada"
+            },
+            {
+              "id": "c",
+              "text": "nega a percepção"
+            },
+            {
+              "id": "d",
+              "text": "prova o dogmatismo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A separação é discutida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u02.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a redução em Husserl e Merleau-Ponty.",
+          "expectedPoints": [
+            "Posições.",
+            "Critério.",
+            "Juízo."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m03.u03"
+      },
+      "title": "Avaliação — Gadamer: preconceito e compreensão",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Gadamer, os preconceitos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não existem na leitura"
+            },
+            {
+              "id": "b",
+              "text": "tornam possível compreender e podem ser revistos"
+            },
+            {
+              "id": "c",
+              "text": "são sempre erros a eliminar"
+            },
+            {
+              "id": "d",
+              "text": "são leis científicas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Reabilitam-se sem serem imunes à crítica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A fusão de horizontes é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "encontro das perspectivas do intérprete e da tradição"
+            },
+            {
+              "id": "b",
+              "text": "a eliminação do intérprete"
+            },
+            {
+              "id": "c",
+              "text": "a opinião da maioria"
+            },
+            {
+              "id": "d",
+              "text": "a repetição literal do texto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Compreender envolve os dois lados.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Habermas perguntou se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a ciência é inútil"
+            },
+            {
+              "id": "b",
+              "text": "a tradição pode esconder relações de poder"
+            },
+            {
+              "id": "c",
+              "text": "o método é supérfluo"
+            },
+            {
+              "id": "d",
+              "text": "não há textos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A crítica das ideologias entra em cena.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Gadamer, o bom intérprete deve chegar ao texto sem qualquer pressuposto.",
+          "answerKey": false,
+          "explanationMarkdown": "Não há compreensão sem antecipações.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O risco que críticos apontam é o de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "reduzir a lógica"
+            },
+            {
+              "id": "b",
+              "text": "negar o significado"
+            },
+            {
+              "id": "c",
+              "text": "proibir a leitura"
+            },
+            {
+              "id": "d",
+              "text": "validar a tradição herdada"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É preciso critério para rejeitar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m03.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Há critério para distinguir preconceitos legítimos dos ilegítimos? Argumente.",
+          "expectedPoints": [
+            "Conceito.",
+            "Critério.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f05",
+  "assessments": [
+    {
+      "id": "asmt.f05.m06.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m06.u01"
+      },
+      "title": "Avaliação — Horkheimer e Adorno: esclarecimento e indústria cultural",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m06.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para os autores, o esclarecimento pode:",
+          "options": [
+            {
+              "id": "a",
+              "text": "eliminar todo conflito"
+            },
+            {
+              "id": "b",
+              "text": "converter-se em dominação"
+            },
+            {
+              "id": "c",
+              "text": "acabar com a razão"
+            },
+            {
+              "id": "d",
+              "text": "garantir a liberdade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A razão instrumental domina.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A indústria cultural se caracteriza por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "padronização e mercadoria"
+            },
+            {
+              "id": "b",
+              "text": "ausência de público"
+            },
+            {
+              "id": "c",
+              "text": "liberdade artística plena"
+            },
+            {
+              "id": "d",
+              "text": "culto aos clássicos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Produz em série.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma crítica é que a tese:",
+          "options": [
+            {
+              "id": "a",
+              "text": "subestima a recepção ativa"
+            },
+            {
+              "id": "b",
+              "text": "ignora a economia"
+            },
+            {
+              "id": "c",
+              "text": "é só matemática"
+            },
+            {
+              "id": "d",
+              "text": "nega a cultura"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O público pode reinterpretar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os autores propõem abandonar toda razão.",
+          "answerKey": false,
+          "explanationMarkdown": "Criticam sua redução a instrumento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O texto foi elaborado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "em 1975"
+            },
+            {
+              "id": "b",
+              "text": "durante a Segunda Guerra, publicado em 1947"
+            },
+            {
+              "id": "c",
+              "text": "no século XVIII"
+            },
+            {
+              "id": "d",
+              "text": "em 1968"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Exílio nos Estados Unidos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A crítica à indústria cultural é elitista? Argumente.",
+          "expectedPoints": [
+            "Tese do texto.",
+            "Posição.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m06.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m06.u02"
+      },
+      "title": "Avaliação — Habermas: modernidade inacabada",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m06.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Habermas, a modernidade é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma moda estética"
+            },
+            {
+              "id": "b",
+              "text": "um mito antigo"
+            },
+            {
+              "id": "c",
+              "text": "um erro a abandonar"
+            },
+            {
+              "id": "d",
+              "text": "um projeto inacabado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Deve ser desenvolvida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A razão comunicativa se volta ao:",
+          "options": [
+            {
+              "id": "a",
+              "text": "cálculo de lucro"
+            },
+            {
+              "id": "b",
+              "text": "silêncio"
+            },
+            {
+              "id": "c",
+              "text": "entendimento mútuo"
+            },
+            {
+              "id": "d",
+              "text": "domínio da natureza"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Contrasta com a instrumental.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção pós-estruturalista é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há razão"
+            },
+            {
+              "id": "b",
+              "text": "o consenso pode excluir diferenças"
+            },
+            {
+              "id": "c",
+              "text": "a modernidade não existiu"
+            },
+            {
+              "id": "d",
+              "text": "a comunicação é impossível sempre"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pede atenção ao que fica fora.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Habermas e a primeira Teoria Crítica avaliam a razão de modo idêntico.",
+          "answerKey": false,
+          "explanationMarkdown": "Habermas amplia o conceito de razão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O texto é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1807"
+            },
+            {
+              "id": "b",
+              "text": "1947"
+            },
+            {
+              "id": "c",
+              "text": "1980"
+            },
+            {
+              "id": "d",
+              "text": "1905"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Foi discurso ao receber um prêmio.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u02.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Habermas e Horkheimer e Adorno sobre a razão.",
+          "expectedPoints": [
+            "Posições.",
+            "Critério.",
+            "Juízo."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m06.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m06.u03"
+      },
+      "title": "Avaliação — Foucault: disciplina e panoptismo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m06.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No panóptico, o efeito depende de o observado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorar o observador para sempre"
+            },
+            {
+              "id": "b",
+              "text": "não saber se está sendo visto"
+            },
+            {
+              "id": "c",
+              "text": "não ter corpo"
+            },
+            {
+              "id": "d",
+              "text": "ser visto sempre e saber"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A incerteza leva a interiorizar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O poder disciplinar, para Foucault:",
+          "options": [
+            {
+              "id": "a",
+              "text": "também produz condutas"
+            },
+            {
+              "id": "b",
+              "text": "só proíbe"
+            },
+            {
+              "id": "c",
+              "text": "não existe"
+            },
+            {
+              "id": "d",
+              "text": "age apenas por violência física"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É produtivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O modelo arquitetônico é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hegel"
+            },
+            {
+              "id": "b",
+              "text": "Bentham"
+            },
+            {
+              "id": "c",
+              "text": "Mill"
+            },
+            {
+              "id": "d",
+              "text": "Kant"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Foucault o usa como figura.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma questão levantada é com que critério julgar um poder.",
+          "answerKey": true,
+          "explanationMarkdown": "Críticos a formulam.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A obra é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1927"
+            },
+            {
+              "id": "b",
+              "text": "1847"
+            },
+            {
+              "id": "c",
+              "text": "1975"
+            },
+            {
+              "id": "d",
+              "text": "1990"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Publicada em Paris.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O panoptismo descreve o presente? Argumente e considere uma diferença.",
+          "expectedPoints": [
+            "Conceito.",
+            "Aplicação.",
+            "Limite."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m06.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m06.u04"
+      },
+      "title": "Avaliação — Butler: gênero e performatividade",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m06.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Butler, o gênero é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um dado da lógica"
+            },
+            {
+              "id": "b",
+              "text": "uma essência anterior a tudo"
+            },
+            {
+              "id": "c",
+              "text": "uma escolha livre diária"
+            },
+            {
+              "id": "d",
+              "text": "constituído por atos repetidos sob normas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Não há sujeito prévio às práticas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Performatividade não significa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "normas que constrangem"
+            },
+            {
+              "id": "b",
+              "text": "constituição do sujeito"
+            },
+            {
+              "id": "c",
+              "text": "teatro escolhido à vontade"
+            },
+            {
+              "id": "d",
+              "text": "repetição de atos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Há limites.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção frequente diz respeito a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o silogismo"
+            },
+            {
+              "id": "b",
+              "text": "o contrato comercial"
+            },
+            {
+              "id": "c",
+              "text": "o lugar do corpo"
+            },
+            {
+              "id": "d",
+              "text": "a teoria dos números"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Pergunta-se o que o corpo determina.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A tese de Butler é consensual entre feministas.",
+          "answerKey": false,
+          "explanationMarkdown": "Há debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A obra é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1927"
+            },
+            {
+              "id": "b",
+              "text": "1990"
+            },
+            {
+              "id": "c",
+              "text": "1792"
+            },
+            {
+              "id": "d",
+              "text": "1949"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É dos anos noventa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m06.u04.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A noção de performatividade explica a mudança social? Argumente.",
+          "expectedPoints": [
+            "Conceito.",
+            "Tese.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

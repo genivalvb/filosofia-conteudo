@@ -1,0 +1,810 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f05",
+  "assessments": [
+    {
+      "id": "asmt.f05.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m01.u01"
+      },
+      "title": "Avaliação — Fichte: idealismo ou dogmatismo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo Fichte, o idealismo parte:",
+          "options": [
+            {
+              "id": "a",
+              "text": "da matéria em movimento"
+            },
+            {
+              "id": "b",
+              "text": "da inteligência, o eu"
+            },
+            {
+              "id": "c",
+              "text": "de um dado da tradição"
+            },
+            {
+              "id": "d",
+              "text": "da coisa em si exterior"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A explicação da experiência começa pelo sujeito.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os dois sistemas não se refutam porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhum usa qualquer argumento"
+            },
+            {
+              "id": "b",
+              "text": "divergem quanto ao próprio princípio"
+            },
+            {
+              "id": "c",
+              "text": "dizem as mesmas coisas em outros termos"
+            },
+            {
+              "id": "d",
+              "text": "um deles não foi formulado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem premissa comum, o confronto trava no ponto de partida.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Fichte, a escolha entre eles depende em parte:",
+          "options": [
+            {
+              "id": "a",
+              "text": "da época em que se vive apenas"
+            },
+            {
+              "id": "b",
+              "text": "da autoridade do mestre"
+            },
+            {
+              "id": "c",
+              "text": "do tipo de pessoa que se é"
+            },
+            {
+              "id": "d",
+              "text": "do resultado de um experimento"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a afirmação mais conhecida do texto.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Fichte sustenta que o dogmatismo explica a consciência tão bem quanto o idealismo.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele argumenta que o dogmatismo não explica a consciência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à tese da escolha é que ela:",
+          "options": [
+            {
+              "id": "a",
+              "text": "elimina qualquer sujeito"
+            },
+            {
+              "id": "b",
+              "text": "parece deixar o princípio sem justificação"
+            },
+            {
+              "id": "c",
+              "text": "nega a existência de textos"
+            },
+            {
+              "id": "d",
+              "text": "só vale para a matemática"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Fica a dúvida sobre a racionalidade da decisão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Há decisões filosóficas que argumentos não resolvem? Argumente a partir de Fichte.",
+          "expectedPoints": [
+            "Alternativa de Fichte.",
+            "Tese própria.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m01.u02"
+      },
+      "title": "Avaliação — Hegel: o verdadeiro é o todo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No prefácio, Hegel afirma que o verdadeiro é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o imediato"
+            },
+            {
+              "id": "b",
+              "text": "o nome"
+            },
+            {
+              "id": "c",
+              "text": "a sensação"
+            },
+            {
+              "id": "d",
+              "text": "o todo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O resultado não vale sem o caminho.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A verdade é também sujeito porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não muda nunca"
+            },
+            {
+              "id": "b",
+              "text": "é apenas opinião de cada um"
+            },
+            {
+              "id": "c",
+              "text": "se desenvolve por suas próprias negações"
+            },
+            {
+              "id": "d",
+              "text": "é um objeto entre outros"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Há um movimento interno.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do botão e da flor ilustra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "formas sucessivas que se completam"
+            },
+            {
+              "id": "b",
+              "text": "que só a flor existe"
+            },
+            {
+              "id": "c",
+              "text": "que nada se transforma"
+            },
+            {
+              "id": "d",
+              "text": "que o botão é falso"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A sucessão é parte de um mesmo organismo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Hegel, a intuição imediata basta para apreender a verdade sem percurso.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele critica esse atalho.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "As interpretações do texto:",
+          "options": [
+            {
+              "id": "a",
+              "text": "coincidem em todos os pontos"
+            },
+            {
+              "id": "b",
+              "text": "negam que haja prefácio"
+            },
+            {
+              "id": "c",
+              "text": "reduzem-no à matemática"
+            },
+            {
+              "id": "d",
+              "text": "vão da metafísica a teorias das normas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É tema debatido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u02.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Explique, com suas palavras, por que um resultado sem o caminho seria, para Hegel, pobre. Apresente uma objeção.",
+          "expectedPoints": [
+            "Tese fiel.",
+            "Razão textual.",
+            "Objeção."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c03",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m01.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m01.u03"
+      },
+      "title": "Avaliação — Hegel: dominação e servidão",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m01.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A consciência de si, no texto, busca:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a posse de objetos apenas"
+            },
+            {
+              "id": "b",
+              "text": "o reconhecimento de outra consciência"
+            },
+            {
+              "id": "c",
+              "text": "uma lei matemática"
+            },
+            {
+              "id": "d",
+              "text": "o silêncio do mundo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Só outro sujeito reconhece.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A posição do senhor é instável porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não possui nada"
+            },
+            {
+              "id": "b",
+              "text": "não teme a morte"
+            },
+            {
+              "id": "c",
+              "text": "depende de quem não reconhece como igual"
+            },
+            {
+              "id": "d",
+              "text": "trabalha mais que o servo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O reconhecimento obtido não vale o esperado.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O servo forma uma consciência de si por meio de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "contemplação solitária"
+            },
+            {
+              "id": "b",
+              "text": "riqueza herdada"
+            },
+            {
+              "id": "c",
+              "text": "contrato entre iguais"
+            },
+            {
+              "id": "d",
+              "text": "medo vivido e trabalho"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O trabalho marca o objeto e o próprio trabalhador.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "As leituras de Kojève, marxistas e de Fanon coincidem com o texto e entre si.",
+          "answerKey": false,
+          "explanationMarkdown": "Cada uma acentua aspectos distintos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma questão em aberto é se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "há duas consciências"
+            },
+            {
+              "id": "b",
+              "text": "o texto menciona qualquer luta"
+            },
+            {
+              "id": "c",
+              "text": "o trabalho basta para libertar o servo"
+            },
+            {
+              "id": "d",
+              "text": "o medo aparece"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A passagem não descreve uma libertação política.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O reconhecimento exige igualdade? Argumente com a passagem.",
+          "expectedPoints": [
+            "Estrutura do argumento de Hegel.",
+            "Tese.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m01.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m01.u04"
+      },
+      "title": "Avaliação — Hegel: eticidade e Estado",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m01.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Eticidade designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sentimento de cada um"
+            },
+            {
+              "id": "b",
+              "text": "as regras da lógica"
+            },
+            {
+              "id": "c",
+              "text": "a liberdade realizada em instituições"
+            },
+            {
+              "id": "d",
+              "text": "a consciência moral isolada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a esfera concreta da vida ética.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os três momentos são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ser, nada e devir"
+            },
+            {
+              "id": "b",
+              "text": "arte, religião e ciência"
+            },
+            {
+              "id": "c",
+              "text": "família, sociedade civil e Estado"
+            },
+            {
+              "id": "d",
+              "text": "tese, hipótese e lei"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a divisão da eticidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Estado, segundo Hegel:",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda particularidade desaparece"
+            },
+            {
+              "id": "b",
+              "text": "não há leis"
+            },
+            {
+              "id": "c",
+              "text": "só vale a força"
+            },
+            {
+              "id": "d",
+              "text": "interesses particulares se reconciliam com o universal"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A reconciliação é o ideal.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há consenso de que o texto é mera apologia do Estado prussiano.",
+          "answerKey": false,
+          "explanationMarkdown": "A leitura é contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma crítica possível é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a família não é mencionada"
+            },
+            {
+              "id": "b",
+              "text": "o indivíduo pode ficar sem critério contra o Estado"
+            },
+            {
+              "id": "c",
+              "text": "a liberdade é negada"
+            },
+            {
+              "id": "d",
+              "text": "não há sociedade civil"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a preocupação liberal frequente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u04.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A liberdade precisa de instituições? Argumente e considere uma objeção liberal.",
+          "expectedPoints": [
+            "Tese.",
+            "Argumento.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

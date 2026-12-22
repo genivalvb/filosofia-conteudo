@@ -1,0 +1,1213 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f05",
+  "assessments": [
+    {
+      "id": "asmt.f05.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m05.u01"
+      },
+      "title": "Avaliação — Hountondji: crítica da etnofilosofia",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Etnofilosofia, no sentido criticado, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a história da lógica"
+            },
+            {
+              "id": "b",
+              "text": "uma escola europeia"
+            },
+            {
+              "id": "c",
+              "text": "filosofia atribuída a um povo sem debate"
+            },
+            {
+              "id": "d",
+              "text": "a ciência dos números"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É uma visão unânime presumida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Hountondji, filosofia requer:",
+          "options": [
+            {
+              "id": "a",
+              "text": "rito"
+            },
+            {
+              "id": "b",
+              "text": "argumentação contestável"
+            },
+            {
+              "id": "c",
+              "text": "unanimidade"
+            },
+            {
+              "id": "d",
+              "text": "silêncio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O critério é o debate.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção é que a oralidade:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é só música"
+            },
+            {
+              "id": "b",
+              "text": "também pode conter crítica"
+            },
+            {
+              "id": "c",
+              "text": "é sempre falsa"
+            },
+            {
+              "id": "d",
+              "text": "não existe"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Há sábios reflexivos descritos por Oruka.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há debate sobre se a filosofia exige escrita.",
+          "answerKey": true,
+          "explanationMarkdown": "A ênfase na escrita é contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica de Hountondji mira sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a existência da África"
+            },
+            {
+              "id": "b",
+              "text": "a presunção de unanimidade"
+            },
+            {
+              "id": "c",
+              "text": "o diálogo"
+            },
+            {
+              "id": "d",
+              "text": "a escrita"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Uma visão única apaga divergências.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A filosofia exige texto escrito? Argumente e responda a uma objeção.",
+          "expectedPoints": [
+            "Tese.",
+            "Argumento.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c13",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m05.u02"
+      },
+      "title": "Avaliação — Wiredu: universais e particulares culturais",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Wiredu, a comunicação entre culturas supõe:",
+          "options": [
+            {
+              "id": "a",
+              "text": "universais biológicos e lógicos"
+            },
+            {
+              "id": "b",
+              "text": "uma língua única"
+            },
+            {
+              "id": "c",
+              "text": "o mesmo rito"
+            },
+            {
+              "id": "d",
+              "text": "a mesma religião"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sem base comum não haveria entendimento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Descolonização conceitual é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "proibir a tradução"
+            },
+            {
+              "id": "b",
+              "text": "reexaminar conceitos herdados"
+            },
+            {
+              "id": "c",
+              "text": "abandonar toda lógica"
+            },
+            {
+              "id": "d",
+              "text": "recusar a ciência"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É uma tarefa crítica.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma pergunta crítica é se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "há línguas"
+            },
+            {
+              "id": "b",
+              "text": "a lógica existe"
+            },
+            {
+              "id": "c",
+              "text": "a língua determina os conceitos"
+            },
+            {
+              "id": "d",
+              "text": "alguém fala akan"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a questão de determinismo linguístico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Wiredu defende que as culturas são tão fechadas que não podem comunicar-se.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele sustenta o contrário.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O akan é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um sistema lógico europeu"
+            },
+            {
+              "id": "b",
+              "text": "um rito japonês"
+            },
+            {
+              "id": "c",
+              "text": "um texto grego"
+            },
+            {
+              "id": "d",
+              "text": "uma língua de Gana"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a língua de referência em exemplos de Wiredu.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Traduzir um conceito pode criticar o conceito? Argumente com um exemplo.",
+          "expectedPoints": [
+            "Tese.",
+            "Exemplo.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m05.u03"
+      },
+      "title": "Avaliação — Salazar Bondy: autenticidade e dependência",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Salazar Bondy liga a inautenticidade a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "falta de talento individual"
+            },
+            {
+              "id": "b",
+              "text": "dependência social e econômica"
+            },
+            {
+              "id": "c",
+              "text": "ausência de lógica"
+            },
+            {
+              "id": "d",
+              "text": "excesso de livros"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É uma explicação estrutural.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta do livro é se há:",
+          "options": [
+            {
+              "id": "a",
+              "text": "tempo absoluto"
+            },
+            {
+              "id": "b",
+              "text": "filosofia da nossa América"
+            },
+            {
+              "id": "c",
+              "text": "lógica matemática"
+            },
+            {
+              "id": "d",
+              "text": "universais de cor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o título.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para o autor, há produção filosófica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "inexistente por completo"
+            },
+            {
+              "id": "b",
+              "text": "só poética"
+            },
+            {
+              "id": "c",
+              "text": "em grande parte imitativa"
+            },
+            {
+              "id": "d",
+              "text": "totalmente autêntica"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Reconhece produção e critica seu caráter.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A crítica de que a origem não decide a autenticidade tem sido feita.",
+          "answerKey": true,
+          "explanationMarkdown": "É um ponto do debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A saída proposta liga a autenticidade a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "superação da dependência"
+            },
+            {
+              "id": "b",
+              "text": "abandonar a filosofia"
+            },
+            {
+              "id": "c",
+              "text": "copiar melhor"
+            },
+            {
+              "id": "d",
+              "text": "isolamento total"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A filosofia participa da transformação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Uma filosofia pode ser autêntica usando conceitos importados? Argumente.",
+          "expectedPoints": [
+            "Tese do autor.",
+            "Posição.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m05.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m05.u04"
+      },
+      "title": "Avaliação — Zea: filosofia sem mais",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m05.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Zea defende que a filosofia latino-americana:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é só europeia"
+            },
+            {
+              "id": "b",
+              "text": "não existe"
+            },
+            {
+              "id": "c",
+              "text": "é apenas literatura"
+            },
+            {
+              "id": "d",
+              "text": "é filosofia sem mais"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem adjetivo que a inferiorize.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O ponto de partida, para Zea, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a autoridade estrangeira"
+            },
+            {
+              "id": "b",
+              "text": "a tradição oral apenas"
+            },
+            {
+              "id": "c",
+              "text": "os problemas do próprio lugar"
+            },
+            {
+              "id": "d",
+              "text": "a matemática"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A circunstância conduz ao universal.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A diferença com Salazar está em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar a América"
+            },
+            {
+              "id": "b",
+              "text": "rejeitar a filosofia"
+            },
+            {
+              "id": "c",
+              "text": "o peso dado à dependência"
+            },
+            {
+              "id": "d",
+              "text": "tratar só de lógica"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Salazar a toma como causa de inautenticidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Zea sustenta que só pode haver filosofia latino-americana fora do universal.",
+          "answerKey": false,
+          "explanationMarkdown": "O particular alcança o universal.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção é que a tese:",
+          "options": [
+            {
+              "id": "a",
+              "text": "proíbe o debate"
+            },
+            {
+              "id": "b",
+              "text": "trata só de religião"
+            },
+            {
+              "id": "c",
+              "text": "pode ser indulgente com a produção existente"
+            },
+            {
+              "id": "d",
+              "text": "nega qualquer autor"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É preciso critério de qualidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u04.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Quem tem razão sobre a autenticidade, Zea ou Salazar? Compare.",
+          "expectedPoints": [
+            "Posições.",
+            "Critério.",
+            "Juízo."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m05.u05",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m05.u05"
+      },
+      "title": "Avaliação — Nishida: experiência pura",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m05.u05.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Experiência pura é, para Nishida:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um juízo lógico"
+            },
+            {
+              "id": "b",
+              "text": "uma lembrança"
+            },
+            {
+              "id": "c",
+              "text": "um dado de laboratório"
+            },
+            {
+              "id": "d",
+              "text": "anterior à divisão sujeito-objeto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o ponto de partida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u05.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A Escola de Kyoto dialoga com:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o budismo e a filosofia europeia"
+            },
+            {
+              "id": "b",
+              "text": "só a física"
+            },
+            {
+              "id": "c",
+              "text": "só a teologia medieval"
+            },
+            {
+              "id": "d",
+              "text": "apenas a matemática"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É um diálogo entre tradições.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u05.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma dificuldade é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não haver sujeito algum em toda vida"
+            },
+            {
+              "id": "b",
+              "text": "não haver sons"
+            },
+            {
+              "id": "c",
+              "text": "não existir experiência"
+            },
+            {
+              "id": "d",
+              "text": "descrever o indistinto sem distinguir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A descrição já recorta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u05.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "As ligações de membros da escola com o contexto político da guerra são tema de crítica.",
+          "answerKey": true,
+          "explanationMarkdown": "Há estudos sobre isso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A obra de 1911 é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nishitani"
+            },
+            {
+              "id": "b",
+              "text": "Tanabe"
+            },
+            {
+              "id": "c",
+              "text": "Nishida"
+            },
+            {
+              "id": "d",
+              "text": "Watsuji"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o livro inicial.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u05.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Há experiência sem sujeito? Argumente com Nishida e uma objeção.",
+          "expectedPoints": [
+            "Conceito.",
+            "Tese.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f05.m05.u06",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f05.m05.u06"
+      },
+      "title": "Avaliação — Tanabe: metanoética",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.m05.u06.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Metanoética é a filosofia que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa a experiência"
+            },
+            {
+              "id": "b",
+              "text": "parte do reconhecimento da insuficiência da razão"
+            },
+            {
+              "id": "c",
+              "text": "prova tudo por lógica"
+            },
+            {
+              "id": "d",
+              "text": "nega o uso de palavras"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É uma conversão da razão.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u06.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A linguagem do texto se inspira:",
+          "options": [
+            {
+              "id": "a",
+              "text": "no atomismo grego"
+            },
+            {
+              "id": "b",
+              "text": "na matemática"
+            },
+            {
+              "id": "c",
+              "text": "no empirismo britânico"
+            },
+            {
+              "id": "d",
+              "text": "no budismo da Terra Pura"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A noção de outro poder vem daí.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u06.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um debate é se o texto:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é filosofia ou confissão religiosa"
+            },
+            {
+              "id": "b",
+              "text": "usa japonês"
+            },
+            {
+              "id": "c",
+              "text": "tem capítulos"
+            },
+            {
+              "id": "d",
+              "text": "menciona a razão"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A natureza do discurso é discutida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u06.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Tanabe escreve a obra sem qualquer autocrítica.",
+          "answerKey": false,
+          "explanationMarkdown": "Há autocrítica no contexto do fim da guerra.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar Tanabe e Kant é útil quanto a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "os limites da razão"
+            },
+            {
+              "id": "b",
+              "text": "o direito comercial"
+            },
+            {
+              "id": "c",
+              "text": "a teoria das cores"
+            },
+            {
+              "id": "d",
+              "text": "a lógica modal"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ambos tratam dos limites, por vias diferentes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u06.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio: a razão pode criticar a si mesma até o fim? Compare duas respostas, defenda uma tese e considere a melhor objeção.",
+          "expectedPoints": [
+            "Duas posições.",
+            "Tese.",
+            "Objeção.",
+            "Resposta."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

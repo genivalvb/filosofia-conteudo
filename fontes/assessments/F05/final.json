@@ -1,0 +1,792 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f05",
+  "assessments": [
+    {
+      "id": "asmt.f05.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f05"
+      },
+      "title": "Avaliação final — Filosofia Contemporânea",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva as respostas discursivas; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f05.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Fichte, idealismo e dogmatismo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensam argumentos"
+            },
+            {
+              "id": "b",
+              "text": "divergem no princípio"
+            },
+            {
+              "id": "c",
+              "text": "são escolas da mesma época grega"
+            },
+            {
+              "id": "d",
+              "text": "concordam em tudo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Daí não se refutarem.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«O verdadeiro é o todo» é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hegel"
+            },
+            {
+              "id": "b",
+              "text": "Hountondji"
+            },
+            {
+              "id": "c",
+              "text": "Frege"
+            },
+            {
+              "id": "d",
+              "text": "Peirce"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Do prefácio da Fenomenologia.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na dialética do senhor e do servo, o senhor:",
+          "options": [
+            {
+              "id": "a",
+              "text": "depende de um reconhecimento desigual"
+            },
+            {
+              "id": "b",
+              "text": "trabalha mais"
+            },
+            {
+              "id": "c",
+              "text": "não teme nada nunca"
+            },
+            {
+              "id": "d",
+              "text": "é plenamente livre"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A dependência torna a posição instável.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Schopenhauer, o acesso à vontade passa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pela história"
+            },
+            {
+              "id": "b",
+              "text": "pela autoridade"
+            },
+            {
+              "id": "c",
+              "text": "pela lógica"
+            },
+            {
+              "id": "d",
+              "text": "pelo corpo próprio"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O corpo é conhecido de dentro.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A alienação em Marx inclui o estranhamento:",
+          "options": [
+            {
+              "id": "a",
+              "text": "da gramática"
+            },
+            {
+              "id": "b",
+              "text": "da geometria"
+            },
+            {
+              "id": "c",
+              "text": "do produto e da atividade"
+            },
+            {
+              "id": "d",
+              "text": "do calendário"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "São duas das formas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Saber a origem de um valor, por si:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o torna eterno"
+            },
+            {
+              "id": "b",
+              "text": "sempre o prova"
+            },
+            {
+              "id": "c",
+              "text": "não o refuta"
+            },
+            {
+              "id": "d",
+              "text": "sempre o refuta"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Isso evita a falácia genética.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A epoché de Husserl:",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova o mundo"
+            },
+            {
+              "id": "b",
+              "text": "suspende o juízo sobre a existência"
+            },
+            {
+              "id": "c",
+              "text": "conta sensações"
+            },
+            {
+              "id": "d",
+              "text": "nega o mundo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Suspender não é negar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Gadamer sustenta que os juízos prévios:",
+          "options": [
+            {
+              "id": "a",
+              "text": "condicionam e podem ser revistos"
+            },
+            {
+              "id": "b",
+              "text": "são irrelevantes"
+            },
+            {
+              "id": "c",
+              "text": "são leis físicas"
+            },
+            {
+              "id": "d",
+              "text": "são sempre erros"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Não há compreensão sem eles.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Frege, sentidos diferentes e mesma referência explicam:",
+          "options": [
+            {
+              "id": "a",
+              "text": "identidades informativas"
+            },
+            {
+              "id": "b",
+              "text": "frases sem verbo"
+            },
+            {
+              "id": "c",
+              "text": "o valor moral"
+            },
+            {
+              "id": "d",
+              "text": "contradições"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Modos distintos de apresentar um objeto.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na análise de Russell, «o rei é careca» sem rei é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "falsa"
+            },
+            {
+              "id": "b",
+              "text": "verdadeira"
+            },
+            {
+              "id": "c",
+              "text": "sem gramática"
+            },
+            {
+              "id": "d",
+              "text": "um imperativo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A existência afirmada falta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento da linguagem privada visa mostrar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que toda palavra é nome"
+            },
+            {
+              "id": "b",
+              "text": "a necessidade de critérios de correção"
+            },
+            {
+              "id": "c",
+              "text": "que a lógica é falsa"
+            },
+            {
+              "id": "d",
+              "text": "que não há sensações"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem critério, acertar e parecer acertar se confundem.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A máxima pragmática de Peirce trata do:",
+          "options": [
+            {
+              "id": "a",
+              "text": "princípio do dano"
+            },
+            {
+              "id": "b",
+              "text": "valor das moedas"
+            },
+            {
+              "id": "c",
+              "text": "esclarecimento de conceitos"
+            },
+            {
+              "id": "d",
+              "text": "fim da história"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sentido pelos efeitos concebíveis.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Quine, a experiência confronta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só a lógica"
+            },
+            {
+              "id": "b",
+              "text": "o conjunto das crenças"
+            },
+            {
+              "id": "c",
+              "text": "cada frase isolada"
+            },
+            {
+              "id": "d",
+              "text": "nada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o holismo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Hountondji critica na etnofilosofia a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "prática do debate"
+            },
+            {
+              "id": "b",
+              "text": "existência da escrita"
+            },
+            {
+              "id": "c",
+              "text": "lógica"
+            },
+            {
+              "id": "d",
+              "text": "presunção de unanimidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Uma visão única apaga divergências.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Zea e Salazar divergem sobretudo sobre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o peso da dependência na autenticidade"
+            },
+            {
+              "id": "b",
+              "text": "a existência da América"
+            },
+            {
+              "id": "c",
+              "text": "o uso de palavras"
+            },
+            {
+              "id": "d",
+              "text": "a validade do silogismo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Um enfatiza a circunstância, o outro a dependência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Nishida, experiência pura é anterior a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "qualquer país"
+            },
+            {
+              "id": "b",
+              "text": "a história"
+            },
+            {
+              "id": "c",
+              "text": "o budismo"
+            },
+            {
+              "id": "d",
+              "text": "a divisão sujeito-objeto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o ponto de partida.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A *Dialética do esclarecimento* alerta que a razão:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não existe"
+            },
+            {
+              "id": "b",
+              "text": "é só retórica"
+            },
+            {
+              "id": "c",
+              "text": "pode virar instrumento de dominação"
+            },
+            {
+              "id": "d",
+              "text": "é sempre libertadora"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A crítica é à redução instrumental.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A razão comunicativa de Habermas visa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o entendimento"
+            },
+            {
+              "id": "b",
+              "text": "o lucro"
+            },
+            {
+              "id": "c",
+              "text": "a submissão"
+            },
+            {
+              "id": "d",
+              "text": "o rito"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a alternativa à razão instrumental.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O panóptico opera porque o observado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sabe que nunca é visto"
+            },
+            {
+              "id": "b",
+              "text": "não sabe se é visto"
+            },
+            {
+              "id": "c",
+              "text": "escolhe ser visto"
+            },
+            {
+              "id": "d",
+              "text": "é cego"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A incerteza leva a interiorizar a vigilância.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Numa comparação entre tradições, o primeiro passo é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "usar uma só língua"
+            },
+            {
+              "id": "b",
+              "text": "escolher a vencedora"
+            },
+            {
+              "id": "c",
+              "text": "contar autores"
+            },
+            {
+              "id": "d",
+              "text": "fixar a pergunta comum e o critério"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem pergunta comum, comparam-se coisas diferentes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha um problema da filosofia contemporânea tratado na disciplina. Defenda uma tese, apresente a melhor objeção e responda.",
+          "expectedPoints": [
+            "Problema definido.",
+            "Tese.",
+            "Argumento.",
+            "Objeção em termos justos.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.final.022",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare dois autores de tradições diferentes sobre razão, linguagem ou autenticidade, com critério e limites declarados.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade a cada autor, com localizador.",
+            "Critério.",
+            "Limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
