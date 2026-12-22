@@ -200,6 +200,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o único fim que justifica coagir um adulto, em Mill?",
+          "options": [
+            {
+              "id": "a",
+              "text": "promover o seu próprio bem"
+            },
+            {
+              "id": "b",
+              "text": "manter os costumes"
+            },
+            {
+              "id": "c",
+              "text": "impedir opiniões erradas"
+            },
+            {
+              "id": "d",
+              "text": "evitar dano a outros"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Princípio do dano.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue a liberdade positiva em Berlin?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ter muitos bens"
+            },
+            {
+              "id": "b",
+              "text": "não sofrer interferência alguma"
+            },
+            {
+              "id": "c",
+              "text": "ser senhor de si"
+            },
+            {
+              "id": "d",
+              "text": "obedecer ao costume"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ser senhor.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +473,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A que Burke opõe os princípios abstratos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "à fé religiosa dos ingleses"
+            },
+            {
+              "id": "b",
+              "text": "à herança e à experiência das instituições"
+            },
+            {
+              "id": "c",
+              "text": "à razão de cada revolucionário sozinho"
+            },
+            {
+              "id": "d",
+              "text": "à igualdade de todos perante a lei"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prudência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual problema a defesa da herança enfrenta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a prudência exige revolução"
+            },
+            {
+              "id": "b",
+              "text": "nada se herda das instituições"
+            },
+            {
+              "id": "c",
+              "text": "herdam-se também injustiças"
+            },
+            {
+              "id": "d",
+              "text": "a reforma é sempre impossível"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Objeção clássica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +746,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m03.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que perspectiva o Manifesto adota sobre a história?",
+          "options": [
+            {
+              "id": "a",
+              "text": "progresso das ideias puras"
+            },
+            {
+              "id": "b",
+              "text": "ciclos de luxo e decadência"
+            },
+            {
+              "id": "c",
+              "text": "sucessão de reis e dinastias"
+            },
+            {
+              "id": "d",
+              "text": "lutas entre classes"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "1848.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual problema de informação Mises e Hayek apontam?",
+          "options": [
+            {
+              "id": "a",
+              "text": "há preços demais no planejamento para que se possa calcular"
+            },
+            {
+              "id": "b",
+              "text": "sem preços não se sabe alocar recursos"
+            },
+            {
+              "id": "c",
+              "text": "a informação é sempre perfeita"
+            },
+            {
+              "id": "d",
+              "text": "o trabalho não tem valor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Objeção ao planejamento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -803,6 +1019,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m03.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é dominação para Pettit?",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda interferência de qualquer tipo"
+            },
+            {
+              "id": "b",
+              "text": "poder de interferir arbitrariamente"
+            },
+            {
+              "id": "c",
+              "text": "falta de recursos materiais"
+            },
+            {
+              "id": "d",
+              "text": "ausência de qualquer lei"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Capacidade, não só ato.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o escravo de um senhor bondoso não é livre?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sofre interferência do senhor o tempo todo, sem descanso algum"
+            },
+            {
+              "id": "b",
+              "text": "não vive sob nenhuma lei"
+            },
+            {
+              "id": "c",
+              "text": "não tem nenhum desejo próprio"
+            },
+            {
+              "id": "d",
+              "text": "continua sujeito à vontade do senhor"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Capacidade permanece.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

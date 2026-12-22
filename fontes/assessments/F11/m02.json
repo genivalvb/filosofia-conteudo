@@ -200,6 +200,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que condições geram a guerra no capítulo 13?",
+          "options": [
+            {
+              "id": "a",
+              "text": "igualdade, desejos, escassez e falta de poder comum"
+            },
+            {
+              "id": "b",
+              "text": "governo forte que oprime os súditos"
+            },
+            {
+              "id": "c",
+              "text": "desigualdade total de força e fartura de bens para todos"
+            },
+            {
+              "id": "d",
+              "text": "ausência de qualquer desejo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sem poder comum.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando cessa a obrigação de obedecer, segundo Hobbes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando há um imposto novo"
+            },
+            {
+              "id": "b",
+              "text": "quando o súdito discorda de uma lei"
+            },
+            {
+              "id": "c",
+              "text": "nunca, em nenhuma situação"
+            },
+            {
+              "id": "d",
+              "text": "quando o soberano já não protege"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A proteção é o fim.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +473,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Locke supõe que existe antes do Estado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um soberano absoluto"
+            },
+            {
+              "id": "b",
+              "text": "direitos a vida, liberdade e bens"
+            },
+            {
+              "id": "c",
+              "text": "propriedade comum sem nenhum título"
+            },
+            {
+              "id": "d",
+              "text": "apenas guerra sem nenhuma lei"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Anterioridade dos direitos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o povo pode retomar o poder?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o governo trai o fim para que foi criado"
+            },
+            {
+              "id": "b",
+              "text": "o povo sempre quer mudar de governo"
+            },
+            {
+              "id": "c",
+              "text": "a propriedade deixa de existir"
+            },
+            {
+              "id": "d",
+              "text": "o soberano não tem nenhum fim"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Capítulo 19.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +746,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m02.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue a vontade geral?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o desejo de cada indivíduo"
+            },
+            {
+              "id": "b",
+              "text": "visa o bem comum, não a soma de interesses"
+            },
+            {
+              "id": "c",
+              "text": "é a vontade do governante"
+            },
+            {
+              "id": "d",
+              "text": "é apenas a opinião da maioria dos cidadãos em cada caso"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Bem comum.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que risco se vê na vontade geral?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que ninguém nunca vote"
+            },
+            {
+              "id": "b",
+              "text": "que não haja lei alguma"
+            },
+            {
+              "id": "c",
+              "text": "que alguém diga falar por ela"
+            },
+            {
+              "id": "d",
+              "text": "que todos sejam iguais demais"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Tirania da maioria ou de porta-voz.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -803,6 +1019,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m02.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o contrato social silencia, segundo Pateman?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a existência de qualquer Estado"
+            },
+            {
+              "id": "b",
+              "text": "a origem da sujeição das mulheres"
+            },
+            {
+              "id": "c",
+              "text": "a escolha do soberano"
+            },
+            {
+              "id": "d",
+              "text": "o direito de propriedade dos homens"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Contrato sexual.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ponto a crítica põe à solução contratualista?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há dominação em contratos"
+            },
+            {
+              "id": "b",
+              "text": "a figura do indivíduo precisa ser revista"
+            },
+            {
+              "id": "c",
+              "text": "basta acrescentar mais cláusulas ao mesmo contrato social"
+            },
+            {
+              "id": "d",
+              "text": "o contrato nunca foi estudado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Mais que correção de procedimento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

@@ -200,6 +200,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que serve a formação do governante no livro I?",
+          "options": [
+            {
+              "id": "a",
+              "text": "estudo e autodomínio sustentam o bom governo"
+            },
+            {
+              "id": "b",
+              "text": "para acumular riquezas pessoais"
+            },
+            {
+              "id": "c",
+              "text": "para dispensar conselheiros"
+            },
+            {
+              "id": "d",
+              "text": "apenas para vencer guerras externas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "*Daṇḍanīti*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a datação debatida importa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova que é de um único autor"
+            },
+            {
+              "id": "b",
+              "text": "o texto pode ter camadas de épocas diferentes"
+            },
+            {
+              "id": "c",
+              "text": "mostra que não trata de governo"
+            },
+            {
+              "id": "d",
+              "text": "torna o texto inteiro sem sentido algum para o leitor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Camadas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +473,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a ordem povo, altares, soberano indica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o povo pesa mais que o governante"
+            },
+            {
+              "id": "b",
+              "text": "os altares estão acima do povo"
+            },
+            {
+              "id": "c",
+              "text": "o governante pesa muito mais que o povo e que os altares"
+            },
+            {
+              "id": "d",
+              "text": "todos têm o mesmo peso"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "7B.14.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que punir o tirano não é regicídio, segundo Mêncio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o tirano é sempre velho"
+            },
+            {
+              "id": "b",
+              "text": "quem viola a justiça já não é rei"
+            },
+            {
+              "id": "c",
+              "text": "porque o Céu não vê os atos"
+            },
+            {
+              "id": "d",
+              "text": "porque nenhum rei pode ser punido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "1B.8.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +746,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m05.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual papel a coesão de grupo tem na *Muqaddima*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é irrelevante para o poder"
+            },
+            {
+              "id": "b",
+              "text": "causa o luxo das cidades"
+            },
+            {
+              "id": "c",
+              "text": "sustenta a conquista e o poder"
+            },
+            {
+              "id": "d",
+              "text": "só aparece na religião"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "*ʿAsabiyya*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m05.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que torna o método notável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "buscar causas e examinar relatos"
+            },
+            {
+              "id": "b",
+              "text": "apoiar-se só em poemas"
+            },
+            {
+              "id": "c",
+              "text": "recusar toda explicação causal"
+            },
+            {
+              "id": "d",
+              "text": "aceitar sem exame os relatos transmitidos pelos antigos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Crítica das fontes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -804,6 +1020,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m05.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o ponto comum entre Xunzi, Han Feizi e Hobbes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "partem da harmonia natural que reina entre todos os homens"
+            },
+            {
+              "id": "b",
+              "text": "rejeitam toda autoridade"
+            },
+            {
+              "id": "c",
+              "text": "partem do conflito para pensar a ordem"
+            },
+            {
+              "id": "d",
+              "text": "fundam tudo num pacto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Disputa entre desejos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m05.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que diferença separa Han Feizi de Hobbes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "defende a liberdade dos súditos"
+            },
+            {
+              "id": "b",
+              "text": "recusa todo poder soberano"
+            },
+            {
+              "id": "c",
+              "text": "não fala de leis nem de penas"
+            },
+            {
+              "id": "d",
+              "text": "não funda a autoridade em pacto entre iguais"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Apagar isso distorce.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

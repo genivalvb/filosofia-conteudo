@@ -200,6 +200,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Sócrates começa procurando a justiça na cidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a alma não tem nenhuma relação com a cidade"
+            },
+            {
+              "id": "b",
+              "text": "ali as letras seriam maiores e mais fáceis de ler"
+            },
+            {
+              "id": "c",
+              "text": "porque Platão recusava estudar o indivíduo"
+            },
+            {
+              "id": "d",
+              "text": "porque a justiça não existe na alma de ninguém"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A analogia vai do grande ao pequeno.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a acusação de autoritarismo, como a de Popper, contesta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a existência de classes na cidade antiga"
+            },
+            {
+              "id": "b",
+              "text": "o lugar que resta à escolha de cada um"
+            },
+            {
+              "id": "c",
+              "text": "a presença do ânimo na alma humana"
+            },
+            {
+              "id": "d",
+              "text": "a ideia de que a alma tem partes"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A distribuição das funções.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +473,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa a cidade existir para a vida boa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "serve apenas ao lucro dos comerciantes"
+            },
+            {
+              "id": "b",
+              "text": "existe só para proteger contra invasores"
+            },
+            {
+              "id": "c",
+              "text": "tem um fim além da mera sobrevivência"
+            },
+            {
+              "id": "d",
+              "text": "é um acordo sem nenhum fim comum"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Animal político.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual critério separa regimes corretos de desviados?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o número de governantes apenas"
+            },
+            {
+              "id": "b",
+              "text": "o interesse visado: o comum ou o de quem governa"
+            },
+            {
+              "id": "c",
+              "text": "a idade dos governantes"
+            },
+            {
+              "id": "d",
+              "text": "a riqueza total da cidade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Comum ou próprio.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +746,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m01.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa paz como «tranquilidade da ordem»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ausência de qualquer lei na cidade"
+            },
+            {
+              "id": "b",
+              "text": "cada coisa no lugar que lhe convém"
+            },
+            {
+              "id": "c",
+              "text": "silêncio imposto aos súditos"
+            },
+            {
+              "id": "d",
+              "text": "vitória militar sobre os inimigos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Livro XIX.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m01.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que está em disputa sobre a política em Agostinho?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a paz é um nome vazio"
+            },
+            {
+              "id": "b",
+              "text": "se existem duas cidades diferentes ou apenas uma só e mesma cidade"
+            },
+            {
+              "id": "c",
+              "text": "se há uma esfera com relativa autonomia"
+            },
+            {
+              "id": "d",
+              "text": "se o amor de si é uma virtude"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Leituras divergem.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

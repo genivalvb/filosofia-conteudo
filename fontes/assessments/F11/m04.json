@@ -200,6 +200,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que o véu de ignorância impede o conhecimento da própria posição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para proibir qualquer desigualdade"
+            },
+            {
+              "id": "b",
+              "text": "para que ninguém saiba nada do mundo"
+            },
+            {
+              "id": "c",
+              "text": "para decidir por sorteio os cargos"
+            },
+            {
+              "id": "d",
+              "text": "para não favorecer a si nos princípios"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Imparcialidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que condição o princípio da diferença admite desigualdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando premia o mérito natural"
+            },
+            {
+              "id": "b",
+              "text": "quando beneficia os menos favorecidos"
+            },
+            {
+              "id": "c",
+              "text": "quando aumenta a soma total de riqueza"
+            },
+            {
+              "id": "d",
+              "text": "quando foi aceita por costume"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Maximin.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +473,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Nozick, de onde vem a justiça de uma distribuição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "do mérito moral de cada um"
+            },
+            {
+              "id": "b",
+              "text": "da soma de utilidade que produz"
+            },
+            {
+              "id": "c",
+              "text": "do padrão de igualdade que realiza"
+            },
+            {
+              "id": "d",
+              "text": "de como se chegou a ela"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Histórica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a retificação complica a teoria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o trabalho não dá título"
+            },
+            {
+              "id": "b",
+              "text": "as transferências são sempre justas"
+            },
+            {
+              "id": "c",
+              "text": "há um passado de violência a corrigir"
+            },
+            {
+              "id": "d",
+              "text": "a teoria não tem passado algum que precise ser levado em conta"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Aquisição difícil.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +746,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que dá legitimidade às normas em Habermas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a decisão do governante, tomada sem nenhum debate público"
+            },
+            {
+              "id": "b",
+              "text": "a tradição herdada apenas"
+            },
+            {
+              "id": "c",
+              "text": "a soma de preferências privadas"
+            },
+            {
+              "id": "d",
+              "text": "discussão em que os afetados participam"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Procedimento discursivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que aponta a crítica agonística?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o conflito não existe na política"
+            },
+            {
+              "id": "b",
+              "text": "o conflito não se dissolve num consenso"
+            },
+            {
+              "id": "c",
+              "text": "a esfera pública é desnecessária"
+            },
+            {
+              "id": "d",
+              "text": "o consenso é sempre fácil"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Mouffe.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -804,6 +1020,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f11.m04.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que faltava aos apátridas antes de qualquer direito específico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "pertencer a uma comunidade organizada"
+            },
+            {
+              "id": "b",
+              "text": "um código de leis próprio, escrito pelos próprios apátridas"
+            },
+            {
+              "id": "c",
+              "text": "um exército que os defendesse"
+            },
+            {
+              "id": "d",
+              "text": "uma conta no banco"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Direito a ter direitos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que proclamar direitos universais não bastaria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque ninguém, em país algum, jamais chegou a proclamá-los"
+            },
+            {
+              "id": "b",
+              "text": "sem comunidade que os garanta ficam sem apoio"
+            },
+            {
+              "id": "c",
+              "text": "porque todo apátrida é culpado"
+            },
+            {
+              "id": "d",
+              "text": "porque direitos não têm sujeito"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Garantia política.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
