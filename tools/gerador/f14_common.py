@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F14 aprovada pela banca (R1 e R2, 2026-12-22)
 from helpers import *
 import json
 INT="Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação."

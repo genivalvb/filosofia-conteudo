@@ -24,10 +24,10 @@ Todas as 201 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 205 |
-| APPROVED | 2273 |
+| IN_REVIEW | 0 |
+| APPROVED | 2478 |
 
-Questões e rubricas sem checagem de neutralidade: 89.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 

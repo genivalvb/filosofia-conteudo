@@ -50,7 +50,7 @@ Há semelhança de análise; os **fins** diferem: descrição da mente e, no bud
 ["Sem eu, quem lembra?","A semelhança de argumento implica a mesma doutrina?"],
 ["ref.hume.tratado.1-4-6","ref.sutta.sn22-59","ref.milindapanha.2-1-1"],[],None,
 [("O que Hume encontra ao olhar para dentro?","Percepções, nunca um eu separado."),("Que imagem usa o Milindapañha?","O carro.")],
-"Leia Tratado I.4.6 e o trecho do apêndice sobre identidade pessoal (III.1.1 não é necessário aqui), o SN 22.59 e o trecho do Milindapañha.",
+"Leia Tratado I.4.6 e o trecho do apêndice sobre identidade pessoal, o SN 22.59 e o trecho do Milindapañha.",
 ("COMPARISON","Comparar duas análises do eu","- Critério, semelhança, diferença de fim e limite.",["c07","c03"]),
 [S("No argumento do SN 22.59, a mudança e a falta de controle servem para concluir que:",["os agregados não são o eu","não há sofrimento","o carro é eterno","só há o eu"],"O que muda e não obedece não se toma por eu.","c03","INTERPRETATION"),
  S("Hume e o budismo, nesses textos, diferem sobretudo:",["no fim a que a análise serve","em que só Hume nega um eu separado","em que só o budismo usa exemplos","em que um deles não argumenta"],"Um descreve a mente; o outro visa à libertação.","c07"),
