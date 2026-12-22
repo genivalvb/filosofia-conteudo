@@ -48,20 +48,20 @@ Quando um texto recebe ajuda de outra pessoa ou de um programa, convém declarar
 
 ### Critério
 
-Pergunte se um leitor, com o seu texto nas mãos, consegue distinguir o que é do autor, o que é de um comentador e o que é seu, e se consegue **verificar** cada passagem. Se não consegue, o texto ainda não está pronto. A crítica das autoridades, como no prefácio de Ibn al-Haytham, começa por saber o que elas disseram.""",
+Pergunte se um leitor, com o seu texto nas mãos, consegue distinguir o que é do autor, o que é de um comentador e o que é seu, e se consegue **verificar** cada passagem. Se não consegue, o texto ainda não está pronto. A crítica das autoridades, como no prefácio de Ibn al-Haytham, começa, em nossa leitura, por saber o que elas disseram.""",
 [("plagio","Plágio","Apresentar como próprio o que é de outrem."),
  ("parafrase","Paráfrase","Reescrever com as próprias palavras, mantendo a referência.")],
 "Trocar três palavras de uma frase alheia não a torna sua.",
 ["Seu leitor distingue as vozes?","Que referência você não verificou?"],
 ["ref.eco.tese.citacao","ref.haytham.doubts.prefacio"],[],None,
 [("Paráfrase precisa de referência?","Sim."),("O que fazer com referência não verificada?","Marcar como tal ou não usar.")],
-"Leia o capítulo de Eco sobre citação, paráfrase e plágio e releia o prefácio de Ibn al-Haytham.",
+"Leia o capítulo de Eco sobre citação, paráfrase e plágio e leia o prefácio de Ibn al-Haytham.",
 ("LOGIC_EXERCISE","Citar, parafrasear, comentar","- Reescreva um trecho curto nas três formas.\n- Mostre onde o leitor reconhece cada voz.",["c05","c13"]),
 [S("Parafrasear um autor exige:",["referência, mesmo que as palavras sejam suas","nenhuma indicação, pois o texto foi reescrito","aspas em todas as palavras utilizadas","referência apenas quando a ideia for polêmica"],"Regra.","c13","KNOWLEDGE"),
  V("Trocar algumas palavras de uma frase alheia basta para dispensar a referência.",False,"A ideia continua sendo alheia.","c13","CRITICAL_ANALYSIS"),
  S("Uma referência não verificada deve ser:",["marcada como não verificada ou deixada de fora","completada com o ano e a página mais prováveis","repetida em várias partes para parecer sólida","atribuída a um autor mais conhecido do tema"],"Honestidade.","c13","CRITICAL_ANALYSIS"),
  S("Declarar o apoio de um programa na escrita:",["não transfere a responsabilidade de conferir o texto","dispensa conferir as referências indicadas","torna o texto automaticamente plagiado","substitui o argumento do autor do ensaio"],"Responsabilidade.","c12","INTERPRETATION"),
  D("SHORT_ANSWER","Explique com um exemplo seu a diferença entre citação, paráfrase e comentário.",["Exemplo de citação com localizador.","Paráfrase fiel.","Comentário reconhecível.","Indica a fronteira."],"rub.producao-curta",["c05","c13"]),
- D("ARGUMENT_CONSTRUCTION","Argumente por que a honestidade intelectual importa para a validade de uma discussão filosófica.",["Tese.","Razão ligada à verificabilidade.","Objeção.","Resposta."],"rub.argumento",["c12","c15"],("ARGUMENTATION","INTELLECTUAL_PRODUCTION")),
+ D("ARGUMENT_CONSTRUCTION","Argumente por que a honestidade intelectual importa para a confiabilidade de uma discussão filosófica; formule uma objeção a essa ideia e responda.",["Objeção e resposta.","Tese.","Razão ligada à verificabilidade.","Objeção.","Resposta."],"rub.argumento",["c12","c15"],("ARGUMENTATION","INTELLECTUAL_PRODUCTION")),
  D("ESSAY","Revise um parágrafo seu, marcando o que é citação, paráfrase e juízo próprio.",["Parágrafo revisado.", "Três vozes identificadas.", "Referências conferíveis."],"rub.producao-curta",["c14","c15"])],mins=(300,600))
 module(2,"Pesquisa, fontes e citação","Pesquisar, fichar e citar com honestidade.",[u1,u2])

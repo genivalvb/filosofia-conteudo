@@ -10,14 +10,14 @@
       },
       "title": "Avaliação — Revisão de estrutura e de argumento",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m04.u01.001",
@@ -30,7 +30,7 @@
             },
             {
               "id": "b",
-              "text": "trocar apenas a fonte e o espaçamento"
+              "text": "trocar apenas a tipografia e o espaçamento"
             },
             {
               "id": "c",
@@ -46,14 +46,14 @@
           ],
           "explanationMarkdown": "Distinção.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c14"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u01.002",
@@ -62,14 +62,14 @@
           "answerKey": true,
           "explanationMarkdown": "Ele mostra o plano real.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c14"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u01.003",
@@ -103,9 +103,9 @@
           "competencyIds": [
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u01.004",
@@ -139,9 +139,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u01.005",
@@ -162,15 +162,16 @@
             "comp.c14",
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u01.006",
           "type": "ARGUMENT_CONSTRUCTION",
-          "promptMarkdown": "Reconstrua o argumento principal de um texto seu e indique a premissa que você revisaria.",
+          "promptMarkdown": "Reconstrua o argumento principal de um texto seu e indique a premissa que você revisaria; formule a objeção que a atinge e responda.",
           "expectedPoints": [
+            "Objeção e resposta.",
             "Premissas.",
             "Conclusão.",
             "Premissa fraca com razão.",
@@ -186,9 +187,9 @@
             "comp.c05",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u01.007",
@@ -208,9 +209,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -222,14 +223,14 @@
       },
       "title": "Avaliação — Clareza de linguagem e autoavaliação por rubrica",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m04.u02.001",
@@ -263,9 +264,9 @@
           "competencyIds": [
             "comp.c14"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u02.002",
@@ -274,14 +275,14 @@
           "answerKey": false,
           "explanationMarkdown": "A rubrica pede evidências.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u02.003",
@@ -315,9 +316,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u02.004",
@@ -346,14 +347,14 @@
           ],
           "explanationMarkdown": "É recomendado pelo curso, mas não é condição para concluir.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u02.005",
@@ -374,9 +375,9 @@
             "comp.c14",
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u02.006",
@@ -397,9 +398,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m04.u02.007",
@@ -419,9 +420,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

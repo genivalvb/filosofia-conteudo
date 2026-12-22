@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F15 aprovada pela banca (R1 e R2, 2026-12-22)
 from helpers import *
 from helpers import dump, ROOT
 import lotdisc, json
@@ -21,9 +21,9 @@ F=[("Qual destes é um problema filosófico, e não só um tema?",["Uma ação d
 ("O esboço reverso serve para:",["ver o plano que o texto de fato tem","aumentar o número de citações","corrigir a ortografia","escolher o título"],"Revisão.","c14",I),
 ("Clareza, segundo a unidade, é:",["não esconder o que se afirma","simplificar o problema até não haver disputa","usar palavras raras","evitar exemplos"],"Definição da unidade, a partir de Orwell.","c14",I),
 ("A autoavaliação por rubrica fica mais confiável quando:",["cita trechos do texto como evidência","se baseia na impressão geral","ignora os níveis descritos","é feita antes de escrever"],"Evidência.","c15",K),
-("No ensaio final, o avaliador externo é:",["recomendado, mas não obrigatório","obrigatório para concluir","dispensado por proibição","substituto da autoavaliação objetiva"],"É recomendado pelo curso, mas não é condição para concluir.","c14",K),
-("O ensaio final exige ao menos:",["três revisões registradas","uma correção ortográfica","um leitor que concorde","dez fontes secundárias"],"Requisito.","c14",A_),
-("Um aluno diz que mudou só a fonte e o título em três versões. O correto é que:",["isso não conta como revisão do argumento","são três revisões completas","a disciplina não pede revisão","a última versão é sempre a melhor"],"Revisão é do argumento.","c15",C),
+("No ensaio final, o avaliador externo é:",["recomendado, mas não obrigatório","obrigatório para concluir","dispensado por proibição","um substituto da autoavaliação do estudante"],"É recomendado pelo curso, mas não é condição para concluir.","c14",K),
+("O ensaio final exige ao menos:",["três revisões registradas","uma correção ortográfica","um leitor que concorde","dez fontes secundárias"],"Requisito.","c14",K),
+("Um aluno diz que mudou só a tipografia e o título em três versões. O correto é que:",["isso não conta como revisão do argumento","são três revisões completas","a disciplina não pede revisão","a última versão é sempre a melhor"],"Revisão é do argumento.","c15",C),
 ("A conclusão de um bom ensaio:",["diz o que se ganhou e o que fica em aberto","introduz um argumento novo e decisivo","resume cada parte na ordem em que apareceu","abre um problema novo, sem retomar a tese"],"Estrutura.","c14",I),
 ("Diante de uma referência que não consegue confirmar, o ensaio deve:",["marcá-la como não verificada ou retirá-la","mantê-la e completar de memória o que falta","citar como se conferida","citá-la pela fonte secundária como se a tivesse lido"],"Integridade.","c13",C),
 ("Os cinco membros do Nyāya incluem:",["tese, razão, exemplo, aplicação e conclusão","título, resumo, corpo, notas e índice","problema, dado, teste, lei e teoria","autor, obra, ano, página e tradutor"],"Argumento.","c05",K),
@@ -42,6 +42,23 @@ for a in fj["assessments"]:
         opts[cur],opts[k]=opts[k],opts[cur]
         q["options"]=[{"id":i,"text":opts[i]} for i in sorted(opts)]; q["answerKey"]=[k]
 dump('assessments/F15/final.json',fj)
+mp=ROOT+'/assessments/F15/m02.json'; mj=json.load(open(mp))
+alvo=iter("bda")
+for q in mj["assessments"][0]["questions"]:
+    if q["type"]!="SINGLE_CHOICE": continue
+    k=next(alvo); opts={o["id"]:o["text"] for o in q["options"]}; cur=q["answerKey"][0]
+    opts[cur],opts[k]=opts[k],opts[cur]
+    q["options"]=[{"id":i,"text":opts[i]} for i in sorted(opts)]; q["answerKey"]=[k]
+dump('assessments/F15/m02.json',mj)
+# Conferência da banca: questões objetivas de lembrança contam como KNOWLEDGE.
+LEMBRANCA={"q.f15."+x for x in ("m01.u01.002","m01.u02.001","m02.u01.002","m02.u01.003","m03.u01.002","m04.u01.001","m04.u01.002","m04.u02.002","m05.u01.002","m05.u02.002","final.002","m01.u02.002","m03.u02.002","m03.u02.003","final.007","final.017")}
+import glob, os
+for fp in sorted(glob.glob(ROOT+'/assessments/F15/*.json')):
+    fj=json.load(open(fp))
+    for a in fj["assessments"]:
+        for q in a["questions"]:
+            if q["id"] in LEMBRANCA: q["dimensions"]=["KNOWLEDGE"]
+    dump(os.path.relpath(fp,ROOT),fj)
 p=ROOT+'/curation.json'; c=json.load(open(p))
 c["femaleAuthoredBooks"]=sorted(set(c["femaleAuthoredBooks"]+["book.woolf.teto"]))
 c["notes"]+=" Em F15, conta para D-8 Woolf."

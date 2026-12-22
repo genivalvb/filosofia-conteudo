@@ -1,7 +1,7 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F15 aprovada pela banca (R1 e R2, 2026-12-22)
 from helpers import *
 import json
-INT="Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação."
+INT="Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação."
 _NB={"SUMMARY":"NOTE","LOGIC_EXERCISE":"ARGUMENT","COMPARISON":"COMPARISON","DEBATE":"DISAGREEMENT","REFLECTION":"REFLECTION","CONCEPT_STUDY":"NOTE","RESEARCH":"NOTE","ESSAY":"OWN_IDEA"}
 def S(p,opts,e,c="c04",d="KNOWLEDGE"): return ("s",p,opts,e,c,d)
 def V(p,val,e,c="c04",d="ARGUMENTATION"): return ("v",p,val,e,c,d)
@@ -14,7 +14,7 @@ def unit(mod,u,title,level,objectives,theory,concepts,example,reflection,req,com
     tasks=[T(uid,1,"READING","Ler a fonte: "+title,"Leitura da fonte indicada.","Conhecer o texto na fonte.",
         f"- {read}\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",mins[0],refs,"Resumo de leitura registrado.","Conhecimento do texto.",["c03","c01"],RS("READING_SUMMARY")),
       T(uid,2,tt,ttitle,"Trabalho sobre o problema da unidade.","Exercitar análise, comparação ou posição própria.",
-        tinstr+f"\n- Registre no caderno.",mins[1],req+[r for r in comp],"Registro no caderno.","Trabalho fundamentado no texto.",tcomps,({"essay":True} if ttitle=="Projeto e versão 1" else RS(_NB[tt])),pre(uid,1,"Pressupõe a leitura.")),
+        tinstr+("\n- Trabalhe em duas rodadas: escreva uma primeira versão com ao menos 1.500 palavras, deixe passar um dia, reescreva e anote o que mudou." if mins[1]==600 and ttitle!="Projeto e versão 1" else "")+("" if ttitle=="Projeto e versão 1" else "\n- Registre no caderno."),mins[1],req+[r for r in comp],"Ensaio salvo no recurso de Ensaios." if ttitle=="Projeto e versão 1" else "Registro no caderno.","Trabalho fundamentado no texto.",tcomps,({"essay":True} if ttitle=="Projeto e versão 1" else RS(_NB[tt])),pre(uid,1,"Pressupõe a leitura.")),
       T(uid,3,"INTERPRETATION","Reler um trecho e fazer a ficha analítica","Releitura atenta de um trecho curto da fonte.","Interpretar com fidelidade, separando texto e comentário.",
         "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta."+("\n- "+genre if genre else "")+"\n- Registre no caderno como nota.",50,refs,"Ficha registrada com localizador.","Leitura analítica de um trecho.",["c03","c04"],RS("NOTE"),pre(uid,1,"Pressupõe a leitura."))]
     if sec:

@@ -10,14 +10,14 @@
       },
       "title": "Avaliação — Do tema ao problema",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m01.u01.001",
@@ -46,14 +46,14 @@
           ],
           "explanationMarkdown": "Definição da unidade.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c11"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u01.002",
@@ -62,14 +62,14 @@
           "answerKey": false,
           "explanationMarkdown": "Delimitar é escolher e declarar um sentido.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u01.003",
@@ -103,9 +103,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u01.004",
@@ -139,9 +139,9 @@
           "competencyIds": [
             "comp.c11"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u01.005",
@@ -162,9 +162,9 @@
             "comp.c11",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u01.006",
@@ -186,9 +186,9 @@
             "comp.c05",
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u01.007",
@@ -208,9 +208,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -222,14 +222,14 @@
       },
       "title": "Avaliação — Da pergunta à tese",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m01.u02.001",
@@ -258,14 +258,14 @@
           ],
           "explanationMarkdown": "Definição.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c11"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u02.002",
@@ -274,14 +274,14 @@
           "answerKey": true,
           "explanationMarkdown": "Precisão.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u02.003",
@@ -315,9 +315,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u02.004",
@@ -351,15 +351,16 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u02.005",
           "type": "ARGUMENT_CONSTRUCTION",
-          "promptMarkdown": "Reconstrua sua tese em premissas e conclusão e identifique a premissa mais disputável.",
+          "promptMarkdown": "Reconstrua sua tese em premissas e conclusão e identifique a premissa mais disputável; formule uma objeção a ela e responda.",
           "expectedPoints": [
+            "Objeção e resposta.",
             "Tese precisa.",
             "Premissas declaradas.",
             "Ligação com a conclusão.",
@@ -375,9 +376,9 @@
             "comp.c05",
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u02.006",
@@ -398,9 +399,9 @@
             "comp.c13",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m01.u02.007",
@@ -420,9 +421,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

@@ -5,7 +5,7 @@
     "title": "Ensaio final de síntese",
     "description": "Projeto, três revisões e versão definitiva.",
     "sequence": 5,
-    "reviewStatus": "IN_REVIEW",
+    "reviewStatus": "APPROVED",
     "units": [
       {
         "id": "unit.f15.m05.u01",
@@ -73,7 +73,7 @@
           "asmt.f15.m05.u01"
         ],
         "sequence": 1,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f15.m05.u01.t01",
@@ -100,7 +100,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u01.t02",
@@ -108,7 +108,7 @@
             "title": "Projeto e versão 1",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Escreva o projeto (pergunta, tese, fontes, plano, objeção).\n- Escreva a versão 1, de 3.000 a 4.000 palavras, no recurso de Ensaios, ligada a esta atividade.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Escreva o projeto (pergunta, tese, fontes, plano, objeção).\n- Escreva a versão 1, de 3.000 a 4.000 palavras, no recurso de Ensaios, ligada a esta atividade.",
             "estimatedMinutes": 600,
             "prerequisites": [
               {
@@ -123,7 +123,7 @@
               "ref.platao.fedro.264c",
               "ref.montaigne.ensaios.seletos"
             ],
-            "completionCriteria": "Registro no caderno.",
+            "completionCriteria": "Ensaio salvo no recurso de Ensaios.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
             "completionRequires": {
               "essay": true
@@ -133,7 +133,7 @@
               "comp.c15"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u01.t03",
@@ -166,7 +166,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u01.t04",
@@ -193,7 +193,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -207,7 +207,7 @@
           "Incorporar objeções e leitura externa quando houver.",
           "Entregar a versão final e avaliá-la."
         ],
-        "theoryMarkdown": "### Três revisões\n\nCada revisão tem um **foco** e uma nota: 1) argumento e estrutura (o esboço reverso; a tese ainda se sustenta?); 2) objeções e fontes (a melhor objeção está bem feita? as citações conferem?); 3) linguagem e coerência (clareza, repetições, referências).\n\n### O registro\n\nPara cada revisão, guarde a versão numerada no caderno e escreva o que mudou e por quê. Três retoques de ortografia não são três revisões.\n\n### Leitura externa\n\nRecomenda-se que alguém leia e reconstrua a sua tese antes de opinar. Essa leitura é recomendada e não obrigatória. Uma opinião contrária não obriga a mudar a tese, mas obriga a responder ou a registrar por que não se responde.\n\n### Entrega\n\nA versão final traz pergunta, tese, argumento, objeção, resposta, limites e referências com localizador. Aplique a rubrica de ensaio com evidências e escreva uma nota sobre o que você ainda não sabe: ela é parte de um pensamento independente e fundamentado.",
+        "theoryMarkdown": "### Três revisões\n\nCada revisão tem um **foco** e uma nota: 1) argumento e estrutura (o esboço reverso; a tese ainda se sustenta?); 2) objeções e fontes (a melhor objeção está bem feita? as citações conferem?); 3) linguagem e coerência (clareza, repetições, referências).\n\n### O registro\n\nPara cada revisão, guarde a versão numerada no recurso de Ensaios e escreva o que mudou e por quê. Três retoques de ortografia não são três revisões.\n\n### Leitura externa\n\nRecomenda-se que alguém leia e reconstrua a sua tese antes de opinar. Essa leitura é recomendada e não obrigatória. Uma opinião contrária não obriga a mudar a tese, mas obriga a responder ou a registrar por que não se responde.\n\n### Entrega\n\nA versão final traz pergunta, tese, argumento, objeção, resposta, limites e referências com localizador. Aplique a rubrica de ensaio com evidências e escreva uma nota sobre o que você ainda não sabe: ela é parte de um pensamento independente e fundamentado.",
         "concepts": [
           {
             "id": "concept.f15.revisao-focada",
@@ -258,7 +258,7 @@
           "asmt.f15.m05.u02"
         ],
         "sequence": 2,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f15.m05.u02.t01",
@@ -285,7 +285,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u02.t02",
@@ -318,7 +318,7 @@
               "comp.c04"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u02.t03",
@@ -326,13 +326,18 @@
             "title": "Revisão 1: argumento e estrutura",
             "description": "Uma das três revisões obrigatórias do ensaio final.",
             "pedagogicalObjective": "Revisar com foco e registrar.",
-            "instructionsMarkdown": "- Faça o esboço reverso da versão 1 e revise argumento e estrutura.\n- Salve a versão 2 no recurso de Ensaios, ligada a esta atividade, e anote o que mudou e por quê.",
+            "instructionsMarkdown": "- Faça o esboço reverso da versão 1 e revise argumento e estrutura.\n- Pelo botão de novo ensaio desta atividade, cole a versão 1, revise, salve com «versão 2» no título e anote o que mudou e por quê.",
             "estimatedMinutes": 300,
             "prerequisites": [
               {
                 "id": "task.f15.m05.u02.t02",
                 "strength": "RECOMMENDED",
                 "rationale": "Pressupõe a etapa anterior."
+              },
+              {
+                "id": "task.f15.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe o projeto e a versão 1."
               }
             ],
             "referenceIds": [
@@ -348,7 +353,7 @@
               "comp.c15"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u02.t04",
@@ -356,7 +361,7 @@
             "title": "Revisão 2: objeções e fontes",
             "description": "Uma das três revisões obrigatórias do ensaio final.",
             "pedagogicalObjective": "Revisar com foco e registrar.",
-            "instructionsMarkdown": "- Fortaleça a melhor objeção, responda e confira cada citação e localizador.\n- Salve a versão 3 no recurso de Ensaios, ligada a esta atividade, e anote o que mudou e por quê.",
+            "instructionsMarkdown": "- Fortaleça a melhor objeção, responda e confira cada citação e localizador.\n- Pelo botão de novo ensaio desta atividade, cole a versão 2, revise, salve com «versão 3» no título e anote o que mudou e por quê.",
             "estimatedMinutes": 300,
             "prerequisites": [
               {
@@ -378,7 +383,7 @@
               "comp.c15"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u02.t05",
@@ -386,7 +391,7 @@
             "title": "Revisão 3: linguagem e coerência",
             "description": "Uma das três revisões obrigatórias do ensaio final.",
             "pedagogicalObjective": "Revisar com foco e registrar.",
-            "instructionsMarkdown": "- Revise clareza, repetições e referências; se houver leitura externa, responda a ela.\n- Salve a versão final no recurso de Ensaios, ligada a esta atividade, e anote o que mudou e por quê.\n- O aplicativo confere que há um ensaio ligado, mas não conta as versões: conferir as três é responsabilidade sua.",
+            "instructionsMarkdown": "- Revise clareza, repetições e referências; se houver leitura externa, responda a ela.\n- Pelo botão de novo ensaio desta atividade, cole a versão 3, revise, salve com «versão final» no título e anote o que mudou e por quê.\n- O aplicativo confere que há um ensaio ligado, mas não conta as versões: conferir as três é responsabilidade sua.",
             "estimatedMinutes": 300,
             "prerequisites": [
               {
@@ -408,7 +413,7 @@
               "comp.c15"
             ],
             "sequence": 5,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u02.t06",
@@ -416,7 +421,7 @@
             "title": "Nota sobre o que aprendi a escrever",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Escreva uma nota sobre o que mudou na sua maneira de argumentar.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Escreva uma nota sobre o que mudou na sua maneira de argumentar.\n- Escreva de 300 a 500 palavras.\n- Registre no caderno.",
             "estimatedMinutes": 60,
             "prerequisites": [
               {
@@ -442,7 +447,7 @@
               "comp.c12"
             ],
             "sequence": 6,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m05.u02.t07",
@@ -469,7 +474,7 @@
               "comp.c03"
             ],
             "sequence": 7,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       }

@@ -10,14 +10,14 @@
       },
       "title": "Avaliação — A estrutura do ensaio",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m03.u01.001",
@@ -51,9 +51,9 @@
           "competencyIds": [
             "comp.c14"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u01.002",
@@ -62,14 +62,14 @@
           "answerKey": false,
           "explanationMarkdown": "O leitor precisa saber o que se defende.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c14"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u01.003",
@@ -78,7 +78,7 @@
           "options": [
             {
               "id": "a",
-              "text": "manter a palavra para soar mais rigoroso"
+              "text": "mantê-lo, porque o leitor já supõe a ligação"
             },
             {
               "id": "b",
@@ -103,9 +103,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u01.004",
@@ -139,9 +139,9 @@
           "competencyIds": [
             "comp.c14"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u01.005",
@@ -162,9 +162,9 @@
             "comp.c14",
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u01.006",
@@ -185,9 +185,9 @@
             "comp.c14",
             "comp.c11"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u01.007",
@@ -207,9 +207,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -221,14 +221,14 @@
       },
       "title": "Avaliação — Objeções e respostas",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m03.u02.001",
@@ -262,9 +262,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u02.002",
@@ -273,14 +273,14 @@
           "answerKey": true,
           "explanationMarkdown": "Três tipos.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u02.003",
@@ -309,14 +309,14 @@
           ],
           "explanationMarkdown": "Resposta.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u02.004",
@@ -350,9 +350,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u02.005",
@@ -374,9 +374,9 @@
             "comp.c13",
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u02.006",
@@ -397,9 +397,9 @@
             "comp.c13",
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m03.u02.007",
@@ -419,9 +419,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

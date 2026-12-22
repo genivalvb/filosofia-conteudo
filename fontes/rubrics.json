@@ -518,8 +518,8 @@
         "SHORT_ANSWER",
         "TEXT_INTERPRETATION"
       ],
-      "neutralityChecked": false,
-      "reviewStatus": "IN_REVIEW",
+      "neutralityChecked": true,
+      "reviewStatus": "APPROVED",
       "criteria": [
         {
           "id": "crit.producao-curta.tarefa",
@@ -570,7 +570,7 @@
             {
               "level": 3,
               "label": "Proficiente",
-              "descriptor": "É claro e ordenado"
+              "descriptor": "Cada frase central se entende sem releitura e a ordem das partes é identificável"
             },
             {
               "level": 4,
@@ -616,8 +616,8 @@
       "appliesTo": [
         "ESSAY"
       ],
-      "neutralityChecked": false,
-      "reviewStatus": "IN_REVIEW",
+      "neutralityChecked": true,
+      "reviewStatus": "APPROVED",
       "criteria": [
         {
           "id": "crit.ensaio-f15.correcao",

@@ -26,5 +26,6 @@ def ver(source,rid=None):
     elif LOTE=="F06": who+="; pareceres F06 R1 e R2/conferência do philosophy-reviewer (2026-12-22), só com os arquivos do lote, sem edição nem catálogo: conferência em fonte autorizada pendente antes de VERIFIED"
     elif LOTE=="F13": who+="; pareceres F13 R1 e R2/conferência do philosophy-reviewer (2026-12-22), só com os arquivos do lote, sem edição nem catálogo: conferência em fonte autorizada pendente antes de VERIFIED"
     elif LOTE=="F12": who+="; pareceres F12 R1 e R2/conferência do philosophy-reviewer (2026-12-22), só com os arquivos do lote, sem edição nem catálogo: conferência em fonte autorizada pendente antes de VERIFIED"
+    elif LOTE=="F15": who+="; pareceres F15 R1 e R2/conferência do philosophy-reviewer (2026-12-22), só com os arquivos do lote, sem edição nem catálogo: conferência em fonte autorizada pendente antes de VERIFIED"
     else: who+="; conferência pelo revisor independente pendente"
     return {"status":"PARTIAL","method":"outro","source":source,"checkedAt":"2026-12-21","checkedBy":who}

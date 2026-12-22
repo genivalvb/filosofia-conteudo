@@ -5,7 +5,7 @@
     "title": "Revisão, clareza e autoavaliação",
     "description": "Revisar, reescrever e avaliar.",
     "sequence": 4,
-    "reviewStatus": "IN_REVIEW",
+    "reviewStatus": "APPROVED",
     "units": [
       {
         "id": "unit.f15.m04.u01",
@@ -63,7 +63,7 @@
           "asmt.f15.m04.u01"
         ],
         "sequence": 1,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f15.m04.u01.t01",
@@ -71,7 +71,7 @@
             "title": "Ler a fonte: Revisão de estrutura e de argumento",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Releia o prefácio das Dúvidas e os capítulos de Weston.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o prefácio das Dúvidas e releia os capítulos de Weston.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 300,
             "prerequisites": [],
             "referenceIds": [
@@ -90,7 +90,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m04.u01.t02",
@@ -98,7 +98,7 @@
             "title": "Esboço reverso",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Aplique o esboço reverso a um texto seu.\n- Liste três mudanças de estrutura ou argumento.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Aplique o esboço reverso a um texto seu.\n- Liste três mudanças de estrutura ou argumento.\n- Trabalhe em duas rodadas: escreva uma primeira versão com ao menos 1.500 palavras, deixe passar um dia, reescreva e anote o que mudou.\n- Registre no caderno.",
             "estimatedMinutes": 600,
             "prerequisites": [
               {
@@ -123,7 +123,7 @@
               "comp.c13"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m04.u01.t03",
@@ -156,7 +156,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m04.u01.t04",
@@ -183,7 +183,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       },
@@ -197,7 +197,7 @@
           "Usar a rubrica de ensaio para avaliar o próprio texto.",
           "Reconhecer os limites da autoavaliação."
         ],
-        "theoryMarkdown": "### Clareza\n\nGeorge Orwell, em *A política e a língua inglesa* (1946), critica metáforas gastas, palavras pretensiosas e construções vagas que dispensam pensar. As recomendações valem com adaptação: prefira a palavra precisa à ornamental e a frase que diz quem faz o quê. Clareza não é simplificar o problema; é não esconder o que se afirma.\n\n### A rubrica\n\nA rubrica geral de ensaio do curso avalia critérios como tese, argumento, uso de fontes e objeções, em quatro níveis. Aplique-a **citando trechos do seu texto** como evidência de cada nível, e não por impressão geral.\n\n### Limites\n\nA autoavaliação é útil para revisar, mas tem vieses: conhecemos a intenção e lemos o que quisemos dizer. Por isso o curso recomenda, no ensaio final, um **avaliador externo**, sem torná-lo obrigatório. Se houver um leitor, peça que reconstrua a sua tese antes de opinar; a diferença entre o que ele reconstrói e o que você pretendia é informação valiosa.",
+        "theoryMarkdown": "### Clareza\n\nGeorge Orwell, em *A política e a língua inglesa* (1946), critica metáforas gastas, palavras pretensiosas e construções vagas que dispensam pensar. As recomendações valem com adaptação: prefira a palavra precisa à ornamental e a frase que diz quem faz o quê. Clareza não é simplificar o problema; é não esconder o que se afirma.\n\n### A rubrica\n\nA rubrica geral de ensaio do curso tem sete critérios, em quatro níveis: correção conceitual, compreensão histórica, coerência, fundamentação, capacidade argumentativa, análise crítica e produção intelectual (tese e clareza), este último com peso 3 no ensaio final desta disciplina. Aplique-a **citando trechos do seu texto** como evidência de cada nível, e não por impressão geral.\n\n### Limites\n\nA autoavaliação é útil para revisar, mas tem vieses: conhecemos a intenção e lemos o que quisemos dizer. Por isso o curso recomenda, no ensaio final, um **avaliador externo**, sem torná-lo obrigatório. Se houver um leitor, peça que reconstrua a sua tese antes de opinar; a diferença entre o que ele reconstrói e o que você pretendia é informação valiosa.",
         "concepts": [
           {
             "id": "concept.f15.clareza",
@@ -243,7 +243,7 @@
           "asmt.f15.m04.u02"
         ],
         "sequence": 2,
-        "reviewStatus": "IN_REVIEW",
+        "reviewStatus": "APPROVED",
         "tasks": [
           {
             "id": "task.f15.m04.u02.t01",
@@ -269,7 +269,7 @@
               "comp.c01"
             ],
             "sequence": 1,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m04.u02.t02",
@@ -277,7 +277,7 @@
             "title": "Avaliar pela rubrica",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Aplique a rubrica de ensaio a um texto seu, citando evidência para cada critério.\n- Diga o que um leitor externo poderia ver que você não vê.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Aplique a rubrica de ensaio a um texto seu, citando evidência para cada critério.\n- Diga o que um leitor externo poderia ver que você não vê.\n- Trabalhe em duas rodadas: escreva uma primeira versão com ao menos 1.500 palavras, deixe passar um dia, reescreva e anote o que mudou.\n- Registre no caderno.",
             "estimatedMinutes": 600,
             "prerequisites": [
               {
@@ -302,7 +302,7 @@
               "comp.c15"
             ],
             "sequence": 2,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m04.u02.t03",
@@ -334,7 +334,7 @@
               "comp.c04"
             ],
             "sequence": 3,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           },
           {
             "id": "task.f15.m04.u02.t04",
@@ -361,7 +361,7 @@
               "comp.c03"
             ],
             "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
+            "reviewStatus": "APPROVED"
           }
         ]
       }

@@ -10,14 +10,14 @@
       },
       "title": "Avaliação — Fontes primárias e secundárias",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m02.u01.001",
@@ -30,7 +30,7 @@
             },
             {
               "id": "b",
-              "text": "qualquer livro publicado recentemente sobre o tema"
+              "text": "o texto do próprio autor que se estuda"
             },
             {
               "id": "c",
@@ -38,11 +38,11 @@
             },
             {
               "id": "d",
-              "text": "o texto do próprio autor que se estuda"
+              "text": "qualquer livro publicado recentemente sobre o tema"
             }
           ],
           "answerKey": [
-            "d"
+            "b"
           ],
           "explanationMarkdown": "Definição.",
           "dimensions": [
@@ -51,9 +51,9 @@
           "competencyIds": [
             "comp.c11"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u01.002",
@@ -62,14 +62,14 @@
           "answerKey": true,
           "explanationMarkdown": "A classificação depende da pergunta.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u01.003",
@@ -98,14 +98,14 @@
           ],
           "explanationMarkdown": "Fichamento.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u01.004",
@@ -114,7 +114,7 @@
           "options": [
             {
               "id": "a",
-              "text": "inventar uma página plausível para ela"
+              "text": "indicar que a conhece indiretamente"
             },
             {
               "id": "b",
@@ -126,11 +126,11 @@
             },
             {
               "id": "d",
-              "text": "indicar que a conhece indiretamente"
+              "text": "inventar uma página plausível para ela"
             }
           ],
           "answerKey": [
-            "d"
+            "a"
           ],
           "explanationMarkdown": "Honestidade.",
           "dimensions": [
@@ -139,9 +139,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u01.005",
@@ -162,9 +162,9 @@
             "comp.c11",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u01.006",
@@ -185,9 +185,9 @@
             "comp.c05",
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u01.007",
@@ -207,9 +207,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -221,14 +221,14 @@
       },
       "title": "Avaliação — Citação e honestidade intelectual",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
         "rubricMinAverage": 2.5
       },
       "rubricId": "rub.producao-curta",
-      "reviewStatus": "IN_REVIEW",
+      "reviewStatus": "APPROVED",
       "questions": [
         {
           "id": "q.f15.m02.u02.001",
@@ -262,9 +262,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 1,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u02.002",
@@ -278,9 +278,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 2,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u02.003",
@@ -314,9 +314,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u02.004",
@@ -350,9 +350,9 @@
           "competencyIds": [
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 4,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u02.005",
@@ -373,15 +373,16 @@
             "comp.c05",
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u02.006",
           "type": "ARGUMENT_CONSTRUCTION",
-          "promptMarkdown": "Argumente por que a honestidade intelectual importa para a validade de uma discussão filosófica.",
+          "promptMarkdown": "Argumente por que a honestidade intelectual importa para a confiabilidade de uma discussão filosófica; formule uma objeção a essa ideia e responda.",
           "expectedPoints": [
+            "Objeção e resposta.",
             "Tese.",
             "Razão ligada à verificabilidade.",
             "Objeção.",
@@ -397,9 +398,9 @@
             "comp.c12",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f15.m02.u02.007",
@@ -419,9 +420,9 @@
             "comp.c14",
             "comp.c15"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

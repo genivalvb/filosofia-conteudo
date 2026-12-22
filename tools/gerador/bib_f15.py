@@ -19,9 +19,9 @@ W("woolf.teto",["Virginia Woolf"],"Um teto todo seu","A Room of One's Own","ingl
 W("orwell.politics",["George Orwell"],"A política e a língua inglesa","Politics and the English Language","inglês","1946","ENSAIO","Ensaio moderno","EUR","integral","ensaio inteiro")
 W("eco.tese",["Umberto Eco"],"Como se faz uma tese","Come si fa una tesi di laurea","italiano","1977","OBRA","Metodologia","EUR","fontes","capítulos III e IV (procura do material; plano de trabalho e fichamento), numeração a conferir em edição",src=S)
 W("booth.craft",["Wayne C. Booth","Gregory G. Colomb","Joseph M. Williams"],"A arte da pesquisa","The Craft of Research","inglês","1995","OBRA","Metodologia","EUR","perguntas","partes II e III (perguntas e problemas; tese e argumento), numeração a conferir em edição",src=S)
-W("weston.rulebook",["Anthony Weston"],"A construção do argumento","A Rulebook for Arguments","inglês","1986","OBRA","Argumentação","EUR","ensaio","capítulos sobre a redação do ensaio argumentativo (creio serem os capítulos VII a IX), a conferir em edição",src=S)
+W("weston.rulebook",["Anthony Weston"],"A construção do argumento","A Rulebook for Arguments","inglês","1986","OBRA","Argumentação","EUR","ensaio","capítulos sobre a redação do ensaio argumentativo, numeração a conferir em edição",src=S)
 W("montaigne.ensaios",["Michel de Montaigne"],"Ensaios","Essais","francês","1580","ENSAIO","Humanismo","EUR","seletos","ensaios escolhidos, por exemplo III.2 (\"Do arrependimento\"), numeração a conferir em edição",period="Renascimento")
-R("ref.eco.tese.citacao","book.eco.tese","capítulo sobre a redação: citações, paráfrase e plágio (creio ser o capítulo V; conferir em edição)",S,A)
+R("ref.eco.tese.citacao","book.eco.tese","capítulo sobre a redação: citações, paráfrase e plágio (numeração do capítulo a conferir em edição)",S,A)
 for slug,k,t in (("plagiarism","plagio","Plagiarism"),):
     pass
 dump('bibliography/f15.json',{"fileType":"bibliography","books":books,"editions":[],"references":refs})

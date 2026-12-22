@@ -31,10 +31,10 @@ Todas as 325 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 162 |
-| APPROVED | 4137 |
+| IN_REVIEW | 0 |
+| APPROVED | 4299 |
 
-Questões e rubricas sem checagem de neutralidade: 92.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
@@ -445,5 +445,5 @@ Cada questão vale 1, dividida igualmente entre as dimensões que declara. Alvo:
 | F12 | 21.4% (alvo 25%) | 20.5% (alvo 20%) | 21.4% (alvo 20%) | 21.4% (alvo 20%) | 15.2% (alvo 15%) |
 | F13 | 24.1% (alvo 25%) | 24.1% (alvo 20%) | 17.0% (alvo 20%) | 19.6% (alvo 20%) | 15.2% (alvo 15%) |
 | F14 | 11.2% (alvo 10%) | 16.9% (alvo 20%) | 34.8% (alvo 25%) | 33.7% (alvo 30%) | 3.4% (alvo 15%) |
-| F15 | 4.4% (alvo 5%) | 20.0% (alvo 10%) | 29.4% (alvo 25%) | 17.8% (alvo 20%) | 28.3% (alvo 40%) |
+| F15 | 27.8% (alvo 5%) | 20.0% (alvo 10%) | 6.1% (alvo 25%) | 17.8% (alvo 20%) | 28.3% (alvo 40%) |
 
