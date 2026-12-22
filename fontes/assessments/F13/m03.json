@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel têm as anomalias na ciência normal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não existem no trabalho corrente"
+            },
+            {
+              "id": "b",
+              "text": "refutam de imediato o paradigma"
+            },
+            {
+              "id": "c",
+              "text": "são comuns e geralmente adiadas"
+            },
+            {
+              "id": "d",
+              "text": "são prova de irracionalismo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Acúmulo gera crise.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a escolha de paradigma não se reduz a um teste?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque só a moda decide o que se aceita"
+            },
+            {
+              "id": "b",
+              "text": "porque os cientistas não testam teorias nunca"
+            },
+            {
+              "id": "c",
+              "text": "porque não há nenhuma evidência em parte alguma"
+            },
+            {
+              "id": "d",
+              "text": "envolve vários critérios que podem conflitar"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Valores epistêmicos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em um programa, o que protege o núcleo duro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o voto dos membros do programa"
+            },
+            {
+              "id": "b",
+              "text": "hipóteses auxiliares ajustáveis"
+            },
+            {
+              "id": "c",
+              "text": "a proibição de qualquer observação"
+            },
+            {
+              "id": "d",
+              "text": "a certeza absoluta das leis"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Cinturão protetor.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a avaliação é retrospectiva?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a história é sempre irrelevante"
+            },
+            {
+              "id": "b",
+              "text": "um programa degenerativo pode recuperar-se"
+            },
+            {
+              "id": "c",
+              "text": "porque os programas nunca têm hipóteses novas"
+            },
+            {
+              "id": "d",
+              "text": "porque Lakatos negava a existência de programas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem prazo fixo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +689,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m03.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de entrave é o obstáculo epistemológico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma falta de instrumentos no laboratório"
+            },
+            {
+              "id": "b",
+              "text": "um erro de cálculo facilmente corrigível"
+            },
+            {
+              "id": "c",
+              "text": "uma proibição religiosa imposta à pesquisa"
+            },
+            {
+              "id": "d",
+              "text": "um conhecimento anterior que impede o novo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ruptura.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Canguilhem recusa sobre o patológico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que a fisiologia possa estudá-lo"
+            },
+            {
+              "id": "b",
+              "text": "que a vida tenha normas próprias"
+            },
+            {
+              "id": "c",
+              "text": "que seja mera variação quantitativa do normal"
+            },
+            {
+              "id": "d",
+              "text": "que exista na natureza qualquer doença que se possa observar e tratar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Norma vital.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

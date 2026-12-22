@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que caracteriza uma questão de fato em Hume?",
+          "options": [
+            {
+              "id": "a",
+              "text": "só se conhece pelo exame das ideias, sem nenhuma experiência"
+            },
+            {
+              "id": "b",
+              "text": "seu contrário implica sempre uma contradição lógica evidente"
+            },
+            {
+              "id": "c",
+              "text": "seu contrário pode ser concebido sem contradição"
+            },
+            {
+              "id": "d",
+              "text": "é uma verdade necessária da geometria e da aritmética pura"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o critério de distinção.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que não se pode demonstrar que o pão nutrirá amanhã?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o pão nunca nutriu ninguém no passado até hoje"
+            },
+            {
+              "id": "b",
+              "text": "porque a nutrição é uma relação de ideias da razão"
+            },
+            {
+              "id": "c",
+              "text": "porque toda demonstração parte de um costume adquirido"
+            },
+            {
+              "id": "d",
+              "text": "é concebível que não nutra"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O contrário não é absurdo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Reichenbach promete, em lugar de uniformidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que a natureza é sempre uniforme em todos os tempos"
+            },
+            {
+              "id": "b",
+              "text": "que nenhuma previsão indutiva jamais irá falhar"
+            },
+            {
+              "id": "c",
+              "text": "que, se há método que funcione, a indução o achará"
+            },
+            {
+              "id": "d",
+              "text": "que a indução é uma forma disfarçada de dedução"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Argumento condicional.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que resíduo a dissolução de Strawson deixa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se Hume escreveu a respeito de costume"
+            },
+            {
+              "id": "b",
+              "text": "se existe algum caso de indução na vida diária"
+            },
+            {
+              "id": "c",
+              "text": "se a pergunta geral é mesmo sem sentido"
+            },
+            {
+              "id": "d",
+              "text": "se a lei das nações é legal em algum país"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A forma da pergunta é contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

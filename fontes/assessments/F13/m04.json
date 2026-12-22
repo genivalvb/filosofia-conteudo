@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que consiste explicar, no modelo de 1948?",
+          "options": [
+            {
+              "id": "a",
+              "text": "deduzir o fato de leis e condições"
+            },
+            {
+              "id": "b",
+              "text": "descrever o fato com muitos detalhes"
+            },
+            {
+              "id": "c",
+              "text": "prever o fato sem usar lei alguma"
+            },
+            {
+              "id": "d",
+              "text": "narrar a história do fato"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Nomológico-dedutivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que assimetria o mastro expõe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as duas deduções explicam igualmente bem"
+            },
+            {
+              "id": "b",
+              "text": "a sombra explica o mastro e o mastro, nada"
+            },
+            {
+              "id": "c",
+              "text": "dedução da sombra explica; a inversa não"
+            },
+            {
+              "id": "d",
+              "text": "nenhuma das deduções é válida logicamente"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Direção explicativa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que mostra «grue» sobre a confirmação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a cor das esmeraldas muda com o tempo"
+            },
+            {
+              "id": "b",
+              "text": "a mesma evidência apoia hipóteses incompatíveis"
+            },
+            {
+              "id": "c",
+              "text": "a indução é sempre dedutiva"
+            },
+            {
+              "id": "d",
+              "text": "a evidência não apoia hipótese alguma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Novo enigma.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dificuldade se vê no recurso ao entrincheiramento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "faz de «grue» o predicado mais antigo"
+            },
+            {
+              "id": "b",
+              "text": "recusa toda projeção passada"
+            },
+            {
+              "id": "c",
+              "text": "torna impossível qualquer uso da língua"
+            },
+            {
+              "id": "d",
+              "text": "descreve o hábito sem justificá-lo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Descrição × justificação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +689,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que distingue causa de correlação na abordagem de Woodward?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a correlação é nunca observada"
+            },
+            {
+              "id": "b",
+              "text": "a causa sempre ocorre antes do efeito"
+            },
+            {
+              "id": "c",
+              "text": "a causa é conhecida a priori"
+            },
+            {
+              "id": "d",
+              "text": "intervir na causa mudaria o efeito"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Barômetro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que mexer no ponteiro não produz a tempestade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a tempestade não depende de nada"
+            },
+            {
+              "id": "b",
+              "text": "o ponteiro é a causa da tempestade"
+            },
+            {
+              "id": "c",
+              "text": "o barômetro não mede coisa alguma"
+            },
+            {
+              "id": "d",
+              "text": "o ponteiro é efeito de uma causa comum"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Causa comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

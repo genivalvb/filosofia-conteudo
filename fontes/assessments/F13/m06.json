@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m06.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como Longino propõe tratar os pressupostos de fundo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "submetê-los à crítica de uma comunidade"
+            },
+            {
+              "id": "b",
+              "text": "aceitá-los sem exame por serem do cientista"
+            },
+            {
+              "id": "c",
+              "text": "negar que exista qualquer influência deles"
+            },
+            {
+              "id": "d",
+              "text": "substituí-los por dados sem pressupostos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Objetividade social.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que não se segue do reconhecimento de valores?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que a crítica seja útil"
+            },
+            {
+              "id": "b",
+              "text": "que qualquer crença vire ciência"
+            },
+            {
+              "id": "c",
+              "text": "que valores influenciam a pesquisa"
+            },
+            {
+              "id": "d",
+              "text": "que dados dependam de pressupostos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Limite da tese.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m06.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que postura diante dos antigos o prefácio pede?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorá-los por completo"
+            },
+            {
+              "id": "b",
+              "text": "traduzi-los sem ler"
+            },
+            {
+              "id": "c",
+              "text": "examiná-los e criticá-los"
+            },
+            {
+              "id": "d",
+              "text": "aceitá-los sem hesitar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Crítica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a fórmula «pai do método científico» é arriscada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque Ibn al-Haytham nunca fez experimentos"
+            },
+            {
+              "id": "b",
+              "text": "projeta categoria posterior e apaga outros"
+            },
+            {
+              "id": "c",
+              "text": "porque o método é invenção do século XX"
+            },
+            {
+              "id": "d",
+              "text": "porque ele não escreveu nenhum livro"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Anacronismo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -546,6 +690,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m06.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de fonte a unidade usa sobre Needham?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um experimento de laboratório próprio"
+            },
+            {
+              "id": "b",
+              "text": "primária, textos antigos chineses originais"
+            },
+            {
+              "id": "c",
+              "text": "secundária, a partir do que o historiador afirma"
+            },
+            {
+              "id": "d",
+              "text": "um depoimento de testemunha ocular"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Limite declarado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a pergunta pode pressupor sem provar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um caminho único rumo à ciência moderna"
+            },
+            {
+              "id": "b",
+              "text": "que a China nunca fez descoberta alguma"
+            },
+            {
+              "id": "c",
+              "text": "que a história não pode ser estudada"
+            },
+            {
+              "id": "d",
+              "text": "que os saberes não circulam entre regiões"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Pressuposto contestável.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

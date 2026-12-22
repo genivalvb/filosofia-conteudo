@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que significa uma teoria ser falseável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não tem nenhuma relação com a observação dos fatos"
+            },
+            {
+              "id": "b",
+              "text": "já foi provada falsa por um experimento decisivo"
+            },
+            {
+              "id": "c",
+              "text": "é verdadeira porque nunca foi testada por ninguém"
+            },
+            {
+              "id": "d",
+              "text": "proíbe observações que, se ocorressem, a contrariariam"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Falseável não é falsa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual regra lógica sustenta a assimetria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a afirmação do consequente"
+            },
+            {
+              "id": "b",
+              "text": "a enumeração simples"
+            },
+            {
+              "id": "c",
+              "text": "o *modus tollens*"
+            },
+            {
+              "id": "d",
+              "text": "a lei do terceiro excluído"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Uma contrária refuta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -363,6 +435,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Carnap coloca no lugar da verificação conclusiva?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a confirmação em graus"
+            },
+            {
+              "id": "b",
+              "text": "a refutação única e definitiva"
+            },
+            {
+              "id": "c",
+              "text": "a utilidade para a indústria"
+            },
+            {
+              "id": "d",
+              "text": "o consenso dos cientistas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Apoio gradual.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que proposta se liga ao ceticismo sobre um critério único?",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusar toda teoria científica"
+            },
+            {
+              "id": "b",
+              "text": "avaliar as teorias caso a caso"
+            },
+            {
+              "id": "c",
+              "text": "tornar toda afirmação igualmente boa"
+            },
+            {
+              "id": "d",
+              "text": "voltar à verificação conclusiva"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Laudan.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

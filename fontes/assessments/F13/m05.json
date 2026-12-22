@@ -181,6 +181,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é adequação empírica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ser a teoria mais simples da época"
+            },
+            {
+              "id": "b",
+              "text": "ser aceita pela maioria dos cientistas"
+            },
+            {
+              "id": "c",
+              "text": "ser verdadeira em tudo o que afirma, inclusive sobre o que não se vê"
+            },
+            {
+              "id": "d",
+              "text": "dizer a verdade sobre o que é observável"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Van Fraassen.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta o microscópio levanta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se os microscópios existem de fato"
+            },
+            {
+              "id": "b",
+              "text": "se há teorias sem nenhum termo"
+            },
+            {
+              "id": "c",
+              "text": "se a ciência visa qualquer coisa"
+            },
+            {
+              "id": "d",
+              "text": "onde passa a fronteira do observável"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Fronteira contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -364,6 +436,78 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f13.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Laudan examina para atacar o realismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "teorias atuais sem passado histórico"
+            },
+            {
+              "id": "b",
+              "text": "teorias que nunca tiveram êxito algum"
+            },
+            {
+              "id": "c",
+              "text": "teorias sem nenhum termo teórico"
+            },
+            {
+              "id": "d",
+              "text": "teorias bem-sucedidas cujos termos não se referiam"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Indução pessimista.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que motivo Hacking dá para crer em entidades?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque são vistas a olho nu sempre"
+            },
+            {
+              "id": "b",
+              "text": "podemos usá-las para agir sobre outras coisas"
+            },
+            {
+              "id": "c",
+              "text": "porque o êxito preditivo é um milagre"
+            },
+            {
+              "id": "d",
+              "text": "porque as teorias que se fazem sobre elas nunca chegam a mudar"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Intervir.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
