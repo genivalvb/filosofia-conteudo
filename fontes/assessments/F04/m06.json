@@ -166,6 +166,78 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m06.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Kant pergunta por juízos sintéticos a priori?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensam todo sujeito que conhece"
+            },
+            {
+              "id": "b",
+              "text": "ampliam o conhecimento sem depender da experiência"
+            },
+            {
+              "id": "c",
+              "text": "são os juízos que apenas repetem no predicado o conceito do sujeito"
+            },
+            {
+              "id": "d",
+              "text": "vêm sempre da observação dos corpos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Acrescentam e são necessários.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a inversão copernicana pretende explicar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "como a Terra gira ao redor do Sol segundo os cálculos dos astrônomos"
+            },
+            {
+              "id": "b",
+              "text": "como podemos saber a priori algo dos objetos"
+            },
+            {
+              "id": "c",
+              "text": "por que Hume negou toda causalidade"
+            },
+            {
+              "id": "d",
+              "text": "como as coisas em si nos criam as ideias"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Conhecemos a priori o que pomos nelas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -308,6 +380,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que separa a leitura dos «dois mundos» da dos «dois aspectos»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se Kant escreveu ou não os *Prolegômenos*"
+            },
+            {
+              "id": "b",
+              "text": "se a geometria é a priori ou a posteriori"
+            },
+            {
+              "id": "c",
+              "text": "se há dois conjuntos de objetos ou um visto de dois modos"
+            },
+            {
+              "id": "d",
+              "text": "se o espaço é uma coisa em si ou um conceito empírico"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A controvérsia é viva.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a geometria vale a priori para tudo o que nos aparece?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os objetos nos ensinam a geometria um a um"
+            },
+            {
+              "id": "b",
+              "text": "o espaço é forma da nossa intuição sensível"
+            },
+            {
+              "id": "c",
+              "text": "a aritmética deriva do hábito repetido"
+            },
+            {
+              "id": "d",
+              "text": "o espaço é uma coisa em si, que se mede por fora de qualquer sujeito"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A forma precede o que nela aparece.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -475,6 +619,78 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m06.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a casa e o barco são contrastados?",
+          "options": [
+            {
+              "id": "a",
+              "text": "num há coisa em si, no outro só fenômeno"
+            },
+            {
+              "id": "b",
+              "text": "num a ordem das percepções é livre, no outro não"
+            },
+            {
+              "id": "c",
+              "text": "num vale a experiência, no outro a razão pura"
+            },
+            {
+              "id": "d",
+              "text": "num há causas em ação e no outro não há nenhuma sucessão de eventos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O barco mostra a sucessão objetiva.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a objeção de circularidade que se pode fazer ao argumento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "assume que o rio corre em sentido contrário"
+            },
+            {
+              "id": "b",
+              "text": "define a casa como um evento que se move"
+            },
+            {
+              "id": "c",
+              "text": "assume a objetividade que o cético poderia negar"
+            },
+            {
+              "id": "d",
+              "text": "nega a experiência que pretende explicar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o ponto debatido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -617,6 +833,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m06.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que nas antinomias matemáticas tese e antítese são falsas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma delas é a negação lógica da liberdade"
+            },
+            {
+              "id": "b",
+              "text": "tratam o mundo como um todo dado que não é"
+            },
+            {
+              "id": "c",
+              "text": "falam de coisas em si que a razão conhece com inteira certeza"
+            },
+            {
+              "id": "d",
+              "text": "cada uma se refere a um sentido diferente"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Os dois lados partem do mesmo erro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a solução da terceira antinomia deixa em aberto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a liberdade é provada por experimento"
+            },
+            {
+              "id": "b",
+              "text": "o mundo tem um começo comprovado no tempo"
+            },
+            {
+              "id": "c",
+              "text": "pensar a liberdade não é conhecê-la como fato"
+            },
+            {
+              "id": "d",
+              "text": "a causalidade natural deixa de valer nos fenômenos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Abre espaço sem provar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

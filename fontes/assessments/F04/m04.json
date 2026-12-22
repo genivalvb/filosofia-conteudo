@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m04.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual condição torna aceitável uma hipótese, para Du Châtelet?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ser demonstrada inteiramente antes de qualquer experimento ser feito"
+            },
+            {
+              "id": "b",
+              "text": "dispensar para sempre a razão suficiente"
+            },
+            {
+              "id": "c",
+              "text": "poder ser confrontada com observações e abandonada"
+            },
+            {
+              "id": "d",
+              "text": "ter sido proposta por um autor antigo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Hipótese que não se arrisca não descobre causas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que muda quando se lê Du Châtelet por direito próprio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nega-se que tenha conhecido Voltaire"
+            },
+            {
+              "id": "b",
+              "text": "conclui-se que não traduziu nada"
+            },
+            {
+              "id": "c",
+              "text": "passa-se a avaliar suas teses, não só sua relação"
+            },
+            {
+              "id": "d",
+              "text": "deixa-se de ler sua física por ser de mulher"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o que a pesquisa recente faz.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m04.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem o caráter hipotético do estado de natureza?",
+          "options": [
+            {
+              "id": "a",
+              "text": "separar o que é próprio do humano do que a sociedade fez"
+            },
+            {
+              "id": "b",
+              "text": "provar que a força física é desigualdade moral"
+            },
+            {
+              "id": "c",
+              "text": "recomendar o retorno de todos às florestas"
+            },
+            {
+              "id": "d",
+              "text": "datar com precisão o momento em que foi erguida a primeira cerca da história"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Não é crônica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a perfectibilidade é ambivalente no *Discurso*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "permite progresso e também os males da comparação"
+            },
+            {
+              "id": "b",
+              "text": "faz da piedade um produto do cercamento"
+            },
+            {
+              "id": "c",
+              "text": "torna iguais o amor de si e o amor-próprio"
+            },
+            {
+              "id": "d",
+              "text": "impede o ser humano de aprender qualquer coisa que já não soubesse"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A capacidade que aperfeiçoa também corrompe.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -450,6 +594,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m04.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a vontade geral não é a soma das vontades particulares?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela é o voto da maioria em qualquer matéria"
+            },
+            {
+              "id": "b",
+              "text": "ela visa o bem comum, e a soma guarda interesses privados"
+            },
+            {
+              "id": "c",
+              "text": "ela é a vontade de um só legislador"
+            },
+            {
+              "id": "d",
+              "text": "ela é a força comum usada contra os cidadãos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Conta o objeto, não só o número.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a razão dada para que a soberania não se aliene?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem a cede deixa de ser o povo soberano"
+            },
+            {
+              "id": "b",
+              "text": "a soberania é divisível entre os poderes"
+            },
+            {
+              "id": "c",
+              "text": "o povo não pode reunir-se para votar leis"
+            },
+            {
+              "id": "d",
+              "text": "os deputados são mais sábios que o povo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A vontade não se representa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual leitura favorável pode ser dada ao «forçado a ser livre»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a liberdade é fazer só o que se quer"
+            },
+            {
+              "id": "b",
+              "text": "a lei protege cada um contra depender de outra pessoa"
+            },
+            {
+              "id": "c",
+              "text": "a força justifica qualquer ordem que o governante decida dar aos súditos"
+            },
+            {
+              "id": "d",
+              "text": "quem discorda perde toda cidadania para sempre"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A outra leitura vê germe autoritário.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -566,6 +818,78 @@
           "neutralityChecked": true,
           "sequence": 3,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m04.u04.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que, para Wollstonecraft, não há virtude separada para mulheres?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as virtudes são decididas pelos costumes"
+            },
+            {
+              "id": "b",
+              "text": "a virtude depende da razão, comum a homens e mulheres"
+            },
+            {
+              "id": "c",
+              "text": "as mulheres não precisam ser virtuosas, apenas obedientes e agradáveis"
+            },
+            {
+              "id": "d",
+              "text": "a educação nada muda nas capacidades"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Razão comum, virtude comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m04.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que cuidado o alcance social do livro pede ao leitor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "concluir que o argumento vale só para nobres"
+            },
+            {
+              "id": "b",
+              "text": "reconhecer a quem se dirige, sem canonizar nem anacronizar"
+            },
+            {
+              "id": "c",
+              "text": "tratar a obra como escrita no século XXI"
+            },
+            {
+              "id": "d",
+              "text": "ignorar o vocabulário religioso usado pela autora"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Contexto ajuda a ler o alcance.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

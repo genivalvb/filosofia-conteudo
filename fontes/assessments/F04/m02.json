@@ -166,6 +166,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m02.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a dúvida de Descartes é chamada metódica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o estado em que ele vive e do qual não quer sair"
+            },
+            {
+              "id": "b",
+              "text": "é imposta a ele pelos sentidos que sempre o enganam"
+            },
+            {
+              "id": "c",
+              "text": "é uma crença firme de que nada existe de verdade"
+            },
+            {
+              "id": "d",
+              "text": "é adotada de propósito para achar o que resista a ela"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ela é voluntária e tem um fim.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o «eu sou, eu existo» ainda não garante ao fim da segunda meditação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que o eu seja uma coisa que pensa, duvida, entende, quer e também imagina"
+            },
+            {
+              "id": "b",
+              "text": "que existam corpos e que as outras ideias sejam verdadeiras"
+            },
+            {
+              "id": "c",
+              "text": "que a proposição seja verdadeira sempre que concebida"
+            },
+            {
+              "id": "d",
+              "text": "que o engano suponha alguém que seja enganado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A certeza é sobre o pensar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o problema apontado por Arnauld?",
+          "options": [
+            {
+              "id": "a",
+              "text": "provar Deus pela regra e garantir a regra por Deus"
+            },
+            {
+              "id": "b",
+              "text": "provar a existência dos corpos a partir da própria extensão da mente"
+            },
+            {
+              "id": "c",
+              "text": "aceitar como clara uma ideia obscura de triângulo"
+            },
+            {
+              "id": "d",
+              "text": "duvidar dos sentidos sem nunca dormir"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o «círculo cartesiano».",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -333,6 +441,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m02.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Elisabeth pensa que o movimento do corpo põe problema para a alma sem extensão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a extensão é um atributo do pensamento"
+            },
+            {
+              "id": "b",
+              "text": "mover é próprio apenas das almas separadas"
+            },
+            {
+              "id": "c",
+              "text": "mover parece exigir impulso, contato e extensão"
+            },
+            {
+              "id": "d",
+              "text": "a alma não pensa quando o corpo se move"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem contato, como a alma empurraria o corpo?",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual premissa permite a Descartes passar de «concebo separados» a «são distintos»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os sentidos nunca enganam sobre o que é corporal"
+            },
+            {
+              "id": "b",
+              "text": "o que é extenso pensa e o que pensa é extenso"
+            },
+            {
+              "id": "c",
+              "text": "Deus pode produzir separado o que concebo distintamente"
+            },
+            {
+              "id": "d",
+              "text": "tudo o que imagino com vivacidade existe de fato fora de mim e em mim"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem ela, conceber não bastaria.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a correspondência mostra sobre Elisabeth?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que Descartes escreveu as cartas dela"
+            },
+            {
+              "id": "b",
+              "text": "que foi interlocutora filosófica, e não só destinatária"
+            },
+            {
+              "id": "c",
+              "text": "que repetiu sem exame e sem reservas todas as teses defendidas por Descartes"
+            },
+            {
+              "id": "d",
+              "text": "que se recusou a discutir questões de metafísica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ela faz uma objeção que ele não resolve a contento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -475,6 +691,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa dizer que os indivíduos são modos, e não substâncias?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são aparências que não existem de modo algum"
+            },
+            {
+              "id": "b",
+              "text": "existem em Deus e se concebem por ele, sem subsistir sozinhos"
+            },
+            {
+              "id": "c",
+              "text": "são atributos que constituem a essência divina"
+            },
+            {
+              "id": "d",
+              "text": "são substâncias menores criadas fora de Deus"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Modo é afecção da substância.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que se discute se a fórmula *Deus sive Natura* significa panteísmo ou ateísmo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a expressão não aparece em nenhum dos textos que Spinoza escreveu"
+            },
+            {
+              "id": "b",
+              "text": "porque os modos são maiores que a substância"
+            },
+            {
+              "id": "c",
+              "text": "porque Spinoza negou que Deus exista na parte I"
+            },
+            {
+              "id": "d",
+              "text": "o sentido depende de como se entende «Natureza» no sistema"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A disputa é antiga.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -617,6 +905,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m02.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando, para Spinoza, somos ativos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando agimos sem que nenhuma causa, interna ou externa, nos determine"
+            },
+            {
+              "id": "b",
+              "text": "quando evitamos sentir alegria ou tristeza"
+            },
+            {
+              "id": "c",
+              "text": "quando obedecemos à vontade livre do corpo"
+            },
+            {
+              "id": "d",
+              "text": "quando entendemos adequadamente a causa do que sentimos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Passivos quando a causa adequada não somos nós.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se não há vontade livre sem causa, em que consiste ampliar a liberdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "em formar ideias claras dos afetos e agir pela própria natureza"
+            },
+            {
+              "id": "b",
+              "text": "em suprimir o desejo de perseverar no próprio ser"
+            },
+            {
+              "id": "c",
+              "text": "em tratar os afetos como inexplicáveis"
+            },
+            {
+              "id": "d",
+              "text": "em escolher contra toda necessidade da natureza"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Liberdade não é ausência de causa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -759,6 +1119,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m02.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se as mônadas não interagem, como o que ocorre numa corresponde ao que ocorre noutra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "por janelas pelas quais trocam suas percepções"
+            },
+            {
+              "id": "b",
+              "text": "por acaso, sem nenhuma razão que o explique"
+            },
+            {
+              "id": "c",
+              "text": "por uma harmonia estabelecida de antemão por Deus"
+            },
+            {
+              "id": "d",
+              "text": "por choques diretos e constantes entre as partes que compõem cada uma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o preço: uma ordem global como premissa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual objeção se pode fazer à solução de Leibniz em relação ao problema de Elisabeth?",
+          "options": [
+            {
+              "id": "a",
+              "text": "evita a interação, mas pede uma ordem total como premissa"
+            },
+            {
+              "id": "b",
+              "text": "nega que exista qualquer percepção nas mônadas"
+            },
+            {
+              "id": "c",
+              "text": "reintroduz o contato físico entre a alma e o corpo como causa do movimento"
+            },
+            {
+              "id": "d",
+              "text": "afirma que a mente é extensa como o corpo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A dificuldade muda de lugar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -901,6 +1333,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m02.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a razão suficiente da série contingente deve estar fora dela?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o necessário é o último elo temporal da mesma série"
+            },
+            {
+              "id": "b",
+              "text": "o princípio de contradição já explica cada fato"
+            },
+            {
+              "id": "c",
+              "text": "as coisas contingentes não têm nenhuma causa"
+            },
+            {
+              "id": "d",
+              "text": "nada dentro da série explica por que a própria série é assim"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cada elo pede outro; o conjunto pede um ser necessário.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m02.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a sátira de Voltaire não basta como refutação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a obra é posterior à morte de Leibniz e, só por isso, o que ela diz é falso"
+            },
+            {
+              "id": "b",
+              "text": "a sátira prova logicamente o contrário da tese"
+            },
+            {
+              "id": "c",
+              "text": "ridicularizar uma atitude não mostra falha nas premissas"
+            },
+            {
+              "id": "d",
+              "text": "Leibniz nunca falou em mundos possíveis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Refutar exige atacar o argumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

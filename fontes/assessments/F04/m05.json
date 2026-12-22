@@ -166,6 +166,78 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O relato dos bambus do pátio serve para ilustrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a botânica é o centro do ensino confuciano e o caminho de toda sabedoria"
+            },
+            {
+              "id": "b",
+              "text": "o princípio das coisas está apenas nas plantas"
+            },
+            {
+              "id": "c",
+              "text": "buscar o princípio fora, coisa por coisa, não era o caminho"
+            },
+            {
+              "id": "d",
+              "text": "Wang recusava qualquer estudo dos textos antigos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O relato é tradicional e marca a virada.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se conhecer e agir são um só, o que dizer de quem afirma saber a piedade filial sem praticá-la?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que ainda não a conhece de verdade"
+            },
+            {
+              "id": "b",
+              "text": "que o saber não tem relação com a conduta"
+            },
+            {
+              "id": "c",
+              "text": "que a piedade é só um nome herdado"
+            },
+            {
+              "id": "d",
+              "text": "que a conhece, mas prefere não agir"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O saber pleno já é agir.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -308,6 +380,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa dizer que a existência se dá em graus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a essência é mais real do que a existência"
+            },
+            {
+              "id": "b",
+              "text": "há muitas existências separadas, sem nenhuma relação de grau entre si"
+            },
+            {
+              "id": "c",
+              "text": "os graus são invenção dos nomes da língua"
+            },
+            {
+              "id": "d",
+              "text": "é uma só e mais ou menos intensa, como a luz"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o *tashkīk*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A primazia da existência sustenta que as essências são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "as únicas realidades fora da mente"
+            },
+            {
+              "id": "b",
+              "text": "substâncias separadas que movem os corpos"
+            },
+            {
+              "id": "c",
+              "text": "o que existe primeiro e recebe a existência"
+            },
+            {
+              "id": "d",
+              "text": "o que a mente abstrai dos modos de ser"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O real é a existência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -450,6 +594,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que consequência tem a disputa de autoria sobre o lugar do texto na história africana?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a autoria decide se os argumentos são válidos"
+            },
+            {
+              "id": "b",
+              "text": "a disputa prova que o texto nada argumenta"
+            },
+            {
+              "id": "c",
+              "text": "o texto passa a ser um tratado europeu sem dúvida"
+            },
+            {
+              "id": "d",
+              "text": "o mérito dos argumentos e a posição histórica se separam"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "São questões distintas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como o narrador julga preceitos que contrariem a ordem da criação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "confia na autoridade do mestre mais antigo"
+            },
+            {
+              "id": "b",
+              "text": "suspende o juízo sobre toda e qualquer crença"
+            },
+            {
+              "id": "c",
+              "text": "recusa-os, apoiado na razão dada pelo Criador"
+            },
+            {
+              "id": "d",
+              "text": "aceita-os porque vêm de uma revelação"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o critério proposto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -581,6 +797,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como Sor Juana liga as ciências profanas à teologia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são proibidas a quem vive em convento"
+            },
+            {
+              "id": "b",
+              "text": "sem elas não se compreende bem a Escritura"
+            },
+            {
+              "id": "c",
+              "text": "são inúteis e até perigosas para quem se dedica a estudar a Escritura"
+            },
+            {
+              "id": "d",
+              "text": "substituem a teologia por completo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ela lista lógica, história, música e física.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que se pode ler a linguagem de obediência como estratégia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela foi escrita pelo próprio bispo de Puebla"
+            },
+            {
+              "id": "b",
+              "text": "ela não aparece em nenhum trecho da carta"
+            },
+            {
+              "id": "c",
+              "text": "ela prova que Sor Juana desistiu de tudo desde o início"
+            },
+            {
+              "id": "d",
+              "text": "ela convive com argumentos pelo direito de saber"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Humildade e argumento andam juntos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -723,6 +1011,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem o exemplo da criança à beira do poço?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostrar uma reação que já liga o eu ao outro"
+            },
+            {
+              "id": "b",
+              "text": "mostrar que o sentimento é sempre egoísta"
+            },
+            {
+              "id": "c",
+              "text": "provar que só os pais sentem compaixão diante de uma criança em perigo"
+            },
+            {
+              "id": "d",
+              "text": "ensinar a construir poços com segurança"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o ponto de partida vindo de Mêncio.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que problema a admissão de graus no cuidado levanta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostrar que não há um só corpo algum"
+            },
+            {
+              "id": "b",
+              "text": "provar que as pedras sentem mais que crianças"
+            },
+            {
+              "id": "c",
+              "text": "justificar as diferenças dentro de um só corpo"
+            },
+            {
+              "id": "d",
+              "text": "negar que exista qualquer reação à dor"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A unidade não apaga a ordem, mas é preciso explicá-la.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -865,6 +1225,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a alma «corpórea na origem» tem de diferente da alma de Ibn Sīnā?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é uma substância unida de fora ao corpo"
+            },
+            {
+              "id": "b",
+              "text": "forma-se no processo da matéria antes de ser imaterial"
+            },
+            {
+              "id": "c",
+              "text": "é imaterial desde o primeiro instante em que começa a existir no corpo"
+            },
+            {
+              "id": "d",
+              "text": "nunca se torna espiritual em nenhum grau"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O movimento substancial o permite.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta a união do inteligente e do inteligido abre?",
+          "options": [
+            {
+              "id": "a",
+              "text": "como alguém segue o mesmo se muda ao conhecer"
+            },
+            {
+              "id": "b",
+              "text": "como o homem suspenso vê sem os olhos"
+            },
+            {
+              "id": "c",
+              "text": "como a matéria fica imóvel ao pensar"
+            },
+            {
+              "id": "d",
+              "text": "como se imprime uma figura num sujeito que continua exatamente o mesmo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Identidade e transformação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1007,6 +1439,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u07.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que a segunda *Hatata* se diferencia da primeira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "foi escrita em uma língua europeia"
+            },
+            {
+              "id": "b",
+              "text": "nega o uso da razão na conduta diária"
+            },
+            {
+              "id": "c",
+              "text": "dá mais atenção ao ensino sobre como viver"
+            },
+            {
+              "id": "d",
+              "text": "trata somente de revelações rivais"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O critério se aplica à conduta.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u07.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual pergunta crítica cabe ao critério de razão aplicado à vida diária?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a ordem da criação inclui o trabalho"
+            },
+            {
+              "id": "b",
+              "text": "se ele pode ser escrito e ensinado apenas na língua ge'ez clássica"
+            },
+            {
+              "id": "c",
+              "text": "o que ele decide e o que deixa ao costume"
+            },
+            {
+              "id": "d",
+              "text": "quantos discípulos o primeiro autor teve"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Um critério de crenças talvez não baste.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1138,6 +1642,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m05.u08.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a alma, no poema, tenta subir passo a passo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a apreensão de tudo de uma vez a ofuscou"
+            },
+            {
+              "id": "b",
+              "text": "porque o corpo acorda antes que o sonho tenha começado de verdade"
+            },
+            {
+              "id": "c",
+              "text": "porque já conhece o todo por categorias"
+            },
+            {
+              "id": "d",
+              "text": "porque Faetonte lhe ensinou o caminho"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A via ordenada segue a via intuitiva frustrada.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u08.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a figura de Faetonte é ambígua no poema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "encerra a questão antes de o corpo despertar"
+            },
+            {
+              "id": "b",
+              "text": "mostra que o desejo de saber nunca existe"
+            },
+            {
+              "id": "c",
+              "text": "prova que a tentativa gradual teve êxito"
+            },
+            {
+              "id": "d",
+              "text": "assusta pelo risco e atrai pela ousadia de saber"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A queda e a coragem andam juntas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

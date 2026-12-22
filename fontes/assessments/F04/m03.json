@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a falta de assentimento universal pesa contra princípios inatos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o papel em branco já contém todas as ideias"
+            },
+            {
+              "id": "b",
+              "text": "se estivessem gravados, crianças e povos os reconheceriam"
+            },
+            {
+              "id": "c",
+              "text": "porque só as crianças conhecem os princípios gravados"
+            },
+            {
+              "id": "d",
+              "text": "porque tudo o que é aceito por todos é necessariamente falso e enganoso"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o argumento contra o inatismo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que diferença Locke faz entre a solidez e a cor nos corpos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ambas são ilusões produzidas pela reflexão"
+            },
+            {
+              "id": "b",
+              "text": "a primeira está no corpo como a ideia; a segunda é um poder"
+            },
+            {
+              "id": "c",
+              "text": "a cor está no corpo e a solidez só existe na mente"
+            },
+            {
+              "id": "d",
+              "text": "as duas se conhecem apenas pelo raciocínio puro"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "As primárias se assemelham às ideias; as secundárias, não.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o estado de natureza de Locke não é licença?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nele existe um governo que pune quem erra"
+            },
+            {
+              "id": "b",
+              "text": "porque a terra pertence a um só soberano"
+            },
+            {
+              "id": "c",
+              "text": "porque ninguém é livre antes de instituir a sociedade"
+            },
+            {
+              "id": "d",
+              "text": "há uma lei natural que proíbe prejudicar os outros"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Liberdade sob lei, não arbítrio.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que problema a introdução do dinheiro levanta para as condições de apropriação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "acaba com toda desigualdade entre pessoas"
+            },
+            {
+              "id": "b",
+              "text": "torna impossível misturar trabalho com coisas"
+            },
+            {
+              "id": "c",
+              "text": "obriga a devolver a terra ao estado comum"
+            },
+            {
+              "id": "d",
+              "text": "permite acumular sem que o bem se estrague"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O limite do desperdício deixa de conter a acumulação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual passagem resume o argumento de Astell em favor da educação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a razão não se desenvolve por nenhum ensino"
+            },
+            {
+              "id": "b",
+              "text": "quem nasce mulher deve obedecer sem estudar"
+            },
+            {
+              "id": "c",
+              "text": "apenas os homens têm dever de aprender"
+            },
+            {
+              "id": "d",
+              "text": "quem tem alma racional deve cultivá-la"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Se há alma racional, há dever.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta sobre nascer livre ou escravas serve a Astell para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostrar que o contrato político não se estende ao casamento"
+            },
+            {
+              "id": "b",
+              "text": "negar que Locke tenha escrito sobre governo"
+            },
+            {
+              "id": "c",
+              "text": "defender que também todos os homens deveriam nascer escravos de alguém"
+            },
+            {
+              "id": "d",
+              "text": "recusar o uso da razão nas mulheres casadas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A assimetria é o alvo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -592,6 +808,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m03.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Berkeley considera sem sentido a matéria que sustenta qualidades?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque as ideias da mente são, elas mesmas, feitas de matéria sutil"
+            },
+            {
+              "id": "b",
+              "text": "não percebe e não pode assemelhar-se a nenhuma ideia"
+            },
+            {
+              "id": "c",
+              "text": "porque só as qualidades primárias existem"
+            },
+            {
+              "id": "d",
+              "text": "porque a matéria é a causa de todo espírito"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Uma ideia só se assemelha a outra ideia.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como o argumento de Berkeley contra a distinção primárias/secundárias procede?",
+          "options": [
+            {
+              "id": "a",
+              "text": "figura e extensão também variam com quem percebe"
+            },
+            {
+              "id": "b",
+              "text": "a matéria é conhecida pela anedota da pedra"
+            },
+            {
+              "id": "c",
+              "text": "cores e sons existem fora de qualquer mente"
+            },
+            {
+              "id": "d",
+              "text": "apenas as qualidades secundárias são ideias"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O que vale para uma vale para a outra.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeção ainda se pode fazer a Berkeley sem a anedota da pedra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "por que Deus não percebe coisa alguma"
+            },
+            {
+              "id": "b",
+              "text": "por que as ideias são todas fracas"
+            },
+            {
+              "id": "c",
+              "text": "por que as pedras parecem duras ao pé de quem resolve chutá-las"
+            },
+            {
+              "id": "d",
+              "text": "como as coisas persistem quando ninguém as percebe"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A permanência dos objetos é a questão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -759,6 +1083,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m03.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o teste que o princípio da cópia permite fazer a um termo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "contar quantas vezes o termo se repete"
+            },
+            {
+              "id": "b",
+              "text": "perguntar se todos os povos o usam"
+            },
+            {
+              "id": "c",
+              "text": "procurar a impressão de que a ideia derivaria"
+            },
+            {
+              "id": "d",
+              "text": "verificar se o termo existe em latim e também em inglês corrente"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem impressão, convém suspeitar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "De onde vem a impressão que origina a ideia de necessidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "da determinação da mente a passar de um evento ao outro"
+            },
+            {
+              "id": "b",
+              "text": "de um raciocínio demonstrativo sobre a matéria"
+            },
+            {
+              "id": "c",
+              "text": "de um poder visível nos corpos que se chocam"
+            },
+            {
+              "id": "d",
+              "text": "de uma ideia inata posta antes da experiência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o hábito sentido por dentro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue a leitura do «novo Hume»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a repetição prova um poder que liga os eventos"
+            },
+            {
+              "id": "b",
+              "text": "há causas, mas não as conhecemos"
+            },
+            {
+              "id": "c",
+              "text": "não há causas em parte alguma da natureza"
+            },
+            {
+              "id": "d",
+              "text": "as causas são conhecidas por demonstração"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A disputa segue aberta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -901,6 +1333,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f04.m03.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que se procura em vão, segundo Hume, ao olhar para dentro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um eu apartado de qualquer percepção"
+            },
+            {
+              "id": "b",
+              "text": "uma ideia copiada de uma impressão"
+            },
+            {
+              "id": "c",
+              "text": "um hábito formado pela repetição"
+            },
+            {
+              "id": "d",
+              "text": "alguma percepção particular de calor"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sempre se tropeça em percepções.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m03.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que comparar o feixe de percepções ao não-eu budista pede cuidado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as duas análises afirmam um eu permanente por trás das percepções"
+            },
+            {
+              "id": "b",
+              "text": "a doutrina budista trata só de matéria"
+            },
+            {
+              "id": "c",
+              "text": "os fins das duas análises são diferentes"
+            },
+            {
+              "id": "d",
+              "text": "Hume escreveu o texto budista que lemos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A semelhança não iguala os projetos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
