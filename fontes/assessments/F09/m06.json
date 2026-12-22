@@ -351,15 +351,15 @@
           "options": [
             {
               "id": "a",
-              "text": "se Nāgārjuna escreveu em sânscrito"
+              "text": "se o texto aceita a originação dependente"
             },
             {
               "id": "b",
-              "text": "se há capítulos numerados na obra"
+              "text": "se o capítulo 24 distingue duas verdades"
             },
             {
               "id": "c",
-              "text": "se o texto foi escrito em verso"
+              "text": "se o texto responde a algum adversário"
             },
             {
               "id": "d",
@@ -552,11 +552,11 @@
           "options": [
             {
               "id": "a",
-              "text": "escolher a mais antiga como correta"
+              "text": "traduzir todos os termos para um só vocabulário"
             },
             {
               "id": "b",
-              "text": "afirmar que todas dizem a mesma coisa"
+              "text": "partir da tradição mais conhecida como padrão"
             },
             {
               "id": "c",
@@ -564,7 +564,7 @@
             },
             {
               "id": "d",
-              "text": "rejeitar qualquer comparação por princípio"
+              "text": "tomar as palavras parecidas como o mesmo conceito"
             }
           ],
           "answerKey": [
@@ -734,9 +734,9 @@
         {
           "id": "q.f09.m06.u04.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A diferença entre os sentidos de «independência» permite que ambas as teses sejam compatíveis em parte.",
-          "answerKey": true,
-          "explanationMarkdown": "Algo pode não estar em um sujeito e ainda depender de condições.",
+          "promptMarkdown": "«Não estar em um sujeito», critério das *Categorias*, é o mesmo que «não depender de condições».",
+          "answerKey": false,
+          "explanationMarkdown": "O primeiro critério diz respeito à relação com um sujeito; algo pode satisfazê-lo e ainda ter causas. Se isso torna as duas teses compatíveis é discutível.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -754,15 +754,15 @@
           "options": [
             {
               "id": "a",
-              "text": "um deles não usa argumentos"
+              "text": "um deles trata só de ética, e não do que há"
             },
             {
               "id": "b",
-              "text": "ambos foram escritos na mesma língua"
+              "text": "ambos usam o mesmo termo em sentidos iguais"
             },
             {
               "id": "c",
-              "text": "nenhum deles trata de dependência"
+              "text": "só um deles admite algum tipo de dependência"
             },
             {
               "id": "d",

@@ -20,7 +20,7 @@ A recusa é da **causalidade com essências**, não da experiência de que há d
 O procedimento é mostrar que cada alternativa do adversário tem consequências que ele não aceita.
 """,
 [("svabhava","Essência própria (svabhāva)","Natureza independente de condições."),
- ("tetralema","Tetralema","As quatro alternativas: de si, de outro, de ambos, sem causa.")],
+ ("tetralema","Tetralema","Esquema de quatro alternativas (é; não é; é e não é; nem é nem não é). No capítulo 1, aplica-se à origem: de si, de outro, de ambos, sem causa.")],
 "- Se o broto já estivesse na semente, nada novo surgiria; se fosse inteiramente outro, a semente não importaria.",
 ["Uma coisa dependente pode ter essência?","Refutar quatro opções prova qual tese?"],
 ["ref.nagarjuna.mmk.1"],["ref.aristoteles.fisica.2","ref.hume.investigacao.7"],"ref.sep.nagarjuna.sel",
@@ -56,7 +56,7 @@ Há disputa entre escolas tibetanas e leitores modernos sobre como entender a ve
  ("duas-verdades","Duas verdades","A verdade convencional e a última.")],
 "- A carroça é nomeada em dependência das partes: não é nada em si, e nem por isso nada faz.",
 ["Vacuidade é o mesmo que nada?","A doutrina se aplica a si mesma?"],
-["ref.nagarjuna.mmk.24"],["ref.nagarjuna.mmk.15","ref.milindapanha.2-1-1"],"ref.sep.nagarjuna.sel",
+["ref.nagarjuna.mmk.24","ref.nagarjuna.mmk.15"],["ref.milindapanha.2-1-1"],"ref.sep.nagarjuna.sel",
 [("Vazio quer dizer o quê?","Dependente, sem essência própria."),("As duas verdades?","Convencional e última.")],
 "Leia o capítulo 24 e o capítulo 15.",
 ("SUMMARY","Reconstruir o diálogo","- Resuma a objeção do adversário e a inversão feita na resposta.",["c03","c08"]),
@@ -73,6 +73,8 @@ r"""
 
 O *Daodejing* diz que o *dao* que pode ser dito não é o *dao* constante, e relaciona o **haver** (*you*) e o **não haver** (*wu*): as dez mil coisas nascem do haver, e o haver, do não haver (capítulo 40).
 
+A atribuição a Laozi é tradicional; a autoria e a datação da obra são debatidas, e há versões manuscritas com variantes, inclusive no capítulo 40.
+
 ### Wang Bi
 
 Wang Bi (século III) interpreta o *wu* como a **base** de que as coisas dependem: o que dá função ao ter forma não é, ele mesmo, uma forma entre as coisas. No capítulo 11, o vazio do cubo da roda é o que a faz útil.
@@ -85,7 +87,7 @@ Traduzir *wu* por «nada» ou «não-ser» pode importar o vocabulário grego. A
  ("dao","Dao","Caminho; o que, no texto, não cabe em definição fixa.")],
 "- O vaso é útil pelo vazio que guarda; a parede é o que o delimita.",
 ["O não haver é uma coisa?","Que se perde ao traduzir por «não-ser»?"],
-["ref.daodejing.sel","ref.wangbi.laozi.1-40"],["ref.zhuangzi.1-2"],"ref.sep.daoismo.sel",
+["ref.daodejing.1-11-40","ref.wangbi.laozi.1-40"],["ref.zhuangzi.1-2"],"ref.sep.daoismo.sel",
 [("Capítulo 40?","O haver nasce do não haver."),("Wang Bi lê wu como?","Base de que as coisas dependem.")],
 "Leia os capítulos 1, 11 e 40 do Daodejing e o comentário de Wang Bi aos capítulos 1 e 40.",
 ("COMPARISON","Comparar vocabulários","- Compare «não haver» com o não-ser de um texto grego e diga onde a comparação falha.",["c07","c02"]),
@@ -125,7 +127,7 @@ Comparar pede dizer qual sentido de «independência» está em jogo: não depen
 [S("A comparação deve começar por:",["uma pergunta comum e um critério declarado","uma tradução palavra por palavra","a escolha da posição vencedora","a data de composição das obras"],"Sem pergunta comum, comparam-se coisas diferentes.","c07","CRITICAL_ANALYSIS"),
  S("A independência da substância, nas *Categorias*, é sobretudo:",["não estar em um sujeito nem ser dita dele","não ter causa nenhuma no mundo","não sofrer qualquer mudança","ser anterior a todo o universo"],"É independência quanto ao sujeito, não quanto a causas.","c03","INTERPRETATION"),
  S("Para Nāgārjuna, o que depende de condições:",["não tem essência própria","é a única essência verdadeira","não pode ser nomeado de modo algum","é por isso uma substância primeira"],"A dependência exclui o ser por si.","c04","ARGUMENTATION"),
- V("A diferença entre os sentidos de «independência» permite que ambas as teses sejam compatíveis em parte.",True,"Algo pode não estar em um sujeito e ainda depender de condições.","c05","ARGUMENTATION"),
+ V("«Não estar em um sujeito», critério das *Categorias*, é o mesmo que «não depender de condições».",False,"O primeiro critério diz respeito à relação com um sujeito; algo pode satisfazê-lo e ainda ter causas. Se isso torna as duas teses compatíveis é discutível.","c05","ARGUMENTATION"),
  S("Um limite da comparação é que:",["os textos têm projetos e fins distintos","ambos foram escritos na mesma língua","nenhum deles trata de dependência","um deles não usa argumentos"],"Os objetivos de cada obra mudam o sentido das teses.","c13","CRITICAL_ANALYSIS"),
  D("AUTHOR_COMPARISON","Há algo independente? Compare as duas respostas por um critério declarado.",["Pergunta comum.","Critério.","Fidelidade às duas.","Limite."],"rub.comparacao",["c07","c13"])])
 module(6,"Vacuidade (Madhyamaka) e metafísica daoísta","Dependência sem essência, e haver e não haver.",[u1,u2,u3,u4])

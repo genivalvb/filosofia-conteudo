@@ -25,14 +25,14 @@ Pode-se perguntar se a matéria, que sustenta tudo, não teria mais direito ao t
  ("categoria","Categoria","Um dos modos gerais de ser e de predicar.")],
 "- «Sócrates é pálido»: a palidez está em Sócrates; Sócrates não está em coisa alguma desse modo.",
 ["Um número é uma substância? Por quê?","O que persiste quando alguém muda de opinião?"],
-["ref.aristoteles.categorias.5"],["ref.aristoteles.metafisica.4-12"],"ref.sep.categorias.sel",
+["ref.aristoteles.categorias.5"],["ref.aristoteles.metafisica.7-1-3"],"ref.sep.categorias.sel",
 [("O que é substância primeira?","O indivíduo: não é dito de um sujeito nem está em um sujeito."),("Por que ela tem primazia?","O restante é dito dela ou existe nela.")],
 "Leia o capítulo 5 das Categorias.",
 ("CONCEPT_STUDY","Classificar exemplos","- Classifique dez termos de um texto seu nas categorias.\n- Marque os dois casos em que você hesitou e diga por quê.",["c04","c08"]),
 [S("Para Aristóteles, nas *Categorias*, a substância primeira é:",["o indivíduo, como este homem","a espécie, como o homem","a qualidade, como o branco","a matéria sem forma alguma"],"A primeira não é dita de um sujeito nem está em um sujeito."),
  S("Na frase «a brancura está na parede», a brancura:",["existe em um sujeito e não sem ele","é uma substância primeira","é a espécie da parede","existe separada de qualquer corpo"],"A qualidade depende de um sujeito que a tenha.","c03","INTERPRETATION"),
  S("Aristóteles sustenta a primazia do indivíduo porque:",["o restante é dito dele ou existe nele","ele é o único que pode ser pensado","ele nunca sofre mudança alguma","ele é mais geral que os gêneros"],"Sem indivíduos, não haveria de que dizer ou onde estar.","c04","ARGUMENTATION"),
- V("Segundo as *Categorias*, a mesma substância individual pode receber qualidades contrárias em momentos diferentes.",True,"É marca da substância persistir e receber contrários.","c04","ARGUMENTATION"),
+ V("Segundo as *Categorias*, as espécies e os gêneros são substâncias primeiras.",False,"São substâncias segundas; primeiras são os indivíduos.","c04","ARGUMENTATION"),
  S("A objeção de que a matéria teria mais direito ao título de substância:",["aponta um problema reaberto na *Metafísica*","mostra que a teoria das categorias é sem sentido","foi formulada apenas por autores modernos","prova que não há indivíduos no mundo"],"O livro VII retoma a questão e dá papel à forma.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","Defenda ou rejeite a tese de que indivíduos têm primazia sobre espécies. Responda a uma objeção.",["Tese clara.","Razão ligada ao texto.","Objeção considerada."],"rub.argumento",["c08","c13"])])
 u2=unit(MOD,2,"Avicena: essência e existência",2,
@@ -44,7 +44,7 @@ Avicena (Ibn Sina), na parte metafísica do *Livro da cura*, distingue a **essê
 
 ### Necessário e possível
 
-O que existe **necessariamente por si** não pode não existir. O **possível por si** pode existir ou não: se existe, é em virtude de uma causa. A cadeia de causas do possível remete, no argumento, a um ser necessário por si.
+O que existe **necessariamente por si** não pode não existir. O **possível por si** pode existir ou não: se existe, é em virtude de uma causa. A cadeia de causas do possível remete, no argumento, a um ser necessário por si. A recusa de uma cadeia infinita de causas é desenvolvida mais adiante na obra.
 
 ### Alcance
 
@@ -58,9 +58,9 @@ Quem afirma que a existência não é uma propriedade (como fará Kant) recusa q
  ("necessario-por-si","Necessário por si","O que não pode não existir sem depender de outro.")],
 "- Posso definir a fênix sem que exista fênix: a definição não garante a existência.",
 ["Existir é uma característica das coisas?","O argumento precisa de uma cadeia de causas? Por quê?"],
-["ref.avicena.ilahiyyat.1-5"],["ref.aristoteles.metafisica.4-12"],"ref.sep.categorias.sel",
+["ref.avicena.ilahiyyat.1-5"],["ref.aristoteles.metafisica.7-1-3"],"ref.sep.avicena-metafisica.sel",
 [("O que distingue essência e existência?","O que algo é e o fato de que é."),("O possível por si existe por quê?","Em virtude de uma causa.")],
-"Leia o capítulo I.5 da Metafísica do Livro da cura.",
+"Leia os capítulos 5 a 7 do livro I da Metafísica do Livro da cura.",
 ("LOGIC_EXERCISE","Reconstruir o argumento","- Escreva o argumento do possível ao necessário em premissas numeradas.\n- Indique a premissa mais disputável.",["c05","c08"]),
 [S("Para Avicena, essência e existência:",["distinguem o que algo é de que algo é","são dois nomes para a mesma noção","valem apenas para objetos matemáticos","opõem a matéria à forma das coisas"],"A definição não informa, por si, se há o definido."),
  S("O que é «possível por si», se existe, existe:",["em virtude de alguma causa","por necessidade interna própria","sem nenhuma explicação disponível","apenas como conceito na mente"],"Por si ele poderia não existir, logo precisa de causa.","c04","ARGUMENTATION"),
@@ -79,7 +79,7 @@ Como negar a existência de Pégaso sem, com isso, falar **de** Pégaso, como se
 
 Em *Sobre o que há*, Quine usa a análise de descrições de Russell: transforma o nome em predicado e parafraseia a frase com variáveis quantificadas. «Pégaso não existe» passa a dizer que nada pegasiza.
 
-A regra resultante é um critério de **compromisso ontológico**: uma teoria se compromete com as entidades que precisam estar entre os valores de suas variáveis para que ela seja verdadeira.
+A regra resultante, resumida no lema «ser é ser o valor de uma variável», é um critério de **compromisso ontológico**: uma teoria se compromete com as entidades que precisam estar entre os valores de suas variáveis para que ela seja verdadeira.
 
 ### O que o critério não decide
 
@@ -93,7 +93,7 @@ Há quem sustente que a paráfrase escolhe o resultado e que perguntas de exist�
  ("paraphrase","Paráfrase","Reescrita que evita compromisso aparente com um nome.")],
 "- «Há um número primo par»: quem afirma isso com os valores incluindo números compromete-se com números, salvo paráfrase.",
 ["Uma paráfrase bem-sucedida elimina a entidade?","Que entidades sua área de estudo exige?"],
-["ref.quine.what.integral"],["ref.russell.problemas.cap9"],"ref.sep.categorias.sel",
+["ref.quine.what.integral"],["ref.russell.problemas.cap9"],"ref.sep.compromisso.sel",
 [("Qual é o critério de Quine?","Ser é ser o valor de uma variável."),("O que o critério não decide?","Qual teoria aceitar.")],
 "Leia Sobre o que há inteiro.",
 ("LOGIC_EXERCISE","Parafrasear compromissos","- Escolha três afirmações de um texto e diga, para cada uma, com que entidades ele se compromete.\n- Tente uma paráfrase que reduza um compromisso.",["c04","c05"]),

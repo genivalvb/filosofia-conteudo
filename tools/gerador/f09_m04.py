@@ -13,7 +13,7 @@ Nutrição, percepção e pensamento são capacidades organizadas em níveis; o 
 
 ### O intelecto
 
-Aristóteles deixa aberta, em termos difíceis, a relação do intelecto com um órgão. Intérpretes antigos, árabes e latinos discordaram sobre se ele é separável.
+Aristóteles deixa aberta, em termos difíceis, a relação do intelecto com um órgão. Intérpretes antigos, árabes e latinos discordaram sobre se ele é separável. A discussão principal está no livro III, fora desta leitura.
 
 ### Uma comparação útil
 
@@ -21,9 +21,9 @@ A posição não é dualista, mas tampouco reduz a alma à matéria: a forma nã
 """,
 [("hilemorfismo","Hilemorfismo","Composição das coisas naturais por matéria e forma."),
  ("atualidade-primeira","Atualidade primeira","A forma que torna um corpo apto a exercer funções vitais.")],
-"- Um olho que não vê por lesão está para o olho vivo como o machado sem fio para o que corta.",
+"- Se o olho fosse um animal, a visão seria a sua alma: um olho que já não pode ver, como um olho de pedra, só se chama olho por homonímia.",
 ["A alma poderia existir sem o corpo?","O que a forma explica que a matéria não explica?"],
-["ref.aristoteles.de-anima.2"],["ref.avicena.nafs.1-1"],"ref.sep.dualismo.sel",
+["ref.aristoteles.de-anima.2-1-4"],["ref.avicena.nafs.1-1"],"ref.sep.dualismo.sel",
 [("Que é a alma, no De anima II?","A forma ou primeira atualidade de um corpo vivo."),("É dualismo?","Não: alma e corpo não são duas coisas justapostas.")],
 "Leia o livro II do De anima, capítulos 1 a 4.",
 ("CONCEPT_STUDY","Explicar com um exemplo novo","- Aplique matéria e forma a um artefato e a um vivente e marque a diferença.",["c04","c08"]),
@@ -31,7 +31,7 @@ A posição não é dualista, mas tampouco reduz a alma à matéria: a forma nã
  S("A comparação da cera e da figura serve para:",["mostrar que a pergunta pela unidade é mal posta","provar que a alma é feita de matéria mole","defender que a alma pode mudar de corpo","ilustrar que a percepção é ilusória"],"Forma e matéria não são duas coisas justapostas.","c04","ARGUMENTATION"),
  S("A posição de Aristóteles quanto ao intelecto:",["é difícil e foi interpretada de modos opostos","afirma sem dúvida que ele é o sangue","nega que o pensamento exista no vivente","é idêntica à de Descartes em tudo"],"A separabilidade é controvertida.","c04","KNOWLEDGE"),
  V("O hilemorfismo identifica a forma com uma porção de matéria.",False,"A forma é organização e função, não um pedaço.","c04","ARGUMENTATION"),
- S("Comparado ao dualismo, o hilemorfismo evita:",["explicar como duas coisas separadas interagem","usar a noção de capacidade dos viventes","falar em percepção e nutrição dos animais","distinguir entre vivo e não vivo"],"Sem duas substâncias, o problema da interação muda de forma.","c13","CRITICAL_ANALYSIS"),
+ S("Comparado ao dualismo, o hilemorfismo dispensa a tarefa de:",["explicar como duas coisas separadas interagem","usar a noção de capacidade dos viventes","falar em percepção e nutrição dos animais","distinguir entre vivo e não vivo"],"Sem duas substâncias, o problema da interação muda de forma.","c13","CRITICAL_ANALYSIS"),
  D("AUTHOR_COMPARISON","Compare a alma como forma com a alma como substância separada: o que cada uma explica melhor?",["Posições fiéis.","Critério.","Juízo justificado."],"rub.comparacao",["c07","c08"])])
 u2=unit(MOD,2,"Descartes, Elisabeth e Conway: o problema da interação",2,
 ["Reconstruir o argumento da distinção real.","Apresentar a objeção de Elisabeth.","Comparar com o monismo de Conway."],
@@ -77,6 +77,8 @@ Em *O conceito de mente*, Ryle ataca o que chama de dogma do **fantasma na máqu
 
 Putnam (1967) propõe que estados como dor se individuam por seu **papel** (causas, efeitos e relações) e podem ser **realizados** por diferentes estruturas físicas. Isso dificulta identificar dor com um único processo cerebral.
 
+Ryle é frequentemente lido como behaviorista lógico. A múltipla realização visa sobretudo a teoria da identidade entre mente e cérebro (Place, Smart). O próprio Putnam depois criticou o funcionalismo.
+
 ### Uma dificuldade
 
 Pode haver um sistema com o papel adequado e sem experiência? A questão leva ao problema da consciência.
@@ -85,7 +87,7 @@ Pode haver um sistema com o papel adequado e sem experiência? A questão leva a
  ("multipla-realizacao","Múltipla realização","Um mesmo estado funcional pode ter bases físicas diferentes.")],
 "- Um visitante vê prédios e pergunta onde está a universidade: erra o tipo de coisa que procura.",
 ["O papel esgota o que é sentir dor?","Máquinas poderiam ter estados mentais?"],
-["ref.ryle.concept.1","ref.putnam.predicates.integral"],["ref.descartes.meditacoes.m6"],"ref.sep.dualismo.sel",
+["ref.ryle.concept.1","ref.putnam.predicates.integral"],["ref.descartes.meditacoes.m6"],"ref.sep.funcionalismo.sel",
 [("Que é erro categorial?","Procurar algo como se fosse de outro tipo."),("Que é múltipla realização?","Mesmo papel, bases físicas diferentes.")],
 "Leia o capítulo 1 de Ryle e o artigo de Putnam.",
 ("LOGIC_EXERCISE","Reconstruir a múltipla realização","- Formule o argumento contra identificar dor com um processo cerebral específico.",["c05","c08"]),
@@ -121,7 +123,7 @@ Alguns dizem que Mary ganha uma **habilidade** (imaginar, reconhecer), não um f
 [S("Para Nagel, há consciência quando:",["há algo que é como ser o organismo","há um cérebro com muitos neurônios","o comportamento é previsível","o sujeito fala sobre si mesmo"],"O critério é o ponto de vista subjetivo.","c03","INTERPRETATION"),
  S("O argumento de Mary pretende mostrar que:",["há algo a saber além dos fatos físicos","a ciência da cor é completamente falsa","quem vê em preto e branco não pensa","a memória substitui a experiência"],"Se ela aprende um fato novo, o saber físico não era completo.","c05","ARGUMENTATION"),
  S("A réplica da habilidade sustenta que Mary:",["adquire um saber-como, não um fato novo","aprende um fato físico que ignorava","não aprende absolutamente nada ao sair","já via o vermelho em seu quarto"],"Ela passa a poder reconhecer e imaginar a cor.","c13","CRITICAL_ANALYSIS"),
- V("Jackson manteve para sempre a conclusão de que o argumento refuta o fisicalismo.",False,"Ele depois reviu a posição.","c02","KNOWLEDGE"),
- S("Nagel não afirma que:",["o fisicalismo é demonstravelmente falso","há um caráter subjetivo na experiência","falta hoje um modo de explicá-lo fisicamente","o morcego percebe por ecolocalização"],"Ele diz que não compreendemos como seria verdadeiro, não que é falso.","c04","INTERPRETATION"),
+ V("Jackson continua a sustentar que o argumento de Mary refuta o fisicalismo.",False,"Ele depois reviu a posição.","c02","KNOWLEDGE"),
+ S("Nagel não afirma que:",["o fisicalismo é demonstravelmente falso","há um caráter subjetivo na experiência","falta hoje um modo de explicar fisicamente a experiência","o morcego percebe por ecolocalização"],"Ele diz que não compreendemos como seria verdadeiro, não que é falso.","c04","INTERPRETATION"),
  D("ESSAY","Ensaio: o que Mary aprende? Defenda uma tese, considere a melhor objeção e responda.",["Tese clara.","Reconstrução fiel do argumento.","Objeção forte.","Resposta."],"rub.ensaio-geral",["c14","c13"])],mins=(120,150))
 module(4,"Mente e corpo","De Aristóteles e Descartes ao funcionalismo e ao problema da consciência.",[u1,u2,u3,u4])

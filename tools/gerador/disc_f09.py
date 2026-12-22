@@ -30,12 +30,13 @@ F=[("A substância primeira, nas *Categorias*, é:",["o indivíduo","a espécie"
 ("No Madhyamaka, ser vazio é:",["não ter essência própria","não existir de modo algum","ser uma substância","ser ilusão total"],"Vacuidade é dependência.","c04",I),
 ("O capítulo 40 do *Daodejing* afirma que o haver:",["nasce do não haver","é eterno","depende de um criador","é a única verdade"],"A sequência vai das coisas ao haver e ao não haver.","c04",I),
 ("Comparar tradições exige:",["pergunta comum e critério declarado","mesma língua","mesma época","um vencedor prévio"],"É o que torna a comparação contestável.","c07",A_),
-("Em um ensaio de metafísica, avalia-se sobretudo:",["a qualidade das razões","a posição adotada","o número de citações","o acordo com o consenso"],"A rubrica julga raciocínios, não posições.","c13",A_)]
+("Para Parfit, no caso da fissão:",["a relação que importa pode existir sem identidade","uma das réplicas é idêntica ao original, e a outra não","as duas réplicas são uma única e mesma pessoa","nada do que importava na sobrevivência se conserva"],"Há continuidade e conexão psicológicas, embora não haja identidade um a um.","c13",A_)]
 DISC=[("ARGUMENT_CONSTRUCTION","Escolha um problema da disciplina. Defenda uma tese, reconstrua a melhor objeção e responda a ela.",["Tese clara.","Argumento explícito.","Objeção forte.","Resposta."],"rub.argumento","Avalia-se o raciocínio, não a posição.",["c08","c13"],(P,)),
 ("AUTHOR_COMPARISON","Compare uma posição europeia e uma não europeia sobre dependência, causa ou ser, com critério e limites declarados.",["Pergunta comum.","Fidelidade às duas.","Critério.","Limite."],"rub.comparacao","Avalia-se o raciocínio, não a posição.",["c07","c13"],(P,))]
 lotdisc.run(helpers,"f09",6,meta,F,DISC)
 p=ROOT+'/curation.json'; c=json.load(open(p))
 c["femaleAuthoredBooks"]+=["book.anscombe.causality","book.elisabeth.correspondencia","book.conway.principles"]
 c["femaleAuthoredBooks"]=sorted(set(c["femaleAuthoredBooks"]))
+c["comparativeUnits"]=sorted(set(c["comparativeUnits"]+["unit.f09.m06.u04"]))
 c["notes"]+=" Em F09, contam para D-8 Anscombe, Elisabeth da Boêmia e Anne Conway."
 dump('curation.json',c)

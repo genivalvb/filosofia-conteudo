@@ -11,6 +11,10 @@ r"""
 
 Se o determinismo é verdadeiro, meus atos parecem fixados antes de eu nascer; se é falso, o que não está determinado parece acaso, e o acaso também não parece liberdade.
 
+### Posições
+
+**Compatibilismo**: a liberdade requerida para a responsabilidade pode existir mesmo que o determinismo seja verdadeiro. **Incompatibilismo**: não pode. O incompatibilismo não diz, por si, se o determinismo é verdadeiro. O **libertarismo** é incompatibilista e afirma que há liberdade (logo, nega o determinismo); o **determinismo duro** é incompatibilista, aceita o determinismo e nega a liberdade. Há ainda quem sustente que não teríamos essa liberdade nem com determinismo nem sem ele.
+
 ### Van Inwagen
 
 No capítulo 3 de *Um ensaio sobre o livre-arbítrio*, o **argumento da consequência** diz: se o determinismo vale, nossos atos são consequência das leis e do passado remoto; não depende de nós o que aconteceu antes de nascermos, nem quais são as leis; logo, não depende de nós o que se segue deles, inclusive nossos atos presentes.
@@ -23,7 +27,7 @@ Os compatibilistas disputam a regra de transferência do «não depender de nós
  ("compatibilismo","Compatibilismo","Liberdade e determinismo podem coexistir.")],
 "- Se tudo foi fixado no início do universo, o meu «escolhi» descreve um elo da cadeia.",
 ["Ser causado é o mesmo que ser forçado?","O acaso aumenta a liberdade?"],
-["ref.vaninwagen.essay.3"],["ref.hume.investigacao.7"],"ref.sep.livrearbitrio.sel",
+["ref.vaninwagen.essay.3"],["ref.hume.investigacao.8"],"ref.sep.livrearbitrio.sel",
 [("Que é o argumento da consequência?","Se passado e leis não dependem de nós, tampouco o que deles se segue."),("Compatibilismo?","Liberdade compatível com determinismo.")],
 "Leia o capítulo 3 de An Essay on Free Will.",
 ("LOGIC_EXERCISE","Formalizar o argumento","- Numere as premissas e nomeie a regra de inferência usada.",["c05","c08"]),
@@ -79,6 +83,8 @@ Suspendemos o ressentimento quando há desculpa (foi sem querer) ou quando trata
 
 ### O argumento
 
+Strawson responde que a pergunta por uma justificação externa do conjunto dessas atitudes está mal posta; se a resposta basta, é disputado.
+
 Nenhuma tese geral sobre determinismo nos faria abandonar essas atitudes em todos os casos, porque isso seria abandonar as relações humanas comuns. Há quem responda que isso descreve o que fazemos e não mostra que **devemos** fazê-lo.
 """,
 [("atitudes-reativas","Atitudes reativas","Sentimentos que respondem à vontade de outros."),
@@ -100,11 +106,11 @@ u4=unit(MOD,4,"Sartre: liberdade como contraponto",3,
 r"""
 ### A tese
 
-Em *O existencialismo é um humanismo* (conferência publicada em 1946), Sartre afirma que, no homem, **a existência precede a essência**: não há natureza dada que decida o que seremos. Somos **condenados a ser livres** e responsáveis pelo que fazemos de nós.
+Em *O existencialismo é um humanismo* (proferida em 1945, publicada em 1946), Sartre afirma que, no homem, **a existência precede a essência**: não há natureza dada que decida o que seremos. Somos **condenados a ser livres** e responsáveis pelo que fazemos de nós.
 
 ### O que muda
 
-A pergunta não é se uma cadeia de causas foi interrompida, mas como o sujeito assume o que lhe é dado. Desculpar-se com paixões ou circunstâncias seria **má-fé**.
+Na própria conferência, Sartre declara que não há determinismo: o homem é livre. Mas o centro da análise não é demonstrar uma falha na cadeia causal, e sim mostrar como o sujeito assume o que lhe é dado (corpo, época, situação) e responde por isso. Desculpar-se com paixões ou circunstâncias seria **má-fé**. Se essa descrição é compatível com um determinismo causal é matéria de interpretação.
 
 ### Limites
 
@@ -120,8 +126,8 @@ O texto é uma conferência de divulgação; o autor depois criticou formulaçõ
 ("ESSAY","Ensaio sobre liberdade e determinação","- Escreva um ensaio de 700 a 1.000 palavras comparando Sartre com uma posição do módulo.\n- Defenda uma tese e responda a uma objeção.",["c14","c13"]),
 [S("Dizer que a existência precede a essência significa que:",["não há natureza dada que decida o que somos","a matéria é mais antiga que as ideias","as leis físicas governam cada escolha","só se conhece o que já morreu"],"Primeiro existimos, depois nos definimos.","c03","INTERPRETATION"),
  S("Para Sartre, a má-fé consiste em:",["fugir da liberdade invocando algo externo","mentir a outra pessoa por dinheiro","duvidar da existência do mundo exterior","recusar qualquer religião"],"Quem se desculpa com «sou assim» esconde sua escolha.","c04","KNOWLEDGE"),
- S("A questão sartriana difere do debate sobre determinismo causal porque:",["foca como assumimos o que nos é dado","nega que haja qualquer corpo","trata apenas de leis da física","ignora por completo a responsabilidade"],"É uma análise da situação e do sentido da escolha.","c07","INTERPRETATION"),
- V("A conferência de 1946 é o tratado sistemático de Sartre sobre ontologia.",False,"O tratado sistemático é O ser e o nada.","c02","KNOWLEDGE"),
+ S("Embora Sartre rejeite o determinismo, sua análise difere do debate causal porque:",["foca como assumimos o que nos é dado","nega que haja qualquer corpo","trata apenas de leis da física","ignora por completo a responsabilidade"],"É uma análise da situação e do sentido da escolha.","c07","INTERPRETATION"),
+ V("A conferência de 1945, publicada em 1946, é o tratado sistemático de Sartre sobre ontologia.",False,"O tratado sistemático é O ser e o nada.","c02","KNOWLEDGE"),
  S("Uma objeção à tese da liberdade total é:",["condições sociais e corporais limitam as escolhas","não há nenhum ser humano que escolha algo","a palavra existência não tem sentido algum","o determinismo já foi provado pela história"],"A pergunta é se a situação não restringe a liberdade mais do que a tese admite.","c13","CRITICAL_ANALYSIS"),
  D("ESSAY","Ensaio: a liberdade sartriana responde ao argumento da consequência? Defenda uma tese e considere a melhor objeção.",["Tese.","Sartre reconstruído.","Argumento da consequência.","Objeção e resposta."],"rub.ensaio-geral",["c14","c13"])],mins=(120,150))
 module(5,"Livre-arbítrio e determinismo","Liberdade, responsabilidade e determinação, com Sartre como contraponto.",[u1,u2,u3,u4])

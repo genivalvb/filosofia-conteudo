@@ -11,6 +11,8 @@ Várias coisas são vermelhas. O que há de comum entre elas: uma coisa única (
 
 Na introdução às *Categorias*, Porfírio deixa sem resposta três perguntas sobre gêneros e espécies: se existem por si ou só no pensamento; se, existindo, são corpóreos ou incorpóreos; e se estão separados das coisas sensíveis ou nelas. O comentário de Boécio propõe que o intelecto pode considerar separadamente o que existe nas coisas de modo inseparável.
 
+Boécio avisa que expõe a solução aristotélica por comentar um texto ligado a Aristóteles, sem com isso decidir a favor dela contra a de Platão.
+
 ### Três famílias
 
 - **Realismo**: há universais reais.
@@ -38,6 +40,8 @@ r"""
 
 Para Guilherme de Ockham, fora da mente só existem coisas **singulares**. O universal é um **sinal** que pode ser predicado de muitos: antes de tudo um conceito mental, secundariamente a palavra falada ou escrita que o expressa.
 
+Ockham é geralmente classificado como nominalista; por situar o universal no conceito, também se fala em conceitualismo.
+
 ### Por que não um universal nas coisas
 
 Se uma mesma natureza estivesse inteira em muitos indivíduos, destruir um deles destruiria o que está nos outros, ou a natureza teria de ser numericamente múltipla. Ockham conclui que não há tal entidade.
@@ -56,7 +60,7 @@ Se não há natureza comum, o que justifica que o conceito se aplique a estes in
 ["Basta a semelhança dos indivíduos para fundar o conceito?","Quando uma entidade a mais é necessária?"],
 ["ref.ockham.summa.1-14"],["ref.ockham.summa.1-63","ref.boecio.isagoge.1-10"],"ref.sep.universais.sel",
 [("Onde há universais, para Ockham?","Só na mente e nos sinais."),("Que é um universal?","Um sinal predicável de muitos.")],
-"Leia o capítulo 14 da primeira parte da Suma de lógica.",
+"Leia os capítulos 14 e 15 da primeira parte da Suma de lógica.",
 ("LOGIC_EXERCISE","Reconstruir a redução ao absurdo","- Formule o argumento contra o universal nas coisas como redução ao absurdo.",["c05","c08"]),
 [S("Para Ockham, o universal é:",["um sinal predicável de muitos","uma coisa singular separada do mundo","a matéria comum de todos os indivíduos","uma ideia eterna fora de qualquer mente"],"O universal está no nível dos sinais."),
  S("A navalha recomenda:",["não postular entidades sem necessidade","preferir sempre a teoria mais antiga","negar tudo o que não é observável","aceitar só argumentos com duas premissas"],"É uma regra de economia, não prova de inexistência.","c04","ARGUMENTATION"),
@@ -88,9 +92,9 @@ O realismo explica a semelhança e as leis; o custo é admitir entidades de um t
  ("instanciacao","Instanciação","A relação entre um particular e o universal que ele tem.")],
 "- «A está ao norte de B» envolve uma relação que não é A, nem B.",
 ["A semelhança pode ser primitiva sem ser universal?","Um universal nunca instanciado é concebível?"],
-["ref.russell.problemas.cap9"],["ref.armstrong.universals.1-2"],"ref.sep.universais.sel",
+["ref.russell.problemas.cap9","ref.armstrong.universals.sel"],[],"ref.sep.universais.sel",
 [("Qual é o argumento de Russell?","A semelhança usada para evitar universais é ela mesma um universal."),("Realismo imanente?","Universais só quando instanciados.")],
-"Leia o capítulo 9 de Os problemas da filosofia e os capítulos 1 e 2 de Armstrong.",
+"Leia o capítulo 9 de Os problemas da filosofia e, em Armstrong, os capítulos iniciais e o que trata do realismo imanente (conferir o sumário da edição).",
 ("COMPARISON","Comparar realismos","- Compare Russell e Armstrong sobre universais não instanciados.\n- Diga o que cada um ganha.",["c07","c08"]),
 [S("O argumento da semelhança de Russell mostra que:",["evitar um universal pode exigir outro","nenhuma coisa se assemelha a outra","todos os universais são qualidades","a semelhança é sempre uma ilusão"],"A semelhança teria de ser um universal.","c05","ARGUMENTATION"),
  S("Segundo o realismo imanente, os universais:",["existem somente quando instanciados","existem apenas na mente de quem pensa","existem separados de todo particular","são nomes sem correlato nas coisas"],"Armstrong recusa universais não instanciados."),

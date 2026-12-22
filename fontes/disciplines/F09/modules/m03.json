@@ -17,7 +17,7 @@
           "Apresentar a crítica de Anscombe.",
           "Avaliar o que a regularidade explica."
         ],
-        "theoryMarkdown": "### Hume\n\nNa seção VII da primeira *Investigação*, Hume procura a origem da ideia de **conexão necessária**. Nos casos isolados vemos um evento seguir outro, mas nenhuma força que os ligue. A repetição produz um **hábito** de esperar o efeito, e desse sentimento vem a ideia. Há debate sobre se Hume nega a necessidade nas coisas ou só o que podemos conhecer dela.\n\n### Anscombe\n\nEm *Causalidade e determinação*, Anscombe recusa que causar seja o mesmo que determinar. Causar é **derivar de**, e posso reconhecer causas (empurrar, cortar, molhar) sem uma lei que garanta o efeito. O caso do contágio é o exemplo usado: sei que alguém pegou a doença de outro, sem que o contato fosse suficiente.\n\n### O que está em disputa\n\nPara um, causação se liga à regularidade; para a outra, há causação singular sem necessidade.",
+        "theoryMarkdown": "### Hume\n\nNa seção VII da primeira *Investigação*, Hume procura a origem da ideia de **conexão necessária**. Nos casos isolados vemos um evento seguir outro, mas nenhuma força que os ligue. A repetição produz um **hábito** de esperar o efeito, e desse sentimento vem a ideia. Há debate sobre se Hume nega a necessidade nas coisas ou só o que podemos conhecer dela.\n\n### Anscombe\n\nEm *Causalidade e determinação*, Anscombe recusa que causar seja o mesmo que determinar. Causar é **derivar de**, e posso reconhecer causas (empurrar, cortar, molhar) sem uma lei que garanta o efeito. O caso do contágio é o exemplo usado: sei que alguém pegou a doença de outro, sem que o contato fosse suficiente.\n\n### O que está em disputa\n\nPara um, causação se liga à regularidade; para a outra, há causação singular sem necessidade. Contra a leitura regularista, objeta-se que sucessões podem ser regulares sem que um evento produza o outro (a noite segue o dia sem ser causada por ele).",
         "concepts": [
           {
             "id": "concept.f09.conexao-necessaria",
@@ -265,7 +265,7 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.aristoteles.fisica.2",
+            "referenceId": "ref.aristoteles.fisica.4-10-14",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           },
@@ -336,7 +336,7 @@
             ],
             "referenceIds": [
               "ref.mctaggart.unreality.integral",
-              "ref.aristoteles.fisica.2"
+              "ref.aristoteles.fisica.4-10-14"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -481,7 +481,7 @@
           },
           {
             "referenceId": "ref.hume.tratado.1-4-6",
-            "role": "COMPLEMENTARY",
+            "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
           {
@@ -514,11 +514,12 @@
             "title": "Ler a fonte: Identidade pessoal: Locke e Hume",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o capítulo II.27 do Ensaio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia o capítulo II.27 do Ensaio e a seção I.4.6 do Tratado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.locke.ensaio.2-27"
+              "ref.locke.ensaio.2-27",
+              "ref.hume.tratado.1-4-6"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -583,7 +584,8 @@
               }
             ],
             "referenceIds": [
-              "ref.locke.ensaio.2-27"
+              "ref.locke.ensaio.2-27",
+              "ref.hume.tratado.1-4-6"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",

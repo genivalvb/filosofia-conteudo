@@ -13,7 +13,7 @@ Em *Causalidade e determinação*, Anscombe recusa que causar seja o mesmo que d
 
 ### O que está em disputa
 
-Para um, causação se liga à regularidade; para a outra, há causação singular sem necessidade.
+Para um, causação se liga à regularidade; para a outra, há causação singular sem necessidade. Contra a leitura regularista, objeta-se que sucessões podem ser regulares sem que um evento produza o outro (a noite segue o dia sem ser causada por ele).
 """,
 [("conexao-necessaria","Conexão necessária","Ligação que faria o efeito não poder deixar de seguir-se."),
  ("causacao-singular","Causação singular","Relação causal num caso particular, sem exigir lei.")],
@@ -53,7 +53,7 @@ Teorias posteriores aceitam uma série B sem A, ou defendem o presente como o ú
  ("serie-b","Série B","Ordem por relações de anterioridade e posterioridade.")],
 "- «A batalha é passada» (série A) e «a batalha é anterior ao tratado» (série B) dizem coisas diferentes.",
 ["A mudança precisa de passado, presente e futuro?","O regresso é vicioso ou inofensivo?"],
-["ref.mctaggart.unreality.integral"],["ref.aristoteles.fisica.2"],"ref.sep.tempo.sel",
+["ref.mctaggart.unreality.integral"],["ref.aristoteles.fisica.4-10-14"],"ref.sep.tempo.sel",
 [("Série A e série B?","Passado-presente-futuro; antes-depois."),("Que conclui McTaggart?","Que o tempo não é real.")],
 "Leia o artigo de McTaggart.",
 ("LOGIC_EXERCISE","Analisar o argumento","- Numere as premissas e marque a que você rejeitaria.\n- Explique o que se segue se a rejeitar.",["c05","c08"]),
@@ -82,9 +82,9 @@ No *Tratado* (I.4.6), Hume afirma que, ao olhar para dentro, encontra percepçõ
  ("feixe","Feixe de percepções","Concepção do eu como conjunto de percepções ligadas.")],
 "- O homem que acorda sem lembrança do crime: é a mesma pessoa? Depende do critério adotado.",
 ["A responsabilidade moral pede memória?","Um eu pode ser real sem ser simples?"],
-["ref.locke.ensaio.2-27"],["ref.hume.tratado.1-4-6"],"ref.sep.identidade.sel",
+["ref.locke.ensaio.2-27","ref.hume.tratado.1-4-6"],[],"ref.sep.identidade.sel",
 [("Mesmo homem e mesma pessoa?","Organismo versus consciência de si."),("Objeção de Reid?","A memória não é transitiva.")],
-"Leia o capítulo II.27 do Ensaio.",
+"Leia o capítulo II.27 do Ensaio e a seção I.4.6 do Tratado.",
 ("REFLECTION","Testar o critério","- Aplique o critério de Locke a um caso de amnésia.\n- Diga se o resultado é aceitável.",["c04","c08"]),
 [S("Para Locke, a identidade da pessoa repousa:",["na continuidade da consciência","na mesma matéria do corpo","na mesma alma imaterial sempre","no nome que os outros usam"],"Locke separa pessoa, homem e substância.","c03","INTERPRETATION"),
  S("A objeção do general e da criança mostra que o critério:",["não preserva a transitividade da identidade","exige que ninguém esqueça coisa alguma","é idêntico à teoria do feixe de Hume","torna impossível qualquer lembrança"],"Identidade é transitiva; a memória direta não.","c05","ARGUMENTATION"),

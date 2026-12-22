@@ -27,7 +27,7 @@
           {
             "id": "concept.f09.tetralema",
             "term": "Tetralema",
-            "definitionMarkdown": "As quatro alternativas: de si, de outro, de ambos, sem causa."
+            "definitionMarkdown": "Esquema de quatro alternativas (é; não é; é e não é; nem é nem não é). No capítulo 1, aplica-se à origem: de si, de outro, de ambos, sem causa."
           }
         ],
         "examplesMarkdown": "- Se o broto já estivesse na semente, nada novo surgiria; se fosse inteiramente outro, a semente não importaria.",
@@ -264,7 +264,7 @@
           },
           {
             "referenceId": "ref.nagarjuna.mmk.15",
-            "role": "COMPLEMENTARY",
+            "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
           {
@@ -306,7 +306,8 @@
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.nagarjuna.mmk.24"
+              "ref.nagarjuna.mmk.24",
+              "ref.nagarjuna.mmk.15"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -372,7 +373,8 @@
               }
             ],
             "referenceIds": [
-              "ref.nagarjuna.mmk.24"
+              "ref.nagarjuna.mmk.24",
+              "ref.nagarjuna.mmk.15"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -459,7 +461,7 @@
           "Explicar a leitura de Wang Bi.",
           "Evitar projetar categorias alheias."
         ],
-        "theoryMarkdown": "### O texto\n\nO *Daodejing* diz que o *dao* que pode ser dito não é o *dao* constante, e relaciona o **haver** (*you*) e o **não haver** (*wu*): as dez mil coisas nascem do haver, e o haver, do não haver (capítulo 40).\n\n### Wang Bi\n\nWang Bi (século III) interpreta o *wu* como a **base** de que as coisas dependem: o que dá função ao ter forma não é, ele mesmo, uma forma entre as coisas. No capítulo 11, o vazio do cubo da roda é o que a faz útil.\n\n### Cuidado\n\nTraduzir *wu* por «nada» ou «não-ser» pode importar o vocabulário grego. A comparação exige declarar onde os termos divergem.",
+        "theoryMarkdown": "### O texto\n\nO *Daodejing* diz que o *dao* que pode ser dito não é o *dao* constante, e relaciona o **haver** (*you*) e o **não haver** (*wu*): as dez mil coisas nascem do haver, e o haver, do não haver (capítulo 40).\n\nA atribuição a Laozi é tradicional; a autoria e a datação da obra são debatidas, e há versões manuscritas com variantes, inclusive no capítulo 40.\n\n### Wang Bi\n\nWang Bi (século III) interpreta o *wu* como a **base** de que as coisas dependem: o que dá função ao ter forma não é, ele mesmo, uma forma entre as coisas. No capítulo 11, o vazio do cubo da roda é o que a faz útil.\n\n### Cuidado\n\nTraduzir *wu* por «nada» ou «não-ser» pode importar o vocabulário grego. A comparação exige declarar onde os termos divergem.",
         "concepts": [
           {
             "id": "concept.f09.you-wu",
@@ -479,7 +481,7 @@
         ],
         "referenceLinks": [
           {
-            "referenceId": "ref.daodejing.sel",
+            "referenceId": "ref.daodejing.1-11-40",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -527,7 +529,7 @@
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.daodejing.sel",
+              "ref.daodejing.1-11-40",
               "ref.wangbi.laozi.1-40"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
@@ -560,7 +562,7 @@
               }
             ],
             "referenceIds": [
-              "ref.daodejing.sel",
+              "ref.daodejing.1-11-40",
               "ref.wangbi.laozi.1-40",
               "ref.zhuangzi.1-2"
             ],
@@ -594,7 +596,7 @@
               }
             ],
             "referenceIds": [
-              "ref.daodejing.sel",
+              "ref.daodejing.1-11-40",
               "ref.wangbi.laozi.1-40"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
