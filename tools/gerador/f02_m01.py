@@ -179,7 +179,7 @@ a03=A(uid,"Avaliação — Parmênides e Zenão",[
  MC(uid,2,"Quais são sinais do que é em B8? (marque todas)",["Ingênito","Imóvel","Múltiplo","Contínuo"],["a","b","d"],"O que é é uno, não múltiplo.",["c01","c03"],("KNOWLEDGE",)),
  SC(uid,3,"Por onde conhecemos os paradoxos de Zenão do movimento?",["Por um livro completo de Zenão","Principalmente pela Física de Aristóteles (VI, 9)","Por Platão, na República","Por Diógenes Laércio apenas"],"b","Testemunhos, sobretudo aristotélicos.",["c03"],("KNOWLEDGE",)),
  SC(uid,4,"O objetivo dos paradoxos, segundo a unidade, é:",["Provar que o movimento é rápido","Mostrar que a hipótese da pluralidade e do movimento leva a absurdos","Ensinar matemática","Defender os sentidos"],"b","Defesa indireta de Parmênides.",["c05","c03"],("ARGUMENTATION",)),
- TF(uid,5,"Há uma única tradução aceita do fragmento B3 («o mesmo é pensar e ser»).",False,"O fragmento tem várias traduções e leituras.",["c03"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ TF(uid,5,"O fragmento B3 («o mesmo é pensar e ser») admite mais de uma tradução e leitura.",True,"O fragmento tem várias traduções e leituras.",["c03"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u04
 uid=MOD+".u04"
 u04=U(MOD,4,"Pluralistas e atomistas: respostas a Parmênides",2,

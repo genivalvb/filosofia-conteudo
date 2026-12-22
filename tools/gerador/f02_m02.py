@@ -107,7 +107,7 @@ r"""
 a02=A(uid,"Avaliação — Sócrates e o Laques",[
  SC(uid,1,"Por que a primeira resposta de Laques não serve como definição?",["Porque é falsa em todos os casos","Porque dá um exemplo de coragem, e não o que todos os casos têm em comum","Porque define a coragem pela ignorância do perigo","Porque fala de guerra"],"b","Sócrates pede o que é comum a todos os casos.",["c03","c04"],("INTERPRETATION",)),
  SC(uid,2,"O problema socrático é:",["Saber se Sócrates foi culpado","A dificuldade de reconstruir o Sócrates histórico a partir de fontes diversas","O paradoxo de Mênon","A teoria das Formas"],"b","Sócrates nada escreveu.",["c01"],("KNOWLEDGE",)),
- TF(uid,3,"O *Laques* termina com uma definição de coragem aceita por todos.",False,"Termina em aporia.",["c03"],("KNOWLEDGE",)),
+ TF(uid,3,"O *Laques* termina em aporia, sem uma definição de coragem aceita por todos.",True,"Termina em aporia.",["c03"],("KNOWLEDGE",)),
  SC(uid,4,"Segundo Sócrates, se a coragem for conhecimento do temível, ela se torna:",["Uma parte da virtude","O conhecimento de todos os bens e males, a virtude inteira","Uma opinião","Força física"],"b","198a–199e.",["c03","c05"],("ARGUMENTATION",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Reconstrua o exame da definição de coragem como «firmeza da alma» (*Laques* 192b–193d): que afirmações Laques aceita, onde surge a dificuldade e por que a definição não se sustenta.",
   ["Apresenta a definição e a correção para «firmeza sensata».","Apresenta os exemplos de firmeza com saber (que parecem menos corajosos).","Mostra a tensão entre coragem como algo belo e firmeza insensata.","Usa localizadores e distingue o texto da interpretação."],

@@ -130,7 +130,7 @@ a03=A(uid,"Avaliação — Neoconfucionismo",[
  SC(uid,1,"O *Jinsilu* é:",["Um tratado sistemático escrito só por Zhu Xi","Uma antologia de mestres Song organizada por Zhu Xi e Lü Zuqian","Um diálogo budista","Um comentário dos Analectos escrito na dinastia Han"],"b","1175.",["c01"]),
  SC(uid,2,"Qi designa principalmente:",["A norma moral apenas","A força ou matéria-energia de que as coisas são feitas","O soberano","A prece"],"b","Par li–qi.",["c04"]),
  SC(uid,3,"«Investigar as coisas» é, neste contexto:",["Experimentação de laboratório","Estudo do princípio como formação moral e intelectual","Meditação que dispensa o estudo dos textos","Adivinhação"],"b","Gewu.",["c03"],("INTERPRETATION",)),
- TF(uid,4,"Li equivale exatamente à «forma» aristotélica.",False,"A comparação é limitada.",["c07"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ TF(uid,4,"A aproximação entre *li* e a «forma» aristotélica é limitada, pois os dois conceitos não se equivalem.",True,"A comparação é limitada.",["c07"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u04
 uid=MOD+".u04"
 u04=U(MOD,4,"Zhang Zai: a Inscrição do Ocidente",2,

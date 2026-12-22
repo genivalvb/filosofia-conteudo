@@ -39,4 +39,5 @@ def cue(code):
     assert done==set(C),set(C)-done
 STATUS={"f01":"APPROVED"}
 for code,st in STATUS.items(): apply(code,st)
-for code in ("f01",): cue(code)
+import os as _o
+for code in sorted(f[4:7] for f in _o.listdir("/home/user/gen") if f.startswith("cue_f") and f.endswith(".json")): cue(code)

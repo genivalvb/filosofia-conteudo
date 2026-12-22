@@ -68,7 +68,7 @@ a01=A(uid,"Avaliação — Agostinho: o mal como privação",[
  SC(uid,1,"Para os maniqueus, o mal:",["É privação de bem","É um princípio real em luta com o bem","Não existe","É ilusão dos sentidos"],"b","Dois princípios.",["c02"],("KNOWLEDGE",)),
  SC(uid,2,"Sobre os «livros dos platônicos» lidos por Agostinho, é correto dizer que:",["Eram com certeza o Fédon e a República em tradução latina","A identificação exata é debatida; textos de Plotino ou Porfírio são as hipóteses usuais","Eram escritos de Aristóteles","Foram compostos pelo próprio Agostinho"],"b","VII.9; questão debatida.",["c01"],("KNOWLEDGE",)),
  SC(uid,3,"No argumento de VII.12, por que algo que perdesse todo o bem deixaria de existir?",["Porque seria destruído por Deus","Porque, se continuasse a existir sem bem a perder, seria incorruptível e assim melhor, o que é absurdo","Porque o mal é mais forte que o bem","Porque a matéria é má"],"b","Redução ao absurdo de VII.12.",["c05","c03"],("ARGUMENTATION",)),
- TF(uid,4,"A tese do mal como privação, por si só, responde à pergunta de por que um Deus bom permitiria o mal.",False,"Ela diz o que o mal é; a justificação exige outros argumentos.",["c10","c08"],("CRITICAL_ANALYSIS",)),
+ TF(uid,4,"A tese do mal como privação diz o que o mal é, mas não basta, sozinha, para justificar que um Deus bom o permita.",True,"Ela diz o que o mal é; a justificação exige outros argumentos.",["c10","c08"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Interprete *Confissões* VII.12–16: por que Agostinho conclui que o mal não é substância, e como distingue o mal em geral do mal moral? Use os localizadores e indique o que é interpretação sua.",
   ["Reconstrói o argumento de que tudo o que existe é bom e de que a corrupção só atinge o que tem bem.","Explica a conclusão: o mal como privação.","Apresenta a noção de mal moral como desvio da vontade (VII.16).","Usa localizadores e marca o que é interpretação."],
   "rub.interpretacao","Avalia-se a leitura do texto, não a adesão a qualquer posição religiosa.",["c03","c10"],("INTERPRETATION","CRITICAL_ANALYSIS"))],rubric="rub.interpretacao",instr=INT)
@@ -130,7 +130,7 @@ a02=A(uid,"Avaliação — Agostinho: o tempo",[
   "options":[{"id":"p1","text":"Presente do passado"},{"id":"p2","text":"Presente do presente"},{"id":"p3","text":"Presente do futuro"},{"id":"f1","text":"Memória"},{"id":"f2","text":"Atenção"},{"id":"f3","text":"Expectativa"}],
   "answerKey":{"p1":"f1","p2":"f2","p3":"f3"},"explanationMarkdown":"XI.20.","dimensions":["KNOWLEDGE"]},
  SC(uid,3,"Segundo XI.14, se o presente fosse sempre presente:",["Seria o passado","Não seria tempo, mas eternidade","Seria o futuro","Seria mensurável"],"b","Dificuldade sobre o ser do presente.",["c03","c05"],("ARGUMENTATION",)),
- TF(uid,4,"Há consenso de que Agostinho defende que o tempo é inteiramente subjetivo.",False,"Discute-se se é o tempo ou a sua medida que depende da alma.",["c03"],("CRITICAL_ANALYSIS",)),
+ TF(uid,4,"Discute-se se Agostinho põe na alma o próprio tempo ou apenas a sua medida.",True,"Discute-se se é o tempo ou a sua medida que depende da alma.",["c03"],("CRITICAL_ANALYSIS",)),
  SC(uid,5,"O exemplo do salmo mostra que:",["O tempo é uma coisa física","Expectativa, atenção e memória se distribuem ao longo da recitação","A música é eterna","Não se pode medir o tempo"],"b","XI.28.",["c03"],("INTERPRETATION",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u03
 uid=MOD+".u03"
@@ -247,7 +247,7 @@ r"""
  T(uid,4,"ASSESSMENT","Fazer a avaliação da unidade","Avaliação mista com interpretação de texto.","Verificar a interpretação.","- Faça a avaliação depois das atividades.",55,[],"Avaliação da unidade enviada.","Evidência de interpretação.",["c03","c10"],{"assessmentId":"asmt."+uid},pre(uid,2,"A avaliação pressupõe a reconstrução."))])
 a04=A(uid,"Avaliação — Boécio",[
  SC(uid,1,"Segundo V, prosa 3, se Deus prevê tudo sem erro, parece que:",["Tudo é acaso","Tudo acontece necessariamente, e prêmios e castigos seriam injustos","Deus não existe","O passado muda"],"b","Formulação do problema.",["c03"],("INTERPRETATION",)),
- TF(uid,2,"Para a Filosofia, o conhecido é compreendido segundo a natureza da coisa, e não segundo a capacidade de quem conhece.",False,"É o contrário (V, prosa 4).",["c03"],("KNOWLEDGE",)),
+ TF(uid,2,"Para a Filosofia, o conhecido é compreendido segundo a capacidade de quem conhece, e não apenas segundo a natureza da coisa.",True,"É a tese de V, prosa 4.",["c03"],("KNOWLEDGE",)),
  SC(uid,3,"«Se vejo alguém caminhando, é necessário que caminhe enquanto o vejo» é exemplo de:",["Necessidade simples","Necessidade condicional","Impossibilidade","Acaso"],"b","V, prosa 6.",["c04","c05"],("ARGUMENTATION",)),
  SC(uid,4,"A *Consolação da filosofia* foi escrita:",["Num mosteiro, depois da conversão","Na prisão, antes da execução de Boécio","Em Atenas, na Academia","Como comentário a Aristóteles"],"b","c. 524.",["c01"],("KNOWLEDGE",)),
  DQ(uid,5,"TEXT_INTERPRETATION","Interprete a solução de Boécio em *Consolação* V, prosas 4–6: como o princípio do conhecimento segundo quem conhece, a definição de eternidade e a distinção entre necessidade simples e condicional se combinam para responder ao problema de V.3? Use os localizadores e indique o que é interpretação sua.",

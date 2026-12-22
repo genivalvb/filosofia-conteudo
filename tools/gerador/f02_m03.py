@@ -114,7 +114,7 @@ r"""
 a02=A(uid,"Avaliação — Mozi",[
  SC(uid,1,"Segundo os capítulos 14–16, a desordem do mundo nasce:",["Da falta de ritos","Da parcialidade","Da pobreza","Da vontade do céu"],"b","Ladrões e senhores amam o seu e não o dos outros.",["c03"],("INTERPRETATION",)),
  SC(uid,2,"O critério moísta para avaliar doutrinas é:",["A tradição dos antigos reis apenas","O benefício para o mundo","A beleza dos ritos","A opinião dos sábios"],"b","Ordem, riqueza e população.",["c02"],("KNOWLEDGE",)),
- TF(uid,3,"Os moístas defendiam ritos fúnebres prolongados e música elaborada.",False,"Criticavam esses gastos em nome da frugalidade.",["c02"],("KNOWLEDGE",)),
+ TF(uid,3,"Os moístas criticavam os ritos fúnebres prolongados e a música elaborada em nome da frugalidade.",True,"Criticavam esses gastos em nome da frugalidade.",["c02"],("KNOWLEDGE",)),
  SC(uid,4,"Qual objeção ao cuidado inclusivo o cap. 16 discute?",["Que é contrário à piedade filial","Que é contrário à lógica","Que ofende os deuses","Que é caro"],"a","E responde que cuidar dos pais dos outros favorece os próprios.",["c03","c13"],("INTERPRETATION",)),
  SC(uid,5,"A crítica confuciana ao jian ai insiste que:",["O cuidado deve ter graus, começando pela família","Ninguém deve cuidar de ninguém","O benefício é o único critério","Os ritos devem ser abolidos"],"a","Mêncio é especialmente duro com os moístas.",["c07","c02"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u03 (E)

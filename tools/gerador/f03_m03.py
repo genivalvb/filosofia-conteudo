@@ -168,7 +168,7 @@ r"""
 a03=A(uid,"Avaliação — Criação, eternidade e mal",[
  SC(uid,1,"Sobre a eternidade do mundo, Maimônides sustenta que:",["Aristóteles a demonstrou","Ela não foi demonstrada","Ela é artigo da Lei","Não merece discussão"],"b","II.15.",["c03"],("KNOWLEDGE",)),
  SC(uid,2,"O menino criado na ilha ilustra o erro de:",["Confiar nos sentidos sobre cores","Inferir a origem de algo a partir de suas propriedades depois de formado","Aceitar testemunhos","Negar a existência do próprio corpo"],"b","II.17.",["c05","c04"],("ARGUMENTATION",)),
- TF(uid,3,"Para Maimônides, passagens sobre a criação jamais poderiam receber leitura figurada, mesmo diante de uma demonstração contrária.",False,"II.25 admite a leitura figurada caso houvesse demonstração.",["c03","c10"],("INTERPRETATION",)),
+ TF(uid,3,"Para Maimônides, passagens sobre a criação poderiam receber leitura figurada caso houvesse uma demonstração que o exigisse.",True,"II.25 admite a leitura figurada caso houvesse demonstração.",["c03","c10"],("INTERPRETATION",)),
  SC(uid,4,"Entre os três tipos de mal de III.12, os mais numerosos, segundo ele, são os que:",["Vêm dos astros","Cada um causa a si mesmo","Vêm dos animais","Vêm diretamente de Deus"],"b","III.12.",["c03"]),
  SC(uid,5,"Chamar o mal de privação significa que ele é:",["Uma substância rival de Deus","A falta de um bem","Uma ilusão sem efeito","Sempre um castigo"],"b","III.10.",["c04"],("INTERPRETATION",))],kind="OBJECTIVE",instr=OBJ)
 dump('disciplines/F03/modules/m03.json',M("f03",3,"Filosofia judaica","Saadia Gaon e as fontes do conhecimento; Maimônides sobre os atributos divinos, a criação e o mal.",[u01,u02,u03]))

@@ -184,7 +184,7 @@ r"""
 a03=A(uid,"Avaliação — Epicteto",[
  SC(uid,1,"Segundo *Manual* 1, depende de nós:",["A reputação","O juízo","O corpo","Os cargos"],"b","Juízo, impulso, desejo e aversão.",["c03"],("KNOWLEDGE",)),
  SC(uid,2,"A tese de *Manual* 5 é que:",["As coisas perturbam as pessoas","Os juízos sobre as coisas perturbam as pessoas","Os deuses perturbam as pessoas","Nada perturba ninguém"],"b","Exemplo da morte e de Sócrates.",["c03"],("INTERPRETATION",)),
- TF(uid,3,"Epicteto escreveu o *Manual* de próprio punho.",False,"Foi registrado por Arriano.",["c01"],("KNOWLEDGE",)),
+ TF(uid,3,"O *Manual* de Epicteto não foi escrito de próprio punho por ele, mas vem do registro de Arriano.",True,"Foi registrado por Arriano.",["c01"],("KNOWLEDGE",)),
  SC(uid,4,"O conselho de *Manual* 8 pressupõe, na doutrina estoica:",["Que o mundo é caótico","Que o curso do mundo é ordenado pela razão","Que o prazer é o bem","Que nada existe"],"b","Ligação entre ética e física.",["c03","c02"],("CRITICAL_ANALYSIS",)),
  DQ(uid,5,"AUTHOR_COMPARISON","Compare o diagnóstico da perturbação em Epicteto (*Manual* 1, 5 e 8) com o diagnóstico do sofrimento nas Quatro Nobres Verdades (SN 56.11). Qual é a causa e qual é o remédio em cada texto? Onde se aproximam e onde divergem? Justifique com os textos.",
   ["Apresenta com fidelidade as teses de Epicteto, com localizadores.","Apresenta com fidelidade a segunda e a quarta verdades.","Identifica convergências (papel do desejo e do juízo) e divergências (física estoica, caminho óctuplo, metas diferentes).","Descreve cada tradição nos seus termos, sem reduzir uma à outra."],

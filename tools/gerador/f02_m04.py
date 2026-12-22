@@ -255,7 +255,7 @@ a04=A(uid,"Avaliação — O Sāṃkhya",[
   "options":[{"id":"g1","text":"Sattva"},{"id":"g2","text":"Rajas"},{"id":"g3","text":"Tamas"},{"id":"x1","text":"Leveza, clareza"},{"id":"x2","text":"Atividade"},{"id":"x3","text":"Inércia, peso"}],
   "answerKey":{"g1":"x1","g2":"x2","g3":"x3"},"explanationMarkdown":"As três qualidades da prakṛti.","dimensions":["KNOWLEDGE"]},
  SC(uid,3,"No Sāṃkhya, o intelecto e o ego pertencem:",["Ao puruṣa","À prakṛti","A nenhum dos dois","Aos deuses"],"b","Diferença importante em relação a dualismos de mente e corpo.",["c03","c07"],("CRITICAL_ANALYSIS",)),
- TF(uid,4,"Para o Sāṃkhya, há um único puruṣa para todos os seres.",False,"Há muitos puruṣa (estrofe 18).",["c03"],("INTERPRETATION",)),
+ TF(uid,4,"Para o Sāṃkhya, há muitos puruṣa, e não um único para todos os seres.",True,"Há muitos puruṣa (estrofe 18).",["c03"],("INTERPRETATION",)),
  SC(uid,5,"«O óleo já está no gergelim», exemplo clássico da tradição do Sāṃkhya, ilustra:",["O satkāryavāda","A doutrina do não-eu","O caminho do meio","A teoria das Formas"],"a","O efeito latente na causa.",["c03","c05"],("ARGUMENTATION",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u05
 uid=MOD+".u05"

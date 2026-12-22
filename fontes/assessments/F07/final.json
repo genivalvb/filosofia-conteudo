@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Tem conclusão verdadeira"
+              "text": "Tem conclusão verdadeira, ainda que alguma premissa seja falsa"
             },
             {
               "id": "b",
@@ -34,7 +34,7 @@
             },
             {
               "id": "c",
-              "text": "Convence o ouvinte"
+              "text": "Convence quem o ouve, qualquer que seja a forma das premissas"
             },
             {
               "id": "d",
@@ -62,7 +62,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Mostrar que a conclusão é falsa"
+              "text": "Mostrar que a conclusão do argumento é, de fato, falsa no caso examinado"
             },
             {
               "id": "b",
@@ -70,7 +70,7 @@
             },
             {
               "id": "c",
-              "text": "Mostrar que uma premissa é falsa"
+              "text": "Mostrar que uma das premissas é falsa, sem tocar na forma do argumento"
             },
             {
               "id": "d",
@@ -207,7 +207,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Dizem o mesmo"
+              "text": "Dizem o mesmo, apenas com as letras em ordem diferente"
             },
             {
               "id": "b",
@@ -215,7 +215,7 @@
             },
             {
               "id": "c",
-              "text": "A primeira implica a segunda"
+              "text": "A primeira implica a segunda, mas a segunda não a primeira"
             },
             {
               "id": "d",
@@ -500,11 +500,11 @@
             },
             {
               "id": "b",
-              "text": "Um paralelo (mou) que falha"
+              "text": "Um paralelo (mou) entre duas frases que falha porque só a forma das palavras se repete"
             },
             {
               "id": "c",
-              "text": "Uma pseudorrazão errática"
+              "text": "Uma pseudorrazão errática, que ora acompanha a propriedade a provar, ora não a acompanha"
             },
             {
               "id": "d",
@@ -533,7 +533,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Tudo o que prova é válido"
+              "text": "Tudo o que ele prova é também válido"
             },
             {
               "id": "b",
@@ -541,7 +541,7 @@
             },
             {
               "id": "c",
-              "text": "Não tem contradições"
+              "text": "Ele não permite provar contradições"
             },
             {
               "id": "d",
@@ -573,11 +573,11 @@
             },
             {
               "id": "b",
-              "text": "Negar a bivalência"
+              "text": "Negar que toda proposição tenha um valor"
             },
             {
               "id": "c",
-              "text": "Afirmar o consequente"
+              "text": "Afirmar o consequente de um condicional"
             },
             {
               "id": "d",
@@ -606,7 +606,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Suas premissas são verdadeiras"
+              "text": "Todas as suas premissas são verdadeiras e a conclusão também o é de fato"
             },
             {
               "id": "b",
@@ -614,7 +614,7 @@
             },
             {
               "id": "c",
-              "text": "Tem termo médio"
+              "text": "O seu termo médio aparece nas duas premissas e desaparece na conclusão"
             },
             {
               "id": "d",
@@ -751,7 +751,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Todo paralelo é válido"
+              "text": "Todo paralelo é válido desde que a premissa seja verdadeira"
             },
             {
               "id": "b",
@@ -759,7 +759,7 @@
             },
             {
               "id": "c",
-              "text": "Ladrões não são pessoas"
+              "text": "Ladrões não são pessoas, segundo a lógica comum das frases"
             },
             {
               "id": "d",
@@ -788,7 +788,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Verdades de fato: o oposto seria possível"
+              "text": "Entre as verdades de fato, pois o contrário da identidade seria sempre possível"
             },
             {
               "id": "b",
@@ -796,7 +796,7 @@
             },
             {
               "id": "c",
-              "text": "Em nenhuma, porque não teria valor de verdade"
+              "text": "Em nenhuma das duas, porque uma identidade entre nomes não tem valor de verdade"
             },
             {
               "id": "d",

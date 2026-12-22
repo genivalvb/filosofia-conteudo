@@ -232,7 +232,7 @@ a05=A(uid,"Avaliação — Lei natural",[
  SC(uid,1,"O primeiro preceito da razão prática é:",["Buscar o prazer","O bem deve ser feito e buscado, e o mal, evitado","Obedecer a qualquer lei","Conhecer as ciências"],"b","a. 2.",["c03"]),
  SC(uid,2,"A conservação do próprio ser é inclinação:",["Só humana","Comum a todas as substâncias","Só dos animais","Só dos sábios"],"b","Primeiro nível.",["c03"]),
  SC(uid,3,"Viver em sociedade pertence ao nível:",["Comum a todas as coisas","Próprio do ser racional","Puramente sensível","Das leis civis apenas"],"b","Terceiro nível.",["c03"],("INTERPRETATION",)),
- TF(uid,4,"Para Tomás, os preceitos gerais resolvem todos os casos particulares sem variação.",False,"A aplicação varia (a. 4).",["c13"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
+ TF(uid,4,"Para Tomás, a aplicação dos preceitos da lei natural pode variar nos casos particulares.",True,"A aplicação varia (a. 4).",["c13"],("CRITICAL_ANALYSIS",))],kind="OBJECTIVE",instr=OBJ)
 # ---------- u06
 uid=MOD+".u06"
 u06=U(MOD,6,"Escoto e Ockham: ser, indivíduo e universal",2,
