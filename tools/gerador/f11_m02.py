@@ -104,7 +104,7 @@ O contrato não é o oposto da dominação: pode ser o meio pelo qual ela se ins
 
 ### Resposta
 
-Contratualistas contemporâneos argumentam que o procedimento pode ser corrigido com igualdade de posição; críticas de Pateman respondem que a própria figura do indivíduo contratante já é marcada.
+Contratualistas contemporâneos argumentam que o procedimento pode ser corrigido com igualdade de posição; quem segue a crítica de Pateman responde que a própria figura do indivíduo contratante já é marcada.
 """,
 [("contrato-sexual","Contrato sexual","Pacto que funda o direito dos homens sobre as mulheres."),
  ("dominacao","Dominação","Sujeição à vontade de outro.")],

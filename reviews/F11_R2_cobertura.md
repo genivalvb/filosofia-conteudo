@@ -26,14 +26,14 @@ Todas as 245 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 317 |
-| APPROVED | 2794 |
+| IN_REVIEW | 0 |
+| APPROVED | 3111 |
 
-Questões e rubricas sem checagem de neutralidade: 155.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
-284 obra(s) (208 primárias), 0 edição(ões), 377 referência(s).
+283 obra(s) (207 primárias), 0 edição(ões), 377 referência(s).
 
 | Verificação | Referências | Edições |
 |---|---|---|
