@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que muitos positivos podem não ter a condição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o teste nunca detecta quem a tem"
+            },
+            {
+              "id": "b",
+              "text": "porque o número testado é pequeno demais"
+            },
+            {
+              "id": "c",
+              "text": "porque o teste é sempre falso"
+            },
+            {
+              "id": "d",
+              "text": "a condição é rara entre os testados"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Taxa de base.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que comparação mostra que um dado apoia a hipótese?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o único dado que se conhece"
+            },
+            {
+              "id": "b",
+              "text": "confirma o que já se queria crer"
+            },
+            {
+              "id": "c",
+              "text": "é mais esperado se ela for verdadeira"
+            },
+            {
+              "id": "d",
+              "text": "é esperado igualmente em qualquer caso"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Verossimilhança.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a disponibilidade faz julgar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "semelhança do caso com um estereótipo que já se tem na cabeça"
+            },
+            {
+              "id": "b",
+              "text": "frequência pela facilidade de lembrar"
+            },
+            {
+              "id": "c",
+              "text": "valor a partir de um número inicial"
+            },
+            {
+              "id": "d",
+              "text": "a probabilidade por um cálculo exato"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Heurística.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o debate com Gigerenzer contesta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se existem atalhos de qualquer espécie no pensamento humano"
+            },
+            {
+              "id": "b",
+              "text": "se alguém usa algum formato"
+            },
+            {
+              "id": "c",
+              "text": "quando o resultado é mesmo um erro"
+            },
+            {
+              "id": "d",
+              "text": "se os vieses são sempre úteis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O formato pesa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que significa uma teoria proibir algo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que há um assunto de que não se fala"
+            },
+            {
+              "id": "b",
+              "text": "que as hipóteses auxiliares são vedadas"
+            },
+            {
+              "id": "c",
+              "text": "que o cientista não pode observar coisa alguma"
+            },
+            {
+              "id": "d",
+              "text": "há observações possíveis que a contrariariam"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Falseabilidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que as auxiliares complicam na refutação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as auxiliares não se testam nunca"
+            },
+            {
+              "id": "b",
+              "text": "pode-se revisar uma delas em vez da teoria"
+            },
+            {
+              "id": "c",
+              "text": "a teoria inteira deixa de ter qualquer sentido ou assunto"
+            },
+            {
+              "id": "d",
+              "text": "o resultado contrário passa a confirmá-la"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Duhem–Quine.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -556,6 +772,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m02.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dois elementos uma boa afirmação informa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a certeza absoluta e o contrário"
+            },
+            {
+              "id": "b",
+              "text": "o nome do autor e o ano da obra"
+            },
+            {
+              "id": "c",
+              "text": "o grau de confiança e a razão dele"
+            },
+            {
+              "id": "d",
+              "text": "o que se espera e o que se deseja"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Calibrar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual par são erros opostos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "citar e parafrasear um autor"
+            },
+            {
+              "id": "b",
+              "text": "fabricar dúvida e fingir certeza"
+            },
+            {
+              "id": "c",
+              "text": "estudar e revisar o que se fez"
+            },
+            {
+              "id": "d",
+              "text": "duvidar de tudo e fazer muitas perguntas sem resposta"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Simétricos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

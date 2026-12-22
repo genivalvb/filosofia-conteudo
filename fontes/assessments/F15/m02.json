@@ -210,6 +210,114 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que torna um texto fonte primária?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o texto do autor que se estuda"
+            },
+            {
+              "id": "b",
+              "text": "é citado por muitos comentadores"
+            },
+            {
+              "id": "c",
+              "text": "foi escrito há muitos séculos"
+            },
+            {
+              "id": "d",
+              "text": "está numa biblioteca pública"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Relativo à pesquisa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que três coisas a ficha separa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o nome do autor, o ano de publicação e a editora do livro usado"
+            },
+            {
+              "id": "b",
+              "text": "a tese, a moral e a conclusão"
+            },
+            {
+              "id": "c",
+              "text": "o que o texto diz, o que entendo e o que pergunto"
+            },
+            {
+              "id": "d",
+              "text": "o que agrada, o que irrita e o que cansa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Para não misturar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que comparar traduções de um termo de peso?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o tradutor é sempre o autor"
+            },
+            {
+              "id": "b",
+              "text": "porque toda tradução é errada"
+            },
+            {
+              "id": "c",
+              "text": "porque o original é desnecessário"
+            },
+            {
+              "id": "d",
+              "text": "o argumento pode depender dele"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Termos variam.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -423,6 +531,114 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que diferencia parafrasear de citar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não precisar de nenhuma referência, já que as palavras são suas"
+            },
+            {
+              "id": "b",
+              "text": "dizer algo que o autor não disse"
+            },
+            {
+              "id": "c",
+              "text": "dizer com palavras próprias, ainda com referência"
+            },
+            {
+              "id": "d",
+              "text": "transcrever com aspas e localizador"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Referência sempre.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que se faz com o que um programa ajudou a escrever?",
+          "options": [
+            {
+              "id": "a",
+              "text": "esconder o uso por vergonha"
+            },
+            {
+              "id": "b",
+              "text": "trocar as palavras e não citar"
+            },
+            {
+              "id": "c",
+              "text": "declarar e conferir cada referência"
+            },
+            {
+              "id": "d",
+              "text": "publicar o texto sem conferir nenhuma das afirmações feitas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m02.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a falta, além do plágio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "inventar referências"
+            },
+            {
+              "id": "b",
+              "text": "citar com aspas"
+            },
+            {
+              "id": "c",
+              "text": "usar fontes primárias"
+            },
+            {
+              "id": "d",
+              "text": "comentar com juízo próprio"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Também é desonesto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

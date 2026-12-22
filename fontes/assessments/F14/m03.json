@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é uma razão de Mill contra silenciar uma opinião?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela pode ser verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "ela é sempre falsa e perigosa"
+            },
+            {
+              "id": "c",
+              "text": "o governo conhece a verdade"
+            },
+            {
+              "id": "d",
+              "text": "o silêncio dá mais paz a todos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cap. 2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como se chega à objeção mais forte contra um autor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "partindo do que ele rejeita"
+            },
+            {
+              "id": "b",
+              "text": "atacando a sua vida"
+            },
+            {
+              "id": "c",
+              "text": "partindo do que ele próprio aceita"
+            },
+            {
+              "id": "d",
+              "text": "ignorando o que antecipou"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Objeção interna.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "De que depende a fragilidade da verdade factual?",
+          "options": [
+            {
+              "id": "a",
+              "text": "de definições do dicionário"
+            },
+            {
+              "id": "b",
+              "text": "de uma lei da natureza"
+            },
+            {
+              "id": "c",
+              "text": "de testemunhos, registros e da memória"
+            },
+            {
+              "id": "d",
+              "text": "de cálculos matemáticos exatos, que ninguém pode contestar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Arendt.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a seleção dos fatos ao narrar não apaga?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a necessidade de selecionar algo"
+            },
+            {
+              "id": "b",
+              "text": "o papel do historiador"
+            },
+            {
+              "id": "c",
+              "text": "a liberdade de opinar sem se informar sobre os acontecimentos"
+            },
+            {
+              "id": "d",
+              "text": "a diferença entre fato e interpretação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Resposta a relativismos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -415,6 +559,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é a reconstrução caridosa num ensaio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "expor a posição na melhor forma fiel"
+            },
+            {
+              "id": "b",
+              "text": "concordar com o que o texto diz"
+            },
+            {
+              "id": "c",
+              "text": "mudar a tese para fortalecê-la"
+            },
+            {
+              "id": "d",
+              "text": "omitir as premissas fracas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Antes de criticar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o critério da avaliação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o uso de palavras raras"
+            },
+            {
+              "id": "b",
+              "text": "quantidade de páginas escritas"
+            },
+            {
+              "id": "c",
+              "text": "a posição que o avaliador prefere"
+            },
+            {
+              "id": "d",
+              "text": "fidelidade e razões, não concordância"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem opinião premiada.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

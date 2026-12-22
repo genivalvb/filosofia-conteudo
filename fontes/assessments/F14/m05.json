@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que exotizar faz com o outro texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "compara-o por um problema"
+            },
+            {
+              "id": "b",
+              "text": "aponta seus critérios"
+            },
+            {
+              "id": "c",
+              "text": "trata-o como sem argumentos"
+            },
+            {
+              "id": "d",
+              "text": "lê-o como se dissesse o nosso"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Erro simétrico.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que declarar o critério da comparação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa as fontes"
+            },
+            {
+              "id": "b",
+              "text": "evita qualquer semelhança"
+            },
+            {
+              "id": "c",
+              "text": "permite ver o que se compara"
+            },
+            {
+              "id": "d",
+              "text": "prova que uma é melhor"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Transparência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o fim da análise budista no texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a cessação do sofrimento"
+            },
+            {
+              "id": "b",
+              "text": "provar o eu substancial"
+            },
+            {
+              "id": "c",
+              "text": "descrever a mente apenas"
+            },
+            {
+              "id": "d",
+              "text": "negar toda experiência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Fins diferentes.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que os intérpretes debatem sobre o não-eu?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se nega qualquer eu ou só os agregados"
+            },
+            {
+              "id": "b",
+              "text": "se os agregados de que fala o discurso existem de fato ou não"
+            },
+            {
+              "id": "c",
+              "text": "se Hume leu o discurso"
+            },
+            {
+              "id": "d",
+              "text": "se a mente é um teatro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Disputa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como Reid entende a confiança no relato?",
+          "options": [
+            {
+              "id": "a",
+              "text": "disposição que a experiência corrige"
+            },
+            {
+              "id": "b",
+              "text": "inferência que parte sempre da dúvida"
+            },
+            {
+              "id": "c",
+              "text": "engano comum a todos"
+            },
+            {
+              "id": "d",
+              "text": "hábito criado só pela experiência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Veracidade e credulidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que derrota a confiança em um relato particular?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o testemunho ser fonte própria"
+            },
+            {
+              "id": "b",
+              "text": "a falta de percepção própria"
+            },
+            {
+              "id": "c",
+              "text": "razões específicas contra ele"
+            },
+            {
+              "id": "d",
+              "text": "o fato de vir de alguém"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Derrotadores.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -557,6 +773,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m05.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que o ensaio comparativo exige das fontes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas fontes secundárias, de preferência escritas em português"
+            },
+            {
+              "id": "b",
+              "text": "apenas um autor europeu"
+            },
+            {
+              "id": "c",
+              "text": "primárias de duas tradições, com critério"
+            },
+            {
+              "id": "d",
+              "text": "nenhuma fonte, só opinião"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Fontes.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que serve declarar os limites?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa o critério"
+            },
+            {
+              "id": "b",
+              "text": "enfraquece, sem razão alguma, todo o texto que se escreveu"
+            },
+            {
+              "id": "c",
+              "text": "permite inventar semelhanças"
+            },
+            {
+              "id": "d",
+              "text": "mostra até onde vai a conclusão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

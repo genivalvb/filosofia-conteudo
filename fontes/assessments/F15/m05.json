@@ -212,6 +212,78 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que amplitude deve ter o ensaio final?",
+          "options": [
+            {
+              "id": "a",
+              "text": "tratar só de um fato"
+            },
+            {
+              "id": "b",
+              "text": "repetir um único autor"
+            },
+            {
+              "id": "c",
+              "text": "resumir o curso inteiro"
+            },
+            {
+              "id": "d",
+              "text": "atravessar ao menos duas disciplinas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Síntese.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que completar a primeira versão antes de polir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para evitar qualquer mudança"
+            },
+            {
+              "id": "b",
+              "text": "o argumento inteiro aparece"
+            },
+            {
+              "id": "c",
+              "text": "porque polir é proibido"
+            },
+            {
+              "id": "d",
+              "text": "para escrever só a introdução"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Inteiro primeiro.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -424,6 +496,78 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que três retoques não são três revisões?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a ortografia não importa"
+            },
+            {
+              "id": "b",
+              "text": "porque o número três é arbitrário"
+            },
+            {
+              "id": "c",
+              "text": "cada revisão tem foco próprio"
+            },
+            {
+              "id": "d",
+              "text": "porque é proibido retocar"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Foco.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que guardar versões com nota do que mudou?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para esconder as objeções"
+            },
+            {
+              "id": "b",
+              "text": "torna o percurso verificável"
+            },
+            {
+              "id": "c",
+              "text": "para dobrar o número de páginas"
+            },
+            {
+              "id": "d",
+              "text": "para apresentar várias teses"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Registro.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

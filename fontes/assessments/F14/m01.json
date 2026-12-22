@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a premissa implícita faz num argumento reconstruído?",
+          "options": [
+            {
+              "id": "a",
+              "text": "torna falsas todas as premissas que o autor disse"
+            },
+            {
+              "id": "b",
+              "text": "acrescenta um assunto que o texto não toca em nenhum lugar"
+            },
+            {
+              "id": "c",
+              "text": "substitui a conclusão por outra mais forte e ousada"
+            },
+            {
+              "id": "d",
+              "text": "liga o que se oferece em apoio à conclusão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a garantia da ligação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que não pôr na boca do autor premissa que ele rejeitaria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a crítica passaria a atingir outra posição"
+            },
+            {
+              "id": "b",
+              "text": "porque toda premissa do autor é sempre verdadeira"
+            },
+            {
+              "id": "c",
+              "text": "porque premissas implícitas nunca podem ser usadas"
+            },
+            {
+              "id": "d",
+              "text": "porque o esquema de Toulmin as proíbe todas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Fidelidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que relação Davidson põe entre acordo e desacordo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quanto mais desacordo, mais fácil é interpretar"
+            },
+            {
+              "id": "b",
+              "text": "o desacordo dispensa qualquer acordo prévio"
+            },
+            {
+              "id": "c",
+              "text": "só há desacordo contra um fundo de acordo"
+            },
+            {
+              "id": "d",
+              "text": "acordo e desacordo nunca coexistem no diálogo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Condição de interpretação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Onde a caridade deve parar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "na correção silenciosa de todo erro"
+            },
+            {
+              "id": "b",
+              "text": "no que o texto efetivamente diz"
+            },
+            {
+              "id": "c",
+              "text": "na concordância completa com o autor"
+            },
+            {
+              "id": "d",
+              "text": "no que o leitor gostaria que ele dissesse"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem ultrapassar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -414,6 +558,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m01.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que engano pode surgir de um termo em dois sentidos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as premissas passarem a ser falsas"
+            },
+            {
+              "id": "b",
+              "text": "o argumento se tornar indutivo"
+            },
+            {
+              "id": "c",
+              "text": "parecer que a conclusão se segue"
+            },
+            {
+              "id": "d",
+              "text": "o leitor perder o assunto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Equivocação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Além de nomear a falácia, o que se deve fazer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostrar onde o passo falha"
+            },
+            {
+              "id": "b",
+              "text": "atacar quem propôs o argumento"
+            },
+            {
+              "id": "c",
+              "text": "repetir o nome em latim com ênfase"
+            },
+            {
+              "id": "d",
+              "text": "aceitar a conclusão sem mais"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "F07.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

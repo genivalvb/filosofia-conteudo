@@ -210,6 +210,114 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o ser vivo do *Fedro* sugere?",
+          "options": [
+            {
+              "id": "a",
+              "text": "partes que convêm umas às outras"
+            },
+            {
+              "id": "b",
+              "text": "apenas uma conclusão forte"
+            },
+            {
+              "id": "c",
+              "text": "um discurso cheio de imagens"
+            },
+            {
+              "id": "d",
+              "text": "um texto sem começo nem fim, que se possa ler de qualquer ponto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Unidade orgânica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m03.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a introdução deve trazer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "problema, tese e plano"
+            },
+            {
+              "id": "b",
+              "text": "todas as objeções possíveis"
+            },
+            {
+              "id": "c",
+              "text": "a conclusão sem a tese"
+            },
+            {
+              "id": "d",
+              "text": "a história universal do tema"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Poucas linhas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m03.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que servem «portanto» e «porém»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "marcar relações reais entre ideias"
+            },
+            {
+              "id": "b",
+              "text": "aumentar o número de palavras"
+            },
+            {
+              "id": "c",
+              "text": "enfeitar o começo dos parágrafos"
+            },
+            {
+              "id": "d",
+              "text": "esconder a falta de argumento"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Conectivos verdadeiros.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -422,6 +530,114 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que alvos uma objeção pode atingir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "premissa, inferência ou conclusão"
+            },
+            {
+              "id": "b",
+              "text": "o número de páginas"
+            },
+            {
+              "id": "c",
+              "text": "apenas o estilo e a gramática do texto que se está lendo"
+            },
+            {
+              "id": "d",
+              "text": "somente a biografia do autor"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Três alvos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m03.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que restringir a tese é um ganho?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque encerra toda objeção"
+            },
+            {
+              "id": "b",
+              "text": "porque impede que se escreva"
+            },
+            {
+              "id": "c",
+              "text": "porque é sempre uma derrota"
+            },
+            {
+              "id": "d",
+              "text": "deixa o que se pode sustentar de fato"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Refinar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m03.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como saber se a objeção não é caricatura?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela repete a tese"
+            },
+            {
+              "id": "b",
+              "text": "ela é muito curta"
+            },
+            {
+              "id": "c",
+              "text": "alguém a reconhece como posição defensável"
+            },
+            {
+              "id": "d",
+              "text": "o autor da tese a considera fraca e a descarta de pronto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Teste do leitor.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

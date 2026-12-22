@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m04.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é a discussão *jalpa*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "busca vencer defendendo uma tese"
+            },
+            {
+              "id": "b",
+              "text": "busca somente a verdade, em comum, sem defender tese alguma"
+            },
+            {
+              "id": "c",
+              "text": "só ataca sem defender nada"
+            },
+            {
+              "id": "d",
+              "text": "é a recitação de um texto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Nyāya.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que obrigação tem quem afirma?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mudar de assunto se preciso"
+            },
+            {
+              "id": "b",
+              "text": "esperar que o outro refute"
+            },
+            {
+              "id": "c",
+              "text": "arcar com o ônus da prova"
+            },
+            {
+              "id": "d",
+              "text": "recusar toda concessão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Regra da boa disputa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -273,6 +345,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m04.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Aristóteles recomenda exercitar os dois lados?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para testar o que se sustenta"
+            },
+            {
+              "id": "b",
+              "text": "para não defender nenhuma tese"
+            },
+            {
+              "id": "c",
+              "text": "para agradar ao adversário"
+            },
+            {
+              "id": "d",
+              "text": "para trocar de opinião a cada dia"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Dialética.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que defeito tem a objeção de palha?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é sempre verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "não usa o nome do autor"
+            },
+            {
+              "id": "c",
+              "text": "é longa demais"
+            },
+            {
+              "id": "d",
+              "text": "não testa a tese"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Fabricada para cair.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -415,6 +559,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f14.m04.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue tema de tese?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o tema é mais longo"
+            },
+            {
+              "id": "b",
+              "text": "a tese não admite razões"
+            },
+            {
+              "id": "c",
+              "text": "a tese afirma algo contestável"
+            },
+            {
+              "id": "d",
+              "text": "o tema é sempre falso"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Três níveis.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que palavras como «sempre» pedem atenção?",
+          "options": [
+            {
+              "id": "a",
+              "text": "tornam a tese mais fraca"
+            },
+            {
+              "id": "b",
+              "text": "aumentam o que se precisa defender"
+            },
+            {
+              "id": "c",
+              "text": "não têm sentido lógico"
+            },
+            {
+              "id": "d",
+              "text": "dispensam qualquer razão"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Força da tese.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

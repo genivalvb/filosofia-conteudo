@@ -211,6 +211,114 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando um tema passa a ser um problema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quando há um fato a consultar num livro"
+            },
+            {
+              "id": "b",
+              "text": "quando alguém gosta muito do assunto"
+            },
+            {
+              "id": "c",
+              "text": "quando a resposta já está na pergunta"
+            },
+            {
+              "id": "d",
+              "text": "há razões em conflito a examinar"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o conflito de razões.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que delimitar um conceito?",
+          "options": [
+            {
+              "id": "a",
+              "text": "substituir os argumentos por definições"
+            },
+            {
+              "id": "b",
+              "text": "impedir que alguém o conteste"
+            },
+            {
+              "id": "c",
+              "text": "dizer em que sentido será usado"
+            },
+            {
+              "id": "d",
+              "text": "usá-lo em todos os sentidos possíveis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Delimitar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta não se resolve pela filosofia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a que admite mais de uma resposta"
+            },
+            {
+              "id": "b",
+              "text": "a que exige distinções de sentido"
+            },
+            {
+              "id": "c",
+              "text": "a que se resolve consultando um fato"
+            },
+            {
+              "id": "d",
+              "text": "a que pede razões em conflito"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Consulta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -424,6 +532,114 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que falta a «a liberdade é importante»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a forma de uma pergunta"
+            },
+            {
+              "id": "b",
+              "text": "algo que alguém conteste com razões"
+            },
+            {
+              "id": "c",
+              "text": "um sujeito gramatical e um verbo na frase que se enuncia"
+            },
+            {
+              "id": "d",
+              "text": "uma referência a um autor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Tese contestável.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que preferir a tese mais modesta que se sustenta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "cada quantificador eleva o que se deve defender"
+            },
+            {
+              "id": "b",
+              "text": "porque teses modestas são sempre verdadeiras e indiscutíveis"
+            },
+            {
+              "id": "c",
+              "text": "porque dispensam premissas"
+            },
+            {
+              "id": "d",
+              "text": "porque ninguém pode contestá-las"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Força e prova.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m01.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma tese que nada pode derrubar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova-se por si mesma"
+            },
+            {
+              "id": "b",
+              "text": "é necessariamente a mais segura"
+            },
+            {
+              "id": "c",
+              "text": "talvez não diga coisa alguma"
+            },
+            {
+              "id": "d",
+              "text": "é a melhor para um ensaio"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O que a refutaria.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

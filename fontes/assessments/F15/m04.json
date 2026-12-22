@@ -212,6 +212,78 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que distingue revisar de corrigir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "soma referências novas"
+            },
+            {
+              "id": "b",
+              "text": "ajusta só a pontuação"
+            },
+            {
+              "id": "c",
+              "text": "reexamina o que o texto faz"
+            },
+            {
+              "id": "d",
+              "text": "troca as palavras difíceis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Fundo × forma.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que o esboço reverso?",
+          "options": [
+            {
+              "id": "a",
+              "text": "escreve o texto de novo, do começo ao fim, sem o ler"
+            },
+            {
+              "id": "b",
+              "text": "escolhe o título do ensaio"
+            },
+            {
+              "id": "c",
+              "text": "revela o plano que o texto tem"
+            },
+            {
+              "id": "d",
+              "text": "conta as citações usadas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Uma frase por parágrafo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -423,6 +495,78 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f15.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Orwell critica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "construções que dispensam pensar"
+            },
+            {
+              "id": "b",
+              "text": "a escrita de textos longos"
+            },
+            {
+              "id": "c",
+              "text": "o emprego de citações"
+            },
+            {
+              "id": "d",
+              "text": "o uso de qualquer metáfora"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Clareza.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual viés afeta a autoavaliação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "esquecer o tema escolhido"
+            },
+            {
+              "id": "b",
+              "text": "ler o que se quis dizer"
+            },
+            {
+              "id": "c",
+              "text": "não conhecer as rubricas"
+            },
+            {
+              "id": "d",
+              "text": "ler o texto de outra pessoa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Distância ajuda.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
