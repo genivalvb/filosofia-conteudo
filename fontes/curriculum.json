@@ -32,7 +32,8 @@
         "disc.f07",
         "disc.f08",
         "disc.f09",
-        "disc.f10"
+        "disc.f10",
+        "disc.f11"
       ],
       "reviewStatus": "APPROVED"
     },
@@ -181,9 +182,24 @@
     "disc.f08",
     "disc.f10",
     "disc.f14",
-    "disc.f09"
+    "disc.f09",
+    "disc.f11"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f11.from-f10",
+      "subjectId": "disc.f11",
+      "requiresId": "disc.f10",
+      "strength": "STRONG",
+      "rationale": "Justiça e legitimidade supõem a ética (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f11.from-f04",
+      "subjectId": "disc.f11",
+      "requiresId": "disc.f04",
+      "strength": "RECOMMENDED",
+      "rationale": "Contratualismo moderno (CURRICULUM §4)."
+    },
     {
       "id": "prq.f09.from-f02",
       "subjectId": "disc.f09",

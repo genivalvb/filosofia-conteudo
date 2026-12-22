@@ -1,0 +1,882 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f11.m05",
+    "title": "Pensamento político clássico não europeu",
+    "description": "Kauṭilya, Mêncio, Ibn Khaldūn e o debate chinês sobre a ordem.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f11.m05.u01",
+        "title": "Kauṭilya: o saber do governante",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Situar o Arthaśāstra.",
+          "Descrever a ciência política como saber prático.",
+          "Evitar juízos anacrônicos."
+        ],
+        "theoryMarkdown": "### A obra\n\nO *Arthaśāstra*, atribuído a Kauṭilya, é um tratado sobre governo, economia e estratégia. A **autoria e a datação são debatidas**, e o texto parece ter camadas.\n\n### O saber do rei\n\nO livro I trata da **formação** do governante: estudo, autodomínio, conselheiros. A ciência do governo (*daṇḍanīti*, o manejo da sanção) sustenta a ordem.\n\n### Debate\n\nÉ comum compará-lo a Maquiavel; a comparação é instrutiva e também enganosa, pois o horizonte inclui deveres e ordem social próprios.",
+        "concepts": [
+          {
+            "id": "concept.f11.dandaniti",
+            "term": "Daṇḍanīti",
+            "definitionMarkdown": "Arte de aplicar a sanção para manter a ordem."
+          },
+          {
+            "id": "concept.f11.arthashastra",
+            "term": "Arthaśāstra",
+            "definitionMarkdown": "Ciência dos fins materiais e do governo."
+          }
+        ],
+        "examplesMarkdown": "- Um rei sem autodomínio não governa bem, mesmo com exército forte.",
+        "reflectionQuestions": [
+          "A eficácia pode ser virtude?",
+          "Que limita o rei?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kautilya.arthasastra.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hanfeizi.5-49",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.chinesa-politica.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m05.u01.01",
+            "promptMarkdown": "Datação do texto?",
+            "answerHintMarkdown": "Debatida."
+          },
+          {
+            "id": "rp.f11.m05.u01.02",
+            "promptMarkdown": "Que forma o rei no livro I?",
+            "answerHintMarkdown": "Estudo e autodomínio."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kauṭilya: o saber do governante",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o livro I, partes sobre o treinamento do rei.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kautilya.arthasastra.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u01.t02",
+            "type": "SUMMARY",
+            "title": "Resumir o programa",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Resuma o que o texto exige do governante.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kautilya.arthasastra.1",
+              "ref.hanfeizi.5-49"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c02",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kautilya.arthasastra.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.chinesa-politica.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m05.u02",
+        "title": "Mêncio: o povo e o bom governo",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Apresentar o mandato e o povo.",
+          "Explicar a deposição do tirano.",
+          "Comparar com o contrato."
+        ],
+        "theoryMarkdown": "### O povo\n\nMêncio afirma que o **povo** é o mais precioso, depois os altares do solo e do grão, e o soberano é o de menor peso (7B.14).\n\n### A deposição\n\nAo ser perguntado sobre o fim de um tirano, responde que quem violenta a humanidade e a justiça é um «mero homem»; punir tal pessoa não é regicídio (1B.8).\n\n### Limite\n\nNão se trata de direitos individuais no sentido moderno, mas de legitimidade ligada ao governar com **benevolência**.",
+        "concepts": [
+          {
+            "id": "concept.f11.mandato",
+            "term": "Mandato",
+            "definitionMarkdown": "Legitimidade ligada ao governo benevolente."
+          },
+          {
+            "id": "concept.f11.renzheng",
+            "term": "Governo benevolente",
+            "definitionMarkdown": "Política que cuida do povo."
+          }
+        ],
+        "examplesMarkdown": "- Um príncipe que taxa até a fome perde o que o faz príncipe.",
+        "reflectionQuestions": [
+          "Isso funda um direito de resistência?",
+          "Quem julga o tirano?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mengzi.1b8-7a",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.locke.governo.2-19",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.chinesa-politica.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m05.u02.01",
+            "promptMarkdown": "Quem pesa mais?",
+            "answerHintMarkdown": "O povo."
+          },
+          {
+            "id": "rp.f11.m05.u02.02",
+            "promptMarkdown": "Que diz sobre o tirano?",
+            "answerHintMarkdown": "Punir um mero homem não é regicídio."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Mêncio: o povo e o bom governo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia 1B.8 e 7B.14.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mengzi.1b8-7a"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar com Locke",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare a legitimidade em Mêncio e Locke e declare o limite.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mengzi.1b8-7a",
+              "ref.locke.governo.2-19"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mengzi.1b8-7a"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.chinesa-politica.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m05.u03",
+        "title": "Ibn Khaldūn: solidariedade e ciclo das dinastias",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a ʿasabiyya.",
+          "Descrever o ciclo dinástico.",
+          "Avaliar o método."
+        ],
+        "theoryMarkdown": "### A ciência nova\n\nNa *Muqaddima* (1377), Ibn Khaldūn propõe estudar a sociedade a partir de causas, criticando relatos aceitos sem exame.\n\n### Solidariedade\n\nA **ʿasabiyya**, coesão de grupo, sustenta a conquista e o poder. Com o luxo e o hábito, ela se enfraquece, e a dinastia é substituída.\n\n### Debate\n\nÉ discutido até que ponto se trata de uma sociologia no sentido moderno ou de uma filosofia da história ligada a pressupostos religiosos e da época.",
+        "concepts": [
+          {
+            "id": "concept.f11.asabiyya",
+            "term": "ʿAsabiyya",
+            "definitionMarkdown": "Solidariedade de grupo."
+          },
+          {
+            "id": "concept.f11.ciclo-dinastico",
+            "term": "Ciclo dinástico",
+            "definitionMarkdown": "Ascensão e declínio do poder."
+          }
+        ],
+        "examplesMarkdown": "- Um grupo unido por risco comum tende a cooperar melhor do que um grupo acostumado ao conforto.",
+        "reflectionQuestions": [
+          "A coesão é sempre boa?",
+          "O ciclo é necessário?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.khaldun.muqaddima.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.politica.3",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.khaldun.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m05.u03.01",
+            "promptMarkdown": "Que é ʿasabiyya?",
+            "answerHintMarkdown": "Coesão de grupo que sustenta o poder."
+          },
+          {
+            "id": "rp.f11.m05.u03.02",
+            "promptMarkdown": "Que a enfraquece?",
+            "answerHintMarkdown": "O luxo e o hábito."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ibn Khaldūn: solidariedade e ciclo das dinastias",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 2 e 3, seções sobre a solidariedade.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.khaldun.muqaddima.2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Explicar um ciclo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule o argumento do declínio e um contraexemplo possível.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.khaldun.muqaddima.2",
+              "ref.aristoteles.politica.3"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.khaldun.muqaddima.2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.khaldun.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m05.u04",
+        "title": "Xunzi, Han Feizi e Hobbes: ordem e natureza humana",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Comparar concepções de ordem.",
+          "Declarar o critério.",
+          "Evitar falsas identidades."
+        ],
+        "theoryMarkdown": "### A pergunta\n\nComo obter ordem se os desejos, sem regra, levam a disputas? Para **Xunzi**, os ritos e o ensino corrigem a tendência ruim; para **Han Feizi**, leis claras, recompensas e punições; para **Hobbes**, um soberano autorizado por pacto.\n\n### Onde comparar\n\nTodos respondem ao conflito. As soluções diferem no papel da **educação**, do **pacto** e da moral.\n\n### Cuidado\n\nHan Feizi não funda a autoridade em um pacto entre iguais; chamá-lo de hobbesiano apaga isso.",
+        "concepts": [
+          {
+            "id": "concept.f11.ritos",
+            "term": "Ritos (li)",
+            "definitionMarkdown": "Padrões de conduta que educam os desejos."
+          },
+          {
+            "id": "concept.f11.fa",
+            "term": "Leis (fa)",
+            "definitionMarkdown": "Padrões públicos com sanção."
+          }
+        ],
+        "examplesMarkdown": "- Uma fila se forma por educação, por multa ou por acordo: três mecanismos.",
+        "reflectionQuestions": [
+          "A lei sem educação basta?",
+          "O que justifica a sanção?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.xunzi.23",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hanfeizi.5-49",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hobbes.leviathan.13-17",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.chinesa-politica.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m05.u04.01",
+            "promptMarkdown": "Xunzi?",
+            "answerHintMarkdown": "Ritos e ensino corrigem a natureza."
+          },
+          {
+            "id": "rp.f11.m05.u04.02",
+            "promptMarkdown": "Han Feizi?",
+            "answerHintMarkdown": "Leis, recompensas e punições."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m05.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m05.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Xunzi, Han Feizi e Hobbes: ordem e natureza humana",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 23 de Xunzi, os capítulos indicados de Han Feizi e os capítulos 13 e 17 do Leviatã.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.xunzi.23",
+              "ref.hanfeizi.5-49",
+              "ref.hobbes.leviathan.13-17"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u04.t02",
+            "type": "COMPARISON",
+            "title": "Comparar três respostas",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Faça um quadro com o mecanismo, o fundamento e o limite de cada um.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.xunzi.23",
+              "ref.hanfeizi.5-49",
+              "ref.hobbes.leviathan.13-17"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.xunzi.23",
+              "ref.hanfeizi.5-49",
+              "ref.hobbes.leviathan.13-17"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.chinesa-politica.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m05.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m05.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m05.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,888 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f11.m03",
+    "title": "Liberalismo, conservadorismo, socialismo e republicanismo",
+    "description": "Quatro respostas sobre liberdade, herança, distribuição e dominação.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f11.m03.u01",
+        "title": "Liberalismo: Mill e Berlin",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Enunciar o princípio do dano.",
+          "Distinguir liberdade negativa e positiva.",
+          "Avaliar os limites."
+        ],
+        "theoryMarkdown": "### O princípio do dano\n\nNo capítulo 1 de *Sobre a liberdade*, Mill defende que o poder só pode ser exercido contra a vontade de um membro da comunidade civilizada para **evitar dano a outros**; o bem próprio não basta. Mill restringe o princípio a adultos e, em passagem muito criticada, a povos que ele considera «maduros», justificando o despotismo sobre os demais.\n\n### Berlin\n\nEm *Dois conceitos de liberdade*, Berlin distingue a liberdade **negativa** (ausência de interferência) da **positiva** (ser senhor de si). Teme que a segunda autorize coerção em nome de um eu verdadeiro.",
+        "concepts": [
+          {
+            "id": "concept.f11.principio-dano",
+            "term": "Princípio do dano",
+            "definitionMarkdown": "Só o dano a outros justifica coerção."
+          },
+          {
+            "id": "concept.f11.liberdade-negativa",
+            "term": "Liberdade negativa",
+            "definitionMarkdown": "Ausência de interferência alheia."
+          }
+        ],
+        "examplesMarkdown": "- Alguém pratica um esporte arriscado sozinho: para Mill, o risco próprio não autoriza proibir.",
+        "reflectionQuestions": [
+          "O que conta como dano?",
+          "A liberdade positiva leva à tirania?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mill.liberty.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.berlin.concepts.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.rousseau.contrato.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.liberalismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m03.u01.01",
+            "promptMarkdown": "Princípio do dano?",
+            "answerHintMarkdown": "Coerção só para evitar dano a outros."
+          },
+          {
+            "id": "rp.f11.m03.u01.02",
+            "promptMarkdown": "Liberdade negativa?",
+            "answerHintMarkdown": "Ausência de interferência."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Liberalismo: Mill e Berlin",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 1 de Sobre a liberdade e a conferência de Berlin.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mill.liberty.1",
+              "ref.berlin.concepts.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u01.t02",
+            "type": "DEBATE",
+            "title": "Aplicar o princípio",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escolha um caso de risco a si mesmo e defenda as duas posições.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.1",
+              "ref.berlin.concepts.integral",
+              "ref.rousseau.contrato.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.1",
+              "ref.berlin.concepts.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.liberalismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m03.u02",
+        "title": "Burke: prudência e herança",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Apresentar a crítica à revolução.",
+          "Explicar o papel dos preconceitos e costumes.",
+          "Avaliar a posição."
+        ],
+        "theoryMarkdown": "### A crítica\n\nNas *Reflexões sobre a Revolução em França* (1790), Burke critica a reconstrução do Estado a partir de **princípios abstratos**. Direitos e liberdades são herdados e amadurecem no tempo; a sociedade é uma parceria entre mortos, vivos e os que hão de nascer.\n\n### Prudência\n\nReformar é preferível a destruir: as instituições guardam um saber que nenhum indivíduo tem.\n\n### Debate\n\nSeu contemporâneo Thomas Paine e Mary Wollstonecraft responderam. A objeção clássica é que o que se herda também inclui injustiças.",
+        "concepts": [
+          {
+            "id": "concept.f11.prudencia",
+            "term": "Prudência",
+            "definitionMarkdown": "Juízo ligado às circunstâncias e à experiência."
+          },
+          {
+            "id": "concept.f11.tradicao",
+            "term": "Herança política",
+            "definitionMarkdown": "Direitos como patrimônio recebido."
+          }
+        ],
+        "examplesMarkdown": "- Um bairro que funciona por acordos informais pode piorar se um projeto «racional» os apaga.",
+        "reflectionQuestions": [
+          "O costume tem valor de evidência?",
+          "Como distinguir herança de privilégio?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.burke.reflections.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.wollstonecraft.vindication.intro-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.liberalismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m03.u02.01",
+            "promptMarkdown": "Que recusa Burke?",
+            "answerHintMarkdown": "Reconstruir o Estado sobre abstrações."
+          },
+          {
+            "id": "rp.f11.m03.u02.02",
+            "promptMarkdown": "A sociedade é parceria entre quem?",
+            "answerHintMarkdown": "Mortos, vivos e futuros."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Burke: prudência e herança",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os trechos indicados das Reflexões.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.burke.reflections.sel"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u02.t02",
+            "type": "REFLECTION",
+            "title": "Testar a prudência",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Pense numa reforma e diga o que o critério de Burke pediria e o que deixaria sem resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.burke.reflections.sel",
+              "ref.wollstonecraft.vindication.intro-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.burke.reflections.sel"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.liberalismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m03.u03",
+        "title": "Socialismo: Marx",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Apresentar a luta de classes no Manifesto.",
+          "Explicar os princípios de distribuição de Gotha.",
+          "Avaliar objeções."
+        ],
+        "theoryMarkdown": "### Manifesto\n\nMarx e Engels (1848) descrevem a história das sociedades como história de **lutas de classes** e veem no capitalismo uma força que transforma o mundo e gera quem o supere.\n\n### Gotha\n\nNa *Crítica do programa de Gotha*, Marx distingue uma fase em que se distribui segundo o trabalho e uma superior: **de cada um segundo suas capacidades, a cada um segundo suas necessidades**.\n\n### Debate\n\nHá leitores que veem em Marx uma teoria normativa da justiça e outros que negam; a experiência dos regimes do século XX é tema de controvérsia sobre o que se segue dos textos.",
+        "concepts": [
+          {
+            "id": "concept.f11.classe",
+            "term": "Classe",
+            "definitionMarkdown": "Posição definida pela relação com os meios de produção."
+          },
+          {
+            "id": "concept.f11.necessidades",
+            "term": "Princípio das necessidades",
+            "definitionMarkdown": "Distribuição segundo o que cada um precisa."
+          }
+        ],
+        "examplesMarkdown": "- Dois trabalhadores com famílias de tamanhos diferentes recebem salário igual: o critério de necessidades pergunta outra coisa.",
+        "reflectionQuestions": [
+          "Distribuir segundo trabalho é justo?",
+          "O que seria necessidade?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.marx.manifesto.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.marx.gotha.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.rousseau.desigualdade.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.socialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m03.u03.01",
+            "promptMarkdown": "Fórmula de Gotha?",
+            "answerHintMarkdown": "A cada um segundo suas necessidades, na fase superior."
+          },
+          {
+            "id": "rp.f11.m03.u03.02",
+            "promptMarkdown": "Fio do Manifesto?",
+            "answerHintMarkdown": "Luta de classes."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Socialismo: Marx",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções I e II do Manifesto e a parte I da Crítica de Gotha.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.marx.manifesto.1-2",
+              "ref.marx.gotha.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar critérios",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare distribuição por trabalho e por necessidade num caso concreto.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marx.manifesto.1-2",
+              "ref.marx.gotha.1",
+              "ref.rousseau.desigualdade.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.marx.manifesto.1-2",
+              "ref.marx.gotha.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.socialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m03.u04",
+        "title": "Republicanismo: Pettit",
+        "level": 3,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a liberdade como não dominação.",
+          "Distinguir da não interferência.",
+          "Avaliar implicações."
+        ],
+        "theoryMarkdown": "### A ideia\n\nPettit (1997) propõe entender a liberdade como **não dominação**: não estar sujeito à capacidade de alguém interferir arbitrariamente.\n\n### Diferença\n\nUm escravo com senhor bondoso pode não sofrer interferência, mas continua dominado. E uma lei que interfere pode não dominar se for controlada pelos afetados.\n\n### Debate\n\nCríticos perguntam se isso é distinto da liberdade negativa bem entendida ou se cria exigências muito fortes ao Estado.",
+        "concepts": [
+          {
+            "id": "concept.f11.nao-dominacao",
+            "term": "Não dominação",
+            "definitionMarkdown": "Ausência de capacidade arbitrária de interferência."
+          },
+          {
+            "id": "concept.f11.arbitrariedade",
+            "term": "Interferência arbitrária",
+            "definitionMarkdown": "Sem controle pelos interesses e ideias dos afetados."
+          }
+        ],
+        "examplesMarkdown": "- Um empregado que só não é demitido porque o chefe está de bom humor está dominado, mesmo trabalhando em paz.",
+        "reflectionQuestions": [
+          "Toda dependência é dominação?",
+          "Que controles evitam a arbitrariedade?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.pettit.republicanism.1-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.berlin.concepts.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.republicanismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m03.u04.01",
+            "promptMarkdown": "Que é não dominação?",
+            "answerHintMarkdown": "Não estar sujeito a interferência arbitrária possível."
+          },
+          {
+            "id": "rp.f11.m03.u04.02",
+            "promptMarkdown": "Exemplo do senhor bondoso?",
+            "answerHintMarkdown": "Sem interferência, mas dominado."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m03.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m03.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Republicanismo: Pettit",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1 e 2 de Republicanismo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.pettit.republicanism.1-2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Construir um contraexemplo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Crie um caso de dominação sem interferência e um de interferência sem dominação.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.pettit.republicanism.1-2",
+              "ref.berlin.concepts.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.pettit.republicanism.1-2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.republicanismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m03.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m03.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m03.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f11.m06",
+    "title": "Crítica colonial e decolonial",
+    "description": "Fanon, Quijano e a crítica de Táíwò.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f11.m06.u01",
+        "title": "Fanon: colonialismo e violência",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Descrever o mundo colonial no capítulo 1.",
+          "Distinguir descrever e justificar.",
+          "Avaliar objeções."
+        ],
+        "theoryMarkdown": "### O mundo dividido\n\nNo capítulo 1 de *Os condenados da terra* (1961), Fanon descreve o mundo colonial como um mundo **cindido**, mantido pela força; a descolonização é um processo de desordem radical.\n\n### Violência\n\nO texto trata da violência como fruto do colonialismo e como meio de libertação. O quanto o autor a **justifica** ou a **diagnostica** é objeto de disputa, e o último capítulo trata de seus danos psíquicos.\n\n### Contexto\n\nA obra é escrita durante a guerra de libertação da Argélia.",
+        "concepts": [
+          {
+            "id": "concept.f11.colonialismo",
+            "term": "Colonialismo",
+            "definitionMarkdown": "Domínio político e econômico de um povo sobre outro."
+          },
+          {
+            "id": "concept.f11.mundo-cindido",
+            "term": "Mundo cindido",
+            "definitionMarkdown": "Separação rígida entre colonizador e colonizado."
+          }
+        ],
+        "examplesMarkdown": "- Uma cidade com bairros separados, um armado e outro vigiado, mostra a divisão em concreto.",
+        "reflectionQuestions": [
+          "Há violência legítima?",
+          "Descrever é justificar?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.fanon.damnes.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.arendt.truth.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.colonialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m06.u01.01",
+            "promptMarkdown": "Como Fanon descreve o mundo colonial?",
+            "answerHintMarkdown": "Cindido e mantido pela força."
+          },
+          {
+            "id": "rp.f11.m06.u01.02",
+            "promptMarkdown": "Disputa?",
+            "answerHintMarkdown": "Diagnóstico ou justificação da violência."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m06.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Fanon: colonialismo e violência",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 1.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.fanon.damnes.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u01.t02",
+            "type": "DEBATE",
+            "title": "Debater a violência",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Apresente uma leitura diagnóstica e uma justificadora e avalie.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.fanon.damnes.1",
+              "ref.arendt.truth.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.fanon.damnes.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.colonialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m06.u02",
+        "title": "Quijano: colonialidade do poder",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a colonialidade.",
+          "Distinguir de colonialismo.",
+          "Avaliar a tese."
+        ],
+        "theoryMarkdown": "### A tese\n\nAníbal Quijano sustenta que o padrão de poder surgido com a conquista da América combinou **classificação racial** da população e controle do trabalho, e que esse padrão persiste depois das independências.\n\n### Colonialidade\n\n**Colonialismo** é domínio político direto; **colonialidade** é o padrão que sobrevive a ele, também no saber (eurocentrismo).\n\n### Debate\n\nDiscute-se o alcance histórico da categoria e se ela explica demais, perdendo diferenças entre regiões e períodos.",
+        "concepts": [
+          {
+            "id": "concept.f11.colonialidade",
+            "term": "Colonialidade do poder",
+            "definitionMarkdown": "Padrão de poder que persiste após o colonialismo."
+          },
+          {
+            "id": "concept.f11.eurocentrismo",
+            "term": "Eurocentrismo",
+            "definitionMarkdown": "Tomar a experiência europeia como medida universal."
+          }
+        ],
+        "examplesMarkdown": "- Um currículo que só ensina filosofia europeia como «a filosofia» exemplifica o ponto do saber.",
+        "reflectionQuestions": [
+          "Uma categoria que explica tudo explica algo?",
+          "Que evidência a sustenta?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.quijano.coloniality.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.fanon.damnes.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.colonialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m06.u02.01",
+            "promptMarkdown": "Colonialidade x colonialismo?",
+            "answerHintMarkdown": "Padrão persistente x domínio direto."
+          },
+          {
+            "id": "rp.f11.m06.u02.02",
+            "promptMarkdown": "Dois eixos?",
+            "answerHintMarkdown": "Raça e trabalho."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Quijano: colonialidade do poder",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o texto de Quijano.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.quijano.coloniality.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u02.t02",
+            "type": "REFLECTION",
+            "title": "Testar a categoria",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique a noção a um exemplo e diga o que falta para provar.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.quijano.coloniality.integral",
+              "ref.fanon.damnes.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.quijano.coloniality.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.colonialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f11.m06.u03",
+        "title": "Táíwò: contra a «descolonização»",
+        "level": 3,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Apresentar a crítica ao uso amplo de «descolonizar».",
+          "Reconstruir o argumento sobre agência.",
+          "Escrever um ensaio comparativo."
+        ],
+        "theoryMarkdown": "### A tese\n\nEm *Against Decolonisation* (2022), Olúfẹ́mi Táíwò critica o uso ampliado de «descolonizar», que, segundo ele, trata quase toda herança como imposição colonial e apaga a **agência** de africanos que adotaram, transformaram e reivindicaram ideias.\n\n### O ponto\n\nRecusar um conceito porque veio da Europa pode negar que africanos o tenham tornado seu, como na luta por democracia e direitos.\n\n### Debate\n\nDefensores da perspectiva decolonial respondem que as condições de adoção não foram livres. As duas posições devem ser expostas com justiça.",
+        "concepts": [
+          {
+            "id": "concept.f11.agencia",
+            "term": "Agência",
+            "definitionMarkdown": "Capacidade de agir e apropriar-se de ideias."
+          },
+          {
+            "id": "concept.f11.descolonizacao-ampla",
+            "term": "Descolonização ampliada",
+            "definitionMarkdown": "Uso que trata a herança toda como imposição."
+          }
+        ],
+        "examplesMarkdown": "- Um povo que reivindica eleições livres usa um conceito que não precisa ser «estrangeiro».",
+        "reflectionQuestions": [
+          "A origem de uma ideia decide sua validade?",
+          "Há adoção livre sob dominação?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.taiwo.decolonisation.intro",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.quijano.coloniality.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.colonialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f11.m06.u03.01",
+            "promptMarkdown": "Tese de Táíwò?",
+            "answerHintMarkdown": "O uso amplo de «descolonizar» apaga a agência africana."
+          },
+          {
+            "id": "rp.f11.m06.u03.02",
+            "promptMarkdown": "Resposta possível?",
+            "answerHintMarkdown": "A adoção não foi livre."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f11.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f11.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Táíwò: contra a «descolonização»",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a introdução e o capítulo 1.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.taiwo.decolonisation.intro"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u03.t02",
+            "type": "ESSAY",
+            "title": "Ensaio comparativo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva 700 a 1.000 palavras comparando Quijano e Táíwò.\n- Defenda uma tese e responda a uma objeção.\n- Registre no caderno.",
+            "estimatedMinutes": 150,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.taiwo.decolonisation.intro",
+              "ref.quijano.coloniality.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.taiwo.decolonisation.intro"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.colonialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f11.m06.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f11.m06.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f11.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

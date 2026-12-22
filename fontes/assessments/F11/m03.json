@@ -1,0 +1,810 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f11",
+  "assessments": [
+    {
+      "id": "asmt.f11.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m03.u01"
+      },
+      "title": "Avaliação — Liberalismo: Mill e Berlin",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O princípio do dano permite coagir um adulto:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se o costume o proíbe"
+            },
+            {
+              "id": "b",
+              "text": "quando a maioria desaprova"
+            },
+            {
+              "id": "c",
+              "text": "para evitar dano a outros"
+            },
+            {
+              "id": "d",
+              "text": "para seu próprio bem moral"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O bem do próprio agente não basta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Berlin distingue a liberdade negativa como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "participação em assembleia"
+            },
+            {
+              "id": "b",
+              "text": "posse de bens"
+            },
+            {
+              "id": "c",
+              "text": "ausência de interferência"
+            },
+            {
+              "id": "d",
+              "text": "domínio dos desejos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a pergunta sobre quanto o outro me deixa agir.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O temor de Berlin quanto à liberdade positiva é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela negue que existam pessoas"
+            },
+            {
+              "id": "b",
+              "text": "ela proíba qualquer lei"
+            },
+            {
+              "id": "c",
+              "text": "ela seja idêntica à negativa"
+            },
+            {
+              "id": "d",
+              "text": "ela autorize coerção em nome de um eu verdadeiro"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Alguém pode impor o que o «eu superior» quereria.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Mill aplica o princípio do dano sem nenhuma exceção a todos os povos.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele exclui os povos que julga não maduros, o que é criticado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A dificuldade central do princípio é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "provar que há liberdade"
+            },
+            {
+              "id": "b",
+              "text": "definir o que é uma palavra"
+            },
+            {
+              "id": "c",
+              "text": "determinar o que conta como dano"
+            },
+            {
+              "id": "d",
+              "text": "saber se há governos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ofensas, externalidades e riscos disputam o conceito.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O princípio do dano justifica proibir algum risco a si mesmo? Argumente.",
+          "expectedPoints": [
+            "Princípio.",
+            "Caso.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f11.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m03.u02"
+      },
+      "title": "Avaliação — Burke: prudência e herança",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Burke critica sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda forma de propriedade"
+            },
+            {
+              "id": "b",
+              "text": "reformas feitas a partir de abstrações"
+            },
+            {
+              "id": "c",
+              "text": "a existência do Parlamento"
+            },
+            {
+              "id": "d",
+              "text": "qualquer mudança em qualquer lei"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ele admite reformar, não recomeçar do zero.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A sociedade, para Burke, é parceria entre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "indivíduos que hoje votam"
+            },
+            {
+              "id": "b",
+              "text": "mortos, vivos e os que nascerão"
+            },
+            {
+              "id": "c",
+              "text": "o rei e os ministros"
+            },
+            {
+              "id": "d",
+              "text": "os ricos e os pobres"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A continuidade é parte do argumento.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A razão para preferir a reforma é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há erro em instituições antigas"
+            },
+            {
+              "id": "b",
+              "text": "a razão individual é impossível"
+            },
+            {
+              "id": "c",
+              "text": "o futuro é sempre pior que o passado"
+            },
+            {
+              "id": "d",
+              "text": "as instituições guardam saber acumulado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Há conhecimento disperso nos costumes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Burke foi contestado por contemporâneos, entre eles Wollstonecraft.",
+          "answerKey": true,
+          "explanationMarkdown": "A resposta dela é uma das primeiras.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à prudência é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a experiência nunca ensina"
+            },
+            {
+              "id": "b",
+              "text": "a herança pode incluir injustiças"
+            },
+            {
+              "id": "c",
+              "text": "não existem tradições"
+            },
+            {
+              "id": "d",
+              "text": "a revolução não pode acontecer"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Conservar também conserva males.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Quando o costume é razão para conservar? Argumente.",
+          "expectedPoints": [
+            "Critério.",
+            "Exemplo.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f11.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m03.u03"
+      },
+      "title": "Avaliação — Socialismo: Marx",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O Manifesto descreve a história como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "história de lutas de classes"
+            },
+            {
+              "id": "b",
+              "text": "sucessão de reis e dinastias"
+            },
+            {
+              "id": "c",
+              "text": "obra de grandes indivíduos"
+            },
+            {
+              "id": "d",
+              "text": "progresso contínuo da virtude"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a tese de abertura da primeira seção.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na fase superior descrita em Gotha, distribui-se segundo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o nascimento"
+            },
+            {
+              "id": "b",
+              "text": "as necessidades"
+            },
+            {
+              "id": "c",
+              "text": "a propriedade herdada"
+            },
+            {
+              "id": "d",
+              "text": "o mérito militar"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "«A cada um segundo suas necessidades».",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na fase inicial, a distribuição segue:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a vontade do governante"
+            },
+            {
+              "id": "b",
+              "text": "o sorteio entre cidadãos"
+            },
+            {
+              "id": "c",
+              "text": "o preço de mercado livre"
+            },
+            {
+              "id": "d",
+              "text": "a contribuição de trabalho"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Marx considera esse critério ainda desigual.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "É consenso entre intérpretes que Marx tem uma teoria normativa da justiça.",
+          "answerKey": false,
+          "explanationMarkdown": "Há disputa sobre isso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção ao princípio das necessidades é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o trabalho não produz nada"
+            },
+            {
+              "id": "b",
+              "text": "só há um tipo de bem"
+            },
+            {
+              "id": "c",
+              "text": "como determinar necessidades sem arbitrariedade"
+            },
+            {
+              "id": "d",
+              "text": "não existem pessoas com necessidades"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem critério, a distribuição fica indeterminada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Qual critério de distribuição é mais defensável? Justifique e responda a uma objeção.",
+          "expectedPoints": [
+            "Critérios.",
+            "Escolha.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f11.m03.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m03.u04"
+      },
+      "title": "Avaliação — Republicanismo: Pettit",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m03.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso do senhor bondoso mostra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "interferência sem poder"
+            },
+            {
+              "id": "b",
+              "text": "liberdade total"
+            },
+            {
+              "id": "c",
+              "text": "dominação sem interferência"
+            },
+            {
+              "id": "d",
+              "text": "ausência de relação social"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A sujeição está na capacidade, não no ato.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma lei pode interferir sem dominar quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não pode ser contestada"
+            },
+            {
+              "id": "b",
+              "text": "depende só do humor do chefe"
+            },
+            {
+              "id": "c",
+              "text": "é controlada pelos afetados"
+            },
+            {
+              "id": "d",
+              "text": "é secreta e imprevisível"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A arbitrariedade é o critério.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A liberdade republicana difere da de Berlin por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "olhar para a capacidade de interferir, não só o ato"
+            },
+            {
+              "id": "b",
+              "text": "ignorar relações de poder"
+            },
+            {
+              "id": "c",
+              "text": "negar que haja leis"
+            },
+            {
+              "id": "d",
+              "text": "recusar o conceito de cidadão"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O foco muda do que acontece para o que pode acontecer.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há críticos que perguntam se a não dominação se distingue da liberdade negativa bem entendida.",
+          "answerKey": true,
+          "explanationMarkdown": "É um ponto de debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma implicação exigente do ideal é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ninguém pode ter empregado"
+            },
+            {
+              "id": "b",
+              "text": "o Estado deve limitar poderes privados arbitrários"
+            },
+            {
+              "id": "c",
+              "text": "a lei não pode existir"
+            },
+            {
+              "id": "d",
+              "text": "o Estado deve abolir toda regra"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A dominação privada também conta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u04.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A não dominação é melhor conceito de liberdade que a não interferência? Argumente.",
+          "expectedPoints": [
+            "Distinção.",
+            "Tese.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

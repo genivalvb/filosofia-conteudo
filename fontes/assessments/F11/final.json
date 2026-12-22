@@ -1,0 +1,791 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f11",
+  "assessments": [
+    {
+      "id": "asmt.f11.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f11"
+      },
+      "title": "Avaliação final — Filosofia Política",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva as respostas discursivas; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em *República* IV, a justiça é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a vontade da maioria"
+            },
+            {
+              "id": "b",
+              "text": "o interesse do mais forte"
+            },
+            {
+              "id": "c",
+              "text": "a igualdade de bens"
+            },
+            {
+              "id": "d",
+              "text": "cada parte fazer o que lhe cabe"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a definição do livro IV.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O critério aristotélico de regime correto é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a antiguidade"
+            },
+            {
+              "id": "b",
+              "text": "a riqueza dos governantes"
+            },
+            {
+              "id": "c",
+              "text": "o número de governantes"
+            },
+            {
+              "id": "d",
+              "text": "visar o interesse comum"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O fim do governo decide.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em Agostinho, a paz é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a tranquilidade da ordem"
+            },
+            {
+              "id": "b",
+              "text": "o silêncio"
+            },
+            {
+              "id": "c",
+              "text": "o domínio de um povo"
+            },
+            {
+              "id": "d",
+              "text": "o fim de toda lei"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a fórmula do livro XIX.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Leviatã, a condição sem poder comum é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "de democracia direta"
+            },
+            {
+              "id": "b",
+              "text": "de paz natural"
+            },
+            {
+              "id": "c",
+              "text": "de guerra como disposição à luta"
+            },
+            {
+              "id": "d",
+              "text": "de propriedade comum regulada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem poder comum não há segurança.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A ressalva de Locke exige:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pedir licença ao rei"
+            },
+            {
+              "id": "b",
+              "text": "partilhar por igual"
+            },
+            {
+              "id": "c",
+              "text": "não usar o trabalho"
+            },
+            {
+              "id": "d",
+              "text": "deixar o suficiente e igualmente bom aos outros"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o limite à apropriação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vontade geral difere da vontade de todos porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é do governante"
+            },
+            {
+              "id": "b",
+              "text": "visa o bem comum"
+            },
+            {
+              "id": "c",
+              "text": "é sempre unânime"
+            },
+            {
+              "id": "d",
+              "text": "é mais numerosa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A soma de interesses não é o comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica de Pateman mira:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a teoria do valor"
+            },
+            {
+              "id": "b",
+              "text": "a existência do Estado"
+            },
+            {
+              "id": "c",
+              "text": "o silêncio do contrato sobre a subordinação das mulheres"
+            },
+            {
+              "id": "d",
+              "text": "a lógica do silogismo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Há um contrato sexual não narrado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O princípio do dano de Mill:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só permite coerção para evitar dano a outros"
+            },
+            {
+              "id": "b",
+              "text": "protege só a maioria"
+            },
+            {
+              "id": "c",
+              "text": "permite coagir por costume"
+            },
+            {
+              "id": "d",
+              "text": "proíbe toda lei"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O bem próprio não basta.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Burke prefere reformar porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "instituições guardam saber acumulado"
+            },
+            {
+              "id": "b",
+              "text": "o passado é sagrado sempre"
+            },
+            {
+              "id": "c",
+              "text": "não há erros nelas"
+            },
+            {
+              "id": "d",
+              "text": "a razão é impossível"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A prudência pesa a experiência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Pettit entende liberdade como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "participação obrigatória"
+            },
+            {
+              "id": "b",
+              "text": "posse de bens"
+            },
+            {
+              "id": "c",
+              "text": "não dominação"
+            },
+            {
+              "id": "d",
+              "text": "não interferência pura"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A capacidade arbitrária é o critério.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O princípio da diferença justifica desigualdades que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "premiam a antiguidade"
+            },
+            {
+              "id": "b",
+              "text": "favorecem os menos favorecidos"
+            },
+            {
+              "id": "c",
+              "text": "somam mais utilidade"
+            },
+            {
+              "id": "d",
+              "text": "agradam à maioria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A referência são os piores situados.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento do jogador famoso é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rawls"
+            },
+            {
+              "id": "b",
+              "text": "Habermas"
+            },
+            {
+              "id": "c",
+              "text": "Nozick"
+            },
+            {
+              "id": "d",
+              "text": "Arendt"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Mostra que trocas livres rompem padrões.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Habermas, a legitimidade depende de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "decisão de peritos"
+            },
+            {
+              "id": "b",
+              "text": "discussão entre os afetados"
+            },
+            {
+              "id": "c",
+              "text": "força"
+            },
+            {
+              "id": "d",
+              "text": "herança"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Razões públicas sustentam normas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O «direito a ter direitos» indica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pertencer a uma comunidade política"
+            },
+            {
+              "id": "b",
+              "text": "ter bens"
+            },
+            {
+              "id": "c",
+              "text": "ser eleito"
+            },
+            {
+              "id": "d",
+              "text": "viver sem leis"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sem comunidade, os direitos não têm garantidor.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em Mêncio, o mais precioso é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o povo"
+            },
+            {
+              "id": "b",
+              "text": "o soberano"
+            },
+            {
+              "id": "c",
+              "text": "o altar"
+            },
+            {
+              "id": "d",
+              "text": "o exército"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A ordem de 7B.14.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A *ʿasabiyya* designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "conselho de sábios"
+            },
+            {
+              "id": "b",
+              "text": "tributo"
+            },
+            {
+              "id": "c",
+              "text": "direito escrito"
+            },
+            {
+              "id": "d",
+              "text": "coesão de grupo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sustenta a força política.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar Han Feizi e Hobbes pede cuidado porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ambos escreveram na mesma língua"
+            },
+            {
+              "id": "b",
+              "text": "nenhum trata de leis"
+            },
+            {
+              "id": "c",
+              "text": "Hobbes não trata de ordem"
+            },
+            {
+              "id": "d",
+              "text": "a autoridade em Han Feizi não nasce de pacto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A justificação difere.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Colonialidade, para Quijano, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a lei colonial vigente"
+            },
+            {
+              "id": "b",
+              "text": "o nome de uma guerra"
+            },
+            {
+              "id": "c",
+              "text": "padrão que persiste após a independência"
+            },
+            {
+              "id": "d",
+              "text": "um acordo comercial"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ela dura além do domínio direto.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Táíwò critica um uso de «descolonizar» que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "defende o colonialismo"
+            },
+            {
+              "id": "b",
+              "text": "apaga a agência africana"
+            },
+            {
+              "id": "c",
+              "text": "nega a história"
+            },
+            {
+              "id": "d",
+              "text": "proíbe livros"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A apropriação é agência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em filosofia política, um ensaio é avaliado por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "qualidade das razões"
+            },
+            {
+              "id": "b",
+              "text": "popularidade"
+            },
+            {
+              "id": "c",
+              "text": "extensão"
+            },
+            {
+              "id": "d",
+              "text": "posição partidária"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A avaliação é do raciocínio, não da adesão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha um problema de legitimidade ou distribuição. Defenda uma tese, reconstrua a melhor objeção de uma posição oposta e responda.",
+          "expectedPoints": [
+            "Tese.",
+            "Argumento.",
+            "Objeção apresentada com justiça.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, nunca a posição política.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.final.022",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare um autor europeu e um não europeu sobre o fundamento do poder, com critério e limites declarados.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade.",
+            "Critério.",
+            "Limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f11",
+  "assessments": [
+    {
+      "id": "asmt.f11.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m02.u01"
+      },
+      "title": "Avaliação — Hobbes: estado de natureza e soberania",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 13, a condição de guerra é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "conflito apenas entre nações vizinhas"
+            },
+            {
+              "id": "b",
+              "text": "punição imposta por um deus aos homens"
+            },
+            {
+              "id": "c",
+              "text": "disposição conhecida para a luta sem segurança"
+            },
+            {
+              "id": "d",
+              "text": "combate armado sem nenhuma interrupção"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Como o mau tempo, é uma tendência, não um só temporal.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O pacto institui:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um conselho sem poder coercitivo"
+            },
+            {
+              "id": "b",
+              "text": "um soberano autorizado a agir por todos"
+            },
+            {
+              "id": "c",
+              "text": "uma democracia direta obrigatória"
+            },
+            {
+              "id": "d",
+              "text": "a abolição de toda propriedade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A autorização torna os atos do soberano atos dos súditos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ninguém é obrigado a não resistir:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a leis de que discorde"
+            },
+            {
+              "id": "b",
+              "text": "a quem ameaça sua própria vida"
+            },
+            {
+              "id": "c",
+              "text": "a qualquer imposto cobrado"
+            },
+            {
+              "id": "d",
+              "text": "a opiniões contrárias"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A autopreservação limita o que se pode transferir.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O argumento de Hobbes exige que o estado de natureza tenha sido um período histórico datado.",
+          "answerKey": false,
+          "explanationMarkdown": "Funciona como hipótese sobre a falta de poder comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção do mal trocado sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o soberano absoluto pode ser pior que a insegurança"
+            },
+            {
+              "id": "b",
+              "text": "a guerra natural é sempre agradável"
+            },
+            {
+              "id": "c",
+              "text": "não existe nenhum contrato em absoluto"
+            },
+            {
+              "id": "d",
+              "text": "a razão não aconselha paz alguma"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O remédio pode ser mais perigoso que a doença.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O argumento pela soberania é válido? Indique a premissa mais disputável.",
+          "expectedPoints": [
+            "Reconstrução.",
+            "Premissa.",
+            "Razão."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f11.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m02.u02"
+      },
+      "title": "Avaliação — Locke: propriedade, consentimento e resistência",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O fim do governo, para Locke, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "distribuir terras por igual"
+            },
+            {
+              "id": "b",
+              "text": "aumentar o poder do monarca"
+            },
+            {
+              "id": "c",
+              "text": "preservar vida, liberdade e bens"
+            },
+            {
+              "id": "d",
+              "text": "impor uma religião única"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A propriedade em sentido amplo inclui essas três.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um limite à apropriação é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "entregar tudo ao soberano"
+            },
+            {
+              "id": "b",
+              "text": "pedir autorização a cada pessoa"
+            },
+            {
+              "id": "c",
+              "text": "produzir somente para troca"
+            },
+            {
+              "id": "d",
+              "text": "deixar o suficiente e de igual qualidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a chamada ressalva lockiana.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 19, o povo pode resistir quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um imposto é impopular"
+            },
+            {
+              "id": "b",
+              "text": "o governo atenta contra o fim que o justifica"
+            },
+            {
+              "id": "c",
+              "text": "o rei troca de ministros"
+            },
+            {
+              "id": "d",
+              "text": "há divergência de opinião"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O poder volta a quem o confiou.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A relação de Locke com o colonialismo é tema de crítica acadêmica.",
+          "answerKey": true,
+          "explanationMarkdown": "Há estudos que examinam esses vínculos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma dificuldade do consentimento tácito é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o consentimento expresso é impossível"
+            },
+            {
+              "id": "b",
+              "text": "ninguém pode usar estradas públicas"
+            },
+            {
+              "id": "c",
+              "text": "quase todo residente «consentiria» sem escolher"
+            },
+            {
+              "id": "d",
+              "text": "só o rei pode consentir"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A noção se expande até esvaziar a escolha.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Há limites para o direito de resistência? Argumente a partir de Locke.",
+          "expectedPoints": [
+            "Locke reconstruído.",
+            "Limite.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f11.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m02.u03"
+      },
+      "title": "Avaliação — Rousseau: a vontade geral",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vontade geral:",
+          "options": [
+            {
+              "id": "a",
+              "text": "visa o bem comum"
+            },
+            {
+              "id": "b",
+              "text": "é a opinião de um partido"
+            },
+            {
+              "id": "c",
+              "text": "é a soma dos interesses privados"
+            },
+            {
+              "id": "d",
+              "text": "é o querer do governante"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Distingue-se da vontade de todos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A alienação total no contrato se faz:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a um conselho de sábios"
+            },
+            {
+              "id": "b",
+              "text": "à comunidade inteira"
+            },
+            {
+              "id": "c",
+              "text": "a um monarca hereditário"
+            },
+            {
+              "id": "d",
+              "text": "a uma nação vizinha"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Por ser igual para todos, ninguém fica sujeito a outro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Forçado a ser livre» é controverso porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nega toda forma de soberania"
+            },
+            {
+              "id": "b",
+              "text": "proíbe qualquer assembleia"
+            },
+            {
+              "id": "c",
+              "text": "contradiz a existência de leis"
+            },
+            {
+              "id": "d",
+              "text": "pode justificar coerção em nome da liberdade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Quem define a liberdade verdadeira pode impô-la.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Rousseau, a soma das vontades particulares é sempre igual à vontade geral.",
+          "answerKey": false,
+          "explanationMarkdown": "A vontade de todos pode divergir do bem comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resposta favorável diz que obedecer à lei:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é seguir uma regra que o cidadão dá a si mesmo"
+            },
+            {
+              "id": "b",
+              "text": "dispensa participar das decisões"
+            },
+            {
+              "id": "c",
+              "text": "depende só da força do Estado"
+            },
+            {
+              "id": "d",
+              "text": "é abrir mão de toda vontade própria"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a ideia de autonomia política.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Defenda ou rejeite a ideia de vontade geral, respondendo à objeção da tirania.",
+          "expectedPoints": [
+            "Conceito.",
+            "Tese.",
+            "Resposta à objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f11.m02.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f11.m02.u04"
+      },
+      "title": "Avaliação — Pateman: o contrato sexual",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f11.m02.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Pateman argumenta que o contrato social:",
+          "options": [
+            {
+              "id": "a",
+              "text": "garante igualdade sem exceção"
+            },
+            {
+              "id": "b",
+              "text": "é idêntico em todos os autores"
+            },
+            {
+              "id": "c",
+              "text": "silencia a subordinação das mulheres"
+            },
+            {
+              "id": "d",
+              "text": "foi assinado em uma data conhecida"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O que se conta deixa algo de fora.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Pateman, o contrato:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é sempre o oposto de dominação"
+            },
+            {
+              "id": "b",
+              "text": "pode ser meio de instituir dominação"
+            },
+            {
+              "id": "c",
+              "text": "só existe em relações comerciais"
+            },
+            {
+              "id": "d",
+              "text": "não tem efeitos sociais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Consentir formalmente não exclui sujeição.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma resposta contratualista possível é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "corrigir o procedimento com igualdade de posição"
+            },
+            {
+              "id": "b",
+              "text": "negar que existam mulheres cidadãs"
+            },
+            {
+              "id": "c",
+              "text": "trocar o contrato por herança"
+            },
+            {
+              "id": "d",
+              "text": "abandonar toda ideia de justiça"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Tenta-se reformar a teoria por dentro.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Pateman propõe apenas mais contratos, sem revisar a figura do indivíduo contratante.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela questiona a própria figura.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O livro de Pateman é de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1651"
+            },
+            {
+              "id": "b",
+              "text": "1848"
+            },
+            {
+              "id": "c",
+              "text": "1988"
+            },
+            {
+              "id": "d",
+              "text": "1762"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É uma obra de teoria política do fim do século XX.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u04.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A crítica de Pateman atinge o contratualismo como um todo? Argumente.",
+          "expectedPoints": [
+            "Crítica fiel.",
+            "Alcance.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
