@@ -7,5 +7,6 @@ for s in base rubrics bib m01 m02 m03 m04 disc bib_f07 f07_m01 f07_m02 f07_m03 f
   python3 $s.py
 done
 python3 banco.py
+python3 banca_p11.py
 python3 apply_verification.py
 echo "fontes regeneradas"
