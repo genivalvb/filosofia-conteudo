@@ -62,7 +62,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Porque é falsa"
+              "text": "Porque o que Eutífron descreve é falso, já que o pai dele não matou ninguém de propósito"
             },
             {
               "id": "b",
@@ -70,7 +70,7 @@
             },
             {
               "id": "c",
-              "text": "Porque é impiedosa"
+              "text": "Porque processar o próprio pai é ímpio, e um ato ímpio não pode servir para definir nada"
             },
             {
               "id": "d",
@@ -167,6 +167,78 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Perto do fim do *Eutífron* (15b–c), Sócrates diz que o argumento andou em círculo. Que razão sustenta essa observação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a conversa voltou a uma definição já examinada"
+            },
+            {
+              "id": "b",
+              "text": "os deuses discordam sobre o que lhes é caro"
+            },
+            {
+              "id": "c",
+              "text": "Eutífron voltou a citar o processo contra o pai"
+            },
+            {
+              "id": "d",
+              "text": "Sócrates retomou uma definição que ele mesmo defende"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A discussão retorna ao «caro aos deuses», que já havia esbarrado em dificuldade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um leitor discorda do texto na primeira página, antes de saber qual é a tese. O principal risco é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "criticar uma posição que o texto não sustenta"
+            },
+            {
+              "id": "b",
+              "text": "fazer um resumo mais longo que o necessário"
+            },
+            {
+              "id": "c",
+              "text": "contestar as premissas sem tocar na conclusão"
+            },
+            {
+              "id": "d",
+              "text": "concordar depois com tudo o que o autor sustenta"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A leitura crítica vem depois da reconstrução.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -178,7 +250,7 @@
       },
       "title": "Avaliação — Reconstruir argumentos com caridade",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
@@ -229,7 +301,7 @@
           "options": [
             {
               "id": "a",
-              "text": "O que é a justiça?"
+              "text": "O que é a justiça: uma parte da piedade ou o todo do qual a piedade é uma parte menor?"
             },
             {
               "id": "b",
@@ -241,7 +313,7 @@
             },
             {
               "id": "d",
-              "text": "É piedoso processar o próprio pai?"
+              "text": "É piedoso processar o próprio pai quando se tem certeza de que ele cometeu uma falta grave?"
             }
           ],
           "answerKey": [
@@ -265,7 +337,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Concordar com o autor"
+              "text": "Concordar com o autor sempre que a passagem admitir uma leitura que pareça razoável a quem lê"
             },
             {
               "id": "b",
@@ -277,7 +349,7 @@
             },
             {
               "id": "d",
-              "text": "Atribuir ao autor a melhor tese possível, mesmo que o texto não a permita"
+              "text": "Atribuir ao autor a melhor tese que se possa imaginar, ainda que o texto não a permita de modo algum"
             }
           ],
           "answerKey": [
@@ -362,7 +434,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Os deuses existem"
+              "text": "Se A é a razão de B, então tudo o que explica B explica também a própria A"
             },
             {
               "id": "b",
@@ -370,7 +442,7 @@
             },
             {
               "id": "c",
-              "text": "Eutífron é piedoso"
+              "text": "Se os deuses amam algo, esse algo é piedoso pelo simples fato de ser amado"
             },
             {
               "id": "d",
@@ -390,6 +462,100 @@
           ],
           "neutralityChecked": true,
           "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na reconstrução da unidade, a premissa 1 diz que, se ser piedoso fosse o mesmo que ser amado pelos deuses, o piedoso seria piedoso porque é amado; a premissa 2, que os deuses amam o piedoso porque ele é piedoso. O que mudaria se Eutífron tivesse escolhido a segunda alternativa de 10a (o piedoso é piedoso porque é amado)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a premissa 1 ficaria falsa, e a conclusão ganharia força"
+            },
+            {
+              "id": "b",
+              "text": "a conclusão continuaria provada, sem depender do que Eutífron admite"
+            },
+            {
+              "id": "c",
+              "text": "ficaria provado que os valores não dependem da vontade de ninguém"
+            },
+            {
+              "id": "d",
+              "text": "a premissa 2 cairia, e o argumento não sustentaria a conclusão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A premissa 2 é a admissão de Eutífron de que os deuses amam o piedoso porque ele é piedoso.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um autor propõe reduzir o dever de casa nos primeiros anos. Um crítico demonstra que abolir todo estudo fora da escola seria ruim. Como avaliar a crítica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é caridosa, porque torna a posição do autor mais nítida e mais fácil de julgar"
+            },
+            {
+              "id": "b",
+              "text": "pode acertar sobre abolir e não atingir a proposta de reduzir"
+            },
+            {
+              "id": "c",
+              "text": "falha só por não declarar sua premissa implícita"
+            },
+            {
+              "id": "d",
+              "text": "refuta a proposta, porque abolir o estudo é apenas um modo mais forte de reduzi-lo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Refutar uma versão mais extrema não mostra nada sobre a versão defendida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 8,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u02.009",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Reconstrua um argumento que você ouviu nesta semana: escreva as premissas numeradas, a conclusão e a premissa implícita.",
+          "expectedPoints": [
+            "Conclusão identificada.",
+            "Premissas em frases completas.",
+            "Premissa implícita explicitada."
+          ],
+          "rubricId": "rub.producao-curta",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c14"
+          ],
+          "neutralityChecked": true,
+          "sequence": 9,
           "reviewStatus": "APPROVED"
         }
       ]
@@ -464,7 +630,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Deve-se ler um único livro a vida inteira"
+              "text": "Deve-se escolher um único livro e relê-lo a vida inteira, sem passar a nenhum outro"
             },
             {
               "id": "b",
@@ -476,7 +642,7 @@
             },
             {
               "id": "d",
-              "text": "Deve-se copiar literalmente os bons autores"
+              "text": "Deve-se copiar literalmente os bons autores, para que o estilo deles se torne o seu"
             }
           ],
           "answerKey": [
@@ -564,6 +730,78 @@
           ],
           "neutralityChecked": true,
           "sequence": 5,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Quem está em toda parte não está em lugar nenhum; logo, convém demorar-se em poucos autores.» Que premissa implícita liga a razão à conclusão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem lê muitos livros esquece o primeiro que leu"
+            },
+            {
+              "id": "b",
+              "text": "os autores antigos ensinam mais que os recentes"
+            },
+            {
+              "id": "c",
+              "text": "só se assimila aquilo em que a atenção se demora"
+            },
+            {
+              "id": "d",
+              "text": "o que se recolhe de um autor deve ser copiado"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem a ligação entre demora e assimilação, não se segue que convenha ler poucos autores (carta 2).",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Numa nota lê-se: «Para Sêneca, quem está em toda parte não está em lugar nenhum, o que prova que cursos com muitos autores são inúteis (carta 2).» Qual é o problema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "usa uma paráfrase num ponto em que só caberia a citação literal"
+            },
+            {
+              "id": "b",
+              "text": "aplica um autor antigo a uma discussão atual"
+            },
+            {
+              "id": "c",
+              "text": "indica a carta pelo número em vez de indicar a página da edição"
+            },
+            {
+              "id": "d",
+              "text": "junta a ideia do autor e uma conclusão própria sem separá-las"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A conclusão sobre os cursos é do anotador e precisa aparecer como comentário.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
           "reviewStatus": "APPROVED"
         }
       ]

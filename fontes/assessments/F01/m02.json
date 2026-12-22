@@ -81,7 +81,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Que a mesa não existe"
+              "text": "Que a mesa não existe fora da percepção, pois tudo o que dela se conhece muda conforme quem a observa de perto"
             },
             {
               "id": "b",
@@ -89,7 +89,7 @@
             },
             {
               "id": "c",
-              "text": "Que a cor real é sempre marrom"
+              "text": "Que a cor real da mesa é o marrom visto sob luz comum, sendo as demais variações erros que se podem descartar"
             },
             {
               "id": "d",
@@ -134,7 +134,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Um objeto físico independente"
+              "text": "O objeto físico que existe independentemente de qualquer pessoa que o perceba"
             },
             {
               "id": "b",
@@ -142,7 +142,7 @@
             },
             {
               "id": "c",
-              "text": "Uma crença justificada"
+              "text": "A crença justificada que se forma depois de examinar várias percepções juntas"
             },
             {
               "id": "d",
@@ -170,7 +170,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Só estética"
+              "text": "Somente a estética, porque a pergunta trata do modo como a experiência aparece"
             },
             {
               "id": "b",
@@ -178,7 +178,7 @@
             },
             {
               "id": "c",
-              "text": "Só lógica formal"
+              "text": "Somente a lógica, porque a pergunta trata da forma do raciocínio empregado"
             },
             {
               "id": "d",
@@ -199,6 +199,78 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Os sentidos mostram cores diferentes na mesa; logo, a mesa não existe.» O passo que falta justificar é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que variar na aparência implique não haver coisa alguma"
+            },
+            {
+              "id": "b",
+              "text": "que a cor da mesa mude conforme a luz e o ponto de vista de quem olha"
+            },
+            {
+              "id": "c",
+              "text": "que se possa distinguir a aparência da mesa daquilo que a mesa é"
+            },
+            {
+              "id": "d",
+              "text": "que a forma e a textura também variem com o observador"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Da variação das aparências não se segue, sem premissa adicional, a inexistência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um colega diz que o mapa das áreas é a estrutura natural da filosofia. A melhor razão para duvidar, com base na unidade, é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "cada área indicada no mapa ganha disciplina própria ao longo do curso"
+            },
+            {
+              "id": "b",
+              "text": "várias das áreas listadas têm nomes que vêm do grego antigo"
+            },
+            {
+              "id": "c",
+              "text": "outras tradições organizaram o campo de outro modo"
+            },
+            {
+              "id": "d",
+              "text": "a história da filosofia atravessa todas as áreas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A divisão é convenção; o Nyāya parte de outra organização.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -209,8 +281,8 @@
         "id": "unit.f01.m02.u02"
       },
       "title": "Avaliação — Métodos da filosofia",
-      "kind": "OBJECTIVE",
-      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
@@ -259,7 +331,7 @@
           "options": [
             {
               "id": "a",
-              "text": "É uma crença religiosa de Descartes"
+              "text": "É uma crença religiosa que Descartes sustenta até o fim do texto"
             },
             {
               "id": "b",
@@ -267,7 +339,7 @@
             },
             {
               "id": "c",
-              "text": "É uma prova da existência do mundo"
+              "text": "É uma prova de que o mundo exterior existe tal como o percebemos"
             },
             {
               "id": "d",
@@ -296,7 +368,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Quem afirma algo verdadeiro sabendo que é verdadeiro"
+              "text": "Quem afirma algo verdadeiro e sabe muito bem que aquilo é verdadeiro"
             },
             {
               "id": "b",
@@ -304,7 +376,7 @@
             },
             {
               "id": "c",
-              "text": "Quem fica em silêncio diante de uma pergunta"
+              "text": "Quem se cala diante de uma pergunta por não ter opinião sobre o assunto"
             },
             {
               "id": "d",
@@ -349,7 +421,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Porque não tinha tempo"
+              "text": "Porque as opiniões particulares são todas certas, e só os princípios gerais admitem dúvida"
             },
             {
               "id": "b",
@@ -357,7 +429,7 @@
             },
             {
               "id": "c",
-              "text": "Porque as opiniões eram todas falsas"
+              "text": "Porque já tinha mostrado que cada uma das suas opiniões anteriores era falsa"
             },
             {
               "id": "d",
@@ -385,7 +457,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Os sentidos sempre enganam"
+              "text": "Os sentidos nos enganam sempre, sobre qualquer coisa que seja"
             },
             {
               "id": "b",
@@ -393,7 +465,7 @@
             },
             {
               "id": "c",
-              "text": "Dois mais três são cinco"
+              "text": "Dois mais três são cinco, quer estejamos acordados, quer não"
             },
             {
               "id": "d",
@@ -414,8 +486,103 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Descartes não para no argumento do sonho. O que esse argumento ainda deixa de pé e o leva a uma hipótese mais forte?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a existência de sinais certos que separam o sono da vigília"
+            },
+            {
+              "id": "b",
+              "text": "a confiança de que os sentidos nunca o enganaram"
+            },
+            {
+              "id": "c",
+              "text": "a certeza de estar, naquele momento, sentado junto ao fogo"
+            },
+            {
+              "id": "d",
+              "text": "verdades simples, que parecem valer também em sonho"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Mesmo em sonho, dois mais três parecem ser cinco; para pôr isso em dúvida, Descartes considera a hipótese do enganador.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Eu não entraria na máquina de experiências; logo, está provado que ninguém valoriza só o prazer.» Que limite do método essa conclusão ignora?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o experimento só teria valor se a máquina pudesse de fato ser construída"
+            },
+            {
+              "id": "b",
+              "text": "o experimento só informa algo quando a pessoa recusa entrar"
+            },
+            {
+              "id": "c",
+              "text": "a reação pode depender de intuições que outros não compartilham"
+            },
+            {
+              "id": "d",
+              "text": "experimentos mentais não alcançam perguntas que envolvam valores ou fins"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A reação de uma pessoa não garante a de todas, e o experimento não prova sozinho.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 8,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u02.009",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Invente um experimento mental que teste uma tese sua; diga o que a reação à situação mostraria sobre a tese e o que ele não prova.",
+          "expectedPoints": [
+            "Enuncia a tese.",
+            "Descreve a situação imaginada.",
+            "Diz o que se segue e o que não se segue."
+          ],
+          "rubricId": "rub.producao-curta",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 9,
+          "reviewStatus": "APPROVED"
         }
-      ]
+      ],
+      "rubricId": "rub.producao-curta"
     },
     {
       "id": "asmt.f01.m02.u03",
@@ -440,7 +607,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Ele não tem entendimento"
+              "text": "A causa é que a pessoa não dispõe de entendimento suficiente para julgar"
             },
             {
               "id": "b",
@@ -448,7 +615,7 @@
             },
             {
               "id": "c",
-              "text": "Ele é jovem"
+              "text": "A causa é a pouca idade, que se resolve por si mesma com o passar dos anos"
             },
             {
               "id": "d",
@@ -529,11 +696,11 @@
           "options": [
             {
               "id": "a",
-              "text": "Ela parte da tese de que Deus existe"
+              "text": "Ela toma como ponto de partida que Deus existe e procura as consequências"
             },
             {
               "id": "b",
-              "text": "Ela parte da tese de que Deus não existe"
+              "text": "Ela toma como ponto de partida que Deus não existe e examina as crenças"
             },
             {
               "id": "c",
@@ -592,6 +759,78 @@
           ],
           "neutralityChecked": true,
           "sequence": 5,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo a distinção de Kant, um oficial que publica, como estudioso, críticas a uma ordem que cumpre em serviço:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sai da menoridade somente se desobedecer"
+            },
+            {
+              "id": "b",
+              "text": "se contradiz, pois obedecer implica concordar"
+            },
+            {
+              "id": "c",
+              "text": "faz um uso privado que pode ser proibido"
+            },
+            {
+              "id": "d",
+              "text": "não se contradiz, pois são dois usos da razão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Uso público e uso privado têm regimes diferentes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Numa cidade, servidores podem publicar críticas a qualquer norma, mas devem cumprir todas em serviço. Que reserva à distinção de Kant esse caso ilustra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o arranjo impede o servidor de escrever qualquer coisa sobre a sua própria função"
+            },
+            {
+              "id": "b",
+              "text": "quem cumpre a norma já não pode julgá-la como estudioso"
+            },
+            {
+              "id": "c",
+              "text": "o arranjo trata a menoridade como simples falta de inteligência de quem obedece"
+            },
+            {
+              "id": "d",
+              "text": "a liberdade de publicar pode conviver com obediência muito ampla"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a leitura crítica citada na unidade; há também quem veja na distinção uma defesa da liberdade de pensamento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
           "reviewStatus": "APPROVED"
         }
       ]

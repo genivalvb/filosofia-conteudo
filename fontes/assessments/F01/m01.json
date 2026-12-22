@@ -10,7 +10,7 @@
       },
       "title": "Avaliação — O espanto e a pergunta filosófica",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
@@ -62,7 +62,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Por necessidade prática de medir terras"
+              "text": "Por necessidade prática de medir terras e prever as colheitas"
             },
             {
               "id": "b",
@@ -70,7 +70,7 @@
             },
             {
               "id": "c",
-              "text": "Por ordem das autoridades religiosas"
+              "text": "Por determinação das autoridades religiosas de cada cidade"
             },
             {
               "id": "d",
@@ -183,6 +183,100 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Toda pergunta que me deixa perplexo é filosófica.» Qual caso mostra que essa premissa é falsa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ficar perplexo sobre o que faz alguém ser a mesma pessoa"
+            },
+            {
+              "id": "b",
+              "text": "ficar perplexo por não saber onde deixou as chaves"
+            },
+            {
+              "id": "c",
+              "text": "ficar perplexo sobre quando se pode dizer que se sabe algo"
+            },
+            {
+              "id": "d",
+              "text": "ficar perplexo sobre o que torna justa uma punição"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Há perplexidade que se resolve com dados; o espanto não basta para tornar uma pergunta filosófica.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Alguém conclui: «Aristóteles e Platão falam do espanto; logo, está provado que a filosofia sempre começa assim». O problema é que a conclusão:",
+          "options": [
+            {
+              "id": "a",
+              "text": "supõe que os dois autores discordam sobre o papel do espanto"
+            },
+            {
+              "id": "b",
+              "text": "contradiz o que os dois autores dizem sobre a ignorância"
+            },
+            {
+              "id": "c",
+              "text": "toma como fato uma tese apoiada só em textos de uma tradição"
+            },
+            {
+              "id": "d",
+              "text": "atribui aos dois autores uma palavra que nenhum deles usa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Dois textos de uma mesma tradição mostram que a tese foi defendida, não que ela vale sempre; a unidade a apresenta como tese, não como fato.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 8,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u01.009",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Proponha uma pergunta sua que misture dados, autoridade e conceito e separe as três partes.",
+          "expectedPoints": [
+            "Formula uma pergunta própria.",
+            "Separa a parte empírica e a de autoridade.",
+            "Isola a parte conceitual e diz por que dados não a resolvem."
+          ],
+          "rubricId": "rub.producao-curta",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c14"
+          ],
+          "neutralityChecked": true,
+          "sequence": 9,
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -284,7 +378,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Que nada sabiam"
+              "text": "Que nada sabiam, nem mesmo os ofícios pelos quais eram conhecidos na cidade"
             },
             {
               "id": "b",
@@ -292,7 +386,7 @@
             },
             {
               "id": "c",
-              "text": "Que eram mais sábios que ele em tudo"
+              "text": "Que eram mais sábios que ele, tanto no ofício como nas coisas mais importantes"
             },
             {
               "id": "d",
@@ -336,7 +430,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Na abertura da defesa"
+              "text": "Na abertura da defesa, quando pede desculpas por falar do seu modo habitual e não como orador"
             },
             {
               "id": "b",
@@ -348,7 +442,7 @@
             },
             {
               "id": "d",
-              "text": "No diálogo com Eutífron"
+              "text": "Nas palavras finais, depois da sentença de morte, quando fala aos que o absolveram sobre o que a morte pode ser"
             }
           ],
           "answerKey": [
@@ -396,7 +490,7 @@
           "options": [
             {
               "id": "a",
-              "text": "O oráculo disse que ninguém era mais sábio que Sócrates"
+              "text": "O oráculo declarou que não havia ninguém mais sábio que Sócrates"
             },
             {
               "id": "b",
@@ -404,7 +498,7 @@
             },
             {
               "id": "c",
-              "text": "Os políticos julgavam saber o que não sabiam"
+              "text": "Os políticos examinados julgavam saber o que de fato não sabiam"
             },
             {
               "id": "d",
@@ -437,7 +531,7 @@
       },
       "title": "Avaliação — Para que serve a filosofia?",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
@@ -453,7 +547,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Porque os filósofos não usam argumentos"
+              "text": "Porque os filósofos preferem relatar opiniões a sustentá-las com argumentos organizados"
             },
             {
               "id": "b",
@@ -461,7 +555,7 @@
             },
             {
               "id": "c",
-              "text": "Porque toda pergunta filosófica é sem sentido"
+              "text": "Porque nenhuma das perguntas filosóficas tem sentido suficiente para admitir uma resposta"
             },
             {
               "id": "d",
@@ -489,7 +583,7 @@
           "options": [
             {
               "id": "a",
-              "text": "A falta de verbas para universidades"
+              "text": "A falta de recursos para manter os departamentos e as revistas da área"
             },
             {
               "id": "b",
@@ -497,7 +591,7 @@
             },
             {
               "id": "c",
-              "text": "O fim da filosofia"
+              "text": "O acúmulo de leituras antigas que ninguém consegue mais organizar direito"
             },
             {
               "id": "d",
@@ -542,7 +636,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Russell aceita que a filosofia é inútil e por isso deve ser abandonada"
+              "text": "Russell concede que a filosofia é inútil, mas sustenta que mesmo assim convém cultivá-la por lazer"
             },
             {
               "id": "b",
@@ -550,7 +644,7 @@
             },
             {
               "id": "c",
-              "text": "Russell promete que a filosofia gera riqueza"
+              "text": "Russell mostra que a filosofia gera riqueza, ainda que de modo indireto e só depois de muito tempo"
             },
             {
               "id": "d",
@@ -596,6 +690,100 @@
           ],
           "neutralityChecked": true,
           "sequence": 5,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção «a filosofia quase não chega a respostas definitivas; logo, não tem valor» depende de qual premissa, que Russell rejeita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que uma investigação só vale pelas respostas seguras que dá"
+            },
+            {
+              "id": "b",
+              "text": "que ainda há perguntas que não sabemos como resolver com segurança"
+            },
+            {
+              "id": "c",
+              "text": "que os costumes de cada época limitam aquilo que se consegue pensar"
+            },
+            {
+              "id": "d",
+              "text": "que as ciências nasceram de perguntas filosóficas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Para Russell, parte do valor da filosofia está na própria incerteza; a objeção supõe que só respostas seguras têm valor.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dois grupos propõem definições diferentes de «liberdade» e ambos dizem ter consertado a confusão. Por que a imagem do encanamento, sozinha, não decide entre eles?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela reserva o conserto de conceitos aos especialistas"
+            },
+            {
+              "id": "b",
+              "text": "ela trata de canos e não alcança conceitos de uso público"
+            },
+            {
+              "id": "c",
+              "text": "ela não diz como saber se um conserto conceitual foi bom"
+            },
+            {
+              "id": "d",
+              "text": "ela supõe que conceitos não geram conflito na vida comum"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A imagem descreve a tarefa de consertar, mas não fornece critério de sucesso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u03.008",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Escolha um conceito que gera confusão em uma discussão que você conhece. Em um parágrafo, diga o que a imagem do encanamento, de Midgley, ajuda ou não ajuda a entender nesse caso, e responda a uma objeção à sua leitura.",
+          "expectedPoints": [
+            "Identifica o conceito e a confusão.",
+            "Usa a imagem com fidelidade e toma posição sobre o alcance dela.",
+            "Formula e responde uma objeção."
+          ],
+          "rubricId": "rub.producao-curta",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 8,
           "reviewStatus": "APPROVED"
         }
       ]

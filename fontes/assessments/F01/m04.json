@@ -10,7 +10,7 @@
       },
       "title": "Avaliação — Onde começa a filosofia?",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
@@ -64,7 +64,7 @@
           "options": [
             {
               "id": "a",
-              "text": "A filosofia nasceu no Egito"
+              "text": "A filosofia nasceu entre os egípcios e foi depois levada aos gregos"
             },
             {
               "id": "b",
@@ -72,11 +72,11 @@
             },
             {
               "id": "c",
-              "text": "A filosofia nasceu na Índia"
+              "text": "A questão da origem não pode ser decidida com os relatos disponíveis"
             },
             {
               "id": "d",
-              "text": "A origem é impossível de determinar"
+              "text": "A filosofia começou ao mesmo tempo em vários povos, sem prioridade de nenhum deles"
             }
           ],
           "answerKey": [
@@ -117,7 +117,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Incluir tudo"
+              "text": "Admitir como filosofia qualquer visão de mundo, mesmo sem exame"
             },
             {
               "id": "b",
@@ -125,7 +125,7 @@
             },
             {
               "id": "c",
-              "text": "Exigir argumentos"
+              "text": "Excluir os textos que não apresentam argumentos explícitos em etapas"
             },
             {
               "id": "d",
@@ -183,7 +183,7 @@
             },
             {
               "id": "b",
-              "text": "Os gregos escreveram mais livros que os outros povos"
+              "text": "Os gregos escreveram mais livros que os demais povos antigos"
             },
             {
               "id": "c",
@@ -191,7 +191,7 @@
             },
             {
               "id": "d",
-              "text": "Toda palavra pode ser traduzida"
+              "text": "Toda palavra pode ser traduzida sem perda para qualquer língua"
             }
           ],
           "answerKey": [
@@ -208,6 +208,100 @@
           ],
           "neutralityChecked": true,
           "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Diógenes Laércio registra que alguns atribuíam a origem da filosofia aos magos persas; logo, está provado que ela começou na Pérsia.» Qual é a falha?",
+          "options": [
+            {
+              "id": "a",
+              "text": "supõe que os magos usavam a palavra grega para o que faziam"
+            },
+            {
+              "id": "b",
+              "text": "toma o relato de uma opinião como prova de que é verdadeira"
+            },
+            {
+              "id": "c",
+              "text": "atribui a Diógenes um relato sobre povos que ele não menciona"
+            },
+            {
+              "id": "d",
+              "text": "usa um texto antigo num debate que só surgiu na modernidade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Diógenes registra a opinião e discorda dela (Prólogo, §§ 1–4).",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um catálogo classifica como filosofia uma lista de conselhos sobre a vida boa, apenas enunciados um após o outro, «porque tratam da ação boa». Qual é o problema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o critério dos temas, sozinho, admite o que não foi examinado"
+            },
+            {
+              "id": "b",
+              "text": "o critério das instituições exige que haja razões e objeções"
+            },
+            {
+              "id": "c",
+              "text": "o critério do método exclui todo texto sobre a ação boa"
+            },
+            {
+              "id": "d",
+              "text": "o critério do nome admite tudo o que trate da vida boa e justa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Tratar de um tema filosófico não basta para haver exame crítico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 8,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u01.009",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Uma coletânea de provérbios sobre como viver conta como filosofia pelo critério do método? Diga, em um parágrafo, o que precisaria aparecer no texto para mudar o veredito e responda a uma objeção.",
+          "expectedPoints": [
+            "Aplica o critério (problema, razões, resposta a objeções).",
+            "Diz o que mudaria o veredito.",
+            "Formula e responde uma objeção."
+          ],
+          "rubricId": "rub.producao-curta",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 9,
           "reviewStatus": "APPROVED"
         }
       ]
@@ -272,7 +366,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Confúcio escreveu o livro de próprio punho"
+              "text": "Foi escrito pelo próprio Confúcio no fim da vida e transmitido sem alteração pelos discípulos desde então"
             },
             {
               "id": "b",
@@ -280,7 +374,7 @@
             },
             {
               "id": "c",
-              "text": "Foi escrito por Zhuangzi"
+              "text": "É obra de Zhuangzi, que pôs na boca de Confúcio as doutrinas da sua própria escola para divulgá-las melhor"
             },
             {
               "id": "d",
@@ -309,7 +403,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Os peixes não existem"
+              "text": "Peixes não sentem coisa alguma; como poderiam então estar alegres?"
             },
             {
               "id": "b",
@@ -317,7 +411,7 @@
             },
             {
               "id": "c",
-              "text": "Os peixes estão tristes"
+              "text": "A água do rio está turva; como se pode ver o que os peixes fazem?"
             },
             {
               "id": "d",
@@ -376,6 +470,78 @@
           ],
           "neutralityChecked": true,
           "sequence": 5,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na resposta «você não é eu; como sabe que eu não sei?», Zhuangzi:",
+          "options": [
+            {
+              "id": "a",
+              "text": "aplica a Huizi a mesma exigência que Huizi usou"
+            },
+            {
+              "id": "b",
+              "text": "aceita que nada se pode saber sobre os peixes"
+            },
+            {
+              "id": "c",
+              "text": "apela à autoridade de Confúcio contra Huizi"
+            },
+            {
+              "id": "d",
+              "text": "prova com observações que os peixes sentem alegria"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Volta a estrutura da objeção contra quem a fez.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A comparação entre Analectos 2.17 e Apologia 21d tem limites porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só o dito chinês chega a distinguir entre saber e não saber"
+            },
+            {
+              "id": "b",
+              "text": "o dito chinês afirma que, no fim, nada se pode saber de fato"
+            },
+            {
+              "id": "c",
+              "text": "um trata de formação moral; o outro, do exame de quem se diz sábio"
+            },
+            {
+              "id": "d",
+              "text": "Confúcio examina em público quem tem fama de sábio"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ajuda, mas o contexto de Confúcio é a formação moral e política.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
           "reviewStatus": "APPROVED"
         }
       ]
@@ -442,7 +608,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Sua substância"
+              "text": "A substância particular de cada objeto feito pelo oleiro"
             },
             {
               "id": "b",
@@ -454,7 +620,7 @@
             },
             {
               "id": "d",
-              "text": "Sua cor"
+              "text": "O uso a que cada um se destina, que é o que há de real neles"
             }
           ],
           "answerKey": [
@@ -544,6 +710,78 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na explicação de Uddālaka, o exemplo do sal na água sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o discípulo deve aceitar sem examinar"
+            },
+            {
+              "id": "b",
+              "text": "só é real aquilo que os olhos conseguem ver diretamente"
+            },
+            {
+              "id": "c",
+              "text": "algo não visto pode estar presente em tudo"
+            },
+            {
+              "id": "d",
+              "text": "a água e o sal são apenas nomes aos quais nada corresponde"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Como o sal não se vê na água e está em toda ela, Uddālaka sugere que o real pode estar presente sem ser visto (6.13). É um raciocínio por analogia.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Um ourives entende o que há de comum a anéis e colares; logo, está provado que tudo tem um único fundamento.» Que reserva cabe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a analogia falha porque anéis e colares recebem nomes diferentes"
+            },
+            {
+              "id": "b",
+              "text": "falta mostrar que o conjunto de tudo é como o caso do ouro"
+            },
+            {
+              "id": "c",
+              "text": "a analogia só vale para quem aceita os *pramāṇa* do Nyāya"
+            },
+            {
+              "id": "d",
+              "text": "a analogia mostra o oposto: que só os nomes são reais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A analogia ilumina a pergunta de Uddālaka, mas não a resolve sozinha.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -555,7 +793,7 @@
       },
       "title": "Avaliação — África",
       "kind": "MIXED",
-      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Nas questões discursivas, escreva sem consultar os pontos esperados; eles aparecem depois do envio, junto com a rubrica, para a sua autoavaliação.",
       "passRule": {
         "objectiveMinPercent": 70,
         "rubricMinLevelPerCriterion": 2,
@@ -571,7 +809,7 @@
           "options": [
             {
               "id": "a",
-              "text": "A visão de mundo coletiva e implícita de um povo"
+              "text": "A visão de mundo coletiva e implícita que um povo partilha sem precisar formulá-la"
             },
             {
               "id": "b",
@@ -579,7 +817,7 @@
             },
             {
               "id": "c",
-              "text": "Um conjunto de provérbios"
+              "text": "O conjunto dos provérbios e das narrativas que a comunidade conserva de memória"
             },
             {
               "id": "d",
@@ -653,7 +891,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Transmite fielmente as crenças da comunidade"
+              "text": "Transmite com fidelidade as crenças que a comunidade recebeu"
             },
             {
               "id": "b",
@@ -661,7 +899,7 @@
             },
             {
               "id": "c",
-              "text": "Escreve livros acadêmicos"
+              "text": "Domina a escrita e registra em livros o que a comunidade pensa"
             },
             {
               "id": "d",
@@ -722,6 +960,100 @@
           ],
           "neutralityChecked": true,
           "sequence": 5,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Pelo critério de Hountondji, qual destes textos pertence à filosofia africana?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um tratado europeu sobre a visão de mundo de um povo africano"
+            },
+            {
+              "id": "b",
+              "text": "um ensaio de uma africana sobre culinária, que ela chama de filosófico"
+            },
+            {
+              "id": "c",
+              "text": "provérbios africanos que um pesquisador estrangeiro chama de filosofia"
+            },
+            {
+              "id": "d",
+              "text": "um romance africano sobre a morte que um crítico julga filosófico"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O critério reúne autoria africana e autodescrição como filosófico, qualquer que seja o tema.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": true,
+          "sequence": 6,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um pesquisador entrevista um sábio, conduz as respostas com suas perguntas e conclui: «está provado que ele pensa criticamente por conta própria». Que reserva registrada na unidade se aplica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "entrevistas só permitem registrar as crenças coletivas de um grupo"
+            },
+            {
+              "id": "b",
+              "text": "a condução da entrevista pode influir no que aparece como crítico"
+            },
+            {
+              "id": "c",
+              "text": "só pode haver exame crítico em quem tenha frequentado a escola"
+            },
+            {
+              "id": "d",
+              "text": "na oralidade não se pode discordar da tradição"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A seleção dos sábios e a condução das entrevistas foram objeto de crítica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 7,
+          "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u04.008",
+          "type": "SHORT_ANSWER",
+          "promptMarkdown": "Escreva a melhor objeção que um defensor da etnofilosofia faria a Hountondji e avalie-a. Deixe claro o que é posição de um autor e o que é juízo seu.",
+          "expectedPoints": [
+            "Objeção formulada com justiça.",
+            "Avaliação com razão.",
+            "Separa o que é dos autores e o que é seu juízo."
+          ],
+          "rubricId": "rub.producao-curta",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c12"
+          ],
+          "neutralityChecked": true,
+          "sequence": 8,
           "reviewStatus": "APPROVED"
         }
       ]
