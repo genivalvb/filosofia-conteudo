@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m06.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o lago raso ilustra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que só se ajuda quem está perto"
+            },
+            {
+              "id": "b",
+              "text": "que ajudar não custa nada jamais"
+            },
+            {
+              "id": "c",
+              "text": "a distância não muda o dever de ajudar"
+            },
+            {
+              "id": "d",
+              "text": "que só parentes têm deveres"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Caso paralelo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a exigência excessiva não refuta logicamente o argumento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a conclusão não se segue de nada"
+            },
+            {
+              "id": "b",
+              "text": "um argumento exigente é sempre inválido"
+            },
+            {
+              "id": "c",
+              "text": "Singer não tem premissas"
+            },
+            {
+              "id": "d",
+              "text": "é preciso negar uma premissa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ou se aceita a conclusão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -319,6 +391,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m06.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ponto o violinista põe à prova?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se ter direito à vida dá direito ao corpo alheio"
+            },
+            {
+              "id": "b",
+              "text": "se o feto é uma pessoa e tem, desde o início, o direito à vida"
+            },
+            {
+              "id": "c",
+              "text": "se há um contrato de nove meses"
+            },
+            {
+              "id": "d",
+              "text": "se os violinistas têm direitos especiais"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Concede-se o primeiro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que difere o argumento de Marquis do de Thomson?",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusa todo valor do futuro"
+            },
+            {
+              "id": "b",
+              "text": "discute só o contrato"
+            },
+            {
+              "id": "c",
+              "text": "concede o violinista por inteiro"
+            },
+            {
+              "id": "d",
+              "text": "não parte do conceito de pessoa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Futuro de valor.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Onde a analogia é mais fraca, segundo a unidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "no direito à vida"
+            },
+            {
+              "id": "b",
+              "text": "na concepção consentida"
+            },
+            {
+              "id": "c",
+              "text": "no sequestro sem consentimento"
+            },
+            {
+              "id": "d",
+              "text": "na doença do violinista"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A própria autora o admite.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -461,6 +641,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que muda com a técnica moderna, segundo Jonas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o número de deveres para com o próximo"
+            },
+            {
+              "id": "b",
+              "text": "a definição de prazer"
+            },
+            {
+              "id": "c",
+              "text": "o caráter das virtudes que as éticas antigas descreveram"
+            },
+            {
+              "id": "d",
+              "text": "o alcance das ações no tempo e no espaço"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Novo alcance.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que risco se vê no mau prognóstico primeiro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que paralise toda ação"
+            },
+            {
+              "id": "b",
+              "text": "que abandone os descendentes"
+            },
+            {
+              "id": "c",
+              "text": "que proíba pensar no futuro"
+            },
+            {
+              "id": "d",
+              "text": "que ignore os perigos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Discute-se.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -592,6 +844,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m06.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que se espera de um adversário reconstruído?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que reconheça sua própria posição"
+            },
+            {
+              "id": "b",
+              "text": "que pareça a mais frágil possível"
+            },
+            {
+              "id": "c",
+              "text": "que não tenha nenhuma razão"
+            },
+            {
+              "id": "d",
+              "text": "que concorde com a tese"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Caridade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m06.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que um ensaio deve fazer com a objeção forte?",
+          "options": [
+            {
+              "id": "a",
+              "text": "colocá-la sem resposta"
+            },
+            {
+              "id": "b",
+              "text": "omiti-la para não enfraquecer"
+            },
+            {
+              "id": "c",
+              "text": "apresentá-la e responder"
+            },
+            {
+              "id": "d",
+              "text": "tratá-la como insulto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Argumentar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

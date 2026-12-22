@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a extensão mede?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quanto tempo dura o prazer"
+            },
+            {
+              "id": "b",
+              "text": "quão puro é o prazer"
+            },
+            {
+              "id": "c",
+              "text": "quantas pessoas são afetadas"
+            },
+            {
+              "id": "d",
+              "text": "quão certo é o resultado"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Os critérios do cálculo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que problema a comparação entre pessoas traz à soma?",
+          "options": [
+            {
+              "id": "a",
+              "text": "como medir o tempo que leva para se realizar uma ação"
+            },
+            {
+              "id": "b",
+              "text": "como medir prazeres de pessoas diferentes"
+            },
+            {
+              "id": "c",
+              "text": "como nomear o princípio em latim"
+            },
+            {
+              "id": "d",
+              "text": "como evitar a dor em um só"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "E o sacrifício de poucos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como Mill decide quais prazeres são superiores?",
+          "options": [
+            {
+              "id": "a",
+              "text": "pela duração de cada sensação"
+            },
+            {
+              "id": "b",
+              "text": "pela intensidade medida do prazer"
+            },
+            {
+              "id": "c",
+              "text": "pelo juízo de quem conhece os dois"
+            },
+            {
+              "id": "d",
+              "text": "pelo voto de quem nunca sentiu"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Juízes competentes.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a prova da utilidade é criticada no «desejável»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque ninguém deseja coisa alguma"
+            },
+            {
+              "id": "b",
+              "text": "porque a felicidade não é desejada"
+            },
+            {
+              "id": "c",
+              "text": "porque Mill nunca usou a palavra «desejo»"
+            },
+            {
+              "id": "d",
+              "text": "o que se deseja não é sem mais o desejável"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Passo a discutir.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -414,6 +558,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Williams chama de responsabilidade negativa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorar o resultado das próprias escolhas"
+            },
+            {
+              "id": "b",
+              "text": "ser responsável só pelo que se faz por mal"
+            },
+            {
+              "id": "c",
+              "text": "responder também pelo que se deixa acontecer"
+            },
+            {
+              "id": "d",
+              "text": "negar toda e qualquer responsabilidade pelas próprias ações"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Jim e George.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m03.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual resposta consequencialista se dá à objeção?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a integridade é o único valor"
+            },
+            {
+              "id": "b",
+              "text": "a integridade pode entrar no cálculo"
+            },
+            {
+              "id": "c",
+              "text": "o cálculo proíbe qualquer ato"
+            },
+            {
+              "id": "d",
+              "text": "a integridade não existe"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ou é egoísmo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

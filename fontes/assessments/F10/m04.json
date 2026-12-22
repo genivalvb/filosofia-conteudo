@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m04.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeções contam para Scanlon?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as da maioria somadas"
+            },
+            {
+              "id": "b",
+              "text": "as de cada pessoa, sem somar"
+            },
+            {
+              "id": "c",
+              "text": "as que o agente prefere"
+            },
+            {
+              "id": "d",
+              "text": "as de um governante"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem agregação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m04.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem pode ficar fora do acordo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os que agem de acordo"
+            },
+            {
+              "id": "b",
+              "text": "os que não podem participar dele"
+            },
+            {
+              "id": "c",
+              "text": "os que aceitam todos os princípios"
+            },
+            {
+              "id": "d",
+              "text": "os que têm objeções razoáveis"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Problema de alcance.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m04.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta Moore mantém aberta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se existe alguma ação prazerosa"
+            },
+            {
+              "id": "b",
+              "text": "se o prazeroso é, de fato, bom"
+            },
+            {
+              "id": "c",
+              "text": "se a ética tem um nome"
+            },
+            {
+              "id": "d",
+              "text": "se o bom é uma cor do objeto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Questão aberta.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quais são os passos da teoria do erro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "afirmam valores objetivos, não há, logo são falsos"
+            },
+            {
+              "id": "b",
+              "text": "são verdadeiros, mas não se sabe quais"
+            },
+            {
+              "id": "c",
+              "text": "são sinônimos de prazeroso, logo naturais"
+            },
+            {
+              "id": "d",
+              "text": "são apenas expressões de gosto e, por isso, nem falsos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Mackie.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -450,6 +594,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m04.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o rosto faz a quem o encontra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "interpela e resiste à violência"
+            },
+            {
+              "id": "b",
+              "text": "confirma o que já se pensava"
+            },
+            {
+              "id": "c",
+              "text": "fornece um conceito que esgota o outro"
+            },
+            {
+              "id": "d",
+              "text": "oferece um contrato de troca"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Excede a ideia.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o terceiro introduz a justiça?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o eu passa a ser o único"
+            },
+            {
+              "id": "b",
+              "text": "o rosto deixa de importar"
+            },
+            {
+              "id": "c",
+              "text": "a responsabilidade vira recíproca"
+            },
+            {
+              "id": "d",
+              "text": "é preciso comparar vários outros"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Comparação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que questão a assimetria deixa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se o rosto de que se fala é visível aos olhos do corpo"
+            },
+            {
+              "id": "b",
+              "text": "o que se pode exigir do outro de volta"
+            },
+            {
+              "id": "c",
+              "text": "se há um só outro no mundo"
+            },
+            {
+              "id": "d",
+              "text": "se Levinas escreveu sobre ética"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem reciprocidade prévia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

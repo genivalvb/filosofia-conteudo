@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que faz uma ação ter valor moral, para Kant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ser conforme o dever por acaso"
+            },
+            {
+              "id": "b",
+              "text": "ser feita por respeito ao dever"
+            },
+            {
+              "id": "c",
+              "text": "dar prazer a quem a pratica"
+            },
+            {
+              "id": "d",
+              "text": "produzir o maior resultado bom"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Por dever, não só conforme.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m02.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que mal-entendido se quer evitar sobre a alegria em ajudar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "supor que o talento não exista"
+            },
+            {
+              "id": "b",
+              "text": "supor que ajudar com gosto seja agir mal"
+            },
+            {
+              "id": "c",
+              "text": "supor que o comerciante seja cruel"
+            },
+            {
+              "id": "d",
+              "text": "supor que o dever exija que se sinta alegria ao cumpri-lo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O valor se vê no motivo, não se condena o gosto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que distingue o imperativo categórico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "descreve o que os homens fazem"
+            },
+            {
+              "id": "b",
+              "text": "ordena sem depender de um fim desejado"
+            },
+            {
+              "id": "c",
+              "text": "ordena um meio para um fim que o próprio agente escolheu"
+            },
+            {
+              "id": "d",
+              "text": "aconselha o que é prudente fazer"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem «se».",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m02.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Onde está o problema na falsa promessa universalizada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a prática de prometer se destrói"
+            },
+            {
+              "id": "b",
+              "text": "a promessa passa a ser mais crível"
+            },
+            {
+              "id": "c",
+              "text": "ninguém deseja prometer nada"
+            },
+            {
+              "id": "d",
+              "text": "o promitente fica sem dinheiro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Contradição na concepção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que proíbe a fórmula da humanidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "usar alguém como meio de qualquer modo"
+            },
+            {
+              "id": "b",
+              "text": "recusar sempre a ajuda"
+            },
+            {
+              "id": "c",
+              "text": "usar alguém apenas como meio"
+            },
+            {
+              "id": "d",
+              "text": "fazer qualquer coisa que o outro queira"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "«Apenas» é a palavra.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m02.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o caso do assassino é um teste para a teoria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a teoria não fala de mentira em lugar algum"
+            },
+            {
+              "id": "b",
+              "text": "a proibição parece levar a um resultado inaceitável"
+            },
+            {
+              "id": "c",
+              "text": "porque Kant permite mentir sempre ao amigo"
+            },
+            {
+              "id": "d",
+              "text": "porque Korsgaard não leu a fórmula"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Daí a releitura.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -556,6 +772,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m02.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que significa prima facie nos deveres?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são absolutos em qualquer caso"
+            },
+            {
+              "id": "b",
+              "text": "valem, mas podem ceder a outros mais pesados"
+            },
+            {
+              "id": "c",
+              "text": "são apenas aparentes e não têm na verdade peso algum"
+            },
+            {
+              "id": "d",
+              "text": "são apenas costumes locais"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Conta cada um.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m02.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como se decide o dever efetivo, segundo Ross?",
+          "options": [
+            {
+              "id": "a",
+              "text": "por sorteio entre os deveres"
+            },
+            {
+              "id": "b",
+              "text": "por juízo sobre qual pesa mais no caso"
+            },
+            {
+              "id": "c",
+              "text": "por uma ordem fixa que vale igualmente para todos os casos"
+            },
+            {
+              "id": "d",
+              "text": "só pelo resultado agregado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Não há algoritmo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa que o meio-termo é relativo a nós?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que a virtude é a média aritmética dos extremos"
+            },
+            {
+              "id": "b",
+              "text": "depende de quem age e da situação, e não de um número fixo"
+            },
+            {
+              "id": "c",
+              "text": "que o homem prudente não tem critério algum"
+            },
+            {
+              "id": "d",
+              "text": "que cada um pode decidir o certo conforme seu gosto do momento"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Quando, como, em relação a quem.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como se responde ao aparente círculo do agir justo e ser justo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o aprendiz age como o justo antes de ter a disposição"
+            },
+            {
+              "id": "b",
+              "text": "a virtude é inata e não precisa de prática"
+            },
+            {
+              "id": "c",
+              "text": "a justiça não se adquire por hábito"
+            },
+            {
+              "id": "d",
+              "text": "só o justo pode praticar um ato justo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É como aprender um instrumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que distingue a amizade por virtude das outras?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não exige conhecer bem o outro"
+            },
+            {
+              "id": "b",
+              "text": "dura enquanto durar o prazer da companhia"
+            },
+            {
+              "id": "c",
+              "text": "busca principalmente o proveito que se tira"
+            },
+            {
+              "id": "d",
+              "text": "quer o bem do amigo por ele mesmo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É estável, embora rara.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que sem prudência a disposição natural pode errar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não sabe deliberar sobre o caso particular"
+            },
+            {
+              "id": "b",
+              "text": "porque a prudência substitui todo caráter"
+            },
+            {
+              "id": "c",
+              "text": "porque a disposição natural é sempre viciosa"
+            },
+            {
+              "id": "d",
+              "text": "porque o particular não muda nunca"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Precisa de juízo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m01.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Anscombe pede antes de fazer filosofia moral?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma filosofia adequada da psicologia"
+            },
+            {
+              "id": "b",
+              "text": "a abolição de toda ética antiga"
+            },
+            {
+              "id": "c",
+              "text": "um código fixo de deveres universais válidos para todos os casos"
+            },
+            {
+              "id": "d",
+              "text": "uma medida da utilidade das ações"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o diagnóstico de 1958.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual dificuldade resta à ética das virtudes como guia de ação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "saber somar as utilidades envolvidas"
+            },
+            {
+              "id": "b",
+              "text": "saber se virtude e vício existem em alguém"
+            },
+            {
+              "id": "c",
+              "text": "saber o nome de cada virtude na língua"
+            },
+            {
+              "id": "d",
+              "text": "saber o que faria a pessoa virtuosa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A resposta: todas exigem juízo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -556,6 +772,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m01.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de resposta Gilligan diz que era posta abaixo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a centrada na utilidade coletiva"
+            },
+            {
+              "id": "b",
+              "text": "a centrada na autoridade"
+            },
+            {
+              "id": "c",
+              "text": "a centrada em relações e responsabilidade"
+            },
+            {
+              "id": "d",
+              "text": "a centrada em direitos, em deveres formais e em regras gerais"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A voz do cuidado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m01.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o método e os dados de Gilligan importam?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a associação com o sexo depende deles"
+            },
+            {
+              "id": "b",
+              "text": "porque não há nenhuma discussão sobre a amostra"
+            },
+            {
+              "id": "c",
+              "text": "porque o cuidado é sempre apenas feminino"
+            },
+            {
+              "id": "d",
+              "text": "porque a voz do cuidado é dedutível de Kant"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Foram discutidos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

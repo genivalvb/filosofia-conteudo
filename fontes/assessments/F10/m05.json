@@ -141,6 +141,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que relação os *Analectos* põem entre rito e humanidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um dá forma, o outro dá sentido"
+            },
+            {
+              "id": "b",
+              "text": "são nomes da mesma norma"
+            },
+            {
+              "id": "c",
+              "text": "a humanidade proíbe os ritos"
+            },
+            {
+              "id": "d",
+              "text": "o rito dispensa toda humanidade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "3.3.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que difere a regra de Confúcio de um mandamento de fazer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "proíbe toda ajuda ao próximo"
+            },
+            {
+              "id": "b",
+              "text": "manda fazer o que o outro quiser"
+            },
+            {
+              "id": "c",
+              "text": "é formulada pelo que não se deve impor"
+            },
+            {
+              "id": "d",
+              "text": "vale só entre soberano e súdito"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Negativa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -283,6 +355,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que os brotos significam?",
+          "options": [
+            {
+              "id": "a",
+              "text": "regras impostas de fora"
+            },
+            {
+              "id": "b",
+              "text": "vícios que se devem cortar"
+            },
+            {
+              "id": "c",
+              "text": "virtudes já completas e perfeitas"
+            },
+            {
+              "id": "d",
+              "text": "disposições iniciais a cultivar"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cultivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "De onde vem o bem em Xunzi?",
+          "options": [
+            {
+              "id": "a",
+              "text": "da natureza humana deixada inteiramente entregue a si mesma"
+            },
+            {
+              "id": "b",
+              "text": "do artifício, do estudo e dos ritos"
+            },
+            {
+              "id": "c",
+              "text": "da ausência de regras"
+            },
+            {
+              "id": "d",
+              "text": "do acaso"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Má, no sentido dito.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -425,6 +569,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel a intenção tem na ação, em 6.63?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é o que constitui a ação"
+            },
+            {
+              "id": "b",
+              "text": "é irrelevante para o ato"
+            },
+            {
+              "id": "c",
+              "text": "vem depois do resultado"
+            },
+            {
+              "id": "d",
+              "text": "é o mesmo que o corpo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "*Cetanā*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como a tradição responde quem é responsável sem eu?",
+          "options": [
+            {
+              "id": "a",
+              "text": "pela continuidade causal"
+            },
+            {
+              "id": "b",
+              "text": "pelo juízo de um deus"
+            },
+            {
+              "id": "c",
+              "text": "pela alma imutável"
+            },
+            {
+              "id": "d",
+              "text": "pela recusa de toda responsabilidade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Continuidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -567,6 +783,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m05.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que simetria o argumento da igualdade invoca?",
+          "options": [
+            {
+              "id": "a",
+              "text": "todos querem felicidade e evitar sofrer"
+            },
+            {
+              "id": "b",
+              "text": "todos têm um eu permanente"
+            },
+            {
+              "id": "c",
+              "text": "todos agem pelo dever"
+            },
+            {
+              "id": "d",
+              "text": "todos sentem exatamente a mesma dor"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Base da troca.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pressuposto oculto se discute?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se há outros no mundo"
+            },
+            {
+              "id": "b",
+              "text": "se o capítulo é budista"
+            },
+            {
+              "id": "c",
+              "text": "se existe algum sofrimento"
+            },
+            {
+              "id": "d",
+              "text": "se já se supõe compaixão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Prova ou pressuposição.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -709,6 +997,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m05.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que sentido tem a máxima citada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a pessoa se faz por meio de outras"
+            },
+            {
+              "id": "b",
+              "text": "as pessoas são todas idênticas"
+            },
+            {
+              "id": "c",
+              "text": "a pessoa vale por si, sem os outros"
+            },
+            {
+              "id": "d",
+              "text": "a comunidade apaga toda pessoa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ubuntu.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que capacidade o comunitarismo moderado preserva?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a de avaliar e rever os valores"
+            },
+            {
+              "id": "b",
+              "text": "a de ignorar os outros"
+            },
+            {
+              "id": "c",
+              "text": "a de obedecer sem perguntar"
+            },
+            {
+              "id": "d",
+              "text": "a de viver sem comunidade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Gyekye.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -840,6 +1200,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f10.m05.u06.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de teoria Metz procura?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um código de um único povo"
+            },
+            {
+              "id": "b",
+              "text": "uma religião sem ética"
+            },
+            {
+              "id": "c",
+              "text": "um princípio geral de ação correta"
+            },
+            {
+              "id": "d",
+              "text": "uma lista descritiva dos costumes de cada localidade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Comparável ao utilitarismo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f10.m05.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que crítica ataca a base empírica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a harmonia de que ele fala não existe em parte alguma"
+            },
+            {
+              "id": "b",
+              "text": "o método dispensa argumentos"
+            },
+            {
+              "id": "c",
+              "text": "a identificação é impossível de se falar"
+            },
+            {
+              "id": "d",
+              "text": "as intuições podem não ser representativas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Representatividade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
