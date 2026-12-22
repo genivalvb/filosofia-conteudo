@@ -214,9 +214,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m02.u01.008",
@@ -237,22 +237,22 @@
             },
             {
               "id": "d",
-              "text": "o conceito real não muda por o objeto existir"
+              "text": "o conteúdo do conceito não muda por o objeto existir"
             }
           ],
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Existir não é predicado.",
+          "explanationMarkdown": "Existir não é predicado real.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m02.u01.009",
@@ -286,9 +286,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -504,9 +504,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m02.u02.008",
@@ -540,30 +540,30 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m02.u02.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O que cada argumento pede que se examine?",
+          "promptMarkdown": "Qual premissa está em disputa no argumento do desígnio?",
           "options": [
             {
               "id": "a",
-              "text": "a beleza da linguagem usada"
+              "text": "a existência como predicado real"
             },
             {
               "id": "b",
-              "text": "a data da primeira publicação"
+              "text": "a impossibilidade do regresso de causas subordinadas"
             },
             {
               "id": "c",
-              "text": "só o nome do autor antigo"
+              "text": "o começo do mundo no tempo"
             },
             {
               "id": "d",
-              "text": "a premissa disputada de cada um"
+              "text": "a semelhança entre mundo e artefato"
             }
           ],
           "answerKey": [
@@ -576,9 +576,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

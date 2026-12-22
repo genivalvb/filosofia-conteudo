@@ -233,9 +233,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u01.008",
@@ -269,9 +269,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u01.009",
@@ -305,9 +305,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -543,9 +543,9 @@
           "competencyIds": [
             "comp.c07"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u02.008",
@@ -579,9 +579,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u02.009",
@@ -615,9 +615,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -852,9 +852,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u03.008",
@@ -888,45 +888,45 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u03.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Qual pergunta crítica fica aberta?",
+          "promptMarkdown": "Qual pergunta crítica fica aberta na análise do poder disciplinar em Foucault?",
           "options": [
             {
               "id": "a",
-              "text": "se o saber é verdadeiro"
+              "text": "em que ano o panóptico substituiu todas as prisões"
             },
             {
               "id": "b",
-              "text": "se Bentham existiu"
+              "text": "como o poder disciplinar apenas proíbe, sem produzir nada"
             },
             {
               "id": "c",
-              "text": "onde fica a resistência"
+              "text": "onde fica a resistência ao poder"
             },
             {
               "id": "d",
-              "text": "se há prisões no mundo"
+              "text": "por que o observado sempre sabe quando é visto"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "E critério de julgamento.",
+          "explanationMarkdown": "Críticos perguntam pela resistência e pelo critério para julgar um poder.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -1162,9 +1162,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u04.008",
@@ -1198,45 +1198,45 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m06.u04.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Qual objeção frequente a tese recebe?",
+          "promptMarkdown": "Qual objeção a tese de Butler sobre a performatividade do gênero recebe, entre outras?",
           "options": [
             {
               "id": "a",
-              "text": "sobre a data do livro"
+              "text": "que ela não trata de atos nem de normas"
             },
             {
               "id": "b",
-              "text": "sobre o lugar do corpo"
+              "text": "sobre o lugar que ela dá ao corpo"
             },
             {
               "id": "c",
-              "text": "sobre a existência de atos"
+              "text": "que ela reduz o gênero a uma lei biológica imutável"
             },
             {
               "id": "d",
-              "text": "sobre a lei da gravidade"
+              "text": "que ela defende uma essência fixa anterior às práticas"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Debate.",
+          "explanationMarkdown": "Debate entre feministas e outros autores.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

@@ -233,9 +233,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u01.008",
@@ -269,45 +269,45 @@
           "competencyIds": [
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u01.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Qual é o ponto mais difícil do princípio do dano?",
+          "promptMarkdown": "Que dificuldade central o princípio do dano deixa em aberto?",
           "options": [
             {
               "id": "a",
-              "text": "decidir se existem leis"
+              "text": "saber se o princípio proíbe proteger terceiros"
             },
             {
               "id": "b",
-              "text": "decidir se Mill escreveu o livro"
+              "text": "saber se a maioria pode proibir o que apenas lhe desagrada"
             },
             {
               "id": "c",
-              "text": "decidir o que conta como dano"
+              "text": "decidir o que conta como dano a outros"
             },
             {
               "id": "d",
-              "text": "decidir quem é adulto em Roma"
+              "text": "saber se Mill admite alguma forma de coerção"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Definir dano.",
+          "explanationMarkdown": "Delimitar o dano.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -542,9 +542,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u02.008",
@@ -578,14 +578,14 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u02.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Por que a reforma é preferida à destruição?",
+          "promptMarkdown": "Por que Burke prefere a reforma à destruição?",
           "options": [
             {
               "id": "a",
@@ -614,9 +614,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -851,9 +851,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u03.008",
@@ -887,9 +887,9 @@
           "competencyIds": [
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u03.009",
@@ -898,19 +898,19 @@
           "options": [
             {
               "id": "a",
-              "text": "se há classes em algum lugar"
+              "text": "se ele distingue ou não fases na Crítica de Gotha"
             },
             {
               "id": "b",
-              "text": "se o capitalismo existiu"
+              "text": "se ele nega que existam classes no capitalismo"
             },
             {
               "id": "c",
-              "text": "se ele tem uma teoria normativa"
+              "text": "se ele tem uma teoria normativa da justiça"
             },
             {
               "id": "d",
-              "text": "se ele chegou de fato a escrever o Manifesto"
+              "text": "se ele propõe o salário de mercado como fase superior"
             }
           ],
           "answerKey": [
@@ -923,9 +923,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -1160,9 +1160,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u04.008",
@@ -1196,9 +1196,9 @@
           "competencyIds": [
             "comp.c07"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f11.m03.u04.009",
@@ -1207,7 +1207,7 @@
           "options": [
             {
               "id": "a",
-              "text": "se as leis podem interferir"
+              "text": "se ela trata toda lei como dominação"
             },
             {
               "id": "b",
@@ -1215,11 +1215,11 @@
             },
             {
               "id": "c",
-              "text": "se Pettit leu Aristóteles"
+              "text": "se ela se reduz à simples falta de recursos"
             },
             {
               "id": "d",
-              "text": "se o senhor bondoso existiu de fato"
+              "text": "se ela admite que o escravo de um senhor bondoso é livre"
             }
           ],
           "answerKey": [
@@ -1232,9 +1232,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

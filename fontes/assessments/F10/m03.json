@@ -174,9 +174,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f10.m03.u01.006",
@@ -210,9 +210,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -388,9 +388,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f10.m03.u02.006",
@@ -424,9 +424,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -591,14 +591,14 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 5,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f10.m03.u03.006",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Qual resposta consequencialista se dá à objeção?",
+          "promptMarkdown": "Qual resposta consequencialista se dá à objeção da integridade, de Williams?",
           "options": [
             {
               "id": "a",
@@ -620,16 +620,16 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Ou é egoísmo.",
+          "explanationMarkdown": "Outra réplica possível é que preferir as mãos limpas seria egoísmo.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

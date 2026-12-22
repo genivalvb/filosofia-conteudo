@@ -212,9 +212,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f07.m07.u01.007",
@@ -248,9 +248,9 @@
           "competencyIds": [
             "comp.c06"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f07.m07.u01.008",
@@ -284,9 +284,9 @@
           "competencyIds": [
             "comp.c06"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -490,9 +490,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f07.m07.u02.007",
@@ -501,7 +501,7 @@
           "options": [
             {
               "id": "a",
-              "text": "se são falsos, nenhuma batalha pode ocorrer"
+              "text": "se não se sabe o resultado, a frase não tem sentido"
             },
             {
               "id": "b",
@@ -526,18 +526,18 @@
           "competencyIds": [
             "comp.c12"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f07.m07.u02.008",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Por que o cap. 9 segue em debate?",
+          "promptMarkdown": "Por que *Da interpretação* 9 segue em debate?",
           "options": [
             {
               "id": "a",
-              "text": "há leituras diferentes da exceção à bivalência"
+              "text": "há leituras rivais sobre se Aristóteles abre exceção à bivalência"
             },
             {
               "id": "b",
@@ -562,9 +562,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -779,14 +779,14 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 6,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f07.m07.u03.007",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Se um nome apenas designa o objeto, o que se segue para «a = b» verdadeira?",
+          "promptMarkdown": "Segundo Barcan Marcus, se dois nomes apenas designam, o que se segue para «a = b» verdadeira?",
           "options": [
             {
               "id": "a",
@@ -815,45 +815,45 @@
           "competencyIds": [
             "comp.c06"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f07.m07.u03.008",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Por que a atribuição de ideias a Kripke e Marcus pede cuidado?",
+          "promptMarkdown": "Por que atribuir a um único autor a tese da referência direta pede cuidado?",
           "options": [
             {
               "id": "a",
-              "text": "Kripke rejeitou toda lógica modal"
+              "text": "porque a tese não teve influência alguma"
             },
             {
               "id": "b",
-              "text": "a prioridade e a leitura são discutidas"
+              "text": "a prioridade entre Barcan Marcus e autores posteriores é discutida"
             },
             {
               "id": "c",
-              "text": "nenhum dos dois escreveu sobre nomes"
+              "text": "porque Marcus nunca escreveu sobre nomes"
             },
             {
               "id": "d",
-              "text": "Marcus viveu antes de Leibniz"
+              "text": "porque Marcus viveu antes de Leibniz"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A leitura é contestada.",
+          "explanationMarkdown": "A prioridade é objeto de discussão.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c03"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

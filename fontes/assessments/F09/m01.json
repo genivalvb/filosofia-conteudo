@@ -233,9 +233,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f09.m01.u01.008",
@@ -269,9 +269,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f09.m01.u01.009",
@@ -305,9 +305,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -513,7 +513,7 @@
         {
           "id": "q.f09.m01.u02.007",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O que se mostra ao compreender a fênix sem saber se existe?",
+          "promptMarkdown": "O que se mostra ao compreender o que é um triângulo sem saber se há algum desenhado?",
           "options": [
             {
               "id": "a",
@@ -525,7 +525,7 @@
             },
             {
               "id": "c",
-              "text": "que a fênix existe necessariamente por si mesma"
+              "text": "que o triângulo existe necessariamente por si mesmo"
             },
             {
               "id": "d",
@@ -542,9 +542,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f09.m01.u02.008",
@@ -578,14 +578,14 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f09.m01.u02.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Se existir não é uma propriedade, como se reformula a tese?",
+          "promptMarkdown": "Se existir não é uma propriedade, como ainda se pode distinguir essência e existência?",
           "options": [
             {
               "id": "a",
@@ -614,9 +614,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -851,9 +851,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f09.m01.u03.008",
@@ -887,9 +887,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f09.m01.u03.009",
@@ -923,9 +923,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

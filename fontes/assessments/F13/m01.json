@@ -214,9 +214,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f13.m01.u01.008",
@@ -250,9 +250,9 @@
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f13.m01.u01.009",
@@ -265,15 +265,15 @@
             },
             {
               "id": "b",
-              "text": "se há relações de ideias"
+              "text": "se Hume garante que o pão nutrirá amanhã"
             },
             {
               "id": "c",
-              "text": "se Hume escreveu a *Investigação*"
+              "text": "se Hume prova a indução por demonstração"
             },
             {
               "id": "d",
-              "text": "se o pão nutre ou não as pessoas"
+              "text": "se Hume funda a expectativa na razão a priori"
             }
           ],
           "answerKey": [
@@ -286,9 +286,9 @@
           "competencyIds": [
             "comp.c10"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -504,45 +504,45 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f13.m01.u02.008",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Que resíduo a dissolução de Strawson deixa?",
+          "promptMarkdown": "Que resíduo a dissolução de Strawson deixa, segundo os críticos?",
           "options": [
             {
               "id": "a",
-              "text": "se Hume escreveu a respeito de costume"
+              "text": "exige que a natureza seja uniforme em tudo"
             },
             {
               "id": "b",
-              "text": "se existe algum caso de indução na vida diária"
+              "text": "não compara a pergunta sobre a indução com nenhuma outra"
             },
             {
               "id": "c",
-              "text": "se a pergunta geral é mesmo sem sentido"
+              "text": "não mostra que as regras indutivas têm êxito"
             },
             {
               "id": "d",
-              "text": "se a lei das nações é legal em algum país"
+              "text": "não trata do que significa ser razoável"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "A forma da pergunta é contestada.",
+          "explanationMarkdown": "Descrever o vocabulário não garante êxito.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c10"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f13.m01.u02.009",
@@ -559,7 +559,7 @@
             },
             {
               "id": "c",
-              "text": "serve ao fim de achar a verdade, se possível"
+              "text": "serve ao fim de achar a frequência limite, se isso for possível"
             },
             {
               "id": "d",
@@ -576,9 +576,9 @@
           "competencyIds": [
             "comp.c09"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

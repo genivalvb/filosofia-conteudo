@@ -233,9 +233,9 @@
           "competencyIds": [
             "comp.c05"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m03.u01.008",
@@ -269,9 +269,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m03.u01.009",
@@ -305,9 +305,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -543,9 +543,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m03.u02.008",
@@ -579,45 +579,45 @@
           "competencyIds": [
             "comp.c07"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m03.u02.009",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Como se pode responder à objeção sobre o «anterior» à teoria?",
+          "promptMarkdown": "Que pergunta crítica cabe à ideia de uma experiência anterior à ciência?",
           "options": [
             {
               "id": "a",
-              "text": "basta abandonar toda descrição e todo conceito"
+              "text": "se a fenomenologia manda abandonar toda descrição"
             },
             {
               "id": "b",
-              "text": "a experiência é descrita já com palavras, mas não se reduz a elas"
+              "text": "como descrevê-la sem já recorrer a conceitos"
             },
             {
               "id": "c",
-              "text": "a objeção é falsa porque não se pode falar de experiência alguma"
+              "text": "se a redução completa, feita no prefácio, já basta à ciência"
             },
             {
               "id": "d",
-              "text": "a experiência anterior à teoria só existe na ciência exata"
+              "text": "se a experiência vivida é um resultado das ciências naturais"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Ponto para debate.",
+          "explanationMarkdown": "A descrição do que precede a teoria já usa linguagem; é ponto para debate.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -852,9 +852,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m03.u03.008",
@@ -888,9 +888,9 @@
           "competencyIds": [
             "comp.c07"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f05.m03.u03.009",
@@ -924,9 +924,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

@@ -214,14 +214,14 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m01.u01.008",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Por que, segundo os dois autores, a verdade não se contradiz a si mesma?",
+          "promptMarkdown": "O que decorre, para os dois autores, de a verdade não contrariar a verdade?",
           "options": [
             {
               "id": "a",
@@ -229,30 +229,30 @@
             },
             {
               "id": "b",
-              "text": "porque a lei religiosa proíbe qualquer demonstração"
+              "text": "que a lei religiosa proíbe qualquer demonstração"
             },
             {
               "id": "c",
-              "text": "porque a razão nunca demonstra coisa alguma sobre nada"
+              "text": "que a razão nunca demonstra coisa alguma sobre nada"
             },
             {
               "id": "d",
-              "text": "porque a fé e a razão tratam de assuntos sem contato"
+              "text": "que fé e razão tratam de assuntos sem contato algum"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Daí a interpretação do texto.",
+          "explanationMarkdown": "Em Averróis, daí a interpretação do texto.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m01.u01.009",
@@ -286,9 +286,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     },
@@ -504,9 +504,9 @@
           "competencyIds": [
             "comp.c04"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 7,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m01.u02.008",
@@ -540,9 +540,9 @@
           "competencyIds": [
             "comp.c13"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 8,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         },
         {
           "id": "q.f12.m01.u02.009",
@@ -576,9 +576,9 @@
           "competencyIds": [
             "comp.c08"
           ],
-          "neutralityChecked": false,
+          "neutralityChecked": true,
           "sequence": 9,
-          "reviewStatus": "IN_REVIEW"
+          "reviewStatus": "APPROVED"
         }
       ]
     }

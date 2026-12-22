@@ -55,7 +55,7 @@ def variants(path,status):
     assert not D,(path,list(D))
 STATUS={"f01":"APPROVED"}
 for code,st in STATUS.items(): apply(code,st)
-VSTATUS={}
+VSTATUS={"f%02d"%i:"APPROVED" for i in range(1,16)}
 for _p in sorted(glob.glob("/home/user/gen/var_f*.txt")): variants(_p,VSTATUS.get(_p[-7:-4],"IN_REVIEW"))
 import os as _o
 for code in sorted(f[4:7] for f in _o.listdir("/home/user/gen") if f.startswith("cue_f") and f.endswith(".json")): cue(code)
