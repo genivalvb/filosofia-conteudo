@@ -1,4 +1,4 @@
-import helpers; helpers.LOTE_EM_REVISAO()
+import helpers  # F12 aprovada pela banca (R1 e R2, 2026-12-22)
 from helpers import *
 from helpers import dump, ROOT
 import lotdisc, json

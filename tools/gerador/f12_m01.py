@@ -52,7 +52,7 @@ As duas perspectivas, individual e social, iluminam coisas diferentes. Críticas
  ("experiencia-individual","Ponto de vista de James","Experiências individuais em relação ao divino.")],
 "Um ritual de torcida tem cantos e interditos; é religião?",
 ["Religião exige um deus?","Quem define o que conta como religioso?"],
-["ref.james.varieties.2","ref.durkheim.formas.1-1"],[],"ref.sep.r-experiencia.sel",
+["ref.james.varieties.2","ref.durkheim.formas.1-1"],[],"ref.sep.r-religiao.sel",
 [("Religião, para James, parte de quê?","Experiências individuais em relação ao divino."),("Durkheim exige um deus?","Não.")],
 "Leia a conferência II de James e a introdução e o capítulo 1 do livro I de Durkheim.",
 ("CONCEPT_STUDY","Testar definições","- Aplique as duas definições a um caso difícil.\n- Proponha uma correção e justifique.",["c10","c03"]),

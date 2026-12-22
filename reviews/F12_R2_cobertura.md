@@ -17,7 +17,7 @@ Currículo 0.1 · canal `preview` · 14 disciplina(s) com arquivo. Gerado por `f
 | F09 Metafísica | 6 | 22 | 110 | 23 | 130 | 24 | 44 | 129.8 | 110 | sim |
 | F10 Ética | 6 | 24 | 117 | 25 | 117 | 7 | 48 | 139.0 | 130 | sim |
 | F11 Filosofia Política | 6 | 22 | 110 | 23 | 131 | 24 | 44 | 129.8 | 130 | sim |
-| F12 Filosofia da Religião | 6 | 15 | 75 | 16 | 95 | 17 | 30 | 110.8 | 110 | sim |
+| F12 Filosofia da Religião | 6 | 15 | 75 | 16 | 95 | 17 | 31 | 110.8 | 110 | sim |
 | F13 Filosofia da Ciência | 6 | 15 | 72 | 16 | 95 | 17 | 30 | 109.0 | 110 | sim |
 | F14 Pensamento Crítico | 5 | 17 | 75 | 18 | 83 | 6 | 34 | 92.7 | 90 | sim |
 
@@ -30,20 +30,20 @@ Todas as 315 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 225 |
-| APPROVED | 3912 |
+| IN_REVIEW | 0 |
+| APPROVED | 4137 |
 
-Questões e rubricas sem checagem de neutralidade: 112.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
-408 obra(s) (285 primárias), 0 edição(ões), 516 referência(s).
+409 obra(s) (285 primárias), 0 edição(ões), 517 referência(s).
 
 | Verificação | Referências | Edições |
 |---|---|---|
 | VERIFIED | 0 | 0 |
 | PARTIAL | 454 | 0 |
-| UNVERIFIED | 62 | 0 |
+| UNVERIFIED | 63 | 0 |
 
 Leituras obrigatórias: 375 referência(s); UNVERIFIED: 0; PARTIAL com edição: 0; PARTIAL sem localizador: 0.
 

@@ -28,7 +28,7 @@ Uma experiência que parece de Deus é razão para crer? Alguns respondem que, n
  S("Um motivo para duvidar da inferência da experiência a Deus é:",["a diversidade de conteúdos relatados em tradições","o fato de ninguém relatar experiências","a falta de qualquer linguagem humana","a impossibilidade de sentir emoções"],"Debate epistêmico.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","Uma experiência religiosa justifica crer? Argumente.",["Usa as marcas de James.","Expõe uma posição sobre justificação.","Considera a diversidade.","Conclui com condições."],"rub.argumento",["c10","c13"])],mins=(240,90))
 u2=unit(MOD,2,"Linguagem religiosa",2,
-["Explicar a analogia em Tomás.","Apresentar o desafio do falseamento.","Avaliar leituras de Wittgenstein."],
+["Explicar a analogia em Tomás.","Explicar a teologia negativa de Maimônides.","Apresentar o desafio do falseamento.","Avaliar leituras de Wittgenstein."],
 r"""### Analogia
 
 Tomás (*Suma teológica* I, q. 13) sustenta que os nomes ditos de Deus e das criaturas não são **unívocos** nem puramente **equívocos**, mas **análogos**: significam algo que se diz em sentido proporcional. Rejeita a tese de que só se poderia dizer de Deus o que ele não é.
@@ -49,7 +49,7 @@ Nas conferências sobre crença religiosa, sugere que o crente e o descrente nã
 "«Deus é pai» não se diz como «João é pai», nem sem relação alguma.",
 ["A linguagem religiosa afirma fatos?","Que experiência a falsearia?"],
 ["ref.tomas.st.1-13-2","ref.tomas.st.1-13-5","ref.maimonides.guia.1-50","ref.flew.theology.debate","ref.wittgenstein.crenca.1"],[],"ref.sep.r-linguagem.sel",
-[("O que é predicação análoga?","Nem unívoca nem equívoca, proporcional."),("Que parábola usa Flew?","A do jardineiro invisível.")],
+[("O que é predicação análoga?","Nem unívoca nem equívoca, proporcional."),("Que parábola usa Flew?","A do jardineiro invisível."),("Como Maimônides propõe falar da essência divina?","Por negações.")],
 "Leia a Suma teológica I, q. 13, aa. 2 e 5, o Guia dos perplexos, parte I, caps. 50–60, o debate de Flew, Hare e Mitchell e a primeira conferência de Wittgenstein.",
 ("COMPARISON","Três respostas ao desafio","- Compare Hare, Mitchell e a leitura de Wittgenstein.\n- Diga qual mantém a afirmação como factual.",["c10","c08"]),
 [S("Segundo Tomás, o que se diz de Deus e das criaturas é:",["análogo, nem unívoco nem puramente equívoco","unívoco, com exatamente o mesmo sentido","equívoco, sem qualquer relação de sentido","sempre uma negação sem conteúdo algum"],"ST I, q. 13.","c04","ARGUMENTATION"),

@@ -41,7 +41,7 @@ Na introdução ao comentário dos *Brahmasūtra*, Śaṅkara descreve a **super
 
 ### Rāmānuja
 
-Rāmānuja, no *Śrībhāṣya*, rejeita que o mundo e os si-mesmos sejam ilusão: são reais e dependem de Brahman como um corpo depende da alma. A analogia entre corpo e alma é desenvolvida em outros pontos do comentário; na passagem lida, o centro é a crítica à doutrina da ignorância (*avidyā*). É o **Viśiṣṭādvaita**, não dualismo qualificado, em que Brahman é um Deus pessoal e a devoção tem lugar central.
+Rāmānuja, no *Śrībhāṣya*, rejeita que o mundo e os si-mesmos sejam ilusão: são reais e dependem de Brahman como um corpo depende da alma. A analogia entre corpo e alma é desenvolvida em outros pontos do comentário; na passagem lida, o centro é a crítica à doutrina da ignorância (*avidyā*). É o **Viśiṣṭādvaita** (o «não dualismo qualificado»), em que Brahman é um Deus pessoal e a devoção tem lugar central.
 
 ### Método
 
