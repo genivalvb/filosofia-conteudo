@@ -71,7 +71,7 @@
             "title": "Ler a fonte: Longino: valores e objetividade social",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia o capítulo 4.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia os capítulos 1, 3 e 4.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 180,
             "prerequisites": [],
             "referenceIds": [
@@ -400,7 +400,7 @@
         "id": "unit.f13.m06.u03",
         "title": "Ciência fora da Europa: a pergunta de Needham",
         "level": 3,
-        "estimatedMinutes": 455,
+        "estimatedMinutes": 410,
         "learningObjectives": [
           "Formular a pergunta de Needham.",
           "Identificar os pressupostos da pergunta.",
@@ -434,11 +434,6 @@
             "referenceId": "ref.haytham.doubts.prefacio",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
-          },
-          {
-            "referenceId": "ref.sep.d-social.sel",
-            "role": "COMPLEMENTARY",
-            "readingClass": "AVANCADA"
           }
         ],
         "reviewPrompts": [
@@ -492,7 +487,7 @@
             "title": "Ensaio: a pergunta bem posta",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Releia os ensaios de Needham, o prefácio de Ibn al-Haytham e suas fichas.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre como se deve perguntar pela ciência em diferentes tradições, com tese, objeção e resposta.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Releia os ensaios de Needham, o prefácio de Ibn al-Haytham e suas fichas.\n- Separe, num ensaio de Needham, descrição, explicação e enquadramento, com localizador.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre como se deve perguntar pela ciência em diferentes tradições, com tese, objeção e resposta.\n- Registre no caderno.",
             "estimatedMinutes": 180,
             "prerequisites": [
               {
@@ -554,38 +549,6 @@
           },
           {
             "id": "task.f13.m06.u03.t04",
-            "type": "RESEARCH",
-            "title": "Confrontar sua leitura com um estudo",
-            "description": "Leitura de fonte secundária sobre o tema.",
-            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
-            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
-            "estimatedMinutes": 45,
-            "prerequisites": [
-              {
-                "id": "task.f13.m06.u03.t01",
-                "strength": "RECOMMENDED",
-                "rationale": "Pressupõe a leitura."
-              }
-            ],
-            "referenceIds": [
-              "ref.sep.d-social.sel"
-            ],
-            "completionCriteria": "Confronto registrado.",
-            "expectedOutcome": "Uso crítico de fonte secundária.",
-            "completionRequires": {
-              "notebookEntryTypes": [
-                "NOTE"
-              ]
-            },
-            "competencyIds": [
-              "comp.c01",
-              "comp.c02"
-            ],
-            "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
-          },
-          {
-            "id": "task.f13.m06.u03.t05",
             "type": "ASSESSMENT",
             "title": "Fazer a avaliação da unidade",
             "description": "Avaliação da unidade.",
@@ -608,7 +571,7 @@
             "competencyIds": [
               "comp.c03"
             ],
-            "sequence": 5,
+            "sequence": 4,
             "reviewStatus": "IN_REVIEW"
           }
         ]

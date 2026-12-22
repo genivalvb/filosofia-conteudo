@@ -28,7 +28,7 @@ A fronteira entre observável e inobservável é contestada: o que se vê ao mic
 [S("O argumento do milagre sustenta que:",["sem verdade aproximada, o êxito científico seria inexplicável","toda teoria antiga era verdadeira","a ciência não precisa de explicações","o observável é ilusório"],"Inferência à melhor explicação.","c04","INTERPRETATION"),
  S("Aceitar uma teoria, para van Fraassen, envolve crer que ela é:",["empiricamente adequada","verdadeira em todos os aspectos","falsa mas útil","certa por demonstração"],"Empirismo construtivo.","c04","KNOWLEDGE"),
  V("A réplica darwiniana dispensa que teorias bem-sucedidas sejam verdadeiras.",True,"Seleção de teorias.","c10","ARGUMENTATION"),
- V("Para o empirismo construtivo, só a matemática é ciência.",False,"Não é a tese.","c09","INTERPRETATION"),
+ V("Para o empirismo construtivo, as afirmações sobre inobserváveis não têm valor de verdade.",False,"Têm; aceitar a teoria não exige crer nelas.","c09","INTERPRETATION"),
  S("A principal dificuldade da distinção observável e inobservável é:",["justificar a escolha da medida de observação","a inexistência de instrumentos","o fato de ninguém observar nada","a falta de teorias físicas"],"Fronteira contestada.","c10","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","O êxito da ciência apoia o realismo? Argumente.",["Reconstrói o argumento.","Expõe a réplica.","Tese.","Limite."],"rub.argumento",["c09","c10"])],mins=(180,90))
 u2=unit(MOD,2,"Contra o realismo convergente e o realismo das entidades",3,
@@ -54,12 +54,12 @@ Críticos dizem que manipular exige alguma teoria sobre o que se manipula, e que
 ["O passado dos erros prevê erros atuais?","Manipular é conhecer?"],
 ["ref.laudan.confutation.integral","ref.hacking.representing.exp"],["ref.vanfraassen.image.cap2"],"ref.sep.d-realismo.sel",
 [("Qual é o argumento de Laudan?","Êxito passado com termos sem referência."),("Que razão Hacking dá para crer em elétrons?","Podemos manipulá-los.")],
-"Leia o artigo de Laudan e os capítulos sobre experimentação de Hacking.",
+"Leia o artigo de Laudan e, de Hacking, o capítulo 16 e o que dele precisar na parte B.",
 ("ESSAY","Ensaio sobre realismo","- Releia van Fraassen, Laudan e Hacking.\n- Escreva um ensaio de 1.000 a 1.500 palavras defendendo uma posição sobre o realismo, com localizadores, objeção e resposta.",["c14","c09"]),
 [S("A indução pessimista parte de:",["teorias bem-sucedidas cujos termos centrais não referiam","teorias que nunca tiveram êxito algum","experimentos sem teoria","definições matemáticas"],"Argumento de Laudan.","c04","INTERPRETATION"),
  S("A resposta realista seletiva sustenta que:",["as partes responsáveis pelo êxito sobrevivem","toda teoria antiga era verdadeira","o êxito é irrelevante","só as partes não testadas sobrevivem"],"Realismo seletivo.","c10","ARGUMENTATION"),
  V("Para Hacking, manipular uma entidade dá razão para crer nela.",True,"Intervenção.","c04","KNOWLEDGE"),
  V("O realismo de entidades exige crer em todas as teorias sobre a entidade manipulada.",False,"Pode haver dúvida teórica.","c09","INTERPRETATION"),
  S("Uma limitação apontada é que o critério de manipulação:",["não alcança domínios em que não se intervém","vale apenas para a matemática","nega a existência de elétrons","dispensa experimentos"],"Cosmologia.","c10","CRITICAL_ANALYSIS"),
- D("ESSAY","Ensaio (1.000 a 1.500 palavras): o êxito da ciência justifica o realismo? Reconstrua o argumento do milagre e a objeção de Laudan com localizador, defenda uma tese, apresente a melhor objeção e responda.",["Reconstrói o argumento do milagre com localizador.","Reconstrói a indução pessimista.","Declara tese e critério.","Melhor objeção.","Resposta e limite."],"rub.ensaio-geral",["c14","c09"])],mins=(150,180))
+ D("ESSAY","Ensaio (1.000 a 1.500 palavras): o êxito da ciência justifica o realismo? Reconstrua o argumento do milagre e a objeção de Laudan com localizador, defenda uma tese, apresente a melhor objeção e responda.",["Reconstrói o argumento do milagre com localizador.","Reconstrói a indução pessimista.","Declara tese e critério.","Melhor objeção.","Resposta e limite."],"rub.ensaio-geral",["c14","c09"])],mins=(210,180))
 module(5,"Realismo e antirrealismo científicos","Milagre, adequação empírica, indução pessimista e entidades.",[u1,u2])

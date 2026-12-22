@@ -94,7 +94,7 @@
         {
           "id": "q.f13.m04.u01.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "No caso do mastro, deduzir a altura da sombra parece explicar tanto quanto o inverso.",
+          "promptMarkdown": "No caso do mastro, deduzir a altura do mastro a partir do comprimento da sombra explica tão bem quanto a dedução inversa.",
           "answerKey": false,
           "explanationMarkdown": "A segunda direção não explica.",
           "dimensions": [
@@ -320,7 +320,7 @@
             },
             {
               "id": "c",
-              "text": "confunde esmeraldas com safiras"
+              "text": "exige que todo predicado seja definido sem referência ao tempo"
             },
             {
               "id": "d",
@@ -344,7 +344,7 @@
         {
           "id": "q.f13.m04.u02.006",
           "type": "TEXT_INTERPRETATION",
-          "promptMarkdown": "Explique o argumento do capítulo 3 e avalie a resposta do entrincheiramento.",
+          "promptMarkdown": "Explique o enigma do capítulo 3 e avalie a resposta do entrincheiramento, do capítulo 4.",
           "expectedPoints": [
             "Reconstrói o enigma com localizador.",
             "Explica o entrincheiramento.",
@@ -528,10 +528,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A abordagem intervencionista responde ao desafio de Hume? Argumente.",
           "expectedPoints": [
-            "Expõe as duas posições.",
-            "Critério.",
-            "Objeção.",
-            "Conclusão."
+            "Expõe a conjunção constante e a intervenção.",
+            "Diz se Woodward responde à mesma pergunta que Hume.",
+            "Considera a circularidade.",
+            "Conclui com razão explícita."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

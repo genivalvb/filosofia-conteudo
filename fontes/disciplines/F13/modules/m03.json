@@ -11,13 +11,13 @@
         "id": "unit.f13.m03.u01",
         "title": "Kuhn: ciência normal, crise e revolução",
         "level": 2,
-        "estimatedMinutes": 425,
+        "estimatedMinutes": 605,
         "learningObjectives": [
           "Explicar paradigma e ciência normal.",
           "Descrever a passagem de anomalia a crise.",
           "Avaliar a tese da incomensurabilidade."
         ],
-        "theoryMarkdown": "### A ciência normal\n\nKuhn, em *A estrutura das revoluções científicas* (1962), descreve a maior parte da pesquisa como **ciência normal**: trabalho dentro de um quadro partilhado, que fixa problemas, métodos e critérios de solução. Seu principal nome para esse quadro é **paradigma**, termo usado em sentidos diversos; no posfácio de 1969 ele distingue a matriz disciplinar e o exemplo compartilhado.\n\n### Anomalia e crise\n\nA ciência normal resolve enigmas e, por isso mesmo, encontra o que não se encaixa. Uma anomalia isolada é comum e geralmente adiada; o acúmulo e a centralidade delas podem gerar **crise** e a disputa entre candidatos a novo quadro.\n\n### Revolução\n\nA mudança de paradigma não se decide só por um teste: envolve critérios como precisão, alcance, simplicidade e fecundidade, que os cientistas podem ponderar de modos diferentes. A **incomensurabilidade** indica que os conceitos de quadros rivais não se traduzem ponto por ponto.\n\n### Leituras\n\nCríticos como Lakatos viram aí um convite ao irracionalismo, a «psicologia das massas»; Kuhn rejeitou essa interpretação e sustentou que há boas razões, embora não um algoritmo. Também se discute o que o exemplo histórico permite concluir sobre como se deveria proceder.",
+        "theoryMarkdown": "### A ciência normal\n\nKuhn, em *A estrutura das revoluções científicas* (1962), descreve a maior parte da pesquisa como **ciência normal**: trabalho dentro de um quadro partilhado, que fixa problemas, métodos e critérios de solução. Seu principal nome para esse quadro é **paradigma**, termo usado em sentidos diversos; no posfácio de 1969 ele distingue a matriz disciplinar e o exemplo compartilhado.\n\n### Anomalia e crise\n\nA ciência normal resolve enigmas e, por isso mesmo, encontra o que não se encaixa. Uma anomalia isolada é comum e geralmente adiada; o acúmulo e a centralidade delas podem gerar **crise** e a disputa entre candidatos a novo quadro.\n\n### Revolução\n\nA mudança de paradigma não se decide só por um teste: envolve critérios como precisão, consistência, alcance, simplicidade e fecundidade, que os cientistas podem ponderar de modos diferentes. Kuhn desenvolve essa lista em «Objetividade, juízo de valor e escolha de teoria» (conferência de 1973, publicada em *A tensão essencial*, 1977). A **incomensurabilidade** indica que os conceitos de quadros rivais não se traduzem ponto por ponto.\n\n### Leituras\n\nCríticos como Lakatos viram aí um convite ao irracionalismo, a «psicologia das massas»; Kuhn rejeitou essa interpretação e sustentou que há boas razões, embora não um algoritmo. Também se discute o que o exemplo histórico permite concluir sobre como se deveria proceder.",
         "concepts": [
           {
             "id": "concept.f13.paradigma",
@@ -43,6 +43,11 @@
           },
           {
             "referenceId": "ref.kuhn.structure.revolucao",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kuhn.structure.debate",
             "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
@@ -76,12 +81,13 @@
             "title": "Ler a fonte: Kuhn: ciência normal, crise e revolução",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia os capítulos 2 a 4 e 6 a 10.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
-            "estimatedMinutes": 180,
+            "instructionsMarkdown": "- Leia os capítulos 2 a 4, 6 a 10, 12, 13 e o posfácio de 1969.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 360,
             "prerequisites": [],
             "referenceIds": [
               "ref.kuhn.structure.normal",
-              "ref.kuhn.structure.revolucao"
+              "ref.kuhn.structure.revolucao",
+              "ref.kuhn.structure.debate"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -114,7 +120,8 @@
             ],
             "referenceIds": [
               "ref.kuhn.structure.normal",
-              "ref.kuhn.structure.revolucao"
+              "ref.kuhn.structure.revolucao",
+              "ref.kuhn.structure.debate"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -147,7 +154,8 @@
             ],
             "referenceIds": [
               "ref.kuhn.structure.normal",
-              "ref.kuhn.structure.revolucao"
+              "ref.kuhn.structure.revolucao",
+              "ref.kuhn.structure.debate"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
@@ -234,7 +242,7 @@
           "Contrastar programas progressivos e degenerativos.",
           "Avaliar o «tudo vale» de Feyerabend."
         ],
-        "theoryMarkdown": "### Lakatos\n\nLakatos propõe avaliar não teorias isoladas, mas **programas de pesquisa** ao longo do tempo. Cada um tem um **núcleo duro**, protegido por decisão metodológica, e um **cinturão protetor** de hipóteses auxiliares que se ajusta às dificuldades. O programa é **progressivo** quando os ajustes preveem fatos novos que se confirmam, e **degenerativo** quando apenas acomodam o que já se sabia.\n\n### Uma dificuldade\n\nQuando um programa degenerativo pode se recuperar, não há prazo fixo para abandoná-lo. O próprio Lakatos admite que a avaliação é retrospectiva, o que alguns julgam enfraquecer a força normativa do critério.\n\n### Feyerabend\n\nEm *Contra o método* (1975), Feyerabend argumenta, com casos como o de Galileu, que as regras metodológicas propostas foram violadas em momentos de avanço. A fórmula «tudo vale» é apresentada como o que restaria a quem quisesse um princípio que não inibisse o progresso, não como receita para aceitar qualquer afirmação.\n\n### Leitura cuidadosa\n\nO argumento pode ser lido como anarquismo epistemológico ou como crítica ao dogmatismo metodológico. Os casos históricos escolhidos são discutidos pelos historiadores da ciência.",
+        "theoryMarkdown": "### Lakatos\n\nLakatos propõe avaliar não teorias isoladas, mas **programas de pesquisa** ao longo do tempo. Cada um tem um **núcleo duro**, protegido por decisão metodológica, e um **cinturão protetor** de hipóteses auxiliares que se ajusta às dificuldades. O programa é **progressivo** quando os ajustes preveem fatos novos que se confirmam, e **degenerativo** quando apenas acomodam o que já se sabia.\n\n### Uma dificuldade\n\nComo um programa degenerativo pode se recuperar, não há prazo fixo para abandoná-lo. O próprio Lakatos admite que a avaliação é retrospectiva, o que alguns julgam enfraquecer a força normativa do critério.\n\n### Feyerabend\n\nEm *Contra o método* (1975), Feyerabend argumenta, com casos como o de Galileu, que as regras metodológicas propostas foram violadas em momentos de avanço. A fórmula «tudo vale» é apresentada como o que restaria a quem quisesse um princípio que não inibisse o progresso, não como receita para aceitar qualquer afirmação.\n\n### Leitura cuidadosa\n\nO argumento pode ser lido como anarquismo epistemológico ou como crítica ao dogmatismo metodológico. Os casos históricos escolhidos são discutidos pelos historiadores da ciência.",
         "concepts": [
           {
             "id": "concept.f13.nucleo",
@@ -264,7 +272,7 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.sep.d-kuhn.sel",
+            "referenceId": "ref.sep.d-lakatos.sel",
             "role": "COMPLEMENTARY",
             "readingClass": "AVANCADA"
           }
@@ -293,7 +301,7 @@
             "title": "Ler a fonte: Lakatos e Feyerabend: programas e método",
             "description": "Leitura da fonte indicada.",
             "pedagogicalObjective": "Conhecer o texto na fonte.",
-            "instructionsMarkdown": "- Leia as seções indicadas de Lakatos e a introdução e os capítulos iniciais de Feyerabend.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "instructionsMarkdown": "- Leia as seções indicadas de Lakatos e, de Feyerabend, a introdução, os capítulos iniciais e um dos capítulos sobre Galileu.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
             "estimatedMinutes": 180,
             "prerequisites": [],
             "referenceIds": [
@@ -396,7 +404,7 @@
               }
             ],
             "referenceIds": [
-              "ref.sep.d-kuhn.sel"
+              "ref.sep.d-lakatos.sel"
             ],
             "completionCriteria": "Confronto registrado.",
             "expectedOutcome": "Uso crítico de fonte secundária.",
@@ -445,13 +453,13 @@
         "id": "unit.f13.m03.u03",
         "title": "Bachelard e Canguilhem: obstáculo e norma",
         "level": 3,
-        "estimatedMinutes": 425,
+        "estimatedMinutes": 380,
         "learningObjectives": [
           "Explicar obstáculo epistemológico.",
           "Distinguir norma e média em Canguilhem.",
           "Comparar a epistemologia histórica com Kuhn."
         ],
-        "theoryMarkdown": "### Bachelard\n\nEm *A formação do espírito científico* (1938), Bachelard sustenta que o conhecimento avança contra um conhecimento anterior. O **obstáculo epistemológico** não é a falta de informação, mas algo interior ao próprio ato de conhecer: a experiência primeira, o fascínio pelas imagens, as generalizações fáceis. O espírito científico começa por formular **problemas** claramente.\n\n### Canguilhem\n\nEm *O normal e o patológico* (tese de 1943), Canguilhem questiona que o patológico seja apenas variação quantitativa do normal. A norma não se confunde com a média estatística: o ser vivo estabelece normas em relação com o ambiente, e saúde é a capacidade de instituir novas normas diante das mudanças. A distinção importa para a biologia e a medicina.\n\n### Uma tradição\n\nBachelard e Canguilhem praticam uma **epistemologia histórica**: estudam como conceitos se formam e se corrigem, com atenção à história das ciências e sem supor um método único. Há afinidades com Kuhn, como a ideia de ruptura, mas os contextos e os objetivos diferem; a comparação não deve supor influência que não esteja documentada.",
+        "theoryMarkdown": "### Bachelard\n\nEm *A formação do espírito científico* (1938), Bachelard sustenta que o conhecimento avança contra um conhecimento anterior. O **obstáculo epistemológico** não é a falta de informação, mas algo interior ao próprio ato de conhecer: a experiência primeira, o fascínio pelas imagens, as generalizações fáceis. O espírito científico começa por formular **problemas** claramente.\n\n### Canguilhem\n\nEm *O normal e o patológico* (tese de 1943, depois incorporada ao livro de 1966), Canguilhem questiona que o patológico seja apenas variação quantitativa do normal. A norma não se confunde com a média estatística: o ser vivo estabelece normas em relação com o ambiente, e saúde é a capacidade de instituir novas normas diante das mudanças. A distinção importa para a biologia e a medicina.\n\n### Uma tradição\n\nBachelard e Canguilhem praticam uma **epistemologia histórica**: estudam como conceitos se formam e se corrigem, com atenção à história das ciências e sem supor um método único. Há afinidades com Kuhn, como a ideia de ruptura, mas os contextos e os objetivos diferem; a comparação não deve supor influência que não esteja documentada.",
         "concepts": [
           {
             "id": "concept.f13.obstaculo",
@@ -484,11 +492,6 @@
             "referenceId": "ref.kuhn.structure.normal",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
-          },
-          {
-            "referenceId": "ref.sep.d-social.sel",
-            "role": "COMPLEMENTARY",
-            "readingClass": "AVANCADA"
           }
         ],
         "reviewPrompts": [
@@ -539,10 +542,10 @@
           {
             "id": "task.f13.m03.u03.t02",
             "type": "REFLECTION",
-            "title": "Meu obstáculo",
+            "title": "Obstáculo e norma",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Identifique uma imagem intuitiva que você usa sobre um fenômeno.\n- Mostre por que ela pode atrapalhar.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Confronte uma tese de Bachelard e uma de Canguilhem, com localizador; diga um ponto de contato, uma diferença e uma dúvida.\n- Identifique uma imagem intuitiva sua sobre um fenômeno e mostre por que ela pode atrapalhar.\n- Registre no caderno.",
             "estimatedMinutes": 90,
             "prerequisites": [
               {
@@ -605,38 +608,6 @@
           },
           {
             "id": "task.f13.m03.u03.t04",
-            "type": "RESEARCH",
-            "title": "Confrontar sua leitura com um estudo",
-            "description": "Leitura de fonte secundária sobre o tema.",
-            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
-            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
-            "estimatedMinutes": 45,
-            "prerequisites": [
-              {
-                "id": "task.f13.m03.u03.t01",
-                "strength": "RECOMMENDED",
-                "rationale": "Pressupõe a leitura."
-              }
-            ],
-            "referenceIds": [
-              "ref.sep.d-social.sel"
-            ],
-            "completionCriteria": "Confronto registrado.",
-            "expectedOutcome": "Uso crítico de fonte secundária.",
-            "completionRequires": {
-              "notebookEntryTypes": [
-                "NOTE"
-              ]
-            },
-            "competencyIds": [
-              "comp.c01",
-              "comp.c02"
-            ],
-            "sequence": 4,
-            "reviewStatus": "IN_REVIEW"
-          },
-          {
-            "id": "task.f13.m03.u03.t05",
             "type": "ASSESSMENT",
             "title": "Fazer a avaliação da unidade",
             "description": "Avaliação da unidade.",
@@ -659,7 +630,7 @@
             "competencyIds": [
               "comp.c03"
             ],
-            "sequence": 5,
+            "sequence": 4,
             "reviewStatus": "IN_REVIEW"
           }
         ]

@@ -94,29 +94,29 @@
         {
           "id": "q.f13.final.003",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Para Popper, «corroborada» significa que a teoria:",
+          "promptMarkdown": "Uma teoria passou por vários testes que poderiam tê-la contrariado. Para Popper, o que se pode dizer dela é que:",
           "options": [
             {
               "id": "a",
-              "text": "foi provada verdadeira"
+              "text": "foi provada verdadeira pelos testes"
             },
             {
               "id": "b",
-              "text": "é útil, mas falsa"
+              "text": "é útil, mas certamente falsa"
             },
             {
               "id": "c",
-              "text": "não pode mais ser contrariada por nenhuma observação futura"
+              "text": "não pode mais ser contrariada"
             },
             {
               "id": "d",
-              "text": "sobreviveu a testes severos até agora"
+              "text": "sobreviveu até agora a testes severos, sem ficar provada"
             }
           ],
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Sem prova.",
+          "explanationMarkdown": "Corroborar não é provar.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -130,23 +130,23 @@
         {
           "id": "q.f13.final.004",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Carnap propõe substituir a verificação conclusiva por:",
+          "promptMarkdown": "Uma lei sobre todos os metais foi apoiada por muitas amostras, sem que se possa examiná-las todas. Na proposta de Carnap, o que as observações lhe dão é:",
           "options": [
             {
               "id": "a",
-              "text": "confirmação em graus"
+              "text": "confirmação em graus, sem verificação conclusiva"
             },
             {
               "id": "b",
-              "text": "autoridade dos cientistas"
+              "text": "nenhum apoio enquanto houver casos não vistos"
             },
             {
               "id": "c",
-              "text": "demonstração lógica"
+              "text": "demonstração lógica de que ela é verdadeira"
             },
             {
               "id": "d",
-              "text": "intuição"
+              "text": "a autoridade de quem fez as medições"
             }
           ],
           "answerKey": [
@@ -314,7 +314,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a evidência não basta para escolher a hipótese pela forma"
+              "text": "a forma lógica das hipóteses não basta para decidir qual delas a evidência confirma"
             },
             {
               "id": "b",
@@ -326,7 +326,7 @@
             },
             {
               "id": "d",
-              "text": "a indução se reduz a uma forma de dedução a partir da evidência colhida"
+              "text": "a indução é dedutiva"
             }
           ],
           "answerKey": [
@@ -598,19 +598,19 @@
         {
           "id": "q.f13.final.017",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "Duhem e Quine são lembrados porque uma observação contrária:",
+          "promptMarkdown": "Um astrônomo observa uma órbita diferente da prevista e suspeita do telescópio antes de abandonar a teoria. Isso ilustra que uma observação contrária:",
           "options": [
             {
               "id": "a",
-              "text": "é impossível"
+              "text": "é impossível quando há instrumentos"
             },
             {
               "id": "b",
-              "text": "atinge um conjunto de hipóteses"
+              "text": "atinge um conjunto de hipóteses, incluindo os instrumentos"
             },
             {
               "id": "c",
-              "text": "prova a teoria"
+              "text": "prova a teoria que previu a órbita"
             },
             {
               "id": "d",
@@ -646,17 +646,17 @@
             },
             {
               "id": "c",
-              "text": "é sempre ignorada em Popper e decisiva apenas no quadro de Kuhn"
+              "text": "é sempre ignorada em Popper"
             },
             {
               "id": "d",
-              "text": "refuta no primeiro e é normalmente adiada no segundo"
+              "text": "pode refutar no primeiro, se for um efeito reprodutível, e no segundo é normalmente tratada como enigma ou adiada"
             }
           ],
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Contraste esquemático a matizar.",
+          "explanationMarkdown": "Para Popper, um enunciado isolado não basta; para Kuhn, uma anomalia só leva à crise em certas condições.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],

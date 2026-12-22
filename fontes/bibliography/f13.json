@@ -135,7 +135,8 @@
       "sourceType": "PRIMARY",
       "tradition": "Epistemologia histórica francesa",
       "region": "EUR",
-      "period": "Século XX"
+      "period": "Século XX",
+      "notes": "Tese de 1943: Essai sur quelques problèmes concernant le normal et le pathologique; ampliada em 1966 com o título atual."
     },
     {
       "id": "book.hempel.explanation",
@@ -394,6 +395,36 @@
       "tradition": "Obra de referência",
       "region": "OUT",
       "period": "Século XXI"
+    },
+    {
+      "id": "book.sep.d-lakatos",
+      "authors": [
+        "Stanford Encyclopedia of Philosophy"
+      ],
+      "titlePt": "Verbete Imre Lakatos",
+      "titleOriginal": "Imre Lakatos",
+      "originalLanguage": "inglês",
+      "originalDate": "séc. XXI",
+      "workType": "ENCICLOPEDIA",
+      "sourceType": "SECONDARY",
+      "tradition": "Obra de referência",
+      "region": "OUT",
+      "period": "Século XXI"
+    },
+    {
+      "id": "book.sep.d-feyerabend",
+      "authors": [
+        "Stanford Encyclopedia of Philosophy"
+      ],
+      "titlePt": "Verbete Paul Feyerabend",
+      "titleOriginal": "Paul Feyerabend",
+      "originalLanguage": "inglês",
+      "originalDate": "séc. XXI",
+      "workType": "ENCICLOPEDIA",
+      "sourceType": "SECONDARY",
+      "tradition": "Obra de referência",
+      "region": "OUT",
+      "period": "Século XXI"
     }
   ],
   "editions": [],
@@ -464,6 +495,19 @@
       }
     },
     {
+      "id": "ref.kuhn.structure.debate",
+      "bookId": "book.kuhn.structure",
+      "locator": "capítulos 12 (resolução das revoluções) e 13 (progresso) e posfácio de 1969",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "PARTIAL",
+        "method": "outro",
+        "source": "Localizador de memória; a conferir em edição",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F13 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
       "id": "ref.kuhn.structure.revolucao",
       "bookId": "book.kuhn.structure",
       "locator": "capítulos 9 e 10 (revoluções e mudança de visão de mundo)",
@@ -492,7 +536,7 @@
     {
       "id": "ref.feyerabend.method.intro",
       "bookId": "book.feyerabend.method",
-      "locator": "introdução e capítulos iniciais sobre o princípio «tudo vale»",
+      "locator": "introdução, capítulos iniciais sobre «tudo vale» e um dos capítulos sobre Galileu",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -518,7 +562,7 @@
     {
       "id": "ref.canguilhem.normal.sel",
       "bookId": "book.canguilhem.normal",
-      "locator": "ensaio de 1943, introdução e partes sobre norma e média; a localizar em edição",
+      "locator": "ensaio de 1943, introdução e segunda parte (em especial norma e média)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -544,7 +588,7 @@
     {
       "id": "ref.goodman.fact.3",
       "bookId": "book.goodman.fact",
-      "locator": "capítulo 3 (o novo enigma da indução)",
+      "locator": "capítulos 3 (o novo enigma da indução) e 4 (projeção e entrincheiramento)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -557,7 +601,7 @@
     {
       "id": "ref.woodward.making.cap2",
       "bookId": "book.woodward.making",
-      "locator": "capítulo 2 (intervenção e causalidade)",
+      "locator": "capítulos 2 e 3 (manipulação, intervenção e não redução)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -609,7 +653,7 @@
     {
       "id": "ref.hacking.representing.exp",
       "bookId": "book.hacking.representing",
-      "locator": "capítulos sobre experimentação e entidades (parte II)",
+      "locator": "parte B (Intervir), sobretudo o capítulo 16 (experimentação e realismo científico)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -622,7 +666,7 @@
     {
       "id": "ref.longino.social.cap4",
       "bookId": "book.longino.social",
-      "locator": "capítulo 4 (objetividade, crítica e comunidade)",
+      "locator": "capítulos 1 (valores constitutivos e contextuais), 3 (evidência e pressupostos) e 4 (valores e objetividade)",
       "sourceType": "PRIMARY",
       "verification": {
         "status": "PARTIAL",
@@ -745,6 +789,32 @@
         "status": "UNVERIFIED",
         "method": "outro",
         "source": "URL https://plato.stanford.edu/entries/scientific-knowledge-social/ de memória; a conferir",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F13 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sep.d-lakatos.sel",
+      "bookId": "book.sep.d-lakatos",
+      "locator": "verbete inteiro",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "UNVERIFIED",
+        "method": "outro",
+        "source": "URL https://plato.stanford.edu/entries/lakatos/ de memória; a conferir",
+        "checkedAt": "2026-12-21",
+        "checkedBy": "autor do lote F13 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
+      }
+    },
+    {
+      "id": "ref.sep.d-feyerabend.sel",
+      "bookId": "book.sep.d-feyerabend",
+      "locator": "verbete inteiro",
+      "sourceType": "SECONDARY",
+      "verification": {
+        "status": "UNVERIFIED",
+        "method": "outro",
+        "source": "URL https://plato.stanford.edu/entries/feyerabend/ de memória; a conferir",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F13 (philosophy-curriculum-designer); conferência pelo revisor independente pendente"
       }
