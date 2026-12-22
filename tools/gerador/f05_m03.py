@@ -14,6 +14,10 @@ Nas *Meditações cartesianas*, propõe suspender a crença na existência do mu
 ### Debate
 
 Discípulos e críticos perguntam se é possível suspender tudo; Heidegger e Merleau-Ponty seguem caminhos próprios.
+
+### O que se descreve
+
+Suspensa a tese de existência, resta analisar o ato (perceber, lembrar, imaginar) e aquilo que nele é visado, tal como é visado. A mesma cadeira pode ser percebida, lembrada ou imaginada, com modos de doação distintos. Husserl chama de **ego transcendental** o polo ao qual esses atos se referem, noção que sucessores contestaram.
 """,
 [("intencionalidade","Intencionalidade","A consciência é sempre consciência de algo."),
  ("epoche","Epoché","Suspensão do juízo sobre a existência do mundo.")],
@@ -54,7 +58,7 @@ Ele se declara herdeiro de Husserl, interpretando-o a seu modo.
 ("COMPARISON","Comparar com Husserl","- Compare a redução nos dois textos.",["c07","c03"]),
 [S("Para Merleau-Ponty, o ensinamento da redução é:",["que ela nunca se completa","que o mundo é nada","que só há lógica","que a ciência basta"],"Estamos sempre já no mundo.","c04","INTERPRETATION"),
  S("A ciência, no prefácio, é:",["expressão segunda da experiência do mundo","a única realidade","anterior à percepção","sem relação com a vida"],"Ela se funda no mundo vivido.","c04","ARGUMENTATION"),
- S("A obra é de:",["1945","1807","1927","1975"],"Foi publicada no pós-guerra.","c02","KNOWLEDGE"),
+ S("Voltar às coisas mesmas é, no prefácio, voltar:",["ao mundo anterior ao conhecimento, do qual a ciência fala", "x1", "x2", "x3"],"O mundo vivido precede a ciência.","c04","INTERPRETATION"),
  V("Merleau-Ponty rompe por completo com o vocabulário fenomenológico de Husserl.",False,"Ele o retoma e interpreta.","c02","KNOWLEDGE"),
  S("Uma objeção é que a ideia de experiência «anterior» à teoria:",["pode ignorar que a experiência já é informada","prova o dogmatismo","nega a percepção","dispensa o corpo"],"A separação é discutida.","c13","CRITICAL_ANALYSIS"),
  D("AUTHOR_COMPARISON","Compare a redução em Husserl e Merleau-Ponty.",["Posições.","Critério.","Juízo."],"rub.comparacao",["c07","c08"])])
@@ -84,7 +88,7 @@ Habermas perguntou se a tradição não esconde relações de poder, que a herme
 [S("Para Gadamer, os preconceitos:",["tornam possível compreender e podem ser revistos","são sempre erros a eliminar","não existem na leitura","são leis científicas"],"Reabilitam-se sem serem imunes à crítica.","c04","INTERPRETATION"),
  S("A fusão de horizontes é:",["encontro das perspectivas do intérprete e da tradição","a eliminação do intérprete","a repetição literal do texto","a opinião da maioria"],"Compreender envolve os dois lados.","c04","KNOWLEDGE"),
  S("Habermas perguntou se:",["a tradição pode esconder relações de poder","não há textos","a ciência é inútil","o método é supérfluo"],"A crítica das ideologias entra em cena.","c13","CRITICAL_ANALYSIS"),
- V("Para Gadamer, o bom intérprete deve chegar ao texto sem qualquer pressuposto.",False,"Não há compreensão sem antecipações.","c05","ARGUMENTATION"),
+ V("Para Gadamer, juízos prévios podem ser corrigidos no confronto com o texto.",True,"Eles condicionam a compreensão e podem ser revistos.","c04","ARGUMENTATION"),
  S("O risco que críticos apontam é o de:",["validar a tradição herdada","negar o significado","proibir a leitura","reduzir a lógica"],"É preciso critério para rejeitar.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","Há critério para distinguir preconceitos legítimos dos ilegítimos? Argumente.",["Conceito.","Critério.","Objeção."],"rub.argumento",["c07","c13"])])
 module(3,"Fenomenologia e hermenêutica","Husserl, Merleau-Ponty e Gadamer.",[u1,u2,u3])

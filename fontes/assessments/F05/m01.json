@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "da matéria em movimento"
+              "text": "das impressões sensíveis isoladas"
             },
             {
               "id": "b",
@@ -34,11 +34,11 @@
             },
             {
               "id": "c",
-              "text": "de um dado da tradição"
+              "text": "de um ser anterior a sujeito e objeto"
             },
             {
               "id": "d",
-              "text": "da coisa em si exterior"
+              "text": "da coisa em si"
             }
           ],
           "answerKey": [
@@ -62,7 +62,7 @@
           "options": [
             {
               "id": "a",
-              "text": "nenhum usa qualquer argumento"
+              "text": "um deles é internamente contraditório"
             },
             {
               "id": "b",
@@ -70,11 +70,11 @@
             },
             {
               "id": "c",
-              "text": "dizem as mesmas coisas em outros termos"
+              "text": "dizem o mesmo com outro vocabulário"
             },
             {
               "id": "d",
-              "text": "um deles não foi formulado"
+              "text": "nenhum parte de um princípio"
             }
           ],
           "answerKey": [
@@ -98,11 +98,11 @@
           "options": [
             {
               "id": "a",
-              "text": "da época em que se vive apenas"
+              "text": "do número de fatos explicados"
             },
             {
               "id": "b",
-              "text": "da autoridade do mestre"
+              "text": "de um argumento neutro aceito por ambos"
             },
             {
               "id": "c",
@@ -110,7 +110,7 @@
             },
             {
               "id": "d",
-              "text": "do resultado de um experimento"
+              "text": "da autoridade de Kant"
             }
           ],
           "answerKey": [
@@ -150,7 +150,7 @@
           "options": [
             {
               "id": "a",
-              "text": "elimina qualquer sujeito"
+              "text": "reduz o idealismo ao dogmatismo"
             },
             {
               "id": "b",
@@ -158,11 +158,11 @@
             },
             {
               "id": "c",
-              "text": "nega a existência de textos"
+              "text": "impede distinguir os dois sistemas"
             },
             {
               "id": "d",
-              "text": "só vale para a matemática"
+              "text": "supõe que só o dogmático é livre"
             }
           ],
           "answerKey": [
@@ -184,9 +184,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Há decisões filosóficas que argumentos não resolvem? Argumente a partir de Fichte.",
           "expectedPoints": [
-            "Alternativa de Fichte.",
-            "Tese própria.",
-            "Objeção."
+            "Expõe as duas vias e seus princípios.",
+            "Dá a razão de Fichte para não se refutarem.",
+            "Toma posição sobre a escolha.",
+            "Responde à objeção de arbitrariedade."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -227,15 +228,15 @@
           "options": [
             {
               "id": "a",
-              "text": "o imediato"
+              "text": "o resultado separado do percurso"
             },
             {
               "id": "b",
-              "text": "o nome"
+              "text": "a intuição imediata do absoluto"
             },
             {
               "id": "c",
-              "text": "a sensação"
+              "text": "o princípio posto no começo"
             },
             {
               "id": "d",
@@ -263,11 +264,11 @@
           "options": [
             {
               "id": "a",
-              "text": "não muda nunca"
+              "text": "permanece idêntica e sem determinações"
             },
             {
               "id": "b",
-              "text": "é apenas opinião de cada um"
+              "text": "varia com a opinião de cada um"
             },
             {
               "id": "c",
@@ -275,7 +276,7 @@
             },
             {
               "id": "d",
-              "text": "é um objeto entre outros"
+              "text": "é predicado de uma substância fixa"
             }
           ],
           "answerKey": [
@@ -303,15 +304,15 @@
             },
             {
               "id": "b",
-              "text": "que só a flor existe"
+              "text": "que só a forma final tem verdade"
             },
             {
               "id": "c",
-              "text": "que nada se transforma"
+              "text": "que as formas coexistem sem conflito"
             },
             {
               "id": "d",
-              "text": "que o botão é falso"
+              "text": "que a forma anterior era erro a descartar"
             }
           ],
           "answerKey": [
@@ -331,9 +332,9 @@
         {
           "id": "q.f05.m01.u02.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Para Hegel, a intuição imediata basta para apreender a verdade sem percurso.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele critica esse atalho.",
+          "promptMarkdown": "Para Hegel, a superação de uma forma por outra conserva algo do que é negado.",
+          "answerKey": true,
+          "explanationMarkdown": "A negação é determinada: conserva o que supera.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -385,9 +386,9 @@
           "type": "TEXT_INTERPRETATION",
           "promptMarkdown": "Explique, com suas palavras, por que um resultado sem o caminho seria, para Hegel, pobre. Apresente uma objeção.",
           "expectedPoints": [
-            "Tese fiel.",
-            "Razão textual.",
-            "Objeção."
+            "Liga resultado e processo.",
+            "Usa negação determinada ou substância/sujeito.",
+            "Considera a objeção de que a verdade pode ser testada sem sua história."
           ],
           "rubricId": "rub.interpretacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -428,7 +429,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a posse de objetos apenas"
+              "text": "só consumir o objeto do desejo"
             },
             {
               "id": "b",
@@ -436,11 +437,11 @@
             },
             {
               "id": "c",
-              "text": "uma lei matemática"
+              "text": "a certeza de si sem relação com outro"
             },
             {
               "id": "d",
-              "text": "o silêncio do mundo"
+              "text": "a obediência de algo que não considera consciência"
             }
           ],
           "answerKey": [
@@ -464,11 +465,11 @@
           "options": [
             {
               "id": "a",
-              "text": "não possui nada"
+              "text": "perde a posse dos objetos"
             },
             {
               "id": "b",
-              "text": "não teme a morte"
+              "text": "o servo é fisicamente mais forte"
             },
             {
               "id": "c",
@@ -476,7 +477,7 @@
             },
             {
               "id": "d",
-              "text": "trabalha mais que o servo"
+              "text": "ele próprio passa a trabalhar a coisa"
             }
           ],
           "answerKey": [
@@ -500,15 +501,15 @@
           "options": [
             {
               "id": "a",
-              "text": "contemplação solitária"
+              "text": "contemplação estoica"
             },
             {
               "id": "b",
-              "text": "riqueza herdada"
+              "text": "reconhecimento retribuído pelo senhor"
             },
             {
               "id": "c",
-              "text": "contrato entre iguais"
+              "text": "vitória na luta de vida e morte"
             },
             {
               "id": "d",
@@ -532,14 +533,14 @@
         {
           "id": "q.f05.m01.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "As leituras de Kojève, marxistas e de Fanon coincidem com o texto e entre si.",
-          "answerKey": false,
-          "explanationMarkdown": "Cada uma acentua aspectos distintos.",
+          "promptMarkdown": "Na passagem, é pelo trabalho que o servo chega a uma forma de consciência independente.",
+          "answerKey": true,
+          "explanationMarkdown": "O trabalho, junto ao medo, forma a consciência do servo.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -586,9 +587,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "O reconhecimento exige igualdade? Argumente com a passagem.",
           "expectedPoints": [
-            "Estrutura do argumento de Hegel.",
-            "Tese.",
-            "Objeção."
+            "Reconstrói luta, submissão e dependência.",
+            "Diz se a assimetria anula o reconhecimento.",
+            "Responde a um caso de reconhecimento desigual valioso."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -629,11 +630,11 @@
           "options": [
             {
               "id": "a",
-              "text": "o sentimento de cada um"
+              "text": "a boa intenção do indivíduo"
             },
             {
               "id": "b",
-              "text": "as regras da lógica"
+              "text": "o direito abstrato de propriedade"
             },
             {
               "id": "c",
@@ -641,7 +642,7 @@
             },
             {
               "id": "d",
-              "text": "a consciência moral isolada"
+              "text": "a consciência moral que julga sozinha"
             }
           ],
           "answerKey": [
@@ -665,11 +666,11 @@
           "options": [
             {
               "id": "a",
-              "text": "ser, nada e devir"
+              "text": "direito abstrato, moralidade e contrato"
             },
             {
               "id": "b",
-              "text": "arte, religião e ciência"
+              "text": "família, Igreja e nação"
             },
             {
               "id": "c",
@@ -677,7 +678,7 @@
             },
             {
               "id": "d",
-              "text": "tese, hipótese e lei"
+              "text": "indivíduo, mercado e governo"
             }
           ],
           "answerKey": [
@@ -701,15 +702,15 @@
           "options": [
             {
               "id": "a",
-              "text": "toda particularidade desaparece"
+              "text": "os interesses particulares são suprimidos"
             },
             {
               "id": "b",
-              "text": "não há leis"
+              "text": "o Estado só protege propriedade e contratos"
             },
             {
               "id": "c",
-              "text": "só vale a força"
+              "text": "o universal é a soma dos arbítrios"
             },
             {
               "id": "d",
@@ -733,14 +734,14 @@
         {
           "id": "q.f05.m01.u04.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Há consenso de que o texto é mera apologia do Estado prussiano.",
-          "answerKey": false,
-          "explanationMarkdown": "A leitura é contestada.",
+          "promptMarkdown": "Para Hegel, a sociedade civil é um momento da eticidade distinto do Estado.",
+          "answerKey": true,
+          "explanationMarkdown": "A eticidade se articula em família, sociedade civil e Estado.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -753,7 +754,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a família não é mencionada"
+              "text": "dissolve o Estado na família"
             },
             {
               "id": "b",
@@ -761,11 +762,11 @@
             },
             {
               "id": "c",
-              "text": "a liberdade é negada"
+              "text": "reduz a liberdade à ausência de impedimento"
             },
             {
               "id": "d",
-              "text": "não há sociedade civil"
+              "text": "ignora a esfera econômica"
             }
           ],
           "answerKey": [
@@ -787,9 +788,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A liberdade precisa de instituições? Argumente e considere uma objeção liberal.",
           "expectedPoints": [
-            "Tese.",
-            "Argumento.",
-            "Objeção."
+            "Define eticidade.",
+            "Argumenta com família, sociedade civil ou Estado.",
+            "Formula a objeção do dissidente.",
+            "Responde."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

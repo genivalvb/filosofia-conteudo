@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "eliminar todo conflito"
+              "text": "encerrar definitivamente o mito"
             },
             {
               "id": "b",
@@ -34,11 +34,11 @@
             },
             {
               "id": "c",
-              "text": "acabar com a razão"
+              "text": "identificar-se com a tradição"
             },
             {
               "id": "d",
-              "text": "garantir a liberdade"
+              "text": "garantir por si a emancipação"
             }
           ],
           "answerKey": [
@@ -66,15 +66,15 @@
             },
             {
               "id": "b",
-              "text": "ausência de público"
+              "text": "criação autônoma e difícil"
             },
             {
               "id": "c",
-              "text": "liberdade artística plena"
+              "text": "apenas censura estatal"
             },
             {
               "id": "d",
-              "text": "culto aos clássicos"
+              "text": "cultura popular espontânea"
             }
           ],
           "answerKey": [
@@ -102,15 +102,15 @@
             },
             {
               "id": "b",
-              "text": "ignora a economia"
+              "text": "ignora a mercadoria"
             },
             {
               "id": "c",
-              "text": "é só matemática"
+              "text": "idealiza o público"
             },
             {
               "id": "d",
-              "text": "nega a cultura"
+              "text": "defende a padronização"
             }
           ],
           "answerKey": [
@@ -146,34 +146,34 @@
         {
           "id": "q.f05.m06.u01.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O texto foi elaborado:",
+          "promptMarkdown": "Na indústria cultural, o prazer oferecido:",
           "options": [
             {
               "id": "a",
-              "text": "em 1975"
+              "text": "exige esforço crítico crescente"
             },
             {
               "id": "b",
-              "text": "durante a Segunda Guerra, publicado em 1947"
+              "text": "dispensa o pensamento próprio"
             },
             {
               "id": "c",
-              "text": "no século XVIII"
+              "text": "recusa a repetição"
             },
             {
               "id": "d",
-              "text": "em 1968"
+              "text": "escapa à forma de mercadoria"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Exílio nos Estados Unidos.",
+          "explanationMarkdown": "O produto é feito para não exigir esforço.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -184,9 +184,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A crítica à indústria cultural é elitista? Argumente.",
           "expectedPoints": [
-            "Tese do texto.",
-            "Posição.",
-            "Objeção."
+            "Tese sobre padronização.",
+            "Distingue a crítica da produção do desprezo pelo público.",
+            "Considera a recepção ativa."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -227,15 +227,15 @@
           "options": [
             {
               "id": "a",
-              "text": "uma moda estética"
+              "text": "uma época encerrada"
             },
             {
               "id": "b",
-              "text": "um mito antigo"
+              "text": "um fracasso a abandonar"
             },
             {
               "id": "c",
-              "text": "um erro a abandonar"
+              "text": "uma tradição a restaurar"
             },
             {
               "id": "d",
@@ -263,11 +263,11 @@
           "options": [
             {
               "id": "a",
-              "text": "cálculo de lucro"
+              "text": "controle eficaz dos meios"
             },
             {
               "id": "b",
-              "text": "silêncio"
+              "text": "autoafirmação estética"
             },
             {
               "id": "c",
@@ -347,34 +347,34 @@
         {
           "id": "q.f05.m06.u02.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O texto é de:",
+          "promptMarkdown": "Para Habermas, um caminho para os impasses da modernidade é:",
           "options": [
             {
               "id": "a",
-              "text": "1807"
+              "text": "restaurar a tradição pré-moderna"
             },
             {
               "id": "b",
-              "text": "1947"
+              "text": "trocar a razão pela experiência estética"
             },
             {
               "id": "c",
-              "text": "1980"
+              "text": "reaproximar as esferas especializadas da prática cotidiana"
             },
             {
               "id": "d",
-              "text": "1905"
+              "text": "reservar cada esfera aos especialistas"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Foi discurso ao receber um prêmio.",
+          "explanationMarkdown": "É a proposta da conferência.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -385,9 +385,10 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Compare Habermas e Horkheimer e Adorno sobre a razão.",
           "expectedPoints": [
-            "Posições.",
-            "Critério.",
-            "Juízo."
+            "Expõe os dois diagnósticos da razão.",
+            "Declara o critério.",
+            "Juízo.",
+            "Limite."
           ],
           "rubricId": "rub.comparacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -532,14 +533,14 @@
         {
           "id": "q.f05.m06.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Uma questão levantada é com que critério julgar um poder.",
+          "promptMarkdown": "Para Foucault, o esquema panóptico pode operar em instituições diversas, como escolas, oficinas e hospitais.",
           "answerKey": true,
-          "explanationMarkdown": "Críticos a formulam.",
+          "explanationMarkdown": "O dispositivo é generalizável.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -548,34 +549,34 @@
         {
           "id": "q.f05.m06.u03.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A obra é de:",
+          "promptMarkdown": "Para Foucault, poder e saber:",
           "options": [
             {
               "id": "a",
-              "text": "1927"
+              "text": "excluem-se"
             },
             {
               "id": "b",
-              "text": "1847"
+              "text": "só se ligam na censura"
             },
             {
               "id": "c",
-              "text": "1975"
+              "text": "implicam-se mutuamente"
             },
             {
               "id": "d",
-              "text": "1990"
+              "text": "pertencem a épocas distintas"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Publicada em Paris.",
+          "explanationMarkdown": "O poder produz saberes e apoia-se neles.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -586,9 +587,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "O panoptismo descreve o presente? Argumente e considere uma diferença.",
           "expectedPoints": [
-            "Conceito.",
-            "Aplicação.",
-            "Limite."
+            "Explica visibilidade incerta e interiorização.",
+            "Aplica a um caso.",
+            "Aponta uma diferença que limita o modelo."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -701,11 +702,11 @@
           "options": [
             {
               "id": "a",
-              "text": "o silogismo"
+              "text": "a falta de qualquer norma"
             },
             {
               "id": "b",
-              "text": "o contrato comercial"
+              "text": "a recusa da linguagem"
             },
             {
               "id": "c",
@@ -713,7 +714,7 @@
             },
             {
               "id": "d",
-              "text": "a teoria dos números"
+              "text": "a negação da repetição"
             }
           ],
           "answerKey": [
@@ -733,14 +734,14 @@
         {
           "id": "q.f05.m06.u04.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A tese de Butler é consensual entre feministas.",
+          "promptMarkdown": "Para Butler, há um sujeito de gênero formado antes das práticas, que depois as escolhe.",
           "answerKey": false,
-          "explanationMarkdown": "Há debate.",
+          "explanationMarkdown": "A tese é que o sujeito se constitui nas práticas reguladas por normas.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -749,34 +750,34 @@
         {
           "id": "q.f05.m06.u04.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A obra é de:",
+          "promptMarkdown": "Em Butler, a distinção entre sexo natural e gênero cultural é:",
           "options": [
             {
               "id": "a",
-              "text": "1927"
+              "text": "suficiente e definitiva"
             },
             {
               "id": "b",
-              "text": "1990"
+              "text": "posta em questão, pois o próprio sexo é apreendido por normas"
             },
             {
               "id": "c",
-              "text": "1792"
+              "text": "recusada em nome de uma essência feminina"
             },
             {
               "id": "d",
-              "text": "1949"
+              "text": "só gramatical"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É dos anos noventa.",
+          "explanationMarkdown": "O capítulo 1 questiona a distinção.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -787,9 +788,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A noção de performatividade explica a mudança social? Argumente.",
           "expectedPoints": [
-            "Conceito.",
-            "Tese.",
-            "Objeção."
+            "Explica repetição sob normas.",
+            "Diz como a repetição pode variar.",
+            "Objeção sobre corpo ou agência.",
+            "Resposta."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

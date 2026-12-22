@@ -43,6 +43,10 @@ A verdade deve ser apreendida não só como **substância**, mas também como **
 ### Debate
 
 Interpretações vão da metafísica do espírito a leituras que veem uma teoria das normas e das práticas de justificação.
+
+### Como ler
+
+O prefácio anuncia um programa antes de cumpri-lo. Convém distinguir o que ele afirma do que o restante da obra procura mostrar, percorrendo as figuras da consciência. A imagem do botão, da flor e do fruto serve para recusar que a verdade de uma forma seja simplesmente a falsidade da anterior: cada uma é um momento necessário de um mesmo processo.
 """,
 [("totalidade","O todo","A verdade inclui o processo de sua formação."),
  ("negacao-determinada","Negação determinada","A superação que conserva algo do que nega.")],
@@ -55,9 +59,9 @@ Interpretações vão da metafísica do espírito a leituras que veem uma teoria
 [S("No prefácio, Hegel afirma que o verdadeiro é:",["o todo","o imediato","a sensação","o nome"],"O resultado não vale sem o caminho.","c04","INTERPRETATION"),
  S("A verdade é também sujeito porque:",["se desenvolve por suas próprias negações","é apenas opinião de cada um","não muda nunca","é um objeto entre outros"],"Há um movimento interno.","c05","ARGUMENTATION"),
  S("O exemplo do botão e da flor ilustra:",["formas sucessivas que se completam","que só a flor existe","que o botão é falso","que nada se transforma"],"A sucessão é parte de um mesmo organismo.","c03","INTERPRETATION"),
- V("Para Hegel, a intuição imediata basta para apreender a verdade sem percurso.",False,"Ele critica esse atalho.","c04","ARGUMENTATION"),
+ V("Para Hegel, a superação de uma forma por outra conserva algo do que é negado.",True,"A negação é determinada: conserva o que supera.","c04","ARGUMENTATION"),
  S("As interpretações do texto:",["vão da metafísica a teorias das normas","coincidem em todos os pontos","negam que haja prefácio","reduzem-no à matemática"],"É tema debatido.","c13","CRITICAL_ANALYSIS"),
- D("TEXT_INTERPRETATION","Explique, com suas palavras, por que um resultado sem o caminho seria, para Hegel, pobre. Apresente uma objeção.",["Tese fiel.","Razão textual.","Objeção."],"rub.interpretacao",["c03","c13"])])
+ D("TEXT_INTERPRETATION","Explique, com suas palavras, por que um resultado sem o caminho seria, para Hegel, pobre. Apresente uma objeção.",["Tese fiel.","Razão textual.","Objeção."],"rub.interpretacao",["c03","c13"])],mins=(180,75))
 u3=unit(MOD,3,"Hegel: dominação e servidão",2,
 ["Descrever a luta por reconhecimento.","Explicar a inversão entre senhor e servo.","Avaliar leituras posteriores."],
 r"""
@@ -84,7 +88,7 @@ A passagem foi retomada por Kojève, por marxistas e por Fanon. Essas leituras a
 [S("A consciência de si, no texto, busca:",["o reconhecimento de outra consciência","a posse de objetos apenas","o silêncio do mundo","uma lei matemática"],"Só outro sujeito reconhece.","c04","INTERPRETATION"),
  S("A posição do senhor é instável porque:",["depende de quem não reconhece como igual","não possui nada","trabalha mais que o servo","não teme a morte"],"O reconhecimento obtido não vale o esperado.","c05","ARGUMENTATION"),
  S("O servo forma uma consciência de si por meio de:",["medo vivido e trabalho","riqueza herdada","contrato entre iguais","contemplação solitária"],"O trabalho marca o objeto e o próprio trabalhador.","c04","KNOWLEDGE"),
- V("As leituras de Kojève, marxistas e de Fanon coincidem com o texto e entre si.",False,"Cada uma acentua aspectos distintos.","c13","CRITICAL_ANALYSIS"),
+ V("Na passagem, é pelo trabalho que o servo chega a uma forma de consciência independente.",True,"O trabalho, junto ao medo, forma a consciência do servo.","c04","INTERPRETATION"),
  S("Uma questão em aberto é se:",["o trabalho basta para libertar o servo","o texto menciona qualquer luta","há duas consciências","o medo aparece"],"A passagem não descreve uma libertação política.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","O reconhecimento exige igualdade? Argumente com a passagem.",["Estrutura do argumento de Hegel.","Tese.","Objeção."],"rub.argumento",["c07","c08"])])
 u4=unit(MOD,4,"Hegel: eticidade e Estado",3,
@@ -113,7 +117,7 @@ Foi lido como apologia do Estado prussiano e, por outros, como teoria de liberda
 [S("Eticidade designa:",["a liberdade realizada em instituições","a consciência moral isolada","as regras da lógica","o sentimento de cada um"],"É a esfera concreta da vida ética.","c04","KNOWLEDGE"),
  S("Os três momentos são:",["família, sociedade civil e Estado","arte, religião e ciência","ser, nada e devir","tese, hipótese e lei"],"É a divisão da eticidade.","c04","KNOWLEDGE"),
  S("No Estado, segundo Hegel:",["interesses particulares se reconciliam com o universal","toda particularidade desaparece","não há leis","só vale a força"],"A reconciliação é o ideal.","c05","ARGUMENTATION"),
- V("Há consenso de que o texto é mera apologia do Estado prussiano.",False,"A leitura é contestada.","c13","CRITICAL_ANALYSIS"),
+ V("Para Hegel, a sociedade civil é um momento da eticidade distinto do Estado.",True,"A eticidade se articula em família, sociedade civil e Estado.","c04","KNOWLEDGE"),
  S("Uma crítica possível é que:",["o indivíduo pode ficar sem critério contra o Estado","a família não é mencionada","não há sociedade civil","a liberdade é negada"],"É a preocupação liberal frequente.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","A liberdade precisa de instituições? Argumente e considere uma objeção liberal.",["Tese.","Argumento.","Objeção."],"rub.argumento",["c08","c13"])])
 module(1,"Hegel e o idealismo alemão","Do ponto de partida de Fichte à eticidade de Hegel.",[u1,u2,u3,u4])

@@ -13,7 +13,7 @@ Frege distingue **referência** (o objeto) e **sentido** (o modo de apresentaç�
 
 ### Alcance
 
-Nomes sem referência (como num romance) têm sentido. A teoria foi discutida por Russell e, mais tarde, por Kripke.
+Nomes sem referência (como num romance) têm sentido. A teoria foi discutida por Russell e, mais tarde, por Kripke, que negou que o sentido de um nome próprio equivalha a uma descrição e ligou a referência a uma cadeia histórica de usos.
 """,
 [("sentido","Sentido (Sinn)","O modo de apresentação do objeto."),
  ("referencia","Referência (Bedeutung)","O objeto designado.")],
@@ -27,7 +27,7 @@ Nomes sem referência (como num romance) têm sentido. A teoria foi discutida po
  S("A identidade informativa explica-se porque os termos:",["diferem em sentido e coincidem em referência","diferem em referência","não têm sentido","são sinônimos exatos"],"Mesmo objeto, modos diferentes.","c05","ARGUMENTATION"),
  S("A referência de uma frase declarativa é:",["seu valor de verdade","seu número de palavras","o falante","a emoção"],"Frege trata o verdadeiro e o falso como objetos.","c04","INTERPRETATION"),
  V("Um nome sem referência pode ter sentido.",True,"É o caso dos nomes de ficção.","c04","ARGUMENTATION"),
- S("Kripke é lembrado por criticar:",["a ideia de que o nome tem sentido descritivo","a existência de objetos","o uso da lógica","o valor de verdade"],"Ele defende referência direta por cadeia causal.","c13","CRITICAL_ANALYSIS"),
+ S("Kripke é lembrado por criticar:",["a ideia de que o nome tem sentido descritivo","a existência de objetos","o uso da lógica","o valor de verdade"],"Para Kripke, nomes são designadores rígidos; a referência se transmite por uma cadeia histórico-causal.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","O enigma da identidade exige postular o sentido? Argumente.",["Enigma.","Solução.","Alternativa."],"rub.argumento",["c05","c13"])])
 u2=unit(MOD,2,"Russell: descrições definidas",2,
 ["Parafrasear uma descrição.","Resolver o caso do rei da França.","Comparar com Frege."],
@@ -72,20 +72,24 @@ Nos §§ 243 e seguintes, pergunta se poderia haver linguagem compreensível só
 ### Debate
 
 Há divergência sobre o que o argumento prova, desde a leitura de Kripke sobre seguir regras até leituras que a recusam.
+
+### Ferramentas e semelhanças
+
+O § 11 compara as palavras a ferramentas de uma caixa: a aparência uniforme esconde funções diferentes. O texto também fala em **semelhanças de família** para conceitos sem uma essência comum, como «jogo», nos parágrafos seguintes aos indicados para leitura sobre o uso.
 """,
 [("jogo-linguagem","Jogo de linguagem","Uso da linguagem ligado a uma atividade."),
  ("linguagem-privada","Linguagem privada","Linguagem só compreensível a um sujeito, discutida e recusada no texto.")],
 "- «Tijolo!» num canteiro de obras é uma ordem completa: o sentido está na prática.",
 ["Toda palavra tem uso ou objeto?","Sensações escapam à linguagem pública?"],
-["ref.wittgenstein.investigacoes.1-43","ref.wittgenstein.investigacoes.243-275"],["ref.wittgenstein.tractatus.4-31"],"ref.sep.c-wittgenstein.sel",
+["ref.wittgenstein.investigacoes.1-43","ref.wittgenstein.investigacoes.243-275"],["ref.wittgenstein.tractatus.2-4"],"ref.sep.c-wittgenstein.sel",
 [("§ 43?","Significado como uso em muitos casos."),("Linguagem privada?","Sem critério de correção.")],
 "Leia os §§ 1–43 e 243–275.",
 ("COMPARISON","Comparar com o Tractatus","- Compare a teoria figurativa com o uso.",["c07","c02"]),
 [S("O § 43 liga o significado, em muitos casos, a:",["o uso na linguagem","o objeto nomeado","a imagem mental","o som"],"A ressalva «em muitos casos» é do texto.","c04","INTERPRETATION"),
  S("Jogo de linguagem designa:",["uso ligado a uma atividade","uma brincadeira infantil","uma lista de sinônimos","uma lei"],"A palavra vale dentro da prática.","c04","KNOWLEDGE"),
  S("Sem critério de correção, na linguagem privada:",["acertar e parecer acertar não se distinguem","tudo é falso","não há sensações","não há corpo"],"É o núcleo do argumento.","c05","ARGUMENTATION"),
- V("Há um único entendimento aceito do que o argumento prova.",False,"Há disputas, como a leitura de Kripke.","c13","CRITICAL_ANALYSIS"),
- S("As Investigações foram publicadas:",["postumamente, em 1953","antes do Tractatus","em 1905","em 1879"],"Wittgenstein morreu em 1951.","c02","KNOWLEDGE"),
+ V("Nos §§ 243 e seguintes, Wittgenstein nega que as pessoas tenham sensações.",False,"O que se discute é a possibilidade de uma linguagem só compreensível a quem sente.","c04","INTERPRETATION"),
+ S("A analogia das ferramentas (§ 11) mostra que:",["as palavras têm funções diversas, apesar da aparência uniforme", "x1", "x2", "x3"],"A aparência igual das palavras esconde usos diferentes.","c04","INTERPRETATION"),
  D("ARGUMENT_CONSTRUCTION","Sensações podem ter linguagem privada? Reconstrua e avalie.",["Argumento.","Avaliação.","Objeção."],"rub.argumento",["c05","c13"])])
 u4=unit(MOD,4,"Peirce e Dewey: pragmatismo",2,
 ["Enunciar a máxima pragmática.","Ligar democracia e educação.","Comparar com o empirismo."],
@@ -113,8 +117,8 @@ O pragmatismo foi acusado de confundir verdade com utilidade; Peirce não reduz 
 [S("A máxima de Peirce liga o sentido a:",["efeitos práticos concebíveis","emoções do falante","autoridade da tradição","número de sílabas"],"Clarear ideias é traçar consequências.","c04","KNOWLEDGE"),
  S("Para Dewey, a democracia é:",["um modo de vida associada","apenas o voto periódico","a regra de um partido","ausência de escola"],"É experiência partilhada.","c04","INTERPRETATION"),
  S("Uma acusação ao pragmatismo é a de:",["confundir verdade e utilidade","negar a experiência","recusar a lógica","proibir o debate"],"A crítica tem respostas no próprio pragmatismo.","c13","CRITICAL_ANALYSIS"),
- V("Peirce reduz a verdade ao que convém a cada pessoa.",False,"Ele liga a verdade à investigação da comunidade.","c05","ARGUMENTATION"),
- S("A obra de Dewey citada é de:",["1916","1878","1953","1807"],"Educação e democracia estão ligadas.","c02","KNOWLEDGE"),
+ V("Para Peirce, a verdade é a opinião destinada a ser por fim aceita por todos os que investigam.",True,"A formulação está no artigo de 1878.","c04","KNOWLEDGE"),
+ S("No cap. 7, um critério de Dewey para avaliar uma sociedade é:",["quantos interesses são partilhados e quão livre é o trato com outros grupos", "x1", "x2", "x3"],"São os dois critérios do capítulo.","c04","INTERPRETATION"),
  D("ARGUMENT_CONSTRUCTION","Conceitos sem consequências práticas têm sentido? Argumente.",["Máxima.","Tese.","Objeção."],"rub.argumento",["c07","c13"])])
 u5=unit(MOD,5,"Quine: os dois dogmas",2,
 ["Explicar a crítica à distinção analítico-sintético.","Descrever o holismo.","Avaliar as respostas."],
@@ -135,7 +139,7 @@ Grice e Strawson responderam que a distinção continua a ter uso, mesmo sem def
  ("analitico","Analítico e sintético","Distinção entre verdade por significado e por fatos, criticada por Quine.")],
 "- Um resultado inesperado pode ser absorvido revendo uma hipótese auxiliar.",
 ["Há verdades imunes à experiência?","A lógica pode ser revista?"],
-["ref.quine.dogmas.integral"],["ref.kant.crp.introducao"],"ref.sep.c-analitico.sel",
+["ref.quine.dogmas.integral"],["ref.kant.crp.estetica"],"ref.sep.c-analitico.sel",
 [("Dois dogmas?","Analítico-sintético e reducionismo."),("Holismo?","Enunciados são testados em conjunto.")],
 "Leia o artigo.",
 ("LOGIC_EXERCISE","Reconstruir o holismo","- Formule um argumento contra testar uma frase isolada.",["c05","c13"]),

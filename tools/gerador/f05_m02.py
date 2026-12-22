@@ -25,13 +25,13 @@ A extensão da vontade a tudo por analogia é contestada.
 ["O corpo dá acesso à coisa em si?","Pessimismo é uma tese ou um humor?"],
 ["ref.schopenhauer.mundo.1-19"],["ref.kant.crp.estetica"],"ref.sep.c-schopenhauer.sel",
 [("Frase de abertura?","O mundo é minha representação."),("Via para a vontade?","O corpo próprio.")],
-"Leia os §§ 1–2 e 17–19 do tomo I.",
+"Leia os §§ 1–2, 17–19, 29, 38 e 56–58 do tomo I.",
 ("LOGIC_EXERCISE","Reconstruir a analogia","- Formule o argumento por analogia do corpo para o mundo e avalie-o.",["c05","c04"]),
 [S("A primeira frase da obra afirma que o mundo é:",["minha representação","uma ilusão moral","um plano divino","um dado neutro"],"É o ponto de partida.","c04","KNOWLEDGE"),
  S("O acesso à vontade se dá:",["pelo corpo próprio","pela lógica formal","pela autoridade","pela estatística"],"O corpo é conhecido de dentro e de fora.","c05","ARGUMENTATION"),
  S("Querer, para Schopenhauer, implica:",["carência e satisfação passageira","felicidade estável","ausência de sofrimento","liberdade absoluta"],"Daí o tom pessimista.","c04","INTERPRETATION"),
- V("A extensão da vontade a toda a natureza por analogia é aceita sem contestação.",False,"É um ponto disputado.","c13","CRITICAL_ANALYSIS"),
- S("Os livros III e IV, fora da leitura, tratam de:",["arte e compaixão como alívio","teoria dos conjuntos","direito comercial","gramática"],"A obra indica saídas parciais.","c02","KNOWLEDGE"),
+ V("Para Schopenhauer, o próprio corpo é dado ao sujeito como representação e como vontade.",True,"O corpo é conhecido de fora e de dentro.","c04","INTERPRETATION"),
+ S("Para Schopenhauer, a satisfação de um desejo:",["é breve e dá lugar a nova carência", "x1", "x2", "x3"],"A satisfação não encerra o querer.","c04","INTERPRETATION"),
  D("ARGUMENT_CONSTRUCTION","A analogia do corpo autoriza falar de uma vontade do mundo? Argumente.",["Analogia reconstruída.","Avaliação.","Objeção."],"rub.argumento",["c05","c13"])])
 u2=unit(MOD,2,"Marx: o trabalho alienado",2,
 ["Descrever as formas de alienação.","Relacionar com a propriedade privada.","Avaliar a noção de essência humana."],
@@ -42,7 +42,7 @@ Nos *Manuscritos de 1844*, Marx descreve o trabalhador alienado: do **produto**,
 
 ### A raiz
 
-O trabalho alienado e a propriedade privada se condicionam mutuamente.
+Nos Manuscritos, a propriedade privada aparece na análise como produto e consequência do trabalho alienado; depois a relação se torna recíproca, e cada um reforça o outro.
 
 ### Debate
 
@@ -57,9 +57,9 @@ Discute-se se o Marx maduro abandona a ideia de uma essência humana ou a reform
 "Leia o primeiro manuscrito sobre o trabalho alienado.",
 ("REFLECTION","Aplicar o conceito","- Analise um trabalho com as quatro formas e diga o que não se aplica.",["c04","c08"]),
 [S("Não é uma das formas de alienação citadas:",["alienação em relação ao passado","em relação ao produto","em relação à atividade","em relação aos outros"],"São produto, atividade, ser genérico e outros homens.","c04","KNOWLEDGE"),
- S("Trabalho alienado e propriedade privada:",["se condicionam mutuamente","não têm relação","são a mesma palavra","opõem-se sempre"],"É a relação afirmada.","c05","ARGUMENTATION"),
+ S("Trabalho alienado e propriedade privada:",["se condicionam mutuamente","não têm relação","são a mesma palavra","opõem-se sempre"],"A propriedade privada aparece como produto do trabalho alienado e depois se torna recíproca.","c05","ARGUMENTATION"),
  S("O ser genérico refere-se a:",["atividade livre e consciente","raça biológica","classe social","espécie animal qualquer"],"É o que o trabalho alienado perverte.","c04","INTERPRETATION"),
- V("Os Manuscritos foram publicados em vida de Marx.",False,"Saíram em 1932.","c02","KNOWLEDGE"),
+ V("Nos Manuscritos, o estranhamento atinge a própria atividade de produzir, e não só o produto.",True,"A alienação da atividade é uma das formas descritas.","c04","INTERPRETATION"),
  S("Um debate interpretativo é se:",["o Marx maduro abandona a essência humana","Marx escreveu sobre trabalho","há capitalismo","existe propriedade"],"Há leituras divergentes.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","A crítica da alienação precisa de uma natureza humana? Argumente.",["Conceito.","Tese.","Objeção."],"rub.argumento",["c08","c13"])])
 u3=unit(MOD,3,"Nietzsche: genealogia da moral",2,
@@ -110,14 +110,14 @@ Discute-se se o eterno retorno é tese cosmológica, experimento ético ou ambos
  ("eterno-retorno","Eterno retorno","A pergunta pela repetição infinita da mesma vida.")],
 "- Recusar a repetição de um dia pode mostrar o que se vive contra si.",
 ["Sem fundamento, o que sustenta valores?","O teste exige que o retorno seja real?"],
-["ref.nietzsche.gaia.125-341"],["ref.nietzsche.genealogia.1"],"ref.sep.c-nietzsche.sel",
+["ref.nietzsche.gaia.125-341","ref.kant.fundamentacao.2-universal","ref.nietzsche.genealogia.1"],[],"ref.sep.c-nietzsche.sel",
 [("Que anuncia o § 125?","A morte de Deus."),("Que pergunta o § 341?","Se quererias viver tudo de novo.")],
-"Leia os §§ 108, 125 e 341.",
-("ESSAY","Ensaio sobre afirmação da vida","- Escreva 700 a 1.000 palavras sobre o teste do retorno.\n- Considere uma objeção forte.",["c14","c13"]),
+"Leia os §§ 108, 125 e 341 de A gaia ciência, a segunda seção da Fundamentação (lei universal) e a primeira dissertação da Genealogia.",
+("ESSAY","Ensaio: análise crítica Kant × Nietzsche","- Releia Fundamentação, segunda seção (lei universal), e a Genealogia, prólogo e primeira dissertação.\n- Escreva o ensaio de 1.000 a 1.500 palavras e registre no caderno.",["c14","c13"]),
 [S("No § 125, quem anuncia a morte de Deus é:",["um louco","um sábio profeta","um professor","um monarca"],"A figura importa: o anúncio não é entendido.","c03","INTERPRETATION"),
  S("O sentido central do anúncio é a:",["crise do fundamento dos valores","demonstração lógica do ateísmo","descrição de um culto","história de uma guerra"],"Importam as consequências culturais.","c04","ARGUMENTATION"),
  S("O § 341 propõe:",["imaginar a mesma vida repetida sem fim","negar o passado","contar anos","refutar a ciência"],"É o peso maior.","c04","KNOWLEDGE"),
- V("É indiscutível que o eterno retorno é uma tese cosmológica.",False,"Há quem o leia como experimento ético.","c13","CRITICAL_ANALYSIS"),
+ V("O § 341 demonstra, como tese física, que a mesma vida se repetirá.",False,"O parágrafo apresenta uma hipótese posta a quem lê, não uma demonstração.","c13","CRITICAL_ANALYSIS"),
  S("Uma objeção ao teste é que:",["o sim à vida poderia ser dito por quem faz o mal","não há vida alguma","o tempo não existe nunca","nada pode ser repetido por palavras"],"Afirmar a vida não garante ética.","c13","CRITICAL_ANALYSIS"),
- D("ESSAY","Ensaio: o eterno retorno é um bom critério para a vida? Defenda uma tese, considere a melhor objeção e responda.",["Tese.","Texto fiel.","Objeção.","Resposta."],"rub.ensaio-geral",["c14","c13"])],mins=(120,150))
+ D("ESSAY","Ensaio (1.000 a 1.500 palavras): a moral pode fundar-se na razão, como quer Kant, ou a genealogia de Nietzsche retira essa pretensão? Defenda uma tese, reconstrua os dois autores com localizador, apresente a melhor objeção e responda.",["Reconstrói a fórmula da lei universal com um exemplo e localizador."],"rub.ensaio-geral",["c14","c13"])],mins=(120,150))
 module(2,"Marx, Schopenhauer e Nietzsche","Vontade, alienação, genealogia e a crise dos valores.",[u1,u2,u3,u4])

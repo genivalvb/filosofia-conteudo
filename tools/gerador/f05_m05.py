@@ -22,7 +22,7 @@ Outros autores sustentam que tradições orais contêm reflexão crítica; a ên
 [S("Etnofilosofia, no sentido criticado, é:",["filosofia atribuída a um povo sem debate","a história da lógica","uma escola europeia","a ciência dos números"],"É uma visão unânime presumida.","c04","KNOWLEDGE"),
  S("Para Hountondji, filosofia requer:",["argumentação contestável","unanimidade","rito","silêncio"],"O critério é o debate.","c04","INTERPRETATION"),
  S("Uma objeção é que a oralidade:",["também pode conter crítica","não existe","é sempre falsa","é só música"],"Há sábios reflexivos descritos por Oruka.","c13","CRITICAL_ANALYSIS"),
- V("Há debate sobre se a filosofia exige escrita.",True,"A ênfase na escrita é contestada.","c13","CRITICAL_ANALYSIS"),
+ V("Para Hountondji, a filosofia africana consiste em textos de africanos que os próprios autores qualificam de filosóficos.",True,"É a definição que ele propõe contra a etnofilosofia.","c04","INTERPRETATION"),
  S("A crítica de Hountondji mira sobretudo:",["a presunção de unanimidade","a existência da África","a escrita","o diálogo"],"Uma visão única apaga divergências.","c05","ARGUMENTATION"),
  D("ARGUMENT_CONSTRUCTION","A filosofia exige texto escrito? Argumente e responda a uma objeção.",["Tese.","Argumento.","Objeção."],"rub.argumento",["c13","c07"])])
 u2=unit(MOD,2,"Wiredu: universais e particulares culturais",2,
@@ -52,7 +52,7 @@ Há quem considere o projeto fecundo e quem pergunte se uma língua determina co
  S("Descolonização conceitual é:",["reexaminar conceitos herdados","abandonar toda lógica","proibir a tradução","recusar a ciência"],"É uma tarefa crítica.","c04","KNOWLEDGE"),
  S("Uma pergunta crítica é se:",["a língua determina os conceitos","há línguas","a lógica existe","alguém fala akan"],"É a questão de determinismo linguístico.","c13","CRITICAL_ANALYSIS"),
  V("Wiredu defende que as culturas são tão fechadas que não podem comunicar-se.",False,"Ele sustenta o contrário.","c05","ARGUMENTATION"),
- S("O akan é:",["uma língua de Gana","um sistema lógico europeu","um texto grego","um rito japonês"],"É a língua de referência em exemplos de Wiredu.","c02","KNOWLEDGE"),
+ S("Para Wiredu, um conceito herdado deve ser:",["examinado numa língua africana antes de ser aceito", "x1", "x2", "x3"],"É o que ele chama de descolonização conceitual.","c04","INTERPRETATION"),
  D("ARGUMENT_CONSTRUCTION","Traduzir um conceito pode criticar o conceito? Argumente com um exemplo.",["Tese.","Exemplo.","Objeção."],"rub.argumento",["c07","c13"])])
 u3=unit(MOD,3,"Salazar Bondy: autenticidade e dependência",2,
 ["Expor a pergunta pela filosofia latino-americana.","Ligar dependência e inautenticidade.","Avaliar o argumento."],
@@ -78,11 +78,11 @@ Leopoldo Zea respondeu de outro modo (próxima unidade); críticos perguntam se 
 "Leia o livro, atentando à autenticidade.",
 ("DEBATE","Discutir a autenticidade","- Defenda e critique a tese da imitação.",["c13","c07"]),
 [S("Salazar Bondy liga a inautenticidade a:",["dependência social e econômica","falta de talento individual","excesso de livros","ausência de lógica"],"É uma explicação estrutural.","c05","ARGUMENTATION"),
- S("A pergunta do livro é se há:",["filosofia da nossa América","lógica matemática","universais de cor","tempo absoluto"],"É o título.","c02","KNOWLEDGE"),
+ S("Para Salazar Bondy, é inautêntico o pensamento que:",["assume como próprias ideias nascidas de outras condições, sem responder às suas", "x1", "x2", "x3"],"A inautenticidade está na imitação desligada da própria situação.","c04","INTERPRETATION"),
  S("Para o autor, há produção filosófica:",["em grande parte imitativa","inexistente por completo","totalmente autêntica","só poética"],"Reconhece produção e critica seu caráter.","c04","INTERPRETATION"),
- V("A crítica de que a origem não decide a autenticidade tem sido feita.",True,"É um ponto do debate.","c13","CRITICAL_ANALYSIS"),
+ V("Para Salazar Bondy, superar a inautenticidade depende também da superação da dependência.",True,"A autenticidade se liga à transformação das condições sociais.","c04","ARGUMENTATION"),
  S("A saída proposta liga a autenticidade a:",["superação da dependência","isolamento total","copiar melhor","abandonar a filosofia"],"A filosofia participa da transformação.","c04","ARGUMENTATION"),
- D("ARGUMENT_CONSTRUCTION","Uma filosofia pode ser autêntica usando conceitos importados? Argumente.",["Tese do autor.","Posição.","Objeção."],"rub.argumento",["c08","c13"])])
+ D("ARGUMENT_CONSTRUCTION","Uma filosofia pode ser autêntica usando conceitos importados? Argumente.",["Tese do autor.","Posição.","Objeção."],"rub.argumento",["c08","c13"])],mins=(240,75))
 u4=unit(MOD,4,"Zea: filosofia sem mais",2,
 ["Expor a resposta de Zea.","Comparar com Salazar Bondy.","Avaliar o universalismo."],
 r"""
@@ -111,7 +111,7 @@ Há quem julgue a proposta generosa demais com a produção existente.
  S("A diferença com Salazar está em:",["o peso dado à dependência","negar a América","rejeitar a filosofia","tratar só de lógica"],"Salazar a toma como causa de inautenticidade.","c07","ARGUMENTATION"),
  V("Zea sustenta que só pode haver filosofia latino-americana fora do universal.",False,"O particular alcança o universal.","c05","ARGUMENTATION"),
  S("Uma objeção é que a tese:",["pode ser indulgente com a produção existente","nega qualquer autor","proíbe o debate","trata só de religião"],"É preciso critério de qualidade.","c13","CRITICAL_ANALYSIS"),
- D("AUTHOR_COMPARISON","Quem tem razão sobre a autenticidade, Zea ou Salazar? Compare.",["Posições.","Critério.","Juízo."],"rub.comparacao",["c07","c08"])])
+ D("AUTHOR_COMPARISON","Quem tem razão sobre a autenticidade, Zea ou Salazar? Compare.",["Posições.","Critério.","Juízo."],"rub.comparacao",["c07","c08"])],mins=(240,75))
 u5=unit(MOD,5,"Nishida: experiência pura",2,
 ["Explicar a experiência pura.","Situar a Escola de Kyoto.","Avaliar o ponto de partida."],
 r"""
@@ -126,6 +126,10 @@ Nishida é a figura fundadora de um grupo que dialoga com o budismo zen e a filo
 ### Debate
 
 Pergunta-se se uma experiência sem distinções pode ser descrita sem já distinguir.
+
+### Unidade e diferenciação
+
+Para Nishida, pensamento e vontade não vêm de fora da experiência pura: surgem quando sua unidade se diferencia e busca recompor-se em unidade mais ampla. Por isso o autor não opõe simplesmente intuição e razão.
 """,
 [("experiencia-pura","Experiência pura","Experiência anterior à separação entre sujeito e objeto."),
  ("kyoto","Escola de Kyoto","Grupo filosófico japonês em torno de Nishida.")],
@@ -139,7 +143,7 @@ Pergunta-se se uma experiência sem distinções pode ser descrita sem já disti
  S("A Escola de Kyoto dialoga com:",["o budismo e a filosofia europeia","apenas a matemática","só a teologia medieval","só a física"],"É um diálogo entre tradições.","c02","KNOWLEDGE"),
  S("Uma dificuldade é:",["descrever o indistinto sem distinguir","não haver sons","não haver sujeito algum em toda vida","não existir experiência"],"A descrição já recorta.","c13","CRITICAL_ANALYSIS"),
  V("As ligações de membros da escola com o contexto político da guerra são tema de crítica.",True,"Há estudos sobre isso.","c13","CRITICAL_ANALYSIS"),
- S("A obra de 1911 é de:",["Nishida","Tanabe","Nishitani","Watsuji"],"É o livro inicial.","c02","KNOWLEDGE"),
+ S("Para Nishida, o juízo e a reflexão:",["surgem quando a unidade da experiência se diferencia", "x1", "x2", "x3"],"A distinção é posterior à experiência pura.","c04","INTERPRETATION"),
  D("ARGUMENT_CONSTRUCTION","Há experiência sem sujeito? Argumente com Nishida e uma objeção.",["Conceito.","Tese.","Objeção."],"rub.argumento",["c07","c13"])])
 u6=unit(MOD,6,"Tanabe: metanoética",3,
 ["Explicar a metanoética.","Situar a crítica da razão.","Escrever um ensaio comparativo."],
@@ -155,6 +159,10 @@ O texto é escrito no fim da guerra, com autocrítica. A linguagem se inspira no
 ### Debate
 
 Discute-se se se trata de filosofia ou de confissão religiosa; e a crítica ao papel anterior do autor.
+
+### Razão e conversão
+
+A metanoética não recusa a crítica; leva-a até o ponto em que a razão descobre que não pode garantir a si mesma. O passo seguinte, a conversão, não é demonstrado por argumento, e por isso o estatuto filosófico do texto é disputado.
 """,
 [("metanoetica","Metanoética","Filosofia que parte do reconhecimento dos limites da razão própria."),
  ("outro-poder","Outro poder","Apoio que não vem do esforço próprio (tariki).")],
@@ -163,7 +171,7 @@ Discute-se se se trata de filosofia ou de confissão religiosa; e a crítica ao 
 ["ref.tanabe.metanoetica.intro"],["ref.nishida.bem.1","ref.kant.crp.antinomias"],"ref.sep.c-kyoto.sel",
 [("Metanoética?","Razão que reconhece sua insuficiência."),("Quando?","1946.")],
 "Leia o prefácio e o capítulo 1.",
-("ESSAY","Ensaio comparativo","- Escreva 700 a 1.000 palavras comparando os limites da razão em Tanabe e em Kant.\n- Defenda uma tese.",["c14","c07"]),
+("ESSAY","Ensaio comparativo","- Escreva 1.000 a 1.500 palavras comparando os limites da razão em Tanabe e em Kant.\n- Defenda uma tese.",["c14","c07"]),
 [S("Metanoética é a filosofia que:",["parte do reconhecimento da insuficiência da razão","nega o uso de palavras","prova tudo por lógica","dispensa a experiência"],"É uma conversão da razão.","c04","KNOWLEDGE"),
  S("A linguagem do texto se inspira:",["no budismo da Terra Pura","no atomismo grego","no empirismo britânico","na matemática"],"A noção de outro poder vem daí.","c02","INTERPRETATION"),
  S("Um debate é se o texto:",["é filosofia ou confissão religiosa","tem capítulos","usa japonês","menciona a razão"],"A natureza do discurso é discutida.","c13","CRITICAL_ANALYSIS"),

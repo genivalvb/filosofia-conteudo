@@ -26,11 +26,11 @@
           "options": [
             {
               "id": "a",
-              "text": "a história da lógica"
+              "text": "o estudo de argumentos assinados"
             },
             {
               "id": "b",
-              "text": "uma escola europeia"
+              "text": "a crítica escrita das tradições"
             },
             {
               "id": "c",
@@ -38,7 +38,7 @@
             },
             {
               "id": "d",
-              "text": "a ciência dos números"
+              "text": "a história da lógica na África"
             }
           ],
           "answerKey": [
@@ -62,7 +62,7 @@
           "options": [
             {
               "id": "a",
-              "text": "rito"
+              "text": "consenso de um povo"
             },
             {
               "id": "b",
@@ -70,11 +70,11 @@
             },
             {
               "id": "c",
-              "text": "unanimidade"
+              "text": "antiguidade das crenças"
             },
             {
               "id": "d",
-              "text": "silêncio"
+              "text": "transmissão ritual"
             }
           ],
           "answerKey": [
@@ -98,7 +98,7 @@
           "options": [
             {
               "id": "a",
-              "text": "é só música"
+              "text": "é sempre unânime"
             },
             {
               "id": "b",
@@ -106,11 +106,11 @@
             },
             {
               "id": "c",
-              "text": "é sempre falsa"
+              "text": "dispensa intérpretes"
             },
             {
               "id": "d",
-              "text": "não existe"
+              "text": "não pode ser registrada"
             }
           ],
           "answerKey": [
@@ -130,14 +130,14 @@
         {
           "id": "q.f05.m05.u01.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Há debate sobre se a filosofia exige escrita.",
+          "promptMarkdown": "Para Hountondji, a filosofia africana consiste em textos de africanos que os próprios autores qualificam de filosóficos.",
           "answerKey": true,
-          "explanationMarkdown": "A ênfase na escrita é contestada.",
+          "explanationMarkdown": "É a definição que ele propõe contra a etnofilosofia.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -150,7 +150,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a existência da África"
+              "text": "o uso de línguas africanas"
             },
             {
               "id": "b",
@@ -158,11 +158,11 @@
             },
             {
               "id": "c",
-              "text": "o diálogo"
+              "text": "a formação universitária"
             },
             {
               "id": "d",
-              "text": "a escrita"
+              "text": "o diálogo com a Europa"
             }
           ],
           "answerKey": [
@@ -184,9 +184,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A filosofia exige texto escrito? Argumente e responda a uma objeção.",
           "expectedPoints": [
-            "Tese.",
-            "Argumento.",
-            "Objeção."
+            "Apresenta o critério de Hountondji.",
+            "Defende uma tese sobre escrita e oralidade.",
+            "Dá um caso.",
+            "Objeção e resposta."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -235,11 +236,11 @@
             },
             {
               "id": "c",
-              "text": "o mesmo rito"
+              "text": "um consenso religioso"
             },
             {
               "id": "d",
-              "text": "a mesma religião"
+              "text": "a adoção dos conceitos europeus"
             }
           ],
           "answerKey": [
@@ -263,7 +264,7 @@
           "options": [
             {
               "id": "a",
-              "text": "proibir a tradução"
+              "text": "rejeitar tudo o que vem de fora"
             },
             {
               "id": "b",
@@ -271,11 +272,11 @@
             },
             {
               "id": "c",
-              "text": "abandonar toda lógica"
+              "text": "restaurar sem exame as crenças tradicionais"
             },
             {
               "id": "d",
-              "text": "recusar a ciência"
+              "text": "traduzir sem analisar"
             }
           ],
           "answerKey": [
@@ -299,11 +300,11 @@
           "options": [
             {
               "id": "a",
-              "text": "há línguas"
+              "text": "a comunicação exige a mesma religião"
             },
             {
               "id": "b",
-              "text": "a lógica existe"
+              "text": "o akan carece de lógica"
             },
             {
               "id": "c",
@@ -311,7 +312,7 @@
             },
             {
               "id": "d",
-              "text": "alguém fala akan"
+              "text": "só há universais europeus"
             }
           ],
           "answerKey": [
@@ -347,34 +348,34 @@
         {
           "id": "q.f05.m05.u02.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "O akan é:",
+          "promptMarkdown": "Para Wiredu, um conceito herdado deve ser:",
           "options": [
             {
               "id": "a",
-              "text": "um sistema lógico europeu"
+              "text": "aceito por ser universal"
             },
             {
               "id": "b",
-              "text": "um rito japonês"
+              "text": "rejeitado por ser estrangeiro"
             },
             {
               "id": "c",
-              "text": "um texto grego"
+              "text": "traduzido palavra por palavra, sem exame"
             },
             {
               "id": "d",
-              "text": "uma língua de Gana"
+              "text": "examinado numa língua africana antes de ser aceito"
             }
           ],
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "É a língua de referência em exemplos de Wiredu.",
+          "explanationMarkdown": "É o que ele chama de descolonização conceitual.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -385,9 +386,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Traduzir um conceito pode criticar o conceito? Argumente com um exemplo.",
           "expectedPoints": [
-            "Tese.",
-            "Exemplo.",
-            "Objeção."
+            "Dá um exemplo de tradução.",
+            "Mostra que pressuposto ela expõe.",
+            "Considera o determinismo linguístico ou o erro de tradução."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -428,7 +429,7 @@
           "options": [
             {
               "id": "a",
-              "text": "falta de talento individual"
+              "text": "limites da língua espanhola"
             },
             {
               "id": "b",
@@ -436,11 +437,11 @@
             },
             {
               "id": "c",
-              "text": "ausência de lógica"
+              "text": "apenas falta de universidades"
             },
             {
               "id": "d",
-              "text": "excesso de livros"
+              "text": "juventude cronológica da América"
             }
           ],
           "answerKey": [
@@ -460,34 +461,34 @@
         {
           "id": "q.f05.m05.u03.002",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A pergunta do livro é se há:",
+          "promptMarkdown": "Para Salazar Bondy, é inautêntico o pensamento que:",
           "options": [
             {
               "id": "a",
-              "text": "tempo absoluto"
+              "text": "se escreve em língua europeia"
             },
             {
               "id": "b",
-              "text": "filosofia da nossa América"
+              "text": "assume como próprias ideias nascidas de outras condições, sem responder às suas"
             },
             {
               "id": "c",
-              "text": "lógica matemática"
+              "text": "usa lógica formal"
             },
             {
               "id": "d",
-              "text": "universais de cor"
+              "text": "trata de problemas universais"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É o título.",
+          "explanationMarkdown": "A inautenticidade está na imitação desligada da própria situação.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 2,
@@ -500,11 +501,11 @@
           "options": [
             {
               "id": "a",
-              "text": "inexistente por completo"
+              "text": "inexistente"
             },
             {
               "id": "b",
-              "text": "só poética"
+              "text": "original, mas ignorada"
             },
             {
               "id": "c",
@@ -512,7 +513,7 @@
             },
             {
               "id": "d",
-              "text": "totalmente autêntica"
+              "text": "autêntica desde a colônia"
             }
           ],
           "answerKey": [
@@ -532,14 +533,14 @@
         {
           "id": "q.f05.m05.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A crítica de que a origem não decide a autenticidade tem sido feita.",
+          "promptMarkdown": "Para Salazar Bondy, superar a inautenticidade depende também da superação da dependência.",
           "answerKey": true,
-          "explanationMarkdown": "É um ponto do debate.",
+          "explanationMarkdown": "A autenticidade se liga à transformação das condições sociais.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -556,15 +557,15 @@
             },
             {
               "id": "b",
-              "text": "abandonar a filosofia"
+              "text": "retorno exclusivo às cosmovisões pré-colombianas"
             },
             {
               "id": "c",
-              "text": "copiar melhor"
+              "text": "assimilação plena da filosofia europeia"
             },
             {
               "id": "d",
-              "text": "isolamento total"
+              "text": "isolamento"
             }
           ],
           "answerKey": [
@@ -586,9 +587,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Uma filosofia pode ser autêntica usando conceitos importados? Argumente.",
           "expectedPoints": [
-            "Tese do autor.",
-            "Posição.",
-            "Objeção."
+            "Liga dependência e inautenticidade.",
+            "Decide sobre conceitos importados.",
+            "Dá um critério.",
+            "Considera uma objeção."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -629,15 +631,15 @@
           "options": [
             {
               "id": "a",
-              "text": "é só europeia"
+              "text": "é prolongamento provinciano da europeia"
             },
             {
               "id": "b",
-              "text": "não existe"
+              "text": "está por começar"
             },
             {
               "id": "c",
-              "text": "é apenas literatura"
+              "text": "exige método próprio, sem relação com o europeu"
             },
             {
               "id": "d",
@@ -665,11 +667,11 @@
           "options": [
             {
               "id": "a",
-              "text": "a autoridade estrangeira"
+              "text": "um sistema europeu a aplicar"
             },
             {
               "id": "b",
-              "text": "a tradição oral apenas"
+              "text": "uma essência nacional fixa"
             },
             {
               "id": "c",
@@ -677,7 +679,7 @@
             },
             {
               "id": "d",
-              "text": "a matemática"
+              "text": "a ruptura com toda tradição"
             }
           ],
           "answerKey": [
@@ -701,11 +703,11 @@
           "options": [
             {
               "id": "a",
-              "text": "negar a América"
+              "text": "negar a história da região"
             },
             {
               "id": "b",
-              "text": "rejeitar a filosofia"
+              "text": "rejeitar o universal"
             },
             {
               "id": "c",
@@ -713,7 +715,7 @@
             },
             {
               "id": "d",
-              "text": "tratar só de lógica"
+              "text": "recusar influências europeias"
             }
           ],
           "answerKey": [
@@ -753,11 +755,11 @@
           "options": [
             {
               "id": "a",
-              "text": "proíbe o debate"
+              "text": "é exigente demais"
             },
             {
               "id": "b",
-              "text": "trata só de religião"
+              "text": "isola a região"
             },
             {
               "id": "c",
@@ -765,7 +767,7 @@
             },
             {
               "id": "d",
-              "text": "nega qualquer autor"
+              "text": "nega influências europeias"
             }
           ],
           "answerKey": [
@@ -787,9 +789,10 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Quem tem razão sobre a autenticidade, Zea ou Salazar? Compare.",
           "expectedPoints": [
-            "Posições.",
-            "Critério.",
-            "Juízo."
+            "Posição de Zea.",
+            "Posição de Salazar.",
+            "Critério de autenticidade.",
+            "Juízo com limite."
           ],
           "rubricId": "rub.comparacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -830,15 +833,15 @@
           "options": [
             {
               "id": "a",
-              "text": "um juízo lógico"
+              "text": "o juízo mais abstrato"
             },
             {
               "id": "b",
-              "text": "uma lembrança"
+              "text": "uma sensação atômica passiva"
             },
             {
               "id": "c",
-              "text": "um dado de laboratório"
+              "text": "um dado já interpretado pela teoria"
             },
             {
               "id": "d",
@@ -870,15 +873,15 @@
             },
             {
               "id": "b",
-              "text": "só a física"
+              "text": "só o positivismo"
             },
             {
               "id": "c",
-              "text": "só a teologia medieval"
+              "text": "só o confucionismo"
             },
             {
               "id": "d",
-              "text": "apenas a matemática"
+              "text": "só a escolástica"
             }
           ],
           "answerKey": [
@@ -902,15 +905,15 @@
           "options": [
             {
               "id": "a",
-              "text": "não haver sujeito algum em toda vida"
+              "text": "explicar o som pela física"
             },
             {
               "id": "b",
-              "text": "não haver sons"
+              "text": "medir a duração da experiência"
             },
             {
               "id": "c",
-              "text": "não existir experiência"
+              "text": "localizar a experiência no cérebro"
             },
             {
               "id": "d",
@@ -950,34 +953,34 @@
         {
           "id": "q.f05.m05.u05.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A obra de 1911 é de:",
+          "promptMarkdown": "Para Nishida, o juízo e a reflexão:",
           "options": [
             {
               "id": "a",
-              "text": "Nishitani"
+              "text": "precedem a experiência pura"
             },
             {
               "id": "b",
-              "text": "Tanabe"
+              "text": "são ilusões sem função"
             },
             {
               "id": "c",
-              "text": "Nishida"
+              "text": "surgem quando a unidade da experiência se diferencia"
             },
             {
               "id": "d",
-              "text": "Watsuji"
+              "text": "equivalem a sensações isoladas"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "É o livro inicial.",
+          "explanationMarkdown": "A distinção é posterior à experiência pura.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -988,9 +991,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Há experiência sem sujeito? Argumente com Nishida e uma objeção.",
           "expectedPoints": [
-            "Conceito.",
-            "Tese.",
-            "Objeção."
+            "Define experiência pura.",
+            "Usa um exemplo.",
+            "Considera que a descrição já distingue.",
+            "Responde."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -1031,7 +1035,7 @@
           "options": [
             {
               "id": "a",
-              "text": "dispensa a experiência"
+              "text": "parte da autossuficiência da razão"
             },
             {
               "id": "b",
@@ -1039,11 +1043,11 @@
             },
             {
               "id": "c",
-              "text": "prova tudo por lógica"
+              "text": "troca a razão por obediência"
             },
             {
               "id": "d",
-              "text": "nega o uso de palavras"
+              "text": "é análise lógica da linguagem"
             }
           ],
           "answerKey": [
@@ -1067,15 +1071,15 @@
           "options": [
             {
               "id": "a",
-              "text": "no atomismo grego"
+              "text": "exclusivamente no zen"
             },
             {
               "id": "b",
-              "text": "na matemática"
+              "text": "no confucionismo"
             },
             {
               "id": "c",
-              "text": "no empirismo britânico"
+              "text": "no xintoísmo"
             },
             {
               "id": "d",
@@ -1159,15 +1163,15 @@
             },
             {
               "id": "b",
-              "text": "o direito comercial"
+              "text": "a dedução das categorias"
             },
             {
               "id": "c",
-              "text": "a teoria das cores"
+              "text": "a teoria do gosto"
             },
             {
               "id": "d",
-              "text": "a lógica modal"
+              "text": "a prova do mundo exterior"
             }
           ],
           "answerKey": [
@@ -1189,10 +1193,10 @@
           "type": "ESSAY",
           "promptMarkdown": "Ensaio: a razão pode criticar a si mesma até o fim? Compare duas respostas, defenda uma tese e considere a melhor objeção.",
           "expectedPoints": [
-            "Duas posições.",
-            "Tese.",
-            "Objeção.",
-            "Resposta."
+            "Reconstrói Kant e Tanabe com localizador.",
+            "Declara critério e tese.",
+            "Apresenta a melhor objeção.",
+            "Responde."
           ],
           "rubricId": "rub.ensaio-geral",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

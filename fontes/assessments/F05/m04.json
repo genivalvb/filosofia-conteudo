@@ -26,15 +26,15 @@
           "options": [
             {
               "id": "a",
-              "text": "o objeto mesmo"
+              "text": "o objeto designado"
             },
             {
               "id": "b",
-              "text": "o som da palavra"
+              "text": "a ideia subjetiva de quem fala"
             },
             {
               "id": "c",
-              "text": "a imagem de quem fala"
+              "text": "o sinal material"
             },
             {
               "id": "d",
@@ -62,15 +62,15 @@
           "options": [
             {
               "id": "a",
-              "text": "não têm sentido"
+              "text": "diferem em referência e coincidem em sentido"
             },
             {
               "id": "b",
-              "text": "diferem em referência"
+              "text": "são sinônimos"
             },
             {
               "id": "c",
-              "text": "são sinônimos exatos"
+              "text": "designam os próprios sinais"
             },
             {
               "id": "d",
@@ -98,7 +98,7 @@
           "options": [
             {
               "id": "a",
-              "text": "o falante"
+              "text": "o pensamento expresso"
             },
             {
               "id": "b",
@@ -106,11 +106,11 @@
             },
             {
               "id": "c",
-              "text": "a emoção"
+              "text": "a situação descrita, com suas partes"
             },
             {
               "id": "d",
-              "text": "seu número de palavras"
+              "text": "o sujeito gramatical"
             }
           ],
           "answerKey": [
@@ -154,21 +154,21 @@
             },
             {
               "id": "b",
-              "text": "o uso da lógica"
+              "text": "a distinção entre verdadeiro e falso"
             },
             {
               "id": "c",
-              "text": "a existência de objetos"
+              "text": "o uso de nomes próprios"
             },
             {
               "id": "d",
-              "text": "o valor de verdade"
+              "text": "a ideia de que nomes designam objetos"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Ele defende referência direta por cadeia causal.",
+          "explanationMarkdown": "Para Kripke, nomes são designadores rígidos; a referência se transmite por uma cadeia histórico-causal.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -184,9 +184,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "O enigma da identidade exige postular o sentido? Argumente.",
           "expectedPoints": [
-            "Enigma.",
-            "Solução.",
-            "Alternativa."
+            "Enuncia o enigma.",
+            "Apresenta a solução pelo sentido.",
+            "Compara com a referência direta.",
+            "Conclui."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -227,11 +228,11 @@
           "options": [
             {
               "id": "a",
-              "text": "uma ordem"
+              "text": "sem valor de verdade"
             },
             {
               "id": "b",
-              "text": "verdadeira"
+              "text": "verdadeira por vacuidade"
             },
             {
               "id": "c",
@@ -263,11 +264,11 @@
           "options": [
             {
               "id": "a",
-              "text": "só o predicado"
+              "text": "referência direta e predicado"
             },
             {
               "id": "b",
-              "text": "uma causa"
+              "text": "existência e predicado, sem unicidade"
             },
             {
               "id": "c",
@@ -275,7 +276,7 @@
             },
             {
               "id": "d",
-              "text": "só o nome"
+              "text": "unicidade e predicado, sem existência"
             }
           ],
           "answerKey": [
@@ -299,7 +300,7 @@
           "options": [
             {
               "id": "a",
-              "text": "é sempre verdadeira"
+              "text": "é falsa, como diz Russell"
             },
             {
               "id": "b",
@@ -307,11 +308,11 @@
             },
             {
               "id": "c",
-              "text": "é uma falácia"
+              "text": "é verdadeira por convenção"
             },
             {
               "id": "d",
-              "text": "não é gramatical"
+              "text": "não tem significado"
             }
           ],
           "answerKey": [
@@ -355,15 +356,15 @@
             },
             {
               "id": "b",
-              "text": "provar o rei"
+              "text": "decidir se há um rei"
             },
             {
               "id": "c",
-              "text": "negar a lógica"
+              "text": "eliminar a negação"
             },
             {
               "id": "d",
-              "text": "contar palavras"
+              "text": "separar sentido e referência dos nomes"
             }
           ],
           "answerKey": [
@@ -385,8 +386,9 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Compare Russell e Strawson sobre a frase do rei.",
           "expectedPoints": [
-            "Posições.",
-            "Critério.",
+            "Apresenta a análise em três condições.",
+            "Explica a pressuposição em Strawson.",
+            "Declara o critério.",
             "Juízo."
           ],
           "rubricId": "rub.comparacao",
@@ -464,15 +466,15 @@
           "options": [
             {
               "id": "a",
-              "text": "uma brincadeira infantil"
+              "text": "um sistema fechado de nomes e objetos"
             },
             {
               "id": "b",
-              "text": "uma lei"
+              "text": "uma regra sem aplicação"
             },
             {
               "id": "c",
-              "text": "uma lista de sinônimos"
+              "text": "uma linguagem que um só compreende"
             },
             {
               "id": "d",
@@ -500,15 +502,15 @@
           "options": [
             {
               "id": "a",
-              "text": "tudo é falso"
+              "text": "ninguém poderia sentir dor"
             },
             {
               "id": "b",
-              "text": "não há corpo"
+              "text": "os outros saberiam melhor que eu"
             },
             {
               "id": "c",
-              "text": "não há sensações"
+              "text": "as palavras perderiam o som"
             },
             {
               "id": "d",
@@ -532,14 +534,14 @@
         {
           "id": "q.f05.m04.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Há um único entendimento aceito do que o argumento prova.",
+          "promptMarkdown": "Nos §§ 243 e seguintes, Wittgenstein nega que as pessoas tenham sensações.",
           "answerKey": false,
-          "explanationMarkdown": "Há disputas, como a leitura de Kripke.",
+          "explanationMarkdown": "O que se discute é a possibilidade de uma linguagem só compreensível a quem sente.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c13"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -548,34 +550,34 @@
         {
           "id": "q.f05.m04.u03.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "As Investigações foram publicadas:",
+          "promptMarkdown": "A analogia das ferramentas (§ 11) mostra que:",
           "options": [
             {
               "id": "a",
-              "text": "em 1879"
+              "text": "toda palavra serve para nomear"
             },
             {
               "id": "b",
-              "text": "antes do Tractatus"
+              "text": "as palavras têm uma só função oculta"
             },
             {
               "id": "c",
-              "text": "postumamente, em 1953"
+              "text": "as palavras têm funções diversas, apesar da aparência uniforme"
             },
             {
               "id": "d",
-              "text": "em 1905"
+              "text": "a função depende da imagem mental"
             }
           ],
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Wittgenstein morreu em 1951.",
+          "explanationMarkdown": "A aparência igual das palavras esconde usos diferentes.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -586,9 +588,10 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Sensações podem ter linguagem privada? Reconstrua e avalie.",
           "expectedPoints": [
-            "Argumento.",
-            "Avaliação.",
-            "Objeção."
+            "Reconstrói o papel do critério de correção.",
+            "Avalia o argumento.",
+            "Considera que a memória privada bastaria.",
+            "Responde."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -629,7 +632,7 @@
           "options": [
             {
               "id": "a",
-              "text": "emoções do falante"
+              "text": "imagens que a palavra evoca"
             },
             {
               "id": "b",
@@ -637,11 +640,11 @@
             },
             {
               "id": "c",
-              "text": "número de sílabas"
+              "text": "a definição verbal"
             },
             {
               "id": "d",
-              "text": "autoridade da tradição"
+              "text": "a autoridade da tradição"
             }
           ],
           "answerKey": [
@@ -669,15 +672,15 @@
             },
             {
               "id": "b",
-              "text": "apenas o voto periódico"
+              "text": "apenas uma forma de governo"
             },
             {
               "id": "c",
-              "text": "a regra de um partido"
+              "text": "a soma de interesses isolados"
             },
             {
               "id": "d",
-              "text": "ausência de escola"
+              "text": "o governo de especialistas"
             }
           ],
           "answerKey": [
@@ -701,15 +704,15 @@
           "options": [
             {
               "id": "a",
-              "text": "recusar a lógica"
+              "text": "exigir certeza indubitável"
             },
             {
               "id": "b",
-              "text": "negar a experiência"
+              "text": "desprezar consequências"
             },
             {
               "id": "c",
-              "text": "proibir o debate"
+              "text": "separar conhecimento e ação"
             },
             {
               "id": "d",
@@ -733,14 +736,14 @@
         {
           "id": "q.f05.m04.u04.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Peirce reduz a verdade ao que convém a cada pessoa.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele liga a verdade à investigação da comunidade.",
+          "promptMarkdown": "Para Peirce, a verdade é a opinião destinada a ser por fim aceita por todos os que investigam.",
+          "answerKey": true,
+          "explanationMarkdown": "A formulação está no artigo de 1878.",
           "dimensions": [
-            "ARGUMENTATION"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c05"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -749,34 +752,34 @@
         {
           "id": "q.f05.m04.u04.005",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A obra de Dewey citada é de:",
+          "promptMarkdown": "No cap. 7, um critério de Dewey para avaliar uma sociedade é:",
           "options": [
             {
               "id": "a",
-              "text": "1916"
+              "text": "quantos interesses são partilhados e quão livre é o trato com outros grupos"
             },
             {
               "id": "b",
-              "text": "1953"
+              "text": "a estabilidade das classes"
             },
             {
               "id": "c",
-              "text": "1878"
+              "text": "a obediência a fins fixados de fora"
             },
             {
               "id": "d",
-              "text": "1807"
+              "text": "a separação entre escola e vida"
             }
           ],
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Educação e democracia estão ligadas.",
+          "explanationMarkdown": "São os dois critérios do capítulo.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 5,
@@ -787,9 +790,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Conceitos sem consequências práticas têm sentido? Argumente.",
           "expectedPoints": [
-            "Máxima.",
-            "Tese.",
-            "Objeção."
+            "Aplica a máxima a um conceito.",
+            "Defende uma tese sobre o resíduo sem efeitos.",
+            "Objeta com um caso matemático ou metafísico."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -830,7 +833,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a vontade livre"
+              "text": "o princípio de não contradição"
             },
             {
               "id": "b",
@@ -838,11 +841,11 @@
             },
             {
               "id": "c",
-              "text": "a existência de Deus"
+              "text": "a indução"
             },
             {
               "id": "d",
-              "text": "a lei do terceiro excluído"
+              "text": "o dualismo mente-corpo"
             }
           ],
           "answerKey": [
@@ -866,11 +869,11 @@
           "options": [
             {
               "id": "a",
-              "text": "cada frase sozinha"
+              "text": "cada enunciado isolado"
             },
             {
               "id": "b",
-              "text": "só os nomes"
+              "text": "só os enunciados de observação"
             },
             {
               "id": "c",
@@ -878,7 +881,7 @@
             },
             {
               "id": "d",
-              "text": "só a lógica"
+              "text": "só as leis lógicas"
             }
           ],
           "answerKey": [
@@ -902,15 +905,15 @@
           "options": [
             {
               "id": "a",
-              "text": "não há linguagem"
+              "text": "toda verdade é analítica"
             },
             {
               "id": "b",
-              "text": "toda frase é analítica"
+              "text": "a sinonímia já fora definida sem círculo"
             },
             {
               "id": "c",
-              "text": "o holismo é impossível"
+              "text": "o holismo prova o reducionismo"
             },
             {
               "id": "d",
@@ -954,7 +957,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a matemática é falsa"
+              "text": "toda ciência se reduz à lógica"
             },
             {
               "id": "b",
@@ -962,11 +965,11 @@
             },
             {
               "id": "c",
-              "text": "só há enunciados morais"
+              "text": "só enunciados analíticos têm sentido"
             },
             {
               "id": "d",
-              "text": "a ciência não usa linguagem"
+              "text": "a experiência não testa enunciados"
             }
           ],
           "answerKey": [
@@ -988,9 +991,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "A distinção analítico-sintético sobrevive? Argumente.",
           "expectedPoints": [
-            "Crítica.",
-            "Tese.",
-            "Resposta."
+            "Reconstrói a circularidade ou o holismo.",
+            "Toma posição.",
+            "Responde a Grice e Strawson ou a Quine."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",

@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "toda ação é voluntária"
+              "text": "todo ato mental é deliberado"
             },
             {
               "id": "b",
@@ -34,11 +34,11 @@
             },
             {
               "id": "c",
-              "text": "o mundo é irreal"
+              "text": "a consciência cria os objetos reais"
             },
             {
               "id": "d",
-              "text": "só há intenções morais"
+              "text": "a consciência só conhece a si mesma"
             }
           ],
           "answerKey": [
@@ -66,11 +66,11 @@
             },
             {
               "id": "b",
-              "text": "contar percepções"
+              "text": "duvidar até provar o mundo"
             },
             {
               "id": "c",
-              "text": "provar o mundo exterior"
+              "text": "reduzir a consciência a processos cerebrais"
             },
             {
               "id": "d",
@@ -102,15 +102,15 @@
             },
             {
               "id": "b",
-              "text": "refutar toda dúvida"
+              "text": "manter o eu como coisa pensante e deduzir o mundo"
             },
             {
               "id": "c",
-              "text": "repetir sem mudança"
+              "text": "repetir a prova de Deus"
             },
             {
               "id": "d",
-              "text": "abandonar a consciência"
+              "text": "trocar a consciência pela observação empírica"
             }
           ],
           "answerKey": [
@@ -150,15 +150,15 @@
           "options": [
             {
               "id": "a",
-              "text": "Descartes não existiu"
+              "text": "a consciência nunca visa objetos"
             },
             {
               "id": "b",
-              "text": "a consciência não pensa"
+              "text": "o método só vale na matemática"
             },
             {
               "id": "c",
-              "text": "não há descrição possível"
+              "text": "Descartes já completara a redução"
             },
             {
               "id": "d",
@@ -184,9 +184,9 @@
           "type": "TEXT_INTERPRETATION",
           "promptMarkdown": "Explique a diferença entre suspender e negar a existência, com um exemplo seu.",
           "expectedPoints": [
-            "Distinção.",
-            "Exemplo.",
-            "Consequência."
+            "Distingue suspender de negar.",
+            "Dá um exemplo próprio.",
+            "Diz o que passa a ser descrito."
           ],
           "rubricId": "rub.interpretacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -231,15 +231,15 @@
             },
             {
               "id": "b",
-              "text": "que a ciência basta"
+              "text": "que a consciência constitui inteiramente o mundo"
             },
             {
               "id": "c",
-              "text": "que só há lógica"
+              "text": "que o corpo pode ser posto entre parênteses"
             },
             {
               "id": "d",
-              "text": "que o mundo é nada"
+              "text": "que a ciência precede a percepção"
             }
           ],
           "answerKey": [
@@ -267,15 +267,15 @@
             },
             {
               "id": "b",
-              "text": "sem relação com a vida"
+              "text": "fundamento último da percepção"
             },
             {
               "id": "c",
-              "text": "a única realidade"
+              "text": "ilusão sem valor"
             },
             {
               "id": "d",
-              "text": "anterior à percepção"
+              "text": "único acesso ao ser"
             }
           ],
           "answerKey": [
@@ -295,34 +295,34 @@
         {
           "id": "q.f05.m03.u02.003",
           "type": "SINGLE_CHOICE",
-          "promptMarkdown": "A obra é de:",
+          "promptMarkdown": "Voltar às coisas mesmas é, no prefácio, voltar:",
           "options": [
             {
               "id": "a",
-              "text": "1807"
+              "text": "às leis causais da psicologia"
             },
             {
               "id": "b",
-              "text": "1945"
+              "text": "ao mundo anterior ao conhecimento, do qual a ciência fala"
             },
             {
               "id": "c",
-              "text": "1927"
+              "text": "a essências separadas de toda experiência"
             },
             {
               "id": "d",
-              "text": "1975"
+              "text": "a uma consciência que constitui o mundo sem estar nele"
             }
           ],
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Foi publicada no pós-guerra.",
+          "explanationMarkdown": "O mundo vivido precede a ciência.",
           "dimensions": [
-            "KNOWLEDGE"
+            "INTERPRETATION"
           ],
           "competencyIds": [
-            "comp.c02"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 3,
@@ -351,7 +351,7 @@
           "options": [
             {
               "id": "a",
-              "text": "dispensa o corpo"
+              "text": "torna a ciência impossível"
             },
             {
               "id": "b",
@@ -359,11 +359,11 @@
             },
             {
               "id": "c",
-              "text": "nega a percepção"
+              "text": "exige um eu fora do mundo"
             },
             {
               "id": "d",
-              "text": "prova o dogmatismo"
+              "text": "nega a corporeidade"
             }
           ],
           "answerKey": [
@@ -385,9 +385,10 @@
           "type": "AUTHOR_COMPARISON",
           "promptMarkdown": "Compare a redução em Husserl e Merleau-Ponty.",
           "expectedPoints": [
-            "Posições.",
-            "Critério.",
-            "Juízo."
+            "Expõe a redução em Husserl.",
+            "Expõe a incompletude em Merleau-Ponty.",
+            "Declara o critério de comparação.",
+            "Juízo com limite."
           ],
           "rubricId": "rub.comparacao",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
@@ -428,7 +429,7 @@
           "options": [
             {
               "id": "a",
-              "text": "não existem na leitura"
+              "text": "devem ser suspensos antes de ler"
             },
             {
               "id": "b",
@@ -436,11 +437,11 @@
             },
             {
               "id": "c",
-              "text": "são sempre erros a eliminar"
+              "text": "só afetam o leitor sem formação"
             },
             {
               "id": "d",
-              "text": "são leis científicas"
+              "text": "fixam o sentido e não mudam"
             }
           ],
           "answerKey": [
@@ -468,15 +469,15 @@
             },
             {
               "id": "b",
-              "text": "a eliminação do intérprete"
+              "text": "a troca do horizonte do intérprete pelo do autor"
             },
             {
               "id": "c",
-              "text": "a opinião da maioria"
+              "text": "a reconstrução da intenção original sem o presente"
             },
             {
               "id": "d",
-              "text": "a repetição literal do texto"
+              "text": "o acordo da maioria dos leitores"
             }
           ],
           "answerKey": [
@@ -500,7 +501,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a ciência é inútil"
+              "text": "o método das ciências naturais basta"
             },
             {
               "id": "b",
@@ -508,11 +509,11 @@
             },
             {
               "id": "c",
-              "text": "o método é supérfluo"
+              "text": "a linguagem é secundária na compreensão"
             },
             {
               "id": "d",
-              "text": "não há textos"
+              "text": "a tradição não influi na leitura"
             }
           ],
           "answerKey": [
@@ -532,14 +533,14 @@
         {
           "id": "q.f05.m03.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Para Gadamer, o bom intérprete deve chegar ao texto sem qualquer pressuposto.",
-          "answerKey": false,
-          "explanationMarkdown": "Não há compreensão sem antecipações.",
+          "promptMarkdown": "Para Gadamer, juízos prévios podem ser corrigidos no confronto com o texto.",
+          "answerKey": true,
+          "explanationMarkdown": "Eles condicionam a compreensão e podem ser revistos.",
           "dimensions": [
             "ARGUMENTATION"
           ],
           "competencyIds": [
-            "comp.c05"
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -552,15 +553,15 @@
           "options": [
             {
               "id": "a",
-              "text": "reduzir a lógica"
+              "text": "exigir neutralidade impossível"
             },
             {
               "id": "b",
-              "text": "negar o significado"
+              "text": "negar que textos tenham sentido"
             },
             {
               "id": "c",
-              "text": "proibir a leitura"
+              "text": "reduzir compreensão a explicação causal"
             },
             {
               "id": "d",
@@ -586,9 +587,9 @@
           "type": "ARGUMENT_CONSTRUCTION",
           "promptMarkdown": "Há critério para distinguir preconceitos legítimos dos ilegítimos? Argumente.",
           "expectedPoints": [
-            "Conceito.",
-            "Critério.",
-            "Objeção."
+            "Explica o juízo prévio em Gadamer.",
+            "Propõe um critério de revisão.",
+            "Considera a objeção de Habermas."
           ],
           "rubricId": "rub.argumento",
           "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
