@@ -166,6 +166,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m04.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Anselmo precisa mostrar que o insensato entende a expressão sobre Deus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para provar que as palavras e as coisas são idênticas"
+            },
+            {
+              "id": "b",
+              "text": "para que ele passe a crer antes de ouvir qualquer argumento"
+            },
+            {
+              "id": "c",
+              "text": "para mostrar que o salmo não foi escrito em latim"
+            },
+            {
+              "id": "d",
+              "text": "para que o designado exista ao menos no entendimento dele"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o primeiro passo: do que se entende parte-se para o que existe na realidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A estratégia de Gaunilo com a ilha é uma objeção por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "definição: as ilhas não podem ser pensadas como grandes"
+            },
+            {
+              "id": "b",
+              "text": "autoridade: os monges antigos já haviam recusado o argumento"
+            },
+            {
+              "id": "c",
+              "text": "experiência: ele visitou a ilha e não a encontrou"
+            },
+            {
+              "id": "d",
+              "text": "paródia: um raciocínio igual leva a algo que não aceitamos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Se a forma prova demais, há algo errado nela.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica de Kant ao chamado argumento ontológico incide sobre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "usar a expressão do salmo sobre o insensato"
+            },
+            {
+              "id": "b",
+              "text": "tratar a existência como um predicado real"
+            },
+            {
+              "id": "c",
+              "text": "recusar que ilhas perfeitas possam existir"
+            },
+            {
+              "id": "d",
+              "text": "afirmar que Deus é pensado por alguns homens"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Existir não acrescenta uma nota ao conceito.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -333,6 +441,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Abelardo, a diferença entre vício e pecado é que o vício:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é cometido contra Deus, e o pecado contra homens"
+            },
+            {
+              "id": "b",
+              "text": "é inclinação para o mal, sem ainda o consentimento"
+            },
+            {
+              "id": "c",
+              "text": "é sempre maior que o pecado e inclui todos eles"
+            },
+            {
+              "id": "d",
+              "text": "é o ato exterior que se vê, e o pecado é oculto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Só o consentimento ao que se julga indevido faz o pecado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que, segundo Abelardo, os juízes humanos podem punir atos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a intenção não existe antes de ser confessada"
+            },
+            {
+              "id": "b",
+              "text": "porque o ato exterior é a única fonte da culpa"
+            },
+            {
+              "id": "c",
+              "text": "por utilidade pública, já que não veem as intenções"
+            },
+            {
+              "id": "d",
+              "text": "porque Deus julga apenas o resultado das ações"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O juízo divino vê o consentimento; o humano lida com o visível.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso de quem persegue um justo crendo agradar a Deus é polêmico porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o exemplo mostra que a intenção é sempre visível"
+            },
+            {
+              "id": "b",
+              "text": "Abelardo afirma expressamente que toda perseguição a um justo é um dever para quem crê"
+            },
+            {
+              "id": "c",
+              "text": "Heloísa nega que a disposição tenha importância"
+            },
+            {
+              "id": "d",
+              "text": "a tese parece livrar de culpa quem causa dano grave"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Se só o consentimento conta, o dano parece sair da conta moral.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -440,6 +656,78 @@
           "neutralityChecked": true,
           "sequence": 3,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m04.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na abertura do *Scivias*, apresentar-se como frágil e sem instrução serve também para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "situar a autoridade no que lhe foi dado, e não em si"
+            },
+            {
+              "id": "b",
+              "text": "pedir que o livro não seja lido nas escolas"
+            },
+            {
+              "id": "c",
+              "text": "desculpar-se por não ter visto de fato nada daquilo que o livro descreve e explica"
+            },
+            {
+              "id": "d",
+              "text": "mostrar que domina a disputa universitária"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Humildade e autoridade caminham juntas no modo de falar.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem defende incluir Hildegarda na história da filosofia costuma apoiar-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "em ter ensinado lógica nas escolas de Paris"
+            },
+            {
+              "id": "b",
+              "text": "nos comentários que ela escreveu a Aristóteles"
+            },
+            {
+              "id": "c",
+              "text": "na cosmologia, na antropologia e na reflexão sobre o conhecer"
+            },
+            {
+              "id": "d",
+              "text": "no uso rigoroso da forma escolástica da questão disputada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A questão é aberta; outros a situam na teologia e na espiritualidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -607,6 +895,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m04.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Tomás não parte da definição de Deus para provar que ele existe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque não conhecemos a essência divina"
+            },
+            {
+              "id": "b",
+              "text": "porque Anselmo proibiu o uso de definições"
+            },
+            {
+              "id": "c",
+              "text": "porque a existência de Deus não pode ser provada"
+            },
+            {
+              "id": "d",
+              "text": "porque as definições são todas verbais e vazias"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Evidente em si, mas não para nós; por isso parte-se dos efeitos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o ponto de partida da quinta via?",
+          "options": [
+            {
+              "id": "a",
+              "text": "há coisas que podem existir ou não existir"
+            },
+            {
+              "id": "b",
+              "text": "algumas coisas são mais quentes, mais verdadeiras e mais nobres que outras"
+            },
+            {
+              "id": "c",
+              "text": "tudo o que se move é movido por si mesmo"
+            },
+            {
+              "id": "d",
+              "text": "coisas sem conhecimento agem em vista de um fim"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Do governo das coisas a uma inteligência que ordena.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que se discute o passo «e a isto todos chamam Deus»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as vias terminam negando que exista qualquer primeira causa de alguma coisa"
+            },
+            {
+              "id": "b",
+              "text": "o passo vem antes das premissas em cada artigo"
+            },
+            {
+              "id": "c",
+              "text": "Tomás retira essa frase nas soluções das objeções"
+            },
+            {
+              "id": "d",
+              "text": "cada via chega a um primeiro, e a identificação pede mais"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Os atributos são completados nas questões seguintes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -749,6 +1145,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m04.u05.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual inclinação, segundo Tomás, é própria do ser racional?",
+          "options": [
+            {
+              "id": "a",
+              "text": "conservar o próprio ser como todas as substâncias"
+            },
+            {
+              "id": "b",
+              "text": "fugir de toda sensação de dor do corpo"
+            },
+            {
+              "id": "c",
+              "text": "conhecer a verdade sobre Deus e viver em sociedade"
+            },
+            {
+              "id": "d",
+              "text": "unir-se sexualmente e educar os filhos gerados"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o terceiro nível da ordem das inclinações.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resposta de que os bens básicos são apreendidos diretamente pretende evitar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a variação na aplicação aos casos particulares"
+            },
+            {
+              "id": "b",
+              "text": "a passagem indevida de fatos sobre inclinações a deveres"
+            },
+            {
+              "id": "c",
+              "text": "a relação entre a lei natural e a lei eterna"
+            },
+            {
+              "id": "d",
+              "text": "a existência de um primeiro preceito da razão prática, do qual os demais dependem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Se não há dedução a partir de fatos, a objeção do «é» ao «deve» perde o alvo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -927,6 +1395,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m04.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Escoto exige um conceito unívoco de ente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para que a analogia substitua toda demonstração"
+            },
+            {
+              "id": "b",
+              "text": "para que os universais existam fora da mente"
+            },
+            {
+              "id": "c",
+              "text": "para que se possa inferir algo sobre Deus a partir das criaturas"
+            },
+            {
+              "id": "d",
+              "text": "para que Deus e as criaturas sejam reconhecidos como uma só e mesma substância"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem um sentido comum, a inferência falharia.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u06.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se tudo o que existe é singular, como diz Ockham, qual problema deixa de se pôr?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o de saber como um termo está por algo numa frase"
+            },
+            {
+              "id": "b",
+              "text": "o de reconhecer semelhança entre dois singulares"
+            },
+            {
+              "id": "c",
+              "text": "o de distinguir proposições verdadeiras e falsas"
+            },
+            {
+              "id": "d",
+              "text": "o de explicar como uma natureza comum se individua"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Não há natureza comum fora da mente a ser individuada.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u06.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual dificuldade um realista apontaria a quem diz que o universal é apenas signo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "explicar por que os signos podem ser escritos, falados e também pensados"
+            },
+            {
+              "id": "b",
+              "text": "explicar como os indivíduos podem ser contados"
+            },
+            {
+              "id": "c",
+              "text": "explicar por que a matéria não individua nada"
+            },
+            {
+              "id": "d",
+              "text": "explicar o que no mundo torna verdadeiro o geral"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A verdade das proposições gerais pede um fundamento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1107,6 +1683,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m04.u07.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em «homem é uma espécie», o termo «homem» está:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pela palavra escrita, em suposição material"
+            },
+            {
+              "id": "b",
+              "text": "por um homem que corre, em suposição pessoal"
+            },
+            {
+              "id": "c",
+              "text": "por nenhuma coisa, pois a frase não tem sentido"
+            },
+            {
+              "id": "d",
+              "text": "pelo conceito, em suposição simples"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Espécie se diz do conceito, não de indivíduos nem da palavra.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u07.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento «homem é espécie; Sócrates é homem; logo, Sócrates é espécie» falha porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o termo médio muda de suposição entre as premissas"
+            },
+            {
+              "id": "b",
+              "text": "nenhum argumento com nome próprio pode ser válido"
+            },
+            {
+              "id": "c",
+              "text": "a segunda premissa, sobre Sócrates, é falsa e por isso a conclusão não segue"
+            },
+            {
+              "id": "d",
+              "text": "a conclusão repete literalmente uma das premissas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a ambiguidade que a teoria da suposição permite desfazer.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m04.u07.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma consequência «material», no sentido indicado, é a que vale:",
+          "options": [
+            {
+              "id": "a",
+              "text": "somente no passado, e nunca no presente"
+            },
+            {
+              "id": "b",
+              "text": "apenas quando os termos designam corpos"
+            },
+            {
+              "id": "c",
+              "text": "em virtude da forma, quaisquer que sejam os termos"
+            },
+            {
+              "id": "d",
+              "text": "só em razão dos termos, e não de uma estrutura"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A formal vale pela estrutura; a material, pelos termos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

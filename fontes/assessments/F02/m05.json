@@ -168,6 +168,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m05.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A comparação de Sócrates com a raia-torpedo (80a–b) expressa a queixa de que o exame:",
+          "options": [
+            {
+              "id": "a",
+              "text": "serve apenas para Sócrates exibir o próprio saber"
+            },
+            {
+              "id": "b",
+              "text": "trata a virtude como assunto de pescadores"
+            },
+            {
+              "id": "c",
+              "text": "paralisa o interlocutor, que já não sabe o que dizer"
+            },
+            {
+              "id": "d",
+              "text": "ensina depressa demais o que o interlocutor ignorava"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Mênon sente-se entorpecido pela refutação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O dilema de 80e supõe, sem dizê-lo, que entre saber e não saber:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o exame socrático fornece a definição pronta"
+            },
+            {
+              "id": "b",
+              "text": "a alma recorda tudo o que já viu em outras vidas"
+            },
+            {
+              "id": "c",
+              "text": "há sempre uma opinião verdadeira, firme e à mão, que guia toda procura do começo ao fim"
+            },
+            {
+              "id": "d",
+              "text": "não há estado intermediário que permita orientar a busca"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A anamnese introduz justamente um saber que se tem sem se dar conta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção de que as perguntas de Sócrates «ensinam» o escravo ataca:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a afirmação de que o saber já estava nele e só foi despertado"
+            },
+            {
+              "id": "b",
+              "text": "a primeira resposta errada dada pelo jovem a Sócrates"
+            },
+            {
+              "id": "c",
+              "text": "a tese de que Mênon nunca estudou retórica"
+            },
+            {
+              "id": "d",
+              "text": "a regra de geometria segundo a qual a área depende do lado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Se as perguntas transmitem o conteúdo, o exemplo não prova a recordação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -347,6 +455,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m05.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No argumento da recordação, o conhecimento do Igual deve ser anterior ao uso dos sentidos porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "as pedras iguais nunca parecem diferentes a ninguém"
+            },
+            {
+              "id": "b",
+              "text": "só com ele se julga que os iguais sensíveis ficam aquém"
+            },
+            {
+              "id": "c",
+              "text": "a lira do amado é a origem de toda igualdade"
+            },
+            {
+              "id": "d",
+              "text": "os sentidos só começam a funcionar na idade adulta"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Para medir a falta, é preciso já ter a medida.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A imagem da afinação da lira, proposta por Símias, ameaça o argumento porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "afirma que a alma dura mais que muitos corpos"
+            },
+            {
+              "id": "b",
+              "text": "prova que a alma é composta, visível e sujeita a partir-se como a madeira da lira"
+            },
+            {
+              "id": "c",
+              "text": "sugere que a alma, invisível, pode perecer com o corpo"
+            },
+            {
+              "id": "d",
+              "text": "mostra que a música é uma Forma que não muda"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A afinação é invisível e desaparece com o instrumento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a filosofia é chamada «exercício de morrer»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque ensina a não temer os juízes de Atenas"
+            },
+            {
+              "id": "b",
+              "text": "porque busca separar quanto possível a alma do corpo"
+            },
+            {
+              "id": "c",
+              "text": "porque prova que o corpo nunca chegou a existir"
+            },
+            {
+              "id": "d",
+              "text": "porque recomenda apressar a própria morte"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a disciplina de investigar pela alma por si mesma.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -528,6 +744,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m05.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Eros, filho de Recurso e Pobreza, é dito filósofo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque está entre a sabedoria e a ignorância e a procura"
+            },
+            {
+              "id": "b",
+              "text": "porque já possui toda a sabedoria e a distribui"
+            },
+            {
+              "id": "c",
+              "text": "porque é um deus que dispensa toda busca"
+            },
+            {
+              "id": "d",
+              "text": "porque ignora que lhe falta qualquer coisa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Quem sabe não busca, e quem não sabe que ignora também não.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que premissa leva Diotima a ligar o amor à geração?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o desejo de ter o bem para sempre, sendo nós mortais"
+            },
+            {
+              "id": "b",
+              "text": "a falta de qualquer beleza nos corpos e nas almas dos que vivem neste mundo"
+            },
+            {
+              "id": "c",
+              "text": "a superioridade dos poemas sobre as leis da cidade"
+            },
+            {
+              "id": "d",
+              "text": "a tese de que os mortais não desejam o bem"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Como não duram, os mortais buscam durar gerando no belo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A leitura de que a escada desvaloriza o indivíduo amado se apoia em que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o discurso é dito por Aristófanes, e não por Sócrates"
+            },
+            {
+              "id": "b",
+              "text": "o Belo mesmo nasce e perece como as pessoas"
+            },
+            {
+              "id": "c",
+              "text": "Diotima proíbe em absoluto o amor a qualquer corpo"
+            },
+            {
+              "id": "d",
+              "text": "a ascensão passa do singular a uma beleza cada vez mais geral"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A questão é se os degraus anteriores são abandonados ou integrados.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -718,6 +1042,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m05.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso do sedento que se recusa a beber mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a sede desaparece assim que se pensa na bebida"
+            },
+            {
+              "id": "b",
+              "text": "quem tem sede não está em condições de decidir"
+            },
+            {
+              "id": "c",
+              "text": "o desejo e a razão são sempre uma só coisa"
+            },
+            {
+              "id": "d",
+              "text": "algo nele deseja e algo, movido pelo cálculo, proíbe"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Pelo princípio dos opostos, são partes distintas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Sócrates examina o caso do pião que gira parado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para mostrar que os artefatos têm três partes"
+            },
+            {
+              "id": "b",
+              "text": "para provar que a alma se move em círculo enquanto permanece presa ao corpo"
+            },
+            {
+              "id": "c",
+              "text": "para afastar um contraexemplo ao princípio dos opostos"
+            },
+            {
+              "id": "d",
+              "text": "para refutar a analogia entre cidade e alma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O pião está parado no eixo e gira na borda: são aspectos diferentes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo das crianças pretende mostrar que a parte irascível:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sempre obedece ao apetite contra a razão"
+            },
+            {
+              "id": "b",
+              "text": "só aparece nos adultos educados pela música"
+            },
+            {
+              "id": "c",
+              "text": "é a mesma coisa que o cálculo racional"
+            },
+            {
+              "id": "d",
+              "text": "pode existir sem que a razão esteja desenvolvida"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Há ímpeto sem razão, logo são distintos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -904,6 +1336,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m05.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na Caverna, o ofuscamento do prisioneiro solto indica que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "aprender é uma passagem difícil, que no início desorienta"
+            },
+            {
+              "id": "b",
+              "text": "a educação se completa no primeiro instante"
+            },
+            {
+              "id": "c",
+              "text": "as sombras são mais verdadeiras que os objetos"
+            },
+            {
+              "id": "d",
+              "text": "a luz do sol é nociva para quem busca o conhecimento e deve ser evitada por ele"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O liberto é forçado a voltar-se e se acostuma aos poucos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A Linha ordena as quatro seções segundo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a posição social de quem pratica cada forma de saber"
+            },
+            {
+              "id": "b",
+              "text": "a ordem em que as coisas foram criadas no tempo"
+            },
+            {
+              "id": "c",
+              "text": "o grau de clareza e verdade do que se apreende em cada uma"
+            },
+            {
+              "id": "d",
+              "text": "o tamanho dos objetos que os olhos conseguem ver"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "De imagens a Formas, cresce a verdade do objeto e a firmeza do estado.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre a frase de que o Bem está «além do ser», a atitude correta é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "considerá-la um erro de cópia já corrigido"
+            },
+            {
+              "id": "b",
+              "text": "reduzi-la à afirmação de que o sol é um deus"
+            },
+            {
+              "id": "c",
+              "text": "tomá-la como prova de que o Bem não existe"
+            },
+            {
+              "id": "d",
+              "text": "reconhecer que o seu sentido é muito discutido"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É uma das frases mais debatidas de Platão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1085,6 +1625,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m05.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A imagem de Sócrates como parteiro significa que ele:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ajuda o outro a formular ideias e depois as examina"
+            },
+            {
+              "id": "b",
+              "text": "cuida da saúde do corpo para que se possa pensar"
+            },
+            {
+              "id": "c",
+              "text": "se limita a concordar com o que o jovem lhe diz"
+            },
+            {
+              "id": "d",
+              "text": "transmite ao aluno, passo a passo, a doutrina que ele próprio já traz pronta"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ele não gera saber; verifica se o que nasceu é viável.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u06.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o primeiro sentido de lógos (exprimir em palavras) é recusado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque ninguém consegue dizer em voz alta o que opina"
+            },
+            {
+              "id": "b",
+              "text": "porque qualquer um que fale o teria, com ou sem saber"
+            },
+            {
+              "id": "c",
+              "text": "porque as palavras não têm relação com o pensamento"
+            },
+            {
+              "id": "d",
+              "text": "porque só os elementos primeiros podem ser ditos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Não distingue conhecimento de opinião verdadeira.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m05.u06.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O terceiro sentido de lógos corre o risco de circularidade quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se troca a opinião verdadeira pela falsa na definição"
+            },
+            {
+              "id": "b",
+              "text": "se diz que os elementos só podem ser percebidos"
+            },
+            {
+              "id": "c",
+              "text": "«dar a marca» passa a significar conhecer a diferença"
+            },
+            {
+              "id": "d",
+              "text": "se enumeram as cem peças de um carro uma por uma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A definição de conhecimento usaria o próprio conhecer.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

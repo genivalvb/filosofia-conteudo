@@ -203,6 +203,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta de Gārgī sobre o que está «tecido» em quê procura:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o nome do deus a quem cabe o sacrifício"
+            },
+            {
+              "id": "b",
+              "text": "a ordem de nascimento dos brâmanes presentes"
+            },
+            {
+              "id": "c",
+              "text": "a técnica de fiar usada na corte de Janaka"
+            },
+            {
+              "id": "d",
+              "text": "o fundamento último em que tudo se sustenta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A série de perguntas sobe até o imperecível.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o imperecível (akṣara) é descrito por negações?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o texto nega que exista qualquer fundamento"
+            },
+            {
+              "id": "b",
+              "text": "porque Yājñavalkya não sabe coisa alguma sobre ele"
+            },
+            {
+              "id": "c",
+              "text": "porque Gārgī proíbe que se usem afirmações"
+            },
+            {
+              "id": "d",
+              "text": "porque nenhuma determinação particular lhe convém"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Dizer «nem grosso nem fino» evita reduzi-lo a uma coisa entre outras.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que não se pode dizer que Maitreyī é autora do diálogo em que aparece?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o texto declara que Gārgī escreveu a obra inteira"
+            },
+            {
+              "id": "b",
+              "text": "ela é personagem de um texto anônimo transmitido por linhagens"
+            },
+            {
+              "id": "c",
+              "text": "ela se recusa a falar em qualquer passagem do texto e apenas ouve o marido até o fim"
+            },
+            {
+              "id": "d",
+              "text": "a tradição indiana nunca se lembrou do nome dela"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ser interlocutora decisiva não é o mesmo que ser autora.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -374,6 +482,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m04.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o primeiro discurso fala de um «caminho do meio»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque fica a meio caminho entre Sarnath e Benares"
+            },
+            {
+              "id": "b",
+              "text": "porque aceita metade das Nobres Verdades apenas"
+            },
+            {
+              "id": "c",
+              "text": "porque evita a busca dos prazeres e a mortificação"
+            },
+            {
+              "id": "d",
+              "text": "porque concilia o ātman com a negação de todo dever"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Os dois extremos recusados são o prazer sensual e o ascetismo violento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Além do argumento do controle, SN 22.59 recusa o eu nos agregados porque eles são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "eternos e, por isso, alheios à experiência"
+            },
+            {
+              "id": "b",
+              "text": "simples e, por isso, impossíveis de examinar"
+            },
+            {
+              "id": "c",
+              "text": "impermanentes e, por isso, insatisfatórios"
+            },
+            {
+              "id": "d",
+              "text": "divinos e, por isso, reservados aos deuses"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O que muda e frustra não é adequado considerar «meu eu».",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem afirma que o sutta só mostra que nenhum agregado é um eu permanente sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele nada tem a ver com o sofrimento e a sua origem"
+            },
+            {
+              "id": "b",
+              "text": "ele ensina o mesmo ātman das Upaniṣads antigas"
+            },
+            {
+              "id": "c",
+              "text": "ele não decide, por si, se há um eu além dos agregados"
+            },
+            {
+              "id": "d",
+              "text": "ele prova que não existe experiência de espécie alguma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A extensão da negação é discutida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -578,6 +794,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os versos 19–20 do *Dhammapada* valorizam:",
+          "options": [
+            {
+              "id": "a",
+              "text": "abandonar de vez a recitação dos textos"
+            },
+            {
+              "id": "b",
+              "text": "viver o ensinamento, ainda que se recite pouco"
+            },
+            {
+              "id": "c",
+              "text": "decorar o maior número possível de versos"
+            },
+            {
+              "id": "d",
+              "text": "ensinar a outros antes de praticar qualquer coisa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O contraste é entre recitar muito sem praticar e praticar o que se diz.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No poema de Subhā, a resposta ao homem argumenta que o corpo desejado é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "eterno e, por isso, digno de todo o desejo"
+            },
+            {
+              "id": "b",
+              "text": "composto, impermanente e comparável a um boneco"
+            },
+            {
+              "id": "c",
+              "text": "propriedade dele, por direito de quem o vê"
+            },
+            {
+              "id": "d",
+              "text": "imaterial, e por isso não pode ser tocado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ao decompor o corpo, ela esvazia o objeto do desejo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que cautela a unidade recomenda ao ler as *Therīgāthā* como vozes de mulheres?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a autoria de cada poema é tradicional e debatida"
+            },
+            {
+              "id": "b",
+              "text": "nenhum poema fala de experiência de monjas"
+            },
+            {
+              "id": "c",
+              "text": "os poemas foram escritos em grego séculos depois"
+            },
+            {
+              "id": "d",
+              "text": "a coletânea não pertence à tradição budista"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Há quem a leia como obra de várias gerações; a raridade do testemunho permanece.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -768,6 +1092,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m04.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na imagem do coxo e do cego (estrofe 21), o que enxerga e não anda representa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a prakṛti, que se move sem consciência"
+            },
+            {
+              "id": "b",
+              "text": "o testemunho, terceiro meio de conhecimento"
+            },
+            {
+              "id": "c",
+              "text": "o puruṣa, consciência que apenas testemunha"
+            },
+            {
+              "id": "d",
+              "text": "o intelecto, que o Sāṃkhya põe fora da matéria"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A consciência é inativa; a natureza age.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A premissa «nem tudo nasce de tudo» apoia o satkāryavāda porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "qualquer causa pode produzir qualquer efeito, conforme o acaso das circunstâncias"
+            },
+            {
+              "id": "b",
+              "text": "a consciência produz do nada a matéria do mundo"
+            },
+            {
+              "id": "c",
+              "text": "o que não existe pode vir a existir sem causa alguma"
+            },
+            {
+              "id": "d",
+              "text": "um efeito só surge da causa que já o contém em potência"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É um dos cinco argumentos da estrofe 9.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a comparação do Sāṃkhya com Descartes exige cautela?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Descartes admite três guṇas na substância pensante"
+            },
+            {
+              "id": "b",
+              "text": "o Sāṃkhya nega que exista qualquer consciência"
+            },
+            {
+              "id": "c",
+              "text": "no Sāṃkhya, não há distinção entre os dois princípios"
+            },
+            {
+              "id": "d",
+              "text": "no Sāṃkhya, o intelecto pertence à matéria"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A linha de corte é outra: o que Descartes chama pensamento fica em parte do lado da prakṛti.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -949,6 +1381,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m04.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resposta de Vajirā a Māra recusa que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a pergunta sobre quem criou o «ser» esteja bem colocada"
+            },
+            {
+              "id": "b",
+              "text": "haja agregados que surgem e cessam na experiência"
+            },
+            {
+              "id": "c",
+              "text": "o sofrimento tenha qualquer relação com as formações"
+            },
+            {
+              "id": "d",
+              "text": "se possa usar em algum sentido a palavra «carro»"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ela pergunta por que se supõe um ser; há um amontoado de formações.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do carro serve a Nāgasena para mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "as palavras sem coisa à parte não têm uso nenhum"
+            },
+            {
+              "id": "b",
+              "text": "o carro é idêntico ao eixo que sustenta as rodas"
+            },
+            {
+              "id": "c",
+              "text": "uma palavra pode ter uso sem nomear uma coisa à parte"
+            },
+            {
+              "id": "d",
+              "text": "o rei mentiu ao dizer que tinha vindo de carro"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "«Carro» é designação dependente das partes, e o mesmo vale para «Nāgasena».",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m04.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A expressão «reducionismo sobre pessoas», aplicada à passagem, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma tese que todos os intérpretes hoje aceitam"
+            },
+            {
+              "id": "b",
+              "text": "a objeção que o rei Milinda dirige ao monge"
+            },
+            {
+              "id": "c",
+              "text": "o título que o próprio texto páli dá ao diálogo entre o rei e o monge no seu começo"
+            },
+            {
+              "id": "d",
+              "text": "uma leitura contemporânea influente, contestada por outras"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Siderits propõe a aproximação; outras leituras resistem.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

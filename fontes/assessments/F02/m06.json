@@ -197,6 +197,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m06.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que, para *Categorias* 5, «branco» não é substância primeira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque é um indivíduo como este cavalo"
+            },
+            {
+              "id": "b",
+              "text": "porque é o gênero das espécies animais"
+            },
+            {
+              "id": "c",
+              "text": "porque existe em um sujeito e não por si"
+            },
+            {
+              "id": "d",
+              "text": "porque não pode ser dito de nada"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A qualidade está nas substâncias primeiras e depende delas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo da cama que brotasse, tomado de Antifonte, apoia que posição sobre a natureza?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a natureza de algo está na forma dada pelo artesão"
+            },
+            {
+              "id": "b",
+              "text": "a natureza de algo está na matéria que persiste"
+            },
+            {
+              "id": "c",
+              "text": "a madeira é um artefato como qualquer outro"
+            },
+            {
+              "id": "d",
+              "text": "os artefatos têm em si um princípio de crescimento"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Aristóteles relata o argumento e depois sustenta que a forma é natureza em maior grau.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A pergunta «para que se caminha?», respondida por «pela saúde», pede a causa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "final, o fim em vista do qual se age"
+            },
+            {
+              "id": "b",
+              "text": "material, aquilo de que algo é feito"
+            },
+            {
+              "id": "c",
+              "text": "eficiente, a origem da mudança"
+            },
+            {
+              "id": "d",
+              "text": "formal, a definição da essência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É um dos quatro sentidos de «por quê?» de II.3.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -366,6 +474,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m06.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Aristóteles não demonstra o princípio de não contradição a partir de premissas mais básicas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a demonstração foi feita por Platão antes dele"
+            },
+            {
+              "id": "b",
+              "text": "o princípio é uma convenção que se pode trocar"
+            },
+            {
+              "id": "c",
+              "text": "ninguém nunca pensou em contestar o princípio"
+            },
+            {
+              "id": "d",
+              "text": "exigir prova de tudo levaria a um regresso sem fim"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É falta de educação exigir demonstração de tudo (1006a5–12).",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na demonstração refutativa, quem diz «homem» querendo dizer algo determinado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "já exclui que a palavra signifique também «não homem»"
+            },
+            {
+              "id": "b",
+              "text": "fica livre para mudar o sentido a cada frase"
+            },
+            {
+              "id": "c",
+              "text": "concede que toda proposição é verdadeira e falsa"
+            },
+            {
+              "id": "d",
+              "text": "prova com isso que existe um homem em si, separado de todas as coisas sensíveis"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Significar algo já supõe o que o adversário queria negar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a causa primeira do movimento eterno deve ser ato sem potência?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se pensasse, criaria o mundo num instante"
+            },
+            {
+              "id": "b",
+              "text": "se pudesse não agir, o movimento poderia cessar"
+            },
+            {
+              "id": "c",
+              "text": "se fosse movida, não precisaria de outra causa"
+            },
+            {
+              "id": "d",
+              "text": "se tivesse matéria, poderia mover mais depressa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A eternidade do movimento pede uma causa que não possa falhar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -554,6 +770,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m06.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A alma é chamada «primeira» atualidade porque se compara a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma matéria que ainda não recebeu forma"
+            },
+            {
+              "id": "b",
+              "text": "um ato de ver que dura enquanto se olha"
+            },
+            {
+              "id": "c",
+              "text": "um sinal gravado antes de existir a cera"
+            },
+            {
+              "id": "d",
+              "text": "um saber que se possui mesmo sem ser exercido"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A primeira atualidade é a capacidade plena; o exercício é a segunda.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do olho de pedra mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a matéria basta para que algo veja"
+            },
+            {
+              "id": "b",
+              "text": "sem a função, o nome «olho» vale só por homonímia"
+            },
+            {
+              "id": "c",
+              "text": "a visão pode existir sem corpo algum"
+            },
+            {
+              "id": "d",
+              "text": "a alma das plantas também percebe cores"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Se o olho fosse um animal, a visão seria a sua alma.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual dificuldade o intelecto traz para a tese de que a alma é forma do corpo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a percepção passaria a ser exclusiva do homem"
+            },
+            {
+              "id": "b",
+              "text": "o corpo deixaria de ser necessário à nutrição"
+            },
+            {
+              "id": "c",
+              "text": "as plantas e os animais teriam também de possuir um intelecto como o humano"
+            },
+            {
+              "id": "d",
+              "text": "se pode existir separado, parece escapar à regra geral"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É um dos pontos mais debatidos da interpretação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -723,6 +1047,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m06.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os exemplos do construtor e do citarista (II.1) mostram que a virtude moral:",
+          "options": [
+            {
+              "id": "a",
+              "text": "já nasce pronta em algumas pessoas"
+            },
+            {
+              "id": "b",
+              "text": "se aprende só ouvindo lições sobre o bem"
+            },
+            {
+              "id": "c",
+              "text": "não tem relação com o que se faz"
+            },
+            {
+              "id": "d",
+              "text": "se adquire praticando os próprios atos virtuosos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Tornamo-nos justos praticando atos justos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o passo do argumento da função que vem depois de descartar nutrir-se e perceber?",
+          "options": [
+            {
+              "id": "a",
+              "text": "resta a força do corpo do atleta"
+            },
+            {
+              "id": "b",
+              "text": "resta o prazer como fim de toda ação"
+            },
+            {
+              "id": "c",
+              "text": "resta a atividade da parte que tem razão"
+            },
+            {
+              "id": "d",
+              "text": "resta a honra concedida pela cidade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A função humana é atividade da alma segundo a razão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção discutida ao argumento da função pergunta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "por que Aristóteles nega que alguém possa de fato chegar a ser feliz nesta vida"
+            },
+            {
+              "id": "b",
+              "text": "por que o hábito não tem papel na virtude"
+            },
+            {
+              "id": "c",
+              "text": "por que a função deve ser só o que é exclusivo do humano"
+            },
+            {
+              "id": "d",
+              "text": "por que o flautista não teria função alguma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O exclusivo não é por isso o melhor; a premissa pede defesa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -888,6 +1320,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m06.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que a cidade nasce para viver, mas existe para viver bem, significa que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a casa e a aldeia já são autossuficientes"
+            },
+            {
+              "id": "b",
+              "text": "ela surge apenas para a guerra contra vizinhos"
+            },
+            {
+              "id": "c",
+              "text": "viver bem é o mesmo que acumular riquezas"
+            },
+            {
+              "id": "d",
+              "text": "o seu fim vai além de suprir necessidades"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A autossuficiência da cidade abre a vida boa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que premissa sustenta que a cidade é natural?",
+          "options": [
+            {
+              "id": "a",
+              "text": "todo ser humano já nasce como cidadão adulto"
+            },
+            {
+              "id": "b",
+              "text": "as abelhas também constroem cidades com leis"
+            },
+            {
+              "id": "c",
+              "text": "ela foi fundada por um contrato entre iguais"
+            },
+            {
+              "id": "d",
+              "text": "ela é o fim de comunidades que são naturais"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Como as primeiras comunidades são naturais, o seu fim também o é.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como estudar as teses de *Política* I sobre escravos e mulheres?",
+          "options": [
+            {
+              "id": "a",
+              "text": "tratá-las como metáforas sem tese alguma"
+            },
+            {
+              "id": "b",
+              "text": "aceitá-las, pois o autor é uma autoridade antiga"
+            },
+            {
+              "id": "c",
+              "text": "reconstruir os argumentos e submetê-los a exame"
+            },
+            {
+              "id": "d",
+              "text": "omiti-las, pois não pertencem à obra de Aristóteles"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ler com fidelidade inclui entender e criticar o que hoje se rejeita.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1060,6 +1600,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m06.u06.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao dizer que a verdade deve ser honrada acima dos amigos (*EN* I.6), Aristóteles:",
+          "options": [
+            {
+              "id": "a",
+              "text": "declara que rompeu toda relação com a Academia e com os antigos companheiros"
+            },
+            {
+              "id": "b",
+              "text": "sustenta que a amizade não tem valor moral"
+            },
+            {
+              "id": "c",
+              "text": "recusa discutir a Forma do Bem em qualquer obra"
+            },
+            {
+              "id": "d",
+              "text": "justifica criticar uma teoria de pessoas próximas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sendo ambos caros, a verdade tem precedência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u06.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o dilema de «bem se diz em muitos sentidos» para a Forma do Bem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o ser se diz de um só modo em todas as coisas"
+            },
+            {
+              "id": "b",
+              "text": "o que se diz em categorias diversas não é um só universal"
+            },
+            {
+              "id": "c",
+              "text": "o bem separado seria fácil demais de praticar"
+            },
+            {
+              "id": "d",
+              "text": "a Forma única explica por que há muitos bens"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Se «bem» varia como «ser», não há algo comum e único.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m06.u06.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao avaliar as críticas de *Metafísica* A9, convém lembrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não contêm objeção alguma sobre o movimento"
+            },
+            {
+              "id": "b",
+              "text": "reproduzem palavra por palavra os diálogos de Platão"
+            },
+            {
+              "id": "c",
+              "text": "podem visar versões da teoria discutidas na escola"
+            },
+            {
+              "id": "d",
+              "text": "foram escritas antes de Aristóteles ir à Academia"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Nem sempre o alvo é a teoria tal como aparece nos diálogos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

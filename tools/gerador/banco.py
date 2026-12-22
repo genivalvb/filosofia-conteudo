@@ -37,7 +37,25 @@ def cue(code):
                 done.add(k)
         dump(os.path.relpath(f,ROOT),d)
     assert done==set(C),set(C)-done
+def variants(path,status):
+    """Variantes (meta de 1,5x): unidade|dimensão|competência|enunciado|correta|d1|d2|d3|explicação."""
+    code=os.path.basename(path)[4:7]; U=code.upper(); done=0; D={}
+    for l in open(path):
+        if l.strip() and not l.startswith('#'):
+            p=l.rstrip('\n').split('|'); assert len(p)==9,(path,l[:60]); D.setdefault(p[0],[]).append(p)
+    nc=status=="APPROVED"
+    for f in sorted(glob.glob(f"{ROOT}/assessments/{U}/m*.json")):
+        d=json.load(open(f))
+        for a in d["assessments"]:
+            key=a["id"].split(f"asmt.{code}.")[-1]
+            for u,dim,c,prompt,*opts,expl in D.pop(key,[]):
+                q=shuffle(helpers.SC(f"{code}.{key}",len(a["questions"])+1,prompt,opts,"a",expl,["comp."+c if False else c],(dim,)))
+                q.update(neutralityChecked=nc,reviewStatus=status); a["questions"].append(q)
+        dump(os.path.relpath(f,ROOT),d)
+    assert not D,(path,list(D))
 STATUS={"f01":"APPROVED"}
 for code,st in STATUS.items(): apply(code,st)
+VSTATUS={}
+for _p in sorted(glob.glob("/home/user/gen/var_f*.txt")): variants(_p,VSTATUS.get(_p[-7:-4],"IN_REVIEW"))
 import os as _o
 for code in sorted(f[4:7] for f in _o.listdir("/home/user/gen") if f.startswith("cue_f") and f.endswith(".json")): cue(code)

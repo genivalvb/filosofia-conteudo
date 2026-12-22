@@ -174,6 +174,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m06.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na resposta que Boécio expõe, a abstração é a operação pela qual a mente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusa que as palavras tenham qualquer sentido"
+            },
+            {
+              "id": "b",
+              "text": "vê diretamente Formas separadas dos corpos"
+            },
+            {
+              "id": "c",
+              "text": "cria naturezas universais que passam a existir por si, fora de qualquer mente"
+            },
+            {
+              "id": "d",
+              "text": "considera à parte o que só existe nos sensíveis"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Subsistem nos sensíveis e são entendidos separadamente.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m06.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o preço que o nominalista deve pagar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "explicar por que não há indivíduos no mundo"
+            },
+            {
+              "id": "b",
+              "text": "explicar como o universal se divide entre os corpos"
+            },
+            {
+              "id": "c",
+              "text": "explicar por que coisas distintas recebem o mesmo nome"
+            },
+            {
+              "id": "d",
+              "text": "explicar onde e como existe o universal separado das coisas que o recebem"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem universal real, resta justificar o nome comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m06.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que aproximar o debate latino da disputa entre Nyāya e lógicos budistas pede cautela?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a Índia não conheceu nenhuma discussão lógica"
+            },
+            {
+              "id": "b",
+              "text": "os budistas admitiam universais e a Nyāya não"
+            },
+            {
+              "id": "c",
+              "text": "as duas escolas indianas comentaram Porfírio"
+            },
+            {
+              "id": "d",
+              "text": "são debates paralelos, com pressupostos próprios"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A semelhança de problema não faz deles o mesmo debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -308,6 +416,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que consequência Tomás tira de razão e fé virem ambas de Deus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a fé deve ser demonstrada antes de ser aceita"
+            },
+            {
+              "id": "b",
+              "text": "um argumento contrário à fé falha em algum ponto"
+            },
+            {
+              "id": "c",
+              "text": "há duas verdades opostas, uma para cada uma"
+            },
+            {
+              "id": "d",
+              "text": "a razão não pode conhecer absolutamente nada acerca da existência de Deus"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "E o erro do argumento deve ser mostrado com razões.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m06.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que é redutor ordenar os autores do «mais racionalista ao mais fideísta»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tomás sustenta que fé e razão se contradizem"
+            },
+            {
+              "id": "b",
+              "text": "nenhum deles chegou a discutir a relação entre a razão e o texto revelado"
+            },
+            {
+              "id": "c",
+              "text": "al-Ghazālī também argumenta com rigor contra os filósofos"
+            },
+            {
+              "id": "d",
+              "text": "Ibn Rushd proíbe o estudo dos seres pela razão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A fila esconde o que cada um faz com os argumentos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -440,6 +620,78 @@
           "neutralityChecked": true,
           "sequence": 4,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f03.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a narradora de Christine começa por duvidar da própria experiência?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a lei francesa a proibia de ler os filósofos"
+            },
+            {
+              "id": "b",
+              "text": "muitos autores de autoridade repetem o mal das mulheres"
+            },
+            {
+              "id": "c",
+              "text": "três damas lhe ensinam que os sentidos sempre enganam"
+            },
+            {
+              "id": "d",
+              "text": "ela nunca conheceu nenhuma mulher virtuosa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o peso da autoridade que Razão vai submeter a exame.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f03.m06.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento sobre a instrução das meninas (I, 27) responde à generalização mostrando que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "as mulheres não devem aprender ciência alguma, porque lhes falta a natureza"
+            },
+            {
+              "id": "b",
+              "text": "a diferença observada pode vir da educação, e não da natureza"
+            },
+            {
+              "id": "c",
+              "text": "os autores citados nunca escreveram sobre mulheres"
+            },
+            {
+              "id": "d",
+              "text": "a experiência não serve para julgar o que se lê"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Se fossem ensinadas como os meninos, aprenderiam.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

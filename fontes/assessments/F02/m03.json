@@ -188,6 +188,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m03.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em 12.1, ao ligar ren a «retornar ao ritual», os *Analectos* sugerem que a humanidade:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se opõe aos ritos, que sufocam os sentimentos espontâneos"
+            },
+            {
+              "id": "b",
+              "text": "se reduz ao cumprimento exterior das cerimônias, sem que se exija qualquer mudança interior em quem as cumpre"
+            },
+            {
+              "id": "c",
+              "text": "se forma pelo domínio de si exercido nas formas partilhadas de respeito"
+            },
+            {
+              "id": "d",
+              "text": "é um dom de nascença que dispensa toda prática e todo estudo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Os ritos educam o sentimento e dão forma às relações.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que novidade o texto introduz no termo junzi?",
+          "options": [
+            {
+              "id": "a",
+              "text": "usa-o como nome dos ritos religiosos mais antigos"
+            },
+            {
+              "id": "b",
+              "text": "reserva-o somente aos filhos das famílias governantes"
+            },
+            {
+              "id": "c",
+              "text": "aplica-o apenas a quem escreve tratados filosóficos"
+            },
+            {
+              "id": "d",
+              "text": "passa a defini-lo pela virtude, e não pelo nascimento"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O sentido literal, «filho de senhor», é deslocado para a qualidade moral.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem lê 13.18 como tese sobre os limites da lei defende que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o furto deixa de ser errado quando é cometido pelo pai"
+            },
+            {
+              "id": "b",
+              "text": "há relações que a lei não deveria obrigar a denunciar"
+            },
+            {
+              "id": "c",
+              "text": "a família deve julgar no lugar dos tribunais do duque"
+            },
+            {
+              "id": "d",
+              "text": "o testemunho do filho é sempre falso e sem valor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É uma das leituras em debate: o que a lei pode exigir das famílias.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -368,6 +476,150 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m03.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a estrutura do argumento moísta dos capítulos 14 a 16?",
+          "options": [
+            {
+              "id": "a",
+              "text": "diagnosticar a causa da desordem para então propor o remédio"
+            },
+            {
+              "id": "b",
+              "text": "comparar os ritos antigos para escolher o mais solene"
+            },
+            {
+              "id": "c",
+              "text": "mostrar que toda ordem é impossível e suspender o juízo"
+            },
+            {
+              "id": "d",
+              "text": "partir de um texto revelado e deduzir dele cada dever"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Como um médico, é preciso conhecer a causa do mal para curá-lo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na resposta à objeção da piedade filial, o cap. 16 argumenta que quem quer o bem dos pais:",
+          "options": [
+            {
+              "id": "a",
+              "text": "deve cuidar só dos seus, deixando os outros ao acaso"
+            },
+            {
+              "id": "b",
+              "text": "deve cuidar dos pais alheios para que cuidem dos seus"
+            },
+            {
+              "id": "c",
+              "text": "deve cumprir luto prolongado em honra da própria família"
+            },
+            {
+              "id": "d",
+              "text": "deve entregar o cuidado dos pais ao senhor do Estado"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O interesse pelos próprios pais passa pela reciprocidade do cuidado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para julgar a objeção de que jian ai é impossível, que distinção importa fazer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "entre o nome de Mo Di e o nome da sua escola"
+            },
+            {
+              "id": "b",
+              "text": "entre os capítulos curtos e os capítulos longos da obra"
+            },
+            {
+              "id": "c",
+              "text": "entre a música dos nobres e a música das aldeias"
+            },
+            {
+              "id": "d",
+              "text": "entre afeto de igual intensidade e consideração igual"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Se o que se pede é consideração igual, e não o mesmo afeto, a exigência muda.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O «benefício» que os moístas tomam como critério inclui:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ordem, riqueza e população para o mundo"
+            },
+            {
+              "id": "b",
+              "text": "o lucro particular de cada família nobre"
+            },
+            {
+              "id": "c",
+              "text": "a fama do governante entre os vizinhos"
+            },
+            {
+              "id": "d",
+              "text": "a solenidade dos funerais e das festas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O critério é o bem do mundo, não o ganho de uma casa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -578,6 +830,150 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m03.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o exemplo da criança à beira do poço usa uma reação súbita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para provar que a educação não tem qualquer função"
+            },
+            {
+              "id": "b",
+              "text": "para isolar a compaixão de cálculos de fama ou de vantagem"
+            },
+            {
+              "id": "c",
+              "text": "para demonstrar que os pais da criança são virtuosos"
+            },
+            {
+              "id": "d",
+              "text": "para mostrar que só as crianças têm natureza boa e que os adultos já a perderam"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A rapidez da reação exclui motivos interesseiros.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao rejeitar a comparação de Gaozi com a taça de salgueiro, Mêncio teme que ela implique:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que os sábios já nascem prontos e não ensinam"
+            },
+            {
+              "id": "b",
+              "text": "que a madeira não pode ser usada para fazer utensílios"
+            },
+            {
+              "id": "c",
+              "text": "que tornar alguém moral seria violentar a sua natureza"
+            },
+            {
+              "id": "d",
+              "text": "que a água corre igualmente para leste e para oeste"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Se a moral fosse imposta contra a natureza, moralizar seria fazer violência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A imagem da madeira torta em Xunzi implica que mestres e ritos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dão à natureza uma forma que ela não tomaria por si"
+            },
+            {
+              "id": "b",
+              "text": "são inúteis, porque a madeira volta sempre a entortar"
+            },
+            {
+              "id": "c",
+              "text": "foram impostos por deuses e não podem ser ensinados"
+            },
+            {
+              "id": "d",
+              "text": "apenas deixam crescer o que já estava inteiro nela"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O bem vem do esforço deliberado, como a prensa que endireita.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que acusação Xunzi faz a Mêncio?",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusar qualquer exemplo tirado da vida comum"
+            },
+            {
+              "id": "b",
+              "text": "afirmar que o amor ao lucro é a fonte do bem"
+            },
+            {
+              "id": "c",
+              "text": "não distinguir o que é natural do que é adquirido"
+            },
+            {
+              "id": "d",
+              "text": "negar que os ritos, os mestres e as regras dos sábios tenham algum valor"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Para Xunzi, o que se aprende não pode ser chamado natureza.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -757,6 +1153,150 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m03.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O começo do *Daodejing* (cap. 1) adverte que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o dao escapa aos nomes e distinções com que se tenta dizê-lo"
+            },
+            {
+              "id": "b",
+              "text": "o dao só pode ser conhecido por quem domina a nomenclatura"
+            },
+            {
+              "id": "c",
+              "text": "os nomes criam o dao no momento em que são pronunciados"
+            },
+            {
+              "id": "d",
+              "text": "o dao é um deus que revela o próprio nome aos sábios"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O dao que se diz não é o dao constante.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo o cap. 2 do *Daodejing*, reconhecer o belo como belo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova que a beleza é uma ilusão"
+            },
+            {
+              "id": "b",
+              "text": "já institui o seu contrário, o feio"
+            },
+            {
+              "id": "c",
+              "text": "exige uma definição aceita por todos"
+            },
+            {
+              "id": "d",
+              "text": "basta para abolir o feio do mundo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Os opostos geram-se uns aos outros.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A imagem do grande pássaro Peng e das pequenas criaturas ilustra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o riso é a resposta correta para toda disputa"
+            },
+            {
+              "id": "b",
+              "text": "cada perspectiva mede o mundo pelo próprio tamanho"
+            },
+            {
+              "id": "c",
+              "text": "só os grandes seres conhecem a verdade sem erro"
+            },
+            {
+              "id": "d",
+              "text": "as pequenas criaturas voam mais longe que o pássaro"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O capítulo 1 do *Zhuangzi* põe em cena o limite de cada ponto de vista.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O sonho da borboleta, lido no contexto do cap. 2, convida a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "retomar os ritos fúnebres que os moístas criticavam"
+            },
+            {
+              "id": "b",
+              "text": "classificar os animais segundo o que sonham à noite"
+            },
+            {
+              "id": "c",
+              "text": "concluir com certeza que a vida inteira é um sonho do qual o sábio já despertou"
+            },
+            {
+              "id": "d",
+              "text": "desconfiar da firmeza das distinções que damos por certas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A interpretação é disputada, mas o trecho abala a fronteira entre Zhuangzi e a borboleta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -935,6 +1475,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m03.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na tripla fa, shu e shi, «posição» (shi) designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a autoridade que vem do cargo, não das qualidades pessoais"
+            },
+            {
+              "id": "b",
+              "text": "a lei pública aplicada com recompensas e castigos"
+            },
+            {
+              "id": "c",
+              "text": "o método de comparar promessas e resultados"
+            },
+            {
+              "id": "d",
+              "text": "o lugar do sábio antigo na ordem das gerações"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A posição sustenta o governo mesmo com um governante comum.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o ponto do argumento de Han Fei contra a imitação dos antigos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os letrados conhecem melhor o presente que os reis"
+            },
+            {
+              "id": "b",
+              "text": "os antigos reis nunca existiram e são pura lenda"
+            },
+            {
+              "id": "c",
+              "text": "circunstâncias mudadas pedem meios diferentes de governo"
+            },
+            {
+              "id": "d",
+              "text": "a população diminuiu e por isso sobram os bens"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Como o lavrador junto ao toco, repetir o passado é esperar o que não voltará.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m03.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Contrastando com *Analectos* 2.3, um legista diria que a ordem pública depende de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "vergonha interior formada pela prática dos ritos"
+            },
+            {
+              "id": "b",
+              "text": "regras claras que funcionem mesmo com pessoas comuns"
+            },
+            {
+              "id": "c",
+              "text": "exemplo moral do governante que torne desnecessária qualquer vigilância sobre o povo"
+            },
+            {
+              "id": "d",
+              "text": "sorte de ter sempre um soberano de grande virtude"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Han Fei não confia na virtude de governantes nem de governados.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

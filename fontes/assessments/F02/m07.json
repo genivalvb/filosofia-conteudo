@@ -177,6 +177,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m07.u01.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo a *Carta a Meneceu*, temer a dor que a morte causará quando vier é tolice porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que não perturba presente aflige à toa esperado"
+            },
+            {
+              "id": "b",
+              "text": "os deuses afastam a morte de quem os honra"
+            },
+            {
+              "id": "c",
+              "text": "a morte é a maior das dores e nada se pode fazer"
+            },
+            {
+              "id": "d",
+              "text": "a alma continua sentindo depois que o corpo morre"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Quando a morte é, não há quem sinta.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que conclusão segue de «todo bem e mal estão na sensação» e «a morte priva de sensação»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os vivos já não precisam evitar a dor"
+            },
+            {
+              "id": "b",
+              "text": "a vida não contém nenhum bem verdadeiro"
+            },
+            {
+              "id": "c",
+              "text": "a morte não é um mal para quem morre"
+            },
+            {
+              "id": "d",
+              "text": "a sensação é o maior de todos os males"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "As duas premissas juntas dão que a morte nada é para nós.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem objeta que a morte é um mal porque priva de bens futuros ataca:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a premissa de que a morte encerra a sensação"
+            },
+            {
+              "id": "b",
+              "text": "a classificação dos desejos em três grupos"
+            },
+            {
+              "id": "c",
+              "text": "a tese de que os deuses são bem-aventurados"
+            },
+            {
+              "id": "d",
+              "text": "a premissa de que todo mal precisa ser sentido"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A privação pode ser um mal mesmo sem ser sentida, diz o objetor.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -366,6 +474,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m07.u02.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nas três imagens estoicas (animal, ovo, campo), a ideia comum é que as partes da filosofia:",
+          "options": [
+            {
+              "id": "a",
+              "text": "formam um todo em que cada uma depende das outras"
+            },
+            {
+              "id": "b",
+              "text": "seguem uma ordem de ensino aceita por todos"
+            },
+            {
+              "id": "c",
+              "text": "se reduzem todas à ética, sem lógica nem física"
+            },
+            {
+              "id": "d",
+              "text": "são disciplinas independentes, sem qualquer ligação ou ordem entre si"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ossos, casca ou cerca, cada parte tem um lugar no conjunto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Ou é dia ou é noite; não é dia; logo, é noite» corresponde a qual indemonstrável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o quinto, que parte de uma disjunção e nega um lado"
+            },
+            {
+              "id": "b",
+              "text": "o primeiro, que afirma o antecedente de um condicional"
+            },
+            {
+              "id": "c",
+              "text": "o terceiro, que parte da negação de uma conjunção"
+            },
+            {
+              "id": "d",
+              "text": "o segundo, que nega o consequente de um condicional"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Negado o primeiro disjunto, afirma-se o segundo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que convém cautela com o relato de Diógenes Laércio sobre os estoicos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é uma fonte tardia, séculos posterior aos primeiros mestres"
+            },
+            {
+              "id": "b",
+              "text": "trata somente de Aristóteles e da sua silogística"
+            },
+            {
+              "id": "c",
+              "text": "é o próprio Crisipo escrevendo sob outro nome"
+            },
+            {
+              "id": "d",
+              "text": "foi composto antes da fundação do Pórtico"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Dos primeiros estoicos restam fragmentos e relatos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -534,6 +750,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m07.u03.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo de Sócrates em *Manual* 5 serve para mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o medo da morte é uma parte do corpo"
+            },
+            {
+              "id": "b",
+              "text": "a morte não perturba por si, mas pelo juízo sobre ela"
+            },
+            {
+              "id": "c",
+              "text": "a reputação depois da morte depende de nós"
+            },
+            {
+              "id": "d",
+              "text": "somente os filósofos célebres são capazes de morrer sem sentir dor alguma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Se a morte fosse terrível em si, assim teria parecido a Sócrates.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que os bens e a reputação não dependem de nós, segundo *Manual* 1?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nenhum deles existe de fato no mundo"
+            },
+            {
+              "id": "b",
+              "text": "porque são produzidos pelo nosso próprio juízo"
+            },
+            {
+              "id": "c",
+              "text": "porque podem ser impedidos ou tirados por outros"
+            },
+            {
+              "id": "d",
+              "text": "porque o sábio nunca chega a ter qualquer bem"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "São coisas alheias, sujeitas a impedimento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que resposta os defensores dão à acusação de passividade política?",
+          "options": [
+            {
+              "id": "a",
+              "text": "agir contra a injustiça também depende de nós"
+            },
+            {
+              "id": "b",
+              "text": "a escravidão é um bem para quem é escravo"
+            },
+            {
+              "id": "c",
+              "text": "a injustiça não existe para quem a suporta"
+            },
+            {
+              "id": "d",
+              "text": "os estoicos proibiam toda ação na cidade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A distinção não exclui agir; exclui exigir o resultado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -717,6 +1041,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m07.u04.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A história de Apeles e da esponja ilustra que a tranquilidade do cético:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é obtida provando qual das teses é verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "depende de pintar melhor que os dogmáticos"
+            },
+            {
+              "id": "c",
+              "text": "exige abandonar toda atividade prática"
+            },
+            {
+              "id": "d",
+              "text": "vem sem ser buscada, ao desistir de decidir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Suspenso o juízo, a ataraxía acompanha como por acaso.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O dogmático que, para fugir do regresso, parte de algo sem prova cai no modo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "do desacordo, pois há opiniões divergentes"
+            },
+            {
+              "id": "b",
+              "text": "da hipótese, pois assume o que não demonstrou"
+            },
+            {
+              "id": "c",
+              "text": "da relatividade, pois algo aparece a alguém"
+            },
+            {
+              "id": "d",
+              "text": "do círculo, pois prova uma coisa pela outra"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o quarto dos modos de Agripa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que cuidado ter ao aproximar o *Zhuangzi* de Sexto Empírico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os dois textos foram compostos pelo mesmo autor"
+            },
+            {
+              "id": "b",
+              "text": "Sexto cita o *Zhuangzi* como a sua principal fonte para os cinco modos"
+            },
+            {
+              "id": "c",
+              "text": "o texto chinês nada diz sobre disputas entre escolas"
+            },
+            {
+              "id": "d",
+              "text": "se o *Zhuangzi* é cético, e em que sentido, é discutido"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A semelhança no uso do desacordo não basta para identificá-los.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -882,6 +1314,114 @@
           "neutralityChecked": true,
           "sequence": 5,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f02.m07.u05.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao recusar que a beleza seja simetria, Plotino a explica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pelo costume de cada povo em julgá-las"
+            },
+            {
+              "id": "b",
+              "text": "pelo prazer que produzem em quem as vê"
+            },
+            {
+              "id": "c",
+              "text": "pela proporção matemática entre as partes"
+            },
+            {
+              "id": "d",
+              "text": "pela participação das coisas numa forma"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Também o simples pode participar da forma.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o Uno não pode ser o Intelecto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque pensar já envolve dualidade, e o Uno é simples"
+            },
+            {
+              "id": "b",
+              "text": "porque o Intelecto não conhece a si mesmo"
+            },
+            {
+              "id": "c",
+              "text": "porque o Intelecto é inferior à Alma do mundo"
+            },
+            {
+              "id": "d",
+              "text": "porque o Uno é composto de todas as Formas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O Uno está além do ser e do pensamento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f02.m07.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Chamar Plotino de «neoplatônico» exige lembrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele próprio deu esse nome à escola que abriu em Roma para ler Platão"
+            },
+            {
+              "id": "b",
+              "text": "Plotino recusava qualquer ligação com Platão"
+            },
+            {
+              "id": "c",
+              "text": "a palavra foi criada por Porfírio nas *Enéadas*"
+            },
+            {
+              "id": "d",
+              "text": "o rótulo é moderno, e ele se via como leitor de Platão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Quanto ele interpreta e quanto transforma Platão é debatido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
