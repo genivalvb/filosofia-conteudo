@@ -1,0 +1,609 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f09",
+  "assessments": [
+    {
+      "id": "asmt.f09.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m02.u01"
+      },
+      "title": "Avaliação — Universais: a pergunta de Porfírio e Boécio",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O problema dos universais pergunta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quantas categorias há nas línguas naturais"
+            },
+            {
+              "id": "b",
+              "text": "se o tempo passa do mesmo modo em toda parte"
+            },
+            {
+              "id": "c",
+              "text": "se o mundo sensível existe fora da mente"
+            },
+            {
+              "id": "d",
+              "text": "o que há de comum entre coisas do mesmo tipo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Trata do estatuto do que se predica de muitos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma das perguntas que Porfírio deixa em aberto é se gêneros e espécies:",
+          "options": [
+            {
+              "id": "a",
+              "text": "mudam com o tempo como as coisas"
+            },
+            {
+              "id": "b",
+              "text": "existem por si ou só no pensamento"
+            },
+            {
+              "id": "c",
+              "text": "são mais numerosos que os indivíduos"
+            },
+            {
+              "id": "d",
+              "text": "foram criados por uma inteligência divina"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Porfírio declara que não responderá ali.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para o nominalista, em sentido amplo, existem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "universais separados das coisas"
+            },
+            {
+              "id": "b",
+              "text": "ideias em um intelecto divino"
+            },
+            {
+              "id": "c",
+              "text": "apenas particulares"
+            },
+            {
+              "id": "d",
+              "text": "só conceitos sem referência"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O geral vem dos nomes ou das semelhanças.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Boécio propõe que o intelecto pode considerar separadamente o que existe junto nas coisas.",
+          "answerKey": true,
+          "explanationMarkdown": "A abstração permite pensar o comum sem separá-lo de fato.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que duas maçãs são «semelhantes em cor» levanta a questão:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a semelhança é sempre uma ilusão"
+            },
+            {
+              "id": "b",
+              "text": "o que torna verdadeira essa semelhança"
+            },
+            {
+              "id": "c",
+              "text": "se as cores são objetos físicos duros"
+            },
+            {
+              "id": "d",
+              "text": "quantas cores uma maçã pode ter"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A semelhança pede uma explicação, que as teorias disputam.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Qual das três famílias explica melhor a semelhança de cor? Justifique e responda a uma objeção.",
+          "expectedPoints": [
+            "Posição escolhida.",
+            "Razão ligada ao exemplo.",
+            "Objeção respondida."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m02.u02"
+      },
+      "title": "Avaliação — Ockham: o universal como sinal",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Ockham, o universal é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma ideia eterna fora de qualquer mente"
+            },
+            {
+              "id": "b",
+              "text": "a matéria comum de todos os indivíduos"
+            },
+            {
+              "id": "c",
+              "text": "um sinal predicável de muitos"
+            },
+            {
+              "id": "d",
+              "text": "uma coisa singular separada do mundo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O universal está no nível dos sinais.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A navalha recomenda:",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar tudo o que não é observável"
+            },
+            {
+              "id": "b",
+              "text": "preferir sempre a teoria mais antiga"
+            },
+            {
+              "id": "c",
+              "text": "aceitar só argumentos com duas premissas"
+            },
+            {
+              "id": "d",
+              "text": "não postular entidades sem necessidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É uma regra de economia, não prova de inexistência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ockham recusa o universal nas coisas argumentando que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "as palavras não significam coisa alguma"
+            },
+            {
+              "id": "b",
+              "text": "nenhuma coisa é semelhante a qualquer outra"
+            },
+            {
+              "id": "c",
+              "text": "ele teria de ser uno e múltiplo ao mesmo tempo"
+            },
+            {
+              "id": "d",
+              "text": "a mente não consegue formar conceitos gerais"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A natureza única em muitos gera contradição.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A fórmula popular «não multiplique entidades além da necessidade» não está literalmente, com essas palavras, nos textos de Ockham.",
+          "answerKey": true,
+          "explanationMarkdown": "A formulação é tradição posterior, embora a ideia esteja presente.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção mais forte ao conceitualismo desse tipo é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "por que há mais de uma língua no mundo"
+            },
+            {
+              "id": "b",
+              "text": "o que justifica que o conceito se aplique a certos indivíduos"
+            },
+            {
+              "id": "c",
+              "text": "se os indivíduos podem ser numerados"
+            },
+            {
+              "id": "d",
+              "text": "por que os sinais falados duram pouco"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem natureza comum, o critério de aplicação fica a explicar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Explique o que a economia teórica pode e o que não pode provar contra os universais.",
+          "expectedPoints": [
+            "Distinção entre economia e prova.",
+            "Exemplo.",
+            "Limite declarado."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m02.u03"
+      },
+      "title": "Avaliação — Russell e Armstrong: realismo sobre universais",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento da semelhança de Russell mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhuma coisa se assemelha a outra"
+            },
+            {
+              "id": "b",
+              "text": "todos os universais são qualidades"
+            },
+            {
+              "id": "c",
+              "text": "a semelhança é sempre uma ilusão"
+            },
+            {
+              "id": "d",
+              "text": "evitar um universal pode exigir outro"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A semelhança teria de ser um universal.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo o realismo imanente, os universais:",
+          "options": [
+            {
+              "id": "a",
+              "text": "existem apenas na mente de quem pensa"
+            },
+            {
+              "id": "b",
+              "text": "existem somente quando instanciados"
+            },
+            {
+              "id": "c",
+              "text": "são nomes sem correlato nas coisas"
+            },
+            {
+              "id": "d",
+              "text": "existem separados de todo particular"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Armstrong recusa universais não instanciados.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Russell, ao contrário de Armstrong, admite:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que relações são meras palavras"
+            },
+            {
+              "id": "b",
+              "text": "universais fora do espaço e do tempo"
+            },
+            {
+              "id": "c",
+              "text": "que a lógica depende da experiência"
+            },
+            {
+              "id": "d",
+              "text": "que só existem indivíduos concretos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Russell atribui aos universais um modo de ser atemporal.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Armstrong, a gramática, sozinha, decide quais universais existem.",
+          "answerKey": false,
+          "explanationMarkdown": "A investigação empírica ajuda a decidir, e não só a linguagem.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O principal custo do realismo é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "admitir um tipo especial de entidade"
+            },
+            {
+              "id": "b",
+              "text": "não explicar nenhuma relação entre coisas"
+            },
+            {
+              "id": "c",
+              "text": "negar que haja coisas semelhantes"
+            },
+            {
+              "id": "d",
+              "text": "recusar qualquer contato com a ciência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Explica mais, mas com ontologia mais rica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u03.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Ockham e Russell sobre a semelhança e diga qual explicação é mais econômica e por quê.",
+          "expectedPoints": [
+            "Posições fiéis.",
+            "Critério de economia.",
+            "Conclusão justificada."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

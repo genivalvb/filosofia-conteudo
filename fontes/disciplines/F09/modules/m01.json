@@ -1,0 +1,657 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f09.m01",
+    "title": "Ser, substância e categorias",
+    "description": "Do que há e de que modos: categorias, essência e existência, compromisso ontológico.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f09.m01.u01",
+        "title": "Aristóteles: categorias e substância",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Distinguir substância dos demais modos de ser.",
+          "Explicar o que é substância primeira e segunda.",
+          "Avaliar uma objeção à primazia do indivíduo."
+        ],
+        "theoryMarkdown": "### A pergunta\n\nMetafísica começa com uma pergunta que parece simples: **o que há, e de que modos?** Nas *Categorias*, Aristóteles separa modos de dizer que correspondem a modos de ser: substância, quantidade, qualidade, relação, lugar, tempo e outros.\n\n### Substância primeira e segunda\n\nNo capítulo 5, a **substância primeira** é o indivíduo (este homem, este cavalo). Ela não é dita de um sujeito nem existe em um sujeito. As espécies e os gêneros (homem, animal) são **substâncias segundas**: são ditas das primeiras.\n\nA tese é que, se não houvesse substâncias primeiras, nada mais poderia existir, porque o resto é dito delas ou está nelas.\n\n### O que isso exclui\n\nA brancura existe **em** um sujeito: não há brancura sem algo branco. O indivíduo é o que subsiste através da mudança e pode receber contrários: a mesma pessoa é ora pálida, ora corada.\n\n### Uma objeção\n\nPode-se perguntar se a matéria, que sustenta tudo, não teria mais direito ao título. A *Metafísica* (livro VII) reexamina a questão e dá um papel central à **forma**. Os intérpretes divergem sobre como conciliar os dois textos.",
+        "concepts": [
+          {
+            "id": "concept.f09.substancia-primeira",
+            "term": "Substância primeira",
+            "definitionMarkdown": "O indivíduo, que não é dito de um sujeito nem está em um sujeito."
+          },
+          {
+            "id": "concept.f09.categoria",
+            "term": "Categoria",
+            "definitionMarkdown": "Um dos modos gerais de ser e de predicar."
+          }
+        ],
+        "examplesMarkdown": "- «Sócrates é pálido»: a palidez está em Sócrates; Sócrates não está em coisa alguma desse modo.",
+        "reflectionQuestions": [
+          "Um número é uma substância? Por quê?",
+          "O que persiste quando alguém muda de opinião?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.categorias.5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.metafisica.4-12",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.categorias.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m01.u01.01",
+            "promptMarkdown": "O que é substância primeira?",
+            "answerHintMarkdown": "O indivíduo: não é dito de um sujeito nem está em um sujeito."
+          },
+          {
+            "id": "rp.f09.m01.u01.02",
+            "promptMarkdown": "Por que ela tem primazia?",
+            "answerHintMarkdown": "O restante é dito dela ou existe nela."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Aristóteles: categorias e substância",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 5 das Categorias.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Classificar exemplos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Classifique dez termos de um texto seu nas categorias.\n- Marque os dois casos em que você hesitou e diga por quê.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5",
+              "ref.aristoteles.metafisica.4-12"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.categorias.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m01.u02",
+        "title": "Avicena: essência e existência",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Distinguir o que algo é do fato de existir.",
+          "Reconstruir o papel do necessário e do possível.",
+          "Comparar com Aristóteles."
+        ],
+        "theoryMarkdown": "### A distinção\n\nAvicena (Ibn Sina), na parte metafísica do *Livro da cura*, distingue a **essência** (o que algo é) da **existência** (que algo é). Posso compreender o que é um triângulo sem saber se existe algum desenhado.\n\n### Necessário e possível\n\nO que existe **necessariamente por si** não pode não existir. O **possível por si** pode existir ou não: se existe, é em virtude de uma causa. A cadeia de causas do possível remete, no argumento, a um ser necessário por si.\n\n### Alcance\n\nA distinção marcou o debate posterior em árabe e em latim. Há discussão sobre se a existência é um **acréscimo** real à essência ou apenas uma distinção do pensamento, leitura que se liga a Averróis e à recepção latina.\n\n### Uma objeção\n\nQuem afirma que a existência não é uma propriedade (como fará Kant) recusa que ela possa somar-se a uma essência.",
+        "concepts": [
+          {
+            "id": "concept.f09.essencia-existencia",
+            "term": "Essência e existência",
+            "definitionMarkdown": "Distinção entre o que algo é e o fato de que é."
+          },
+          {
+            "id": "concept.f09.necessario-por-si",
+            "term": "Necessário por si",
+            "definitionMarkdown": "O que não pode não existir sem depender de outro."
+          }
+        ],
+        "examplesMarkdown": "- Posso definir a fênix sem que exista fênix: a definição não garante a existência.",
+        "reflectionQuestions": [
+          "Existir é uma característica das coisas?",
+          "O argumento precisa de uma cadeia de causas? Por quê?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.avicena.ilahiyyat.1-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.metafisica.4-12",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.categorias.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m01.u02.01",
+            "promptMarkdown": "O que distingue essência e existência?",
+            "answerHintMarkdown": "O que algo é e o fato de que é."
+          },
+          {
+            "id": "rp.f09.m01.u02.02",
+            "promptMarkdown": "O possível por si existe por quê?",
+            "answerHintMarkdown": "Em virtude de uma causa."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Avicena: essência e existência",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo I.5 da Metafísica do Livro da cura.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.avicena.ilahiyyat.1-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o argumento",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o argumento do possível ao necessário em premissas numeradas.\n- Indique a premissa mais disputável.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.avicena.ilahiyyat.1-5",
+              "ref.aristoteles.metafisica.4-12"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.avicena.ilahiyyat.1-5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.categorias.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m01.u03",
+        "title": "Quine: o que há",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar o critério de compromisso ontológico.",
+          "Tratar o problema do não ser.",
+          "Avaliar os limites do critério."
+        ],
+        "theoryMarkdown": "### Um enigma antigo\n\nComo negar a existência de Pégaso sem, com isso, falar **de** Pégaso, como se houvesse algo a que o nome se refere?\n\n### A resposta de Quine\n\nEm *Sobre o que há*, Quine usa a análise de descrições de Russell: transforma o nome em predicado e parafraseia a frase com variáveis quantificadas. «Pégaso não existe» passa a dizer que nada pegasiza.\n\nA regra resultante é um critério de **compromisso ontológico**: uma teoria se compromete com as entidades que precisam estar entre os valores de suas variáveis para que ela seja verdadeira.\n\n### O que o critério não decide\n\nEle indica **a que** uma teoria se compromete, não **qual teoria** aceitar. Para isso Quine sugere razões como simplicidade e utilidade, como em ciência.\n\n### Objeção\n\nHá quem sustente que a paráfrase escolhe o resultado e que perguntas de existência não se esgotam na forma lógica das teorias.",
+        "concepts": [
+          {
+            "id": "concept.f09.compromisso-ontologico",
+            "term": "Compromisso ontológico",
+            "definitionMarkdown": "Entidades que os valores das variáveis de uma teoria precisam incluir."
+          },
+          {
+            "id": "concept.f09.paraphrase",
+            "term": "Paráfrase",
+            "definitionMarkdown": "Reescrita que evita compromisso aparente com um nome."
+          }
+        ],
+        "examplesMarkdown": "- «Há um número primo par»: quem afirma isso com os valores incluindo números compromete-se com números, salvo paráfrase.",
+        "reflectionQuestions": [
+          "Uma paráfrase bem-sucedida elimina a entidade?",
+          "Que entidades sua área de estudo exige?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.quine.what.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.russell.problemas.cap9",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.categorias.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m01.u03.01",
+            "promptMarkdown": "Qual é o critério de Quine?",
+            "answerHintMarkdown": "Ser é ser o valor de uma variável."
+          },
+          {
+            "id": "rp.f09.m01.u03.02",
+            "promptMarkdown": "O que o critério não decide?",
+            "answerHintMarkdown": "Qual teoria aceitar."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m01.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m01.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Quine: o que há",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia Sobre o que há inteiro.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.quine.what.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Parafrasear compromissos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escolha três afirmações de um texto e diga, para cada uma, com que entidades ele se compromete.\n- Tente uma paráfrase que reduza um compromisso.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.quine.what.integral",
+              "ref.russell.problemas.cap9"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.quine.what.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.categorias.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m01.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m01.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m01.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

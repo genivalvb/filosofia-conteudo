@@ -1,0 +1,900 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f09.m06",
+    "title": "Vacuidade (Madhyamaka) e metafísica daoísta",
+    "description": "Dependência sem essência, e haver e não haver.",
+    "sequence": 6,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f09.m06.u01",
+        "title": "Nāgārjuna: condições sem essência",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar o que é essência própria (svabhāva).",
+          "Reconstruir o exame das condições.",
+          "Distinguir a crítica da negação."
+        ],
+        "theoryMarkdown": "### O problema\n\nA tradição de Nāgārjuna (Madhyamaka, por volta do século II) pergunta se as coisas têm **essência própria** (*svabhāva*): um ser por si, independente de condições.\n\n### O capítulo 1\n\nO texto examina as formas de condição e recusa que o efeito surja **de si**, **de outro**, de ambos ou sem causa. Se o efeito estivesse já na condição, não surgiria; se fosse de todo alheio, qualquer coisa poderia produzi-lo.\n\n### Alcance\n\nA recusa é da **causalidade com essências**, não da experiência de que há dependência. A leitura de que Nāgārjuna nega tudo é contestada por muitos intérpretes.\n\n### Método\n\nO procedimento é mostrar que cada alternativa do adversário tem consequências que ele não aceita.",
+        "concepts": [
+          {
+            "id": "concept.f09.svabhava",
+            "term": "Essência própria (svabhāva)",
+            "definitionMarkdown": "Natureza independente de condições."
+          },
+          {
+            "id": "concept.f09.tetralema",
+            "term": "Tetralema",
+            "definitionMarkdown": "As quatro alternativas: de si, de outro, de ambos, sem causa."
+          }
+        ],
+        "examplesMarkdown": "- Se o broto já estivesse na semente, nada novo surgiria; se fosse inteiramente outro, a semente não importaria.",
+        "reflectionQuestions": [
+          "Uma coisa dependente pode ter essência?",
+          "Refutar quatro opções prova qual tese?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nagarjuna.mmk.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.fisica.2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.7",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.nagarjuna.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m06.u01.01",
+            "promptMarkdown": "Que é svabhāva?",
+            "answerHintMarkdown": "Essência própria, independente de condições."
+          },
+          {
+            "id": "rp.f09.m06.u01.02",
+            "promptMarkdown": "Quais as quatro origens recusadas?",
+            "answerHintMarkdown": "De si, de outro, de ambos, sem causa."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m06.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m06.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Nāgārjuna: condições sem essência",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 1 numa tradução comentada dos Versos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nagarjuna.mmk.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o exame",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o raciocínio por alternativas e diga o que o adversário deve aceitar em cada uma.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nagarjuna.mmk.1",
+              "ref.aristoteles.fisica.2",
+              "ref.hume.investigacao.7"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nagarjuna.mmk.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.nagarjuna.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m06.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m06.u02",
+        "title": "Vacuidade, originação dependente e duas verdades",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Relacionar vacuidade e originação dependente.",
+          "Explicar as duas verdades.",
+          "Responder à acusação de niilismo."
+        ],
+        "theoryMarkdown": "### A identificação\n\nNo capítulo 24, o texto liga a **originação dependente** à **vacuidade** e a chama também de designação dependente e caminho do meio. Ser vazio é ser dependente, não é não existir.\n\n### Duas verdades\n\nO capítulo distingue a verdade **convencional** e a **última**. Quem não percebe a distinção não compreende o ensino; sem apoiar-se na convencional, não se chega à última.\n\n### A objeção e a resposta\n\nO adversário diz: se tudo é vazio, não há nascimento, caminho nem ensino. A resposta inverte: justamente porque há dependência há mudança e caminho; com essências fixas, nada poderia transformar-se.\n\n### Cautela\n\nHá disputa entre escolas tibetanas e leitores modernos sobre como entender a verdade última.",
+        "concepts": [
+          {
+            "id": "concept.f09.sunyata",
+            "term": "Vacuidade (śūnyatā)",
+            "definitionMarkdown": "Ausência de essência própria."
+          },
+          {
+            "id": "concept.f09.duas-verdades",
+            "term": "Duas verdades",
+            "definitionMarkdown": "A verdade convencional e a última."
+          }
+        ],
+        "examplesMarkdown": "- A carroça é nomeada em dependência das partes: não é nada em si, e nem por isso nada faz.",
+        "reflectionQuestions": [
+          "Vacuidade é o mesmo que nada?",
+          "A doutrina se aplica a si mesma?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nagarjuna.mmk.24",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.nagarjuna.mmk.15",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.milindapanha.2-1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.nagarjuna.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m06.u02.01",
+            "promptMarkdown": "Vazio quer dizer o quê?",
+            "answerHintMarkdown": "Dependente, sem essência própria."
+          },
+          {
+            "id": "rp.f09.m06.u02.02",
+            "promptMarkdown": "As duas verdades?",
+            "answerHintMarkdown": "Convencional e última."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m06.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m06.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Vacuidade, originação dependente e duas verdades",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 24 e o capítulo 15.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nagarjuna.mmk.24"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u02.t02",
+            "type": "SUMMARY",
+            "title": "Reconstruir o diálogo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Resuma a objeção do adversário e a inversão feita na resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nagarjuna.mmk.24",
+              "ref.nagarjuna.mmk.15",
+              "ref.milindapanha.2-1-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nagarjuna.mmk.24"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.nagarjuna.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m06.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m06.u03",
+        "title": "Daodejing e Wang Bi: ser e não-ser",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Ler o par you e wu.",
+          "Explicar a leitura de Wang Bi.",
+          "Evitar projetar categorias alheias."
+        ],
+        "theoryMarkdown": "### O texto\n\nO *Daodejing* diz que o *dao* que pode ser dito não é o *dao* constante, e relaciona o **haver** (*you*) e o **não haver** (*wu*): as dez mil coisas nascem do haver, e o haver, do não haver (capítulo 40).\n\n### Wang Bi\n\nWang Bi (século III) interpreta o *wu* como a **base** de que as coisas dependem: o que dá função ao ter forma não é, ele mesmo, uma forma entre as coisas. No capítulo 11, o vazio do cubo da roda é o que a faz útil.\n\n### Cuidado\n\nTraduzir *wu* por «nada» ou «não-ser» pode importar o vocabulário grego. A comparação exige declarar onde os termos divergem.",
+        "concepts": [
+          {
+            "id": "concept.f09.you-wu",
+            "term": "You e wu",
+            "definitionMarkdown": "Haver e não haver; presença e ausência."
+          },
+          {
+            "id": "concept.f09.dao",
+            "term": "Dao",
+            "definitionMarkdown": "Caminho; o que, no texto, não cabe em definição fixa."
+          }
+        ],
+        "examplesMarkdown": "- O vaso é útil pelo vazio que guarda; a parede é o que o delimita.",
+        "reflectionQuestions": [
+          "O não haver é uma coisa?",
+          "Que se perde ao traduzir por «não-ser»?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.daodejing.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.wangbi.laozi.1-40",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.zhuangzi.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.daoismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m06.u03.01",
+            "promptMarkdown": "Capítulo 40?",
+            "answerHintMarkdown": "O haver nasce do não haver."
+          },
+          {
+            "id": "rp.f09.m06.u03.02",
+            "promptMarkdown": "Wang Bi lê wu como?",
+            "answerHintMarkdown": "Base de que as coisas dependem."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m06.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m06.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Daodejing e Wang Bi: ser e não-ser",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 1, 11 e 40 do Daodejing e o comentário de Wang Bi aos capítulos 1 e 40.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.daodejing.sel",
+              "ref.wangbi.laozi.1-40"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar vocabulários",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare «não haver» com o não-ser de um texto grego e diga onde a comparação falha.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.daodejing.sel",
+              "ref.wangbi.laozi.1-40",
+              "ref.zhuangzi.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.daodejing.sel",
+              "ref.wangbi.laozi.1-40"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.daoismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m06.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m06.u04",
+        "title": "Comparação: dependência e substância",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Comparar Aristóteles e Nāgārjuna sobre o que há de primário.",
+          "Explicitar o critério da comparação.",
+          "Avaliar o que cada posição pode responder."
+        ],
+        "theoryMarkdown": "### A pergunta comum\n\n**Há algo que exista por si e do qual o resto dependa?** Para Aristóteles nas *Categorias*, o indivíduo é o primário. Para o Madhyamaka, nada tem essência própria.\n\n### Onde a comparação é firme\n\nAmbos levam a sério a dependência: a qualidade depende da substância; para Nāgārjuna, tudo depende de condições.\n\n### Onde ela é frágil\n\nOs textos pertencem a projetos distintos: um quer classificar o que há; o outro, libertar da fixação. A «substância» aristotélica depende de causas sem deixar de ser primária no seu sentido; não é o mesmo que *svabhāva*.\n\n### Critério\n\nComparar pede dizer qual sentido de «independência» está em jogo: não depender de um sujeito, ou não depender de condições.",
+        "concepts": [
+          {
+            "id": "concept.f09.dependencia",
+            "term": "Dependência",
+            "definitionMarkdown": "Relação em que um não pode ser ou ser pensado sem outro."
+          },
+          {
+            "id": "concept.f09.independencia",
+            "term": "Independência",
+            "definitionMarkdown": "Ausência de um dado tipo de dependência."
+          }
+        ],
+        "examplesMarkdown": "- A árvore não está em outra coisa (categoria), mas depende de água e luz (condições).",
+        "reflectionQuestions": [
+          "A substância aristotélica é vazia no sentido budista?",
+          "Qual sentido de independência importa?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.categorias.5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.nagarjuna.mmk.15",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.nagarjuna.mmk.24",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.nagarjuna.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m06.u04.01",
+            "promptMarkdown": "Que é independência nas Categorias?",
+            "answerHintMarkdown": "Não ser dito de um sujeito nem estar em um."
+          },
+          {
+            "id": "rp.f09.m06.u04.02",
+            "promptMarkdown": "E no Madhyamaka?",
+            "answerHintMarkdown": "Seria não depender de condições."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m06.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m06.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Comparação: dependência e substância",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 5 das Categorias e o capítulo 15 dos Versos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5",
+              "ref.nagarjuna.mmk.15"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u04.t02",
+            "type": "COMPARISON",
+            "title": "Comparar por problema",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva a pergunta comum, o critério e o que cada posição responderia.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5",
+              "ref.nagarjuna.mmk.15",
+              "ref.nagarjuna.mmk.24"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.categorias.5",
+              "ref.nagarjuna.mmk.15"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.nagarjuna.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m06.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m06.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m06.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f09.m04",
+    "title": "Mente e corpo",
+    "description": "De Aristóteles e Descartes ao funcionalismo e ao problema da consciência.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f09.m04.u01",
+        "title": "Aristóteles: a alma como forma do corpo",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar o hilemorfismo aplicado à alma.",
+          "Contrastar com o dualismo.",
+          "Discutir a questão do intelecto."
+        ],
+        "theoryMarkdown": "### A definição\n\nNo livro II do *De anima*, a alma é a **primeira atualidade** (forma) de um corpo natural que tem vida em potência. Assim como não se pergunta se a cera e a figura são uma só coisa, não se deve separar alma e corpo como duas coisas acidentalmente juntas.\n\n### Capacidades\n\nNutrição, percepção e pensamento são capacidades organizadas em níveis; o vivente mais complexo tem as anteriores.\n\n### O intelecto\n\nAristóteles deixa aberta, em termos difíceis, a relação do intelecto com um órgão. Intérpretes antigos, árabes e latinos discordaram sobre se ele é separável.\n\n### Uma comparação útil\n\nA posição não é dualista, mas tampouco reduz a alma à matéria: a forma não é um pedaço de matéria.",
+        "concepts": [
+          {
+            "id": "concept.f09.hilemorfismo",
+            "term": "Hilemorfismo",
+            "definitionMarkdown": "Composição das coisas naturais por matéria e forma."
+          },
+          {
+            "id": "concept.f09.atualidade-primeira",
+            "term": "Atualidade primeira",
+            "definitionMarkdown": "A forma que torna um corpo apto a exercer funções vitais."
+          }
+        ],
+        "examplesMarkdown": "- Um olho que não vê por lesão está para o olho vivo como o machado sem fio para o que corta.",
+        "reflectionQuestions": [
+          "A alma poderia existir sem o corpo?",
+          "O que a forma explica que a matéria não explica?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.de-anima.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.avicena.nafs.1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.dualismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m04.u01.01",
+            "promptMarkdown": "Que é a alma, no De anima II?",
+            "answerHintMarkdown": "A forma ou primeira atualidade de um corpo vivo."
+          },
+          {
+            "id": "rp.f09.m04.u01.02",
+            "promptMarkdown": "É dualismo?",
+            "answerHintMarkdown": "Não: alma e corpo não são duas coisas justapostas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Aristóteles: a alma como forma do corpo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o livro II do De anima, capítulos 1 a 4.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.de-anima.2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u01.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Explicar com um exemplo novo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique matéria e forma a um artefato e a um vivente e marque a diferença.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.de-anima.2",
+              "ref.avicena.nafs.1-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.de-anima.2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.dualismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m04.u02",
+        "title": "Descartes, Elisabeth e Conway: o problema da interação",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Reconstruir o argumento da distinção real.",
+          "Apresentar a objeção de Elisabeth.",
+          "Comparar com o monismo de Conway."
+        ],
+        "theoryMarkdown": "### A distinção\n\nNa sexta meditação, Descartes argumenta que posso conceber clara e distintamente a mente sem extensão e o corpo sem pensamento; o que assim se concebe pode existir separado.\n\n### Elisabeth\n\nEm 1643, a princesa Elisabeth da Boêmia pergunta como algo sem extensão pode mover o corpo, se o movimento parece exigir contato ou extensão. A correspondência mostra uma objeção precisa, que Descartes responde com a ideia de uma noção primitiva de união.\n\n### Conway\n\nAnne Conway, em tratado publicado postumamente em 1690, recusa a separação radical: espírito e corpo seriam de uma mesma substância, diferindo em grau, o que evita a lacuna entre tipos opostos.\n\n### Debate\n\nA força do argumento cartesiano depende de a concebibilidade provar possibilidade.",
+        "concepts": [
+          {
+            "id": "concept.f09.distincao-real",
+            "term": "Distinção real",
+            "definitionMarkdown": "Entre coisas que podem existir separadas."
+          },
+          {
+            "id": "concept.f09.problema-interacao",
+            "term": "Problema da interação",
+            "definitionMarkdown": "Como mente imaterial e corpo se afetam."
+          }
+        ],
+        "examplesMarkdown": "- Quero mexer o braço, e ele se mexe: o que une as duas coisas?",
+        "reflectionQuestions": [
+          "Conceber separado garante poder existir separado?",
+          "O monismo de Conway resolve ou desloca o problema?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.descartes.meditacoes.m6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.elisabeth.correspondencia.1643",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.conway.principles.6-9",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.dualismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m04.u02.01",
+            "promptMarkdown": "Qual é a objeção de Elisabeth?",
+            "answerHintMarkdown": "Como o imaterial move o corpo sem extensão ou contato."
+          },
+          {
+            "id": "rp.f09.m04.u02.02",
+            "promptMarkdown": "Que propõe Conway?",
+            "answerHintMarkdown": "Espírito e corpo como graus de uma mesma substância."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Descartes, Elisabeth e Conway: o problema da interação",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a sexta meditação, as cartas de 1643 e o trecho de Conway.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.descartes.meditacoes.m6",
+              "ref.elisabeth.correspondencia.1643"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u02.t02",
+            "type": "DEBATE",
+            "title": "Debater a interação",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva a posição de Elisabeth, a resposta de Descartes e sua avaliação.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.descartes.meditacoes.m6",
+              "ref.elisabeth.correspondencia.1643",
+              "ref.conway.principles.6-9"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c07"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.descartes.meditacoes.m6",
+              "ref.elisabeth.correspondencia.1643"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.dualismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m04.u03",
+        "title": "Ryle e o funcionalismo",
+        "level": 3,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar o erro categorial.",
+          "Apresentar a tese da múltipla realização.",
+          "Avaliar o que o funcionalismo deixa de fora."
+        ],
+        "theoryMarkdown": "### Ryle\n\nEm *O conceito de mente*, Ryle ataca o que chama de dogma do **fantasma na máquina**. Procurar a mente como mais uma coisa ao lado do corpo seria um **erro categorial**, como visitar colégios e bibliotecas e perguntar onde fica «a universidade».\n\n### Funcionalismo\n\nPutnam (1967) propõe que estados como dor se individuam por seu **papel** (causas, efeitos e relações) e podem ser **realizados** por diferentes estruturas físicas. Isso dificulta identificar dor com um único processo cerebral.\n\n### Uma dificuldade\n\nPode haver um sistema com o papel adequado e sem experiência? A questão leva ao problema da consciência.",
+        "concepts": [
+          {
+            "id": "concept.f09.erro-categorial",
+            "term": "Erro categorial",
+            "definitionMarkdown": "Atribuir a algo um tipo lógico que não lhe cabe."
+          },
+          {
+            "id": "concept.f09.multipla-realizacao",
+            "term": "Múltipla realização",
+            "definitionMarkdown": "Um mesmo estado funcional pode ter bases físicas diferentes."
+          }
+        ],
+        "examplesMarkdown": "- Um visitante vê prédios e pergunta onde está a universidade: erra o tipo de coisa que procura.",
+        "reflectionQuestions": [
+          "O papel esgota o que é sentir dor?",
+          "Máquinas poderiam ter estados mentais?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.ryle.concept.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.putnam.predicates.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.descartes.meditacoes.m6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.dualismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m04.u03.01",
+            "promptMarkdown": "Que é erro categorial?",
+            "answerHintMarkdown": "Procurar algo como se fosse de outro tipo."
+          },
+          {
+            "id": "rp.f09.m04.u03.02",
+            "promptMarkdown": "Que é múltipla realização?",
+            "answerHintMarkdown": "Mesmo papel, bases físicas diferentes."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ryle e o funcionalismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 1 de Ryle e o artigo de Putnam.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ryle.concept.1",
+              "ref.putnam.predicates.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a múltipla realização",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule o argumento contra identificar dor com um processo cerebral específico.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ryle.concept.1",
+              "ref.putnam.predicates.integral",
+              "ref.descartes.meditacoes.m6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ryle.concept.1",
+              "ref.putnam.predicates.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.dualismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m04.u04",
+        "title": "Consciência: Nagel e Jackson",
+        "level": 3,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Explicar o caráter subjetivo da experiência.",
+          "Reconstruir o argumento de Mary.",
+          "Escrever um ensaio com objeção."
+        ],
+        "theoryMarkdown": "### Nagel\n\nEm 1974, Nagel argumenta que há consciência quando há **algo que é como ser** aquele organismo. Saber muito sobre a ecolocalização do morcego não nos daria o ponto de vista dele; uma explicação física deixaria, por ora, esse caráter de fora.\n\n### Jackson\n\nEm 1982, Jackson imagina Mary, que sabe tudo o que a ciência física diz sobre a cor, mas viveu num quarto preto e branco. Ao ver o vermelho, parece aprender algo. Logo, concluía ele então, há fatos além dos físicos. Jackson depois **mudou de posição**.\n\n### Réplicas\n\nAlguns dizem que Mary ganha uma **habilidade** (imaginar, reconhecer), não um fato novo; outros, que conhece o mesmo fato sob um modo novo.",
+        "concepts": [
+          {
+            "id": "concept.f09.carater-subjetivo",
+            "term": "Caráter subjetivo",
+            "definitionMarkdown": "O que é, para o sujeito, ter a experiência."
+          },
+          {
+            "id": "concept.f09.qualia",
+            "term": "Qualia",
+            "definitionMarkdown": "Aspectos qualitativos da experiência."
+          }
+        ],
+        "examplesMarkdown": "- Quem nunca provou café pode saber tudo sobre ele e ainda não saber que gosto tem.",
+        "reflectionQuestions": [
+          "Há um saber que só a experiência dá?",
+          "Se é habilidade, o argumento falha?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nagel.bat.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.jackson.qualia.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ryle.concept.1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.consciencia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m04.u04.01",
+            "promptMarkdown": "Que argumenta Nagel?",
+            "answerHintMarkdown": "Há algo que é como ser um sujeito, que a explicação objetiva não capta."
+          },
+          {
+            "id": "rp.f09.m04.u04.02",
+            "promptMarkdown": "Quem é Mary?",
+            "answerHintMarkdown": "Cientista da cor que nunca viu o vermelho."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m04.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m04.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Consciência: Nagel e Jackson",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Nagel e o de Jackson.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nagel.bat.integral",
+              "ref.jackson.qualia.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u04.t02",
+            "type": "ESSAY",
+            "title": "Ensaio sobre Mary",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva um ensaio de 700 a 1.000 palavras: o que Mary aprende ao ver o vermelho?\n- Inclua uma objeção forte e sua resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 150,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nagel.bat.integral",
+              "ref.jackson.qualia.integral",
+              "ref.ryle.concept.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nagel.bat.integral",
+              "ref.jackson.qualia.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.consciencia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m04.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f09.m04.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m04.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

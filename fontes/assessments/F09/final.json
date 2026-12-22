@@ -1,0 +1,791 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f09",
+  "assessments": [
+    {
+      "id": "asmt.f09.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f09"
+      },
+      "title": "Avaliação final — Metafísica",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva as respostas discursivas; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A substância primeira, nas *Categorias*, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a matéria"
+            },
+            {
+              "id": "b",
+              "text": "a qualidade"
+            },
+            {
+              "id": "c",
+              "text": "o indivíduo"
+            },
+            {
+              "id": "d",
+              "text": "a espécie"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Não é dita de um sujeito nem está em um.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A distinção de Avicena separa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que algo é de que algo é"
+            },
+            {
+              "id": "b",
+              "text": "alma e corpo"
+            },
+            {
+              "id": "c",
+              "text": "matéria e forma"
+            },
+            {
+              "id": "d",
+              "text": "ato e potência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a distinção entre essência e existência.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O critério de Quine trata do:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sentido das emoções"
+            },
+            {
+              "id": "b",
+              "text": "método de tradução radical"
+            },
+            {
+              "id": "c",
+              "text": "compromisso ontológico de uma teoria"
+            },
+            {
+              "id": "d",
+              "text": "valor moral de uma ação"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Refere-se aos valores das variáveis.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento da semelhança de Russell pretende mostrar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que só há nomes"
+            },
+            {
+              "id": "b",
+              "text": "que a ciência dispensa relações"
+            },
+            {
+              "id": "c",
+              "text": "que evitar universais pode exigir um"
+            },
+            {
+              "id": "d",
+              "text": "que não há semelhanças no mundo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A semelhança teria de ser um universal.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Ockham, o universal é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um número"
+            },
+            {
+              "id": "b",
+              "text": "um sinal predicável de muitos"
+            },
+            {
+              "id": "c",
+              "text": "uma coisa separada"
+            },
+            {
+              "id": "d",
+              "text": "a matéria comum"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Só há singulares fora dos sinais.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Anscombe sustenta que causar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é ilusão do hábito"
+            },
+            {
+              "id": "b",
+              "text": "exige vontade divina"
+            },
+            {
+              "id": "c",
+              "text": "é sempre seguir uma lei"
+            },
+            {
+              "id": "d",
+              "text": "não é o mesmo que determinar"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Há causas reconhecidas sem garantia do efeito.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "McTaggart conclui que o tempo é irreal porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a série A, exigida pela mudança, seria contraditória"
+            },
+            {
+              "id": "b",
+              "text": "não existe a série B"
+            },
+            {
+              "id": "c",
+              "text": "o espaço é absoluto"
+            },
+            {
+              "id": "d",
+              "text": "o passado não é lembrado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A contradição está em atribuir as três propriedades.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção de Reid ao critério da memória explora:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a falta de um corpo"
+            },
+            {
+              "id": "b",
+              "text": "a falta de transitividade"
+            },
+            {
+              "id": "c",
+              "text": "a existência de almas"
+            },
+            {
+              "id": "d",
+              "text": "a força da imaginação"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Identidade é transitiva; a lembrança direta não.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *De anima* II, a alma é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma ideia sem função"
+            },
+            {
+              "id": "b",
+              "text": "um ser separado preso ao corpo"
+            },
+            {
+              "id": "c",
+              "text": "o cérebro"
+            },
+            {
+              "id": "d",
+              "text": "a forma de um corpo vivo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a primeira atualidade do corpo com vida em potência.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção de Elisabeth é sobre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o tempo da criação"
+            },
+            {
+              "id": "b",
+              "text": "a existência de Deus"
+            },
+            {
+              "id": "c",
+              "text": "o valor da memória"
+            },
+            {
+              "id": "d",
+              "text": "como o imaterial move o corpo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Mover pediria contato ou extensão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A múltipla realização dificulta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "explicar qualquer comportamento"
+            },
+            {
+              "id": "b",
+              "text": "identificar um estado mental com um único processo físico"
+            },
+            {
+              "id": "c",
+              "text": "usar psicologia"
+            },
+            {
+              "id": "d",
+              "text": "falar de dor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Várias estruturas podem exercer o mesmo papel.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A réplica da habilidade ao caso de Mary diz que ela:",
+          "options": [
+            {
+              "id": "a",
+              "text": "esquece a ciência"
+            },
+            {
+              "id": "b",
+              "text": "aprende um fato não físico"
+            },
+            {
+              "id": "c",
+              "text": "não aprende nada"
+            },
+            {
+              "id": "d",
+              "text": "ganha um saber-como"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ela adquire capacidades, não fatos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento da consequência conclui que, dado o determinismo,",
+          "options": [
+            {
+              "id": "a",
+              "text": "ninguém pensa"
+            },
+            {
+              "id": "b",
+              "text": "não há passado"
+            },
+            {
+              "id": "c",
+              "text": "toda escolha é acaso"
+            },
+            {
+              "id": "d",
+              "text": "nossos atos não dependem de nós"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O passado e as leis não dependem de nós.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso de Black visa mostrar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "mente sem corpo"
+            },
+            {
+              "id": "b",
+              "text": "responsabilidade sem alternativas"
+            },
+            {
+              "id": "c",
+              "text": "liberdade sem agente"
+            },
+            {
+              "id": "d",
+              "text": "ações sem causa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Jones age por si sem poder agir de outro modo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Strawson, as atitudes reativas respondem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "à vontade dos outros para conosco"
+            },
+            {
+              "id": "b",
+              "text": "às leis da física"
+            },
+            {
+              "id": "c",
+              "text": "à posição social"
+            },
+            {
+              "id": "d",
+              "text": "à tradição religiosa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Importa a boa ou má vontade manifestada.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A existência precede a essência significa que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só o presente existe"
+            },
+            {
+              "id": "b",
+              "text": "não há natureza dada que decida o que somos"
+            },
+            {
+              "id": "c",
+              "text": "a matéria veio antes"
+            },
+            {
+              "id": "d",
+              "text": "há essências eternas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Primeiro existimos, depois nos definimos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Madhyamaka, ser vazio é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não ter essência própria"
+            },
+            {
+              "id": "b",
+              "text": "ser ilusão total"
+            },
+            {
+              "id": "c",
+              "text": "ser uma substância"
+            },
+            {
+              "id": "d",
+              "text": "não existir de modo algum"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Vacuidade é dependência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O capítulo 40 do *Daodejing* afirma que o haver:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nasce do não haver"
+            },
+            {
+              "id": "b",
+              "text": "é eterno"
+            },
+            {
+              "id": "c",
+              "text": "é a única verdade"
+            },
+            {
+              "id": "d",
+              "text": "depende de um criador"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A sequência vai das coisas ao haver e ao não haver.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar tradições exige:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um vencedor prévio"
+            },
+            {
+              "id": "b",
+              "text": "mesma época"
+            },
+            {
+              "id": "c",
+              "text": "mesma língua"
+            },
+            {
+              "id": "d",
+              "text": "pergunta comum e critério declarado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o que torna a comparação contestável.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em um ensaio de metafísica, avalia-se sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a qualidade das razões"
+            },
+            {
+              "id": "b",
+              "text": "o número de citações"
+            },
+            {
+              "id": "c",
+              "text": "a posição adotada"
+            },
+            {
+              "id": "d",
+              "text": "o acordo com o consenso"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A rubrica julga raciocínios, não posições.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha um problema da disciplina. Defenda uma tese, reconstrua a melhor objeção e responda a ela.",
+          "expectedPoints": [
+            "Tese clara.",
+            "Argumento explícito.",
+            "Objeção forte.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.final.022",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare uma posição europeia e uma não europeia sobre dependência, causa ou ser, com critério e limites declarados.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade às duas.",
+            "Critério.",
+            "Limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

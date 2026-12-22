@@ -1,0 +1,880 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f09.m03",
+    "title": "Causalidade, tempo e identidade pessoal",
+    "description": "Causa e necessidade, a realidade do tempo e a persistência das pessoas.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f09.m03.u01",
+        "title": "Causalidade: Hume e Anscombe",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Reconstruir a análise humeana da conexão necessária.",
+          "Apresentar a crítica de Anscombe.",
+          "Avaliar o que a regularidade explica."
+        ],
+        "theoryMarkdown": "### Hume\n\nNa seção VII da primeira *Investigação*, Hume procura a origem da ideia de **conexão necessária**. Nos casos isolados vemos um evento seguir outro, mas nenhuma força que os ligue. A repetição produz um **hábito** de esperar o efeito, e desse sentimento vem a ideia. Há debate sobre se Hume nega a necessidade nas coisas ou só o que podemos conhecer dela.\n\n### Anscombe\n\nEm *Causalidade e determinação*, Anscombe recusa que causar seja o mesmo que determinar. Causar é **derivar de**, e posso reconhecer causas (empurrar, cortar, molhar) sem uma lei que garanta o efeito. O caso do contágio é o exemplo usado: sei que alguém pegou a doença de outro, sem que o contato fosse suficiente.\n\n### O que está em disputa\n\nPara um, causação se liga à regularidade; para a outra, há causação singular sem necessidade.",
+        "concepts": [
+          {
+            "id": "concept.f09.conexao-necessaria",
+            "term": "Conexão necessária",
+            "definitionMarkdown": "Ligação que faria o efeito não poder deixar de seguir-se."
+          },
+          {
+            "id": "concept.f09.causacao-singular",
+            "term": "Causação singular",
+            "definitionMarkdown": "Relação causal num caso particular, sem exigir lei."
+          }
+        ],
+        "examplesMarkdown": "- Vejo a bola branca bater na vermelha e esta se mover; não vejo, além disso, uma «força» ligando as duas.",
+        "reflectionQuestions": [
+          "Uma causa precisa produzir sempre o mesmo efeito?",
+          "Que mudaria se não houvesse necessidade nas coisas?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.investigacao.7",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.anscombe.causality.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.crp.analogia",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.causalidade.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m03.u01.01",
+            "promptMarkdown": "De onde vem, para Hume, a ideia de necessidade?",
+            "answerHintMarkdown": "Do hábito de esperar o efeito."
+          },
+          {
+            "id": "rp.f09.m03.u01.02",
+            "promptMarkdown": "O que Anscombe recusa?",
+            "answerHintMarkdown": "Que causar seja determinar."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Causalidade: Hume e Anscombe",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a seção VII da Investigação e a conferência de Anscombe.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.investigacao.7",
+              "ref.anscombe.causality.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u01.t02",
+            "type": "COMPARISON",
+            "title": "Comparar duas concepções",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare regularidade e causação singular a partir do exemplo do contágio.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.7",
+              "ref.anscombe.causality.integral",
+              "ref.kant.crp.analogia"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.investigacao.7",
+              "ref.anscombe.causality.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.causalidade.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m03.u02",
+        "title": "Tempo: McTaggart",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Distinguir as séries A e B.",
+          "Reconstruir o argumento da irrealidade.",
+          "Avaliar onde ele pode falhar."
+        ],
+        "theoryMarkdown": "### Duas maneiras de ordenar\n\nMcTaggart distingue a **série A** (passado, presente, futuro) da **série B** (antes de, depois de). Na série B, as relações não mudam; na série A, um evento passa de futuro a presente e a passado.\n\n### O argumento\n\n1. O tempo exige mudança.\n2. A mudança exige a série A.\n3. A série A é contraditória, porque cada evento teria as três propriedades, incompatíveis entre si.\n4. Logo, o tempo não é real.\n\nA resposta comum, de que um evento não tem essas propriedades **ao mesmo tempo**, é prevista por McTaggart: para dizer «em tempos diferentes» usamos de novo a série A, o que ele considera um regresso vicioso.\n\n### Depois\n\nTeorias posteriores aceitam uma série B sem A, ou defendem o presente como o único real.",
+        "concepts": [
+          {
+            "id": "concept.f09.serie-a",
+            "term": "Série A",
+            "definitionMarkdown": "Ordem por passado, presente e futuro."
+          },
+          {
+            "id": "concept.f09.serie-b",
+            "term": "Série B",
+            "definitionMarkdown": "Ordem por relações de anterioridade e posterioridade."
+          }
+        ],
+        "examplesMarkdown": "- «A batalha é passada» (série A) e «a batalha é anterior ao tratado» (série B) dizem coisas diferentes.",
+        "reflectionQuestions": [
+          "A mudança precisa de passado, presente e futuro?",
+          "O regresso é vicioso ou inofensivo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mctaggart.unreality.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.fisica.2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.tempo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m03.u02.01",
+            "promptMarkdown": "Série A e série B?",
+            "answerHintMarkdown": "Passado-presente-futuro; antes-depois."
+          },
+          {
+            "id": "rp.f09.m03.u02.02",
+            "promptMarkdown": "Que conclui McTaggart?",
+            "answerHintMarkdown": "Que o tempo não é real."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Tempo: McTaggart",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de McTaggart.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mctaggart.unreality.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Analisar o argumento",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Numere as premissas e marque a que você rejeitaria.\n- Explique o que se segue se a rejeitar.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mctaggart.unreality.integral",
+              "ref.aristoteles.fisica.2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mctaggart.unreality.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.tempo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m03.u03",
+        "title": "Identidade pessoal: Locke e Hume",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar o critério da memória.",
+          "Apresentar objeções clássicas.",
+          "Comparar com a teoria do feixe."
+        ],
+        "theoryMarkdown": "### Locke\n\nNo capítulo 27 do livro II do *Ensaio*, Locke distingue o **mesmo homem** (o mesmo organismo) da **mesma pessoa**, que é o ser que se reconhece a si, pela **consciência**, em tempos e lugares diferentes. A memória é o meio habitual desse reconhecimento.\n\n### Objeções\n\nSe a pessoa adulta não se lembra da infância, deixa de ser quem foi aquela criança? E se o velho general lembra o jovem oficial, que lembrava a criança, mas não lembra a criança, há contradição na transitividade (objeção ligada a Reid).\n\n### Hume\n\nNo *Tratado* (I.4.6), Hume afirma que, ao olhar para dentro, encontra percepções e nunca um eu simples; o eu seria um feixe unido por semelhança e causalidade.",
+        "concepts": [
+          {
+            "id": "concept.f09.criterio-memoria",
+            "term": "Critério da memória",
+            "definitionMarkdown": "Continuidade de consciência como base da identidade pessoal."
+          },
+          {
+            "id": "concept.f09.feixe",
+            "term": "Feixe de percepções",
+            "definitionMarkdown": "Concepção do eu como conjunto de percepções ligadas."
+          }
+        ],
+        "examplesMarkdown": "- O homem que acorda sem lembrança do crime: é a mesma pessoa? Depende do critério adotado.",
+        "reflectionQuestions": [
+          "A responsabilidade moral pede memória?",
+          "Um eu pode ser real sem ser simples?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.locke.ensaio.2-27",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.tratado.1-4-6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.identidade.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m03.u03.01",
+            "promptMarkdown": "Mesmo homem e mesma pessoa?",
+            "answerHintMarkdown": "Organismo versus consciência de si."
+          },
+          {
+            "id": "rp.f09.m03.u03.02",
+            "promptMarkdown": "Objeção de Reid?",
+            "answerHintMarkdown": "A memória não é transitiva."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Identidade pessoal: Locke e Hume",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo II.27 do Ensaio.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.locke.ensaio.2-27"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u03.t02",
+            "type": "REFLECTION",
+            "title": "Testar o critério",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique o critério de Locke a um caso de amnésia.\n- Diga se o resultado é aceitável.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.locke.ensaio.2-27",
+              "ref.hume.tratado.1-4-6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.locke.ensaio.2-27"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.identidade.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m03.u04",
+        "title": "Parfit: importa a identidade?",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Apresentar o caso da duplicação.",
+          "Explicar por que a identidade pode não ser o que importa.",
+          "Avaliar a resistência à tese."
+        ],
+        "theoryMarkdown": "### Casos\n\nEm *Razões e pessoas*, parte III, Parfit imagina um transportador que destrói um corpo e o recria em outro planeta, e uma versão em que surgem **duas** réplicas psicologicamente contínuas.\n\n### O argumento\n\nAmbas não podem ser idênticas a mim, pois são distintas entre si, e não há razão para preferir uma. Ainda assim, o que me importava na sobrevivência, a continuidade e a ligação psicológica, parece presente. Parfit conclui que **a identidade não é o que importa**.\n\n### Reação\n\nMuitos resistem: a minha vida futura deveria ser **minha**, e não de uma continuidade qualquer. A tese é debatida.\n\n### Comparação\n\nHá afinidades, notadas pelo próprio autor, com a análise budista do eu; afinidade não é identidade de doutrinas.",
+        "concepts": [
+          {
+            "id": "concept.f09.continuidade-psicologica",
+            "term": "Continuidade psicológica",
+            "definitionMarkdown": "Cadeias de memória, intenção e caráter que ligam fases de uma vida."
+          },
+          {
+            "id": "concept.f09.fissao",
+            "term": "Fissão",
+            "definitionMarkdown": "Caso em que uma pessoa teria dois sucessores."
+          }
+        ],
+        "examplesMarkdown": "- Duas réplicas lembram minha infância; nenhuma é «a» original.",
+        "reflectionQuestions": [
+          "O que você quer preservar ao querer sobreviver?",
+          "A fissão refuta o critério psicológico?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.parfit.reasons.3-12",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.milindapanha.2-1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.identidade.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m03.u04.01",
+            "promptMarkdown": "Que conclui Parfit da fissão?",
+            "answerHintMarkdown": "A identidade não é o que importa."
+          },
+          {
+            "id": "rp.f09.m03.u04.02",
+            "promptMarkdown": "O que importaria?",
+            "answerHintMarkdown": "Continuidade e conexão psicológicas."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m03.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m03.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Parfit: importa a identidade?",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 10 a 12 da parte III de Razões e pessoas.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.parfit.reasons.3-12"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u04.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir o dilema",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Liste as três opções sobre quem sobrevive e o custo de cada uma.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.parfit.reasons.3-12",
+              "ref.milindapanha.2-1-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.parfit.reasons.3-12"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.identidade.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m03.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m03.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m03.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

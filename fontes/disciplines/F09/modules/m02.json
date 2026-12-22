@@ -1,0 +1,663 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f09.m02",
+    "title": "Universais e particulares",
+    "description": "O problema do que é comum a muitos: Boécio, Ockham, Russell e Armstrong.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f09.m02.u01",
+        "title": "Universais: a pergunta de Porfírio e Boécio",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Formular o problema dos universais.",
+          "Distinguir as três perguntas de Porfírio.",
+          "Explicar a solução de Boécio em linhas gerais."
+        ],
+        "theoryMarkdown": "### O problema\n\nVárias coisas são vermelhas. O que há de comum entre elas: uma coisa única (o universal) presente em muitas, um conceito na mente, ou só uma palavra?\n\n### Porfírio e Boécio\n\nNa introdução às *Categorias*, Porfírio deixa sem resposta três perguntas sobre gêneros e espécies: se existem por si ou só no pensamento; se, existindo, são corpóreos ou incorpóreos; e se estão separados das coisas sensíveis ou nelas. O comentário de Boécio propõe que o intelecto pode considerar separadamente o que existe nas coisas de modo inseparável.\n\n### Três famílias\n\n- **Realismo**: há universais reais.\n- **Conceitualismo**: o universal é um conceito.\n- **Nominalismo**: só há particulares, e o geral está nos nomes ou nas semelhanças.",
+        "concepts": [
+          {
+            "id": "concept.f09.universal",
+            "term": "Universal",
+            "definitionMarkdown": "O que se predica de muitos."
+          },
+          {
+            "id": "concept.f09.abstracao",
+            "term": "Abstração",
+            "definitionMarkdown": "Considerar separadamente o que existe junto."
+          }
+        ],
+        "examplesMarkdown": "- Duas maçãs vermelhas: há uma vermelhidão em ambas, ou duas vermelhidões semelhantes?",
+        "reflectionQuestions": [
+          "A semelhança precisa de um universal para ser explicada?",
+          "O que Porfírio ganha ao não responder?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.boecio.isagoge.1-10",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.categorias.5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.universais.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m02.u01.01",
+            "promptMarkdown": "O que é um universal?",
+            "answerHintMarkdown": "O que se predica de muitos."
+          },
+          {
+            "id": "rp.f09.m02.u01.02",
+            "promptMarkdown": "Três respostas clássicas?",
+            "answerHintMarkdown": "Realismo, conceitualismo e nominalismo."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Universais: a pergunta de Porfírio e Boécio",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o trecho do comentário de Boécio à Isagoge sobre as três perguntas.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.boecio.isagoge.1-10"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u01.t02",
+            "type": "SUMMARY",
+            "title": "Mapear posições",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva as três perguntas e a resposta de Boécio.\n- Dê um argumento a favor e um contra cada família.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.boecio.isagoge.1-10",
+              "ref.aristoteles.categorias.5"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c04",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.boecio.isagoge.1-10"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.universais.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m02.u02",
+        "title": "Ockham: o universal como sinal",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar a tese de que o universal é um sinal.",
+          "Distinguir sinal mental e palavra falada.",
+          "Avaliar a economia como argumento."
+        ],
+        "theoryMarkdown": "### A tese\n\nPara Guilherme de Ockham, fora da mente só existem coisas **singulares**. O universal é um **sinal** que pode ser predicado de muitos: antes de tudo um conceito mental, secundariamente a palavra falada ou escrita que o expressa.\n\n### Por que não um universal nas coisas\n\nSe uma mesma natureza estivesse inteira em muitos indivíduos, destruir um deles destruiria o que está nos outros, ou a natureza teria de ser numericamente múltipla. Ockham conclui que não há tal entidade.\n\n### Economia\n\nA regra de não multiplicar entidades sem necessidade é frequentemente chamada «navalha de Ockham». A formulação popular com essas palavras não aparece literalmente nos textos dele.\n\n### Objeção\n\nSe não há natureza comum, o que justifica que o conceito se aplique a estes indivíduos e não a outros?",
+        "concepts": [
+          {
+            "id": "concept.f09.sinal",
+            "term": "Sinal (signum)",
+            "definitionMarkdown": "O que representa e pode ocupar o lugar de coisas numa proposição."
+          },
+          {
+            "id": "concept.f09.navalha",
+            "term": "Navalha",
+            "definitionMarkdown": "Regra de não multiplicar entidades sem necessidade."
+          }
+        ],
+        "examplesMarkdown": "- O conceito «cavalo» se predica de muitos cavalos sem que haja um cavalo-em-geral.",
+        "reflectionQuestions": [
+          "Basta a semelhança dos indivíduos para fundar o conceito?",
+          "Quando uma entidade a mais é necessária?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.ockham.summa.1-14",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ockham.summa.1-63",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.boecio.isagoge.1-10",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.universais.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m02.u02.01",
+            "promptMarkdown": "Onde há universais, para Ockham?",
+            "answerHintMarkdown": "Só na mente e nos sinais."
+          },
+          {
+            "id": "rp.f09.m02.u02.02",
+            "promptMarkdown": "Que é um universal?",
+            "answerHintMarkdown": "Um sinal predicável de muitos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ockham: o universal como sinal",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 14 da primeira parte da Suma de lógica.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.ockham.summa.1-14"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u02.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir a redução ao absurdo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Formule o argumento contra o universal nas coisas como redução ao absurdo.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ockham.summa.1-14",
+              "ref.ockham.summa.1-63",
+              "ref.boecio.isagoge.1-10"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.ockham.summa.1-14"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.universais.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f09.m02.u03",
+        "title": "Russell e Armstrong: realismo sobre universais",
+        "level": 2,
+        "estimatedMinutes": 350,
+        "learningObjectives": [
+          "Explicar o argumento da relação.",
+          "Distinguir universais imanentes e transcendentes.",
+          "Comparar com o nominalismo."
+        ],
+        "theoryMarkdown": "### Russell\n\nNo capítulo 9 de *Os problemas da filosofia*, Russell defende universais como qualidades e **relações**. Se tentarmos explicar a brancura pela semelhança com um particular branco, a própria **semelhança** terá de ser um universal.\n\n### Armstrong\n\nDavid Armstrong, contemporâneo, propõe um realismo **imanente**: os universais existem só quando instanciados, nas coisas, e quais há é questão que a ciência ajuda a responder, não a gramática.\n\n### O contraste\n\n- Russell admite universais que não estão em nenhum lugar ou tempo.\n- Armstrong recusa universais não instanciados.\n\n### Alcance\n\nO realismo explica a semelhança e as leis; o custo é admitir entidades de um tipo especial.",
+        "concepts": [
+          {
+            "id": "concept.f09.realismo-imanente",
+            "term": "Realismo imanente",
+            "definitionMarkdown": "Universais só existem instanciados nas coisas."
+          },
+          {
+            "id": "concept.f09.instanciacao",
+            "term": "Instanciação",
+            "definitionMarkdown": "A relação entre um particular e o universal que ele tem."
+          }
+        ],
+        "examplesMarkdown": "- «A está ao norte de B» envolve uma relação que não é A, nem B.",
+        "reflectionQuestions": [
+          "A semelhança pode ser primitiva sem ser universal?",
+          "Um universal nunca instanciado é concebível?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.russell.problemas.cap9",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.armstrong.universals.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.universais.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f09.m02.u03.01",
+            "promptMarkdown": "Qual é o argumento de Russell?",
+            "answerHintMarkdown": "A semelhança usada para evitar universais é ela mesma um universal."
+          },
+          {
+            "id": "rp.f09.m02.u03.02",
+            "promptMarkdown": "Realismo imanente?",
+            "answerHintMarkdown": "Universais só quando instanciados."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f09.m02.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f09.m02.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Russell e Armstrong: realismo sobre universais",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 9 de Os problemas da filosofia e os capítulos 1 e 2 de Armstrong.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.russell.problemas.cap9"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar realismos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare Russell e Armstrong sobre universais não instanciados.\n- Diga o que cada um ganha.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.russell.problemas.cap9",
+              "ref.armstrong.universals.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.russell.problemas.cap9"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.universais.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f09.m02.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f09.m02.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f09.m02.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

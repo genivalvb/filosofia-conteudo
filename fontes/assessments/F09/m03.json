@@ -1,0 +1,810 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f09",
+  "assessments": [
+    {
+      "id": "asmt.f09.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m03.u01"
+      },
+      "title": "Avaliação — Causalidade: Hume e Anscombe",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Hume, a ideia de conexão necessária nasce:",
+          "options": [
+            {
+              "id": "a",
+              "text": "do hábito formado pela repetição"
+            },
+            {
+              "id": "b",
+              "text": "de uma demonstração matemática"
+            },
+            {
+              "id": "c",
+              "text": "da observação direta de uma força"
+            },
+            {
+              "id": "d",
+              "text": "de um conceito anterior à experiência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Nada no caso isolado mostra ligação; a repetição gera a expectativa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Anscombe distingue causar de determinar porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "todo efeito é completamente aleatório"
+            },
+            {
+              "id": "b",
+              "text": "só as leis universais podem causar"
+            },
+            {
+              "id": "c",
+              "text": "há causas sem garantia do efeito"
+            },
+            {
+              "id": "d",
+              "text": "nenhum evento tem causa conhecida"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Posso saber que algo causou sem que o resultado fosse inevitável.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do contágio mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a causa precede sempre por muito tempo"
+            },
+            {
+              "id": "b",
+              "text": "só há causa quando há lei universal"
+            },
+            {
+              "id": "c",
+              "text": "sei a origem sem haver condição suficiente"
+            },
+            {
+              "id": "d",
+              "text": "todo contato produz sempre a doença"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A transmissão é causal mesmo sem ser necessária.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há debate sobre se Hume nega a necessidade nas coisas ou apenas o nosso conhecimento dela.",
+          "answerKey": true,
+          "explanationMarkdown": "Intérpretes divergem entre leituras céticas e realistas.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma crítica à posição regularista é que ela:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não distingue causa de mera sucessão regular"
+            },
+            {
+              "id": "b",
+              "text": "exige observar forças ocultas em cada caso"
+            },
+            {
+              "id": "c",
+              "text": "faz toda causa depender de uma mente divina"
+            },
+            {
+              "id": "d",
+              "text": "recusa qualquer uso da indução na ciência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Regularidades podem ocorrer sem que um evento produza o outro.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Há causação sem necessidade? Argumente com um exemplo seu e responda a uma objeção.",
+          "expectedPoints": [
+            "Tese.",
+            "Exemplo pertinente.",
+            "Objeção respondida."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m03.u02"
+      },
+      "title": "Avaliação — Tempo: McTaggart",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A série B ordena os eventos por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "distância entre lugares"
+            },
+            {
+              "id": "b",
+              "text": "causa e efeito necessários"
+            },
+            {
+              "id": "c",
+              "text": "passado, presente e futuro"
+            },
+            {
+              "id": "d",
+              "text": "anterioridade e posterioridade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "As relações B não mudam com o passar do tempo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "McTaggart sustenta que a mudança exige:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a série A"
+            },
+            {
+              "id": "b",
+              "text": "a série B sozinha"
+            },
+            {
+              "id": "c",
+              "text": "um espaço absoluto"
+            },
+            {
+              "id": "d",
+              "text": "uma lei causal"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sem passado, presente e futuro, nada passaria.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A contradição apontada na série A é que cada evento:",
+          "options": [
+            {
+              "id": "a",
+              "text": "teria propriedades incompatíveis"
+            },
+            {
+              "id": "b",
+              "text": "seria simultâneo a todos"
+            },
+            {
+              "id": "c",
+              "text": "precederia sempre a si mesmo"
+            },
+            {
+              "id": "d",
+              "text": "não poderia ser lembrado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ser passado, presente e futuro se excluem.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "McTaggart ignora a réplica de que o evento tem as propriedades em tempos diferentes.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele a prevê e sustenta que leva a um regresso vicioso.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma saída para evitar a conclusão é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar que a mudança exija a série A"
+            },
+            {
+              "id": "b",
+              "text": "recusar toda definição de evento"
+            },
+            {
+              "id": "c",
+              "text": "aceitar as três propriedades simultâneas"
+            },
+            {
+              "id": "d",
+              "text": "negar que haja relações de antes e depois"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sem a premissa 2, o argumento não conclui.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha uma premissa do argumento e defenda sua rejeição ou sua aceitação.",
+          "expectedPoints": [
+            "Premissa identificada.",
+            "Razão.",
+            "Consequência."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m03.u03"
+      },
+      "title": "Avaliação — Identidade pessoal: Locke e Hume",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Locke, a identidade da pessoa repousa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "na mesma alma imaterial sempre"
+            },
+            {
+              "id": "b",
+              "text": "no nome que os outros usam"
+            },
+            {
+              "id": "c",
+              "text": "na mesma matéria do corpo"
+            },
+            {
+              "id": "d",
+              "text": "na continuidade da consciência"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Locke separa pessoa, homem e substância.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção do general e da criança mostra que o critério:",
+          "options": [
+            {
+              "id": "a",
+              "text": "torna impossível qualquer lembrança"
+            },
+            {
+              "id": "b",
+              "text": "exige que ninguém esqueça coisa alguma"
+            },
+            {
+              "id": "c",
+              "text": "não preserva a transitividade da identidade"
+            },
+            {
+              "id": "d",
+              "text": "é idêntico à teoria do feixe de Hume"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Identidade é transitiva; a memória direta não.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Hume, ao introspectar, afirma encontrar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um eu indivisível e permanente"
+            },
+            {
+              "id": "b",
+              "text": "percepções e não um eu simples"
+            },
+            {
+              "id": "c",
+              "text": "a mesma alma em todos os momentos"
+            },
+            {
+              "id": "d",
+              "text": "apenas sensações do mundo externo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A ideia de eu não vem de uma impressão única.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Locke, «mesmo homem» e «mesma pessoa» são noções idênticas.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele as distingue expressamente.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma dificuldade para o critério de Locke em tribunais é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ninguém pode provar que um corpo existe"
+            },
+            {
+              "id": "b",
+              "text": "a lei proíbe o uso da memória de testemunhas"
+            },
+            {
+              "id": "c",
+              "text": "os réus nunca se lembram de nada do passado"
+            },
+            {
+              "id": "d",
+              "text": "a responsabilidade parece ir além do lembrado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Punimos atos que o agente diz não lembrar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Há responsabilidade sem memória? Argumente a partir de Locke.",
+          "expectedPoints": [
+            "Uso correto de Locke.",
+            "Argumento próprio.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m03.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m03.u04"
+      },
+      "title": "Avaliação — Parfit: importa a identidade?",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m03.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No caso das duas réplicas, a dificuldade é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o transportador é fisicamente impossível"
+            },
+            {
+              "id": "b",
+              "text": "a memória não pode ser copiada por máquinas"
+            },
+            {
+              "id": "c",
+              "text": "nenhuma delas tem lembranças do passado"
+            },
+            {
+              "id": "d",
+              "text": "não podem ambas ser idênticas a uma só"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A identidade é uma relação um a um.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Parfit conclui que o que importa é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a posse do mesmo corpo por toda a vida"
+            },
+            {
+              "id": "b",
+              "text": "a identidade numérica em sentido estrito"
+            },
+            {
+              "id": "c",
+              "text": "a continuidade e a conexão psicológicas"
+            },
+            {
+              "id": "d",
+              "text": "a permanência de uma alma sem mudança"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O que desejávamos preservar pode existir sem identidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resistência mais comum à tese sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhum ser muda ao longo da vida inteira"
+            },
+            {
+              "id": "b",
+              "text": "só o corpo tem valor para quem vive"
+            },
+            {
+              "id": "c",
+              "text": "a ciência já decidiu a questão a favor dele"
+            },
+            {
+              "id": "d",
+              "text": "o futuro deve ser meu, e não de um sucessor"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Há quem pense que a identidade mantém valor próprio.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Parfit nota afinidades entre sua posição e a análise budista do eu.",
+          "answerKey": true,
+          "explanationMarkdown": "Ele a menciona, sem dizer que as doutrinas coincidem.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Aproximar Parfit do budismo exige cuidado porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o budismo afirma um eu permanente e simples"
+            },
+            {
+              "id": "b",
+              "text": "os textos budistas não tratam do eu"
+            },
+            {
+              "id": "c",
+              "text": "Parfit rejeita qualquer comparação possível"
+            },
+            {
+              "id": "d",
+              "text": "afinidade de teses não é identidade de doutrinas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Contexto, fins e vocabulário diferem.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u04.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Você aceitaria ser transportado? Justifique, dizendo o que, para você, precisa sobreviver.",
+          "expectedPoints": [
+            "Critério declarado.",
+            "Argumento.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

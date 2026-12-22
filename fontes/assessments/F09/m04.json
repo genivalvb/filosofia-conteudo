@@ -1,0 +1,811 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f09",
+  "assessments": [
+    {
+      "id": "asmt.f09.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m04.u01"
+      },
+      "title": "Avaliação — Aristóteles: a alma como forma do corpo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No *De anima* II, a alma é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o cérebro descrito em termos físicos"
+            },
+            {
+              "id": "b",
+              "text": "a forma de um corpo com vida em potência"
+            },
+            {
+              "id": "c",
+              "text": "uma substância estranha presa ao corpo"
+            },
+            {
+              "id": "d",
+              "text": "o conjunto das lembranças acumuladas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A alma é a atualidade do corpo vivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A comparação da cera e da figura serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "defender que a alma pode mudar de corpo"
+            },
+            {
+              "id": "b",
+              "text": "mostrar que a pergunta pela unidade é mal posta"
+            },
+            {
+              "id": "c",
+              "text": "provar que a alma é feita de matéria mole"
+            },
+            {
+              "id": "d",
+              "text": "ilustrar que a percepção é ilusória"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Forma e matéria não são duas coisas justapostas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A posição de Aristóteles quanto ao intelecto:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nega que o pensamento exista no vivente"
+            },
+            {
+              "id": "b",
+              "text": "é difícil e foi interpretada de modos opostos"
+            },
+            {
+              "id": "c",
+              "text": "afirma sem dúvida que ele é o sangue"
+            },
+            {
+              "id": "d",
+              "text": "é idêntica à de Descartes em tudo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A separabilidade é controvertida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O hilemorfismo identifica a forma com uma porção de matéria.",
+          "answerKey": false,
+          "explanationMarkdown": "A forma é organização e função, não um pedaço.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparado ao dualismo, o hilemorfismo evita:",
+          "options": [
+            {
+              "id": "a",
+              "text": "explicar como duas coisas separadas interagem"
+            },
+            {
+              "id": "b",
+              "text": "falar em percepção e nutrição dos animais"
+            },
+            {
+              "id": "c",
+              "text": "usar a noção de capacidade dos viventes"
+            },
+            {
+              "id": "d",
+              "text": "distinguir entre vivo e não vivo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Sem duas substâncias, o problema da interação muda de forma.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u01.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a alma como forma com a alma como substância separada: o que cada uma explica melhor?",
+          "expectedPoints": [
+            "Posições fiéis.",
+            "Critério.",
+            "Juízo justificado."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m04.u02"
+      },
+      "title": "Avaliação — Descartes, Elisabeth e Conway: o problema da interação",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m04.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento cartesiano da distinção usa a premissa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que não tem causa não pode ser pensado"
+            },
+            {
+              "id": "b",
+              "text": "toda substância é necessariamente extensa"
+            },
+            {
+              "id": "c",
+              "text": "o que se percebe com os sentidos é real"
+            },
+            {
+              "id": "d",
+              "text": "o concebido separadamente pode existir separado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A concebibilidade fundamenta a possibilidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção de Elisabeth pergunta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "como o imaterial pode mover o corpo"
+            },
+            {
+              "id": "b",
+              "text": "se a mente dorme durante a noite"
+            },
+            {
+              "id": "c",
+              "text": "por que há tantas línguas no mundo"
+            },
+            {
+              "id": "d",
+              "text": "se o corpo tem cor quando não é visto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Mover pede contato ou extensão, que a mente não teria.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Conway recusa a separação radical porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só existe o espírito e o corpo é sonho"
+            },
+            {
+              "id": "b",
+              "text": "só existe matéria e o resto é palavra"
+            },
+            {
+              "id": "c",
+              "text": "a mente é o único objeto conhecido"
+            },
+            {
+              "id": "d",
+              "text": "espírito e corpo diferem em grau, não em tipo oposto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Um mesmo gênero de substância permite o contato entre eles.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Elisabeth da Boêmia formulou sua objeção em correspondência com Descartes em 1643.",
+          "answerKey": true,
+          "explanationMarkdown": "A troca de cartas começa nesse ano.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um ponto fraco a discutir no argumento de Descartes é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se o concebível implica o possível"
+            },
+            {
+              "id": "b",
+              "text": "se o braço é composto de ossos"
+            },
+            {
+              "id": "c",
+              "text": "se a lógica pode ser usada em metafísica"
+            },
+            {
+              "id": "d",
+              "text": "se a sexta meditação tem seis partes"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A passagem da concepção à possibilidade é a premissa disputada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Avalie a objeção de Elisabeth: a união como noção primitiva responde a ela?",
+          "expectedPoints": [
+            "Objeção correta.",
+            "Resposta avaliada.",
+            "Conclusão justificada."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m04.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m04.u03"
+      },
+      "title": "Avaliação — Ryle e o funcionalismo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m04.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ryle chama o dualismo de dogma do:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sujeito transcendental"
+            },
+            {
+              "id": "b",
+              "text": "motor imóvel"
+            },
+            {
+              "id": "c",
+              "text": "fantasma na máquina"
+            },
+            {
+              "id": "d",
+              "text": "homúnculo no crânio"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a imagem que ele combate no capítulo 1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo da universidade ilustra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "que os prédios são mentais por natureza"
+            },
+            {
+              "id": "b",
+              "text": "que só o que se vê é real"
+            },
+            {
+              "id": "c",
+              "text": "que instituições não existem de fato"
+            },
+            {
+              "id": "d",
+              "text": "um erro sobre o tipo de coisa procurada"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A universidade não é um prédio a mais.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A múltipla realização é usada contra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "qualquer explicação física de qualquer fenômeno"
+            },
+            {
+              "id": "b",
+              "text": "identificar um estado mental com um único processo físico"
+            },
+            {
+              "id": "c",
+              "text": "a ideia de que há causas no comportamento"
+            },
+            {
+              "id": "d",
+              "text": "o uso de psicologia na investigação científica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Se vários suportes realizam dor, a identidade um a um falha.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para o funcionalismo, o estado mental se individua pelo seu papel causal e relacional.",
+          "answerKey": true,
+          "explanationMarkdown": "É a tese central apresentada por Putnam.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um desafio ao funcionalismo pergunta se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "os nomes têm referência em toda língua"
+            },
+            {
+              "id": "b",
+              "text": "os computadores consomem energia elétrica"
+            },
+            {
+              "id": "c",
+              "text": "um sistema com o papel certo poderia não sentir nada"
+            },
+            {
+              "id": "d",
+              "text": "toda causa precede o efeito no tempo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a dificuldade da experiência consciente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Um sistema com o papel da dor sentiria dor? Argumente e considere uma objeção.",
+          "expectedPoints": [
+            "Tese.",
+            "Argumento.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m04.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m04.u04"
+      },
+      "title": "Avaliação — Consciência: Nagel e Jackson",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m04.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Nagel, há consciência quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "há algo que é como ser o organismo"
+            },
+            {
+              "id": "b",
+              "text": "o sujeito fala sobre si mesmo"
+            },
+            {
+              "id": "c",
+              "text": "o comportamento é previsível"
+            },
+            {
+              "id": "d",
+              "text": "há um cérebro com muitos neurônios"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O critério é o ponto de vista subjetivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento de Mary pretende mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a memória substitui a experiência"
+            },
+            {
+              "id": "b",
+              "text": "quem vê em preto e branco não pensa"
+            },
+            {
+              "id": "c",
+              "text": "há algo a saber além dos fatos físicos"
+            },
+            {
+              "id": "d",
+              "text": "a ciência da cor é completamente falsa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Se ela aprende um fato novo, o saber físico não era completo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A réplica da habilidade sustenta que Mary:",
+          "options": [
+            {
+              "id": "a",
+              "text": "já via o vermelho em seu quarto"
+            },
+            {
+              "id": "b",
+              "text": "não aprende absolutamente nada ao sair"
+            },
+            {
+              "id": "c",
+              "text": "aprende um fato físico que ignorava"
+            },
+            {
+              "id": "d",
+              "text": "adquire um saber-como, não um fato novo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ela passa a poder reconhecer e imaginar a cor.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Jackson manteve para sempre a conclusão de que o argumento refuta o fisicalismo.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele depois reviu a posição.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nagel não afirma que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "falta hoje um modo de explicá-lo fisicamente"
+            },
+            {
+              "id": "b",
+              "text": "há um caráter subjetivo na experiência"
+            },
+            {
+              "id": "c",
+              "text": "o morcego percebe por ecolocalização"
+            },
+            {
+              "id": "d",
+              "text": "o fisicalismo é demonstravelmente falso"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ele diz que não compreendemos como seria verdadeiro, não que é falso.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u04.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio: o que Mary aprende? Defenda uma tese, considere a melhor objeção e responda.",
+          "expectedPoints": [
+            "Tese clara.",
+            "Reconstrução fiel do argumento.",
+            "Objeção forte.",
+            "Resposta."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

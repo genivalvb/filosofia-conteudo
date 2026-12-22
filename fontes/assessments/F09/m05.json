@@ -1,0 +1,811 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f09",
+  "assessments": [
+    {
+      "id": "asmt.f09.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m05.u01"
+      },
+      "title": "Avaliação — O dilema do determinismo e o argumento da consequência",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O determinismo afirma que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nada tem causa no mundo natural"
+            },
+            {
+              "id": "b",
+              "text": "só os humanos obedecem a leis"
+            },
+            {
+              "id": "c",
+              "text": "toda escolha é feita ao acaso"
+            },
+            {
+              "id": "d",
+              "text": "passado e leis fixam um único futuro"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Dadas as condições, há um só resultado possível.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O incompatibilista sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "determinismo exclui o livre-arbítrio"
+            },
+            {
+              "id": "b",
+              "text": "a liberdade dispensa qualquer razão"
+            },
+            {
+              "id": "c",
+              "text": "o determinismo é certamente verdadeiro"
+            },
+            {
+              "id": "d",
+              "text": "a responsabilidade nunca existiu"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O termo diz respeito à compatibilidade, não à verdade do determinismo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No argumento da consequência, a premissa sobre o passado diz que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o passado pode ser mudado por decisões"
+            },
+            {
+              "id": "b",
+              "text": "só o passado recente tem efeitos causais"
+            },
+            {
+              "id": "c",
+              "text": "não depende de nós o que houve antes de nascermos"
+            },
+            {
+              "id": "d",
+              "text": "as leis mudam a cada geração"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Como leis e passado não dependem de nós, o que deles se segue tampouco.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A indeterminação, por si só, garante que o agente controla seus atos.",
+          "answerKey": false,
+          "explanationMarkdown": "Um evento casual também escapa ao controle do agente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma resposta compatibilista típica contesta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sentido de «poder agir de outro modo»"
+            },
+            {
+              "id": "b",
+              "text": "a diferença entre um ato e um efeito"
+            },
+            {
+              "id": "c",
+              "text": "o uso de premissas em um argumento"
+            },
+            {
+              "id": "d",
+              "text": "a existência de qualquer evento passado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Muitos releem esse poder como capacidade condicional.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua o argumento da consequência e diga qual premissa você atacaria.",
+          "expectedPoints": [
+            "Premissas.",
+            "Premissa atacada.",
+            "Razão."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m05.u02"
+      },
+      "title": "Avaliação — Frankfurt: responsabilidade e vontade",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O caso de Black e Jones visa mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "há responsabilidade sem alternativas"
+            },
+            {
+              "id": "b",
+              "text": "toda decisão é prevista por outro"
+            },
+            {
+              "id": "c",
+              "text": "o determinismo é comprovadamente falso"
+            },
+            {
+              "id": "d",
+              "text": "ninguém é responsável pelo que faz"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Jones age por si, embora não pudesse fazer outra coisa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma volição de segunda ordem é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um desejo forte e repentino"
+            },
+            {
+              "id": "b",
+              "text": "querer que um desejo seja o que me move"
+            },
+            {
+              "id": "c",
+              "text": "querer duas coisas ao mesmo tempo"
+            },
+            {
+              "id": "d",
+              "text": "a ordem de outra pessoa sobre mim"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É uma atitude sobre os próprios desejos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O viciado relutante de Frankfurt:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é forçado por outra pessoa a agir"
+            },
+            {
+              "id": "b",
+              "text": "age por um desejo que não endossa"
+            },
+            {
+              "id": "c",
+              "text": "não tem desejo algum de usar a droga"
+            },
+            {
+              "id": "d",
+              "text": "endossa plenamente o que faz"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Há conflito entre o desejo efetivo e a volição.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O contraexemplo de Frankfurt depende de que Black, de fato, intervenha.",
+          "answerKey": false,
+          "explanationMarkdown": "O ponto é que ele não precisa intervir.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à teoria das ordens de desejo é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o viciado não possui vontade nenhuma"
+            },
+            {
+              "id": "b",
+              "text": "a volição de segunda ordem também pode ser imposta"
+            },
+            {
+              "id": "c",
+              "text": "toda volição é idêntica ao ato"
+            },
+            {
+              "id": "d",
+              "text": "ninguém tem desejos sobre desejos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Se a ordem superior pode ser manipulada, a teoria precisa de mais.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O caso de Black refuta o princípio das possibilidades alternativas? Argumente.",
+          "expectedPoints": [
+            "Princípio enunciado.",
+            "Análise do caso.",
+            "Objeção."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m05.u03"
+      },
+      "title": "Avaliação — Strawson: liberdade e ressentimento",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "As atitudes reativas respondem sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "à antiguidade de uma norma"
+            },
+            {
+              "id": "b",
+              "text": "à previsão científica dos atos"
+            },
+            {
+              "id": "c",
+              "text": "à posição social de quem agiu"
+            },
+            {
+              "id": "d",
+              "text": "à boa ou má vontade dos outros"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Importa a atitude que o ato manifesta para conosco.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Adotamos a atitude objetiva quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "agradecemos um favor inesperado"
+            },
+            {
+              "id": "b",
+              "text": "provamos o determinismo"
+            },
+            {
+              "id": "c",
+              "text": "condenamos com maior severidade"
+            },
+            {
+              "id": "d",
+              "text": "tratamos alguém como a ser cuidado ou manejado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ela suspende o ressentimento em certos casos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Strawson argumenta que o determinismo geral:",
+          "options": [
+            {
+              "id": "a",
+              "text": "obriga a abandonar toda responsabilidade"
+            },
+            {
+              "id": "b",
+              "text": "prova que o ressentimento é impossível"
+            },
+            {
+              "id": "c",
+              "text": "não nos faria abandonar essas atitudes"
+            },
+            {
+              "id": "d",
+              "text": "torna a gratidão uma ilusão lógica"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Isso exigiria renunciar a relações que não podemos deixar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Strawson, uma desculpa pode suspender o ressentimento sem suspender as relações humanas.",
+          "answerKey": true,
+          "explanationMarkdown": "A desculpa mostra que não houve má vontade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção ao argumento é que ele:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nega que existam sentimentos morais"
+            },
+            {
+              "id": "b",
+              "text": "supõe que só o ressentimento é real"
+            },
+            {
+              "id": "c",
+              "text": "descreve a prática sem justificá-la"
+            },
+            {
+              "id": "d",
+              "text": "exige abandonar toda ciência natural"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Do que fazemos não se segue o que devemos fazer.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A naturalidade das atitudes reativas responde ao cético? Argumente.",
+          "expectedPoints": [
+            "Tese.",
+            "Argumento.",
+            "Objeção ser-dever."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m05.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m05.u04"
+      },
+      "title": "Avaliação — Sartre: liberdade como contraponto",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m05.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que a existência precede a essência significa que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há natureza dada que decida o que somos"
+            },
+            {
+              "id": "b",
+              "text": "a matéria é mais antiga que as ideias"
+            },
+            {
+              "id": "c",
+              "text": "só se conhece o que já morreu"
+            },
+            {
+              "id": "d",
+              "text": "as leis físicas governam cada escolha"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Primeiro existimos, depois nos definimos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Sartre, a má-fé consiste em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "duvidar da existência do mundo exterior"
+            },
+            {
+              "id": "b",
+              "text": "mentir a outra pessoa por dinheiro"
+            },
+            {
+              "id": "c",
+              "text": "fugir da liberdade invocando algo externo"
+            },
+            {
+              "id": "d",
+              "text": "recusar qualquer religião"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Quem se desculpa com «sou assim» esconde sua escolha.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A questão sartriana difere do debate sobre determinismo causal porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "foca como assumimos o que nos é dado"
+            },
+            {
+              "id": "b",
+              "text": "trata apenas de leis da física"
+            },
+            {
+              "id": "c",
+              "text": "nega que haja qualquer corpo"
+            },
+            {
+              "id": "d",
+              "text": "ignora por completo a responsabilidade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É uma análise da situação e do sentido da escolha.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A conferência de 1946 é o tratado sistemático de Sartre sobre ontologia.",
+          "answerKey": false,
+          "explanationMarkdown": "O tratado sistemático é O ser e o nada.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção à tese da liberdade total é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a palavra existência não tem sentido algum"
+            },
+            {
+              "id": "b",
+              "text": "o determinismo já foi provado pela história"
+            },
+            {
+              "id": "c",
+              "text": "não há nenhum ser humano que escolha algo"
+            },
+            {
+              "id": "d",
+              "text": "condições sociais e corporais limitam as escolhas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A pergunta é se a situação não restringe a liberdade mais do que a tese admite.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u04.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio: a liberdade sartriana responde ao argumento da consequência? Defenda uma tese e considere a melhor objeção.",
+          "expectedPoints": [
+            "Tese.",
+            "Sartre reconstruído.",
+            "Argumento da consequência.",
+            "Objeção e resposta."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

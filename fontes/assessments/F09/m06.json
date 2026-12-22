@@ -1,0 +1,812 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f09",
+  "assessments": [
+    {
+      "id": "asmt.f09.m06.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m06.u01"
+      },
+      "title": "Avaliação — Nāgārjuna: condições sem essência",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m06.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "*Svabhāva* designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o conjunto das palavras de um texto"
+            },
+            {
+              "id": "b",
+              "text": "uma natureza própria, independente de condições"
+            },
+            {
+              "id": "c",
+              "text": "a regra moral do caminho budista"
+            },
+            {
+              "id": "d",
+              "text": "a ausência total de qualquer experiência"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o alvo da crítica do Madhyamaka.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O capítulo 1 recusa que o efeito surja:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas da matéria e nunca da forma"
+            },
+            {
+              "id": "b",
+              "text": "de um tempo anterior a qualquer mundo"
+            },
+            {
+              "id": "c",
+              "text": "de si, de outro, de ambos ou sem causa"
+            },
+            {
+              "id": "d",
+              "text": "somente por decisão de um criador"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "São as quatro alternativas examinadas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u01.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se o efeito já estivesse na condição, então:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o efeito não teria qualquer nome"
+            },
+            {
+              "id": "b",
+              "text": "nada de novo surgiria"
+            },
+            {
+              "id": "c",
+              "text": "a causa seria posterior ao efeito"
+            },
+            {
+              "id": "d",
+              "text": "o adversário não teria condições"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Surgir pede que algo antes não estivesse.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Há intérpretes que contestam a leitura de que Nāgārjuna nega toda experiência de dependência.",
+          "answerKey": true,
+          "explanationMarkdown": "A crítica visa essências, o que é discutido entre leitores.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O método do texto é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostrar consequências inaceitáveis de cada alternativa"
+            },
+            {
+              "id": "b",
+              "text": "citar autoridades sem argumentar"
+            },
+            {
+              "id": "c",
+              "text": "observar a natureza em laboratório"
+            },
+            {
+              "id": "d",
+              "text": "definir e demonstrar a essência correta"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Trabalha com as premissas do próprio oponente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua a crítica a uma das quatro alternativas e avalie se ela atinge o que pretende.",
+          "expectedPoints": [
+            "Alternativa.",
+            "Crítica reconstruída.",
+            "Avaliação."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m06.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m06.u02"
+      },
+      "title": "Avaliação — Vacuidade, originação dependente e duas verdades",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m06.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 24, vacuidade é ligada a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um criador transcendente"
+            },
+            {
+              "id": "b",
+              "text": "inexistência absoluta"
+            },
+            {
+              "id": "c",
+              "text": "originação dependente"
+            },
+            {
+              "id": "d",
+              "text": "uma substância única"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ser vazio é surgir em dependência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre as duas verdades, o texto diz que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só a convencional é verdadeira de fato"
+            },
+            {
+              "id": "b",
+              "text": "ambas são nomes para a mesma opinião"
+            },
+            {
+              "id": "c",
+              "text": "a última pode ser alcançada sem a convencional"
+            },
+            {
+              "id": "d",
+              "text": "a convencional é necessária para chegar à última"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A via para a última passa pela convencional.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u02.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A resposta ao niilismo sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só os sábios podem responder"
+            },
+            {
+              "id": "b",
+              "text": "com essências fixas é que nada mudaria"
+            },
+            {
+              "id": "c",
+              "text": "nada existe, logo não há objeção"
+            },
+            {
+              "id": "d",
+              "text": "a objeção é verdadeira e ignorada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A dependência torna possível mudança e caminho.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "No Madhyamaka, dizer que uma coisa é vazia equivale a dizer que ela não existe de modo algum.",
+          "answerKey": false,
+          "explanationMarkdown": "É negar essência própria, não negar o surgimento dependente.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Há disputa entre intérpretes sobre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se Nāgārjuna escreveu em sânscrito"
+            },
+            {
+              "id": "b",
+              "text": "se há capítulos numerados na obra"
+            },
+            {
+              "id": "c",
+              "text": "se o texto foi escrito em verso"
+            },
+            {
+              "id": "d",
+              "text": "como entender a verdade última"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "As leituras divergem, e a controvérsia é reconhecida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A vacuidade é niilismo? Responda com o capítulo 24 e uma objeção.",
+          "expectedPoints": [
+            "Objeção correta.",
+            "Resposta textual.",
+            "Avaliação."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m06.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m06.u03"
+      },
+      "title": "Avaliação — Daodejing e Wang Bi: ser e não-ser",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m06.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 40, o *Daodejing* relaciona as coisas ao:",
+          "options": [
+            {
+              "id": "a",
+              "text": "fogo, princípio de toda mudança"
+            },
+            {
+              "id": "b",
+              "text": "número como essência das coisas"
+            },
+            {
+              "id": "c",
+              "text": "um criador que ordena tudo por leis"
+            },
+            {
+              "id": "d",
+              "text": "haver, que nasce do não haver"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A sequência vai das dez mil coisas ao haver e ao não haver.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Wang Bi, o *wu* é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um objeto entre os demais objetos"
+            },
+            {
+              "id": "b",
+              "text": "a base de que o que tem forma depende"
+            },
+            {
+              "id": "c",
+              "text": "a ausência completa de qualquer função"
+            },
+            {
+              "id": "d",
+              "text": "o mesmo que um erro de percepção"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ele não é mais uma forma entre as coisas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u03.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A imagem do cubo da roda mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o vazio é sempre um defeito técnico"
+            },
+            {
+              "id": "b",
+              "text": "a roda é uma essência independente"
+            },
+            {
+              "id": "c",
+              "text": "a madeira é a única coisa real"
+            },
+            {
+              "id": "d",
+              "text": "o vazio permite a função do que existe"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A utilidade depende do espaço vazio.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Traduzir *wu* por «não-ser» pode introduzir pressupostos do vocabulário grego.",
+          "answerKey": true,
+          "explanationMarkdown": "Os termos têm histórias diferentes e a tradução carrega conceitos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A comparação responsável entre tradições pede:",
+          "options": [
+            {
+              "id": "a",
+              "text": "escolher a mais antiga como correta"
+            },
+            {
+              "id": "b",
+              "text": "afirmar que todas dizem a mesma coisa"
+            },
+            {
+              "id": "c",
+              "text": "declarar onde os termos e problemas divergem"
+            },
+            {
+              "id": "d",
+              "text": "rejeitar qualquer comparação por princípio"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem isso, a semelhança verbal engana.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u03.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare o não haver de Wang Bi com a vacuidade de Nāgārjuna, declarando o limite da comparação.",
+          "expectedPoints": [
+            "Duas posições fiéis.",
+            "Semelhança.",
+            "Diferença.",
+            "Limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f09.m06.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f09.m06.u04"
+      },
+      "title": "Avaliação — Comparação: dependência e substância",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f09.m06.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A comparação deve começar por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma tradução palavra por palavra"
+            },
+            {
+              "id": "b",
+              "text": "a escolha da posição vencedora"
+            },
+            {
+              "id": "c",
+              "text": "uma pergunta comum e um critério declarado"
+            },
+            {
+              "id": "d",
+              "text": "a data de composição das obras"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem pergunta comum, comparam-se coisas diferentes.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A independência da substância, nas *Categorias*, é sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não sofrer qualquer mudança"
+            },
+            {
+              "id": "b",
+              "text": "não estar em um sujeito nem ser dita dele"
+            },
+            {
+              "id": "c",
+              "text": "ser anterior a todo o universo"
+            },
+            {
+              "id": "d",
+              "text": "não ter causa nenhuma no mundo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É independência quanto ao sujeito, não quanto a causas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u04.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Nāgārjuna, o que depende de condições:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é a única essência verdadeira"
+            },
+            {
+              "id": "b",
+              "text": "não tem essência própria"
+            },
+            {
+              "id": "c",
+              "text": "não pode ser nomeado de modo algum"
+            },
+            {
+              "id": "d",
+              "text": "é por isso uma substância primeira"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A dependência exclui o ser por si.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u04.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A diferença entre os sentidos de «independência» permite que ambas as teses sejam compatíveis em parte.",
+          "answerKey": true,
+          "explanationMarkdown": "Algo pode não estar em um sujeito e ainda depender de condições.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u04.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um limite da comparação é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um deles não usa argumentos"
+            },
+            {
+              "id": "b",
+              "text": "ambos foram escritos na mesma língua"
+            },
+            {
+              "id": "c",
+              "text": "nenhum deles trata de dependência"
+            },
+            {
+              "id": "d",
+              "text": "os textos têm projetos e fins distintos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Os objetivos de cada obra mudam o sentido das teses.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u04.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Há algo independente? Compare as duas respostas por um critério declarado.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Critério.",
+            "Fidelidade às duas.",
+            "Limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

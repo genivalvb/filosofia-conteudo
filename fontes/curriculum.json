@@ -4,7 +4,7 @@
   "course": {
     "id": "course.jornada",
     "title": "Filosofia — Jornada do Pensamento",
-    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03, F04, F08, F10 e F14).",
+    "description": "Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote contém só os primeiros lotes (F01, F07, F02, F03, F04, F08, F10, F14 e F09).",
     "disclaimer": "Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."
   },
   "axes": [
@@ -31,6 +31,7 @@
       "disciplineIds": [
         "disc.f07",
         "disc.f08",
+        "disc.f09",
         "disc.f10"
       ],
       "reviewStatus": "APPROVED"
@@ -179,9 +180,31 @@
     "disc.f04",
     "disc.f08",
     "disc.f10",
-    "disc.f14"
+    "disc.f14",
+    "disc.f09"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f09.from-f02",
+      "subjectId": "disc.f09",
+      "requiresId": "disc.f02",
+      "strength": "STRONG",
+      "rationale": "Ontologia clássica (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f09.from-f04",
+      "subjectId": "disc.f09",
+      "requiresId": "disc.f04",
+      "strength": "RECOMMENDED",
+      "rationale": "Debates modernos sobre substância, mente e causalidade (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f09.from-f07",
+      "subjectId": "disc.f09",
+      "requiresId": "disc.f07",
+      "strength": "RECOMMENDED",
+      "rationale": "A análise de argumentos metafísicos supõe a lógica (CURRICULUM §4)."
+    },
     {
       "id": "prq.f14-m05.from-f02-m03",
       "subjectId": "mod.f14.m05",
