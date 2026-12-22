@@ -113,7 +113,7 @@ Discute-se se o eterno retorno é tese cosmológica, experimento ético ou ambos
 ["ref.nietzsche.gaia.125-341","ref.kant.fundamentacao.2-universal","ref.nietzsche.genealogia.1"],[],"ref.sep.c-nietzsche.sel",
 [("Que anuncia o § 125?","A morte de Deus."),("Que pergunta o § 341?","Se quererias viver tudo de novo.")],
 "Leia os §§ 108, 125 e 341 de A gaia ciência, a segunda seção da Fundamentação (lei universal) e o prólogo e a primeira dissertação da Genealogia.",
-("ESSAY","Ensaio: análise crítica Kant × Nietzsche","- Releia Fundamentação, segunda seção (lei universal), e a Genealogia, prólogo e primeira dissertação.\n- Escreva o ensaio de 1.000 a 1.500 palavras e registre no caderno.",["c14","c13"]),
+("ESSAY","Ensaio: análise crítica Kant × Nietzsche","- Releia Fundamentação, segunda seção (lei universal), e a Genealogia, prólogo e primeira dissertação.\n- Escreva o ensaio de 1.000 a 1.500 palavras.",["c14","c13"]),
 [S("No § 125, quem anuncia a morte de Deus é:",["um louco","um sábio profeta","um professor","um monarca"],"A figura importa: o anúncio não é entendido.","c03","INTERPRETATION"),
  S("O sentido central do anúncio é a:",["crise do fundamento dos valores","demonstração lógica do ateísmo","descrição de um culto","história de uma guerra"],"Importam as consequências culturais.","c04","ARGUMENTATION"),
  S("O § 341 propõe:",["imaginar a mesma vida repetida sem fim","negar o passado","contar anos","refutar a ciência"],"É o peso maior.","c04","KNOWLEDGE"),

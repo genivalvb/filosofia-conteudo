@@ -170,7 +170,7 @@ A metanoética não recusa a crítica; leva-a até o ponto em que a razão desco
 ["A razão pode reconhecer seus limites sem sair de si?","Conversão é argumento?"],
 ["ref.tanabe.metanoetica.intro","ref.kant.crp.antinomias"],["ref.nishida.bem.1"],"ref.sep.c-kyoto.sel",
 [("Metanoética?","Razão que reconhece sua insuficiência."),("Quando?","1946.")],
-"Leia o prefácio e o capítulo 1.",
+"Leia o prefácio e o capítulo 1 de Tanabe e as antinomias da Crítica da razão pura indicadas nas referências.",
 ("ESSAY","Ensaio comparativo","- Releia as antinomias da Crítica da razão pura indicadas nas referências e o prefácio e o capítulo 1 de Tanabe.\n- Escreva 1.000 a 1.500 palavras comparando os limites da razão em Tanabe e em Kant.\n- Defenda uma tese.",["c14","c07"]),
 [S("Metanoética é a filosofia que:",["parte do reconhecimento da insuficiência da razão","nega o uso de palavras","prova tudo por lógica","dispensa a experiência"],"É uma conversão da razão.","c04","KNOWLEDGE"),
  S("A linguagem do texto se inspira:",["no budismo da Terra Pura","no atomismo grego","no empirismo britânico","na matemática"],"A noção de outro poder vem daí.","c02","INTERPRETATION"),

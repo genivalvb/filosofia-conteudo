@@ -27,10 +27,10 @@ Todas as 271 unidades dentro das faixas.
 | Estado | Entidades |
 |---|---|
 | DRAFT | 0 |
-| IN_REVIEW | 368 |
-| APPROVED | 3111 |
+| IN_REVIEW | 0 |
+| APPROVED | 3479 |
 
-Questões e rubricas sem checagem de neutralidade: 178.
+Questões e rubricas sem checagem de neutralidade: 0.
 
 ## 4. Bibliografia
 
@@ -50,7 +50,7 @@ Metas medidas sobre o curso inteiro; com 11 de 15 disciplinas, os percentuais s�
 
 | Meta | Valor | Alvo | Situação |
 |---|---|---|---|
-| D-1 | 54 de 271 (19.9%) | ≥ 12% | atingida |
+| D-1 | 53 de 271 (19.6%) | ≥ 12% | atingida |
 | D-2 | 13 de 271 (4.8%) | ≥ 4% | atingida |
 | D-3 F01 | 3 unidade(s) D-1 | ≥ 1 | atingida |
 | D-3 F02 | 10 unidade(s) D-1 | ≥ 1 | atingida |
@@ -59,8 +59,8 @@ Metas medidas sobre o curso inteiro; com 11 de 15 disciplinas, os percentuais s�
 | D-9 F03 | 13 unidade(s) D-1/D-2 fora do último módulo | ≥ 1 | atingida |
 | D-3 F04 | 6 unidade(s) D-1 | ≥ 1 | atingida |
 | D-9 F04 | 8 unidade(s) D-1/D-2 fora do último módulo | ≥ 1 | atingida |
-| D-3 F05 | 6 unidade(s) D-1 | ≥ 1 | atingida |
-| D-9 F05 | 6 unidade(s) D-1/D-2 fora do último módulo | ≥ 1 | atingida |
+| D-3 F05 | 5 unidade(s) D-1 | ≥ 1 | atingida |
+| D-9 F05 | 5 unidade(s) D-1/D-2 fora do último módulo | ≥ 1 | atingida |
 | D-4 F07 | 6 unidade(s) comparativa(s) ou D-1/D-2 | ≥ 1 | atingida |
 | D-4 F08 | 4 unidade(s) comparativa(s) ou D-1/D-2 | ≥ 1 | atingida |
 | D-4 F09 | 5 unidade(s) comparativa(s) ou D-1/D-2 | ≥ 1 | atingida |
@@ -200,7 +200,7 @@ Para o revisor (D-5, D-6, D-7 e módulos com várias tradições): unidades por 
 | unit.f05.m05.u03 | D1 | LAT×1 |  |
 | unit.f05.m05.u04 | D1 | LAT×1 |  |
 | unit.f05.m05.u05 | D1 | JPN×1 |  |
-| unit.f05.m05.u06 | D1 | JPN×1 |  |
+| unit.f05.m05.u06 | EUR | JPN×1, EUR×1 |  |
 | unit.f05.m06.u01 | EUR | EUR×1 |  |
 | unit.f05.m06.u02 | EUR | EUR×1 |  |
 | unit.f05.m06.u03 | EUR | EUR×1 |  |
