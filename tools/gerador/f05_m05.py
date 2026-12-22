@@ -168,14 +168,14 @@ A metanoética não recusa a crítica; leva-a até o ponto em que a razão desco
  ("outro-poder","Outro poder","Apoio que não vem do esforço próprio (tariki).")],
 "- Reconhecer que o próprio argumento falhou pode abrir outra forma de pensar.",
 ["A razão pode reconhecer seus limites sem sair de si?","Conversão é argumento?"],
-["ref.tanabe.metanoetica.intro"],["ref.nishida.bem.1","ref.kant.crp.antinomias"],"ref.sep.c-kyoto.sel",
+["ref.tanabe.metanoetica.intro","ref.kant.crp.antinomias"],["ref.nishida.bem.1"],"ref.sep.c-kyoto.sel",
 [("Metanoética?","Razão que reconhece sua insuficiência."),("Quando?","1946.")],
 "Leia o prefácio e o capítulo 1.",
-("ESSAY","Ensaio comparativo","- Escreva 1.000 a 1.500 palavras comparando os limites da razão em Tanabe e em Kant.\n- Defenda uma tese.",["c14","c07"]),
+("ESSAY","Ensaio comparativo","- Releia as antinomias da Crítica da razão pura indicadas nas referências e o prefácio e o capítulo 1 de Tanabe.\n- Escreva 1.000 a 1.500 palavras comparando os limites da razão em Tanabe e em Kant.\n- Defenda uma tese.",["c14","c07"]),
 [S("Metanoética é a filosofia que:",["parte do reconhecimento da insuficiência da razão","nega o uso de palavras","prova tudo por lógica","dispensa a experiência"],"É uma conversão da razão.","c04","KNOWLEDGE"),
  S("A linguagem do texto se inspira:",["no budismo da Terra Pura","no atomismo grego","no empirismo britânico","na matemática"],"A noção de outro poder vem daí.","c02","INTERPRETATION"),
  S("Um debate é se o texto:",["é filosofia ou confissão religiosa","tem capítulos","usa japonês","menciona a razão"],"A natureza do discurso é discutida.","c13","CRITICAL_ANALYSIS"),
  V("Tanabe escreve a obra sem qualquer autocrítica.",False,"Há autocrítica no contexto do fim da guerra.","c05","ARGUMENTATION"),
  S("Comparar Tanabe e Kant é útil quanto a:",["os limites da razão","a teoria das cores","o direito comercial","a lógica modal"],"Ambos tratam dos limites, por vias diferentes.","c07","ARGUMENTATION"),
- D("ESSAY","Ensaio: a razão pode criticar a si mesma até o fim? Compare duas respostas, defenda uma tese e considere a melhor objeção.",["Duas posições.","Tese.","Objeção.","Resposta."],"rub.ensaio-geral",["c14","c07"])],mins=(120,150))
+ D("ESSAY","Ensaio (1.000 a 1.500 palavras): a razão pode criticar a si mesma até o fim? Compare os limites da razão em Kant (antinomias da *Crítica da razão pura*) e em Tanabe, reconstrua os dois com localizador, defenda uma tese, apresente a melhor objeção e responda.",["Duas posições.","Tese.","Objeção.","Resposta."],"rub.ensaio-geral",["c14","c07"])],mins=(120,150))
 module(5,"Filosofias africana, latino-americana e da Escola de Kyoto","Duas unidades para cada tradição.",[u1,u2,u3,u4,u5,u6])

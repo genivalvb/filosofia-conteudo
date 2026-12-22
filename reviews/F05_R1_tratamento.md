@@ -12,3 +12,7 @@ Veredito R1: REPROVADO, corrigível (11 achados; 01 bloqueante).
 - R1-11: URL de Fichte; Bentham retirado do panoptismo. Localizadores de Wiredu seguem a conferir.
 
 Referências PARTIAL ou UNVERIFIED: sem consulta a edições.
+
+## R2 (2026-12-22): NÃO APROVADO, 7 achados (R2-01 a R2-07)
+
+Todos aplicados com o texto sugerido. Em R2-07, a palavra repetida estava na chave (letra a), então o ajuste foi nela.

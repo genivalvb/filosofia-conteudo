@@ -1117,12 +1117,12 @@
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.nishida.bem.1",
-            "role": "COMPLEMENTARY",
+            "referenceId": "ref.kant.crp.antinomias",
+            "role": "REQUIRED",
             "readingClass": "INTERMEDIARIA"
           },
           {
-            "referenceId": "ref.kant.crp.antinomias",
+            "referenceId": "ref.nishida.bem.1",
             "role": "COMPLEMENTARY",
             "readingClass": "INTERMEDIARIA"
           },
@@ -1160,7 +1160,8 @@
             "estimatedMinutes": 120,
             "prerequisites": [],
             "referenceIds": [
-              "ref.tanabe.metanoetica.intro"
+              "ref.tanabe.metanoetica.intro",
+              "ref.kant.crp.antinomias"
             ],
             "completionCriteria": "Resumo de leitura registrado.",
             "expectedOutcome": "Conhecimento do texto.",
@@ -1182,7 +1183,7 @@
             "title": "Ensaio comparativo",
             "description": "Trabalho sobre o problema da unidade.",
             "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
-            "instructionsMarkdown": "- Escreva 1.000 a 1.500 palavras comparando os limites da razão em Tanabe e em Kant.\n- Defenda uma tese.\n- Registre no caderno.",
+            "instructionsMarkdown": "- Releia as antinomias da Crítica da razão pura indicadas nas referências e o prefácio e o capítulo 1 de Tanabe.\n- Escreva 1.000 a 1.500 palavras comparando os limites da razão em Tanabe e em Kant.\n- Defenda uma tese.\n- Registre no caderno.",
             "estimatedMinutes": 150,
             "prerequisites": [
               {
@@ -1193,8 +1194,8 @@
             ],
             "referenceIds": [
               "ref.tanabe.metanoetica.intro",
-              "ref.nishida.bem.1",
-              "ref.kant.crp.antinomias"
+              "ref.kant.crp.antinomias",
+              "ref.nishida.bem.1"
             ],
             "completionCriteria": "Registro no caderno.",
             "expectedOutcome": "Trabalho fundamentado no texto.",
@@ -1226,7 +1227,8 @@
               }
             ],
             "referenceIds": [
-              "ref.tanabe.metanoetica.intro"
+              "ref.tanabe.metanoetica.intro",
+              "ref.kant.crp.antinomias"
             ],
             "completionCriteria": "Ficha registrada com localizador.",
             "expectedOutcome": "Leitura analítica de um trecho.",
