@@ -1,10 +1,10 @@
 from common import *
 dump('manifest.json',{
  "fileType":"manifest","schemaVersion":1,"packageId":"br.jornada.filosofia.curriculo",
- "packageVersion":"1.0.0-rc1-f15","curriculumVersion":"0.1","previousCurriculumVersion":None,"previousPackageVersion":None,
- "releaseChannel":"preview","title":"Filosofia — Jornada do Pensamento: lotes 1 a 9 (até F15, todas aprovadas pela banca)",
- "language":"pt-BR","createdAt":"2026-12-21T12:00:00Z","minAppVersionCode":1,
- "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"WBS 5: F01 (lote 1) e F07 Lógica e Argumentação (lote 2) aprovadas pela banca e, parcialmente, pelo responsável; F02 Filosofia Antiga (lote 3) aprovada pela banca e, parcialmente, pelo responsável; F03 Filosofia Medieval (lote 4) aprovada pela banca (pareceres R1, R2 e conferência), aguardando o responsável. F04 Filosofia Moderna (lote 5) aprovada pela banca e, parcialmente, pelo responsável. F08 Epistemologia (lote 6) aprovada pela banca e, parcialmente, pelo responsável. F10 Ética (lote 7) aprovada pela banca e, parcialmente, pelo responsável. F14 Pensamento Crítico (lote 8) aprovada pela banca, aprovada também pelo responsável. F09 Metafísica (lote 9) aprovada pela banca. F11 Filosofia Política (lote 10) aprovada pela banca. F05 Filosofia Contemporânea (lote 11) aprovada pela banca. Não é o currículo 1.0. F06 Existencialismo (lote 10) aprovada pela banca. F13 Filosofia da Ciência (lote 11) aprovada pela banca. F12 Filosofia da Religião (lote 12) aprovada pela banca. F15 Produção Filosófica (lote 13) aprovada pela banca.",
+ "packageVersion":"1.0.0","curriculumVersion":"1.0","previousCurriculumVersion":None,"previousPackageVersion":None,
+ "releaseChannel":"stable","title":"Filosofia — Jornada do Pensamento: currículo 1.0",
+ "language":"pt-BR","createdAt":"2026-12-22T13:00:00Z","minAppVersionCode":1,
+ "maintainer":"WBS 5 — repositório de conteúdo","releaseNotes":"Currículo 1.0: quinze disciplinas, aprovadas pela banca e pelo responsável. Parte das leituras obrigatórias tem referência parcial (localizador canônico ainda não conferido em edição).",
  "contentLicense":"Texto didático original do projeto; obras citadas pertencem aos seus titulares","retiredIds":[],"files":[],"signature":None})
 comps=[
 ("c01","Compreender a história da Filosofia","Situar autores, obras e problemas no seu contexto histórico e reconhecer continuidades e rupturas entre períodos.","KNOWLEDGE"),
@@ -23,7 +23,7 @@ comps=[
 ("c14","Produzir ensaios filosóficos","Escrever ensaios com problema, tese, argumentação, objeções e referências.","INTELLECTUAL_PRODUCTION"),
 ("c15","Desenvolver pensamento independente e fundamentado","Pensar por conta própria a partir das fontes, com rigor e honestidade intelectual.","INTELLECTUAL_PRODUCTION")]
 dump('curriculum.json',{
- "fileType":"curriculum","curriculumVersion":"0.1",
+ "fileType":"curriculum","curriculumVersion":"1.0",
  "course":{"id":"course.jornada","title":"Filosofia — Jornada do Pensamento",
   "description":"Formação filosófica independente, com profundidade comparável à graduação, organizada em eixos, disciplinas, módulos, unidades e atividades. Este pacote reúne as quinze disciplinas do currículo.",
   "disclaimer":"Formação independente. Não concede diploma, título nem equivalência formal a curso reconhecido pelo MEC."},

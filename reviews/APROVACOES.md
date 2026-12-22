@@ -21,3 +21,7 @@
 ## Aprovação antecipada (2026-12-22)
 
 Genival: "de antemão vou aprovar a F05, F06, F09, F11, F12, F13 e F15 quando for solicitado, só me faça um relatório limpo no final delas". Os lotes seguem sem pedido de aprovação a cada um; a aprovação pela banca continua obrigatória. A antecipação não decide P-10, P-11 nem P-14.
+
+## Fechamento do pacote 1.0.0 (2026-12-22)
+
+O responsável escolheu "Fechar agora" no cartão de decisão: o pacote 1.0.0 `stable` é gerado com 278 leituras obrigatórias ainda `PARTIAL`, a conferir numa versão futura. A escolha não é a aprovação formal da WBS 5, que será pedida no PR do app.
