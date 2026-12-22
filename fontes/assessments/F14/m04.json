@@ -1,0 +1,422 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f14",
+  "assessments": [
+    {
+      "id": "asmt.f14.m04.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m04.u01"
+      },
+      "title": "Avaliação — Regras de uma boa disputa",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m04.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na distinção do Nyāya, a discussão sem tese própria, só de ataque, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "vāda"
+            },
+            {
+              "id": "b",
+              "text": "vitaṇḍā"
+            },
+            {
+              "id": "c",
+              "text": "pramāṇa"
+            },
+            {
+              "id": "d",
+              "text": "jalpa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ataca sem defender posição.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para os *Tópicos*, o raciocínio dialético parte de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "opiniões aceitas"
+            },
+            {
+              "id": "b",
+              "text": "axiomas demonstrados"
+            },
+            {
+              "id": "c",
+              "text": "ordens"
+            },
+            {
+              "id": "d",
+              "text": "sensações privadas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o que o distingue da demonstração.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Numa discussão que busca a verdade, conceder um ponto é sinal de fracasso.",
+          "answerKey": false,
+          "explanationMarkdown": "Poder conceder é parte da busca.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quando alguém diz «prove que não é assim» sem ter dado razão alguma para afirmar, comete o erro de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "inverter o ônus da prova"
+            },
+            {
+              "id": "b",
+              "text": "equívoco de termos"
+            },
+            {
+              "id": "c",
+              "text": "falsa analogia"
+            },
+            {
+              "id": "d",
+              "text": "ignorar a taxa de base"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Quem afirma é que deve razões.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m04.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m04.u02"
+      },
+      "title": "Avaliação — Defender e atacar a própria posição",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m04.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma boa objeção à própria tese é a que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um adversário informado reconheceria como sua"
+            },
+            {
+              "id": "b",
+              "text": "repete a tese"
+            },
+            {
+              "id": "c",
+              "text": "se refuta sozinha"
+            },
+            {
+              "id": "d",
+              "text": "ataca a pessoa"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Só a versão forte testa a tese.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Restringir uma tese após uma objeção é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma derrota sem valor"
+            },
+            {
+              "id": "b",
+              "text": "um resultado legítimo da discussão"
+            },
+            {
+              "id": "c",
+              "text": "proibido"
+            },
+            {
+              "id": "d",
+              "text": "uma falácia"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A tese fica mais defensável.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Escrever o lado contrário obriga a abandonar a própria posição.",
+          "answerKey": false,
+          "explanationMarkdown": "Pode-se mantê-la com razões melhores.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u02.004",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Apresente tese, melhor defesa, melhor objeção e decisão (manter, restringir ou abandonar), justificando.",
+          "expectedPoints": [
+            "Tese precisa.",
+            "Defesa com premissas claras.",
+            "Objeção forte.",
+            "Decisão justificada."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c11",
+            "comp.c13",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m04.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m04.u03"
+      },
+      "title": "Avaliação — Formular teses e hipóteses",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m04.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é uma tese examinável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sobre promessas"
+            },
+            {
+              "id": "b",
+              "text": "A ética"
+            },
+            {
+              "id": "c",
+              "text": "A promessa feita sob ameaça não obriga"
+            },
+            {
+              "id": "d",
+              "text": "Promessas são um assunto interessante"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Pode ser negada com razões.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma hipótese de trabalho deve indicar:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas o título"
+            },
+            {
+              "id": "b",
+              "text": "a nota esperada"
+            },
+            {
+              "id": "c",
+              "text": "o que levaria a abandoná-la"
+            },
+            {
+              "id": "d",
+              "text": "nada além do tema"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem isso não há teste.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Quanto mais uma tese proíbe, mais há o que examinar nela.",
+          "answerKey": true,
+          "explanationMarkdown": "Ela se expõe a mais possíveis contraexemplos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m04.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Tudo é relativo» como tese enfrenta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhuma objeção possível"
+            },
+            {
+              "id": "b",
+              "text": "o problema da taxa de base"
+            },
+            {
+              "id": "c",
+              "text": "falta de palavras"
+            },
+            {
+              "id": "d",
+              "text": "a pergunta se a própria afirmação é relativa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A autoaplicação é um teste clássico.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

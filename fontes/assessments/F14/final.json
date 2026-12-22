@@ -1,0 +1,770 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f14",
+  "assessments": [
+    {
+      "id": "asmt.f14.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f14"
+      },
+      "title": "Avaliação final — Pensamento Crítico",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva a resposta discursiva; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Choveu, logo o jogo foi adiado.» A premissa implícita é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o jogo causou a chuva"
+            },
+            {
+              "id": "b",
+              "text": "quando chove, o jogo é adiado"
+            },
+            {
+              "id": "c",
+              "text": "todo jogo é adiado"
+            },
+            {
+              "id": "d",
+              "text": "nunca chove em jogos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Liga o dado à conclusão sem afirmar mais que o necessário.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No esquema de Toulmin, a garantia:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é a exceção"
+            },
+            {
+              "id": "b",
+              "text": "é o grau de confiança"
+            },
+            {
+              "id": "c",
+              "text": "autoriza passar dos dados à conclusão"
+            },
+            {
+              "id": "d",
+              "text": "é o dado observado"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Os dados sozinhos não dizem por que apoiam a conclusão.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A caridade interpretativa recomenda:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorar contradições"
+            },
+            {
+              "id": "b",
+              "text": "concordar com o autor"
+            },
+            {
+              "id": "c",
+              "text": "a leitura mais fácil de refutar"
+            },
+            {
+              "id": "d",
+              "text": "a leitura mais coerente que o texto suporta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A crítica deve atingir a melhor versão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um argumento válido com conclusão que rejeitamos obriga a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "rever alguma premissa ou aceitar a conclusão"
+            },
+            {
+              "id": "b",
+              "text": "declará-lo inválido"
+            },
+            {
+              "id": "c",
+              "text": "trocar os termos"
+            },
+            {
+              "id": "d",
+              "text": "encerrar o assunto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A validade transmite a verdade das premissas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Doença rara, teste com alguns falsos positivos: um positivo isolado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "equivale à taxa de base"
+            },
+            {
+              "id": "b",
+              "text": "pode deixar a doença ainda improvável"
+            },
+            {
+              "id": "c",
+              "text": "torna a doença certa"
+            },
+            {
+              "id": "d",
+              "text": "não tem valor nenhum"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Os falsos positivos podem superar os verdadeiros.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Superestimar um risco por causa de relatos vívidos é efeito da:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dedução"
+            },
+            {
+              "id": "b",
+              "text": "caridade"
+            },
+            {
+              "id": "c",
+              "text": "disponibilidade"
+            },
+            {
+              "id": "d",
+              "text": "ancoragem"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A facilidade de lembrar substitui a frequência.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma teoria compatível com qualquer resultado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é necessariamente falsa"
+            },
+            {
+              "id": "b",
+              "text": "é demonstrativa"
+            },
+            {
+              "id": "c",
+              "text": "é a mais comprovada"
+            },
+            {
+              "id": "d",
+              "text": "não se expõe a teste"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Nada proíbe, então nada pode contradizê-la.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Os três casos de Mill no cap. 2 servem para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar que haja verdade"
+            },
+            {
+              "id": "b",
+              "text": "proibir opiniões erradas"
+            },
+            {
+              "id": "c",
+              "text": "provar a infalibilidade do Estado"
+            },
+            {
+              "id": "d",
+              "text": "defender a discussão mesmo de opiniões tidas por falsas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Em cada caso há algo a ganhar com o confronto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Arendt, apagar registros ameaça sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a lógica"
+            },
+            {
+              "id": "b",
+              "text": "a verdade factual"
+            },
+            {
+              "id": "c",
+              "text": "o silogismo"
+            },
+            {
+              "id": "d",
+              "text": "a verdade matemática"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Fatos dependem de testemunho e registro.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vitaṇḍā se caracteriza por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "atacar sem defender tese própria"
+            },
+            {
+              "id": "b",
+              "text": "defender uma tese para vencer"
+            },
+            {
+              "id": "c",
+              "text": "buscar a verdade em cooperação"
+            },
+            {
+              "id": "d",
+              "text": "demonstrar axiomas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a terceira forma de disputa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quem deve razões numa disputa é, antes de tudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem afirma"
+            },
+            {
+              "id": "b",
+              "text": "quem pergunta"
+            },
+            {
+              "id": "c",
+              "text": "quem ouve"
+            },
+            {
+              "id": "d",
+              "text": "ninguém"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a regra do ônus da prova.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Diante de boa objeção, restringir a tese é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "falácia"
+            },
+            {
+              "id": "b",
+              "text": "revisão racional"
+            },
+            {
+              "id": "c",
+              "text": "derrota sem valor"
+            },
+            {
+              "id": "d",
+              "text": "mudança de assunto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A tese restrita pode sobreviver à objeção.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma tese examinável é aquela que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não afirma nada"
+            },
+            {
+              "id": "b",
+              "text": "só repete o tema"
+            },
+            {
+              "id": "c",
+              "text": "pode ser negada com razões"
+            },
+            {
+              "id": "d",
+              "text": "é verdadeira por definição"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem possibilidade de negação não há exame.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar por problema exige:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um vencedor prévio"
+            },
+            {
+              "id": "b",
+              "text": "pergunta comum e critério declarado"
+            },
+            {
+              "id": "c",
+              "text": "mesma língua"
+            },
+            {
+              "id": "d",
+              "text": "mesma época"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o que torna a comparação contestável.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Hume compara a mente a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um rito"
+            },
+            {
+              "id": "b",
+              "text": "um feixe de percepções"
+            },
+            {
+              "id": "c",
+              "text": "um carro puxado"
+            },
+            {
+              "id": "d",
+              "text": "uma substância simples observada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Não encontra um eu além das percepções.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do carro no *Milindapañha* mostra que o nome:",
+          "options": [
+            {
+              "id": "a",
+              "text": "designa a roda"
+            },
+            {
+              "id": "b",
+              "text": "é sem sentido"
+            },
+            {
+              "id": "c",
+              "text": "designa uma alma eterna"
+            },
+            {
+              "id": "d",
+              "text": "não designa uma peça única entre as partes"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O nome convencional reúne partes sem ser uma delas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma semelhança entre argumentos de duas tradições:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não prova, sozinha, influência histórica"
+            },
+            {
+              "id": "b",
+              "text": "prova identidade de doutrina"
+            },
+            {
+              "id": "c",
+              "text": "prova contato"
+            },
+            {
+              "id": "d",
+              "text": "é irrelevante"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Influência pede evidência histórica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«Prove que estou errado», dito sem razão a favor, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "inversão do ônus"
+            },
+            {
+              "id": "b",
+              "text": "refutação válida"
+            },
+            {
+              "id": "c",
+              "text": "dedução"
+            },
+            {
+              "id": "d",
+              "text": "caridade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A afirmação continua sem apoio.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao analisar um texto, a objeção mais forte costuma:",
+          "options": [
+            {
+              "id": "a",
+              "text": "repetir o resumo"
+            },
+            {
+              "id": "b",
+              "text": "ignorar o texto"
+            },
+            {
+              "id": "c",
+              "text": "partir de compromissos do próprio autor"
+            },
+            {
+              "id": "d",
+              "text": "atacar a biografia"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O autor não pode descartá-la sem rever algo seu.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Numa questão controversa, a avaliação do ensaio recai sobre:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a posição adotada"
+            },
+            {
+              "id": "b",
+              "text": "a popularidade"
+            },
+            {
+              "id": "c",
+              "text": "a qualidade das razões"
+            },
+            {
+              "id": "d",
+              "text": "o número de adjetivos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Neutralidade: avaliam-se raciocínios.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Receba de você mesmo um argumento sobre um tema público, sem identificar pessoas: reconstrua-o, avalie a evidência, proponha a melhor objeção e diga com que confiança sustentaria a conclusão.",
+          "expectedPoints": [
+            "Reconstrução com premissas implícitas.",
+            "Avaliação da evidência.",
+            "Objeção forte.",
+            "Grau de confiança justificado."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

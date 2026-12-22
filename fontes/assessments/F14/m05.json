@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f14",
+  "assessments": [
+    {
+      "id": "asmt.f14.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m05.u01"
+      },
+      "title": "Avaliação — Comparar sem assimilar",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na comparação por problema, o ponto de partida é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a tradução de um só termo"
+            },
+            {
+              "id": "b",
+              "text": "a superioridade de uma cultura"
+            },
+            {
+              "id": "c",
+              "text": "a data de cada autor"
+            },
+            {
+              "id": "d",
+              "text": "uma pergunta que ambas as posições enfrentam"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A pergunta comum dá o critério.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ler o *ren* como exatamente a «virtude» grega, sem ressalva, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "exotismo"
+            },
+            {
+              "id": "b",
+              "text": "assimilação"
+            },
+            {
+              "id": "c",
+              "text": "refutação"
+            },
+            {
+              "id": "d",
+              "text": "ancoragem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Apaga o papel próprio do termo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Reconhecer que algo não se traduz torna impossível qualquer comparação.",
+          "answerKey": false,
+          "explanationMarkdown": "Delimita a comparação sem anulá-la.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um critério explícito serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "esconder diferenças"
+            },
+            {
+              "id": "b",
+              "text": "dispensar a leitura"
+            },
+            {
+              "id": "c",
+              "text": "decidir de antemão o vencedor"
+            },
+            {
+              "id": "d",
+              "text": "que o leitor possa contestar a comparação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A comparação fica examinável.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m05.u02"
+      },
+      "title": "Avaliação — O eu: Hume e o budismo",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No argumento do SN 22.59, a mudança e a falta de controle servem para concluir que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só há o eu"
+            },
+            {
+              "id": "b",
+              "text": "os agregados não são o eu"
+            },
+            {
+              "id": "c",
+              "text": "não há sofrimento"
+            },
+            {
+              "id": "d",
+              "text": "o carro é eterno"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O que muda e não obedece não se toma por eu.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Hume e o budismo, nesses textos, diferem sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "em que só o budismo usa exemplos"
+            },
+            {
+              "id": "b",
+              "text": "em que só Hume nega um eu separado"
+            },
+            {
+              "id": "c",
+              "text": "em que um deles não argumenta"
+            },
+            {
+              "id": "d",
+              "text": "no fim a que a análise serve"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Um descreve a mente; o outro visa à libertação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A semelhança entre as duas análises prova influência histórica entre elas.",
+          "answerKey": false,
+          "explanationMarkdown": "Semelhança de argumento não demonstra contato.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção a ambos é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "como explicar a unidade da memória e da responsabilidade"
+            },
+            {
+              "id": "b",
+              "text": "que não existem percepções"
+            },
+            {
+              "id": "c",
+              "text": "que carros não andam"
+            },
+            {
+              "id": "d",
+              "text": "que nenhum dá razões"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a dificuldade que o próprio Hume reconhece no apêndice.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m05.u03"
+      },
+      "title": "Avaliação — Testemunho: Nyāya e Reid",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nyāya e Reid concordam em que o testemunho:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não vale nada"
+            },
+            {
+              "id": "b",
+              "text": "é fonte com peso próprio"
+            },
+            {
+              "id": "c",
+              "text": "é sempre infalível"
+            },
+            {
+              "id": "d",
+              "text": "é idêntico à percepção"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Nenhum o reduz a simples inferência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma diferença de enquadramento é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reid nega a experiência"
+            },
+            {
+              "id": "b",
+              "text": "o Nyāya classifica meios de conhecimento; Reid descreve disposições da natureza humana"
+            },
+            {
+              "id": "c",
+              "text": "só Reid fala de confiança"
+            },
+            {
+              "id": "d",
+              "text": "só o Nyāya dá exemplos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A pergunta de partida difere.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Aceitar o testemunho como fonte própria obriga a crer em todo relato.",
+          "answerKey": false,
+          "explanationMarkdown": "Razões contrárias derrotam a confiança.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma pergunta que a comparação deixa aberta é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se existem relatos"
+            },
+            {
+              "id": "b",
+              "text": "se Reid escreveu em sânscrito"
+            },
+            {
+              "id": "c",
+              "text": "que sinais bastam para julgar a confiabilidade"
+            },
+            {
+              "id": "d",
+              "text": "se o silogismo tem cinco membros"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Os dois precisam de critérios de confiança.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m05.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m05.u04"
+      },
+      "title": "Avaliação — Ensaio comparativo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m05.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um bom ensaio comparativo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "cita só um lado"
+            },
+            {
+              "id": "b",
+              "text": "dispensa localizadores"
+            },
+            {
+              "id": "c",
+              "text": "declara vencedor sem critério"
+            },
+            {
+              "id": "d",
+              "text": "usa fontes primárias dos dois lados"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem fontes dos dois lados não há comparação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Declarar limites da comparação:",
+          "options": [
+            {
+              "id": "a",
+              "text": "substitui os argumentos"
+            },
+            {
+              "id": "b",
+              "text": "delimita o que a conclusão autoriza"
+            },
+            {
+              "id": "c",
+              "text": "enfraquece o ensaio e deve ser evitado"
+            },
+            {
+              "id": "d",
+              "text": "é opcional quando a tese é forte"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Evita concluir além do que se leu.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A tese comparativa pode ser que duas posições parecidas respondem a perguntas diferentes.",
+          "answerKey": true,
+          "explanationMarkdown": "É uma conclusão legítima e contestável.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m05.u04.004",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio comparativo: envie, revisado, o ensaio redigido na atividade (1.500 a 2.000 palavras); não se trata de um segundo texto.",
+          "expectedPoints": [
+            "Problema delimitado.",
+            "Posições expostas com fidelidade e fontes.",
+            "Critério e avaliação fundamentados.",
+            "Limites declarados."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c15",
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

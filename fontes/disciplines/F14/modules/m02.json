@@ -1,0 +1,835 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f14.m02",
+    "title": "Evidência, vieses e incerteza",
+    "description": "Probabilidade, heurísticas, demarcação e calibração.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f14.m02.u01",
+        "title": "Evidência e probabilidade",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Distinguir a probabilidade de uma hipótese dada a evidência da probabilidade da evidência dada a hipótese.",
+          "Considerar a taxa de base.",
+          "Aplicar em casos simples."
+        ],
+        "theoryMarkdown": "### Inverter não vale\n\nA chance de um teste dar positivo **se** há doença não é a chance de haver doença **se** o teste deu positivo. Depende também de quão comum é a doença (**taxa de base**) e de quantos positivos são falsos.\n\n### Um exemplo\n\nEm 1.000 pessoas, 10 têm a condição. O teste acerta 9 delas e erra 5% das 990 sem a condição (cerca de 50). Entre 59 positivos, só 9 têm a condição: cerca de 15%.\n\n### Evidência\n\nUm dado apoia uma hipótese quando é mais esperado se ela for verdadeira do que se for falsa.",
+        "concepts": [
+          {
+            "id": "concept.f14.taxa-de-base",
+            "term": "Taxa de base",
+            "definitionMarkdown": "Frequência da condição antes da evidência particular."
+          },
+          {
+            "id": "concept.f14.razao-verossimilhanca",
+            "term": "Força da evidência",
+            "definitionMarkdown": "Comparação entre quão esperado é o dado sob a hipótese e sob a sua negação."
+          }
+        ],
+        "examplesMarkdown": "- Um alarme que dispara por vapor de chuveiro é pouco informativo sobre incêndio, mesmo que sempre dispare quando há fogo.",
+        "reflectionQuestions": [
+          "Por que a intuição erra nesses casos?",
+          "Uma evidência pode aumentar a probabilidade sem torná-la alta?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tversky.judgment.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.peirce.ilustracoes.3-6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.bayes.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m02.u01.01",
+            "promptMarkdown": "Que é taxa de base?",
+            "answerHintMarkdown": "A frequência antes da evidência."
+          },
+          {
+            "id": "rp.f14.m02.u01.02",
+            "promptMarkdown": "Quando um dado apoia uma hipótese?",
+            "answerHintMarkdown": "Quando é mais esperado se ela for verdadeira."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Evidência e probabilidade",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o artigo de Tversky e Kahneman, com atenção à parte sobre representatividade.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tversky.judgment.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Calcular com frequências",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Refaça o exemplo com taxa de base de 100 em 1.000 e explique a diferença.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tversky.judgment.integral",
+              "ref.peirce.ilustracoes.3-6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tversky.judgment.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.bayes.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m02.u02",
+        "title": "Heurísticas e vieses",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Descrever três heurísticas.",
+          "Reconhecer os vieses associados.",
+          "Discutir o alcance filosófico."
+        ],
+        "theoryMarkdown": "### Três atalhos\n\nTversky e Kahneman descrevem a **representatividade** (julgar pela semelhança), a **disponibilidade** (pela facilidade de lembrar) e a **ancoragem** (ajustar pouco a partir de um número inicial).\n\n### Úteis e falhos\n\nOs atalhos costumam funcionar, mas produzem **erros sistemáticos**. Saber disso não nos imuniza.\n\n### Cuidado\n\nChamar de «viés» a posição do adversário, sem examinar os argumentos, é também um atalho.",
+        "concepts": [
+          {
+            "id": "concept.f14.heuristica",
+            "term": "Heurística",
+            "definitionMarkdown": "Regra prática que simplifica um julgamento."
+          },
+          {
+            "id": "concept.f14.vies",
+            "term": "Viés",
+            "definitionMarkdown": "Desvio sistemático do julgamento."
+          }
+        ],
+        "examplesMarkdown": "- Depois de ver muitas notícias de um acidente, superestimar o seu risco (disponibilidade).",
+        "reflectionQuestions": [
+          "Há como reduzir o próprio viés?",
+          "Falar de vieses alheios refuta suas teses?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tversky.judgment.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.stebbing.pensar.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.vieses.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m02.u02.01",
+            "promptMarkdown": "Quais as três heurísticas?",
+            "answerHintMarkdown": "Representatividade, disponibilidade, ancoragem."
+          },
+          {
+            "id": "rp.f14.m02.u02.02",
+            "promptMarkdown": "Viés refuta um argumento?",
+            "answerHintMarkdown": "Não por si."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Heurísticas e vieses",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Releia o artigo, agora nas partes sobre disponibilidade e ancoragem.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tversky.judgment.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u02.t02",
+            "type": "REFLECTION",
+            "title": "Observar um julgamento próprio",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Descreva um julgamento seu, o atalho provável e um procedimento para testá-lo.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tversky.judgment.integral",
+              "ref.stebbing.pensar.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c15",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tversky.judgment.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.vieses.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m02.u03",
+        "title": "Demarcação: ciência, pseudociência e refutabilidade",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Expor o critério de Popper.",
+          "Aplicá-lo a afirmações.",
+          "Examinar objeções."
+        ],
+        "theoryMarkdown": "### Refutabilidade\n\nPopper propõe que o que distingue uma teoria científica é que ela **proíbe** algo: há observações possíveis que a contradiriam. Uma teoria que acomoda qualquer resultado não arrisca nada.\n\n### Não é verdade nem sentido\n\nO critério separa científico de não científico, não verdadeiro de falso, nem com sentido de sem sentido.\n\n### Objeções\n\nTestes envolvem **hipóteses auxiliares**: diante de um resultado contrário, pode-se rever uma delas. Discute-se se há um critério único.",
+        "concepts": [
+          {
+            "id": "concept.f14.refutabilidade",
+            "term": "Refutabilidade",
+            "definitionMarkdown": "Possibilidade de observações contradizerem a teoria."
+          },
+          {
+            "id": "concept.f14.hipotese-auxiliar",
+            "term": "Hipótese auxiliar",
+            "definitionMarkdown": "Suposição adicional usada para extrair previsões."
+          }
+        ],
+        "examplesMarkdown": "- «Vai chover ou não vai chover» nada proíbe e, por isso, nada arrisca.",
+        "reflectionQuestions": [
+          "O que é salvar uma teoria legitimamente?",
+          "Há conhecimento valioso não refutável?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.popper.conjectures.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.investigacao.4-5",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.pseudociencia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m02.u03.01",
+            "promptMarkdown": "O que o critério exige?",
+            "answerHintMarkdown": "Que a teoria proíba algo."
+          },
+          {
+            "id": "rp.f14.m02.u03.02",
+            "promptMarkdown": "Que objeção há?",
+            "answerHintMarkdown": "Hipóteses auxiliares."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m02.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m02.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Demarcação: ciência, pseudociência e refutabilidade",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 1.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.popper.conjectures.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u03.t02",
+            "type": "DEBATE",
+            "title": "Debater o critério",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Um caso que ele decide bem e um que o complica.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.popper.conjectures.1",
+              "ref.hume.investigacao.4-5"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c13",
+              "comp.c11"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.popper.conjectures.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.pseudociencia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m02.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m02.u04",
+        "title": "Incerteza e decisão: o que dizer quando não se sabe",
+        "level": 2,
+        "estimatedMinutes": 305,
+        "learningObjectives": [
+          "Graduar a confiança.",
+          "Distinguir ignorância, risco e controvérsia.",
+          "Comunicar limites sem omitir o que se sabe."
+        ],
+        "theoryMarkdown": "### Graus\n\nEntre «certo» e «não sei nada» há graus. Uma boa afirmação diz **quão** confiante está e **por quê**.\n\n### Três situações\n\n**Risco**: conhecemos probabilidades. **Ignorância**: não as temos. **Controvérsia**: especialistas divergem, e é preciso saber sobre o quê.\n\n### Honestidade\n\nFabricar dúvida sobre o que está bem estabelecido e afirmar com certeza o que é aberto são erros opostos.",
+        "concepts": [
+          {
+            "id": "concept.f14.calibracao",
+            "term": "Calibração",
+            "definitionMarkdown": "Ajuste entre a confiança declarada e a força das razões."
+          },
+          {
+            "id": "concept.f14.controversia-genuina",
+            "term": "Controvérsia genuína",
+            "definitionMarkdown": "Divergência fundamentada entre quem domina o assunto."
+          }
+        ],
+        "examplesMarkdown": "- «Os dados sugerem, com amostra pequena, que...» é mais informativo que «está provado» ou «ninguém sabe».",
+        "reflectionQuestions": [
+          "Quando suspender o juízo?",
+          "Dúvida pode ser usada como arma?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.clifford.ethics.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.arendt.truth.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m02.u04.01",
+            "promptMarkdown": "Que é calibração?",
+            "answerHintMarkdown": "Confiança proporcional às razões."
+          },
+          {
+            "id": "rp.f14.m02.u04.02",
+            "promptMarkdown": "Que erros opostos há?",
+            "answerHintMarkdown": "Falsa dúvida e falsa certeza."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m02.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m02.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Incerteza e decisão: o que dizer quando não se sabe",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a primeira parte de Clifford.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.clifford.ethics.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u04.t02",
+            "type": "SUMMARY",
+            "title": "Reescrever afirmações",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Reescreva três afirmações categóricas indicando grau de confiança e razões.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.clifford.ethics.1",
+              "ref.arendt.truth.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c11",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.clifford.ethics.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m02.u04.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f14.m02.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m02.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

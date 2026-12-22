@@ -1,0 +1,620 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f14.m01",
+    "title": "Reconstrução caridosa de argumentos",
+    "description": "Premissas implícitas, caridade e refutações aparentes.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f14.m01.u01",
+        "title": "Reconstruir antes de criticar",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Identificar tese, premissas e conclusão num texto corrido.",
+          "Distinguir premissas explícitas e implícitas.",
+          "Verificar se a reconstrução é fiel."
+        ],
+        "theoryMarkdown": "### Três passos\n\nPrimeiro, **o que se quer sustentar** (a conclusão). Segundo, **o que se oferece em apoio** (premissas). Terceiro, **o que falta** para que o apoio chegue à conclusão (premissas implícitas).\n\n### Fidelidade e força\n\nUma premissa acrescentada deve ser a mais plausível que o autor aceitaria e que baste para a ligação. Não se deve pôr na boca dele algo mais fraco só para derrubá-lo.\n\n### O esquema de Toulmin\n\nToulmin propõe olhar para **dados**, **conclusão**, **garantia** (o que autoriza passar de uns a outra), **apoio** da garantia, **qualificador** («provavelmente») e condições de **refutação**. O esquema serve a argumentos que não são dedutivos.",
+        "concepts": [
+          {
+            "id": "concept.f14.premissa-implicita",
+            "term": "Premissa implícita",
+            "definitionMarkdown": "Suposição não dita, necessária à passagem para a conclusão."
+          },
+          {
+            "id": "concept.f14.garantia-toulmin",
+            "term": "Garantia",
+            "definitionMarkdown": "Regra ou princípio que autoriza passar dos dados à conclusão."
+          }
+        ],
+        "examplesMarkdown": "- «Ele é servidor, logo declarou o bem»: a garantia implícita é «servidores declaram bens», e ela admite exceções.",
+        "reflectionQuestions": [
+          "Quando uma premissa acrescentada deixa de ser fiel?",
+          "Todo argumento cabe num esquema dedutivo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.toulmin.uses.3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.stebbing.pensar.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.argumento.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m01.u01.01",
+            "promptMarkdown": "O que é a garantia em Toulmin?",
+            "answerHintMarkdown": "O que autoriza passar dos dados à conclusão."
+          },
+          {
+            "id": "rp.f14.m01.u01.02",
+            "promptMarkdown": "Como escolher a premissa implícita?",
+            "answerHintMarkdown": "A mais plausível que baste e que o autor aceitaria."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Reconstruir antes de criticar",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 3 de Toulmin.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.toulmin.uses.3"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Reconstruir um argumento público",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escolha um parágrafo de opinião (sem atribuir a pessoas), reconstrua-o nos dois modos (premissas e conclusão; esquema de Toulmin) e compare.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.toulmin.uses.3",
+              "ref.stebbing.pensar.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.toulmin.uses.3"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.argumento.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m01.u02",
+        "title": "O princípio de caridade",
+        "level": 2,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar a caridade interpretativa.",
+          "Aplicá-la a um texto difícil.",
+          "Distinguir caridade de concordância."
+        ],
+        "theoryMarkdown": "### Interpretar maximizando o sentido\n\nDavidson argumenta que só se pode reconhecer um desacordo **contra um fundo de acordo**: se quase tudo o que o outro diz nos parece absurdo, o mais provável é que o estejamos traduzindo mal.\n\n### Na prática\n\nEntre leituras possíveis, prefira a que torna o texto mais coerente e mais plausível, **sem** ultrapassar o que ele diz. Depois critique essa versão.\n\n### Limite\n\nCaridade não é concordar nem corrigir o autor em silêncio; há textos incoerentes, e a leitura deve poder mostrá-lo.",
+        "concepts": [
+          {
+            "id": "concept.f14.caridade-interpretativa",
+            "term": "Caridade interpretativa",
+            "definitionMarkdown": "Preferir a leitura que dá ao texto mais coerência e plausibilidade, dentro do que ele diz."
+          },
+          {
+            "id": "concept.f14.desacordo-inteligivel",
+            "term": "Desacordo inteligível",
+            "definitionMarkdown": "Só se discorda de quem se consegue entender, e isso supõe muito acordo."
+          }
+        ],
+        "examplesMarkdown": "- «Nada muda» num texto que descreve mudanças: antes de acusar contradição, pergunte se «nada» se refere a um princípio subjacente.",
+        "reflectionQuestions": [
+          "Até onde a caridade pode ir?",
+          "Caridade com textos de outra cultura pode virar assimilação?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.davidson.scheme.caridade",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.zhuangzi.1-2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.argumento.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m01.u02.01",
+            "promptMarkdown": "Por que o desacordo supõe acordo?",
+            "answerHintMarkdown": "Sem base comum, não sabemos do que o outro fala."
+          },
+          {
+            "id": "rp.f14.m01.u02.02",
+            "promptMarkdown": "Caridade é concordar?",
+            "answerHintMarkdown": "Não."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: O princípio de caridade",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a parte final do artigo de Davidson.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.davidson.scheme.caridade"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u02.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Aplicar a caridade",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Proponha duas leituras de um trecho difícil e justifique a preferida.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.davidson.scheme.caridade",
+              "ref.zhuangzi.1-2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.davidson.scheme.caridade"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.argumento.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m01.u03",
+        "title": "Refutações aparentes",
+        "level": 2,
+        "estimatedMinutes": 305,
+        "learningObjectives": [
+          "Distinguir refutação de aparência de refutação.",
+          "Identificar ambiguidades.",
+          "Separar erro formal e erro de conteúdo."
+        ],
+        "theoryMarkdown": "### Parecer refutar\n\nAristóteles abre as *Refutações sofísticas* distinguindo os raciocínios que são conclusivos dos que só **parecem**. Entre as fontes da aparência estão as ligadas à **linguagem** (ambiguidade) e as fora dela (como tratar o acidental como essencial).\n\n### Diagnóstico\n\nDiante de um argumento suspeito, pergunte: as palavras têm o mesmo sentido em todas as premissas? A forma autoriza a conclusão? As premissas são aceitáveis?\n\n### Não basta o nome\n\nDar a uma falha um nome de falácia não substitui mostrar **onde** o passo falha (F07).",
+        "concepts": [
+          {
+            "id": "concept.f14.refutacao-aparente",
+            "term": "Refutação aparente",
+            "definitionMarkdown": "Argumento que parece contradizer o adversário sem fazê-lo."
+          },
+          {
+            "id": "concept.f14.equivoco",
+            "term": "Equívoco",
+            "definitionMarkdown": "Uso de um termo em sentidos diferentes dentro do mesmo argumento."
+          }
+        ],
+        "examplesMarkdown": "- «O fim de uma coisa é a sua perfeição; a morte é o fim da vida; logo a morte é a perfeição da vida»: «fim» muda de sentido.",
+        "reflectionQuestions": [
+          "Todo argumento ambíguo é mau?",
+          "Nomear a falácia ajuda ou atrapalha o debate?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.refutacoes.4-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.aristoteles.refutacoes.1-3",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m01.u03.01",
+            "promptMarkdown": "O que é uma refutação aparente?",
+            "answerHintMarkdown": "Parece refutar, mas não refuta."
+          },
+          {
+            "id": "rp.f14.m01.u03.02",
+            "promptMarkdown": "Qual o teste do equívoco?",
+            "answerHintMarkdown": "Ver se o termo mantém o sentido."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m01.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m01.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Refutações aparentes",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 4 e 5 das Refutações sofísticas.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.refutacoes.4-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u03.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Diagnosticar três argumentos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Para três argumentos (um ambíguo, um inválido e um com premissa duvidosa), diga onde está a falha.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.refutacoes.4-5",
+              "ref.aristoteles.refutacoes.1-3"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c06",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.refutacoes.4-5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m01.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f14.m01.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m01.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

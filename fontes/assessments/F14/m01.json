@@ -1,0 +1,421 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f14",
+  "assessments": [
+    {
+      "id": "asmt.f14.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m01.u01"
+      },
+      "title": "Avaliação — Reconstruir antes de criticar",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«A ponte está fechada, porque há rachaduras.» A premissa implícita mais adequada é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem fecha pontes erra"
+            },
+            {
+              "id": "b",
+              "text": "rachaduras não existem"
+            },
+            {
+              "id": "c",
+              "text": "toda ponte está fechada"
+            },
+            {
+              "id": "d",
+              "text": "pontes com rachaduras devem ser fechadas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Liga o dado à conclusão sem exagerar o que o falante precisa supor.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No esquema de Toulmin, «provavelmente» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a garantia"
+            },
+            {
+              "id": "b",
+              "text": "o qualificador"
+            },
+            {
+              "id": "c",
+              "text": "o dado"
+            },
+            {
+              "id": "d",
+              "text": "o apoio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ele indica a força com que a conclusão é afirmada.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Ao reconstruir, convém escolher a premissa implícita mais fraca possível para facilitar a refutação.",
+          "answerKey": false,
+          "explanationMarkdown": "A premissa deve ser a mais plausível que o autor aceitaria.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um argumento com conclusão provável e condições de exceção:",
+          "options": [
+            {
+              "id": "a",
+              "text": "só vale na matemática"
+            },
+            {
+              "id": "b",
+              "text": "não tem conclusão"
+            },
+            {
+              "id": "c",
+              "text": "é sempre falacioso"
+            },
+            {
+              "id": "d",
+              "text": "pode ser bom sem ser dedutivamente válido"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Argumentos revisáveis têm força sem garantir a verdade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m01.u02"
+      },
+      "title": "Avaliação — O princípio de caridade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Davidson, se as frases de alguém nos parecem quase todas falsas, o mais razoável é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "concluir que a pessoa não tem crenças"
+            },
+            {
+              "id": "b",
+              "text": "encerrar a conversa"
+            },
+            {
+              "id": "c",
+              "text": "suspeitar da nossa interpretação"
+            },
+            {
+              "id": "d",
+              "text": "aceitar tudo sem exame"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A atribuição de erro maciço sugere má tradução.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ler com caridade um texto obscuro significa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorar passagens difíceis"
+            },
+            {
+              "id": "b",
+              "text": "preferir a leitura mais coerente que o texto suporta"
+            },
+            {
+              "id": "c",
+              "text": "substituir o que o autor disse pelo que achamos"
+            },
+            {
+              "id": "d",
+              "text": "concordar com a conclusão"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A caridade tem como limite o que está escrito.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma leitura caridosa pode terminar mostrando que o texto é incoerente.",
+          "answerKey": true,
+          "explanationMarkdown": "Caridade não impede a conclusão negativa quando as alternativas falham.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um risco de caridade excessiva é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ler o texto duas vezes"
+            },
+            {
+              "id": "b",
+              "text": "entender demais o texto"
+            },
+            {
+              "id": "c",
+              "text": "citar com localizador"
+            },
+            {
+              "id": "d",
+              "text": "transformar o autor em porta-voz das nossas opiniões"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O ganho de plausibilidade não pode apagar o que é estranho no texto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m01.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m01.u03"
+      },
+      "title": "Avaliação — Refutações aparentes",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m01.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No exemplo do «fim» e da morte, o erro está em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "falar de morte"
+            },
+            {
+              "id": "b",
+              "text": "usar «fim» como meta e como término"
+            },
+            {
+              "id": "c",
+              "text": "a conclusão ser desagradável"
+            },
+            {
+              "id": "d",
+              "text": "não haver premissas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O termo médio muda de sentido entre as premissas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para rejeitar um argumento válido é preciso:",
+          "options": [
+            {
+              "id": "a",
+              "text": "mudar de assunto"
+            },
+            {
+              "id": "b",
+              "text": "mostrar que uma premissa é falsa ou não aceitável"
+            },
+            {
+              "id": "c",
+              "text": "chamá-lo de sofisma"
+            },
+            {
+              "id": "d",
+              "text": "dizer que a conclusão é estranha, apenas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sendo válido, a conclusão segue; resta discutir premissas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Dar o nome de uma falácia a um argumento basta para refutá-lo.",
+          "answerKey": false,
+          "explanationMarkdown": "É preciso mostrar o passo que falha.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m01.u03.004",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Reconstrua um argumento difícil encontrado num texto lido no curso, com premissas numeradas, premissas implícitas marcadas e um diagnóstico da sua força.",
+          "expectedPoints": [
+            "Conclusão identificada com exatidão.",
+            "Premissas numeradas e implícitas marcadas.",
+            "Leitura caridosa justificada.",
+            "Diagnóstico com razões."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

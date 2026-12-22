@@ -1,0 +1,563 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f14",
+  "assessments": [
+    {
+      "id": "asmt.f14.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m02.u01"
+      },
+      "title": "Avaliação — Evidência e probabilidade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No exemplo, entre os positivos a proporção com a condição é baixa porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há taxa de base"
+            },
+            {
+              "id": "b",
+              "text": "o teste nunca acerta"
+            },
+            {
+              "id": "c",
+              "text": "o cálculo ignora os doentes"
+            },
+            {
+              "id": "d",
+              "text": "a condição é rara e há muitos falsos positivos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cerca de 50 falsos positivos superam 9 verdadeiros.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um dado apoia uma hipótese quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "confirma o que já queríamos"
+            },
+            {
+              "id": "b",
+              "text": "é citado por muitos"
+            },
+            {
+              "id": "c",
+              "text": "é raro em qualquer caso"
+            },
+            {
+              "id": "d",
+              "text": "é mais esperado se ela for verdadeira do que se for falsa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a comparação entre as duas condições.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A probabilidade de positivo dado que há doença é sempre igual à de doença dado o positivo.",
+          "answerKey": false,
+          "explanationMarkdown": "As duas diferem e dependem da taxa de base.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Julgar que alguém é bibliotecário só porque «parece bibliotecário», sem olhar quantos há, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma dedução válida"
+            },
+            {
+              "id": "b",
+              "text": "aplicar o teorema corretamente"
+            },
+            {
+              "id": "c",
+              "text": "um argumento de autoridade"
+            },
+            {
+              "id": "d",
+              "text": "ignorar a taxa de base"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o caso clássico da representatividade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m02.u02"
+      },
+      "title": "Avaliação — Heurísticas e vieses",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Julgar a frequência de algo pela facilidade com que exemplos vêm à mente é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "disponibilidade"
+            },
+            {
+              "id": "b",
+              "text": "dedução"
+            },
+            {
+              "id": "c",
+              "text": "representatividade"
+            },
+            {
+              "id": "d",
+              "text": "ancoragem"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A lembrança fácil substitui a contagem.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Estimar um preço depois de ouvir um número alto e ficar perto dele ilustra:",
+          "options": [
+            {
+              "id": "a",
+              "text": "modus ponens"
+            },
+            {
+              "id": "b",
+              "text": "ancoragem"
+            },
+            {
+              "id": "c",
+              "text": "disponibilidade"
+            },
+            {
+              "id": "d",
+              "text": "caridade"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O ajuste a partir do ponto inicial é insuficiente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Conhecer a existência de um viés garante que não se cairá nele.",
+          "answerKey": false,
+          "explanationMarkdown": "O conhecimento ajuda pouco sem procedimentos de checagem.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que o oponente «só pensa assim por viés» e parar aí:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é evidência direta"
+            },
+            {
+              "id": "b",
+              "text": "refuta o argumento"
+            },
+            {
+              "id": "c",
+              "text": "não examina as razões dele"
+            },
+            {
+              "id": "d",
+              "text": "é caridade interpretativa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A origem de uma crença não decide, por si, sua verdade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m02.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m02.u03"
+      },
+      "title": "Avaliação — Demarcação: ciência, pseudociência e refutabilidade",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m02.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo o critério de Popper, uma teoria é científica se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "já foi confirmada muitas vezes"
+            },
+            {
+              "id": "b",
+              "text": "há observações possíveis que a contradiriam"
+            },
+            {
+              "id": "c",
+              "text": "é aceita pela maioria"
+            },
+            {
+              "id": "d",
+              "text": "não pode ser testada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Importa o que ela proíbe.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma previsão falha; o cientista revê o instrumento e não a teoria. Isso:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é sempre desonesto"
+            },
+            {
+              "id": "b",
+              "text": "pode ser legítimo, se a revisão puder ser testada"
+            },
+            {
+              "id": "c",
+              "text": "mostra que não há ciência"
+            },
+            {
+              "id": "d",
+              "text": "prova a teoria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O problema é a revisão que apenas blinda a teoria.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Popper, o que não é científico é sem sentido.",
+          "answerKey": false,
+          "explanationMarkdown": "O critério é de demarcação, não de significado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u03.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma explicação que se ajusta a qualquer resultado:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é demonstrativa"
+            },
+            {
+              "id": "b",
+              "text": "é necessariamente falsa"
+            },
+            {
+              "id": "c",
+              "text": "é a mais forte possível"
+            },
+            {
+              "id": "d",
+              "text": "não arrisca ser refutada"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem proibir nada, não pode ser testada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m02.u04",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m02.u04"
+      },
+      "title": "Avaliação — Incerteza e decisão: o que dizer quando não se sabe",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m02.u04.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma afirmação bem calibrada:",
+          "options": [
+            {
+              "id": "a",
+              "text": "depende do tom de voz"
+            },
+            {
+              "id": "b",
+              "text": "indica a força das razões que a sustentam"
+            },
+            {
+              "id": "c",
+              "text": "é sempre categórica"
+            },
+            {
+              "id": "d",
+              "text": "evita qualquer compromisso"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A confiança acompanha a evidência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c11"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u04.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Há controvérsia genuína quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o assunto é popular"
+            },
+            {
+              "id": "b",
+              "text": "alguém nega sem argumento"
+            },
+            {
+              "id": "c",
+              "text": "ninguém estudou"
+            },
+            {
+              "id": "d",
+              "text": "quem domina o tema diverge com razões"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Nem toda negação é controvérsia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u04.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Apresentar como aberta uma questão bem estabelecida pode enganar tanto quanto a falsa certeza.",
+          "answerKey": true,
+          "explanationMarkdown": "A dúvida fabricada distorce o estado das razões.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m02.u04.004",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Tome uma afirmação incerta de interesse público (sem posicionar-se politicamente), diga o que a apoiaria, o que a enfraqueceria e com que grau de confiança você a sustentaria hoje.",
+          "expectedPoints": [
+            "Formula a afirmação com precisão.",
+            "Indica evidências pró e contra.",
+            "Declara grau de confiança.",
+            "Justifica o grau."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION",
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c11",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

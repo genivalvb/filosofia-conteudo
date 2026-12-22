@@ -1,0 +1,421 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f14",
+  "assessments": [
+    {
+      "id": "asmt.f14.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m03.u01"
+      },
+      "title": "Avaliação — Ler um texto filosófico criticamente",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Mill sustenta que silenciar uma opinião supostamente falsa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "garante a certeza"
+            },
+            {
+              "id": "b",
+              "text": "só prejudica quem fala"
+            },
+            {
+              "id": "c",
+              "text": "é sempre inofensivo"
+            },
+            {
+              "id": "d",
+              "text": "priva do confronto que mantém viva a verdade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Mesmo a opinião errada ajuda a compreender as razões da correta.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A alegação de que a opinião suprimida pode ser verdadeira tem como alvo quem:",
+          "options": [
+            {
+              "id": "a",
+              "text": "discute demais"
+            },
+            {
+              "id": "b",
+              "text": "escreve pouco"
+            },
+            {
+              "id": "c",
+              "text": "se supõe infalível ao suprimi-la"
+            },
+            {
+              "id": "d",
+              "text": "nunca tem opinião"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Suprimir por certeza de falsidade supõe não poder errar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Mill, uma verdade nunca contestada corre o risco de ser mantida como fórmula sem compreensão.",
+          "answerKey": true,
+          "explanationMarkdown": "É o dogma morto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u01.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção interna a Mill perguntaria:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem imprimiu o livro"
+            },
+            {
+              "id": "b",
+              "text": "se o capítulo é longo"
+            },
+            {
+              "id": "c",
+              "text": "por que ele nasceu no século XIX"
+            },
+            {
+              "id": "d",
+              "text": "se o próprio valor do confronto vale quando a discussão só confunde os participantes"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Usa o critério do autor, o ganho em verdade, contra um caso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m03.u02"
+      },
+      "title": "Avaliação — Verdade de fato e opinião: Arendt",
+      "kind": "OBJECTIVE",
+      "instructionsMarkdown": "Questões objetivas, corrigidas pelo gabarito. Depois do envio, cada questão mostra a explicação e o trecho a revisar.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Arendt, a verdade factual é frágil porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é irrelevante para a política"
+            },
+            {
+              "id": "b",
+              "text": "não admite erro"
+            },
+            {
+              "id": "c",
+              "text": "depende de testemunhos e registros que podem ser apagados"
+            },
+            {
+              "id": "d",
+              "text": "é demonstrada como um teorema"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Diferente da verdade racional, não se reconstrói pelo raciocínio.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo a distinção apresentada, a opinião legítima:",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa qualquer informação"
+            },
+            {
+              "id": "b",
+              "text": "substitui os fatos"
+            },
+            {
+              "id": "c",
+              "text": "é o mesmo que um teorema"
+            },
+            {
+              "id": "d",
+              "text": "pode divergir, mas deve respeitar os fatos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem fatos comuns não há debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Tratar um acontecimento documentado como questão de gosto elimina o chão comum da discussão.",
+          "answerKey": true,
+          "explanationMarkdown": "É o risco que o ensaio descreve.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u02.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A dificuldade que permanece é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "saber se há números"
+            },
+            {
+              "id": "b",
+              "text": "decidir o gênero do ensaio"
+            },
+            {
+              "id": "c",
+              "text": "separar fato de interpretação em casos em que a descrição já avalia"
+            },
+            {
+              "id": "d",
+              "text": "provar um silogismo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Muitas descrições já vêm carregadas de avaliação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f14.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f14.m03.u03"
+      },
+      "title": "Avaliação — Ensaio: análise crítica de um texto",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f14.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Antes de criticar, um bom ensaio:",
+          "options": [
+            {
+              "id": "a",
+              "text": "reconstrói a posição de modo que o autor a reconheça"
+            },
+            {
+              "id": "b",
+              "text": "resume só as frases fracas"
+            },
+            {
+              "id": "c",
+              "text": "omite o texto"
+            },
+            {
+              "id": "d",
+              "text": "declara a posição errada"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A crítica só vale contra a posição real.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Entre duas objeções, convém escolher:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a que xinga o autor"
+            },
+            {
+              "id": "b",
+              "text": "a que não toca a conclusão"
+            },
+            {
+              "id": "c",
+              "text": "a mais fácil de responder"
+            },
+            {
+              "id": "d",
+              "text": "a que atinge uma premissa de que o argumento depende"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Só essa testa o argumento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A nota do ensaio depende de o estudante concordar com o texto analisado.",
+          "answerKey": false,
+          "explanationMarkdown": "Avaliam-se razões e fidelidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f14.m03.u03.004",
+          "type": "ESSAY",
+          "promptMarkdown": "Análise crítica de um texto: envie, revisado, o ensaio redigido na atividade (1.000 a 1.500 palavras); não se trata de um segundo texto.",
+          "expectedPoints": [
+            "Reconstrução fiel.",
+            "Avaliação de premissas e inferência.",
+            "Objeção forte respondida.",
+            "Conclusão própria justificada."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c05",
+            "comp.c13",
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,845 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f14.m05",
+    "title": "Comparação entre tradições",
+    "description": "Método de comparação, o eu, o testemunho e o ensaio comparativo.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f14.m05.u01",
+        "title": "Comparar sem assimilar",
+        "level": 3,
+        "estimatedMinutes": 320,
+        "learningObjectives": [
+          "Explicar o método de comparação sobre um mesmo problema.",
+          "Evitar assimilação e exotismo.",
+          "Declarar critério e limites."
+        ],
+        "theoryMarkdown": "### O método\n\nEscolha **um problema** (não duas «culturas»); exponha cada posição nos seus termos; diga o **critério**; aponte semelhanças, diferenças e o que **não se traduz**.\n\n### Dois erros\n\n**Assimilar**: ler o outro como se dissesse o nosso. **Exotizar**: tratá-lo como sem argumentos ou incomparável.\n\n### Exemplo\n\nAristóteles e Confúcio falam de formação do caráter pela prática; o meio-termo e o rito não são a mesma coisa.",
+        "concepts": [
+          {
+            "id": "concept.f14.comparacao-por-problema",
+            "term": "Comparação por problema",
+            "definitionMarkdown": "Confronto de respostas a uma mesma pergunta."
+          },
+          {
+            "id": "concept.f14.intraduzivel",
+            "term": "Resíduo não traduzido",
+            "definitionMarkdown": "Aspecto que não passa de um vocabulário a outro sem perda."
+          }
+        ],
+        "examplesMarkdown": "- Comparar «virtude» e *ren* pede dizer o que cada termo faz em seu contexto.",
+        "reflectionQuestions": [
+          "Como saber se o problema é o mesmo?",
+          "Todo resíduo impede a comparação?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.aristoteles.etica-nicomaco.2-virtude",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.confucio.analectos.ren-li",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.davidson.scheme.caridade",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.comparada.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m05.u01.01",
+            "promptMarkdown": "Quais os dois erros?",
+            "answerHintMarkdown": "Assimilar e exotizar."
+          },
+          {
+            "id": "rp.f14.m05.u01.02",
+            "promptMarkdown": "O que se declara?",
+            "answerHintMarkdown": "Critério e limites."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Comparar sem assimilar",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os trechos de Aristóteles e dos Analectos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.aristoteles.etica-nicomaco.2-virtude",
+              "ref.confucio.analectos.ren-li"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u01.t02",
+            "type": "COMPARISON",
+            "title": "Comparar formação do caráter",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique o método aos dois textos.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.etica-nicomaco.2-virtude",
+              "ref.confucio.analectos.ren-li",
+              "ref.davidson.scheme.caridade"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.aristoteles.etica-nicomaco.2-virtude",
+              "ref.confucio.analectos.ren-li"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.comparada.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m05.u02",
+        "title": "O eu: Hume e o budismo",
+        "level": 3,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Expor a análise do eu nos dois.",
+          "Comparar finalidades.",
+          "Indicar limites."
+        ],
+        "theoryMarkdown": "### Hume\n\nNo *Tratado* (I, 4, 6), ao olhar para dentro encontra sempre alguma percepção particular e nunca um eu separado; a mente é comparada a um **feixe** ou a um teatro sem palco.\n\n### O discurso budista\n\nNo SN 22.59, forma, sensação, percepção, formações e consciência não são o eu, pois mudam e não obedecem ao querer. O *Milindapañha* usa a imagem do **carro**: o nome não designa uma peça única.\n\n### Comparar\n\nHá semelhança de análise; os **fins** diferem: descrição da mente e, no budismo, cessação do sofrimento.",
+        "concepts": [
+          {
+            "id": "concept.f14.feixe",
+            "term": "Feixe de percepções",
+            "definitionMarkdown": "Imagem de Hume para a mente."
+          },
+          {
+            "id": "concept.f14.nao-eu",
+            "term": "Não eu",
+            "definitionMarkdown": "Negação de um eu permanente nos agregados."
+          }
+        ],
+        "examplesMarkdown": "- Procurar o «time» entre os jogadores, o campo e o uniforme: nenhum item sozinho é o time.",
+        "reflectionQuestions": [
+          "Sem eu, quem lembra?",
+          "A semelhança de argumento implica a mesma doutrina?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.tratado.1-4-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sutta.sn22-59",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.milindapanha.2-1-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m05.u02.01",
+            "promptMarkdown": "O que Hume encontra ao olhar para dentro?",
+            "answerHintMarkdown": "Percepções, nunca um eu separado."
+          },
+          {
+            "id": "rp.f14.m05.u02.02",
+            "promptMarkdown": "Que imagem usa o Milindapañha?",
+            "answerHintMarkdown": "O carro."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: O eu: Hume e o budismo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o trecho do Tratado, o SN 22.59 e o trecho do Milindapañha.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6",
+              "ref.sutta.sn22-59",
+              "ref.milindapanha.2-1-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u02.t02",
+            "type": "COMPARISON",
+            "title": "Comparar duas análises do eu",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Critério, semelhança, diferença de fim e limite.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6",
+              "ref.sutta.sn22-59",
+              "ref.milindapanha.2-1-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6",
+              "ref.sutta.sn22-59",
+              "ref.milindapanha.2-1-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m05.u03",
+        "title": "Testemunho: Nyāya e Reid",
+        "level": 3,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Expor a palavra confiável no Nyāya.",
+          "Expor a credulidade em Reid.",
+          "Comparar."
+        ],
+        "theoryMarkdown": "### Śabda\n\nNo *Nyāya-sūtra*, a **palavra** de alguém confiável é um meio de conhecimento ao lado de percepção, inferência e comparação.\n\n### Reid\n\nHá em nós disposições de **veracidade** e **credulidade**; a experiência corrige a confiança, não a cria.\n\n### Comparar\n\nAmbos recusam reduzir o relato a mera inferência, com vocabulários diferentes: um discute meios válidos; o outro, a constituição humana.",
+        "concepts": [
+          {
+            "id": "concept.f14.sabda-comparado",
+            "term": "Palavra como meio",
+            "definitionMarkdown": "Relato de fonte confiável como conhecimento."
+          },
+          {
+            "id": "concept.f14.credulidade-comparada",
+            "term": "Credulidade originária",
+            "definitionMarkdown": "Confiança anterior à verificação."
+          }
+        ],
+        "examplesMarkdown": "- Saber o caminho porque alguém da cidade informou, sem conferir mapa algum.",
+        "reflectionQuestions": [
+          "O que torna alguém confiável?",
+          "A comparação muda se o relato é escrito?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.nyaya.sutra.1-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.reid.inquiry.6-24",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.coady.testimony.reducao",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m05.u03.01",
+            "promptMarkdown": "Que é śabda?",
+            "answerHintMarkdown": "Palavra confiável como meio."
+          },
+          {
+            "id": "rp.f14.m05.u03.02",
+            "promptMarkdown": "Que disposições Reid descreve?",
+            "answerHintMarkdown": "Veracidade e credulidade."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Testemunho: Nyāya e Reid",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os sūtras 1.1 e a seção 6.24 de Reid.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1",
+              "ref.reid.inquiry.6-24"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u03.t02",
+            "type": "COMPARISON",
+            "title": "Comparar duas defesas do testemunho",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique o método da unidade 1.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1",
+              "ref.reid.inquiry.6-24",
+              "ref.coady.testimony.reducao"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c02"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.nyaya.sutra.1-1",
+              "ref.reid.inquiry.6-24"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m05.u04",
+        "title": "Ensaio comparativo",
+        "level": 3,
+        "estimatedMinutes": 635,
+        "learningObjectives": [
+          "Comparar uma tradição europeia e uma não europeia sobre um problema.",
+          "Sustentar tese própria.",
+          "Declarar limites."
+        ],
+        "theoryMarkdown": "### O ensaio\n\nDe 1.500 a 2.000 palavras: um problema; duas posições, uma europeia e uma não europeia, com fontes primárias; critério; semelhanças e diferenças; uma avaliação fundamentada e os limites da comparação.\n\n### Critério de avaliação\n\nFidelidade, clareza do critério, força das razões e reconhecimento de limites.\n\n### Material\n\nUse as unidades anteriores ou outras disciplinas já cursadas, sempre com as fontes.",
+        "concepts": [
+          {
+            "id": "concept.f14.tese-comparativa",
+            "term": "Tese comparativa",
+            "definitionMarkdown": "Afirmação sobre o que a comparação mostra."
+          },
+          {
+            "id": "concept.f14.limite-da-comparacao",
+            "term": "Limite declarado",
+            "definitionMarkdown": "O que a comparação não autoriza concluir."
+          }
+        ],
+        "examplesMarkdown": "- Tese comparativa: «as duas análises do eu têm argumentos parecidos e respondem a perguntas diferentes».",
+        "reflectionQuestions": [
+          "Sua tese resiste à leitura de um especialista de cada lado?",
+          "O que você não sabe sobre as duas tradições?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hume.tratado.1-4-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sutta.sn22-59",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.nyaya.sutra.1-1",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.reid.inquiry.6-24",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.confucio.analectos.ren-li",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.comparada.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m05.u04.01",
+            "promptMarkdown": "Que é tese comparativa?",
+            "answerHintMarkdown": "Afirmação sobre o que a comparação mostra."
+          },
+          {
+            "id": "rp.f14.m05.u04.02",
+            "promptMarkdown": "Por que declarar limites?",
+            "answerHintMarkdown": "Para não concluir além das fontes."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m05.u04"
+        ],
+        "sequence": 4,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m05.u04.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ensaio comparativo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Releia as fontes do problema escolhido.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6",
+              "ref.sutta.sn22-59"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u04.t02",
+            "type": "ESSAY",
+            "title": "Ensaio: uma tradição europeia e uma não europeia",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o ensaio de 1.500 a 2.000 palavras conforme as instruções.\n- Registre no caderno.",
+            "estimatedMinutes": 360,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6",
+              "ref.sutta.sn22-59",
+              "ref.nyaya.sutra.1-1",
+              "ref.reid.inquiry.6-24",
+              "ref.confucio.analectos.ren-li"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c07",
+              "comp.c15"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u04.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hume.tratado.1-4-6",
+              "ref.sutta.sn22-59"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u04.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u04.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.comparada.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m05.u04.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m05.u04.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m05.u04"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

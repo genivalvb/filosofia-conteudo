@@ -1,0 +1,549 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f14.m03",
+    "title": "Análise crítica de textos",
+    "description": "Mill, Arendt e o ensaio de análise.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f14.m03.u01",
+        "title": "Ler um texto filosófico criticamente",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Identificar pergunta, tese e estratégia.",
+          "Separar exposição e crítica.",
+          "Formular objeção interna."
+        ],
+        "theoryMarkdown": "### Quatro perguntas\n\nQual é a **pergunta**? Qual a **tese**? Que **estratégia** (exemplo, redução, distinção)? Que objeções o texto já antecipa?\n\n### Objeção interna\n\nA mais forte costuma ser a que usa o que o próprio autor aceita.\n\n### Um exemplo\n\nEm *Sobre a liberdade*, cap. 2, Mill defende a discussão livre mesmo de opiniões tidas por falsas: a suprimida pode ser verdadeira; pode conter parte da verdade; e a verdadeira, sem contestação, vira **dogma morto**.",
+        "concepts": [
+          {
+            "id": "concept.f14.objecao-interna",
+            "term": "Objeção interna",
+            "definitionMarkdown": "Crítica que parte de compromissos do próprio autor."
+          },
+          {
+            "id": "concept.f14.dogma-morto",
+            "term": "Dogma morto",
+            "definitionMarkdown": "Opinião verdadeira sustentada sem compreensão de suas razões."
+          }
+        ],
+        "examplesMarkdown": "- Saber apenas o próprio lado, diz Mill, é conhecer pouco dele.",
+        "reflectionQuestions": [
+          "Há opiniões cuja discussão não traz ganho?",
+          "Que premissa de Mill você atacaria?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mill.liberty.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m03.u01.01",
+            "promptMarkdown": "Quais os três casos de Mill?",
+            "answerHintMarkdown": "Verdadeira, falsa e parcialmente verdadeira."
+          },
+          {
+            "id": "rp.f14.m03.u01.02",
+            "promptMarkdown": "O que é objeção interna?",
+            "answerHintMarkdown": "A que usa premissas do autor."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ler um texto filosófico criticamente",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo 2 inteiro.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mill.liberty.2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Mapear o argumento de Mill",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Faça o mapa dos três casos e escreva uma objeção interna.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c05"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u01.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m03.u02",
+        "title": "Verdade de fato e opinião: Arendt",
+        "level": 2,
+        "estimatedMinutes": 275,
+        "learningObjectives": [
+          "Distinguir verdade factual e opinião.",
+          "Explicar a fragilidade dos fatos na política.",
+          "Aplicar a distinção a um texto."
+        ],
+        "theoryMarkdown": "### Fatos e opiniões\n\nArendt distingue **verdade racional** (como a matemática) e **verdade factual** (o que aconteceu). A segunda é especialmente frágil: depende de testemunhos e pode ser apagada.\n\n### Opinião\n\nA opinião é legítima e plural quando **se informa** pelos fatos; quando os fatos são tratados como mera opinião, perde-se o chão comum da discussão.\n\n### Lugar de quem diz a verdade\n\nQuem busca dizer os fatos ocupa posições fora da disputa, como o historiador, o juiz e o repórter.",
+        "concepts": [
+          {
+            "id": "concept.f14.verdade-factual",
+            "term": "Verdade factual",
+            "definitionMarkdown": "Verdade sobre acontecimentos, dependente de testemunhos e registros."
+          },
+          {
+            "id": "concept.f14.opiniao-informada",
+            "term": "Opinião informada",
+            "definitionMarkdown": "Juízo plural que respeita os fatos."
+          }
+        ],
+        "examplesMarkdown": "- É opinião discutir o que um acontecimento significa; que ele ocorreu não é matéria de gosto.",
+        "reflectionQuestions": [
+          "Onde termina o fato e começa a interpretação?",
+          "Quem pode arbitrar fatos contestados?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.arendt.truth.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mill.liberty.2",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m03.u02.01",
+            "promptMarkdown": "Que tipos de verdade Arendt distingue?",
+            "answerHintMarkdown": "Racional e factual."
+          },
+          {
+            "id": "rp.f14.m03.u02.02",
+            "promptMarkdown": "Por que a factual é frágil?",
+            "answerHintMarkdown": "Depende de testemunhos e registros."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Verdade de fato e opinião: Arendt",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o ensaio inteiro.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.arendt.truth.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u02.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Separar fato e opinião num texto",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Marque num texto público (sem identificar pessoas) afirmações de fato, de opinião e de mistura.\n- Registre no caderno.",
+            "estimatedMinutes": 75,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.arendt.truth.integral",
+              "ref.mill.liberty.2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c06"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.arendt.truth.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u02.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f14.m03.u03",
+        "title": "Ensaio: análise crítica de um texto",
+        "level": 2,
+        "estimatedMinutes": 440,
+        "learningObjectives": [
+          "Reconstruir a tese de um texto.",
+          "Avaliar premissas e inferências.",
+          "Escrever com tese própria."
+        ],
+        "theoryMarkdown": "### O ensaio\n\nEscolha um texto filosófico ou público estudado nesta disciplina e escreva de 1.000 a 1.500 palavras: reconstrução caridosa, avaliação das premissas, uma objeção forte, resposta possível e a sua conclusão.\n\n### Critério\n\nAvaliam-se a fidelidade e as razões, não a concordância com qualquer posição.\n\n### Revisão\n\nAntes de entregar, releia como se fosse o autor criticado: ele reconheceria a própria posição?",
+        "concepts": [
+          {
+            "id": "concept.f14.analise-critica",
+            "term": "Análise crítica",
+            "definitionMarkdown": "Reconstrução e avaliação fundamentada de um argumento."
+          },
+          {
+            "id": "concept.f14.teste-do-autor",
+            "term": "Teste do reconhecimento",
+            "definitionMarkdown": "Perguntar se o autor aceitaria o resumo feito de sua posição."
+          }
+        ],
+        "examplesMarkdown": "- Um resumo que o autor rejeitaria não é base para crítica.",
+        "reflectionQuestions": [
+          "O que o autor diria ao seu ensaio?",
+          "Qual premissa você aceitou sem exame?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mill.liberty.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.arendt.truth.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.davidson.scheme.caridade",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f14.m03.u03.01",
+            "promptMarkdown": "O que é o teste do reconhecimento?",
+            "answerHintMarkdown": "O autor aceitaria o resumo?"
+          },
+          {
+            "id": "rp.f14.m03.u03.02",
+            "promptMarkdown": "O que se avalia?",
+            "answerHintMarkdown": "Fidelidade e razões."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f14.m03.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f14.m03.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Ensaio: análise crítica de um texto",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Releia o texto escolhido com o mapa do argumento ao lado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 120,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mill.liberty.2",
+              "ref.arendt.truth.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u03.t02",
+            "type": "ESSAY",
+            "title": "Ensaio: análise crítica",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva o ensaio de 1.000 a 1.500 palavras com as partes pedidas.\n- Registre no caderno.",
+            "estimatedMinutes": 240,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.2",
+              "ref.arendt.truth.integral",
+              "ref.davidson.scheme.caridade"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c05",
+              "comp.c13",
+              "comp.c15"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mill.liberty.2",
+              "ref.arendt.truth.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f14.m03.u03.t04",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f14.m03.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f14.m03.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}
