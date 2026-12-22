@@ -10,6 +10,13 @@
 | 6 | F08 Epistemologia | 2026-12-21 | Aprovação parcial do lote (Genival: "ok, aprovo, mas me traga de volta essa questão no futuro", sobre localizadores PARTIAL × UNVERIFIED) | commit 505599a; pareceres F08_R1, F08_R2/conferência. Seguem para o pacote final: P-10, P-11, P-14 (localizadores de memória), conferência em edição |
 | 7 | F10 Ética | 2026-12-22 | Aprovação parcial do lote (Genival: "sim, aprovo e pode seguir") | commit a65a5d4; pareceres F10_R1, F10_R2/conferência. Seguem para o pacote final: P-10 (139 h × 130 h), P-11, P-14, capítulo de Ramose e autoria dos verbetes SEP a conferir |
 | 8 | F14 Pensamento Crítico | 2026-12-22 | Aprovação parcial do lote (Genival: "olha do jeito que está eu aprovo essa") | commit 0885288; pareceres F14_R1, F14_R2. Seguem para o pacote final: P-11 (Produção Intelectual 3,4% e variantes), P-14, conferência em edição |
+| 9 | F09 Metafísica | 2026-12-22 | Aprovada pela banca; aprovação parcial antecipada do responsável | 129,8 h × 110 h; pareceres em reviews/F09_*; referências a conferir em edição |
+| 10 | F11 Filosofia Política | 2026-12-22 | Aprovada pela banca; aprovação parcial antecipada do responsável | 129,8 h × 130 h; pareceres em reviews/F11_*; referências a conferir em edição |
+| 11 | F05 Filosofia Contemporânea | 2026-12-22 | Aprovada pela banca; aprovação parcial antecipada do responsável | 159,2 h × 150 h; pareceres em reviews/F05_*; referências a conferir em edição |
+| 12 | F06 Existencialismo | 2026-12-22 | Aprovada pela banca; aprovação parcial antecipada do responsável | 103,2 h × 90 h; pareceres em reviews/F06_*; referências a conferir em edição |
+| 13 | F13 Filosofia da Ciência | 2026-12-22 | Aprovada pela banca; aprovação parcial antecipada do responsável | 109,0 h × 110 h; pareceres em reviews/F13_*; referências a conferir em edição |
+| 14 | F12 Filosofia da Religião | 2026-12-22 | Aprovada pela banca; aprovação parcial antecipada do responsável | 110,8 h × 110 h; pareceres em reviews/F12_*; referências a conferir em edição |
+| 15 | F15 Produção Filosófica | 2026-12-22 | Aprovada pela banca; aprovação parcial antecipada do responsável | 173,3 h × 180 h; pareceres em reviews/F15_*; referências a conferir em edição |
 
 ## Aprovação antecipada (2026-12-22)
 
