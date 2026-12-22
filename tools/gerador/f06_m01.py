@@ -27,10 +27,10 @@ Kierkegaard publicou o livro sob nomes fictícios. Não se deve atribuir a ele s
 ("REFLECTION","Duas vidas em confronto","- Descreva uma situação em que o adiar de uma decisão já seja um modo de viver.\n- Responda como o assessor e como o esteta responderiam.",["c03","c12"]),
 [S("Segundo o assessor Wilhelm, a escolha decisiva é:",["a de querer escolher sob a distinção entre bem e mal","a do bem que dá mais prazer no presente","a de manter abertas todas as possibilidades","a de seguir o costume sem examiná-lo"],"A escolha funda o ético.","c04","KNOWLEDGE"),
  S("A vida estética, na obra, corre o risco de:",["desesperar-se por não compor uma unidade","tornar-se rígida por excesso de regras","perder o gosto por excesso de fé","dissolver-se na vida política"],"A sucessão de instantes não faz uma vida.","c04","INTERPRETATION"),
- V("O fato de o livro ser pseudônimo autoriza atribuir a Kierkegaard todas as teses de Wilhelm.",False,"A pseudonímia pede cautela na atribuição.","c13","CRITICAL_ANALYSIS"),
  V("Para Wilhelm, escolher a si mesmo inclui assumir o que na própria história não foi escolhido.",True,"A tarefa é apropriar-se da vida concreta.","c04","INTERPRETATION"),
+ V("O fato de o livro ser pseudônimo autoriza atribuir a Kierkegaard todas as teses de Wilhelm.",False,"A pseudonímia pede cautela na atribuição.","c13","CRITICAL_ANALYSIS"),
  S("O estatuto dos «três estádios» é:",["uma leitura influente, discutida pelos intérpretes","uma divisão explícita e completa em Ou-Ou","uma tese do assessor contra a religião","uma tipologia biológica dos temperamentos"],"A sistematização é interpretativa.","c13","CRITICAL_ANALYSIS"),
- D("ARGUMENT_CONSTRUCTION","É possível viver sem escolher? Defenda uma tese, use o texto e responda à melhor objeção.",["Distingue não escolher um bem de não querer escolher.","Usa uma passagem da leitura.","Formula a objeção do esteta em termos justos.","Responde e marca o limite."],"rub.argumento",["c08","c12"])],mins=(150,90))
+ D("ARGUMENT_CONSTRUCTION","É possível viver sem escolher? Defenda uma tese, use o texto e responda à melhor objeção.",["Distingue não escolher um bem de não querer escolher.","Usa uma passagem da leitura.","Formula a objeção do esteta em termos justos.","Responde e marca o limite."],"rub.argumento",["c08","c12"])],mins=(240,90))
 u2=unit(MOD,2,"Kierkegaard: fé e suspensão do ético",2,
 ["Reconstruir o problema de Abraão em Temor e tremor.","Explicar a suspensão teleológica do ético.","Avaliar riscos e respostas a essa noção."],
 r"""### O caso
@@ -43,7 +43,7 @@ Na linguagem do texto, o ético é o **universal**: o que vale para todos e pode
 
 ### A suspensão teleológica
 
-Abraão não pode justificar-se assim. Se seu ato é fé e não assassinato, há uma **suspensão teleológica do ético**: o indivíduo, como indivíduo, está numa relação com o absoluto que está acima do universal. O texto chama isso de paradoxo, que não se deixa mediar.
+Abraão não pode justificar-se assim. Se seu ato é fé e não assassinato, há uma **suspensão teleológica do ético**: o indivíduo, como indivíduo, está numa relação com o absoluto que está acima do universal. O texto chama isso de paradoxo, que não se deixa mediar. No Problema III, o pseudônimo acrescenta que Abraão não pode falar: falar seria traduzir-se no universal, e sua relação com o absoluto não se deixa traduzir.
 
 ### A dificuldade
 
@@ -54,11 +54,11 @@ A noção é perturbadora, porque parece abrir caminho a quem alegue uma ordem d
 ["Fé e justificação pública são compatíveis?","Como distinguir fé de fanatismo?"],
 ["ref.kierkegaard.temor.problema1"],[],"ref.sep.e-existencialismo.sel",
 [("Universal?","Norma comunicável a todos."),("Abraão × Agamêmnon?","Só o segundo se justifica pelo universal.")],
-"Leia o prelúdio e o Problema I.",
+"Leia a «Atmosfera» (ou «Prelúdio»), o Problema I e, no Problema III, as passagens sobre o silêncio de Abraão.",
 ("DEBATE","Fé e dever universal","- Exponha a melhor defesa e a melhor objeção à suspensão do ético.\n- Diga o que o texto permite e o que não permite concluir.",["c08","c13"]),
 [S("No texto, o que distingue Abraão do herói trágico é que:",["não pode justificar seu ato por um dever universal","não sofre com o que se dispõe a fazer","age para salvar sua cidade de um perigo","age por cálculo das consequências futuras"],"O herói trágico pode ser compreendido pelos outros.","c04","KNOWLEDGE"),
  S("O «universal», na obra, designa:",["o ético, válido e comunicável a todos","a natureza física e suas leis","a soma das opiniões de uma época","o sistema lógico de categorias"],"É o sentido do termo no Problema I.","c04","KNOWLEDGE"),
- V("Johannes de Silentio declara compreender plenamente Abraão.",False,"Ele declara admiração e incompreensão.","c04","INTERPRETATION"),
+ V("Johannes de Silentio declara admirar Abraão, mas não conseguir compreendê-lo.",True,"O pseudônimo declara admiração e incompreensão.","c04","INTERPRETATION"),
  V("A suspensão teleológica subordina o ético a um fim superior, sem torná-lo inexistente.",True,"O ético é suspenso, não abolido.","c04","ARGUMENTATION"),
  S("Uma objeção séria à noção é que:",["pode parecer servir a quem alega ordem divina para o mal","nega que Isaac tenha sido personagem da narrativa","reduz a fé a uma teoria científica","identifica o ético com o gosto individual"],"É o problema do critério.","c13","CRITICAL_ANALYSIS"),
  D("TEXT_INTERPRETATION","Explique, com o texto, por que o pseudônimo diz que Abraão não pode falar. Avalie o que isso implica para a justificação moral.",["Explica a relação entre linguagem e universal.","Cita ou localiza uma passagem.","Distingue incomunicável de irracional.","Avalia a consequência para a justificação."],"rub.interpretacao",["c04","c08"])],mins=(150,90))
@@ -85,11 +85,11 @@ Ser um indivíduo, aqui, é não poder delegar a ninguém, nem ao sistema, a rel
 ["Que diferença faz o «como» se crê?","A intensidade pode substituir a verdade?"],
 ["ref.kierkegaard.angustia.cap1","ref.kierkegaard.posescrito.verdade"],[],"ref.sep.e-kierkegaard.sel",
 [("Angústia × medo?","Possibilidade × objeto."),("Subjetividade é verdade?","O modo de apropriação em questões de existência.")],
-"Leia o capítulo I de O conceito de angústia e o trecho do Pós-escrito sobre a verdade.",
-("CONCEPT_STUDY","Angústia, medo e desespero","- Construa um quadro em texto corrido distinguindo angústia e medo.\n- Dê um exemplo próprio de cada.",["c03","c12"]),
+"Leia o capítulo I e o § 2 do capítulo II de O conceito de angústia e o trecho do Pós-escrito sobre a verdade.",
+("CONCEPT_STUDY","Angústia e medo","- Construa um quadro em texto corrido distinguindo angústia e medo.\n- Dê um exemplo próprio de cada.",["c03","c12"]),
 [S("O que distingue a angústia do medo, segundo a obra?",["seu vínculo com a possibilidade, sem objeto determinado","sua intensidade sempre maior","sua origem exclusivamente fisiológica","sua presença apenas diante da morte"],"A angústia volta-se para o possível.","c04","KNOWLEDGE"),
  S("No Pós-escrito, a ênfase no «como» refere-se:",["ao modo de o indivíduo relacionar-se com o que afirma","ao estilo literário de quem escreve","à ordem das premissas num silogismo","à técnica de verificação empírica"],"É a distinção entre perguntar o quê e o como.","c04","INTERPRETATION"),
- V("A tese da verdade subjetiva implica que qualquer afirmação matemática se torne verdadeira pela paixão.",False,"A tese se restringe a questões de existência.","c13","CRITICAL_ANALYSIS"),
+ V("Para Climacus, a verdade subjetiva substitui a investigação objetiva também na matemática.",False,"A tese se restringe a questões de existência.","c13","CRITICAL_ANALYSIS"),
  V("A angústia, para Haufniensis, é ambígua: atrai e repele.",True,"É a descrição da vertigem da liberdade.","c04","KNOWLEDGE"),
  S("A acusação de relativismo apoia-se sobretudo:",["na força dada à paixão no exemplo de quem reza ao ídolo","na negação de que exista qualquer religião","na defesa de um consenso social sobre a fé","na identificação da verdade com a utilidade"],"O exemplo é o ponto controverso.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","«A subjetividade é a verdade» conduz ao relativismo? Argumente.",["Delimita o âmbito da tese.","Usa o exemplo do ídolo.","Formula a melhor objeção ou defesa.","Conclui com critério."],"rub.argumento",["c08","c13"])],mins=(150,90))

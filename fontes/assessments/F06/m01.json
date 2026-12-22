@@ -30,7 +30,7 @@
             },
             {
               "id": "b",
-              "text": "a de seguir o costume sem examiná-lo"
+              "text": "a de seguir os costumes recebidos, sem submetê-los a exame próprio"
             },
             {
               "id": "c",
@@ -94,22 +94,6 @@
         {
           "id": "q.f06.m01.u01.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "O fato de o livro ser pseudônimo autoriza atribuir a Kierkegaard todas as teses de Wilhelm.",
-          "answerKey": false,
-          "explanationMarkdown": "A pseudonímia pede cautela na atribuição.",
-          "dimensions": [
-            "CRITICAL_ANALYSIS"
-          ],
-          "competencyIds": [
-            "comp.c13"
-          ],
-          "neutralityChecked": false,
-          "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
-        },
-        {
-          "id": "q.f06.m01.u01.004",
-          "type": "TRUE_FALSE",
           "promptMarkdown": "Para Wilhelm, escolher a si mesmo inclui assumir o que na própria história não foi escolhido.",
           "answerKey": true,
           "explanationMarkdown": "A tarefa é apropriar-se da vida concreta.",
@@ -118,6 +102,22 @@
           ],
           "competencyIds": [
             "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O fato de o livro ser pseudônimo autoriza atribuir a Kierkegaard todas as teses de Wilhelm.",
+          "answerKey": false,
+          "explanationMarkdown": "A pseudonímia pede cautela na atribuição.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -134,7 +134,7 @@
             },
             {
               "id": "b",
-              "text": "uma tipologia biológica dos temperamentos"
+              "text": "uma tipologia fixa de temperamentos, sem passagem de um a outro"
             },
             {
               "id": "c",
@@ -216,7 +216,7 @@
             },
             {
               "id": "c",
-              "text": "age para salvar sua cidade de um perigo"
+              "text": "age para salvar a cidade, sacrificando por ela um afeto particular"
             },
             {
               "id": "d",
@@ -252,7 +252,7 @@
             },
             {
               "id": "c",
-              "text": "a soma das opiniões de uma época"
+              "text": "a opinião majoritária de uma época, variável de povo para povo"
             },
             {
               "id": "d",
@@ -276,9 +276,9 @@
         {
           "id": "q.f06.m01.u02.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Johannes de Silentio declara compreender plenamente Abraão.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele declara admiração e incompreensão.",
+          "promptMarkdown": "Johannes de Silentio declara admirar Abraão, mas não conseguir compreendê-lo.",
+          "answerKey": true,
+          "explanationMarkdown": "O pseudônimo declara admiração e incompreensão.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -324,7 +324,7 @@
             },
             {
               "id": "d",
-              "text": "identifica o ético com o gosto individual"
+              "text": "reduz o ético ao gosto de cada um, de modo que nenhum dever subsiste"
             }
           ],
           "answerKey": [
@@ -402,7 +402,7 @@
             },
             {
               "id": "d",
-              "text": "sua presença apenas diante da morte"
+              "text": "sua presença apenas diante da morte, como antecipação de um fim certo"
             }
           ],
           "answerKey": [
@@ -430,7 +430,7 @@
             },
             {
               "id": "b",
-              "text": "ao estilo literário de quem escreve"
+              "text": "ao estilo literário com que o autor pseudônimo escolhe expor as teses"
             },
             {
               "id": "c",
@@ -458,7 +458,7 @@
         {
           "id": "q.f06.m01.u03.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A tese da verdade subjetiva implica que qualquer afirmação matemática se torne verdadeira pela paixão.",
+          "promptMarkdown": "Para Climacus, a verdade subjetiva substitui a investigação objetiva também na matemática.",
           "answerKey": false,
           "explanationMarkdown": "A tese se restringe a questões de existência.",
           "dimensions": [
@@ -498,7 +498,7 @@
             },
             {
               "id": "b",
-              "text": "na identificação da verdade com a utilidade"
+              "text": "na identificação da verdade religiosa com a utilidade que a crença traz"
             },
             {
               "id": "c",

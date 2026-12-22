@@ -39,11 +39,11 @@ r"""### Do absurdo à revolta
 
 ### O limite
 
-Camus critica as revoluções que, em nome de um fim histórico, justificam meios ilimitados. A revolta fiel a si mesma traz um **limite**: se o valor que defende vale para todos, não pode aniquilar aqueles em nome de quem se levanta. Ele chama essa medida de pensamento mediterrâneo ou de «medida».
+Camus critica as revoluções que, em nome de um fim histórico, justificam meios ilimitados. A revolta fiel a si mesma traz um **limite**: se o valor que defende vale para todos, não pode aniquilar aqueles em nome de quem se levanta. Ele chama essa medida de «medida», tema do que chama de «pensamento do meio-dia».
 
 ### A polêmica
 
-O livro provocou a ruptura com Sartre, que publicou a discussão na revista *Les Temps modernes*. Sartre e Francis Jeanson sustentaram que Camus se refugiava numa moral abstrata, fora da história; defensores de Camus, que recusar a violência ilimitada é uma posição histórica e não uma fuga dela. O debate envolve como julgar meios e fins em lutas reais, e não se resolve pela simples escolha de um nome.
+O livro provocou, em 1952, a ruptura com Sartre, que publicou a discussão na revista *Les Temps modernes*. Sartre e Francis Jeanson sustentaram que Camus se refugiava numa moral abstrata, fora da história; defensores de Camus, que recusar a violência ilimitada é uma posição histórica e não uma fuga dela. O debate envolve como julgar meios e fins em lutas reais, e não se resolve pela simples escolha de um nome.
 
 ### Para o ensaio
 
@@ -54,12 +54,12 @@ Compare o que o absurdo e a revolta permitem afirmar sobre valores. Há continui
 ["A revolta pode autorizar qualquer meio?","Há valores sem fundamento?"],
 ["ref.camus.revoltado.intro","ref.camus.sisifo.sel"],[],"ref.sep.e-camus.sel",
 [("Revolta?","Não que afirma um valor."),("Limite?","A medida.")],
-"Leia a introdução e a parte I de O homem revoltado.",
-("ESSAY","Ensaio: do absurdo à revolta","- Releia a leitura de O mito de Sísifo e a introdução e a parte I de O homem revoltado.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre a passagem do absurdo à revolta, com localizador, tese, objeção e resposta.",["c14","c08"]),
+"Leia a introdução, a parte I e a parte V de O homem revoltado.",
+("ESSAY","Ensaio: do absurdo à revolta","- Releia a leitura de O mito de Sísifo e a introdução e as partes I e V de O homem revoltado.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre a passagem do absurdo à revolta, com localizador, tese, objeção e resposta.",["c14","c08"]),
 [S("Ao dizer «não», o revoltado:",["afirma também um valor que não quer ver violado","nega toda espécie de valor","busca apenas o próprio proveito","aceita qualquer meio para vencer"],"A negação implica uma afirmação.","c04","KNOWLEDGE"),
  S("«Eu me revolto, logo somos» marca:",["a passagem da experiência solitária à solidária","a dedução lógica do eu","a negação do sofrimento alheio","o primado da ciência"],"A revolta é partilhada.","c04","INTERPRETATION"),
- V("Para Camus, um fim histórico justifica meios sem limite.",False,"Ele critica exatamente essa ideia.","c04","ARGUMENTATION"),
  V("A polêmica com Sartre envolveu o julgamento de meios e fins em lutas históricas.",True,"Foi o centro da disputa.","c13","CRITICAL_ANALYSIS"),
+ V("Para Camus, um fim histórico justifica meios sem limite.",False,"Ele critica exatamente essa ideia.","c04","ARGUMENTATION"),
  S("A crítica de Sartre e Jeanson sustentava que Camus:",["recorria a uma moral abstrata, fora da história","defendia a violência sem limites","negava a existência do absurdo","escrevia sobre lógica formal"],"Era a acusação central.","c07","CRITICAL_ANALYSIS"),
- D("ESSAY","Ensaio (1.000 a 1.500 palavras): a revolta em O homem revoltado é uma consequência do absurdo descrito em O mito de Sísifo? Defenda uma tese, reconstrua os dois textos com localizador, apresente a melhor objeção e responda.",["Reconstrói o absurdo com localizador.","Reconstrói a revolta com localizador.","Declara tese e critério de continuidade.","Formula a melhor objeção.","Responde e declara o limite."],"rub.ensaio-geral",["c14","c08"])],mins=(150,180))
+ D("ESSAY","Ensaio (1.000 a 1.500 palavras): a revolta em O homem revoltado é uma consequência do absurdo descrito em O mito de Sísifo? Defenda uma tese, reconstrua os dois textos com localizador, apresente a melhor objeção e responda.",["Reconstrói o absurdo com localizador.","Reconstrói a revolta com localizador.","Declara tese e critério de continuidade.","Formula a melhor objeção.","Responde e declara o limite."],"rub.ensaio-geral",["c14","c08"])],mins=(240,180))
 module(4,"Camus e o absurdo","Absurdo, revolta e limites.",[u1,u2])

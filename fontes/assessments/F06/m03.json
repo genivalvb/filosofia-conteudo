@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "todo ser tem um fim fixado pela natureza"
+              "text": "cada ser humano realiza um fim já fixado pela natureza antes de agir"
             },
             {
               "id": "b",
@@ -74,7 +74,7 @@
             },
             {
               "id": "d",
-              "text": "o conselheiro decide por quem consulta"
+              "text": "quem escolhe o conselheiro transfere a ele a responsabilidade pelo ato"
             }
           ],
           "answerKey": [
@@ -110,9 +110,9 @@
         {
           "id": "q.f06.m03.u01.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Sartre, na conferência, apresenta sua posição como um humanismo.",
-          "answerKey": true,
-          "explanationMarkdown": "É o título e a defesa.",
+          "promptMarkdown": "Na conferência, Sartre aceita que o existencialismo conduza ao quietismo.",
+          "answerKey": false,
+          "explanationMarkdown": "A conferência responde justamente a essa acusação.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -130,7 +130,7 @@
           "options": [
             {
               "id": "a",
-              "text": "a defesa do determinismo biológico"
+              "text": "como conciliar a liberdade com o determinismo biológico que o texto afirma"
             },
             {
               "id": "b",
@@ -208,7 +208,7 @@
           "options": [
             {
               "id": "a",
-              "text": "não envolve nenhuma crença sobre si"
+              "text": "não envolve crença alguma, apenas um comportamento automático do corpo"
             },
             {
               "id": "b",
@@ -248,7 +248,7 @@
             },
             {
               "id": "b",
-              "text": "alienação produzida apenas pelo salário"
+              "text": "alienação produzida pelo salário, que o torna estranho ao próprio trabalho"
             },
             {
               "id": "c",
@@ -276,11 +276,11 @@
         {
           "id": "q.f06.m03.u02.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Sartre explica a má-fé por um inconsciente que censura sem saber o que censura.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele recusa essa explicação.",
+          "promptMarkdown": "Querer coincidir inteiramente com o que se é pode ser também uma forma de má-fé.",
+          "answerKey": true,
+          "explanationMarkdown": "É a crítica da sinceridade.",
           "dimensions": [
-            "ARGUMENTATION"
+            "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
             "comp.c04"
@@ -292,11 +292,11 @@
         {
           "id": "q.f06.m03.u02.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Querer coincidir inteiramente com o que se é pode ser também uma forma de má-fé.",
-          "answerKey": true,
-          "explanationMarkdown": "É a crítica da sinceridade.",
+          "promptMarkdown": "Sartre explica a má-fé pela ação de um censor inconsciente.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele recusa essa explicação, pois o censor teria de saber o que censura.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "ARGUMENTATION"
           ],
           "competencyIds": [
             "comp.c04"
@@ -312,11 +312,11 @@
           "options": [
             {
               "id": "a",
-              "text": "foram tirados de Aristóteles"
+              "text": "pressupõem o inconsciente freudiano que o capítulo quer defender"
             },
             {
               "id": "b",
-              "text": "negam a existência da consciência"
+              "text": "são casos clínicos cuja generalização seria indevida"
             },
             {
               "id": "c",
@@ -394,7 +394,7 @@
             },
             {
               "id": "b",
-              "text": "prescindir das condições materiais"
+              "text": "tratar as condições materiais como indiferentes à liberdade"
             },
             {
               "id": "c",
@@ -426,7 +426,7 @@
           "options": [
             {
               "id": "a",
-              "text": "o inconsciente individual"
+              "text": "a parte inconsciente do indivíduo, estranha ao próprio sujeito consciente"
             },
             {
               "id": "b",
@@ -498,7 +498,7 @@
             },
             {
               "id": "b",
-              "text": "se a obra foi escrita no século XVIII"
+              "text": "se o texto nega à mulher qualquer possibilidade de agir livremente"
             },
             {
               "id": "c",
@@ -506,7 +506,7 @@
             },
             {
               "id": "d",
-              "text": "se o texto nega toda liberdade"
+              "text": "se a obra explica a condição feminina apenas pela biologia"
             }
           ],
           "answerKey": [

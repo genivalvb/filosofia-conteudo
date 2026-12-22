@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "de um mundo que é em si mesmo contraditório"
+              "text": "de um mundo que é em si mesmo contraditório, ainda que ninguém o interrogue"
             },
             {
               "id": "b",
@@ -62,7 +62,7 @@
           "options": [
             {
               "id": "a",
-              "text": "encerrar a própria vida após raciocinar"
+              "text": "encerrar a própria vida como conclusão de um raciocínio sobre o sentido"
             },
             {
               "id": "b",
@@ -212,7 +212,7 @@
             },
             {
               "id": "b",
-              "text": "aceita qualquer meio para vencer"
+              "text": "autoriza, em nome da injustiça sofrida, qualquer meio que leve à vitória"
             },
             {
               "id": "c",
@@ -276,22 +276,6 @@
         {
           "id": "q.f06.m04.u02.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Para Camus, um fim histórico justifica meios sem limite.",
-          "answerKey": false,
-          "explanationMarkdown": "Ele critica exatamente essa ideia.",
-          "dimensions": [
-            "ARGUMENTATION"
-          ],
-          "competencyIds": [
-            "comp.c04"
-          ],
-          "neutralityChecked": false,
-          "sequence": 3,
-          "reviewStatus": "IN_REVIEW"
-        },
-        {
-          "id": "q.f06.m04.u02.004",
-          "type": "TRUE_FALSE",
           "promptMarkdown": "A polêmica com Sartre envolveu o julgamento de meios e fins em lutas históricas.",
           "answerKey": true,
           "explanationMarkdown": "Foi o centro da disputa.",
@@ -300,6 +284,22 @@
           ],
           "competencyIds": [
             "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m04.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Camus, um fim histórico justifica meios sem limite.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele critica exatamente essa ideia.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -312,7 +312,7 @@
           "options": [
             {
               "id": "a",
-              "text": "defendia a violência sem limites"
+              "text": "subordinava os meios a um fim histórico, justificando violência sem limite"
             },
             {
               "id": "b",

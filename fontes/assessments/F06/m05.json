@@ -26,7 +26,7 @@
           "options": [
             {
               "id": "a",
-              "text": "de um desacordo sobre leis de um país"
+              "text": "de um desacordo jurídico sobre os direitos de quem vive nas colônias"
             },
             {
               "id": "b",
@@ -70,7 +70,7 @@
             },
             {
               "id": "c",
-              "text": "o corpo possui uma essência biológica imutável"
+              "text": "o corpo racializado tem uma essência biológica anterior a toda relação social"
             },
             {
               "id": "d",
@@ -110,9 +110,9 @@
         {
           "id": "q.f06.m05.u01.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A obra é do autor martinicano Frantz Fanon, publicada em 1952.",
+          "promptMarkdown": "Em *Pele negra, máscaras brancas*, o esquema epidérmico decorre de relações sociais, não de uma essência natural.",
           "answerKey": true,
-          "explanationMarkdown": "Dado bibliográfico.",
+          "explanationMarkdown": "Ele é efeito de relatos e estereótipos.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -216,7 +216,7 @@
             },
             {
               "id": "c",
-              "text": "uma parceria entre iguais"
+              "text": "uma parceria desigual que a negociação gradual corrige sem ruptura"
             },
             {
               "id": "d",
@@ -276,14 +276,14 @@
         {
           "id": "q.f06.m05.u02.003",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Arendt, em Sobre a violência, aceita que a violência produza por si mesma a liberdade.",
-          "answerKey": false,
-          "explanationMarkdown": "Ela contesta essa ideia.",
+          "promptMarkdown": "A obra também registra efeitos psíquicos da guerra em casos clínicos.",
+          "answerKey": true,
+          "explanationMarkdown": "O capítulo 5 reúne casos clínicos ligados à guerra colonial.",
           "dimensions": [
-            "CRITICAL_ANALYSIS"
+            "KNOWLEDGE"
           ],
           "competencyIds": [
-            "comp.c07"
+            "comp.c03"
           ],
           "neutralityChecked": false,
           "sequence": 3,
@@ -292,14 +292,14 @@
         {
           "id": "q.f06.m05.u02.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "A obra também registra efeitos psíquicos da guerra em casos clínicos.",
-          "answerKey": true,
-          "explanationMarkdown": "O capítulo final é clínico.",
+          "promptMarkdown": "Arendt, em Sobre a violência, aceita que a violência produza por si mesma a liberdade.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela contesta essa ideia.",
           "dimensions": [
-            "KNOWLEDGE"
+            "CRITICAL_ANALYSIS"
           ],
           "competencyIds": [
-            "comp.c03"
+            "comp.c07"
           ],
           "neutralityChecked": false,
           "sequence": 4,
@@ -320,7 +320,7 @@
             },
             {
               "id": "c",
-              "text": "foi escrito por um opositor da obra"
+              "text": "criticou a violência e, com isso, atenuou a leitura que se fazia do capítulo"
             },
             {
               "id": "d",
@@ -398,7 +398,7 @@
             },
             {
               "id": "c",
-              "text": "se calculam os benefícios de uma crença"
+              "text": "se calculam os benefícios psicológicos e sociais que uma crença pode trazer"
             },
             {
               "id": "d",
@@ -474,9 +474,9 @@
         {
           "id": "q.f06.m05.u03.004",
           "type": "TRUE_FALSE",
-          "promptMarkdown": "Nishitani pertence à Escola de Kyoto e dialoga com o pensamento europeu.",
-          "answerKey": true,
-          "explanationMarkdown": "Estudou Heidegger e Nietzsche.",
+          "promptMarkdown": "Para Nishitani, superar a niilidade é retornar ao campo da consciência.",
+          "answerKey": false,
+          "explanationMarkdown": "A superação passa ao campo da vacuidade.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -498,7 +498,7 @@
             },
             {
               "id": "b",
-              "text": "supor que dizem o mesmo"
+              "text": "supor que a semelhança do ponto de partida garante a mesma conclusão"
             },
             {
               "id": "c",
@@ -526,10 +526,10 @@
         {
           "id": "q.f06.m05.u03.006",
           "type": "ESSAY",
-          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): a perda de sentido pede uma resposta religiosa ou secular? Compare Nishitani e Camus, reconstrua os dois com localizador, defenda uma tese, apresente a melhor objeção e responda.",
+          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): a perda de sentido pede uma resposta religiosa ou secular, ou essa alternativa é inadequada? Compare Nishitani e Camus, reconstrua os dois com localizador, defenda uma tese, apresente a melhor objeção e responda.",
           "expectedPoints": [
             "Reconstrói niilidade e vacuidade com localizador.",
-            "Reconstrói absurdo e revolta em Camus com localizador.",
+            "Reconstrói absurdo e revolta em O mito de Sísifo com localizador.",
             "Declara critério e tese.",
             "Melhor objeção.",
             "Resposta e limite."

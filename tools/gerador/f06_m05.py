@@ -16,19 +16,21 @@ Fanon examina a afirmação da negritude e a leitura de Sartre, que em *Orfeu ne
 
 ### Alcance
 
-O fim do livro pede a liberdade de interrogar, sem se fechar no passado. Há debate sobre o peso dado ao gênero em sua análise, que vários leitores consideram insuficiente ou problemático.""",
+O fim do livro pede a liberdade de interrogar, sem se fechar no passado. Há debate sobre o peso dado ao gênero em sua análise, que vários leitores consideram insuficiente ou problemático.
+
+Em *O ser e o nada* (terceira parte), Sartre descreve o olhar pela vergonha: quem é surpreendido espiando pelo buraco da fechadura passa a se perceber como objeto para outro. Essa estrutura é apresentada como geral; Fanon mostra o que ela não diz quando o olhar vem carregado de uma história racial.""",
 [("esquema","Esquema corporal e racial","Percepção de si invadida por imagens sociais racializadas."),
  ("alienacao-colonial","Alienação colonial","Interiorização da inferioridade imposta pela dominação.")],
 "Um estudante sente o próprio corpo como coisa observada ao ouvir um comentário sobre sua cor.",
 ["O que o olhar do outro faz comigo?","Uma identidade afirmada pode aprisionar?"],
 ["ref.fanon.peau.intro-5"],[],"ref.sep.e-fanon.sel",
-[("Capítulo 5?","A experiência vivida do negro."),("Sartre?","Momento negativo que Fanon contesta.")],
+[("O que descreve o capítulo 5 de Pele negra, máscaras brancas?","A objetivação pelo olhar racializante."),("O que Fanon contesta em Orfeu negro, de Sartre?","A negritude como simples momento negativo a superar.")],
 "Leia a introdução e o capítulo 5.",
-("COMPARISON","O olhar em Sartre e em Fanon","- Compare o olhar como objetivação em O ser e o nada (conhecido pela má-fé e pela leitura dirigida) e em Fanon.\n- Indique o que a história acrescenta.",["c07","c12"]),
+("COMPARISON","O olhar em Sartre e em Fanon","- Compare o olhar que objetiva em Fanon com a análise do olhar em Sartre, resumida na teoria desta unidade.\n- Indique o que a história colonial acrescenta.",["c07","c12"]),
 [S("No capítulo 5, o choque descrito resulta:",["de ser feito objeto por um olhar carregado de estereótipos","de uma doença física do observador","de uma dedução lógica sobre a raça","de um desacordo sobre leis de um país"],"O olhar rompe a experiência do corpo.","c04","KNOWLEDGE"),
  S("O «esquema histórico-racial» indica que:",["imagens sociais se sobrepõem à experiência do próprio corpo","o corpo possui uma essência biológica imutável","a história não afeta a percepção","o eu é independente de toda relação"],"É efeito social.","c04","INTERPRETATION"),
  V("Fanon aceita sem reservas que a negritude seja apenas um momento negativo a superar.",False,"Ele contesta a leitura de Sartre.","c04","ARGUMENTATION"),
- V("A obra é do autor martinicano Frantz Fanon, publicada em 1952.",True,"Dado bibliográfico.","c03","KNOWLEDGE"),
+ V("Em *Pele negra, máscaras brancas*, o esquema epidérmico decorre de relações sociais, não de uma essência natural.",True,"Ele é efeito de relatos e estereótipos.","c03","KNOWLEDGE"),
  S("Um debate recorrente sobre o livro é:",["o tratamento dado a questões de gênero","a ausência de qualquer menção ao colonialismo","sua defesa de uma essência racial","seu uso de lógica formal"],"É ponto discutido.","c13","CRITICAL_ANALYSIS"),
  D("TEXT_INTERPRETATION","Interprete a cena do olhar no capítulo 5 e diga o que ela acrescenta à discussão sobre liberdade e situação.",["Reconstrói a cena com localizador.","Explica o esquema racial.","Relaciona com liberdade situada.","Avalia com limite."],"rub.interpretacao",["c04","c12"])],mins=(150,90))
 u2=unit(MOD,2,"Fanon: violência e descolonização",3,
@@ -47,7 +49,9 @@ O raciocínio é que a ordem colonial já é violência, e que a resposta do col
 
 ### Cuidado
 
-O assunto envolve sofrimento real. A tarefa aqui é analisar razões e não endossar ou condenar em bloco: a avaliação premia o argumento, não a posição.""",
+O assunto envolve sofrimento real. A tarefa aqui é analisar razões e não endossar ou condenar em bloco: a avaliação premia o argumento, não a posição.
+
+Arendt dirige parte da crítica sobretudo à leitura de Sartre e observa que Fanon é mais reservado quanto à violência do que seus admiradores.""",
 [("maniqueismo","Mundo dividido","Organização colonial em dois campos, sustentada pela força."),
  ("justificacao","Descrição e justificação","Dizer o que ocorre não é dizer que é correto.")],
 "Explicar por que alguém reage com força não equivale a aprovar o que faz.",
@@ -58,8 +62,8 @@ O assunto envolve sofrimento real. A tarefa aqui é analisar razões e não endo
 ("DEBATE","Descrever não é justificar","- Separe no capítulo descrição, explicação e justificação, com localizadores.\n- Apresente a melhor objeção à tese da libertação pela luta e responda.",["c08","c13"]),
 [S("No capítulo 1, a ordem colonial é descrita como:",["um mundo dividido, mantido pela força","uma parceria entre iguais","uma etapa natural da economia","uma questão de gosto cultural"],"É a descrição inicial.","c04","KNOWLEDGE"),
  S("Distinguir explicação e justificação importa porque:",["explicar um ato não é por si aprová-lo","toda explicação é uma aprovação","nenhum ato pode ser explicado","justificar dispensa conhecer os fatos"],"São operações diferentes.","c08","ARGUMENTATION"),
+ V("A obra também registra efeitos psíquicos da guerra em casos clínicos.",True,"O capítulo 5 reúne casos clínicos ligados à guerra colonial.","c03","KNOWLEDGE"),
  V("Arendt, em Sobre a violência, aceita que a violência produza por si mesma a liberdade.",False,"Ela contesta essa ideia.","c07","CRITICAL_ANALYSIS"),
- V("A obra também registra efeitos psíquicos da guerra em casos clínicos.",True,"O capítulo final é clínico.","c03","KNOWLEDGE"),
  S("O prefácio de Sartre é importante na recepção porque:",["enfatizou a violência redentora e marcou a leitura","substitui o texto de Fanon","foi escrito por um opositor da obra","trata apenas de poesia"],"Influenciou a interpretação.","c13","CRITICAL_ANALYSIS"),
  D("ARGUMENT_CONSTRUCTION","O argumento do capítulo 1 prova que a violência liberta? Avalie.",["Reconstrói o argumento com localizador.","Distingue descrever, explicar e justificar.","Objeção em termos justos.","Conclusão com limite."],"rub.argumento",["c08","c13"])],mins=(150,90))
 u3=unit(MOD,3,"Nishitani: niilidade e vacuidade",3,
@@ -90,7 +94,7 @@ Nishitani distingue o campo da consciência, em que sujeito e objeto se opõem, 
 [S("No capítulo 1, a pergunta religiosa surge sobretudo quando:",["a utilidade perde sentido e o próprio eu entra em questão","se prova cientificamente a existência de Deus","se obedece a uma tradição sem pensar","se calculam os benefícios de uma crença"],"É o ponto de partida.","c04","KNOWLEDGE"),
  S("A passagem pela niilidade visa:",["radicalizá-la até a abertura da vacuidade","negar que tenha havido perda de sentido","substituir a filosofia pela técnica","voltar ao realismo ingênuo"],"A negação é atravessada.","c04","ARGUMENTATION"),
  V("Śūnyatā, na leitura de Nishitani, é simples ausência de tudo.",False,"Nela as coisas se mostram.","c04","INTERPRETATION"),
- V("Nishitani pertence à Escola de Kyoto e dialoga com o pensamento europeu.",True,"Estudou Heidegger e Nietzsche.","c03","KNOWLEDGE"),
+ V("Para Nishitani, superar a niilidade é retornar ao campo da consciência.",False,"A superação passa ao campo da vacuidade.","c03","KNOWLEDGE"),
  S("Comparar Nishitani e Camus exige:",["reconhecer o tema comum e as diferenças de resposta","supor que dizem o mesmo","ignorar o budismo","usar só a biografia"],"A comparação tem limites.","c07","CRITICAL_ANALYSIS"),
- D("ESSAY","Ensaio (1.000 a 1.500 palavras): a perda de sentido pede uma resposta religiosa ou secular? Compare Nishitani e Camus, reconstrua os dois com localizador, defenda uma tese, apresente a melhor objeção e responda.",["Reconstrói niilidade e vacuidade com localizador.","Reconstrói absurdo e revolta em Camus com localizador.","Declara critério e tese.","Melhor objeção.","Resposta e limite."],"rub.ensaio-geral",["c14","c07"])],mins=(150,180))
+ D("ESSAY","Ensaio (1.000 a 1.500 palavras): a perda de sentido pede uma resposta religiosa ou secular, ou essa alternativa é inadequada? Compare Nishitani e Camus, reconstrua os dois com localizador, defenda uma tese, apresente a melhor objeção e responda.",["Reconstrói niilidade e vacuidade com localizador.","Reconstrói absurdo e revolta em O mito de Sísifo com localizador.","Declara critério e tese.","Melhor objeção.","Resposta e limite."],"rub.ensaio-geral",["c14","c07"])],mins=(150,180))
 module(5,"Existência em diálogo: Fanon e a Escola de Kyoto","Situação colonial, violência, niilidade.",[u1,u2,u3])
