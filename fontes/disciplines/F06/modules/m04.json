@@ -1,0 +1,438 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f06.m04",
+    "title": "Camus e o absurdo",
+    "description": "Absurdo, revolta e limites.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f06.m04.u01",
+        "title": "Camus: o absurdo",
+        "level": 2,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Explicar o que é o absurdo.",
+          "Reconstruir as respostas do suicídio e do salto.",
+          "Avaliar a revolta como resposta."
+        ],
+        "theoryMarkdown": "### A pergunta\n\n*O mito de Sísifo* (1942) abre com a questão de saber se a vida vale a pena ser vivida. O **absurdo** não está no mundo nem no homem isolados, mas no confronto entre o desejo humano de clareza e unidade e o silêncio do mundo que não a fornece.\n\n### Duas fugas\n\nCamus examina duas saídas. O suicídio suprime um dos termos, o homem. O que chama de **suicídio filosófico** suprime o outro ao saltar para uma explicação que reconcilia tudo, como faz, segundo sua leitura, certo pensamento religioso ou existencial (ele discute Kierkegaard, Chestov, Jaspers). Ambas, para ele, renunciam à tensão.\n\n### A resposta\n\nA alternativa é manter o absurdo, vivendo com lucidez, revolta, liberdade e paixão. Sísifo, condenado a rolar a pedra sem fim, torna-se o herói absurdo; a célebre conclusão é que é preciso imaginá-lo feliz.\n\n### Objeções\n\nPergunta-se se o absurdo dá razão para a revolta mais que para a indiferença, e se a descrição de Kierkegaard como «salto» faz justiça ao autor. O próprio Camus recusava o rótulo de existencialista, o que vale lembrar ao incluí-lo nesta disciplina: o parentesco de temas não é identidade de doutrina.",
+        "concepts": [
+          {
+            "id": "concept.f06.absurdo",
+            "term": "O absurdo",
+            "definitionMarkdown": "Confronto entre o anseio de sentido e o silêncio do mundo."
+          },
+          {
+            "id": "concept.f06.salto",
+            "term": "Suicídio filosófico",
+            "definitionMarkdown": "Fuga da tensão por uma explicação que reconcilia tudo."
+          }
+        ],
+        "examplesMarkdown": "Quem pergunta por que trabalhar e não recebe resposta pode saltar, desistir ou continuar lúcido.",
+        "reflectionQuestions": [
+          "O absurdo obriga a alguma atitude?",
+          "Sísifo pode ser feliz?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.camus.sisifo.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-camus.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m04.u01.01",
+            "promptMarkdown": "Absurdo?",
+            "answerHintMarkdown": "Desejo de clareza × mundo silencioso."
+          },
+          {
+            "id": "rp.f06.m04.u01.02",
+            "promptMarkdown": "Resposta?",
+            "answerHintMarkdown": "Revolta lúcida."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Camus: o absurdo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia «Um raciocínio absurdo» e o capítulo final.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.camus.sisifo.sel"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u01.t02",
+            "type": "REFLECTION",
+            "title": "Imaginar Sísifo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Reconstrua o argumento pelo qual Sísifo pode ser feliz.\n- Diga se você o aceita e por quê.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.camus.sisifo.sel"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c12",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.camus.sisifo.sel"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-camus.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f06.m04.u02",
+        "title": "Camus: a revolta e seus limites",
+        "level": 3,
+        "estimatedMinutes": 455,
+        "learningObjectives": [
+          "Explicar a passagem da revolta solitária à solidária.",
+          "Reconstruir o limite da violência em O homem revoltado.",
+          "Escrever um ensaio sobre absurdo e revolta."
+        ],
+        "theoryMarkdown": "### Do absurdo à revolta\n\n*O homem revoltado* (1951) pergunta se o assassinato pode ser justificado. O revoltado é quem diz **não**, mas ao dizê-lo afirma um valor que não quer ver violado. Diferentemente do indivíduo absurdo, a revolta é partilhada: «eu me revolto, logo somos».\n\n### O limite\n\nCamus critica as revoluções que, em nome de um fim histórico, justificam meios ilimitados. A revolta fiel a si mesma traz um **limite**: se o valor que defende vale para todos, não pode aniquilar aqueles em nome de quem se levanta. Ele chama essa medida de pensamento mediterrâneo ou de «medida».\n\n### A polêmica\n\nO livro provocou a ruptura com Sartre, que publicou a discussão na revista *Les Temps modernes*. Sartre e Francis Jeanson sustentaram que Camus se refugiava numa moral abstrata, fora da história; defensores de Camus, que recusar a violência ilimitada é uma posição histórica e não uma fuga dela. O debate envolve como julgar meios e fins em lutas reais, e não se resolve pela simples escolha de um nome.\n\n### Para o ensaio\n\nCompare o que o absurdo e a revolta permitem afirmar sobre valores. Há continuidade, ou o segundo livro acrescenta premissas?",
+        "concepts": [
+          {
+            "id": "concept.f06.revolta",
+            "term": "Revolta",
+            "definitionMarkdown": "Recusa que afirma um valor comum."
+          },
+          {
+            "id": "concept.f06.medida",
+            "term": "Medida",
+            "definitionMarkdown": "Limite que a revolta impõe a si mesma."
+          }
+        ],
+        "examplesMarkdown": "Quem recusa a humilhação de si já reconhece o que não deveria ser feito a ninguém.",
+        "reflectionQuestions": [
+          "A revolta pode autorizar qualquer meio?",
+          "Há valores sem fundamento?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.camus.revoltado.intro",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.camus.sisifo.sel",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-camus.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m04.u02.01",
+            "promptMarkdown": "Revolta?",
+            "answerHintMarkdown": "Não que afirma um valor."
+          },
+          {
+            "id": "rp.f06.m04.u02.02",
+            "promptMarkdown": "Limite?",
+            "answerHintMarkdown": "A medida."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Camus: a revolta e seus limites",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a introdução e a parte I de O homem revoltado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.camus.revoltado.intro",
+              "ref.camus.sisifo.sel"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u02.t02",
+            "type": "ESSAY",
+            "title": "Ensaio: do absurdo à revolta",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Releia a leitura de O mito de Sísifo e a introdução e a parte I de O homem revoltado.\n- Escreva um ensaio de 1.000 a 1.500 palavras sobre a passagem do absurdo à revolta, com localizador, tese, objeção e resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 180,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.camus.revoltado.intro",
+              "ref.camus.sisifo.sel"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "OWN_IDEA"
+              ]
+            },
+            "competencyIds": [
+              "comp.c14",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.camus.revoltado.intro",
+              "ref.camus.sisifo.sel"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-camus.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m04.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 30,
+            "prerequisites": [
+              {
+                "id": "task.f06.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

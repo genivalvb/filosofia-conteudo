@@ -1,0 +1,639 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f06.m02",
+    "title": "Heidegger: ser, existência e autenticidade",
+    "description": "Ser-no-mundo, impessoal, cuidado e finitude.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f06.m02.u01",
+        "title": "Heidegger: ser-no-mundo",
+        "level": 2,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Explicar a questão do ser e o termo Dasein.",
+          "Descrever o utensílio e a mundanidade.",
+          "Confrontar essa análise com a tradição cartesiana."
+        ],
+        "theoryMarkdown": "### A questão\n\n*Ser e tempo* reabre a pergunta pelo sentido do ser. Para isso examina o ente que compreende ser, que Heidegger chama de **Dasein** (ser-aí). A análise não descreve o homem como coisa com propriedades, mas os modos pelos quais existe.\n\n### Ser-no-mundo\n\nA expressão é uma unidade: não há primeiro um sujeito fechado e depois um mundo que ele precise alcançar. Estar no mundo é estar ocupado, familiarizado, envolvido. O conhecimento teórico é um modo derivado dessa lida.\n\n### O utensílio\n\nO martelo, quando funciona, não é notado como objeto; está à **mão** (*zuhanden*), remete ao prego, à tábua, ao que se constrói. Quando quebra ou falta, aparece como coisa simplesmente presente (*vorhanden*), e a rede de remissões que era o mundo torna-se visível.\n\n### A comparação\n\nContra o modelo do sujeito que representa objetos, a análise sugere que o problema cartesiano do mundo exterior nasce de uma descrição errada do ponto de partida. A objeção é que a análise prática não dispensa a pergunta epistemológica sobre quando nossas crenças são corretas; é uma discussão em aberto.\n\n### Contexto\n\nHeidegger aderiu ao partido nazista em 1933; a relação entre essa adesão e sua filosofia é objeto de debate sério, que o estudo da obra não deve nem ignorar nem resolver de antemão.",
+        "concepts": [
+          {
+            "id": "concept.f06.dasein",
+            "term": "Dasein",
+            "definitionMarkdown": "O ente que compreende ser e para o qual seu próprio ser está em questão."
+          },
+          {
+            "id": "concept.f06.a-mao",
+            "term": "Estar à mão",
+            "definitionMarkdown": "Modo de ser do utensílio na lida prática, antes da contemplação."
+          }
+        ],
+        "examplesMarkdown": "Só ao falhar o teclado se nota que escrever já era um mundo de remissões.",
+        "reflectionQuestions": [
+          "O conhecimento teórico é derivado?",
+          "O que a quebra de um utensílio revela?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.heidegger.ser-tempo.12-18",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-heidegger.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m02.u01.01",
+            "promptMarkdown": "Dasein?",
+            "answerHintMarkdown": "O ente que compreende ser."
+          },
+          {
+            "id": "rp.f06.m02.u01.02",
+            "promptMarkdown": "Zuhanden?",
+            "answerHintMarkdown": "À mão, na lida."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Heidegger: ser-no-mundo",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os §§ 12–18.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.12-18"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u01.t02",
+            "type": "COMPARISON",
+            "title": "Descartes e o ser-no-mundo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare o ponto de partida cartesiano com o de Heidegger.\n- Diga o que cada um deixa por explicar.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.12-18"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c07",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.12-18"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-heidegger.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f06.m02.u02",
+        "title": "Heidegger: impessoal, angústia e cuidado",
+        "level": 3,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Explicar o impessoal (das Man).",
+          "Relacionar angústia e autenticidade.",
+          "Descrever o cuidado como estrutura do Dasein."
+        ],
+        "theoryMarkdown": "### O impessoal\n\nNa vida cotidiana, o Dasein faz o que «se» faz, lê o que «se» lê, indigna-se com o que «se» indigna. Heidegger chama isso de **o impessoal** (*das Man*). Não é um grupo de pessoas determinadas, mas uma forma de existir na qual ninguém responde por si. Não é um acidente que se possa abolir: é o modo habitual de estar com os outros.\n\n### A angústia\n\nA angústia, ao contrário do medo, não se dirige a um ente ameaçador, mas ao próprio ser-no-mundo. Nela, o que era familiar perde o sentido óbvio e o Dasein é devolvido a si mesmo, à possibilidade de existir por sua própria conta. A análise retoma, de outro modo, um tema que Kierkegaard já explorara.\n\n### O cuidado\n\nA estrutura de conjunto é o **cuidado** (*Sorge*): o Dasein está sempre adiante de si (projeto), já lançado num mundo (facticidade) e junto às coisas e aos outros (decadência). Não se trata de preocupação psicológica, mas do modo de ser que torna possíveis preocupação e descuido.\n\n### Autenticidade\n\n**Autenticidade** (*Eigentlichkeit*) não é um conteúdo moral nem isolamento. É a maneira de assumir como próprias as possibilidades que já se encontram no mundo compartilhado. O texto pretende descrever, e não prescrever; alguns intérpretes, porém, apontam que o vocabulário tem peso valorativo.",
+        "concepts": [
+          {
+            "id": "concept.f06.impessoal",
+            "term": "O impessoal",
+            "definitionMarkdown": "Modo cotidiano de existir segundo o que «se» faz, sem resposta própria."
+          },
+          {
+            "id": "concept.f06.cuidado",
+            "term": "Cuidado",
+            "definitionMarkdown": "Estrutura do Dasein: projeto, facticidade e decadência."
+          }
+        ],
+        "examplesMarkdown": "Alguém descobre, numa noite de insônia, que as razões pelas quais trabalha eram razões que «se» dão.",
+        "reflectionQuestions": [
+          "É possível sair do impessoal?",
+          "A análise descreve ou prescreve?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.heidegger.ser-tempo.27-41",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-heidegger.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m02.u02.01",
+            "promptMarkdown": "Impessoal?",
+            "answerHintMarkdown": "O que «se» faz."
+          },
+          {
+            "id": "rp.f06.m02.u02.02",
+            "promptMarkdown": "Cuidado?",
+            "answerHintMarkdown": "Projeto, facticidade, decadência."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Heidegger: impessoal, angústia e cuidado",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o § 27 e os §§ 39–41.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.27-41"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u02.t02",
+            "type": "REFLECTION",
+            "title": "O que se faz e o que eu faço",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escolha uma prática cotidiana e descreva-a como «se» faz e como seria assumi-la.\n- Indique o que não muda.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.27-41"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c12",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.27-41"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-heidegger.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f06.m02.u03",
+        "title": "Heidegger: ser-para-a-morte e decisão",
+        "level": 3,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Explicar o ser-para-a-morte.",
+          "Relacionar consciência e decisão antecipadora.",
+          "Avaliar críticas à primazia da morte própria."
+        ],
+        "theoryMarkdown": "### A morte como possibilidade\n\nA análise da morte não trata do falecimento como evento observado, mas da morte como a possibilidade mais própria, irrelacionável, certa, indeterminada quanto ao quando e insuperável. Ninguém pode morrer por mim no sentido de assumir a minha possibilidade.\n\n### Fuga e antecipação\n\nO impessoal converte a morte em um fato que acontece «aos outros» e, assim, a encobre. A **antecipação** não é esperar nem provocar a morte, mas viver à luz dessa possibilidade, de modo que as demais se ordenem como próprias.\n\n### Consciência e decisão\n\nO chamado da consciência interrompe o rumor do impessoal. Responder a ele é a **decisão** (*Entschlossenheit*): uma abertura para agir na situação, sem receita prévia. O texto não diz o que se deve decidir.\n\n### Críticas\n\nEssa falta de conteúdo é o centro de uma objeção: a decisão pode ser posta a serviço de qualquer causa. Outros autores, como Levinas, deslocam a primazia da própria morte para a responsabilidade diante do outro. Há também quem responda que a análise pretende condições formais, não uma ética completa. O estudante deve distinguir o que o texto diz da crítica que lhe é dirigida.",
+        "concepts": [
+          {
+            "id": "concept.f06.ser-para-a-morte",
+            "term": "Ser-para-a-morte",
+            "definitionMarkdown": "Relação do existente com a morte como possibilidade mais própria."
+          },
+          {
+            "id": "concept.f06.decisao",
+            "term": "Decisão antecipadora",
+            "definitionMarkdown": "Abertura para agir na situação à luz da própria finitude."
+          }
+        ],
+        "examplesMarkdown": "Saber que se morre muda o peso das escolhas, mesmo sem dizer quais são as boas.",
+        "reflectionQuestions": [
+          "Ninguém pode morrer por outro: o que isso muda?",
+          "Uma decisão sem conteúdo é boa?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.heidegger.ser-tempo.46-60",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-existencialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m02.u03.01",
+            "promptMarkdown": "Morte?",
+            "answerHintMarkdown": "Possibilidade mais própria e insuperável."
+          },
+          {
+            "id": "rp.f06.m02.u03.02",
+            "promptMarkdown": "Decisão?",
+            "answerHintMarkdown": "Abertura sem receita."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m02.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m02.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Heidegger: ser-para-a-morte e decisão",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os §§ 46–60 selecionando os §§ 50–53 e 54–60.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.46-60"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u03.t02",
+            "type": "DEBATE",
+            "title": "Decisão sem conteúdo",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Exponha a objeção de que a decisão pode servir a qualquer causa.\n- Responda em defesa do texto e avalie a resposta.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.46-60"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.heidegger.ser-tempo.46-60"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-existencialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m02.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f06.m02.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m02.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

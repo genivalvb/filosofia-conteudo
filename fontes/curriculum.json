@@ -29,7 +29,8 @@
       "description": "A filosofia contemporânea e suas correntes.",
       "sequence": 2,
       "disciplineIds": [
-        "disc.f05"
+        "disc.f05",
+        "disc.f06"
       ],
       "reviewStatus": "APPROVED"
     },
@@ -195,9 +196,24 @@
     "disc.f14",
     "disc.f09",
     "disc.f11",
-    "disc.f05"
+    "disc.f05",
+    "disc.f06"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f06.from-f04",
+      "subjectId": "disc.f06",
+      "requiresId": "disc.f04",
+      "strength": "STRONG",
+      "rationale": "Filosofia moderna como base (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f06.from-f05",
+      "subjectId": "disc.f06",
+      "requiresId": "disc.f05",
+      "strength": "STRONG",
+      "rationale": "Contexto contemporâneo do existencialismo (CURRICULUM §4)."
+    },
     {
       "id": "prq.f05.from-f04",
       "subjectId": "disc.f05",

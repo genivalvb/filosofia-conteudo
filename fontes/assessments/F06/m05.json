@@ -1,0 +1,553 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f06",
+  "assessments": [
+    {
+      "id": "asmt.f06.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m05.u01"
+      },
+      "title": "Avaliação — Fanon: a experiência vivida do negro",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 5, o choque descrito resulta:",
+          "options": [
+            {
+              "id": "a",
+              "text": "de um desacordo sobre leis de um país"
+            },
+            {
+              "id": "b",
+              "text": "de ser feito objeto por um olhar carregado de estereótipos"
+            },
+            {
+              "id": "c",
+              "text": "de uma dedução lógica sobre a raça"
+            },
+            {
+              "id": "d",
+              "text": "de uma doença física do observador"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O olhar rompe a experiência do corpo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O «esquema histórico-racial» indica que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o eu é independente de toda relação"
+            },
+            {
+              "id": "b",
+              "text": "a história não afeta a percepção"
+            },
+            {
+              "id": "c",
+              "text": "o corpo possui uma essência biológica imutável"
+            },
+            {
+              "id": "d",
+              "text": "imagens sociais se sobrepõem à experiência do próprio corpo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É efeito social.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Fanon aceita sem reservas que a negritude seja apenas um momento negativo a superar.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele contesta a leitura de Sartre.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A obra é do autor martinicano Frantz Fanon, publicada em 1952.",
+          "answerKey": true,
+          "explanationMarkdown": "Dado bibliográfico.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um debate recorrente sobre o livro é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a ausência de qualquer menção ao colonialismo"
+            },
+            {
+              "id": "b",
+              "text": "seu uso de lógica formal"
+            },
+            {
+              "id": "c",
+              "text": "sua defesa de uma essência racial"
+            },
+            {
+              "id": "d",
+              "text": "o tratamento dado a questões de gênero"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É ponto discutido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u01.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Interprete a cena do olhar no capítulo 5 e diga o que ela acrescenta à discussão sobre liberdade e situação.",
+          "expectedPoints": [
+            "Reconstrói a cena com localizador.",
+            "Explica o esquema racial.",
+            "Relaciona com liberdade situada.",
+            "Avalia com limite."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f06.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m05.u02"
+      },
+      "title": "Avaliação — Fanon: violência e descolonização",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 1, a ordem colonial é descrita como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma etapa natural da economia"
+            },
+            {
+              "id": "b",
+              "text": "uma questão de gosto cultural"
+            },
+            {
+              "id": "c",
+              "text": "uma parceria entre iguais"
+            },
+            {
+              "id": "d",
+              "text": "um mundo dividido, mantido pela força"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a descrição inicial.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Distinguir explicação e justificação importa porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "explicar um ato não é por si aprová-lo"
+            },
+            {
+              "id": "b",
+              "text": "justificar dispensa conhecer os fatos"
+            },
+            {
+              "id": "c",
+              "text": "nenhum ato pode ser explicado"
+            },
+            {
+              "id": "d",
+              "text": "toda explicação é uma aprovação"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "São operações diferentes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Arendt, em Sobre a violência, aceita que a violência produza por si mesma a liberdade.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela contesta essa ideia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A obra também registra efeitos psíquicos da guerra em casos clínicos.",
+          "answerKey": true,
+          "explanationMarkdown": "O capítulo final é clínico.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O prefácio de Sartre é importante na recepção porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "enfatizou a violência redentora e marcou a leitura"
+            },
+            {
+              "id": "b",
+              "text": "substitui o texto de Fanon"
+            },
+            {
+              "id": "c",
+              "text": "foi escrito por um opositor da obra"
+            },
+            {
+              "id": "d",
+              "text": "trata apenas de poesia"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Influenciou a interpretação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O argumento do capítulo 1 prova que a violência liberta? Avalie.",
+          "expectedPoints": [
+            "Reconstrói o argumento com localizador.",
+            "Distingue descrever, explicar e justificar.",
+            "Objeção em termos justos.",
+            "Conclusão com limite."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f06.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m05.u03"
+      },
+      "title": "Avaliação — Nishitani: niilidade e vacuidade",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 1, a pergunta religiosa surge sobretudo quando:",
+          "options": [
+            {
+              "id": "a",
+              "text": "se prova cientificamente a existência de Deus"
+            },
+            {
+              "id": "b",
+              "text": "a utilidade perde sentido e o próprio eu entra em questão"
+            },
+            {
+              "id": "c",
+              "text": "se calculam os benefícios de uma crença"
+            },
+            {
+              "id": "d",
+              "text": "se obedece a uma tradição sem pensar"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o ponto de partida.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A passagem pela niilidade visa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "voltar ao realismo ingênuo"
+            },
+            {
+              "id": "b",
+              "text": "radicalizá-la até a abertura da vacuidade"
+            },
+            {
+              "id": "c",
+              "text": "substituir a filosofia pela técnica"
+            },
+            {
+              "id": "d",
+              "text": "negar que tenha havido perda de sentido"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A negação é atravessada.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Śūnyatā, na leitura de Nishitani, é simples ausência de tudo.",
+          "answerKey": false,
+          "explanationMarkdown": "Nela as coisas se mostram.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Nishitani pertence à Escola de Kyoto e dialoga com o pensamento europeu.",
+          "answerKey": true,
+          "explanationMarkdown": "Estudou Heidegger e Nietzsche.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar Nishitani e Camus exige:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorar o budismo"
+            },
+            {
+              "id": "b",
+              "text": "supor que dizem o mesmo"
+            },
+            {
+              "id": "c",
+              "text": "usar só a biografia"
+            },
+            {
+              "id": "d",
+              "text": "reconhecer o tema comum e as diferenças de resposta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A comparação tem limites.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m05.u03.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): a perda de sentido pede uma resposta religiosa ou secular? Compare Nishitani e Camus, reconstrua os dois com localizador, defenda uma tese, apresente a melhor objeção e responda.",
+          "expectedPoints": [
+            "Reconstrói niilidade e vacuidade com localizador.",
+            "Reconstrói absurdo e revolta em Camus com localizador.",
+            "Declara critério e tese.",
+            "Melhor objeção.",
+            "Resposta e limite."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

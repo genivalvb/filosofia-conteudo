@@ -1,0 +1,552 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f06",
+  "assessments": [
+    {
+      "id": "asmt.f06.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m03.u01"
+      },
+      "title": "Avaliação — Sartre: existência, liberdade e responsabilidade",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Dizer que a existência precede a essência é afirmar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "todo ser tem um fim fixado pela natureza"
+            },
+            {
+              "id": "b",
+              "text": "o homem se define por seus atos, não por uma natureza prévia"
+            },
+            {
+              "id": "c",
+              "text": "a matéria é a única realidade"
+            },
+            {
+              "id": "d",
+              "text": "o corpo existe antes da alma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É a tese da conferência.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O exemplo do jovem mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhuma regra geral resolve sozinha o caso concreto"
+            },
+            {
+              "id": "b",
+              "text": "o dever familiar vence sempre"
+            },
+            {
+              "id": "c",
+              "text": "a resistência é sempre o dever maior"
+            },
+            {
+              "id": "d",
+              "text": "o conselheiro decide por quem consulta"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A própria escolha do conselheiro já é escolha.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Sartre admite que o conselho de outrem transfira a responsabilidade a quem o dá.",
+          "answerKey": false,
+          "explanationMarkdown": "A escolha do conselheiro já compromete quem consulta.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Sartre, na conferência, apresenta sua posição como um humanismo.",
+          "answerKey": true,
+          "explanationMarkdown": "É o título e a defesa.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um ponto fraco discutido é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a defesa do determinismo biológico"
+            },
+            {
+              "id": "b",
+              "text": "como passar de querer a própria liberdade à dos outros"
+            },
+            {
+              "id": "c",
+              "text": "a negação de que alguém sinta angústia"
+            },
+            {
+              "id": "d",
+              "text": "a ausência de qualquer exemplo concreto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A dedução é contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Sem valores dados, toda escolha é igualmente boa? Argumente.",
+          "expectedPoints": [
+            "Reconstrói a tese.",
+            "Apresenta o critério da má-fé ou o nega.",
+            "Objeção em termos justos.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f06.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m03.u02"
+      },
+      "title": "Avaliação — Sartre: a má-fé",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A má-fé difere da mentira comum porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não envolve nenhuma crença sobre si"
+            },
+            {
+              "id": "b",
+              "text": "só ocorre em contextos religiosos"
+            },
+            {
+              "id": "c",
+              "text": "é sempre descoberta por terceiros"
+            },
+            {
+              "id": "d",
+              "text": "quem engana e quem é enganado são a mesma consciência"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o paradoxo central.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O garçom é exemplo de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "representar um papel como se fosse o próprio ser-coisa"
+            },
+            {
+              "id": "b",
+              "text": "alienação produzida apenas pelo salário"
+            },
+            {
+              "id": "c",
+              "text": "ignorância das regras do ofício"
+            },
+            {
+              "id": "d",
+              "text": "sinceridade que dispensa escolha"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ele joga a ser garçom.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Sartre explica a má-fé por um inconsciente que censura sem saber o que censura.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele recusa essa explicação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Querer coincidir inteiramente com o que se é pode ser também uma forma de má-fé.",
+          "answerKey": true,
+          "explanationMarkdown": "É a crítica da sinceridade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma discussão sobre os exemplos é se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "foram tirados de Aristóteles"
+            },
+            {
+              "id": "b",
+              "text": "negam a existência da consciência"
+            },
+            {
+              "id": "c",
+              "text": "tratam apenas de animais"
+            },
+            {
+              "id": "d",
+              "text": "carregam pressupostos sobre papéis de gênero"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É uma crítica recorrente.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u02.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Explique por que Sartre rejeita o inconsciente como solução e avalie o argumento.",
+          "expectedPoints": [
+            "Reconstrói o problema do censor.",
+            "Localiza a passagem.",
+            "Apresenta a resposta psicanalítica possível.",
+            "Julga."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f06.m03.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m03.u03"
+      },
+      "title": "Avaliação — Beauvoir: ambiguidade, liberdade e situação",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m03.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em Beauvoir, querer a própria liberdade implica:",
+          "options": [
+            {
+              "id": "a",
+              "text": "querer também a liberdade dos outros"
+            },
+            {
+              "id": "b",
+              "text": "prescindir das condições materiais"
+            },
+            {
+              "id": "c",
+              "text": "agir sem responder a ninguém"
+            },
+            {
+              "id": "d",
+              "text": "aceitar o destino biológico"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A liberdade é intersubjetiva.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«O Outro», na introdução, designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o inconsciente individual"
+            },
+            {
+              "id": "b",
+              "text": "o adversário militar"
+            },
+            {
+              "id": "c",
+              "text": "o desconhecido em geral"
+            },
+            {
+              "id": "d",
+              "text": "a posição da mulher perante o homem tomado como sujeito"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a análise da assimetria.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Beauvoir, a opressão pode fechar o futuro e limitar o exercício da liberdade.",
+          "answerKey": true,
+          "explanationMarkdown": "A liberdade é situada.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O segundo sexo sustenta que o feminino é um destino fixado pela biologia.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela recusa o destino biológico.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um debate posterior diz respeito a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quanto a análise universaliza experiências particulares"
+            },
+            {
+              "id": "b",
+              "text": "se a obra foi escrita no século XVIII"
+            },
+            {
+              "id": "c",
+              "text": "se o tema é a lógica formal"
+            },
+            {
+              "id": "d",
+              "text": "se o texto nega toda liberdade"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Críticas de classe e raça são discutidas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m03.u03.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare a liberdade em Sartre (conferência) e em Beauvoir, com critério declarado.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade a cada autor, com localizador.",
+            "Critério.",
+            "Limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

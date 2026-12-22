@@ -1,0 +1,647 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f06.m01",
+    "title": "Kierkegaard: fé, angústia e escolha",
+    "description": "Estádios, fé, angústia e verdade subjetiva.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f06.m01.u01",
+        "title": "Kierkegaard: os estádios e a escolha",
+        "level": 2,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Distinguir a vida estética e a vida ética.",
+          "Explicar o que significa escolher a si mesmo.",
+          "Avaliar o papel da pseudonímia na leitura."
+        ],
+        "theoryMarkdown": "### O problema\n\nComo se torna alguém um si-mesmo, e não apenas um espectador das próprias possibilidades? *Ou-Ou* põe lado a lado dois modos de existir. O primeiro volume reúne papéis de um esteta anônimo; o segundo traz cartas do assessor Wilhelm, que defende a vida ética.\n\n### O estético\n\nViver esteticamente, no sentido da obra, é orientar-se pelo interessante, pelo imediato ou pela reflexão que joga com as possibilidades sem se comprometer. Seu risco é o tédio e, no limite, o desespero: a sucessão de momentos não compõe uma vida.\n\n### A escolha\n\nPara Wilhelm, a decisão decisiva não é entre este ou aquele bem, mas a de **querer escolher**, isto é, de submeter a própria vida à distinção entre bem e mal. Escolher a si mesmo é assumir a própria história, com o que nela não foi escolhido, como tarefa.\n\n### Os pseudônimos\n\nKierkegaard publicou o livro sob nomes fictícios. Não se deve atribuir a ele sem mais as teses do assessor, nem as do esteta. A obra não dá um veredito final; convoca o leitor a decidir. Uma leitura influente vê três estádios (estético, ético, religioso); outros sustentam que o esquema, tirado de várias obras, simplifica a relação entre elas.",
+        "concepts": [
+          {
+            "id": "concept.f06.estetico",
+            "term": "Estádio estético",
+            "definitionMarkdown": "Modo de vida regido pelo imediato e pelo interessante, sem compromisso."
+          },
+          {
+            "id": "concept.f06.escolha",
+            "term": "Escolha de si",
+            "definitionMarkdown": "Assumir a própria vida sob a distinção entre bem e mal."
+          }
+        ],
+        "examplesMarkdown": "Um estudante adia toda decisão para conservar possibilidades e descobre que adiar também é uma forma de viver.",
+        "reflectionQuestions": [
+          "É possível não escolher?",
+          "Quem fala num texto pseudônimo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kierkegaard.ou-ou.equilibrio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-kierkegaard.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m01.u01.01",
+            "promptMarkdown": "Estético?",
+            "answerHintMarkdown": "Imediato, interessante, sem compromisso."
+          },
+          {
+            "id": "rp.f06.m01.u01.02",
+            "promptMarkdown": "Escolha de si?",
+            "answerHintMarkdown": "Assumir a vida sob bem e mal."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kierkegaard: os estádios e a escolha",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o texto do assessor Wilhelm indicado.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kierkegaard.ou-ou.equilibrio"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u01.t02",
+            "type": "REFLECTION",
+            "title": "Duas vidas em confronto",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Descreva uma situação em que o adiar de uma decisão já seja um modo de viver.\n- Responda como o assessor e como o esteta responderiam.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kierkegaard.ou-ou.equilibrio"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kierkegaard.ou-ou.equilibrio"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-kierkegaard.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f06.m01.u02",
+        "title": "Kierkegaard: fé e suspensão do ético",
+        "level": 2,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Reconstruir o problema de Abraão em Temor e tremor.",
+          "Explicar a suspensão teleológica do ético.",
+          "Avaliar riscos e respostas a essa noção."
+        ],
+        "theoryMarkdown": "### O caso\n\n*Temor e tremor*, assinado por Johannes de Silentio, medita sobre a narrativa em que Deus pede a Abraão o sacrifício de Isaac (Gênesis 22). O pseudônimo declara não compreender Abraão; admira-o e se assusta com ele.\n\n### O ético como o universal\n\nNa linguagem do texto, o ético é o **universal**: o que vale para todos e pode ser dito a todos. O herói trágico, como Agamêmnon ao sacrificar a filha, renuncia a um dever em nome de um dever mais alto do mesmo universal, e pode justificar-se perante os outros.\n\n### A suspensão teleológica\n\nAbraão não pode justificar-se assim. Se seu ato é fé e não assassinato, há uma **suspensão teleológica do ético**: o indivíduo, como indivíduo, está numa relação com o absoluto que está acima do universal. O texto chama isso de paradoxo, que não se deixa mediar.\n\n### A dificuldade\n\nA noção é perturbadora, porque parece abrir caminho a quem alegue uma ordem divina para qualquer ato. Leitores respondem de modos diferentes: uns insistem em que o texto descreve a fé sem autorizar ninguém; outros veem nele um desafio real à ética universalista, como a de Kant; outros ainda leem a obra como crítica da religião domesticada de seu tempo.",
+        "concepts": [
+          {
+            "id": "concept.f06.universal",
+            "term": "O universal",
+            "definitionMarkdown": "O ético como norma válida e comunicável a todos."
+          },
+          {
+            "id": "concept.f06.suspensao",
+            "term": "Suspensão teleológica do ético",
+            "definitionMarkdown": "Subordinação do ético a um fim superior, na relação singular com o absoluto."
+          }
+        ],
+        "examplesMarkdown": "Um promotor julgaria Abraão pelo que se pode dizer a todos; é isso que o pseudônimo recusa ser suficiente.",
+        "reflectionQuestions": [
+          "Fé e justificação pública são compatíveis?",
+          "Como distinguir fé de fanatismo?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kierkegaard.temor.problema1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-existencialismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m01.u02.01",
+            "promptMarkdown": "Universal?",
+            "answerHintMarkdown": "Norma comunicável a todos."
+          },
+          {
+            "id": "rp.f06.m01.u02.02",
+            "promptMarkdown": "Abraão × Agamêmnon?",
+            "answerHintMarkdown": "Só o segundo se justifica pelo universal."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Kierkegaard: fé e suspensão do ético",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o prelúdio e o Problema I.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kierkegaard.temor.problema1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u02.t02",
+            "type": "DEBATE",
+            "title": "Fé e dever universal",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Exponha a melhor defesa e a melhor objeção à suspensão do ético.\n- Diga o que o texto permite e o que não permite concluir.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kierkegaard.temor.problema1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kierkegaard.temor.problema1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-existencialismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f06.m01.u03",
+        "title": "Angústia e verdade subjetiva",
+        "level": 3,
+        "estimatedMinutes": 395,
+        "learningObjectives": [
+          "Distinguir angústia e medo.",
+          "Explicar a tese de que a subjetividade é a verdade.",
+          "Avaliar a acusação de relativismo."
+        ],
+        "theoryMarkdown": "### A angústia\n\n*O conceito de angústia* (Vigilius Haufniensis) distingue a angústia do medo. O medo tem objeto determinado; a angústia se volta para a **possibilidade** como tal. O texto a descreve como uma «vertigem da liberdade»: ambígua, atrai e repele. Não é um defeito a curar, mas um sinal de que o ser humano é um espírito que pode tornar-se isto ou aquilo.\n\n### A verdade subjetiva\n\nNo *Pós-escrito*, Johannes Climacus separa duas perguntas. A objetiva pergunta se o que se diz é verdadeiro; a subjetiva pergunta como o indivíduo se relaciona com o que afirma. Em matéria ética e religiosa, sustenta ele, o **como** é decisivo: a verdade é a apropriação apaixonada de uma incerteza objetiva. Daí o exemplo de quem reza com fervor a um ídolo e de quem reza sem fervor ao deus verdadeiro.\n\n### O alcance\n\nA tese não diz que qualquer crença se torne verdadeira por ser intensa. Refere-se ao modo de existir a verdade em questões que envolvem a vida, não à matemática ou à história empírica. A crítica de relativismo é discutida: alguns a consideram justificada pela força do exemplo do ídolo; outros argumentam que o texto pressupõe o objeto e critica apenas a adesão indiferente.\n\n### Tensão\n\nSer um indivíduo, aqui, é não poder delegar a ninguém, nem ao sistema, a relação com o que se crê.",
+        "concepts": [
+          {
+            "id": "concept.f06.angustia",
+            "term": "Angústia",
+            "definitionMarkdown": "Afeto diante da possibilidade aberta pela liberdade, sem objeto determinado."
+          },
+          {
+            "id": "concept.f06.subjetividade",
+            "term": "Verdade subjetiva",
+            "definitionMarkdown": "Apropriação apaixonada, pelo existente, de algo objetivamente incerto."
+          }
+        ],
+        "examplesMarkdown": "Alguém à beira de um penhasco teme cair, mas também se angustia por poder saltar.",
+        "reflectionQuestions": [
+          "Que diferença faz o «como» se crê?",
+          "A intensidade pode substituir a verdade?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.kierkegaard.angustia.cap1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kierkegaard.posescrito.verdade",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.e-kierkegaard.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f06.m01.u03.01",
+            "promptMarkdown": "Angústia × medo?",
+            "answerHintMarkdown": "Possibilidade × objeto."
+          },
+          {
+            "id": "rp.f06.m01.u03.02",
+            "promptMarkdown": "Subjetividade é verdade?",
+            "answerHintMarkdown": "O modo de apropriação em questões de existência."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f06.m01.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f06.m01.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Angústia e verdade subjetiva",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o capítulo I de O conceito de angústia e o trecho do Pós-escrito sobre a verdade.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 150,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.kierkegaard.angustia.cap1",
+              "ref.kierkegaard.posescrito.verdade"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u03.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Angústia, medo e desespero",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Construa um quadro em texto corrido distinguindo angústia e medo.\n- Dê um exemplo próprio de cada.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kierkegaard.angustia.cap1",
+              "ref.kierkegaard.posescrito.verdade"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c12"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.kierkegaard.angustia.cap1",
+              "ref.kierkegaard.posescrito.verdade"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.e-kierkegaard.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f06.m01.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f06.m01.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f06.m01.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

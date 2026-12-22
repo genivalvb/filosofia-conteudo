@@ -1,0 +1,792 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f06",
+  "assessments": [
+    {
+      "id": "asmt.f06.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f06"
+      },
+      "title": "Avaliação final — Existencialismo",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva as respostas discursivas; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um leitor conclui que Wilhelm é o porta-voz direto de Kierkegaard. O principal motivo de cautela é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o livro foi escrito por outro autor"
+            },
+            {
+              "id": "b",
+              "text": "o texto não fala de ética"
+            },
+            {
+              "id": "c",
+              "text": "o assessor defende o estético"
+            },
+            {
+              "id": "d",
+              "text": "a obra é pseudônima e não dá veredito final"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A pseudonímia é parte do método.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em Temor e tremor, o que torna Abraão diferente do herói trágico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ele não ama o filho"
+            },
+            {
+              "id": "b",
+              "text": "Ele calcula as consequências"
+            },
+            {
+              "id": "c",
+              "text": "Não pode justificar-se por um dever universal"
+            },
+            {
+              "id": "d",
+              "text": "Ele age em favor da cidade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ver o Problema I.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo o Pós-escrito, em questões de existência importa sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a demonstração geométrica"
+            },
+            {
+              "id": "b",
+              "text": "a utilidade da crença"
+            },
+            {
+              "id": "c",
+              "text": "como o indivíduo se relaciona com o que afirma"
+            },
+            {
+              "id": "d",
+              "text": "quantas pessoas concordam"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É a verdade subjetiva.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um utensílio que falha revela, na analítica de Heidegger:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a superioridade da contemplação pura"
+            },
+            {
+              "id": "b",
+              "text": "a inutilidade da técnica"
+            },
+            {
+              "id": "c",
+              "text": "a irrealidade do mundo"
+            },
+            {
+              "id": "d",
+              "text": "a rede de remissões antes despercebida"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A falha torna visível o mundo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O impessoal é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um modo cotidiano de existir sem resposta própria"
+            },
+            {
+              "id": "b",
+              "text": "um partido político"
+            },
+            {
+              "id": "c",
+              "text": "um método científico"
+            },
+            {
+              "id": "d",
+              "text": "uma classe social"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o «se» faz.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Antecipar a morte, em Ser e tempo, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "viver à luz da própria possibilidade de morrer"
+            },
+            {
+              "id": "b",
+              "text": "esperar passivamente"
+            },
+            {
+              "id": "c",
+              "text": "fugir do assunto"
+            },
+            {
+              "id": "d",
+              "text": "desejar o fim"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Não é espera nem busca.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "«A existência precede a essência» significa que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a alma preexiste"
+            },
+            {
+              "id": "b",
+              "text": "o homem se define pelo que faz"
+            },
+            {
+              "id": "c",
+              "text": "tudo tem fim natural"
+            },
+            {
+              "id": "d",
+              "text": "a matéria precede o espírito"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Conferência de 1946.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A má-fé é paradoxal porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ninguém pode mentir"
+            },
+            {
+              "id": "b",
+              "text": "só ocorre em sonhos"
+            },
+            {
+              "id": "c",
+              "text": "o enganador e o enganado são a mesma consciência"
+            },
+            {
+              "id": "d",
+              "text": "depende de um censor externo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Capítulo sobre a má-fé.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A liberdade em Beauvoir difere de uma visão puramente individual porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignora a opressão"
+            },
+            {
+              "id": "b",
+              "text": "exige a liberdade dos outros e considera a situação"
+            },
+            {
+              "id": "c",
+              "text": "é igual em toda condição"
+            },
+            {
+              "id": "d",
+              "text": "é um dado biológico"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ambiguidade e situação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O absurdo, em Camus, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma falácia"
+            },
+            {
+              "id": "b",
+              "text": "uma emoção passageira"
+            },
+            {
+              "id": "c",
+              "text": "uma propriedade do mundo sozinho"
+            },
+            {
+              "id": "d",
+              "text": "a relação entre o anseio de clareza e o mundo silencioso"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Relação, não termo isolado.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A revolta, em O homem revoltado, traz consigo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "um limite que impede justificar tudo"
+            },
+            {
+              "id": "b",
+              "text": "o fim de toda solidariedade"
+            },
+            {
+              "id": "c",
+              "text": "a permissão de qualquer meio"
+            },
+            {
+              "id": "d",
+              "text": "a recusa de qualquer valor"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A medida.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em Pele negra, máscaras brancas, o olhar do outro:",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas descreve fatos neutros"
+            },
+            {
+              "id": "b",
+              "text": "impõe um esquema racial à experiência do corpo"
+            },
+            {
+              "id": "c",
+              "text": "não afeta a percepção"
+            },
+            {
+              "id": "d",
+              "text": "substitui a linguagem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Capítulo 5.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No capítulo 1 de Os condenados da terra, é preciso distinguir:",
+          "options": [
+            {
+              "id": "a",
+              "text": "descrever, explicar e justificar"
+            },
+            {
+              "id": "b",
+              "text": "matéria e forma"
+            },
+            {
+              "id": "c",
+              "text": "lógica, retórica e gramática"
+            },
+            {
+              "id": "d",
+              "text": "estética, ética e física"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Regra de leitura.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nishitani distingue os campos da consciência, da niilidade e:",
+          "options": [
+            {
+              "id": "a",
+              "text": "da história natural"
+            },
+            {
+              "id": "b",
+              "text": "da vacuidade"
+            },
+            {
+              "id": "c",
+              "text": "da técnica"
+            },
+            {
+              "id": "d",
+              "text": "da lógica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Três campos.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar Kierkegaard e Camus é útil para ver:",
+          "options": [
+            {
+              "id": "a",
+              "text": "respostas opostas à falta de garantia: salto ou revolta lúcida"
+            },
+            {
+              "id": "b",
+              "text": "que nenhum trata de sentido"
+            },
+            {
+              "id": "c",
+              "text": "que ambos negam a angústia"
+            },
+            {
+              "id": "d",
+              "text": "que ambos são materialistas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Camus discute o salto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A análise de Heidegger sobre o ser-no-mundo questiona:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o ponto de partida de um sujeito isolado diante de um mundo"
+            },
+            {
+              "id": "b",
+              "text": "que o mundo exista"
+            },
+            {
+              "id": "c",
+              "text": "que haja utensílios"
+            },
+            {
+              "id": "d",
+              "text": "que alguém compreenda algo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Contra o modelo cartesiano.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O dilema do jovem, em Sartre, mostra que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o conselheiro decide"
+            },
+            {
+              "id": "b",
+              "text": "a escolha não é resolvida por regra geral"
+            },
+            {
+              "id": "c",
+              "text": "a mãe tem sempre prioridade"
+            },
+            {
+              "id": "d",
+              "text": "o dever cívico vence sempre"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Responsabilidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Na angústia, segundo Kierkegaard e Heidegger, o que está em jogo é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma doença hereditária"
+            },
+            {
+              "id": "b",
+              "text": "um erro de cálculo"
+            },
+            {
+              "id": "c",
+              "text": "um perigo físico definido"
+            },
+            {
+              "id": "d",
+              "text": "a possibilidade, não um objeto determinado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Contraste com o medo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um interlocutor diz que toda violência revolucionária é justa porque combate a opressão. Uma leitura atenta dos textos estudados responderia que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é preciso argumentar sobre meios, limites e fins, não apenas invocar o fim"
+            },
+            {
+              "id": "b",
+              "text": "toda violência é sempre justa"
+            },
+            {
+              "id": "c",
+              "text": "não há o que discutir"
+            },
+            {
+              "id": "d",
+              "text": "a opressão nunca existiu"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Fanon, Camus e Arendt permitem o debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A niilidade em Nishitani é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o estado definitivo da razão"
+            },
+            {
+              "id": "b",
+              "text": "um erro de tradução"
+            },
+            {
+              "id": "c",
+              "text": "um momento a atravessar, não o ponto final"
+            },
+            {
+              "id": "d",
+              "text": "uma tese sobre física"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Radicalização.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha um problema da filosofia da existência. Defenda uma tese, apresente a melhor objeção e responda, usando ao menos dois autores.",
+          "expectedPoints": [
+            "Problema definido.",
+            "Tese.",
+            "Argumento com dois autores.",
+            "Objeção em termos justos.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.final.022",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare dois autores de tradições diferentes sobre liberdade ou sentido, com critério e limites declarados.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade a cada autor, com localizador.",
+            "Critério.",
+            "Limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c07",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

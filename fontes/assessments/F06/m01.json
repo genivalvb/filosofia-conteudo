@@ -1,0 +1,552 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f06",
+  "assessments": [
+    {
+      "id": "asmt.f06.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m01.u01"
+      },
+      "title": "Avaliação — Kierkegaard: os estádios e a escolha",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Segundo o assessor Wilhelm, a escolha decisiva é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a de querer escolher sob a distinção entre bem e mal"
+            },
+            {
+              "id": "b",
+              "text": "a de seguir o costume sem examiná-lo"
+            },
+            {
+              "id": "c",
+              "text": "a do bem que dá mais prazer no presente"
+            },
+            {
+              "id": "d",
+              "text": "a de manter abertas todas as possibilidades"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A escolha funda o ético.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A vida estética, na obra, corre o risco de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "perder o gosto por excesso de fé"
+            },
+            {
+              "id": "b",
+              "text": "dissolver-se na vida política"
+            },
+            {
+              "id": "c",
+              "text": "desesperar-se por não compor uma unidade"
+            },
+            {
+              "id": "d",
+              "text": "tornar-se rígida por excesso de regras"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A sucessão de instantes não faz uma vida.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "O fato de o livro ser pseudônimo autoriza atribuir a Kierkegaard todas as teses de Wilhelm.",
+          "answerKey": false,
+          "explanationMarkdown": "A pseudonímia pede cautela na atribuição.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Wilhelm, escolher a si mesmo inclui assumir o que na própria história não foi escolhido.",
+          "answerKey": true,
+          "explanationMarkdown": "A tarefa é apropriar-se da vida concreta.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O estatuto dos «três estádios» é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma leitura influente, discutida pelos intérpretes"
+            },
+            {
+              "id": "b",
+              "text": "uma tipologia biológica dos temperamentos"
+            },
+            {
+              "id": "c",
+              "text": "uma divisão explícita e completa em Ou-Ou"
+            },
+            {
+              "id": "d",
+              "text": "uma tese do assessor contra a religião"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A sistematização é interpretativa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "É possível viver sem escolher? Defenda uma tese, use o texto e responda à melhor objeção.",
+          "expectedPoints": [
+            "Distingue não escolher um bem de não querer escolher.",
+            "Usa uma passagem da leitura.",
+            "Formula a objeção do esteta em termos justos.",
+            "Responde e marca o limite."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f06.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m01.u02"
+      },
+      "title": "Avaliação — Kierkegaard: fé e suspensão do ético",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.interpretacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No texto, o que distingue Abraão do herói trágico é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não sofre com o que se dispõe a fazer"
+            },
+            {
+              "id": "b",
+              "text": "não pode justificar seu ato por um dever universal"
+            },
+            {
+              "id": "c",
+              "text": "age para salvar sua cidade de um perigo"
+            },
+            {
+              "id": "d",
+              "text": "age por cálculo das consequências futuras"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O herói trágico pode ser compreendido pelos outros.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O «universal», na obra, designa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a natureza física e suas leis"
+            },
+            {
+              "id": "b",
+              "text": "o ético, válido e comunicável a todos"
+            },
+            {
+              "id": "c",
+              "text": "a soma das opiniões de uma época"
+            },
+            {
+              "id": "d",
+              "text": "o sistema lógico de categorias"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o sentido do termo no Problema I.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Johannes de Silentio declara compreender plenamente Abraão.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele declara admiração e incompreensão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A suspensão teleológica subordina o ético a um fim superior, sem torná-lo inexistente.",
+          "answerKey": true,
+          "explanationMarkdown": "O ético é suspenso, não abolido.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma objeção séria à noção é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pode parecer servir a quem alega ordem divina para o mal"
+            },
+            {
+              "id": "b",
+              "text": "reduz a fé a uma teoria científica"
+            },
+            {
+              "id": "c",
+              "text": "nega que Isaac tenha sido personagem da narrativa"
+            },
+            {
+              "id": "d",
+              "text": "identifica o ético com o gosto individual"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o problema do critério.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u02.006",
+          "type": "TEXT_INTERPRETATION",
+          "promptMarkdown": "Explique, com o texto, por que o pseudônimo diz que Abraão não pode falar. Avalie o que isso implica para a justificação moral.",
+          "expectedPoints": [
+            "Explica a relação entre linguagem e universal.",
+            "Cita ou localiza uma passagem.",
+            "Distingue incomunicável de irracional.",
+            "Avalia a consequência para a justificação."
+          ],
+          "rubricId": "rub.interpretacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c04",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f06.m01.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f06.m01.u03"
+      },
+      "title": "Avaliação — Angústia e verdade subjetiva",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f06.m01.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue a angústia do medo, segundo a obra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sua origem exclusivamente fisiológica"
+            },
+            {
+              "id": "b",
+              "text": "seu vínculo com a possibilidade, sem objeto determinado"
+            },
+            {
+              "id": "c",
+              "text": "sua intensidade sempre maior"
+            },
+            {
+              "id": "d",
+              "text": "sua presença apenas diante da morte"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A angústia volta-se para o possível.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Pós-escrito, a ênfase no «como» refere-se:",
+          "options": [
+            {
+              "id": "a",
+              "text": "à ordem das premissas num silogismo"
+            },
+            {
+              "id": "b",
+              "text": "ao estilo literário de quem escreve"
+            },
+            {
+              "id": "c",
+              "text": "à técnica de verificação empírica"
+            },
+            {
+              "id": "d",
+              "text": "ao modo de o indivíduo relacionar-se com o que afirma"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É a distinção entre perguntar o quê e o como.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A tese da verdade subjetiva implica que qualquer afirmação matemática se torne verdadeira pela paixão.",
+          "answerKey": false,
+          "explanationMarkdown": "A tese se restringe a questões de existência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A angústia, para Haufniensis, é ambígua: atrai e repele.",
+          "answerKey": true,
+          "explanationMarkdown": "É a descrição da vertigem da liberdade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A acusação de relativismo apoia-se sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "na negação de que exista qualquer religião"
+            },
+            {
+              "id": "b",
+              "text": "na identificação da verdade com a utilidade"
+            },
+            {
+              "id": "c",
+              "text": "na defesa de um consenso social sobre a fé"
+            },
+            {
+              "id": "d",
+              "text": "na força dada à paixão no exemplo de quem reza ao ídolo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O exemplo é o ponto controverso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f06.m01.u03.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "«A subjetividade é a verdade» conduz ao relativismo? Argumente.",
+          "expectedPoints": [
+            "Delimita o âmbito da tese.",
+            "Usa o exemplo do ídolo.",
+            "Formula a melhor objeção ou defesa.",
+            "Conclui com critério."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
