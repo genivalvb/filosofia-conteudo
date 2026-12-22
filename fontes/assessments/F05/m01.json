@@ -201,6 +201,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que sentido o dogmatismo parte de algo diferente do idealismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "toma a consciência de si como o fundamento de toda coisa"
+            },
+            {
+              "id": "b",
+              "text": "toma o sentimento de liberdade como único ponto de partida possível de tudo"
+            },
+            {
+              "id": "c",
+              "text": "toma a experiência estética como base de qualquer saber"
+            },
+            {
+              "id": "d",
+              "text": "toma a coisa em si como princípio da explicação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O idealismo parte da inteligência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que um argumento comum não decide a disputa entre os dois sistemas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque Fichte proíbe a discussão filosófica entre eles"
+            },
+            {
+              "id": "b",
+              "text": "porque nenhum dos dois admite o uso de qualquer argumento ou prova"
+            },
+            {
+              "id": "c",
+              "text": "porque ambos partem exatamente do mesmo princípio"
+            },
+            {
+              "id": "d",
+              "text": "cada um recusa o princípio de que o outro parte"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Não há premissa comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que razão contra o dogmatismo alguns leitores ainda encontram em Fichte?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele é a doutrina adotada por quem se sente mais livre"
+            },
+            {
+              "id": "b",
+              "text": "ele não dá conta do fato da consciência"
+            },
+            {
+              "id": "c",
+              "text": "ele nega que existam objetos fora de qualquer pessoa"
+            },
+            {
+              "id": "d",
+              "text": "ele parte da inteligência e por isso é subjetivista"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Não é só temperamento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -402,6 +510,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Hegel recusa ao dizer que a verdade não se dá numa intuição imediata?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que o resultado tenha qualquer relação com o caminho"
+            },
+            {
+              "id": "b",
+              "text": "um saber que salta o percurso de sua formação"
+            },
+            {
+              "id": "c",
+              "text": "que a consciência possa mudar de figura no percurso"
+            },
+            {
+              "id": "d",
+              "text": "que toda verdade possa ser expressa em alguma língua humana qualquer"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "O resultado só tem sentido com o caminho.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem a negação na verdade entendida como sujeito?",
+          "options": [
+            {
+              "id": "a",
+              "text": "impede que o todo se desenvolva ao longo do tempo"
+            },
+            {
+              "id": "b",
+              "text": "elimina por completo tudo o que as formas anteriores traziam"
+            },
+            {
+              "id": "c",
+              "text": "move a passagem de uma forma parcial à seguinte"
+            },
+            {
+              "id": "d",
+              "text": "separa a substância do sujeito para sempre"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Negar conserva e supera.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que convém separar o que o prefácio afirma do que a obra mostra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o prefácio foi escrito por um autor que não é Hegel de modo algum"
+            },
+            {
+              "id": "b",
+              "text": "porque o restante do livro nega tudo o que ali se diz"
+            },
+            {
+              "id": "c",
+              "text": "porque só o prefácio tem algum conteúdo filosófico"
+            },
+            {
+              "id": "d",
+              "text": "o programa anunciado ainda precisa ser cumprido no percurso"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Anunciar não é demonstrar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -603,6 +819,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m01.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o reconhecimento exige outra consciência?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a consciência de si não deseja coisa alguma"
+            },
+            {
+              "id": "b",
+              "text": "porque o medo da morte dispensa qualquer outro"
+            },
+            {
+              "id": "c",
+              "text": "porque os objetos naturais já a reconhecem sem qualquer conflito"
+            },
+            {
+              "id": "d",
+              "text": "só outro que reconhece pode confirmar a consciência de si"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O desejo de reconhecimento é intersubjetivo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que a dependência do senhor torna paradoxal a sua vitória?",
+          "options": [
+            {
+              "id": "a",
+              "text": "torna-se igual ao servo por vontade própria"
+            },
+            {
+              "id": "b",
+              "text": "passa a ter de trabalhar a terra sozinho e com as próprias mãos"
+            },
+            {
+              "id": "c",
+              "text": "depende de quem não considera capaz de reconhecê-lo"
+            },
+            {
+              "id": "d",
+              "text": "perde de imediato o medo que sente da morte"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O reconhecimento vem de quem ele não reconhece.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que não se deve confundir a leitura de Kojève com o texto de Hegel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o texto não trata de senhor nem de servo"
+            },
+            {
+              "id": "b",
+              "text": "porque Kojève nunca leu a *Fenomenologia* em nenhuma língua"
+            },
+            {
+              "id": "c",
+              "text": "porque toda interpretação posterior é necessariamente falsa"
+            },
+            {
+              "id": "d",
+              "text": "é uma interpretação que acentua certos aspectos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Recepção e texto se distinguem.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -805,6 +1129,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m01.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a eticidade vai além de uma moral apenas interior?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nega que os costumes tenham qualquer papel ético"
+            },
+            {
+              "id": "b",
+              "text": "realiza a liberdade em instituições compartilhadas"
+            },
+            {
+              "id": "c",
+              "text": "reduz toda liberdade à escolha privada de cada indivíduo isolado"
+            },
+            {
+              "id": "d",
+              "text": "substitui o Estado pela família como única instituição"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A liberdade se torna efetiva.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue a sociedade civil da família no esquema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "reúne interesses particulares que dependem uns dos outros"
+            },
+            {
+              "id": "b",
+              "text": "é o lugar onde não há interesse algum em jogo"
+            },
+            {
+              "id": "c",
+              "text": "é uma família muito grande fundada apenas no afeto entre parentes"
+            },
+            {
+              "id": "d",
+              "text": "é o mesmo que o Estado com outro nome"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Entre família e Estado.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m01.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tensão a fórmula do Estado como ideia ética pede que se examine?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se os interesses particulares nunca existiram"
+            },
+            {
+              "id": "b",
+              "text": "se a reconciliação protege ou absorve o particular"
+            },
+            {
+              "id": "c",
+              "text": "se a família pode existir sem qualquer sentimento"
+            },
+            {
+              "id": "d",
+              "text": "se o Estado prussiano tinha mais ou menos território que outros"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A divergência entre leituras passa por aí.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

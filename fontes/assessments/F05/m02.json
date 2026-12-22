@@ -201,6 +201,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que acesso especial o próprio corpo oferece, segundo Schopenhauer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dá-se por dentro como querer, além de como objeto"
+            },
+            {
+              "id": "b",
+              "text": "dá-se apenas como um objeto igual a todos os outros que vemos"
+            },
+            {
+              "id": "c",
+              "text": "permite conhecer a coisa em si pela matemática"
+            },
+            {
+              "id": "d",
+              "text": "mostra que não existe nada além da representação"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Duplo modo de dar-se.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o passo mais contestado do argumento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sustentar que a satisfação de desejos é breve"
+            },
+            {
+              "id": "b",
+              "text": "afirmar que aquilo que conhecemos existe para um sujeito que conhece"
+            },
+            {
+              "id": "c",
+              "text": "dizer que o corpo pode ser visto de fora"
+            },
+            {
+              "id": "d",
+              "text": "estender a vontade a tudo por analogia com o corpo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A analogia pode não bastar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o querer implica sofrimento, segundo o texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nasce de uma carência e se satisfaz brevemente"
+            },
+            {
+              "id": "b",
+              "text": "porque a arte impede qualquer alívio duradouro"
+            },
+            {
+              "id": "c",
+              "text": "porque todo desejo se realiza por completo e para sempre"
+            },
+            {
+              "id": "d",
+              "text": "porque a vontade é uma representação sem força alguma"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A satisfação não dura.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -402,6 +510,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa o trabalhador alienar-se da própria atividade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "esquecer as técnicas necessárias para produzir os objetos todos"
+            },
+            {
+              "id": "b",
+              "text": "trabalhar é para ele algo forçado e alheio, e não realização"
+            },
+            {
+              "id": "c",
+              "text": "produzir um objeto que fica sempre em sua posse"
+            },
+            {
+              "id": "d",
+              "text": "trabalhar para si mesmo sem vender nada a ninguém"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A atividade não lhe pertence.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a relação entre trabalho alienado e propriedade privada é importante no argumento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a propriedade elimina toda forma de estranhamento"
+            },
+            {
+              "id": "b",
+              "text": "a propriedade nasce do trabalho alienado e depois o reforça"
+            },
+            {
+              "id": "c",
+              "text": "o trabalho alienado só surge onde não há propriedade"
+            },
+            {
+              "id": "d",
+              "text": "a propriedade privada existe desde sempre sem relação com o trabalho"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Consequência que se torna causa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a publicação tardia dos *Manuscritos* importa para o debate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mudou a leitura do jovem Marx quando já havia tradições formadas"
+            },
+            {
+              "id": "b",
+              "text": "porque o texto de 1932 foi inventado por outros"
+            },
+            {
+              "id": "c",
+              "text": "porque foram escritos depois das obras da maturidade"
+            },
+            {
+              "id": "d",
+              "text": "porque prova que Marx nunca escreveu sobre economia em sua juventude"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Publicados só em 1932.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -603,6 +819,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m02.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que diferença há entre os pares bom/ruim e bom/mau?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o primeiro parte de quem afirma, o segundo reage a outro"
+            },
+            {
+              "id": "b",
+              "text": "o primeiro é religioso e o segundo é puramente científico e neutro"
+            },
+            {
+              "id": "c",
+              "text": "o primeiro nega todo valor e o segundo os cria do nada"
+            },
+            {
+              "id": "d",
+              "text": "são duas maneiras de escrever exatamente o mesmo par"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A reação é o traço do ressentimento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a origem de um valor não o refuta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a história de como surgiu não decide se ele é válido"
+            },
+            {
+              "id": "b",
+              "text": "porque só o valor mais antigo pode ser discutido"
+            },
+            {
+              "id": "c",
+              "text": "porque os valores nunca tiveram história alguma a ser contada"
+            },
+            {
+              "id": "d",
+              "text": "porque toda genealogia prova que o valor é verdadeiro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É a falácia genética.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que cuidado os estereótipos presentes no texto exigem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "tratar o texto como um manual de história comprovada"
+            },
+            {
+              "id": "b",
+              "text": "recusar todo o livro sem examinar o seu argumento"
+            },
+            {
+              "id": "c",
+              "text": "aceitar as afirmações sobre povos como fatos já estabelecidos"
+            },
+            {
+              "id": "d",
+              "text": "ler criticamente sem atribuir-lhes validade histórica"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Crítica sem descarte.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -806,6 +1130,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m02.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o anúncio é posto na boca de um louco diante de uma praça?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque Nietzsche quer provar com rigor que Deus jamais existiu"
+            },
+            {
+              "id": "b",
+              "text": "porque só os loucos conhecem a resposta certa sobre Deus"
+            },
+            {
+              "id": "c",
+              "text": "porque a praça representa a Igreja e os seus dogmas"
+            },
+            {
+              "id": "d",
+              "text": "dramatiza uma crise que os ouvintes não percebem"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O tom é dramático.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o teste do retorno pede a quem o escuta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "esquecer tudo o que já viveu para recomeçar"
+            },
+            {
+              "id": "b",
+              "text": "julgar se poderia querer de novo cada instante vivido"
+            },
+            {
+              "id": "c",
+              "text": "escolher apenas os momentos felizes da própria vida"
+            },
+            {
+              "id": "d",
+              "text": "demonstrar fisicamente que o universo repete cada estado anterior"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É um teste de afirmação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m02.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o eterno retorno admite mais de uma leitura?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o § 341 traz uma prova matemática completa"
+            },
+            {
+              "id": "b",
+              "text": "porque o demônio afirma expressamente que é um fato físico"
+            },
+            {
+              "id": "c",
+              "text": "porque Nietzsche retirou o trecho na edição seguinte"
+            },
+            {
+              "id": "d",
+              "text": "o texto o põe como pergunta, sem fixar seu estatuto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cosmologia, experimento ou ambos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

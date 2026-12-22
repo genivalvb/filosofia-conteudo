@@ -201,6 +201,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «a estrela da manhã é a estrela da tarde» informa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a frase é sobre os nomes e não sobre nada"
+            },
+            {
+              "id": "b",
+              "text": "os dois termos apresentam o mesmo objeto de modos diferentes"
+            },
+            {
+              "id": "c",
+              "text": "porque um dos nomes não tem referência alguma"
+            },
+            {
+              "id": "d",
+              "text": "porque os dois termos designam dois astros diferentes no céu"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sentidos diferentes, mesma referência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual seria o resultado se os nomes só tivessem referência?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os nomes sem objeto teriam sentido próprio"
+            },
+            {
+              "id": "b",
+              "text": "nenhuma frase com nomes poderia ser verdadeira em caso algum"
+            },
+            {
+              "id": "c",
+              "text": "toda identidade seria necessariamente falsa"
+            },
+            {
+              "id": "d",
+              "text": "as duas identidades teriam o mesmo valor informativo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É o argumento pelo sentido.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que alternativa Kripke propõe à ligação entre nome e descrição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a referência depende da descrição que cada falante tem em mente"
+            },
+            {
+              "id": "b",
+              "text": "os nomes próprios não se referem a coisa alguma"
+            },
+            {
+              "id": "c",
+              "text": "a referência passa por uma cadeia histórica de uso"
+            },
+            {
+              "id": "d",
+              "text": "a referência é decidida pela gramática de cada frase"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Contra a tese descritivista.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -403,6 +511,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a análise de Russell faz com a descrição «o atual rei da França»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a elimina sem traduzir a frase em nenhuma outra"
+            },
+            {
+              "id": "b",
+              "text": "diz que ela só tem sentido dentro de um romance"
+            },
+            {
+              "id": "c",
+              "text": "a trata como um nome que designa um rei que não se vê"
+            },
+            {
+              "id": "d",
+              "text": "dissolve-a numa afirmação de existência e unicidade"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Não é um nome.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a diferença entre as posições sobre a frase com o rei?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para Russell não tem sentido; para Strawson é falsa"
+            },
+            {
+              "id": "b",
+              "text": "para Russell é falsa; para Strawson pode não ter valor"
+            },
+            {
+              "id": "c",
+              "text": "para ambos é verdadeira por convenção da linguagem"
+            },
+            {
+              "id": "d",
+              "text": "para ambos é uma frase sem sujeito gramatical"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Pressuposição versus asserção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que serve distinguir o escopo da negação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostrar que as descrições são sempre nomes próprios"
+            },
+            {
+              "id": "b",
+              "text": "separar «não há um rei careca» de «o rei não é careca»"
+            },
+            {
+              "id": "c",
+              "text": "provar que toda frase negativa é necessariamente falsa"
+            },
+            {
+              "id": "d",
+              "text": "eliminar o uso da palavra «não» na lógica"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Duas leituras da negação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -605,6 +821,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a comparação com ferramentas quer evitar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "supor que todas as palavras funcionam do mesmo modo"
+            },
+            {
+              "id": "b",
+              "text": "que se aprenda a linguagem fora de um jogo"
+            },
+            {
+              "id": "c",
+              "text": "que se usem ferramentas em vez de palavras na conversa"
+            },
+            {
+              "id": "d",
+              "text": "que o significado mude quando o contexto muda"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A aparência uniforme engana.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «parecer acertar» não basta numa linguagem privada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque as sensações não podem ser sentidas por ninguém"
+            },
+            {
+              "id": "b",
+              "text": "porque ninguém consegue lembrar de coisa alguma"
+            },
+            {
+              "id": "c",
+              "text": "sem critério externo não há como distinguir erro de acerto"
+            },
+            {
+              "id": "d",
+              "text": "porque toda palavra é o nome de um objeto visível"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Faltaria a normatividade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o exemplo de «jogo» mostra sobre os conceitos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as semelhanças provam que há sempre um traço comum"
+            },
+            {
+              "id": "b",
+              "text": "nenhuma palavra pode ser usada sem definição prévia"
+            },
+            {
+              "id": "c",
+              "text": "podem unir-se por semelhanças sem uma essência comum"
+            },
+            {
+              "id": "d",
+              "text": "só são conceitos os que têm uma definição precisa e única"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Semelhanças de família.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -806,6 +1130,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m04.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como a máxima de Peirce ajuda a esclarecer um conceito?",
+          "options": [
+            {
+              "id": "a",
+              "text": "perguntando o que é mais útil acreditar para si"
+            },
+            {
+              "id": "b",
+              "text": "repetindo a definição até que pareça evidente"
+            },
+            {
+              "id": "c",
+              "text": "perguntando qual é a história da palavra em cada língua"
+            },
+            {
+              "id": "d",
+              "text": "perguntando que efeitos práticos se concebe ter o objeto"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "É uma regra de clareza.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a democracia de Dewey não se reduz a um regime de voto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é um modo de vida associada, de experiência partilhada"
+            },
+            {
+              "id": "b",
+              "text": "porque o voto não existe em nenhuma democracia real hoje"
+            },
+            {
+              "id": "c",
+              "text": "porque a experiência de cada um é incomunicável"
+            },
+            {
+              "id": "d",
+              "text": "porque ela se faz apenas dentro das escolas primárias"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Mais que governo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como se distingue a posição de Peirce da conveniência pessoal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a verdade é sempre a opinião da maioria no momento"
+            },
+            {
+              "id": "b",
+              "text": "a verdade é o que dá mais prazer a quem a sustenta"
+            },
+            {
+              "id": "c",
+              "text": "a verdade não tem relação com efeito nenhum"
+            },
+            {
+              "id": "d",
+              "text": "a verdade é o que a investigação tenderia a aceitar no fim"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Há um ideal de investigação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1007,6 +1439,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m04.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o holismo diz sobre um enunciado isolado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não é testado sozinho, mas junto de um conjunto"
+            },
+            {
+              "id": "b",
+              "text": "é sempre confirmado ou refutado por uma única experiência"
+            },
+            {
+              "id": "c",
+              "text": "é analítico se não contém nenhuma palavra sobre o mundo"
+            },
+            {
+              "id": "d",
+              "text": "não pode jamais ser revisto por nenhum motivo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Enfrentam como um corpo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que consequência Quine tira de nenhum enunciado ser imune à revisão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas os enunciados sintéticos podem ser revistos"
+            },
+            {
+              "id": "b",
+              "text": "cada termo se traduz em uma só sensação"
+            },
+            {
+              "id": "c",
+              "text": "até a lógica poderia ser ajustada se preciso"
+            },
+            {
+              "id": "d",
+              "text": "a experiência não tem relevância para a teoria"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A rede inteira está em jogo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m04.u05.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o ponto da réplica de Grice e Strawson?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a falta de definição estrita não torna a distinção vazia"
+            },
+            {
+              "id": "b",
+              "text": "só as definições formais dão sentido às palavras"
+            },
+            {
+              "id": "c",
+              "text": "a experiência confronta enunciados um a um"
+            },
+            {
+              "id": "d",
+              "text": "a distinção analítico e sintético nunca foi usada"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O uso basta para haver distinção.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
