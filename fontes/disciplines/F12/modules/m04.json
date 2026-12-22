@@ -1,0 +1,677 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f12.m04",
+    "title": "Experiência, linguagem e pluralismo",
+    "description": "Misticismo, linguagem religiosa e diversidade.",
+    "sequence": 4,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f12.m04.u01",
+        "title": "Experiência religiosa",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Descrever marcas da experiência mística em James.",
+          "Explicar o numinoso em Otto.",
+          "Avaliar o valor evidencial da experiência."
+        ],
+        "theoryMarkdown": "### James\n\nNas conferências XVI e XVII, James propõe quatro marcas do **estado místico**: inefabilidade, qualidade noética, transitoriedade e passividade. Sustenta que esses estados têm autoridade para quem os vive, mas não obrigam quem não os vive a aceitar sua revelação; também mostram que a consciência comum não é o único modo possível.\n\n### Teresa e Otto\n\nTeresa de Ávila, nas quintas moradas, descreve a união da alma com Deus e insiste na dificuldade de dizê-la; distingue-a de devaneio pelos frutos e pela certeza que permanece. Rudolf Otto, em *O sagrado* (1917), chama de **numinoso** o caráter próprio da experiência religiosa, ao mesmo tempo *mysterium tremendum* e *fascinans*, irredutível ao moral ou ao racional.\n\n### Questão epistêmica\n\nUma experiência que parece de Deus é razão para crer? Alguns respondem que, na falta de razões contrárias, as aparências justificam; outros que explicações naturais e a diversidade de conteúdos enfraquecem a inferência. O estudante deve separar o que é **descrito**, o que se **conclui** e com que garantia.",
+        "concepts": [
+          {
+            "id": "concept.f12.mistico",
+            "term": "Estado místico",
+            "definitionMarkdown": "Marcado por inefabilidade, qualidade noética, transitoriedade e passividade."
+          },
+          {
+            "id": "concept.f12.numinoso",
+            "term": "Numinoso",
+            "definitionMarkdown": "Caráter do sagrado como temível e fascinante."
+          }
+        ],
+        "examplesMarkdown": "Alguém descreve uma certeza intensa que não consegue explicar em palavras.",
+        "reflectionQuestions": [
+          "Uma experiência privada prova algo?",
+          "A diversidade das experiências conta contra?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.james.varieties.16",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.teresa.castelo.moradas-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.otto.sagrado.2-6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-experiencia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m04.u01.01",
+            "promptMarkdown": "Quais as quatro marcas?",
+            "answerHintMarkdown": "Inefabilidade, noética, transitoriedade, passividade."
+          },
+          {
+            "id": "rp.f12.m04.u01.02",
+            "promptMarkdown": "O que é o numinoso?",
+            "answerHintMarkdown": "O sagrado como temível e fascinante."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m04.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m04.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Experiência religiosa",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia James XVI–XVII, as quintas moradas, capítulos 1 e 2, e os capítulos indicados de Otto.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.james.varieties.16",
+              "ref.teresa.castelo.moradas-5",
+              "ref.otto.sagrado.2-6"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u01.t02",
+            "type": "REFLECTION",
+            "title": "Descrição e conclusão",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Separe, num relato, o descrito, o concluído e a garantia.\n- Diga o que mudaria sua avaliação.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.james.varieties.16",
+              "ref.teresa.castelo.moradas-5",
+              "ref.otto.sagrado.2-6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "REFLECTION"
+              ]
+            },
+            "competencyIds": [
+              "comp.c10",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.james.varieties.16",
+              "ref.teresa.castelo.moradas-5",
+              "ref.otto.sagrado.2-6"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-experiencia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m04.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f12.m04.u02",
+        "title": "Linguagem religiosa",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar a analogia em Tomás.",
+          "Apresentar o desafio do falseamento.",
+          "Avaliar leituras de Wittgenstein."
+        ],
+        "theoryMarkdown": "### Analogia\n\nTomás (*Suma teológica* I, q. 13) sustenta que os nomes ditos de Deus e das criaturas não são **unívocos** nem puramente **equívocos**, mas **análogos**: significam algo que se diz em sentido proporcional. Rejeita a tese de que só se poderia dizer de Deus o que ele não é.\n\n### Falseamento\n\nNo debate *Teologia e falseamento* (1950–1955), Flew narra uma parábola: um jardineiro que ninguém vê, com o tempo, é qualificado até não se distinguir de nenhum jardineiro. A questão é o que teria de ocorrer para que a afirmação religiosa fosse falsa. Hare responde que há atitudes fundamentais (*bliks*) que orientam sem ser hipóteses; Mitchell, que o crente admite a tensão do mal sem abandonar a confiança, como quem acredita num estranho.\n\n### Wittgenstein\n\nNas conferências sobre crença religiosa, sugere que o crente e o descrente não se contradizem como quem discorda sobre um fato empírico: a crença funciona de outro modo na vida. Uns leem nisso um **fideísmo**; outros negam, porque o texto descreve o uso, sem proibir a crítica. O caráter de anotações de alunos aconselha cautela.",
+        "concepts": [
+          {
+            "id": "concept.f12.analogia",
+            "term": "Analogia",
+            "definitionMarkdown": "Predicação proporcional entre Deus e criaturas."
+          },
+          {
+            "id": "concept.f12.falseamento",
+            "term": "Desafio do falseamento",
+            "definitionMarkdown": "O que teria de ocorrer para negar a afirmação religiosa."
+          }
+        ],
+        "examplesMarkdown": "«Deus é pai» não se diz como «João é pai», nem sem relação alguma.",
+        "reflectionQuestions": [
+          "A linguagem religiosa afirma fatos?",
+          "Que experiência a falsearia?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tomas.st.1-13-2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.flew.theology.debate",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.wittgenstein.crenca.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-linguagem.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m04.u02.01",
+            "promptMarkdown": "O que é predicação análoga?",
+            "answerHintMarkdown": "Nem unívoca nem equívoca, proporcional."
+          },
+          {
+            "id": "rp.f12.m04.u02.02",
+            "promptMarkdown": "Que parábola usa Flew?",
+            "answerHintMarkdown": "A do jardineiro invisível."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m04.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m04.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Linguagem religiosa",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a Suma teológica I, q. 13, o debate de Flew, Hare e Mitchell e a primeira conferência de Wittgenstein.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tomas.st.1-13-2",
+              "ref.flew.theology.debate",
+              "ref.wittgenstein.crenca.1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u02.t02",
+            "type": "COMPARISON",
+            "title": "Três respostas ao desafio",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare Hare, Mitchell e a leitura de Wittgenstein.\n- Diga qual mantém a afirmação como factual.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-13-2",
+              "ref.flew.theology.debate",
+              "ref.wittgenstein.crenca.1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c10",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-13-2",
+              "ref.flew.theology.debate",
+              "ref.wittgenstein.crenca.1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-linguagem.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m04.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f12.m04.u03",
+        "title": "Pluralismo religioso",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Distinguir exclusivismo, inclusivismo e pluralismo.",
+          "Explicar a hipótese de Hick.",
+          "Avaliar as objeções ao pluralismo."
+        ],
+        "theoryMarkdown": "### As três posições\n\nDiante da diversidade, há quem sustente que só uma tradição salva ou diz a verdade (**exclusivismo**), que uma é a plena e outras participam dela (**inclusivismo**), ou que várias são respostas legítimas a uma realidade última (**pluralismo**). As categorias são esquemáticas: a verdade das doutrinas e a salvação são questões distintas.\n\n### Hick\n\nEm *Uma interpretação da religião* (1989), Hick propõe distinguir o **Real em si** do Real como experimentado nas diversas tradições, de modo pessoal ou impessoal. Seu critério para avaliá-las é a transformação do centramento em si no centramento na realidade.\n\n### Objeções\n\nA proposta pode ser acusada de: falar do Real em si apesar de dizê-lo além de conceitos; reinterpretar as tradições de um modo que os próprios fiéis não aceitariam; privilegiar um critério ético que não é neutro. Há respostas e revisões dessas objeções. O estudante examina razões, sem supor que alguma posição é a correta.",
+        "concepts": [
+          {
+            "id": "concept.f12.pluralismo",
+            "term": "Pluralismo religioso",
+            "definitionMarkdown": "Várias tradições como respostas legítimas a uma realidade última."
+          },
+          {
+            "id": "concept.f12.real-em-si",
+            "term": "Real em si",
+            "definitionMarkdown": "Realidade última além das formas experimentadas, em Hick."
+          }
+        ],
+        "examplesMarkdown": "Dois amigos de fés diferentes discordam, e nenhum pensa que o outro é tolo.",
+        "reflectionQuestions": [
+          "Pode o Real ser descrito sem conceitos?",
+          "Pluralismo é neutro?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.hick.interpretation.14",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.james.varieties.16",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-pluralismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m04.u03.01",
+            "promptMarkdown": "Quais as três posições?",
+            "answerHintMarkdown": "Exclusivismo, inclusivismo, pluralismo."
+          },
+          {
+            "id": "rp.f12.m04.u03.02",
+            "promptMarkdown": "Que distinção faz Hick?",
+            "answerHintMarkdown": "Real em si e como experimentado."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m04.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m04.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Pluralismo religioso",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos indicados de Hick.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.hick.interpretation.14"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u03.t02",
+            "type": "DEBATE",
+            "title": "A hipótese de Hick sob exame",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Defenda a hipótese e depois a objeção mais forte.\n- Diga o que responderia um fiel de uma tradição.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hick.interpretation.14",
+              "ref.james.varieties.16"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c10",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.hick.interpretation.14"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-pluralismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m04.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m04.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m04.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

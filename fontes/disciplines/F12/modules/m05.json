@@ -1,0 +1,669 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f12.m05",
+    "title": "Tradições indianas e chinesas",
+    "description": "Īśvara, Brahman e o Céu.",
+    "sequence": 5,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f12.m05.u01",
+        "title": "Nyāya e budismo: o debate sobre Īśvara",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Expor argumentos de Udayana.",
+          "Expor a crítica budista de um criador permanente.",
+          "Comparar as formas de argumentar."
+        ],
+        "theoryMarkdown": "### Nyāya\n\nNa filosofia indiana, a escola **Nyāya** defende a existência de um **Īśvara** (senhor) por inferências. Uma forma conhecida: o mundo, como um pote, é um efeito; todo efeito tem um agente inteligente; logo, o mundo tem um agente. Udayana, no *Nyāyakusumāñjali* (séc. XI), reúne várias razões, além da causalidade, entre elas a combinação dos átomos e o ensino da autoridade dos Vedas.\n\n### Crítica budista\n\nDharmakīrti critica a ideia de um criador **permanente**: aquilo que não muda não pode produzir efeitos sucessivos; se a causa é permanente, por que não produz tudo de uma vez? Também se questiona se a semelhança entre um pote e o mundo basta para estender a regra observada em artefatos a tudo. A crítica budista não nega a causalidade: nega que haja uma primeira causa eterna.\n\n### Comparação\n\nHá parentesco com o argumento do desígnio, mas não identidade: os conceitos de efeito, agente e inferência pertencem a uma teoria própria das fontes de conhecimento. A leitura dos textos em tradução exige cuidado com termos técnicos.",
+        "concepts": [
+          {
+            "id": "concept.f12.isvara",
+            "term": "Īśvara",
+            "definitionMarkdown": "Senhor, o agente inteligente que o Nyāya infere."
+          },
+          {
+            "id": "concept.f12.permanencia",
+            "term": "Objeção da permanência",
+            "definitionMarkdown": "O imutável não pode produzir efeitos sucessivos."
+          }
+        ],
+        "examplesMarkdown": "Se um pote tem oleiro, o que tem o mundo?",
+        "reflectionQuestions": [
+          "Um agente eterno pode agir em sucessão?",
+          "A analogia de artefatos generaliza?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.udayana.kusumanjali.5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.dharmakirti.pramana.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-cosmologico.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m05.u01.01",
+            "promptMarkdown": "Como o Nyāya infere Īśvara?",
+            "answerHintMarkdown": "De efeito a agente inteligente."
+          },
+          {
+            "id": "rp.f12.m05.u01.02",
+            "promptMarkdown": "Que objeção faz Dharmakīrti?",
+            "answerHintMarkdown": "O permanente não produz efeitos sucessivos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m05.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m05.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Nyāya e budismo: o debate sobre Īśvara",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os trechos indicados de Udayana e Dharmakīrti.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.udayana.kusumanjali.5",
+              "ref.dharmakirti.pramana.2"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "A inferência do agente",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Ponha o argumento do pote em premissas.\n- Formule a objeção da permanência como contraexemplo.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.udayana.kusumanjali.5",
+              "ref.dharmakirti.pramana.2"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.udayana.kusumanjali.5",
+              "ref.dharmakirti.pramana.2"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-cosmologico.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m05.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f12.m05.u02",
+        "title": "Vedānta: Śaṅkara e Rāmānuja sobre Brahman",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Distinguir não dualismo e não dualismo qualificado.",
+          "Explicar o papel das escrituras.",
+          "Comparar as duas leituras."
+        ],
+        "theoryMarkdown": "### Brahman\n\nO **Vedānta** interpreta os Upaniṣads sobre a realidade última, **Brahman**. Duas leituras principais divergem sobre a relação entre Brahman, o si-mesmo e o mundo.\n\n### Śaṅkara\n\nNa introdução ao comentário dos *Brahmasūtra*, Śaṅkara descreve a **superposição** (*adhyāsa*): atribui-se ao si-mesmo o que é do corpo, e a este o que é do si-mesmo. Na leitura **Advaita**, só Brahman é real em sentido último; o conhecimento que desfaz o erro é o caminho da libertação.\n\n### Rāmānuja\n\nRāmānuja, no *Śrībhāṣya*, rejeita que o mundo e os si-mesmos sejam ilusão: são reais e dependem de Brahman como um corpo depende da alma. É o **Viśiṣṭādvaita**, não dualismo qualificado, em que Brahman é um Deus pessoal e a devoção tem lugar central.\n\n### Método\n\nAmbos argumentam a partir de textos considerados autoritativos e de razões; o papel da **escritura** como fonte de conhecimento é parte do argumento, e não se deve avaliá-los como se fossem provas sem pressupostos. Comparações com metafísicas europeias ajudam, mas podem impor categorias.",
+        "concepts": [
+          {
+            "id": "concept.f12.adhyasa",
+            "term": "Superposição (adhyāsa)",
+            "definitionMarkdown": "Atribuição errônea de propriedades entre si-mesmo e corpo."
+          },
+          {
+            "id": "concept.f12.visistadvaita",
+            "term": "Não dualismo qualificado",
+            "definitionMarkdown": "Mundo e si-mesmos reais, dependentes de Brahman."
+          }
+        ],
+        "examplesMarkdown": "Confundir a corda com uma serpente muda o que se vê sem criar serpente.",
+        "reflectionQuestions": [
+          "O erro tem realidade?",
+          "A escritura é fonte de conhecimento?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.sankara.bsbh.intro",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ramanuja.sribhasya.1-1-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.upanisad.chandogya.6",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-experiencia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m05.u02.01",
+            "promptMarkdown": "O que é adhyāsa?",
+            "answerHintMarkdown": "A superposição de propriedades."
+          },
+          {
+            "id": "rp.f12.m05.u02.02",
+            "promptMarkdown": "Como Rāmānuja vê o mundo?",
+            "answerHintMarkdown": "Real e dependente de Brahman."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m05.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m05.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Vedānta: Śaṅkara e Rāmānuja sobre Brahman",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a introdução de Śaṅkara e o início do comentário de Rāmānuja.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.sankara.bsbh.intro",
+              "ref.ramanuja.sribhasya.1-1-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u02.t02",
+            "type": "COMPARISON",
+            "title": "Dois não dualismos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare o estatuto do mundo e do si-mesmo.\n- Indique que razões e que textos cada autor usa.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sankara.bsbh.intro",
+              "ref.ramanuja.sribhasya.1-1-1",
+              "ref.upanisad.chandogya.6"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c10"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sankara.bsbh.intro",
+              "ref.ramanuja.sribhasya.1-1-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-experiencia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m05.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f12.m05.u03",
+        "title": "China antiga: a vontade do Céu e o Céu sem vontade",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar a vontade do Céu entre os moístas.",
+          "Explicar o Céu em Xunzi.",
+          "Comparar as consequências práticas."
+        ],
+        "theoryMarkdown": "### Dois modos de falar do Céu\n\nNo pensamento chinês antigo, **Tian** (Céu) tem usos variados: fonte de normas, ordem natural, força que age. Dois textos opostos ajudam a pensar.\n\n### Os moístas\n\nNos capítulos sobre a **vontade do Céu**, o *Mozi* sustenta que o Céu quer a justiça e a preocupação imparcial por todos, recompensa e pune; a vontade do Céu serve como **padrão** para julgar doutrinas e governantes, como o compasso para o artesão.\n\n### Xunzi\n\nNo capítulo 17, *Discurso sobre o Céu*, Xunzi sustenta que o curso do Céu é constante e não muda conforme o bom ou o mau governante; desgraças dependem em larga medida da conduta humana. Convém distinguir as tarefas do Céu e as dos homens; os ritos fúnebres e de súplica têm valor humano, sem efeito mágico.\n\n### Avaliação\n\nOs dois pensam a relação entre ordem cósmica e conduta, mas discordam sobre a existência de uma vontade. O termo «religião» é uma categoria posterior para esses textos; usá-la pede cautela. A comparação com debates sobre providência deve respeitar as diferenças.",
+        "concepts": [
+          {
+            "id": "concept.f12.tianzhi",
+            "term": "Vontade do Céu",
+            "definitionMarkdown": "Padrão de justiça atribuído ao Céu pelos moístas."
+          },
+          {
+            "id": "concept.f12.ceu-constante",
+            "term": "Céu constante",
+            "definitionMarkdown": "Ordem sem resposta a méritos, em Xunzi."
+          }
+        ],
+        "examplesMarkdown": "Uma seca pode ser lida como castigo ou como parte do curso da natureza.",
+        "reflectionQuestions": [
+          "De onde vem o padrão moral?",
+          "Um rito vale sem eficácia sobrenatural?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mozi.tianzhi.26-28",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.xunzi.tianlun.17",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-pluralismo.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m05.u03.01",
+            "promptMarkdown": "Que função tem a vontade do Céu no Mozi?",
+            "answerHintMarkdown": "Padrão para julgar."
+          },
+          {
+            "id": "rp.f12.m05.u03.02",
+            "promptMarkdown": "Como Xunzi vê o Céu?",
+            "answerHintMarkdown": "Ordem constante, sem resposta a méritos."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m05.u03"
+        ],
+        "sequence": 3,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m05.u03.t01",
+            "type": "READING",
+            "title": "Ler a fonte: China antiga: a vontade do Céu e o Céu sem vontade",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia os capítulos 26 a 28 do Mozi e o capítulo 17 do Xunzi.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mozi.tianzhi.26-28",
+              "ref.xunzi.tianlun.17"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u03.t02",
+            "type": "COMPARISON",
+            "title": "Vontade ou constância",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare os dois textos quanto à fonte das normas.\n- Relacione com o problema do mal.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mozi.tianzhi.26-28",
+              "ref.xunzi.tianlun.17"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c10",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u03.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mozi.tianzhi.26-28",
+              "ref.xunzi.tianlun.17"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u03.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u03.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-pluralismo.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m05.u03.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m05.u03.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m05.u03"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

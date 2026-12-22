@@ -1,0 +1,370 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f12",
+  "assessments": [
+    {
+      "id": "asmt.f12.m01.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m01.u01"
+      },
+      "title": "Avaliação — Fé e razão",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m01.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Tomás, a Trindade é exemplo de verdade que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "contradiz a razão, mas deve ser crida"
+            },
+            {
+              "id": "b",
+              "text": "não tem qualquer relação com a fé"
+            },
+            {
+              "id": "c",
+              "text": "excede a razão, sem contradizê-la"
+            },
+            {
+              "id": "d",
+              "text": "a razão demonstra por si mesma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "SCG I, 3.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Tratado decisivo, o estudo filosófico é apresentado como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "opcional, sem relação alguma com o que a lei pede"
+            },
+            {
+              "id": "b",
+              "text": "reservado apenas aos governantes"
+            },
+            {
+              "id": "c",
+              "text": "obrigatório para quem tem capacidade de fazê-lo"
+            },
+            {
+              "id": "d",
+              "text": "proibido a todos os fiéis sem exceção"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Tese do Fasl.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Averróis defende que duas verdades contrárias podem valer ao mesmo tempo.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele recusa a contradição entre lei e demonstração.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os dois autores aceitam que a razão possa responder a objeções contra o que se crê.",
+          "answerKey": true,
+          "explanationMarkdown": "Ambos confiam na compatibilidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A expressão «dupla verdade», aplicada a Averróis, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma tese enunciada na própria Suma contra os gentios"
+            },
+            {
+              "id": "b",
+              "text": "um conceito aristotélico sem polêmica"
+            },
+            {
+              "id": "c",
+              "text": "o título do próprio Tratado decisivo"
+            },
+            {
+              "id": "d",
+              "text": "uma leitura posterior que seu texto não sustenta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cuidado historiográfico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u01.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Tomás e Averróis sobre os limites da razão em matéria religiosa.",
+          "expectedPoints": [
+            "Explica as duas ordens de verdade em Tomás.",
+            "Explica a interpretação em Averróis.",
+            "Declara o critério de comparação.",
+            "Indica um limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f12.m01.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m01.u02"
+      },
+      "title": "Avaliação — O que é religião?",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m01.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A definição de Durkheim centra-se em:",
+          "options": [
+            {
+              "id": "a",
+              "text": "crenças e práticas relativas ao sagrado que unem uma comunidade"
+            },
+            {
+              "id": "b",
+              "text": "experiências privadas sem qualquer dimensão coletiva"
+            },
+            {
+              "id": "c",
+              "text": "a demonstração racional da existência do divino"
+            },
+            {
+              "id": "d",
+              "text": "a crença obrigatória num deus pessoal, criador e juiz de todas as coisas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Livro I, cap. 1.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "James delimita seu estudo à religião como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "organização eclesiástica, seu clero e o seu direito interno"
+            },
+            {
+              "id": "b",
+              "text": "conjunto de mitos de uma nação"
+            },
+            {
+              "id": "c",
+              "text": "sistema de dogmas demonstrados pela razão"
+            },
+            {
+              "id": "d",
+              "text": "experiência individual em relação ao que se toma por divino"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Conferência II.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A definição de Durkheim permite incluir tradições sem deus pessoal.",
+          "answerKey": true,
+          "explanationMarkdown": "Ele o observa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "James nega que existam instituições religiosas.",
+          "answerKey": false,
+          "explanationMarkdown": "Apenas recorta o objeto do estudo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma crítica posterior ao conceito de religião é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ele é tão preciso que dispensa qualquer exemplo concreto de aplicação"
+            },
+            {
+              "id": "b",
+              "text": "foi inventado por Durkheim sem nenhum uso anterior"
+            },
+            {
+              "id": "c",
+              "text": "ele tem história europeia e pode distorcer outras tradições"
+            },
+            {
+              "id": "d",
+              "text": "serve só para as religiões do Oriente antigo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Debate conceitual.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Qual definição de religião você defenderia? Argumente.",
+          "expectedPoints": [
+            "Expõe as duas definições.",
+            "Testa com um caso.",
+            "Tese.",
+            "Objeção e resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

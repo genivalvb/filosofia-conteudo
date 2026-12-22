@@ -1,0 +1,792 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f12",
+  "assessments": [
+    {
+      "id": "asmt.f12.final",
+      "scope": {
+        "type": "DISCIPLINE",
+        "id": "disc.f12"
+      },
+      "title": "Avaliação final — Filosofia da Religião",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Avaliação final da disciplina. Responda primeiro às questões objetivas (mínimo de 70%). Depois escreva as respostas discursivas; os pontos esperados e a rubrica aparecem depois do envio, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.final.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Averróis sustenta que a filosofia é, para quem tem capacidade:",
+          "options": [
+            {
+              "id": "a",
+              "text": "proibida pela lei religiosa"
+            },
+            {
+              "id": "b",
+              "text": "reservada a quem não crê"
+            },
+            {
+              "id": "c",
+              "text": "indiferente para o que a lei religiosa prescreve"
+            },
+            {
+              "id": "d",
+              "text": "obrigatória pela própria lei religiosa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Fasl.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Durkheim, o que caracteriza a religião é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a prova racional da existência do divino"
+            },
+            {
+              "id": "b",
+              "text": "o sagrado e a comunidade que ele une"
+            },
+            {
+              "id": "c",
+              "text": "a experiência solitária"
+            },
+            {
+              "id": "d",
+              "text": "um deus criador pessoal"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "1912.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.003",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica de Kant ao argumento ontológico se apoia em que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "existir não é predicado real"
+            },
+            {
+              "id": "b",
+              "text": "a ilha perfeita de Gaunilo não existe"
+            },
+            {
+              "id": "c",
+              "text": "o mundo teve um começo"
+            },
+            {
+              "id": "d",
+              "text": "toda causa tem um efeito"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "B 620–630.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.004",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento cosmológico do kalām parte de que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a consciência é inefável"
+            },
+            {
+              "id": "b",
+              "text": "o que começa a existir tem causa"
+            },
+            {
+              "id": "c",
+              "text": "o perfeito deve existir"
+            },
+            {
+              "id": "d",
+              "text": "a ordem do mundo prova um artífice"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Forma temporal.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Filão objeta ao argumento do desígnio que a analogia:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é uma dedução válida"
+            },
+            {
+              "id": "b",
+              "text": "não entrega um autor único e perfeito"
+            },
+            {
+              "id": "c",
+              "text": "prova demais, pois mostra que Deus é bom"
+            },
+            {
+              "id": "d",
+              "text": "dispensa qualquer ordem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Diálogos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.006",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A defesa do livre-arbítrio responde sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ao argumento do desígnio na natureza"
+            },
+            {
+              "id": "b",
+              "text": "à aposta de Pascal"
+            },
+            {
+              "id": "c",
+              "text": "ao problema da indução"
+            },
+            {
+              "id": "d",
+              "text": "ao problema lógico do mal"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Plantinga.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ricœur sugere que ao mal se deve responder também com:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o silêncio sobre o sofrimento"
+            },
+            {
+              "id": "b",
+              "text": "uma demonstração geométrica"
+            },
+            {
+              "id": "c",
+              "text": "ação e trabalho do sentimento"
+            },
+            {
+              "id": "d",
+              "text": "o abandono da pergunta moral"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "1986.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma das marcas do misticismo para James é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a previsibilidade"
+            },
+            {
+              "id": "b",
+              "text": "o cálculo voluntário"
+            },
+            {
+              "id": "c",
+              "text": "a passividade"
+            },
+            {
+              "id": "d",
+              "text": "a duração indefinida"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Conf. XVI.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A predicação analógica evita tanto:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a univocidade quanto a pura equivocidade"
+            },
+            {
+              "id": "b",
+              "text": "o mal quanto o bem"
+            },
+            {
+              "id": "c",
+              "text": "o conhecimento quanto a própria experiência"
+            },
+            {
+              "id": "d",
+              "text": "a fé quanto a razão"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "ST I, q. 13.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Flew pergunta ao crente:",
+          "options": [
+            {
+              "id": "a",
+              "text": "quantos anos tem o mundo"
+            },
+            {
+              "id": "b",
+              "text": "qual é o nome verdadeiro do jardineiro"
+            },
+            {
+              "id": "c",
+              "text": "o que contaria contra a afirmação"
+            },
+            {
+              "id": "d",
+              "text": "se os jardins florescem"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Falseamento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um ponto discutível da hipótese pluralista de Hick é que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusa todo critério ético"
+            },
+            {
+              "id": "b",
+              "text": "reinterpreta tradições de modo que fiéis podem rejeitar"
+            },
+            {
+              "id": "c",
+              "text": "afirma que só o cristianismo salva"
+            },
+            {
+              "id": "d",
+              "text": "nega que exista qualquer diversidade religiosa real"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Objeções.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A inferência do Nyāya vai de um efeito a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma regra de etiqueta"
+            },
+            {
+              "id": "b",
+              "text": "um deus em sentido nenhum"
+            },
+            {
+              "id": "c",
+              "text": "um agente inteligente"
+            },
+            {
+              "id": "d",
+              "text": "uma vacuidade universal"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Udayana.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Śaṅkara chama de adhyāsa:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a criação do mundo"
+            },
+            {
+              "id": "b",
+              "text": "a devoção pessoal"
+            },
+            {
+              "id": "c",
+              "text": "a superposição de propriedades"
+            },
+            {
+              "id": "d",
+              "text": "a revelação dada a um profeta"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Introdução.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Xunzi, as desgraças dependem em larga medida:",
+          "options": [
+            {
+              "id": "a",
+              "text": "da conduta humana"
+            },
+            {
+              "id": "b",
+              "text": "de sacrifícios corretos"
+            },
+            {
+              "id": "c",
+              "text": "do acaso sem explicação"
+            },
+            {
+              "id": "d",
+              "text": "da vontade mutável do Céu"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Cap. 17.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.015",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Feuerbach explica os atributos divinos como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "regra gramatical"
+            },
+            {
+              "id": "b",
+              "text": "demonstração obtida pela razão pura"
+            },
+            {
+              "id": "c",
+              "text": "projeção da essência humana"
+            },
+            {
+              "id": "d",
+              "text": "relato de fatos observados"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Introdução.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 15,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.016",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Contra o «crer só com evidência», James sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda escolha é arbitrária"
+            },
+            {
+              "id": "b",
+              "text": "não há evidência sobre coisa alguma"
+            },
+            {
+              "id": "c",
+              "text": "a ciência natural resolve por si, sem resto, a questão religiosa"
+            },
+            {
+              "id": "d",
+              "text": "certas escolhas não decididas pela evidência podem ser legítimas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Vontade de crer.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 16,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.017",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A aposta de Pascal é melhor descrita como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma crítica filosófica dirigida ao teísmo"
+            },
+            {
+              "id": "b",
+              "text": "uma descrição mística"
+            },
+            {
+              "id": "c",
+              "text": "um argumento prático sob incerteza"
+            },
+            {
+              "id": "d",
+              "text": "uma prova a priori"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Fragmento.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 17,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.018",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um interlocutor conclui: «se a origem da crença é psicológica, ela é falsa». A melhor resposta é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "explicar a origem não demonstra a falsidade"
+            },
+            {
+              "id": "b",
+              "text": "toda explicação psicológica de crenças é falsa"
+            },
+            {
+              "id": "c",
+              "text": "crenças não têm origem"
+            },
+            {
+              "id": "d",
+              "text": "a lógica não trata de crenças"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Falácia genética.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 18,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.019",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para comparar tradições sobre o último fundamento, é preciso:",
+          "options": [
+            {
+              "id": "a",
+              "text": "escolher a tradição mais antiga como o padrão de medida"
+            },
+            {
+              "id": "b",
+              "text": "usar só o vocabulário de uma delas"
+            },
+            {
+              "id": "c",
+              "text": "declarar o critério e respeitar os conceitos próprios"
+            },
+            {
+              "id": "d",
+              "text": "supor que todas dizem o mesmo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 19,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.020",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No ensaio de síntese, a conclusão teísta ou ateia:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é sempre proibida"
+            },
+            {
+              "id": "b",
+              "text": "vale mais quando é ateia"
+            },
+            {
+              "id": "c",
+              "text": "vale mais quando defende o teísmo clássico"
+            },
+            {
+              "id": "d",
+              "text": "não é premiada em si; importam as razões"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Neutralidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 20,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.021",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Escolha um problema da filosofia da religião. Defenda uma tese, apresente a melhor objeção e responda, usando ao menos dois autores de tradições diferentes.",
+          "expectedPoints": [
+            "Problema definido.",
+            "Tese.",
+            "Argumento com dois autores.",
+            "Objeção em termos justos.",
+            "Resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição religiosa.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 21,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.final.022",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare uma tradição abraâmica e uma indiana ou chinesa sobre o fundamento último ou o sofrimento, com critério e limites declarados.",
+          "expectedPoints": [
+            "Pergunta comum.",
+            "Fidelidade a cada lado, com localizador.",
+            "Critério.",
+            "Limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se o raciocínio, não a posição religiosa.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c10",
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 22,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

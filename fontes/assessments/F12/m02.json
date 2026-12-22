@@ -1,0 +1,370 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f12",
+  "assessments": [
+    {
+      "id": "asmt.f12.m02.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m02.u01"
+      },
+      "title": "Avaliação — O argumento ontológico e suas críticas",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m02.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No Proslogion, a contradição surge porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a fé proíbe que se pense no contrário do que se crê"
+            },
+            {
+              "id": "b",
+              "text": "existir também na realidade seria maior do que existir só no entendimento"
+            },
+            {
+              "id": "c",
+              "text": "o insensato não entende as palavras que ele mesmo usa quando nega a existência de Deus"
+            },
+            {
+              "id": "d",
+              "text": "nenhum conceito pode estar no entendimento de alguém"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Proslogion 2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A ilha de Gaunilo serve para:",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar que o insensato possa pensar em ilhas"
+            },
+            {
+              "id": "b",
+              "text": "provar que há ilhas maiores do que qualquer outra já vista"
+            },
+            {
+              "id": "c",
+              "text": "mostrar que a mesma forma provaria coisas absurdas"
+            },
+            {
+              "id": "d",
+              "text": "confirmar o argumento de Anselmo passo a passo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Paródia.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Kant, a existência acrescenta uma nota ao conteúdo de um conceito.",
+          "answerKey": false,
+          "explanationMarkdown": "Existir não é predicado real.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Anselmo responde que sua expressão vale para um ser que não pode ser pensado como não existente.",
+          "answerKey": true,
+          "explanationMarkdown": "Réplica a Gaunilo.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "As versões modais do argumento dependem sobretudo de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "recorrer à observação da ordem da natureza"
+            },
+            {
+              "id": "b",
+              "text": "dispensar todas as regras da lógica modal"
+            },
+            {
+              "id": "c",
+              "text": "provar primeiro que existe uma ilha perfeita no mar"
+            },
+            {
+              "id": "d",
+              "text": "aceitar que a existência necessária seja possível"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ponto de disputa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A crítica de Kant refuta Anselmo? Argumente.",
+          "expectedPoints": [
+            "Reconstrói o argumento.",
+            "Explica a tese sobre predicado.",
+            "Considera a réplica.",
+            "Conclui com razões."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f12.m02.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m02.u02"
+      },
+      "title": "Avaliação — Argumentos cosmológicos e do desígnio",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m02.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A segunda via nega o regresso infinito de:",
+          "options": [
+            {
+              "id": "a",
+              "text": "estados de ânimo na mente do observador"
+            },
+            {
+              "id": "b",
+              "text": "causas subordinadas que agem em ato"
+            },
+            {
+              "id": "c",
+              "text": "números que se possam contar um a um"
+            },
+            {
+              "id": "d",
+              "text": "quaisquer acontecimentos anteriores no tempo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "ST I, q. 2.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O argumento do kalām se distingue por:",
+          "options": [
+            {
+              "id": "a",
+              "text": "concluir pela eternidade do mundo"
+            },
+            {
+              "id": "b",
+              "text": "afirmar que o mundo começou a existir"
+            },
+            {
+              "id": "c",
+              "text": "partir do conceito de um ser perfeito"
+            },
+            {
+              "id": "d",
+              "text": "dispensar qualquer noção de causa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Forma temporal.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para Filão, a analogia com a máquina é suficiente para provar um Deus perfeito.",
+          "answerKey": false,
+          "explanationMarkdown": "A inferência não entrega isso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Al-Ghazālī defende contra os filósofos que o mundo teve um começo.",
+          "answerKey": true,
+          "explanationMarkdown": "Primeira questão.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre a cosmologia científica atual e esses argumentos, convém dizer que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela prova de modo definitivo e sem resto a existência de Deus"
+            },
+            {
+              "id": "b",
+              "text": "ela substitui por inteiro o exame das premissas"
+            },
+            {
+              "id": "c",
+              "text": "ela não decide sozinha as questões metafísicas em jogo"
+            },
+            {
+              "id": "d",
+              "text": "ela demonstra que nenhum começo é possível"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Delimitação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "Qual argumento é o mais forte? Defenda, sem presumir a conclusão.",
+          "expectedPoints": [
+            "Reconstrói um argumento.",
+            "Indica a premissa crítica.",
+            "Objeção justa.",
+            "Conclui com limite."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f12.m03",
+    "title": "O problema do mal",
+    "description": "Formulação, defesas e respostas não especulativas.",
+    "sequence": 3,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f12.m03.u01",
+        "title": "O problema do mal: formulações e respostas clássicas",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Distinguir problema lógico e evidencial.",
+          "Reconstruir a crítica de Filão.",
+          "Explicar a resposta de Leibniz."
+        ],
+        "theoryMarkdown": "### A formulação\n\nSe Deus é onipotente, sabe tudo e é bom, por que há mal? Mackie (1955) argumenta que as teses «Deus é onipotente», «Deus é bom» e «o mal existe» são **inconsistentes**, desde que se admitam certas regras sobre o que um ser bom e poderoso faria.\n\n### Hume\n\nNas partes X e XI dos *Diálogos*, Filão recorda a extensão do sofrimento e sustenta que, mesmo que a compatibilidade fosse possível, o mundo não **serve de prova** para um autor bom. Essa versão é **evidencial**: não diz que é contraditório, e sim que o mal pesa contra.\n\n### Leibniz\n\nNa *Teodiceia*, Leibniz sustenta que Deus escolheu o **melhor dos mundos possíveis**, o que inclui bens que dependem de males permitidos. A objeção mais conhecida, popularizada por Voltaire, é a de que a tese parece justificar o injustificável; vale observar que Leibniz não diz que cada mal seja bom.\n\n### Critério\n\nPara examinar uma resposta, pergunte: ela explica a compatibilidade lógica, ou diminui a força da evidência? São tarefas diferentes, e uma resposta pode cumprir uma sem cumprir a outra.",
+        "concepts": [
+          {
+            "id": "concept.f12.problema-logico",
+            "term": "Problema lógico",
+            "definitionMarkdown": "Alegação de inconsistência entre atributos divinos e mal."
+          },
+          {
+            "id": "concept.f12.problema-evidencial",
+            "term": "Problema evidencial",
+            "definitionMarkdown": "Alegação de que o mal pesa como evidência contra."
+          }
+        ],
+        "examplesMarkdown": "Um desastre leva alguém a perguntar se o mundo pode ter um autor bom.",
+        "reflectionQuestions": [
+          "O mal contradiz ou apenas pesa?",
+          "Um melhor mundo possível justifica o sofrimento?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.mackie.evil.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.dialogos.10-11",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.leibniz.teodiceia.prefacio-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-mal.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m03.u01.01",
+            "promptMarkdown": "O que afirma o problema lógico?",
+            "answerHintMarkdown": "Que há inconsistência."
+          },
+          {
+            "id": "rp.f12.m03.u01.02",
+            "promptMarkdown": "O que acrescenta o problema evidencial?",
+            "answerHintMarkdown": "Que o mal pesa contra, sem contradição."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m03.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m03.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: O problema do mal: formulações e respostas clássicas",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia Mackie, as partes X e XI dos Diálogos e o prefácio e os §§ 1–10 da parte I da Teodiceia.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.mackie.evil.integral",
+              "ref.hume.dialogos.10-11",
+              "ref.leibniz.teodiceia.prefacio-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "A inconsistência de Mackie",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Escreva as teses e as regras adicionais de Mackie.\n- Mostre qual regra um teísta poderia recusar.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mackie.evil.integral",
+              "ref.hume.dialogos.10-11",
+              "ref.leibniz.teodiceia.prefacio-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.mackie.evil.integral",
+              "ref.hume.dialogos.10-11",
+              "ref.leibniz.teodiceia.prefacio-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-mal.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m03.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f12.m03.u02",
+        "title": "Livre-arbítrio, sofrimento e sentido: Plantinga, Ricœur e Weil",
+        "level": 3,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Explicar a defesa do livre-arbítrio.",
+          "Distinguir defesa e teodiceia.",
+          "Comparar respostas especulativas e práticas ao mal."
+        ],
+        "theoryMarkdown": "### Plantinga\n\nA **defesa do livre-arbítrio** não pretende explicar por que há mal, mas mostrar que não é contraditório que um ser onipotente e bom o permita. Basta uma possibilidade: um mundo com criaturas livres que fazem o bem pode valer mais que um mundo de autômatos, e nem toda onipotência garante que essas criaturas escolham sempre o bem. Uma **teodiceia** pretende dizer a razão efetiva; a defesa só precisa de uma razão possível.\n\n### Limites\n\nA defesa responde ao problema lógico; o sofrimento sem relação com escolhas e a sua quantidade continuam a pesar no problema evidencial.\n\n### Ricœur\n\nEm *O mal: um desafio* (1986), Ricœur percorre figuras do pensamento, do mito à teodiceia, e sustenta que a teoria especulativa encontra um limite: ao mal deve-se responder também com ação e com um trabalho do sentimento, sem pretender que o sofrimento esteja explicado.\n\n### Weil\n\nNo texto sobre o amor de Deus e a infelicidade, Simone Weil distingue o sofrimento comum do *malheur*, que desorganiza a pessoa inteira, e evita uma justificação que o torne aceitável. A leitura pede cuidado: a linguagem é religiosa, e o argumento não é uma demonstração.",
+        "concepts": [
+          {
+            "id": "concept.f12.defesa",
+            "term": "Defesa do livre-arbítrio",
+            "definitionMarkdown": "Argumento de que o mal permitido não contradiz os atributos divinos."
+          },
+          {
+            "id": "concept.f12.malheur",
+            "term": "Infelicidade (malheur)",
+            "definitionMarkdown": "Sofrimento que desorganiza a pessoa inteira, em Weil."
+          }
+        ],
+        "examplesMarkdown": "Explicar uma tragédia a quem a vive pode ser pior que silenciar.",
+        "reflectionQuestions": [
+          "Explicar o mal o justifica?",
+          "Que resposta não é teórica?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.plantinga.evil.livre-arbitrio",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ricoeur.mal.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.weil.attente.malheur",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.mackie.evil.integral",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-mal.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m03.u02.01",
+            "promptMarkdown": "Defesa e teodiceia diferem como?",
+            "answerHintMarkdown": "A defesa só precisa de uma razão possível."
+          },
+          {
+            "id": "rp.f12.m03.u02.02",
+            "promptMarkdown": "O que Ricœur acrescenta?",
+            "answerHintMarkdown": "Ação e trabalho do sentimento."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m03.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m03.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Livre-arbítrio, sofrimento e sentido: Plantinga, Ricœur e Weil",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia as seções de Plantinga, o texto de Ricœur e o ensaio de Weil.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.plantinga.evil.livre-arbitrio",
+              "ref.ricoeur.mal.integral",
+              "ref.weil.attente.malheur"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u02.t02",
+            "type": "DEBATE",
+            "title": "Explicar ou acompanhar",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Defenda que o mal pede uma explicação teórica e depois o contrário.\n- Diga o que cada lado perde.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.plantinga.evil.livre-arbitrio",
+              "ref.ricoeur.mal.integral",
+              "ref.weil.attente.malheur",
+              "ref.mackie.evil.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "DISAGREEMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.plantinga.evil.livre-arbitrio",
+              "ref.ricoeur.mal.integral",
+              "ref.weil.attente.malheur"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-mal.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m03.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m03.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m03.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

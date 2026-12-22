@@ -56,9 +56,10 @@
       "description": "Áreas temáticas: ciência e religião.",
       "sequence": 4,
       "disciplineIds": [
+        "disc.f12",
         "disc.f13"
       ],
-      "reviewStatus": "APPROVED"
+      "reviewStatus": "IN_REVIEW"
     },
     {
       "id": "axis.v",
@@ -209,9 +210,38 @@
     "disc.f11",
     "disc.f05",
     "disc.f06",
-    "disc.f13"
+    "disc.f13",
+    "disc.f12"
   ],
   "prerequisites": [
+    {
+      "id": "prq.f12.from-f03",
+      "subjectId": "disc.f12",
+      "requiresId": "disc.f03",
+      "strength": "STRONG",
+      "rationale": "Argumentos clássicos (CURRICULUM §4)."
+    },
+    {
+      "id": "prq.f12.from-f04",
+      "subjectId": "disc.f12",
+      "requiresId": "disc.f04",
+      "strength": "RECOMMENDED",
+      "rationale": "Crítica moderna de Hume e Kant."
+    },
+    {
+      "id": "prq.f12.from-f07",
+      "subjectId": "disc.f12",
+      "requiresId": "disc.f07",
+      "strength": "RECOMMENDED",
+      "rationale": "Ferramentas lógicas."
+    },
+    {
+      "id": "prq.f12.from-f09",
+      "subjectId": "disc.f12",
+      "requiresId": "disc.f09",
+      "strength": "RECOMMENDED",
+      "rationale": "Ferramentas metafísicas."
+    },
     {
       "id": "prq.f13.from-f08",
       "subjectId": "disc.f13",

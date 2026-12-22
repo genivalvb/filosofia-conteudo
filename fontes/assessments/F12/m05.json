@@ -1,0 +1,552 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f12",
+  "assessments": [
+    {
+      "id": "asmt.f12.m05.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m05.u01"
+      },
+      "title": "Avaliação — Nyāya e budismo: o debate sobre Īśvara",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m05.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A inferência do Nyāya, na forma do pote, vai:",
+          "options": [
+            {
+              "id": "a",
+              "text": "da experiência mística a um dever moral"
+            },
+            {
+              "id": "b",
+              "text": "do conceito de um ser perfeito à sua existência"
+            },
+            {
+              "id": "c",
+              "text": "do mundo como efeito a um agente inteligente"
+            },
+            {
+              "id": "d",
+              "text": "da ordem social a uma igreja instituída"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Argumento da causalidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A crítica de Dharmakīrti dirige-se sobretudo a:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a ideia de que há causas e efeitos"
+            },
+            {
+              "id": "b",
+              "text": "a existência de potes e de oleiros"
+            },
+            {
+              "id": "c",
+              "text": "um criador eterno e imutável como causa"
+            },
+            {
+              "id": "d",
+              "text": "o uso de inferências em qualquer assunto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Permanência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A crítica budista exposta nega toda causalidade.",
+          "answerKey": false,
+          "explanationMarkdown": "Nega uma primeira causa eterna.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Udayana reúne mais de um tipo de razão a favor de Īśvara.",
+          "answerKey": true,
+          "explanationMarkdown": "Nyāyakusumāñjali.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Comparar esse debate ao argumento do desígnio exige:",
+          "options": [
+            {
+              "id": "a",
+              "text": "supor que os autores indianos leram Hume antes de escrever as suas obras"
+            },
+            {
+              "id": "b",
+              "text": "notar semelhança sem apagar teorias próprias do conhecimento"
+            },
+            {
+              "id": "c",
+              "text": "dizer que as inferências são idênticas em tudo"
+            },
+            {
+              "id": "d",
+              "text": "ignorar os termos técnicos das duas tradições"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prudência.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u01.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare o argumento do Nyāya e a crítica budista, apontando o que cada um precisaria para vencer.",
+          "expectedPoints": [
+            "Reconstrói o Nyāya.",
+            "Reconstrói a objeção.",
+            "Declara critério.",
+            "Aponta o ônus de cada lado."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f12.m05.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m05.u02"
+      },
+      "title": "Avaliação — Vedānta: Śaṅkara e Rāmānuja sobre Brahman",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m05.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A superposição, em Śaṅkara, é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a fundação de uma nova escola"
+            },
+            {
+              "id": "b",
+              "text": "a união de duas escrituras numa só"
+            },
+            {
+              "id": "c",
+              "text": "a prova lógica de que o mundo exterior existe"
+            },
+            {
+              "id": "d",
+              "text": "atribuir a um termo o que pertence a outro"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Introdução.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Rāmānuja, os si-mesmos individuais são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "iguais a Brahman sem distinção"
+            },
+            {
+              "id": "b",
+              "text": "ilusórios e sem qualquer realidade"
+            },
+            {
+              "id": "c",
+              "text": "produtos do corpo material apenas"
+            },
+            {
+              "id": "d",
+              "text": "reais e dependentes de Brahman"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Śrībhāṣya.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Śaṅkara e Rāmānuja concordam que o mundo é uma ilusão.",
+          "answerKey": false,
+          "explanationMarkdown": "Rāmānuja afirma sua realidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A escritura entra como fonte de conhecimento na argumentação de ambos.",
+          "answerKey": true,
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Um risco da comparação com metafísicas europeias é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "encontrar pontos de contato entre tradições"
+            },
+            {
+              "id": "b",
+              "text": "declarar o critério de comparação usado"
+            },
+            {
+              "id": "c",
+              "text": "impor categorias que distorcem o argumento"
+            },
+            {
+              "id": "d",
+              "text": "ler os textos em tradução com cuidado"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Método comparativo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u02.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Śaṅkara e Rāmānuja sobre o estatuto do mundo.",
+          "expectedPoints": [
+            "Expõe a posição de cada um.",
+            "Usa localizador.",
+            "Declara critério.",
+            "Indica um limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f12.m05.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m05.u03"
+      },
+      "title": "Avaliação — China antiga: a vontade do Céu e o Céu sem vontade",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m05.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Nos capítulos sobre a vontade do Céu, ela funciona como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "técnica para prever colheitas anuais"
+            },
+            {
+              "id": "b",
+              "text": "padrão para julgar condutas e doutrinas"
+            },
+            {
+              "id": "c",
+              "text": "descrição do movimento dos planetas"
+            },
+            {
+              "id": "d",
+              "text": "mito sem qualquer pretensão normativa sobre a conduta"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Mozi 26–28.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Xunzi, o curso do Céu:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é uma ilusão da mente humana apenas"
+            },
+            {
+              "id": "b",
+              "text": "premia cada ato justo com bom tempo"
+            },
+            {
+              "id": "c",
+              "text": "é constante e não muda com os governantes"
+            },
+            {
+              "id": "d",
+              "text": "depende das preces e dos sacrifícios feitos nos templos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cap. 17.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Xunzi recomenda abandonar os ritos por serem sem valor.",
+          "answerKey": false,
+          "explanationMarkdown": "Têm valor humano, sem efeito mágico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Os moístas atribuem ao Céu a vontade de justiça.",
+          "answerKey": true,
+          "explanationMarkdown": "Tese central.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Aplicar a palavra «religião» a esses textos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova que os textos são idênticos"
+            },
+            {
+              "id": "b",
+              "text": "não tem qualquer utilidade filosófica hoje"
+            },
+            {
+              "id": "c",
+              "text": "pede cautela por ser categoria posterior"
+            },
+            {
+              "id": "d",
+              "text": "é a única forma correta de lê-los"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Delimitação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m05.u03.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare o Céu no Mozi e em Xunzi e suas consequências para a conduta.",
+          "expectedPoints": [
+            "Expõe cada posição.",
+            "Usa localizador.",
+            "Declara critério.",
+            "Indica limite da comparação."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

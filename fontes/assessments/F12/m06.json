@@ -1,0 +1,553 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f12",
+  "assessments": [
+    {
+      "id": "asmt.f12.m06.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m06.u01"
+      },
+      "title": "Avaliação — Ateísmo, agnosticismo e a crítica da religião",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m06.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Huxley descreve o agnosticismo como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a tese de que toda crença é falsa"
+            },
+            {
+              "id": "b",
+              "text": "um método de não afirmar saber o indemonstrável"
+            },
+            {
+              "id": "c",
+              "text": "a certeza demonstrada de que Deus não existe de modo algum"
+            },
+            {
+              "id": "d",
+              "text": "uma religião com ritos e dogmas próprios"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "1889.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A tese de Feuerbach é que os atributos divinos:",
+          "options": [
+            {
+              "id": "a",
+              "text": "são atributos humanos projetados para fora"
+            },
+            {
+              "id": "b",
+              "text": "são demonstrados um a um pela lógica formal"
+            },
+            {
+              "id": "c",
+              "text": "nada têm a ver com a vida humana"
+            },
+            {
+              "id": "d",
+              "text": "são revelados sem mediação alguma"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Introdução.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Mostrar a origem de uma crença demonstra, por si só, que ela é falsa.",
+          "answerKey": false,
+          "explanationMarkdown": "Seria falácia genética.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Russell examina argumentos tradicionais e critica a religião instituída.",
+          "answerKey": true,
+          "explanationMarkdown": "Conferência de 1927.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Examinar argumentos e criticar instituições são:",
+          "options": [
+            {
+              "id": "a",
+              "text": "incompatíveis em qualquer discussão"
+            },
+            {
+              "id": "b",
+              "text": "tarefas diferentes, que pedem razões próprias"
+            },
+            {
+              "id": "c",
+              "text": "a mesma coisa sob dois nomes"
+            },
+            {
+              "id": "d",
+              "text": "desnecessárias para quem já formou a sua opinião"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Delimitação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "A explicação de Feuerbach enfraquece o teísmo? Argumente.",
+          "expectedPoints": [
+            "Expõe a projeção.",
+            "Distingue origem e verdade.",
+            "Objeção.",
+            "Conclui."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f12.m06.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m06.u02"
+      },
+      "title": "Avaliação — Fideísmo, pragmatismo e a ética da crença",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m06.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A aposta de Pascal pretende:",
+          "options": [
+            {
+              "id": "a",
+              "text": "recomendar uma escolha quando a razão não decide"
+            },
+            {
+              "id": "b",
+              "text": "demonstrar pela lógica que Deus necessariamente existe"
+            },
+            {
+              "id": "c",
+              "text": "provar que a perda seria infinita ao crer"
+            },
+            {
+              "id": "d",
+              "text": "mostrar que nenhuma escolha é necessária"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Fragmento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A objeção dos muitos deuses diz que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ninguém jamais aposta sob incerteza"
+            },
+            {
+              "id": "b",
+              "text": "a mesma forma recomendaria apostas incompatíveis"
+            },
+            {
+              "id": "c",
+              "text": "há um número finito de deuses a contar"
+            },
+            {
+              "id": "d",
+              "text": "a aposta só tem sentido em sociedades politeístas antigas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Objeção clássica.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Para James, qualquer crença pode ser adotada por vontade, sem condições.",
+          "answerKey": false,
+          "explanationMarkdown": "Exige escolha viva, forçada e momentosa não decidida pela evidência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Clifford condena crer sem evidência suficiente.",
+          "answerKey": true,
+          "explanationMarkdown": "Máxima do ensaio.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Sobre o fideísmo, é correto dizer que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "é a tese de que só a ciência produz fé"
+            },
+            {
+              "id": "b",
+              "text": "nasce exclusivamente com Clifford em 1877"
+            },
+            {
+              "id": "c",
+              "text": "há versões distintas e não coincide com irracionalismo"
+            },
+            {
+              "id": "d",
+              "text": "é sempre idêntico à recusa de todo e qualquer pensamento"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Delimitação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u02.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "É legítimo crer sem evidência suficiente? Argumente.",
+          "expectedPoints": [
+            "Expõe Clifford.",
+            "Expõe James com suas condições.",
+            "Tese.",
+            "Objeção e resposta."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f12.m06.u03",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m06.u03"
+      },
+      "title": "Avaliação — Ensaio de síntese: sobre a existência de Deus",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.ensaio-geral",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m06.u03.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No ensaio desta unidade, o que se avalia é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a rejeição de toda a religião instituída"
+            },
+            {
+              "id": "b",
+              "text": "a adesão do autor à posição predominante nos textos lidos"
+            },
+            {
+              "id": "c",
+              "text": "a quantidade de autores citados sem exame"
+            },
+            {
+              "id": "d",
+              "text": "a qualidade do argumento, qualquer que seja a posição"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Regra de neutralidade.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u03.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Delimitar o conceito de Deus importa porque:",
+          "options": [
+            {
+              "id": "a",
+              "text": "argumentos diferentes falam de noções diferentes"
+            },
+            {
+              "id": "b",
+              "text": "torna desnecessária a objeção contrária"
+            },
+            {
+              "id": "c",
+              "text": "todas as tradições usam a mesma definição de Deus"
+            },
+            {
+              "id": "d",
+              "text": "evita qualquer exame das premissas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u03.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Atacar uma versão fraca da posição contrária fortalece o ensaio.",
+          "answerKey": false,
+          "explanationMarkdown": "É um erro a evitar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u03.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Uma conclusão modesta pode ser a adequada ao argumento.",
+          "answerKey": true,
+          "explanationMarkdown": "Não prometer demais.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u03.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Uma boa resposta à objeção pode:",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignorar o que a objeção afirma"
+            },
+            {
+              "id": "b",
+              "text": "reconhecer o que permanece sem solução"
+            },
+            {
+              "id": "c",
+              "text": "mudar a tese sem avisar o leitor"
+            },
+            {
+              "id": "d",
+              "text": "substituir as razões pela autoridade de um autor"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Honestidade intelectual.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u03.006",
+          "type": "ESSAY",
+          "promptMarkdown": "Ensaio (1.000 a 1.500 palavras): defenda uma posição sobre a existência de Deus ou sobre a realidade última. Delimite o conceito, reconstrua o argumento com localizadores, apresente a melhor objeção e responda.",
+          "expectedPoints": [
+            "Delimita o conceito.",
+            "Apresenta a tese e o argumento com localizador.",
+            "Formula a melhor objeção em termos justos.",
+            "Responde ou reconhece o limite.",
+            "Não apoia a conclusão em autoridade."
+          ],
+          "rubricId": "rub.ensaio-geral",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c14",
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}

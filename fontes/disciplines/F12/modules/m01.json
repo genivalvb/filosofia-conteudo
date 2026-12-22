@@ -1,0 +1,446 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f12.m01",
+    "title": "Fé, razão e o que é religião",
+    "description": "Relações entre fé e razão; definir religião.",
+    "sequence": 1,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f12.m01.u01",
+        "title": "Fé e razão",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Distinguir verdades de razão e de fé em Tomás.",
+          "Explicar a posição de Averróis sobre filosofia e lei.",
+          "Comparar as duas sem identificá-las."
+        ],
+        "theoryMarkdown": "### A questão\n\nPode a razão examinar o que uma tradição religiosa afirma? As respostas clássicas variam entre opor, separar e harmonizar. Estudamos duas harmonizações medievais, com cuidado para não confundi-las.\n\n### Tomás de Aquino\n\nNa *Suma contra os gentios* (livro I, cap. 3), Tomás distingue duas ordens de verdades sobre Deus: algumas a razão pode alcançar, como sua existência; outras a excedem, como a Trindade. A fé não contradiz a razão, e argumentos que pretendam refutar a fé podem ser respondidos, embora as verdades que a excedem não possam ser demonstradas.\n\n### Averróis\n\nNo *Tratado decisivo*, Ibn Rushd sustenta que a lei religiosa islâmica **obriga** quem é capaz a estudar filosofia, entendida como exame demonstrativo dos existentes. Havendo conflito aparente entre a demonstração e o texto, este deve ser interpretado alegoricamente, por quem tem a competência. Distingue ainda modos de convencer: demonstrativo, dialético e retórico.\n\n### Comparação e limite\n\nOs dois rejeitam que a verdade se divida em duas contrárias. A atribuição a Averróis de uma «dupla verdade» é uma leitura posterior, associada a controvérsias latinas, que o próprio texto não sustenta. As tradições diferem quanto a quem pode interpretar e a que conta como demonstração.",
+        "concepts": [
+          {
+            "id": "concept.f12.fe-razao",
+            "term": "Fé e razão",
+            "definitionMarkdown": "Relação entre o que se crê por revelação e o que se prova."
+          },
+          {
+            "id": "concept.f12.interpretacao",
+            "term": "Interpretação alegórica",
+            "definitionMarkdown": "Leitura não literal quando a demonstração o exige."
+          }
+        ],
+        "examplesMarkdown": "Um estudante de filosofia pergunta se pode questionar uma doutrina sem trair sua fé.",
+        "reflectionQuestions": [
+          "Há verdades inacessíveis à razão?",
+          "Quem pode interpretar um texto sagrado?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tomas.scg.1-3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.averroes.fasl.integral",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-fe-razao.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m01.u01.01",
+            "promptMarkdown": "Que verdades a razão pode alcançar, segundo Tomás?",
+            "answerHintMarkdown": "Algumas sobre Deus, como sua existência."
+          },
+          {
+            "id": "rp.f12.m01.u01.02",
+            "promptMarkdown": "O que Averróis faz diante de conflito aparente?",
+            "answerHintMarkdown": "Interpreta o texto alegoricamente."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m01.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m01.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Fé e razão",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o livro I, capítulos 3 a 8, da Suma contra os gentios e o Tratado decisivo.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tomas.scg.1-3",
+              "ref.averroes.fasl.integral"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u01.t02",
+            "type": "COMPARISON",
+            "title": "Duas harmonizações",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare quem interpreta e o que conta como prova em cada autor, com localizador.\n- Diga o que a comparação não autoriza.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.scg.1-3",
+              "ref.averroes.fasl.integral"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c10",
+              "comp.c08"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.scg.1-3",
+              "ref.averroes.fasl.integral"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-fe-razao.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m01.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f12.m01.u02",
+        "title": "O que é religião?",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Comparar definições de religião.",
+          "Explicar a definição de Durkheim.",
+          "Avaliar o alcance de uma definição experiencial."
+        ],
+        "theoryMarkdown": "### Definir\n\nAntes de discutir se uma religião é verdadeira, convém saber do que se fala. Uma definição muito estreita exclui práticas que chamamos religiosas; uma muito ampla inclui quase tudo.\n\n### James\n\nEm *As variedades da experiência religiosa* (conferência II), William James diz que, para seu estudo, religião são os sentimentos, atos e experiências de indivíduos em sua solidão, na medida em que se compreendem em relação ao que consideram divino. É uma escolha declarada de ponto de vista, não uma negação das instituições.\n\n### Durkheim\n\nEm *As formas elementares da vida religiosa* (1912), Durkheim define religião como um sistema solidário de crenças e práticas relativas a coisas **sagradas**, separadas e interditas, que une numa mesma comunidade moral, chamada Igreja, todos os que a elas aderem. Sua definição não exige a ideia de um deus, o que permite incluir formas como o budismo antigo.\n\n### Avaliação\n\nAs duas perspectivas, individual e social, iluminam coisas diferentes. Críticas posteriores apontam que o conceito moderno de religião tem uma história europeia e pode distorcer outras tradições. A pergunta de definição é filosófica: o que se ganha e o que se perde com cada fronteira.",
+        "concepts": [
+          {
+            "id": "concept.f12.sagrado",
+            "term": "Sagrado",
+            "definitionMarkdown": "O separado e interdito, na definição de Durkheim."
+          },
+          {
+            "id": "concept.f12.experiencia-individual",
+            "term": "Ponto de vista de James",
+            "definitionMarkdown": "Experiências individuais em relação ao divino."
+          }
+        ],
+        "examplesMarkdown": "Um ritual de torcida tem cantos e interditos; é religião?",
+        "reflectionQuestions": [
+          "Religião exige um deus?",
+          "Quem define o que conta como religioso?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.james.varieties.2",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.durkheim.formas.1-1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-experiencia.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m01.u02.01",
+            "promptMarkdown": "Religião, para James, parte de quê?",
+            "answerHintMarkdown": "Experiências individuais em relação ao divino."
+          },
+          {
+            "id": "rp.f12.m01.u02.02",
+            "promptMarkdown": "Durkheim exige um deus?",
+            "answerHintMarkdown": "Não."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m01.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m01.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: O que é religião?",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a conferência II de James e a introdução e o capítulo 1 do livro I de Durkheim.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.james.varieties.2",
+              "ref.durkheim.formas.1-1"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u02.t02",
+            "type": "CONCEPT_STUDY",
+            "title": "Testar definições",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Aplique as duas definições a um caso difícil.\n- Proponha uma correção e justifique.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.james.varieties.2",
+              "ref.durkheim.formas.1-1"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c10",
+              "comp.c03"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.james.varieties.2",
+              "ref.durkheim.formas.1-1"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-experiencia.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m01.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m01.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m01.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

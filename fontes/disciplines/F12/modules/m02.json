@@ -1,0 +1,468 @@
+{
+  "fileType": "module",
+  "module": {
+    "id": "mod.f12.m02",
+    "title": "Argumentos sobre a existência de Deus e suas críticas",
+    "description": "Ontológico, cosmológico e do desígnio.",
+    "sequence": 2,
+    "reviewStatus": "IN_REVIEW",
+    "units": [
+      {
+        "id": "unit.f12.m02.u01",
+        "title": "O argumento ontológico e suas críticas",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Reconstruir o argumento de Anselmo.",
+          "Explicar a objeção de Gaunilo.",
+          "Avaliar a crítica de Kant."
+        ],
+        "theoryMarkdown": "### Anselmo\n\nNo *Proslogion* (caps. 2–4), Anselmo parte da ideia de algo **maior do que o qual nada pode ser pensado**. Quem nega que Deus exista compreende a expressão; logo, ela está no entendimento. Se existisse só no entendimento, poder-se-ia pensá-lo existindo também na realidade, o que é maior. Haveria então algo maior do que aquilo de que nada maior pode ser pensado, o que é contraditório.\n\n### Gaunilo\n\nUm monge, Gaunilo, objeta em nome do «insensato»: pelo mesmo raciocínio poder-se-ia provar a existência de uma ilha perfeita. A objeção visa a forma do argumento. Anselmo responde que a expressão que usa não se aplica a ilhas, mas a um ser cujo não existir não pode ser pensado.\n\n### Kant\n\nNa *Crítica da razão pura* (B 620–630), Kant sustenta que **existir não é um predicado real**: cem táleres reais não contêm mais que cem táleres possíveis, quanto ao conceito. Se a existência não acrescenta ao conceito, o argumento não pode extraí-la dele.\n\n### Discussão\n\nHá versões modais contemporâneas que dizem escapar da crítica de Kant; sua força depende de aceitar que a existência necessária é possível, o que o cético pode recusar. Avaliar o argumento é examinar premissas, não votar pela conclusão.",
+        "concepts": [
+          {
+            "id": "concept.f12.ontologico",
+            "term": "Argumento ontológico",
+            "definitionMarkdown": "Argumento que parte do conceito de Deus para sua existência."
+          },
+          {
+            "id": "concept.f12.predicado-real",
+            "term": "Predicado real",
+            "definitionMarkdown": "Determinação que acrescenta conteúdo a um conceito."
+          }
+        ],
+        "examplesMarkdown": "Do conceito de um quadrado se deduz que tem quatro lados; deduz-se que há quadrados?",
+        "reflectionQuestions": [
+          "Pode um conceito provar uma existência?",
+          "A paródia da ilha é justa?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.anselmo.proslogion.2-4",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.gaunilo.insipiente.6",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.kant.ideal.ontologico",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-ontologico.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m02.u01.01",
+            "promptMarkdown": "Qual é a expressão de Anselmo?",
+            "answerHintMarkdown": "Algo maior do que o qual nada pode ser pensado."
+          },
+          {
+            "id": "rp.f12.m02.u01.02",
+            "promptMarkdown": "O que Kant nega?",
+            "answerHintMarkdown": "Que existir seja um predicado real."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m02.u01"
+        ],
+        "sequence": 1,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m02.u01.t01",
+            "type": "READING",
+            "title": "Ler a fonte: O argumento ontológico e suas críticas",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia o Proslogion 2–4, a resposta de Gaunilo e a passagem de Kant.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.anselmo.proslogion.2-4",
+              "ref.gaunilo.insipiente.6",
+              "ref.kant.ideal.ontologico"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u01.t02",
+            "type": "LOGIC_EXERCISE",
+            "title": "Premissas do Proslogion",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Numere as premissas do argumento.\n- Indique qual Kant contesta e qual Gaunilo parodia.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.anselmo.proslogion.2-4",
+              "ref.gaunilo.insipiente.6",
+              "ref.kant.ideal.ontologico"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "ARGUMENT"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c04"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u01.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.anselmo.proslogion.2-4",
+              "ref.gaunilo.insipiente.6",
+              "ref.kant.ideal.ontologico"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u01.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u01.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-ontologico.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u01.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u01.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m02.u01"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      },
+      {
+        "id": "unit.f12.m02.u02",
+        "title": "Argumentos cosmológicos e do desígnio",
+        "level": 2,
+        "estimatedMinutes": 425,
+        "learningObjectives": [
+          "Distinguir causalidade em Tomás e no kalām.",
+          "Expor o argumento do desígnio e a crítica de Hume.",
+          "Avaliar a força das inferências."
+        ],
+        "theoryMarkdown": "### Cosmológicos\n\nNas **cinco vias** (*Suma teológica* I, q. 2, a. 3), Tomás parte de traços do mundo (movimento, causa, contingência, graus, ordem) para um primeiro princípio. A segunda via nega um regresso infinito de causas **subordinadas** em ato, não necessariamente uma série temporal infinita.\n\nNo **kalām**, o argumento é temporal: o que começa a existir tem causa; o mundo começou; logo, tem causa. Al-Ghazālī defende o começo do mundo contra os filósofos na primeira questão da *Incoerência dos filósofos*.\n\n### Desígnio\n\nNos *Diálogos* de Hume, Cleantes compara o mundo a uma máquina e infere um autor inteligente. Filão responde que a analogia é fraca, que a ordem poderia ter outras causas e que, mesmo concedida, a inferência não entrega um ser único, perfeito ou bom.\n\n### Avaliar\n\nCada argumento tem uma premissa em disputa: a impossibilidade do regresso, o começo do mundo, a semelhança entre mundo e artefato. A parte IX dos *Diálogos* discute também um argumento a priori, rejeitado por Cleantes. Teorias científicas sobre a origem do universo não resolvem por si sós as questões metafísicas.",
+        "concepts": [
+          {
+            "id": "concept.f12.cosmologico",
+            "term": "Argumento cosmológico",
+            "definitionMarkdown": "Argumento de traços do mundo para um primeiro princípio."
+          },
+          {
+            "id": "concept.f12.designio",
+            "term": "Argumento do desígnio",
+            "definitionMarkdown": "Inferência da ordem a um autor inteligente."
+          }
+        ],
+        "examplesMarkdown": "Um relógio encontrado na praia sugere um relojoeiro; um universo sugere o mesmo?",
+        "reflectionQuestions": [
+          "Um regresso infinito é impossível?",
+          "Que autor a ordem provaria?"
+        ],
+        "referenceLinks": [
+          {
+            "referenceId": "ref.tomas.st.1-2-3",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.ghazali.tahafut.1",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.dialogos.2-5",
+            "role": "REQUIRED",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.hume.dialogos.9",
+            "role": "COMPLEMENTARY",
+            "readingClass": "INTERMEDIARIA"
+          },
+          {
+            "referenceId": "ref.sep.r-cosmologico.sel",
+            "role": "COMPLEMENTARY",
+            "readingClass": "AVANCADA"
+          }
+        ],
+        "reviewPrompts": [
+          {
+            "id": "rp.f12.m02.u02.01",
+            "promptMarkdown": "Que argumento o kalām usa?",
+            "answerHintMarkdown": "O que começa a existir tem causa; o mundo começou."
+          },
+          {
+            "id": "rp.f12.m02.u02.02",
+            "promptMarkdown": "Que objeção Filão faz à analogia?",
+            "answerHintMarkdown": "É fraca e não entrega um autor único e perfeito."
+          }
+        ],
+        "assessmentIds": [
+          "asmt.f12.m02.u02"
+        ],
+        "sequence": 2,
+        "reviewStatus": "IN_REVIEW",
+        "tasks": [
+          {
+            "id": "task.f12.m02.u02.t01",
+            "type": "READING",
+            "title": "Ler a fonte: Argumentos cosmológicos e do desígnio",
+            "description": "Leitura da fonte indicada.",
+            "pedagogicalObjective": "Conhecer o texto na fonte.",
+            "instructionsMarkdown": "- Leia a Suma teológica I, q. 2, a. 3, a primeira questão de Al-Ghazālī e as partes II a V dos Diálogos.\n- No caderno, faça um resumo de leitura com as teses, as razões oferecidas e uma dúvida.",
+            "estimatedMinutes": 180,
+            "prerequisites": [],
+            "referenceIds": [
+              "ref.tomas.st.1-2-3",
+              "ref.ghazali.tahafut.1",
+              "ref.hume.dialogos.2-5"
+            ],
+            "completionCriteria": "Resumo de leitura registrado.",
+            "expectedOutcome": "Conhecimento do texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "READING_SUMMARY"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c01"
+            ],
+            "sequence": 1,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u02.t02",
+            "type": "COMPARISON",
+            "title": "Três caminhos",
+            "description": "Trabalho sobre o problema da unidade.",
+            "pedagogicalObjective": "Exercitar análise, comparação ou posição própria.",
+            "instructionsMarkdown": "- Compare as premissas dos três argumentos.\n- Diga qual premissa é a mais vulnerável.\n- Registre no caderno.",
+            "estimatedMinutes": 90,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-3",
+              "ref.ghazali.tahafut.1",
+              "ref.hume.dialogos.2-5",
+              "ref.hume.dialogos.9"
+            ],
+            "completionCriteria": "Registro no caderno.",
+            "expectedOutcome": "Trabalho fundamentado no texto.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "COMPARISON"
+              ]
+            },
+            "competencyIds": [
+              "comp.c08",
+              "comp.c13"
+            ],
+            "sequence": 2,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u02.t03",
+            "type": "INTERPRETATION",
+            "title": "Reler um trecho e fazer a ficha analítica",
+            "description": "Releitura atenta de um trecho curto da fonte.",
+            "pedagogicalObjective": "Interpretar com fidelidade, separando texto e comentário.",
+            "instructionsMarkdown": "- Escolha um trecho de até uma página da leitura obrigatória.\n- Parafraseie-o passo a passo, identifique a tese, as razões e os termos cuja tradução pesa no sentido.\n- Termine com uma pergunta que o trecho deixa aberta.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 50,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.tomas.st.1-2-3",
+              "ref.ghazali.tahafut.1",
+              "ref.hume.dialogos.2-5"
+            ],
+            "completionCriteria": "Ficha registrada com localizador.",
+            "expectedOutcome": "Leitura analítica de um trecho.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c03",
+              "comp.c04"
+            ],
+            "sequence": 3,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u02.t04",
+            "type": "RESEARCH",
+            "title": "Confrontar sua leitura com um estudo",
+            "description": "Leitura de fonte secundária sobre o tema.",
+            "pedagogicalObjective": "Usar a literatura secundária sem substituir a fonte.",
+            "instructionsMarkdown": "- Localize, na fonte secundária indicada, o trecho sobre o autor ou o problema da unidade.\n- Registre um ponto em que ela confirma, um em que altera a sua leitura e um que você contestaria, indicando onde você consultou.\n- Registre no caderno como nota.",
+            "estimatedMinutes": 45,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u02.t01",
+                "strength": "RECOMMENDED",
+                "rationale": "Pressupõe a leitura."
+              }
+            ],
+            "referenceIds": [
+              "ref.sep.r-cosmologico.sel"
+            ],
+            "completionCriteria": "Confronto registrado.",
+            "expectedOutcome": "Uso crítico de fonte secundária.",
+            "completionRequires": {
+              "notebookEntryTypes": [
+                "NOTE"
+              ]
+            },
+            "competencyIds": [
+              "comp.c01",
+              "comp.c02"
+            ],
+            "sequence": 4,
+            "reviewStatus": "IN_REVIEW"
+          },
+          {
+            "id": "task.f12.m02.u02.t05",
+            "type": "ASSESSMENT",
+            "title": "Fazer a avaliação da unidade",
+            "description": "Avaliação da unidade.",
+            "pedagogicalObjective": "Verificar a compreensão.",
+            "instructionsMarkdown": "- Faça a avaliação depois das atividades.",
+            "estimatedMinutes": 60,
+            "prerequisites": [
+              {
+                "id": "task.f12.m02.u02.t02",
+                "strength": "RECOMMENDED",
+                "rationale": "A avaliação pressupõe o trabalho anterior."
+              }
+            ],
+            "referenceIds": [],
+            "completionCriteria": "Avaliação da unidade enviada.",
+            "expectedOutcome": "Evidência de compreensão.",
+            "completionRequires": {
+              "assessmentId": "asmt.f12.m02.u02"
+            },
+            "competencyIds": [
+              "comp.c03"
+            ],
+            "sequence": 5,
+            "reviewStatus": "IN_REVIEW"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "fileType": "assessments",
+  "disciplineId": "disc.f12",
+  "assessments": [
+    {
+      "id": "asmt.f12.m03.u01",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m03.u01"
+      },
+      "title": "Avaliação — O problema do mal: formulações e respostas clássicas",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.argumento",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m03.u01.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Mackie, o conjunto das três teses é:",
+          "options": [
+            {
+              "id": "a",
+              "text": "irrelevante para avaliar a crença religiosa"
+            },
+            {
+              "id": "b",
+              "text": "consistente sem qualquer premissa adicional"
+            },
+            {
+              "id": "c",
+              "text": "inconsistente, dadas certas regras sobre bondade e poder"
+            },
+            {
+              "id": "d",
+              "text": "verdadeiro apenas em tradições religiosas não ocidentais"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Artigo de 1955.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u01.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A versão evidencial do problema sustenta que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há sofrimento que precise de explicação"
+            },
+            {
+              "id": "b",
+              "text": "o mal é logicamente impossível de existir"
+            },
+            {
+              "id": "c",
+              "text": "Deus não pode ser definido de modo algum"
+            },
+            {
+              "id": "d",
+              "text": "o mal pesa como indício contra um autor bom"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Filão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u01.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Leibniz afirma que cada mal, tomado isoladamente, é um bem.",
+          "answerKey": false,
+          "explanationMarkdown": "Ele fala de permissão no melhor conjunto.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u01.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Compatibilidade lógica e peso da evidência são questões distintas.",
+          "answerKey": true,
+          "explanationMarkdown": "Critério de exame.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u01.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Voltaire é lembrado porque sua sátira:",
+          "options": [
+            {
+              "id": "a",
+              "text": "substituiu o argumento do desígnio por outro"
+            },
+            {
+              "id": "b",
+              "text": "provou de modo definitivo a inconsistência das três teses"
+            },
+            {
+              "id": "c",
+              "text": "popularizou a objeção ao otimismo do melhor dos mundos"
+            },
+            {
+              "id": "d",
+              "text": "defendeu a tese de Leibniz contra Mackie"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Recepção.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u01.006",
+          "type": "ARGUMENT_CONSTRUCTION",
+          "promptMarkdown": "O mal contradiz ou apenas pesa contra o teísmo? Argumente.",
+          "expectedPoints": [
+            "Distingue os dois problemas.",
+            "Examina Mackie ou Filão.",
+            "Considera Leibniz.",
+            "Conclui com razões."
+          ],
+          "rubricId": "rub.argumento",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "asmt.f12.m03.u02",
+      "scope": {
+        "type": "UNIT",
+        "id": "unit.f12.m03.u02"
+      },
+      "title": "Avaliação — Livre-arbítrio, sofrimento e sentido: Plantinga, Ricœur e Weil",
+      "kind": "MIXED",
+      "instructionsMarkdown": "Responda primeiro às questões objetivas. Na questão discursiva, escreva sem consultar os pontos esperados; eles aparecem depois do envio, com a rubrica, para a sua autoavaliação.",
+      "passRule": {
+        "objectiveMinPercent": 70,
+        "rubricMinLevelPerCriterion": 2,
+        "rubricMinAverage": 2.5
+      },
+      "rubricId": "rub.comparacao",
+      "reviewStatus": "IN_REVIEW",
+      "questions": [
+        {
+          "id": "q.f12.m03.u02.001",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A defesa do livre-arbítrio pretende mostrar que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "cada mal particular tem uma razão conhecida"
+            },
+            {
+              "id": "b",
+              "text": "o teísmo está provado pela existência do mal"
+            },
+            {
+              "id": "c",
+              "text": "não é contraditório que o mal seja permitido"
+            },
+            {
+              "id": "d",
+              "text": "não há sofrimento causado por fenômenos naturais"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Defesa, não teodiceia.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 1,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u02.002",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ricœur sustenta que a teoria especulativa do mal:",
+          "options": [
+            {
+              "id": "a",
+              "text": "encontra um limite e pede resposta prática e afetiva"
+            },
+            {
+              "id": "b",
+              "text": "deve ser substituída pela ciência natural"
+            },
+            {
+              "id": "c",
+              "text": "resolve o problema por meio de uma única dedução lógica"
+            },
+            {
+              "id": "d",
+              "text": "é dispensável porque o mal não existe"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Texto de 1986.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 2,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u02.003",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "A defesa de Plantinga responde sozinha a todo o problema evidencial.",
+          "answerKey": false,
+          "explanationMarkdown": "Ela visa o problema lógico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 3,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u02.004",
+          "type": "TRUE_FALSE",
+          "promptMarkdown": "Weil distingue o sofrimento comum do malheur.",
+          "answerKey": true,
+          "explanationMarkdown": "Ensaio sobre o amor de Deus.",
+          "dimensions": [
+            "KNOWLEDGE"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 4,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u02.005",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A diferença entre defesa e teodiceia é que a teodiceia:",
+          "options": [
+            {
+              "id": "a",
+              "text": "trata apenas do mal moral individual"
+            },
+            {
+              "id": "b",
+              "text": "dispensa qualquer atributo divino"
+            },
+            {
+              "id": "c",
+              "text": "não admite premissas sobre a liberdade humana"
+            },
+            {
+              "id": "d",
+              "text": "pretende indicar a razão efetiva do mal"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Distinção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 5,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u02.006",
+          "type": "AUTHOR_COMPARISON",
+          "promptMarkdown": "Compare Plantinga e Ricœur quanto ao que se pode pedir a uma resposta ao mal.",
+          "expectedPoints": [
+            "Expõe a defesa.",
+            "Expõe o limite apontado por Ricœur.",
+            "Declara critério.",
+            "Aponta um limite."
+          ],
+          "rubricId": "rub.comparacao",
+          "explanationMarkdown": "Avalia-se a leitura e o raciocínio, não a adesão a uma posição.",
+          "dimensions": [
+            "INTELLECTUAL_PRODUCTION"
+          ],
+          "competencyIds": [
+            "comp.c08",
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 6,
+          "reviewStatus": "IN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
