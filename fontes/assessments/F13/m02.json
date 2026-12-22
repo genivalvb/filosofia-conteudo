@@ -193,7 +193,7 @@
             },
             {
               "id": "b",
-              "text": "já foi provada falsa por um experimento decisivo"
+              "text": "já foi provada falsa por um experimento decisivo e não se revê"
             },
             {
               "id": "c",
@@ -252,6 +252,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ponto levanta o conjunto de hipóteses?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se existe alguma observação"
+            },
+            {
+              "id": "b",
+              "text": "se o *modus tollens* é lógica"
+            },
+            {
+              "id": "c",
+              "text": "qual delas revisar diante do resultado"
+            },
+            {
+              "id": "d",
+              "text": "se Popper escreveu em alemão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Duhem–Quine.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -506,6 +542,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m02.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a confirmação é gradual?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhum enunciado tem apoio algum"
+            },
+            {
+              "id": "b",
+              "text": "todo enunciado é verificado de uma vez"
+            },
+            {
+              "id": "c",
+              "text": "um enunciado é mais ou menos apoiado"
+            },
+            {
+              "id": "d",
+              "text": "a lei universal se prova com um caso"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Carnap.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

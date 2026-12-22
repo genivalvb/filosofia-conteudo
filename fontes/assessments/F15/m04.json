@@ -284,6 +284,42 @@
           "neutralityChecked": false,
           "sequence": 9,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a leitura hostil procura?",
+          "options": [
+            {
+              "id": "a",
+              "text": "erros de ortografia apenas"
+            },
+            {
+              "id": "b",
+              "text": "onde um leitor pararia e por quê"
+            },
+            {
+              "id": "c",
+              "text": "o número de parágrafos"
+            },
+            {
+              "id": "d",
+              "text": "a opinião do autor sobre tudo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ler como discordante.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -566,6 +602,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m04.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que avaliar com rubrica e não por impressão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "separa critérios que se podem examinar"
+            },
+            {
+              "id": "b",
+              "text": "dispensa reler o texto"
+            },
+            {
+              "id": "c",
+              "text": "dá sempre a nota máxima"
+            },
+            {
+              "id": "d",
+              "text": "substitui o argumento"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Critérios.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
           "reviewStatus": "IN_REVIEW"
         }
       ]

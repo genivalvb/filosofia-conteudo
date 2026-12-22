@@ -271,6 +271,150 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que área pergunta pelo que justifica uma crença?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a filosofia política"
+            },
+            {
+              "id": "b",
+              "text": "a estética"
+            },
+            {
+              "id": "c",
+              "text": "a epistemologia"
+            },
+            {
+              "id": "d",
+              "text": "a lógica das formas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Teoria do conhecimento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que diferença há entre o mapa universitário atual e o da Nyāya?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a Nyāya tinha as mesmas áreas exatas"
+            },
+            {
+              "id": "b",
+              "text": "a Nyāya não tratava de conhecimento"
+            },
+            {
+              "id": "c",
+              "text": "a escola indiana organiza o campo de outro modo"
+            },
+            {
+              "id": "d",
+              "text": "o mapa europeu é o único natural"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Convenção.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem a história da filosofia, na unidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um substituto para a lógica"
+            },
+            {
+              "id": "b",
+              "text": "uma lista de datas sem problemas"
+            },
+            {
+              "id": "c",
+              "text": "uma área separada ao lado das outras"
+            },
+            {
+              "id": "d",
+              "text": "um modo de trabalhar todas as áreas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Não é área.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u01.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «a mesa existe sem ser percebida?» é uma pergunta metafísica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "trata do que existe"
+            },
+            {
+              "id": "b",
+              "text": "trata da forma do argumento"
+            },
+            {
+              "id": "c",
+              "text": "trata de um dever moral"
+            },
+            {
+              "id": "d",
+              "text": "trata do que é belo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Classificação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -580,6 +724,186 @@
           "neutralityChecked": true,
           "sequence": 9,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem um experimento mental numa discussão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dispensa toda razão e todo argumento"
+            },
+            {
+              "id": "b",
+              "text": "prova sozinho como o mundo é"
+            },
+            {
+              "id": "c",
+              "text": "mostra o que se segue das nossas ideias"
+            },
+            {
+              "id": "d",
+              "text": "substitui a leitura dos textos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Não prova sozinho.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Descartes prefere atacar os fundamentos, e não cada opinião?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque examinar uma a uma é proibido"
+            },
+            {
+              "id": "b",
+              "text": "assim o que se apoia neles cai junto"
+            },
+            {
+              "id": "c",
+              "text": "porque os sentidos nunca enganam"
+            },
+            {
+              "id": "d",
+              "text": "porque todas as opiniões são verdadeiras"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Fundamentos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que custo a unidade aponta na dúvida cartesiana?",
+          "options": [
+            {
+              "id": "a",
+              "text": "supõe que a lógica seja falsa"
+            },
+            {
+              "id": "b",
+              "text": "supõe que não haja sentidos"
+            },
+            {
+              "id": "c",
+              "text": "supõe que Deus seja visível"
+            },
+            {
+              "id": "d",
+              "text": "supõe que o saber precisa de fundamento único"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Toda método tem custos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é o gênio maligno no texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "personagem histórico citado"
+            },
+            {
+              "id": "b",
+              "text": "crença que Descartes professava de verdade e ensinava aos alunos"
+            },
+            {
+              "id": "c",
+              "text": "hipótese para testar o que resiste à dúvida"
+            },
+            {
+              "id": "d",
+              "text": "prova da inexistência de tudo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Experimento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u02.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual dos métodos parte de descrever como algo se apresenta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a descrição da experiência"
+            },
+            {
+              "id": "b",
+              "text": "a comparação entre tradições"
+            },
+            {
+              "id": "c",
+              "text": "a dialética socrática"
+            },
+            {
+              "id": "d",
+              "text": "o experimento mental"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Fenomenologia.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
         }
       ],
       "rubricId": "rub.producao-curta"
@@ -832,6 +1156,150 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m02.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Kant entende por uso privado da razão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que se publica para o público leitor"
+            },
+            {
+              "id": "b",
+              "text": "a opinião que se guarda em segredo"
+            },
+            {
+              "id": "c",
+              "text": "o que alguém pensa sozinho no quarto"
+            },
+            {
+              "id": "d",
+              "text": "o que alguém faz num cargo que lhe foi confiado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Termo surpreendente.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a menoridade é cômoda, segundo Kant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque é proibido ler livros"
+            },
+            {
+              "id": "b",
+              "text": "porque todos são incapazes por natureza"
+            },
+            {
+              "id": "c",
+              "text": "porque só os jovens podem pensar"
+            },
+            {
+              "id": "d",
+              "text": "outros pensam e decidem em nosso lugar"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Livro, diretor, médico.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u03.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que pensar por si mesmo não significa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "questionar a autoridade"
+            },
+            {
+              "id": "b",
+              "text": "dar razões das convicções"
+            },
+            {
+              "id": "c",
+              "text": "examinar razões"
+            },
+            {
+              "id": "d",
+              "text": "pensar sem fontes"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Unidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m02.u03.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que leitura crítica se faz da distinção de Kant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "só trata de ciências naturais"
+            },
+            {
+              "id": "b",
+              "text": "proíbe toda obediência, em qualquer lugar e em qualquer caso"
+            },
+            {
+              "id": "c",
+              "text": "convive com ampla obediência na vida prática"
+            },
+            {
+              "id": "d",
+              "text": "foi escrita contra Frederico II"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Discutida.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

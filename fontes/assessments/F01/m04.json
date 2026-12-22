@@ -303,6 +303,186 @@
           "neutralityChecked": true,
           "sequence": 9,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que dizer onde a filosofia nasceu não é só um dado histórico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "depende do que se conta como filosofia"
+            },
+            {
+              "id": "b",
+              "text": "porque a história não pode datar nada"
+            },
+            {
+              "id": "c",
+              "text": "porque não há nenhum texto antigo conservado"
+            },
+            {
+              "id": "d",
+              "text": "porque ninguém sabe onde ficava a Grécia"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Depende de critério.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u01.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que faz Diógenes nos parágrafos 6 a 11 depois de recusar origem estrangeira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "abandona o assunto da filosofia"
+            },
+            {
+              "id": "b",
+              "text": "apaga toda menção que se fazia a povos que não eram gregos"
+            },
+            {
+              "id": "c",
+              "text": "prova que os gregos nada aprenderam"
+            },
+            {
+              "id": "d",
+              "text": "descreve doutrinas atribuídas a outros povos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Mesmo discordando.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u01.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o problema de definir filosofia só pelos temas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "pode incluir qualquer visão de mundo sem exame"
+            },
+            {
+              "id": "b",
+              "text": "depende da língua grega do nome"
+            },
+            {
+              "id": "c",
+              "text": "exclui todo texto que trate de ética"
+            },
+            {
+              "id": "d",
+              "text": "torna impossível falar de justiça"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Risco oposto.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u01.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O critério do método é adotado no curso como:",
+          "options": [
+            {
+              "id": "a",
+              "text": "hipótese de trabalho, sujeita a revisão"
+            },
+            {
+              "id": "b",
+              "text": "regra das universidades europeias"
+            },
+            {
+              "id": "c",
+              "text": "dogma que dispensa olhar os textos de cada tradição"
+            },
+            {
+              "id": "d",
+              "text": "fato histórico já comprovado"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Hipótese.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u01.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o critério pelo método pede olhar os textos antes de decidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não se sabe de antemão qual tradição argumenta"
+            },
+            {
+              "id": "b",
+              "text": "porque só os textos gregos antigos contêm argumentos"
+            },
+            {
+              "id": "c",
+              "text": "porque nenhum texto argumenta de fato"
+            },
+            {
+              "id": "d",
+              "text": "porque o método é uma instituição"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Não supor de antemão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -543,6 +723,186 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como a unidade lê o dito sobre aprender e pensar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "equilibra receber a tradição e examiná-la"
+            },
+            {
+              "id": "b",
+              "text": "trata aprender e pensar como a mesma coisa"
+            },
+            {
+              "id": "c",
+              "text": "manda aprender sem examinar coisa alguma"
+            },
+            {
+              "id": "d",
+              "text": "manda pensar sem nunca estudar os antigos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "2.15.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa *shu* em 15.24?",
+          "options": [
+            {
+              "id": "a",
+              "text": "buscar o próprio proveito sem medida"
+            },
+            {
+              "id": "b",
+              "text": "não impor ao outro o que não quer para si"
+            },
+            {
+              "id": "c",
+              "text": "repetir os ritos sem pensar neles"
+            },
+            {
+              "id": "d",
+              "text": "obedecer ao governante em qualquer caso, sem perguntar por quê"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Reciprocidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que comparar 2.17 com a *Apologia* exige cautela?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nenhuma fala de saber ou ignorar"
+            },
+            {
+              "id": "b",
+              "text": "os contextos das duas passagens diferem"
+            },
+            {
+              "id": "c",
+              "text": "porque 2.17 trata só de medicina"
+            },
+            {
+              "id": "d",
+              "text": "porque Sócrates leu os *Analectos*"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Ajuda, com limites.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u02.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que as leituras do diálogo dos peixes mostram?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que Huizi venceu sem discussão"
+            },
+            {
+              "id": "b",
+              "text": "que o diálogo não tem argumento"
+            },
+            {
+              "id": "c",
+              "text": "que há uma única leitura possível"
+            },
+            {
+              "id": "d",
+              "text": "que o texto admite interpretações distintas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Várias leituras.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u02.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que o capítulo 2 do *Zhuangzi* diz sobre *shi* e *fei*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dependem da posição de quem julga"
+            },
+            {
+              "id": "b",
+              "text": "são nomes de animais do rio"
+            },
+            {
+              "id": "c",
+              "text": "não existem em chinês clássico"
+            },
+            {
+              "id": "d",
+              "text": "são verdades fixas que valem do mesmo modo para todos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Perspectivas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -782,6 +1142,150 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Quantos meios de conhecimento o *Nyāya-sūtra* apresenta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dois, percepção e inferência"
+            },
+            {
+              "id": "b",
+              "text": "um só, a percepção dos sentidos"
+            },
+            {
+              "id": "c",
+              "text": "quatro, incluindo o testemunho"
+            },
+            {
+              "id": "d",
+              "text": "sete, um para cada escola"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Pramāṇa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Uddālaka quer que o filho entenda com o sal na água?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sal é um deus escondido na casa"
+            },
+            {
+              "id": "b",
+              "text": "a água se transforma em sal ao ferver"
+            },
+            {
+              "id": "c",
+              "text": "algo que não se vê pode estar presente"
+            },
+            {
+              "id": "d",
+              "text": "o que não se vê simplesmente não existe"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "6.13.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u03.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a análise do Nyāya tem em comum com os tratados gregos de lógica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a recusa de qualquer debate público"
+            },
+            {
+              "id": "b",
+              "text": "o uso de um mito sobre a origem"
+            },
+            {
+              "id": "c",
+              "text": "a análise sistemática dos modos de conhecer"
+            },
+            {
+              "id": "d",
+              "text": "a narrativa de um diálogo entre pai e filho"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Dois modos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u03.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a fórmula *tat tvam asi* é controversa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não se refere a coisa alguma"
+            },
+            {
+              "id": "b",
+              "text": "as escolas a interpretam de modos diferentes"
+            },
+            {
+              "id": "c",
+              "text": "o texto está em grego e foi perdido"
+            },
+            {
+              "id": "d",
+              "text": "ninguém nunca a citou em comentário"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Disputa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1055,6 +1559,150 @@
           "neutralityChecked": true,
           "sequence": 8,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m04.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Hountondji chama de etnofilosofia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o estudo dos sábios por entrevistas"
+            },
+            {
+              "id": "b",
+              "text": "a tradução de textos gregos"
+            },
+            {
+              "id": "c",
+              "text": "a atribuição de visão coletiva implícita"
+            },
+            {
+              "id": "d",
+              "text": "a discussão escrita entre filósofos identificáveis"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Alvo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c02"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u04.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue o sábio filósofo do popular, em Oruka?",
+          "options": [
+            {
+              "id": "a",
+              "text": "segue sempre o consenso da aldeia"
+            },
+            {
+              "id": "b",
+              "text": "conhece mais provérbios que os outros"
+            },
+            {
+              "id": "c",
+              "text": "examina criticamente as crenças"
+            },
+            {
+              "id": "d",
+              "text": "recusa toda crença herdada sem razão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Julga pela razão.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u04.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que crítica metodológica se faz à filosofia da sagacidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não há sábios em lugar nenhum"
+            },
+            {
+              "id": "b",
+              "text": "a distinção é sempre nítida"
+            },
+            {
+              "id": "c",
+              "text": "o pesquisador influencia o que aparece"
+            },
+            {
+              "id": "d",
+              "text": "as entrevistas de que se fala nunca chegaram a ser feitas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Seleção e condução.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m04.u04.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que Hountondji e Oruka convergem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "em só aceitar textos antigos europeus"
+            },
+            {
+              "id": "b",
+              "text": "em recusar toda filosofia africana"
+            },
+            {
+              "id": "c",
+              "text": "em considerar a oralidade sem valor"
+            },
+            {
+              "id": "d",
+              "text": "no critério de exame crítico e razões"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Critério do método.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

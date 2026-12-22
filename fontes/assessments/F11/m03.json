@@ -272,6 +272,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o ponto mais difícil do princípio do dano?",
+          "options": [
+            {
+              "id": "a",
+              "text": "decidir se existem leis"
+            },
+            {
+              "id": "b",
+              "text": "decidir se Mill escreveu o livro"
+            },
+            {
+              "id": "c",
+              "text": "decidir o que conta como dano"
+            },
+            {
+              "id": "d",
+              "text": "decidir quem é adulto em Roma"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Definir dano.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -489,7 +525,7 @@
             },
             {
               "id": "c",
-              "text": "à razão de cada revolucionário sozinho"
+              "text": "à razão de cada revolucionário, exercida sozinha e do zero"
             },
             {
               "id": "d",
@@ -544,6 +580,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a reforma é preferida à destruição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nenhuma instituição pode mudar sem deixar de existir"
+            },
+            {
+              "id": "b",
+              "text": "as instituições guardam saber acumulado"
+            },
+            {
+              "id": "c",
+              "text": "porque o indivíduo sabe mais que todos"
+            },
+            {
+              "id": "d",
+              "text": "porque revoluções são sempre justas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Prudência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -818,6 +890,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que disputa há sobre a justiça em Marx?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se há classes em algum lugar"
+            },
+            {
+              "id": "b",
+              "text": "se o capitalismo existiu"
+            },
+            {
+              "id": "c",
+              "text": "se ele tem uma teoria normativa"
+            },
+            {
+              "id": "d",
+              "text": "se ele chegou de fato a escrever o Manifesto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Interpretações.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1090,6 +1198,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m03.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dúvida se levanta sobre a não dominação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se as leis podem interferir"
+            },
+            {
+              "id": "b",
+              "text": "se difere da liberdade negativa bem entendida"
+            },
+            {
+              "id": "c",
+              "text": "se Pettit leu Aristóteles"
+            },
+            {
+              "id": "d",
+              "text": "se o senhor bondoso existiu de fato"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Distinção contestada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

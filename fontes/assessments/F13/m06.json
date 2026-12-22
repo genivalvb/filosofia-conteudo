@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a crítica coletiva ajuda a objetividade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "expõe pressupostos a exame"
+            },
+            {
+              "id": "b",
+              "text": "faz do consenso a verdade"
+            },
+            {
+              "id": "c",
+              "text": "elimina qualquer valor da ciência"
+            },
+            {
+              "id": "d",
+              "text": "torna desnecessários os dados"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Longino.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -455,7 +491,7 @@
             },
             {
               "id": "d",
-              "text": "aceitá-los sem hesitar"
+              "text": "aceitá-los sem hesitar e sem exame"
             }
           ],
           "answerKey": [
@@ -506,6 +542,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ponto a comparação entre épocas pede?",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusa de toda comparação"
+            },
+            {
+              "id": "b",
+              "text": "superioridade de uma tradição"
+            },
+            {
+              "id": "c",
+              "text": "identidade entre Ibn al-Haytham e Popper"
+            },
+            {
+              "id": "d",
+              "text": "prudência nas exigências de prova"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Cautela.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -702,7 +774,7 @@
             },
             {
               "id": "b",
-              "text": "primária, textos antigos chineses originais"
+              "text": "primária, com textos antigos chineses no original"
             },
             {
               "id": "c",
@@ -761,6 +833,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m06.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que separar fato e explicação na questão de Needham?",
+          "options": [
+            {
+              "id": "a",
+              "text": "para eliminar todo dado histórico"
+            },
+            {
+              "id": "b",
+              "text": "para não tomar a pergunta como já respondida"
+            },
+            {
+              "id": "c",
+              "text": "para provar a superioridade europeia"
+            },
+            {
+              "id": "d",
+              "text": "para recusar qualquer hipótese"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

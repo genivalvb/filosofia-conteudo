@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que as duas leituras de Hume disputam?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se é ceticismo ou descrição naturalista"
+            },
+            {
+              "id": "b",
+              "text": "se há relações de ideias"
+            },
+            {
+              "id": "c",
+              "text": "se Hume escreveu a *Investigação*"
+            },
+            {
+              "id": "d",
+              "text": "se o pão nutre ou não as pessoas"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Disputa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -506,6 +542,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a regra de Reichenbach é instrumental?",
+          "options": [
+            {
+              "id": "a",
+              "text": "torna a indução dedutiva"
+            },
+            {
+              "id": "b",
+              "text": "prova que a natureza é uniforme"
+            },
+            {
+              "id": "c",
+              "text": "serve ao fim de achar a verdade, se possível"
+            },
+            {
+              "id": "d",
+              "text": "dispensa qualquer observação"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Vindicação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

@@ -272,6 +272,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m01.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta a função única de cada parte levanta para a liberdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a razão pode governar o ânimo"
+            },
+            {
+              "id": "b",
+              "text": "que espaço resta para escolher o próprio lugar"
+            },
+            {
+              "id": "c",
+              "text": "se há três partes ou quatro na alma humana, como se conta"
+            },
+            {
+              "id": "d",
+              "text": "se a cidade tem um nome em grego antigo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Liberdade × função.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -545,6 +581,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tensão há entre a escravidão natural e a tese sobre o homem político?",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova que os escravos governavam a cidade"
+            },
+            {
+              "id": "b",
+              "text": "mostra que Aristóteles não tratou de cidades"
+            },
+            {
+              "id": "c",
+              "text": "torna a cidade inútil para todos os homens"
+            },
+            {
+              "id": "d",
+              "text": "nega a alguns a participação que define o humano"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Exclusão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -817,6 +889,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m01.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a cidade terrena pode ser usada pelos peregrinos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque é a própria cidade de Deus, já realizada em sua forma"
+            },
+            {
+              "id": "b",
+              "text": "porque ela não busca paz alguma"
+            },
+            {
+              "id": "c",
+              "text": "oferece uma paz imperfeita útil a todos"
+            },
+            {
+              "id": "d",
+              "text": "porque nada tem de amor de si nela"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Uso, não fim.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

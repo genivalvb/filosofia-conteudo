@@ -225,7 +225,7 @@
           "options": [
             {
               "id": "a",
-              "text": "se os microscópios existem de fato"
+              "text": "se os microscópios de que se fala existem de fato"
             },
             {
               "id": "b",
@@ -252,6 +252,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de inferência é o argumento do milagre?",
+          "options": [
+            {
+              "id": "a",
+              "text": "analogia entre máquina e mundo"
+            },
+            {
+              "id": "b",
+              "text": "indução por simples enumeração"
+            },
+            {
+              "id": "c",
+              "text": "dedução a partir de axiomas"
+            },
+            {
+              "id": "d",
+              "text": "inferência à melhor explicação"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Putnam.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -507,6 +543,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m05.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que domínio resiste ao critério de Hacking?",
+          "options": [
+            {
+              "id": "a",
+              "text": "aquele que tem elétrons"
+            },
+            {
+              "id": "b",
+              "text": "aquele em que há teoria"
+            },
+            {
+              "id": "c",
+              "text": "aquele em que não se intervém"
+            },
+            {
+              "id": "d",
+              "text": "aquele com instrumentos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cosmologia.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

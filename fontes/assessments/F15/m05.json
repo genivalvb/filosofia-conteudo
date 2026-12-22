@@ -284,6 +284,42 @@
           "neutralityChecked": false,
           "sequence": 9,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que se evita ao registrar fontes antes de escrever?",
+          "options": [
+            {
+              "id": "a",
+              "text": "considerar objeções"
+            },
+            {
+              "id": "b",
+              "text": "citar de memória e inventar referências"
+            },
+            {
+              "id": "c",
+              "text": "ler o autor na própria língua"
+            },
+            {
+              "id": "d",
+              "text": "ter qualquer plano de trabalho"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -567,6 +603,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f15.m05.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem a leitura de outra pessoa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "recomendada, sem obrigar a mudar a tese"
+            },
+            {
+              "id": "b",
+              "text": "obrigatória e decide a nota final"
+            },
+            {
+              "id": "c",
+              "text": "proibida por afetar o autor"
+            },
+            {
+              "id": "d",
+              "text": "substitui a autoavaliação"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Recomendação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
           "reviewStatus": "IN_REVIEW"
         }
       ]

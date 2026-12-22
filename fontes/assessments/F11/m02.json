@@ -272,6 +272,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta a fuga do mal maior levanta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se o pacto foi escrito em latim"
+            },
+            {
+              "id": "b",
+              "text": "se há guerra entre nações vizinhas"
+            },
+            {
+              "id": "c",
+              "text": "se o soberano absoluto é risco menor"
+            },
+            {
+              "id": "d",
+              "text": "se os homens são de fato iguais em força e em astúcia"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Comparar riscos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -521,7 +557,7 @@
             },
             {
               "id": "b",
-              "text": "o povo sempre quer mudar de governo"
+              "text": "o povo sempre quer mudar de governo, qualquer que ele seja"
             },
             {
               "id": "c",
@@ -544,6 +580,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dificuldade há no limite de deixar o suficiente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "recursos escassos impedem cumpri-lo"
+            },
+            {
+              "id": "b",
+              "text": "a propriedade não precisa de título"
+            },
+            {
+              "id": "c",
+              "text": "ninguém mistura trabalho a coisa alguma"
+            },
+            {
+              "id": "d",
+              "text": "o desperdício é sempre permitido"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Limite em escassez.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -818,6 +890,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que obedecer à lei pode ser liberdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é obedecer à vontade geral de que se participa"
+            },
+            {
+              "id": "b",
+              "text": "porque o soberano é um rei estrangeiro"
+            },
+            {
+              "id": "c",
+              "text": "porque a lei não obriga ninguém a nada"
+            },
+            {
+              "id": "d",
+              "text": "porque quem obedece deixa de pensar"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Autonomia.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1090,6 +1198,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m02.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que mostra o exemplo do casamento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que o casamento nunca foi contratual"
+            },
+            {
+              "id": "b",
+              "text": "que todo contrato é sempre livre"
+            },
+            {
+              "id": "c",
+              "text": "que o Estado não regula contratos"
+            },
+            {
+              "id": "d",
+              "text": "um contrato pode instituir sujeição"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Contrato e dominação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

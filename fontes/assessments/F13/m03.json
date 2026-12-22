@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que os críticos temiam na leitura de Kuhn?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que houvesse só um paradigma"
+            },
+            {
+              "id": "b",
+              "text": "que a escolha virasse questão de multidão"
+            },
+            {
+              "id": "c",
+              "text": "que a ciência virasse matemática"
+            },
+            {
+              "id": "d",
+              "text": "que as anomalias sumissem"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Lakatos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -507,6 +543,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Feyerabend usa para pôr em dúvida as regras?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma dedução a priori"
+            },
+            {
+              "id": "b",
+              "text": "a certeza do núcleo duro"
+            },
+            {
+              "id": "c",
+              "text": "o voto de cientistas"
+            },
+            {
+              "id": "d",
+              "text": "casos históricos em que foram violadas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "História.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -760,6 +832,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m03.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o estudo histórico importa a essa epistemologia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a experiência imediata basta"
+            },
+            {
+              "id": "b",
+              "text": "porque a história das ciências substitui a própria ciência"
+            },
+            {
+              "id": "c",
+              "text": "porque os conceitos nunca mudam"
+            },
+            {
+              "id": "d",
+              "text": "conceitos se formam e se corrigem no tempo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Método.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

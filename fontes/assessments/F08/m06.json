@@ -880,6 +880,42 @@
           "neutralityChecked": false,
           "sequence": 7,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f08.m06.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de inferência prova pela ausência?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a por identidade entre árvore e śiṃśapā"
+            },
+            {
+              "id": "b",
+              "text": "a por testemunho de um mestre"
+            },
+            {
+              "id": "c",
+              "text": "a por não apreensão de algo que seria apreendido"
+            },
+            {
+              "id": "d",
+              "text": "a por causalidade entre fumaça e fogo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A inferência negativa.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

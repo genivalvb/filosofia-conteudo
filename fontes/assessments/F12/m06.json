@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a mesma exigência de razões pede às defesas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "apenas fé sem exame"
+            },
+            {
+              "id": "b",
+              "text": "argumentos, não só autoridade"
+            },
+            {
+              "id": "c",
+              "text": "insulto a quem discorda"
+            },
+            {
+              "id": "d",
+              "text": "silêncio sobre o tema"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Simetria.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -506,6 +542,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que condições James põe à vontade de crer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma prova já concluída"
+            },
+            {
+              "id": "b",
+              "text": "a ordem de um governante"
+            },
+            {
+              "id": "c",
+              "text": "qualquer opinião que console quem resolve adotá-la"
+            },
+            {
+              "id": "d",
+              "text": "opção viva, forçada e momentosa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Limites.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -761,6 +833,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m06.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual falha se evita ao não misturar origem e verdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a petição de princípio"
+            },
+            {
+              "id": "b",
+              "text": "o círculo cartesiano"
+            },
+            {
+              "id": "c",
+              "text": "a falácia genética"
+            },
+            {
+              "id": "d",
+              "text": "o falso dilema"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Separar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

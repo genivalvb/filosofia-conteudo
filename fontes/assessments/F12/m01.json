@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual pergunta a distinção das duas ordens levanta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a razão conhece alguma coisa"
+            },
+            {
+              "id": "b",
+              "text": "se Tomás escreveu a *Suma contra os gentios*"
+            },
+            {
+              "id": "c",
+              "text": "se a lei religiosa fala de filosofia"
+            },
+            {
+              "id": "d",
+              "text": "quem decide o que excede a razão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O limite é disputado.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -451,7 +487,7 @@
             },
             {
               "id": "c",
-              "text": "os sentimentos do indivíduo"
+              "text": "os sentimentos que o indivíduo tem na solidão"
             },
             {
               "id": "d",
@@ -506,6 +542,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que uma definição estreita atrapalha o estudo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "exclui práticas que chamamos religiosas"
+            },
+            {
+              "id": "b",
+              "text": "torna impossível qualquer pergunta"
+            },
+            {
+              "id": "c",
+              "text": "dispensa descrever os ritos"
+            },
+            {
+              "id": "d",
+              "text": "inclui toda atividade humana possível, sem recorte algum"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Recorte.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

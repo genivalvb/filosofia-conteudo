@@ -239,6 +239,150 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a finalidade da primeira camada de leitura?",
+          "options": [
+            {
+              "id": "a",
+              "text": "traduzir cada termo técnico"
+            },
+            {
+              "id": "b",
+              "text": "saber do que se trata e como se divide"
+            },
+            {
+              "id": "c",
+              "text": "julgar se os argumentos do texto de fato funcionam"
+            },
+            {
+              "id": "d",
+              "text": "decidir se o autor está certo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Reconhecimento.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que registrar o localizador nas anotações?",
+          "options": [
+            {
+              "id": "a",
+              "text": "permite voltar ao texto e conferir"
+            },
+            {
+              "id": "b",
+              "text": "substitui a leitura do texto"
+            },
+            {
+              "id": "c",
+              "text": "indica quem concorda com o autor"
+            },
+            {
+              "id": "d",
+              "text": "torna a citação mais longa e mais bonita de ler"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Conferência.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual erro a leitura em camadas procura evitar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "identificar a tese"
+            },
+            {
+              "id": "b",
+              "text": "reler o texto"
+            },
+            {
+              "id": "c",
+              "text": "perguntar pelo problema"
+            },
+            {
+              "id": "d",
+              "text": "discordar antes de entender"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Pular camadas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u01.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que se anota em *Eutífron* 10a por Stephanus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a data da aula em que se leu"
+            },
+            {
+              "id": "b",
+              "text": "página e letra de seção, independentes da edição"
+            },
+            {
+              "id": "c",
+              "text": "a opinião do tradutor"
+            },
+            {
+              "id": "d",
+              "text": "o número da edição em português"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sistema.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -557,6 +701,186 @@
           "neutralityChecked": true,
           "sequence": 9,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a pergunta central do dilema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quem é Eutífron, de quem é filho e por que processa o próprio pai"
+            },
+            {
+              "id": "b",
+              "text": "quantos deuses há em Atenas"
+            },
+            {
+              "id": "c",
+              "text": "é piedoso por ser amado ou amado por ser piedoso"
+            },
+            {
+              "id": "d",
+              "text": "se Sócrates foi culpado"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "10a.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u02.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para que serve a premissa implícita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "impor ao autor a tese do leitor"
+            },
+            {
+              "id": "b",
+              "text": "completar o passo que falta, se o autor aceitaria"
+            },
+            {
+              "id": "c",
+              "text": "encurtar a conclusão"
+            },
+            {
+              "id": "d",
+              "text": "trocar o assunto do texto"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Fidelidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u02.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a reconstrução não faz ainda?",
+          "options": [
+            {
+              "id": "a",
+              "text": "numerar premissas"
+            },
+            {
+              "id": "b",
+              "text": "identificar qual é a conclusão do trecho"
+            },
+            {
+              "id": "c",
+              "text": "avaliar se o argumento é bom"
+            },
+            {
+              "id": "d",
+              "text": "listar as razões"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Interpretação antes.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u02.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A generalização do dilema atinge sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "o número de personagens do diálogo"
+            },
+            {
+              "id": "b",
+              "text": "a existência de uma gramática própria na língua grega"
+            },
+            {
+              "id": "c",
+              "text": "a origem dos valores numa vontade ou não"
+            },
+            {
+              "id": "d",
+              "text": "a data do julgamento"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ética e religião.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u02.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que pede o princípio de caridade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o resumo mais curto"
+            },
+            {
+              "id": "b",
+              "text": "a concordância com o autor"
+            },
+            {
+              "id": "c",
+              "text": "a correção silenciosa dos erros"
+            },
+            {
+              "id": "d",
+              "text": "a leitura que torna o argumento mais forte e fiel"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Caridade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -803,6 +1127,150 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m03.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o fichamento separa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "citação, paráfrase e comentário"
+            },
+            {
+              "id": "b",
+              "text": "capítulo, página e linha"
+            },
+            {
+              "id": "c",
+              "text": "autor, editora e preço"
+            },
+            {
+              "id": "d",
+              "text": "problema, data e lugar"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Três coisas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c12"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que conselho Sêneca dá na carta 2?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não se dispersar em muitos autores"
+            },
+            {
+              "id": "b",
+              "text": "evitar anotações"
+            },
+            {
+              "id": "c",
+              "text": "nunca reler um livro"
+            },
+            {
+              "id": "d",
+              "text": "ler tudo o que aparecer"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Quem está em toda parte.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u03.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que um bom resumo não traz opinião?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o autor não tem tese"
+            },
+            {
+              "id": "b",
+              "text": "porque resumo é citação literal"
+            },
+            {
+              "id": "c",
+              "text": "porque opinar é proibido no curso"
+            },
+            {
+              "id": "d",
+              "text": "deve poder ser conferido por quem leu o original"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Conferência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m03.u03.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que fazer quando não se tem certeza da fonte?",
+          "options": [
+            {
+              "id": "a",
+              "text": "inventar uma referência plausível"
+            },
+            {
+              "id": "b",
+              "text": "citar como se fosse sua"
+            },
+            {
+              "id": "c",
+              "text": "omitir que há dúvida"
+            },
+            {
+              "id": "d",
+              "text": "dizer que não se tem certeza"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Honestidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c15"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

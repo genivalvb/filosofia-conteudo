@@ -277,6 +277,186 @@
           "neutralityChecked": true,
           "sequence": 9,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u01.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Pela etimologia, por que o filósofo não é quem já tem a sabedoria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é quem a herda sem nenhum esforço"
+            },
+            {
+              "id": "b",
+              "text": "é quem a ama e a procura"
+            },
+            {
+              "id": "c",
+              "text": "é quem a vende a quem pode pagar"
+            },
+            {
+              "id": "d",
+              "text": "é quem a recusa por princípio"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Amigo da sabedoria.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u01.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ênfase se atribui a Platão no tema do espanto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o primeiro passo de uma ciência já pronta"
+            },
+            {
+              "id": "b",
+              "text": "um prazer estético sem perguntas"
+            },
+            {
+              "id": "c",
+              "text": "a certeza que encerra a investigação"
+            },
+            {
+              "id": "d",
+              "text": "o estado de quem cai num impasse"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A aporia.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u01.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que «o que torna justa uma punição?» não se resolve consultando a lei?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a pergunta não usa conceitos"
+            },
+            {
+              "id": "b",
+              "text": "porque as leis não podem ser lidas"
+            },
+            {
+              "id": "c",
+              "text": "porque nenhuma lei conhecida trata da punição de crime algum"
+            },
+            {
+              "id": "d",
+              "text": "a própria lei pode ser posta em questão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Pergunta conceitual.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u01.013",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a tese do espanto é tratada como tese, e não fato?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque Platão nunca escreveu uma só linha sobre o espanto"
+            },
+            {
+              "id": "b",
+              "text": "porque o espanto não pode ser descrito"
+            },
+            {
+              "id": "c",
+              "text": "porque Aristóteles a considerava falsa"
+            },
+            {
+              "id": "d",
+              "text": "outras tradições descrevem de outro modo o começo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Módulo 4.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 13,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u01.014",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ocorre quando se responde «justa é a pena prevista em lei»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a questão fica encerrada de vez"
+            },
+            {
+              "id": "b",
+              "text": "a lei passa a ser sempre justa"
+            },
+            {
+              "id": "c",
+              "text": "a filosofia deixa de ser necessária"
+            },
+            {
+              "id": "d",
+              "text": "um caso incômodo reabre a pergunta"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Resiste a respostas rápidas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 14,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -520,6 +700,150 @@
           "neutralityChecked": true,
           "sequence": 7,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que não se toma a *Apologia* como registro literal do julgamento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é uma comédia de Aristófanes sobre os juízes"
+            },
+            {
+              "id": "b",
+              "text": "foi composta por Aristóteles séculos depois"
+            },
+            {
+              "id": "c",
+              "text": "é obra de Platão, não transcrição do tribunal"
+            },
+            {
+              "id": "d",
+              "text": "foi escrita pelo próprio Sócrates depois de condenado"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Cuidado com as fontes.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c01"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que vantagem Sócrates conclui ter sobre os outros?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sabe mais que todos sobre as artes"
+            },
+            {
+              "id": "b",
+              "text": "conhece o que é justo sem perguntar"
+            },
+            {
+              "id": "c",
+              "text": "não presume saber o que não sabe"
+            },
+            {
+              "id": "d",
+              "text": "tem a sabedoria própria dos deuses"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "21d.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u02.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que consiste o exame socrático?",
+          "options": [
+            {
+              "id": "a",
+              "text": "impor ao interlocutor uma doutrina já pronta e acabada"
+            },
+            {
+              "id": "b",
+              "text": "mostrar, pelas respostas, que algo não se sustenta"
+            },
+            {
+              "id": "c",
+              "text": "recusar qualquer pergunta que não saiba"
+            },
+            {
+              "id": "d",
+              "text": "narrar mitos para persuadir a plateia"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Élenchos*.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c03"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u02.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Ao reconstruir um raciocínio em passos, o que se escreve primeiro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a biografia do autor"
+            },
+            {
+              "id": "b",
+              "text": "as objeções do adversário"
+            },
+            {
+              "id": "c",
+              "text": "a opinião própria"
+            },
+            {
+              "id": "d",
+              "text": "a conclusão"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Roteiro mínimo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -785,6 +1109,150 @@
           "neutralityChecked": true,
           "sequence": 8,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f01.m01.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que resposta Midgley dá à acusação de inutilidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar que haja problemas conceituais"
+            },
+            {
+              "id": "b",
+              "text": "manter os conceitos que sustentam a vida"
+            },
+            {
+              "id": "c",
+              "text": "produzir remédios melhores que a medicina"
+            },
+            {
+              "id": "d",
+              "text": "substituir as ciências nas pontes"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Os canos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u03.010",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Onde Russell situa em grande parte o valor da filosofia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "na própria incerteza que ela deixa"
+            },
+            {
+              "id": "b",
+              "text": "nas respostas certas que ela entrega"
+            },
+            {
+              "id": "c",
+              "text": "na aceitação do senso comum"
+            },
+            {
+              "id": "d",
+              "text": "no dinheiro que ela pode render"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Liberta.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 10,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u03.011",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o fato de ninguém notar o trabalho conceitual não o torna inútil?",
+          "options": [
+            {
+              "id": "a",
+              "text": "só se percebe os canos quando falham"
+            },
+            {
+              "id": "b",
+              "text": "porque os conceitos não falham"
+            },
+            {
+              "id": "c",
+              "text": "porque a filosofia nunca se nota"
+            },
+            {
+              "id": "d",
+              "text": "porque tudo o que se nota é desnecessário"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Manutenção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 11,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f01.m01.u03.012",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta a *Resposta* antepõe à utilidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se há remédio que cure"
+            },
+            {
+              "id": "b",
+              "text": "quem é admitido a filosofar"
+            },
+            {
+              "id": "c",
+              "text": "se os antigos erraram"
+            },
+            {
+              "id": "d",
+              "text": "quanto custa à cidade sustentar um filósofo por ano"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Acesso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c06"
+          ],
+          "neutralityChecked": false,
+          "sequence": 12,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

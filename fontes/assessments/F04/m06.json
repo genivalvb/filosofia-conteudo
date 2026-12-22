@@ -238,6 +238,42 @@
           "neutralityChecked": false,
           "sequence": 7,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta a revolução copernicana pode deixar a um crítico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a Terra gira em torno do Sol de verdade"
+            },
+            {
+              "id": "b",
+              "text": "se Kant leu Hume em alguma língua"
+            },
+            {
+              "id": "c",
+              "text": "se o que pomos nas coisas diz algo delas em si"
+            },
+            {
+              "id": "d",
+              "text": "se a matemática existe como ciência"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o limite do fenômeno.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -690,6 +726,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m06.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o argumento transcendental tenta mostrar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que as percepções são sempre arbitrárias"
+            },
+            {
+              "id": "b",
+              "text": "sem causalidade não haveria sucessão objetiva"
+            },
+            {
+              "id": "c",
+              "text": "que Hume negou todo conhecimento"
+            },
+            {
+              "id": "d",
+              "text": "que a causalidade se prova pela repetição"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Condição de possibilidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
           "reviewStatus": "IN_REVIEW"
         }
       ]

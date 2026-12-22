@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dúvida a diversidade de experiências levanta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se alguém já teve alguma delas"
+            },
+            {
+              "id": "b",
+              "text": "se James deu conferências"
+            },
+            {
+              "id": "c",
+              "text": "se apontam à mesma realidade"
+            },
+            {
+              "id": "d",
+              "text": "se Teresa escreveu moradas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Conflito de relatos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -507,6 +543,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Maimônides quer evitar ao negar atributos positivos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "compor a essência divina"
+            },
+            {
+              "id": "b",
+              "text": "negar que Deus exista de fato"
+            },
+            {
+              "id": "c",
+              "text": "atribuir ações a Deus em qualquer sentido"
+            },
+            {
+              "id": "d",
+              "text": "usar a língua hebraica"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Simplicidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -760,6 +832,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m04.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que custo a hipótese de Hick pode ter?",
+          "options": [
+            {
+              "id": "a",
+              "text": "negar que existam várias tradições religiosas no mundo"
+            },
+            {
+              "id": "b",
+              "text": "afirmar o exclusivismo cristão"
+            },
+            {
+              "id": "c",
+              "text": "reinterpretar o que os fiéis afirmam"
+            },
+            {
+              "id": "d",
+              "text": "recusar toda experiência religiosa"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Objeção.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

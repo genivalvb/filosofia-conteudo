@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que problema as leis probabilísticas trazem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "elas tornam dedutivo todo argumento"
+            },
+            {
+              "id": "b",
+              "text": "a alta probabilidade pode não bastar para explicar"
+            },
+            {
+              "id": "c",
+              "text": "elas nunca se aplicam a casos"
+            },
+            {
+              "id": "d",
+              "text": "elas não existem em ciência alguma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Estatística.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -507,6 +543,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a forma lógica não basta para confirmar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "verde e verdul têm a mesma forma"
+            },
+            {
+              "id": "b",
+              "text": "porque as hipóteses não têm forma"
+            },
+            {
+              "id": "c",
+              "text": "porque a lógica não se aplica à ciência"
+            },
+            {
+              "id": "d",
+              "text": "porque nunca há evidência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Forma × conteúdo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c09"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -737,7 +809,7 @@
             },
             {
               "id": "b",
-              "text": "o ponteiro é a causa da tempestade"
+              "text": "o ponteiro do barômetro é a causa da tempestade"
             },
             {
               "id": "c",
@@ -760,6 +832,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f13.m04.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que crítica recai sobre a definição de intervenção?",
+          "options": [
+            {
+              "id": "a",
+              "text": "usa noções causais para definir causa"
+            },
+            {
+              "id": "b",
+              "text": "recusa qualquer experimento"
+            },
+            {
+              "id": "c",
+              "text": "não usa nenhuma noção causal"
+            },
+            {
+              "id": "d",
+              "text": "nega que o barômetro caia"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Circularidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c10"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é o passo decisivo de Filão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o sofrimento extenso pesa como evidência"
+            },
+            {
+              "id": "b",
+              "text": "não há sofrimento nenhum no mundo"
+            },
+            {
+              "id": "c",
+              "text": "o mal é logicamente impossível de provar"
+            },
+            {
+              "id": "d",
+              "text": "todo mal produz um bem visível"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Evidência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -506,6 +542,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m03.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Ricœur vê limite na especulação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque toda teoria, sem exceção, é sempre falsa"
+            },
+            {
+              "id": "b",
+              "text": "porque não há mal a pensar"
+            },
+            {
+              "id": "c",
+              "text": "a teoria não responde ao mal sofrido"
+            },
+            {
+              "id": "d",
+              "text": "porque o mito é sempre verdadeiro"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Aporia prática.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

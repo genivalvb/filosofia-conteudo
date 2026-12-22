@@ -201,6 +201,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que Hountondji recusa na etnofilosofia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "atribuir a um povo uma filosofia unânime e implícita"
+            },
+            {
+              "id": "b",
+              "text": "comparar tradições diferentes por um problema"
+            },
+            {
+              "id": "c",
+              "text": "estudar as línguas africanas em qualquer pesquisa"
+            },
+            {
+              "id": "d",
+              "text": "admitir que africanos escrevam textos filosóficos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o alvo da crítica.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a unanimidade é suspeita para o autor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque toda concordância é falsa por princípio"
+            },
+            {
+              "id": "b",
+              "text": "porque nenhum povo tem qualquer crença comum"
+            },
+            {
+              "id": "c",
+              "text": "a filosofia supõe argumentação e divergência"
+            },
+            {
+              "id": "d",
+              "text": "porque só os europeus podem discordar entre si"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sem debate, não há filosofia.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeção se faz à ênfase na escrita?",
+          "options": [
+            {
+              "id": "a",
+              "text": "tradições orais podem conter reflexão crítica"
+            },
+            {
+              "id": "b",
+              "text": "a oralidade é sempre mais antiga que tudo"
+            },
+            {
+              "id": "c",
+              "text": "a escrita nunca foi usada na África"
+            },
+            {
+              "id": "d",
+              "text": "nenhum texto escrito tem argumentos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Ponto debatido.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -402,6 +510,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa descolonizar conceitos, em Wiredu?",
+          "options": [
+            {
+              "id": "a",
+              "text": "proibir o uso de línguas europeias"
+            },
+            {
+              "id": "b",
+              "text": "examinar noções herdadas a partir de outras línguas"
+            },
+            {
+              "id": "c",
+              "text": "recusar todo conceito que venha de fora"
+            },
+            {
+              "id": "d",
+              "text": "substituir argumentos por provérbios"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Exame, não recusa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que os universais importam para o diálogo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "permitem que a tradução e a crítica sejam possíveis"
+            },
+            {
+              "id": "b",
+              "text": "apagam toda diferença entre as culturas"
+            },
+            {
+              "id": "c",
+              "text": "dispensam conhecer a outra língua"
+            },
+            {
+              "id": "d",
+              "text": "provam que todos pensam o mesmo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Base comum.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta crítica o projeto recebe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se Wiredu escreveu sobre mente"
+            },
+            {
+              "id": "b",
+              "text": "se o akan é uma língua viva"
+            },
+            {
+              "id": "c",
+              "text": "se a língua determina os conceitos"
+            },
+            {
+              "id": "d",
+              "text": "se existem línguas na África"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Relativismo linguístico.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -604,6 +820,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m05.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A que Salazar Bondy liga a imitação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "à escolha individual dos filósofos"
+            },
+            {
+              "id": "b",
+              "text": "ao clima e à geografia do continente"
+            },
+            {
+              "id": "c",
+              "text": "à dependência social e econômica"
+            },
+            {
+              "id": "d",
+              "text": "à falta de inteligência dos povos"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Contexto.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a autenticidade pede, na tese?",
+          "options": [
+            {
+              "id": "a",
+              "text": "abandonar toda filosofia"
+            },
+            {
+              "id": "b",
+              "text": "copiar melhor os europeus"
+            },
+            {
+              "id": "c",
+              "text": "superar a dependência"
+            },
+            {
+              "id": "d",
+              "text": "falar apenas de si mesmo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Condição histórica.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeção atinge o critério de origem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nenhuma ideia tem origem conhecida"
+            },
+            {
+              "id": "b",
+              "text": "Zea concordou em tudo com ele"
+            },
+            {
+              "id": "c",
+              "text": "a dependência não existe em parte alguma"
+            },
+            {
+              "id": "d",
+              "text": "uma ideia vinda de fora pode ser apropriada"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Origem × autenticidade.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -806,6 +1130,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m05.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que significa «filosofia sem mais»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não admite nenhum argumento racional"
+            },
+            {
+              "id": "b",
+              "text": "é apenas o estudo de autores europeus"
+            },
+            {
+              "id": "c",
+              "text": "não deve tratar de problemas locais"
+            },
+            {
+              "id": "d",
+              "text": "não precisa de selo exótico para ser filosofia"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Zea.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual o ponto de partida do pensamento, para Zea?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os problemas da própria circunstância"
+            },
+            {
+              "id": "b",
+              "text": "a imitação dos clássicos"
+            },
+            {
+              "id": "c",
+              "text": "a recusa de qualquer história"
+            },
+            {
+              "id": "d",
+              "text": "um sistema universal pronto"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Circunstância.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Onde Zea e Salazar divergem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se a reflexão atual já é autêntica"
+            },
+            {
+              "id": "b",
+              "text": "se a América Latina existe"
+            },
+            {
+              "id": "c",
+              "text": "se há dependência alguma no mundo"
+            },
+            {
+              "id": "d",
+              "text": "se a filosofia usa conceitos"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Contraste.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1008,6 +1440,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m05.u05.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o exemplo do som ilustra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "experiência antes de sujeito e objeto"
+            },
+            {
+              "id": "b",
+              "text": "um juízo feito sobre a música ouvida"
+            },
+            {
+              "id": "c",
+              "text": "a separação entre ouvinte e som"
+            },
+            {
+              "id": "d",
+              "text": "uma inferência da causa ao efeito"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Unidade inicial.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u05.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como surgem pensamento e vontade, para Nishida?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são anteriores à experiência pura"
+            },
+            {
+              "id": "b",
+              "text": "quando a unidade se diferencia"
+            },
+            {
+              "id": "c",
+              "text": "não têm relação com a experiência"
+            },
+            {
+              "id": "d",
+              "text": "vêm de fora da experiência"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Diferenciação.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u05.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que dificuldade a descrição levanta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o zen proíbe toda palavra"
+            },
+            {
+              "id": "b",
+              "text": "descrever já parece distinguir"
+            },
+            {
+              "id": "c",
+              "text": "a experiência nunca é sentida"
+            },
+            {
+              "id": "d",
+              "text": "não há sons em parte alguma"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Paradoxo da descrição.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -1210,6 +1750,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f05.m05.u06.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que é a *metanoia* no texto?",
+          "options": [
+            {
+              "id": "a",
+              "text": "conversão diante do limite da razão"
+            },
+            {
+              "id": "b",
+              "text": "uma revolução política organizada"
+            },
+            {
+              "id": "c",
+              "text": "prova lógica de que a razão basta"
+            },
+            {
+              "id": "d",
+              "text": "a recusa de todo pensamento"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Tanabe.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u06.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que a crítica leva a razão a descobrir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que só a fé pode pensar"
+            },
+            {
+              "id": "b",
+              "text": "que a experiência é sempre pura"
+            },
+            {
+              "id": "c",
+              "text": "que é capaz de tudo provar"
+            },
+            {
+              "id": "d",
+              "text": "que não se garante a si mesma"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Limite.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f05.m05.u06.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o estatuto filosófico é discutido?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a conversão não se demonstra por argumento"
+            },
+            {
+              "id": "b",
+              "text": "foi escrito antes da guerra"
+            },
+            {
+              "id": "c",
+              "text": "o livro não trata de razão alguma"
+            },
+            {
+              "id": "d",
+              "text": "não há qualquer autocrítica nele"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Filosofia ou confissão.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

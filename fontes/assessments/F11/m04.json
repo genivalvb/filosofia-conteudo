@@ -212,7 +212,7 @@
             },
             {
               "id": "b",
-              "text": "para que ninguém saiba nada do mundo"
+              "text": "para que ninguém saiba coisa alguma sobre o mundo em que vive"
             },
             {
               "id": "c",
@@ -271,6 +271,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que crítica feminista atinge o sujeito do véu?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignora que existam liberdades básicas"
+            },
+            {
+              "id": "b",
+              "text": "recusa toda forma de desigualdade"
+            },
+            {
+              "id": "c",
+              "text": "não permite escolher princípios"
+            },
+            {
+              "id": "d",
+              "text": "ignora vínculos e relações de cuidado"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sujeito sem laços.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -545,6 +581,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o jogador ilustra?",
+          "options": [
+            {
+              "id": "a",
+              "text": "trocas voluntárias podem mudar o padrão"
+            },
+            {
+              "id": "b",
+              "text": "que ninguém paga por vontade própria"
+            },
+            {
+              "id": "c",
+              "text": "que o jogador é sempre injusto"
+            },
+            {
+              "id": "d",
+              "text": "que padrões se mantêm sem interferir"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Liberdade desfaz padrões.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -817,6 +889,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que somar preferências não basta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o voto é proibido"
+            },
+            {
+              "id": "b",
+              "text": "a legitimidade exige discussão dos afetados"
+            },
+            {
+              "id": "c",
+              "text": "porque preferências não existem em pessoa alguma que se conheça"
+            },
+            {
+              "id": "d",
+              "text": "porque a soma é matematicamente impossível"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Discussão.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -1091,6 +1199,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m04.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que duas leituras a tese sobre direitos permite?",
+          "options": [
+            {
+              "id": "a",
+              "text": "recusa de todos os direitos ou o fim de toda comunidade política"
+            },
+            {
+              "id": "b",
+              "text": "apologia do totalitarismo ou da guerra"
+            },
+            {
+              "id": "c",
+              "text": "crítica da literatura ou da arte"
+            },
+            {
+              "id": "d",
+              "text": "defesa do Estado-nação ou instituições além dele"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Debate.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

@@ -273,6 +273,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m06.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ponto se discute sobre a violência em Fanon?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se ela ocorreu na Argélia"
+            },
+            {
+              "id": "b",
+              "text": "se a justifica ou se a diagnostica"
+            },
+            {
+              "id": "c",
+              "text": "se o colonialismo existiu"
+            },
+            {
+              "id": "d",
+              "text": "se o livro é em francês"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Leitura.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -526,7 +562,7 @@
             },
             {
               "id": "c",
-              "text": "a categoria explica tudo sem exceção"
+              "text": "a categoria explica tudo o que acontece, sem exceção alguma"
             },
             {
               "id": "d",
@@ -545,6 +581,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m06.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a colonialidade sobrevive ao colonialismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nunca houve independência alguma"
+            },
+            {
+              "id": "b",
+              "text": "porque o eurocentrismo é uma religião"
+            },
+            {
+              "id": "c",
+              "text": "é um padrão de poder, não só o governo direto"
+            },
+            {
+              "id": "d",
+              "text": "porque só existe na literatura"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Distinção.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]
@@ -819,6 +891,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f11.m06.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que ênfase a resposta decolonial pode trazer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a origem de uma ideia não importa nunca"
+            },
+            {
+              "id": "b",
+              "text": "a Europa nunca influenciou a África"
+            },
+            {
+              "id": "c",
+              "text": "a democracia é sempre colonial"
+            },
+            {
+              "id": "d",
+              "text": "a herança colonial continua em estruturas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Resposta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

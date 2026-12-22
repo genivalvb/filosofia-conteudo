@@ -253,6 +253,42 @@
           "neutralityChecked": false,
           "sequence": 8,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a réplica de Anselmo restringe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o argumento ao ser que não se pode pensar maior"
+            },
+            {
+              "id": "b",
+              "text": "o argumento a todas as ilhas perfeitas"
+            },
+            {
+              "id": "c",
+              "text": "o direito de Gaunilo de objetar"
+            },
+            {
+              "id": "d",
+              "text": "a definição de existência para Kant"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Só esse caso.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -506,6 +542,42 @@
           ],
           "neutralityChecked": false,
           "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f12.m02.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que cada argumento pede que se examine?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a beleza da linguagem usada"
+            },
+            {
+              "id": "b",
+              "text": "a data da primeira publicação"
+            },
+            {
+              "id": "c",
+              "text": "só o nome do autor antigo"
+            },
+            {
+              "id": "d",
+              "text": "a premissa disputada de cada um"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Premissas.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
           "reviewStatus": "IN_REVIEW"
         }
       ]

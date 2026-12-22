@@ -238,6 +238,42 @@
           "neutralityChecked": false,
           "sequence": 7,
           "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f04.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que risco há em confundir o que o coração-mente sabe com inclinações?",
+          "options": [
+            {
+              "id": "a",
+              "text": "apagar a diferença entre Ming e Qing"
+            },
+            {
+              "id": "b",
+              "text": "tornar impossível qualquer ação moral na vida"
+            },
+            {
+              "id": "c",
+              "text": "negar que haja coração em quem estuda os textos"
+            },
+            {
+              "id": "d",
+              "text": "tomar um desejo pessoal por conhecimento do bem"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A objeção de críticos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
