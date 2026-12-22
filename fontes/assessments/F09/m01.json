@@ -200,6 +200,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m01.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a substância primeira é chamada primeira nas *Categorias*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nunca passa por nenhuma mudança"
+            },
+            {
+              "id": "b",
+              "text": "porque é a mais geral de todas as categorias que se podem dizer"
+            },
+            {
+              "id": "c",
+              "text": "porque é o primeiro nome que se aprende na infância"
+            },
+            {
+              "id": "d",
+              "text": "o resto é dito dela ou existe nela"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem ela nada mais existiria.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m01.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o indivíduo faz que a qualidade não faz?",
+          "options": [
+            {
+              "id": "a",
+              "text": "existe somente dentro de outro sujeito"
+            },
+            {
+              "id": "b",
+              "text": "muda de lugar sem que nada nele mude"
+            },
+            {
+              "id": "c",
+              "text": "é dito de muitos sujeitos como gênero e espécie"
+            },
+            {
+              "id": "d",
+              "text": "recebe contrários permanecendo o mesmo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ora pálido, ora corado.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m01.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que mudança a *Metafísica* VII introduz no problema?",
+          "options": [
+            {
+              "id": "a",
+              "text": "abandona a pergunta pela substância"
+            },
+            {
+              "id": "b",
+              "text": "troca o indivíduo pela brancura como substância"
+            },
+            {
+              "id": "c",
+              "text": "torna a matéria a única substância"
+            },
+            {
+              "id": "d",
+              "text": "dá papel central à forma"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O exame recomeça.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +509,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m01.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que se mostra ao compreender a fênix sem saber se existe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "essência e existência se distinguem ao menos no pensamento"
+            },
+            {
+              "id": "b",
+              "text": "que a existência é anterior à essência"
+            },
+            {
+              "id": "c",
+              "text": "que a fênix existe necessariamente por si mesma"
+            },
+            {
+              "id": "d",
+              "text": "que toda essência inclui a existência"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "É o exemplo da distinção.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m01.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a cadeia de possíveis pede um ser necessário?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o possível só existe em virtude de uma causa"
+            },
+            {
+              "id": "b",
+              "text": "porque o possível existe sempre por si mesmo"
+            },
+            {
+              "id": "c",
+              "text": "porque toda cadeia de causas é circular"
+            },
+            {
+              "id": "d",
+              "text": "porque o necessário é o último efeito"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O argumento vai do possível ao necessário.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m01.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se existir não é uma propriedade, como se reformula a tese?",
+          "options": [
+            {
+              "id": "a",
+              "text": "como propriedade que se soma a todas as outras"
+            },
+            {
+              "id": "b",
+              "text": "como uma parte da matéria do ente"
+            },
+            {
+              "id": "c",
+              "text": "como distinção entre conceituar e haver algo"
+            },
+            {
+              "id": "d",
+              "text": "como a mesma coisa que a essência de um triângulo"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "É o ponto de Kant.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +818,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m01.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que problema a frase sobre Pégaso levanta antes da análise?",
+          "options": [
+            {
+              "id": "a",
+              "text": "parece não ter nenhum significado"
+            },
+            {
+              "id": "b",
+              "text": "parece afirmar que Pégaso existe de verdade e voa pelo céu"
+            },
+            {
+              "id": "c",
+              "text": "parece ser uma tautologia sem conteúdo"
+            },
+            {
+              "id": "d",
+              "text": "parece falar de algo para negar que exista"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A análise o dissolve.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m01.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o critério de compromisso ontológico não decide sozinho?",
+          "options": [
+            {
+              "id": "a",
+              "text": "como parafrasear uma frase"
+            },
+            {
+              "id": "b",
+              "text": "qual teoria devemos aceitar"
+            },
+            {
+              "id": "c",
+              "text": "que uma teoria usa variáveis"
+            },
+            {
+              "id": "d",
+              "text": "a que uma teoria se compromete"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A escolha pede outras razões.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m01.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeção se faz à paráfrase?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ela é impossível em qualquer linguagem formal"
+            },
+            {
+              "id": "b",
+              "text": "ela nega que haja variáveis quantificadas"
+            },
+            {
+              "id": "c",
+              "text": "a escolha da paráfrase já decide o resultado"
+            },
+            {
+              "id": "d",
+              "text": "ela exige que Pégaso exista de fato"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A forma lógica não esgota.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

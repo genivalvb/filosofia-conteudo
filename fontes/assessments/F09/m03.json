@@ -200,6 +200,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m03.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que se vê nos casos isolados, segundo Hume?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um evento seguir outro, sem força que os ligue"
+            },
+            {
+              "id": "b",
+              "text": "a necessidade que os une de dentro"
+            },
+            {
+              "id": "c",
+              "text": "a força que passa visivelmente de um evento ao outro que o segue"
+            },
+            {
+              "id": "d",
+              "text": "o hábito que os dois eventos possuem"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A ligação não aparece.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Para Anscombe, causar é sobretudo:",
+          "options": [
+            {
+              "id": "a",
+              "text": "preceder no tempo"
+            },
+            {
+              "id": "b",
+              "text": "determinar sempre"
+            },
+            {
+              "id": "c",
+              "text": "repetir-se regularmente"
+            },
+            {
+              "id": "d",
+              "text": "derivar de"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Sem determinar.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeção se levanta à regularidade como causação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "toda causa é uma conexão visível"
+            },
+            {
+              "id": "b",
+              "text": "não há no mundo nenhuma sucessão que se repita com regularidade"
+            },
+            {
+              "id": "c",
+              "text": "há sucessões regulares sem relação causal"
+            },
+            {
+              "id": "d",
+              "text": "a regularidade prova a necessidade"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Dia e noite.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +509,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m03.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que distingue a série A da série B?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A é real e B é sempre contraditória"
+            },
+            {
+              "id": "b",
+              "text": "A mede o espaço e B mede o tempo"
+            },
+            {
+              "id": "c",
+              "text": "A trata passado, presente e futuro; B, antes e depois"
+            },
+            {
+              "id": "d",
+              "text": "A trata o antes e o depois; B, o presente apenas"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Duas ordenações.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a réplica «em tempos diferentes» não basta, segundo McTaggart?",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova que o tempo é real"
+            },
+            {
+              "id": "b",
+              "text": "dispensa a noção de evento"
+            },
+            {
+              "id": "c",
+              "text": "volta a usar a série A"
+            },
+            {
+              "id": "d",
+              "text": "nega que haja mudança"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O círculo reaparece.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual posição aceita B sem A?",
+          "options": [
+            {
+              "id": "a",
+              "text": "só o presente é real, e o antes e o depois não significam nada"
+            },
+            {
+              "id": "b",
+              "text": "o tempo é uma ilusão do sono"
+            },
+            {
+              "id": "c",
+              "text": "há mudança sem um presente privilegiado"
+            },
+            {
+              "id": "d",
+              "text": "a série B é contraditória"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Saída ao argumento.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +818,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m03.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que separa «mesmo homem» de «mesma pessoa» em Locke?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o nome, o sobrenome e a data de nascimento de cada indivíduo"
+            },
+            {
+              "id": "b",
+              "text": "o organismo e a consciência que se reconhece"
+            },
+            {
+              "id": "c",
+              "text": "o passado e o futuro de alguém"
+            },
+            {
+              "id": "d",
+              "text": "o corpo e a alma de Platão"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Critérios distintos.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como o caso do general ataca o critério da memória?",
+          "options": [
+            {
+              "id": "a",
+              "text": "prova que só o corpo importa sempre"
+            },
+            {
+              "id": "b",
+              "text": "mostra que ninguém tem lembrança alguma"
+            },
+            {
+              "id": "c",
+              "text": "mostra que a memória é infalível"
+            },
+            {
+              "id": "d",
+              "text": "leva a concluir identidade e diferença ao mesmo tempo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Transitividade violada.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a visão de Hume do feixe contesta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que haja percepções de qualquer tipo, por menores que sejam"
+            },
+            {
+              "id": "b",
+              "text": "que a semelhança una percepções"
+            },
+            {
+              "id": "c",
+              "text": "que se observe um eu simples por dentro"
+            },
+            {
+              "id": "d",
+              "text": "que a causalidade ligue ideias"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Só percepções.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -803,6 +1127,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m03.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que as duas réplicas não podem ser ambas eu?",
+          "options": [
+            {
+              "id": "a",
+              "text": "são distintas entre si"
+            },
+            {
+              "id": "b",
+              "text": "porque nenhuma tem memórias"
+            },
+            {
+              "id": "c",
+              "text": "porque o transportador falha sempre"
+            },
+            {
+              "id": "d",
+              "text": "porque o corpo original permanece"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A identidade é um-para-um.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a tese de Parfit torna secundário?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a identidade"
+            },
+            {
+              "id": "b",
+              "text": "a ligação causal de memórias"
+            },
+            {
+              "id": "c",
+              "text": "a continuidade psicológica"
+            },
+            {
+              "id": "d",
+              "text": "o que me importa na vida"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O que importa não é a identidade.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m03.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual intuição a resistência à tese quer preservar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que as réplicas sejam idênticas"
+            },
+            {
+              "id": "b",
+              "text": "que o corpo não tenha papel"
+            },
+            {
+              "id": "c",
+              "text": "que o futuro seja de qualquer um"
+            },
+            {
+              "id": "d",
+              "text": "que o futuro em jogo seja meu"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Propriedade do futuro.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

@@ -200,6 +200,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m04.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que significa a alma ser atualidade de um corpo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é a organização pela qual o corpo vive"
+            },
+            {
+              "id": "b",
+              "text": "é um resultado casual dos elementos"
+            },
+            {
+              "id": "c",
+              "text": "é uma porção de matéria mais fina"
+            },
+            {
+              "id": "d",
+              "text": "é um objeto muito pequeno escondido dentro do corpo vivo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Forma, não coisa.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a ordem das capacidades vitais indica?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as capacidades não têm nenhuma relação"
+            },
+            {
+              "id": "b",
+              "text": "o pensamento exclui a nutrição"
+            },
+            {
+              "id": "c",
+              "text": "só os vegetais percebem o mundo"
+            },
+            {
+              "id": "d",
+              "text": "as mais complexas pressupõem as anteriores"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Níveis organizados.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o intelecto é um ponto disputado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque a forma é sempre separável"
+            },
+            {
+              "id": "b",
+              "text": "porque Aristóteles nega o pensamento"
+            },
+            {
+              "id": "c",
+              "text": "não é claro se depende de um órgão"
+            },
+            {
+              "id": "d",
+              "text": "porque o intelecto é um órgão visível"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Intérpretes divergem.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +509,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m04.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que liga a concebibilidade à distinção real no argumento?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que se concebe está no cérebro"
+            },
+            {
+              "id": "b",
+              "text": "o que se concebe é sempre material"
+            },
+            {
+              "id": "c",
+              "text": "o que se concebe separado pode existir separado"
+            },
+            {
+              "id": "d",
+              "text": "o que se concebe separado é sempre falso e não pode existir"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "A premissa é a possibilidade.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como a proposta de Conway evita o problema da interação?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a recusa de qualquer movimento"
+            },
+            {
+              "id": "b",
+              "text": "um só tipo de substância em graus"
+            },
+            {
+              "id": "c",
+              "text": "a eliminação de todo o corpo"
+            },
+            {
+              "id": "d",
+              "text": "duas substâncias sem nenhum contato"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem lacuna.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Se concebível não implica possível, o que cai?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o passo da distinção"
+            },
+            {
+              "id": "b",
+              "text": "a própria noção de corpo"
+            },
+            {
+              "id": "c",
+              "text": "o conhecimento da extensão"
+            },
+            {
+              "id": "d",
+              "text": "a correspondência com Elisabeth"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "O argumento depende disso.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +818,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m04.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que um erro categorial faz?",
+          "options": [
+            {
+              "id": "a",
+              "text": "trata algo como coisa de tipo errado"
+            },
+            {
+              "id": "b",
+              "text": "nega que existam categorias"
+            },
+            {
+              "id": "c",
+              "text": "trata toda coisa como universal"
+            },
+            {
+              "id": "d",
+              "text": "confunde o passado com o futuro"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "A universidade é o exemplo.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a múltipla realização atinge a identidade mente-cérebro?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque o cérebro não realiza nada"
+            },
+            {
+              "id": "b",
+              "text": "o mesmo estado pode ter outra base física"
+            },
+            {
+              "id": "c",
+              "text": "porque só o cérebro humano pode ter dor"
+            },
+            {
+              "id": "d",
+              "text": "porque estados mentais não têm causas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Um para muitos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que caso-limite desafia o funcionalismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "um sistema que não faz nada e sente tudo"
+            },
+            {
+              "id": "b",
+              "text": "um sistema com o papel e sem experiência"
+            },
+            {
+              "id": "c",
+              "text": "um cérebro que nunca teve nenhum neurônio"
+            },
+            {
+              "id": "d",
+              "text": "uma pessoa sem corpo que não pensa"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "A consciência resta.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -804,6 +1128,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m04.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o morcego ilustra em Nagel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os morcegos têm a mesma experiência nossa"
+            },
+            {
+              "id": "b",
+              "text": "a ecolocalização prova que os morcegos não sentem absolutamente nada"
+            },
+            {
+              "id": "c",
+              "text": "o conhecimento objetivo do morcego é completo"
+            },
+            {
+              "id": "d",
+              "text": "há um ponto de vista que a descrição objetiva não dá"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O «como é ser».",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual é a estrutura do argumento de Mary?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não vê cores, logo não existem cores"
+            },
+            {
+              "id": "b",
+              "text": "sabe pouco do que é físico e, por isso, nada aprende ao ver a cor"
+            },
+            {
+              "id": "c",
+              "text": "vê o vermelho e, logo, esquece a física"
+            },
+            {
+              "id": "d",
+              "text": "sabe todo o físico, aprende algo novo, logo há mais"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "O passo final conclui contra o fisicalismo.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m04.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que alternativa mantém o fisicalismo diante de Mary?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mary nada aprende porque não há cor"
+            },
+            {
+              "id": "b",
+              "text": "conhece o mesmo fato de um novo modo"
+            },
+            {
+              "id": "c",
+              "text": "a experiência é um erro dos olhos"
+            },
+            {
+              "id": "d",
+              "text": "a ciência física é falsa em tudo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Modo novo, não fato novo.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

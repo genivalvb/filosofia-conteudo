@@ -200,6 +200,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m05.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a indeterminação não salva, por si só, a liberdade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque só há liberdade sem nenhuma causa"
+            },
+            {
+              "id": "b",
+              "text": "porque o acaso é sempre a mesma coisa que a escolha"
+            },
+            {
+              "id": "c",
+              "text": "o acaso também não dá controle ao agente"
+            },
+            {
+              "id": "d",
+              "text": "porque o determinismo é falso em toda parte"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O dilema.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que premissa o argumento da consequência usa sobre leis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "podemos mudar as leis quando queremos"
+            },
+            {
+              "id": "b",
+              "text": "as leis são escolhas do agente"
+            },
+            {
+              "id": "c",
+              "text": "não depende de nós quais são as leis"
+            },
+            {
+              "id": "d",
+              "text": "não existem leis da natureza"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Passado e leis fora do controle.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual noção o compatibilista pode reinterpretar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "as leis da física"
+            },
+            {
+              "id": "b",
+              "text": "o nome do argumento"
+            },
+            {
+              "id": "c",
+              "text": "poder agir de outro modo"
+            },
+            {
+              "id": "d",
+              "text": "o passado remoto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Sentido condicional.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +509,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m05.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "No caso de Black, por que Jones parece responsável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Black o força a escolher"
+            },
+            {
+              "id": "b",
+              "text": "decide e age por conta própria"
+            },
+            {
+              "id": "c",
+              "text": "poderia ter feito outra coisa sem obstáculo"
+            },
+            {
+              "id": "d",
+              "text": "não sabe o que está fazendo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem alternativa e ainda responsável.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que caracteriza a pessoa, para Frankfurt, em 1971?",
+          "options": [
+            {
+              "id": "a",
+              "text": "obedecer sempre às próprias inclinações"
+            },
+            {
+              "id": "b",
+              "text": "ter um corpo humano e uma linguagem"
+            },
+            {
+              "id": "c",
+              "text": "nunca ter desejos conflitantes"
+            },
+            {
+              "id": "d",
+              "text": "ter desejos sobre os próprios desejos"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Volições de segunda ordem.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que objeção ataca a fonte dos desejos superiores?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o viciado sempre quer o que quer"
+            },
+            {
+              "id": "b",
+              "text": "um desejo de segunda ordem pode ser imposto"
+            },
+            {
+              "id": "c",
+              "text": "não há desejos de segunda ordem em nenhuma pessoa que se conheça"
+            },
+            {
+              "id": "d",
+              "text": "Black nunca consegue prever nada"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Regressão possível.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +818,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m05.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o ressentimento revela sobre nossas relações?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não esperamos nada de ninguém"
+            },
+            {
+              "id": "b",
+              "text": "só agimos por cálculo de interesse"
+            },
+            {
+              "id": "c",
+              "text": "julgamos apenas os efeitos físicos"
+            },
+            {
+              "id": "d",
+              "text": "esperamos boa vontade dos outros"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Atitudes reativas.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que a desculpa difere da atitude objetiva?",
+          "options": [
+            {
+              "id": "a",
+              "text": "suspende o ressentimento por um ato, não a relação"
+            },
+            {
+              "id": "b",
+              "text": "trata a pessoa sempre como um paciente"
+            },
+            {
+              "id": "c",
+              "text": "abandona toda relação humana comum"
+            },
+            {
+              "id": "d",
+              "text": "condena a pessoa sem considerar intenção"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Alcance diverso.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que pergunta a resposta de Strawson pode deixar aberta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "se o determinismo foi provado"
+            },
+            {
+              "id": "b",
+              "text": "se as atitudes são justificadas, e não só inevitáveis"
+            },
+            {
+              "id": "c",
+              "text": "se há gratidão entre amigos"
+            },
+            {
+              "id": "d",
+              "text": "se o ressentimento de fato existe nas pessoas que o relatam"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Fato × justificação.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -804,6 +1128,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m05.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa não haver natureza dada ao humano?",
+          "options": [
+            {
+              "id": "a",
+              "text": "todos nascem com o mesmo destino"
+            },
+            {
+              "id": "b",
+              "text": "a essência fixa cada escolha"
+            },
+            {
+              "id": "c",
+              "text": "cada um se define pelo que faz"
+            },
+            {
+              "id": "d",
+              "text": "a liberdade é uma ilusão"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Existência precede.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Em que se apoia a análise de Sartre, além de negar o determinismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "numa falha medida na cadeia causal"
+            },
+            {
+              "id": "b",
+              "text": "em uma demonstração matemática"
+            },
+            {
+              "id": "c",
+              "text": "no modo como se assume a escolha"
+            },
+            {
+              "id": "d",
+              "text": "em uma prova de laboratório"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "O foco é existencial.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m05.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que limite se aponta à liberdade total?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a ausência de qualquer corpo que sirva de suporte à liberdade"
+            },
+            {
+              "id": "b",
+              "text": "o fato de todos terem má-fé"
+            },
+            {
+              "id": "c",
+              "text": "a falta de escolhas em tudo"
+            },
+            {
+              "id": "d",
+              "text": "situações que restringem as opções"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A facticidade pesa.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c14"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

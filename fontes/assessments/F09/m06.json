@@ -200,6 +200,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m06.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que o efeito não pode já estar na condição?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque nada depende de nada"
+            },
+            {
+              "id": "b",
+              "text": "porque o efeito é a condição"
+            },
+            {
+              "id": "c",
+              "text": "porque a condição nunca existe"
+            },
+            {
+              "id": "d",
+              "text": "se estivesse, não precisaria surgir"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Um dos casos do dilema.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a recusa de essências preserva, segundo a leitura contrária ao niilismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a existência própria e independente de cada coisa singular"
+            },
+            {
+              "id": "b",
+              "text": "uma substância última de tudo"
+            },
+            {
+              "id": "c",
+              "text": "a dependência observada entre as coisas"
+            },
+            {
+              "id": "d",
+              "text": "a causalidade sem condições"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Rejeita-se a essência.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que tipo de argumento é usado contra o adversário?",
+          "options": [
+            {
+              "id": "a",
+              "text": "citar um mestre de autoridade"
+            },
+            {
+              "id": "b",
+              "text": "reduzir cada opção a consequência que ele recusa"
+            },
+            {
+              "id": "c",
+              "text": "apelar à experiência mística"
+            },
+            {
+              "id": "d",
+              "text": "provar a tese a partir de axiomas próprios"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "*Prasaṅga*.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +509,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m06.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que ser vazio não é não existir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é existir sozinho e sem causas"
+            },
+            {
+              "id": "b",
+              "text": "é ser uma ilusão completa"
+            },
+            {
+              "id": "c",
+              "text": "é existir na dependência de condições"
+            },
+            {
+              "id": "d",
+              "text": "é ser o nada absoluto"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Vacuidade e originação.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Qual o papel da verdade convencional?",
+          "options": [
+            {
+              "id": "a",
+              "text": "substitui por completo a última"
+            },
+            {
+              "id": "b",
+              "text": "é o apoio para chegar à verdade última"
+            },
+            {
+              "id": "c",
+              "text": "é falsa e deve ser descartada de imediato"
+            },
+            {
+              "id": "d",
+              "text": "vale apenas para os não instruídos"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Sem ela não se chega.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Como a resposta vira a objeção do adversário?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a dependência entre as coisas torna tudo imóvel e sem mudança"
+            },
+            {
+              "id": "b",
+              "text": "o caminho não existe em sentido algum"
+            },
+            {
+              "id": "c",
+              "text": "a mudança prova essências eternas"
+            },
+            {
+              "id": "d",
+              "text": "com essências fixas é que não haveria mudança"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Inversão do ônus.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -603,6 +819,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m06.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que a imagem do vão do cubo sugere?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o que não é forma dá função ao que é"
+            },
+            {
+              "id": "b",
+              "text": "a roda não precisa de parte alguma para poder girar e rolar"
+            },
+            {
+              "id": "c",
+              "text": "o ser é sempre mais útil que o nada"
+            },
+            {
+              "id": "d",
+              "text": "o vazio não tem relação com o uso"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "*Wu* como condição.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que papel tem o *wu* em Wang Bi?",
+          "options": [
+            {
+              "id": "a",
+              "text": "uma negação lógica apenas"
+            },
+            {
+              "id": "b",
+              "text": "uma coisa entre as demais"
+            },
+            {
+              "id": "c",
+              "text": "o nome de um deus criador"
+            },
+            {
+              "id": "d",
+              "text": "base de que as coisas dependem"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Não é uma forma.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que as variantes do capítulo 40 importam?",
+          "options": [
+            {
+              "id": "a",
+              "text": "mostram que o texto transmitido não é único"
+            },
+            {
+              "id": "b",
+              "text": "porque apagam a distinção entre haver e não haver"
+            },
+            {
+              "id": "c",
+              "text": "porque provam que o livro é moderno"
+            },
+            {
+              "id": "d",
+              "text": "porque confirmam uma única autoria"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Há manuscritos.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -805,6 +1129,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m06.u04.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que ambas as tradições levam a sério?",
+          "options": [
+            {
+              "id": "a",
+              "text": "que há substâncias sem nenhuma causa que as tenha produzido"
+            },
+            {
+              "id": "b",
+              "text": "que nada depende de condições"
+            },
+            {
+              "id": "c",
+              "text": "que as palavras bastam para saber"
+            },
+            {
+              "id": "d",
+              "text": "que há dependência entre as coisas"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Ponto comum.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u04.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que sentido de «independência» vale nas *Categorias*?",
+          "options": [
+            {
+              "id": "a",
+              "text": "não depender de condições alguma"
+            },
+            {
+              "id": "b",
+              "text": "não existir em um sujeito"
+            },
+            {
+              "id": "c",
+              "text": "não poder sofrer mudança"
+            },
+            {
+              "id": "d",
+              "text": "não ter causa nem começo"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Critério próprio.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m06.u04.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que dizer que Nāgārjuna recusa a substância aristotélica é apressado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "os projetos e os sentidos de dependência diferem"
+            },
+            {
+              "id": "b",
+              "text": "porque ambos negam toda qualidade"
+            },
+            {
+              "id": "c",
+              "text": "porque as *Categorias* negam a dependência"
+            },
+            {
+              "id": "d",
+              "text": "porque ele leu Aristóteles e o aceitou"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Comparar exige precisar.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }

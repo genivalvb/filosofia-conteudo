@@ -200,6 +200,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m02.u01.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que está em jogo quando várias coisas são vermelhas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "qual delas é a mais bonita"
+            },
+            {
+              "id": "b",
+              "text": "o que há de comum entre elas"
+            },
+            {
+              "id": "c",
+              "text": "qual delas foi vista primeiro"
+            },
+            {
+              "id": "d",
+              "text": "se a cor é quente ou fria"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "É o problema dos universais.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u01.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que posição põe o geral apenas em conceitos da mente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "o realismo"
+            },
+            {
+              "id": "b",
+              "text": "o compatibilismo"
+            },
+            {
+              "id": "c",
+              "text": "o fisicalismo"
+            },
+            {
+              "id": "d",
+              "text": "o conceitualismo"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Entre nomes e coisas.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c08"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u01.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que Boécio avisa que não decide contra Platão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque afirma que só existem palavras"
+            },
+            {
+              "id": "b",
+              "text": "porque nunca chegou a ler nenhum dos textos escritos por Platão"
+            },
+            {
+              "id": "c",
+              "text": "porque considera o problema um erro de gramática"
+            },
+            {
+              "id": "d",
+              "text": "expõe uma solução por comentar um texto aristotélico"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A neutralidade é declarada.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -401,6 +509,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m02.u02.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que um universal real nos singulares seria problema, para Ockham?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque toda natureza é numericamente única e material"
+            },
+            {
+              "id": "b",
+              "text": "porque os conceitos não podem ser predicados"
+            },
+            {
+              "id": "c",
+              "text": "destruir um indivíduo destruiria o que há nos outros"
+            },
+            {
+              "id": "d",
+              "text": "porque a navalha proíbe qualquer conceito mental"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Ou múltiplo, ou uno destrutível.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c05"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u02.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que significa o universal ser um sinal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "é um termo mental predicável de muitos"
+            },
+            {
+              "id": "b",
+              "text": "é uma substância separada no céu"
+            },
+            {
+              "id": "c",
+              "text": "é uma palavra sem qualquer significado"
+            },
+            {
+              "id": "d",
+              "text": "é uma coisa presente inteira em cada indivíduo"
+            }
+          ],
+          "answerKey": [
+            "a"
+          ],
+          "explanationMarkdown": "Significa muitos.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u02.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "O que o conceitualismo precisa explicar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "por que há coisas singulares no mundo"
+            },
+            {
+              "id": "b",
+              "text": "por que os indivíduos não mudam de lugar"
+            },
+            {
+              "id": "c",
+              "text": "por que o conceito vale para estes e não para outros"
+            },
+            {
+              "id": "d",
+              "text": "por que a navalha é citada em latim"
+            }
+          ],
+          "answerKey": [
+            "c"
+          ],
+          "explanationMarkdown": "Falta a natureza comum.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     },
@@ -602,6 +818,114 @@
           "neutralityChecked": true,
           "sequence": 6,
           "reviewStatus": "APPROVED"
+        },
+        {
+          "id": "q.f09.m02.u03.007",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Por que a semelhança não elimina os universais, segundo Russell?",
+          "options": [
+            {
+              "id": "a",
+              "text": "porque as relações não podem ser pensadas"
+            },
+            {
+              "id": "b",
+              "text": "ela própria seria um universal a explicar"
+            },
+            {
+              "id": "c",
+              "text": "porque a brancura está só no olho do sujeito"
+            },
+            {
+              "id": "d",
+              "text": "porque a semelhança nunca existe entre as coisas"
+            }
+          ],
+          "answerKey": [
+            "b"
+          ],
+          "explanationMarkdown": "Regresso da semelhança.",
+          "dimensions": [
+            "INTERPRETATION"
+          ],
+          "competencyIds": [
+            "comp.c07"
+          ],
+          "neutralityChecked": false,
+          "sequence": 7,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u03.008",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "Que diferença há entre Russell e Armstrong sobre o não instanciado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ambos admitem sem reservas"
+            },
+            {
+              "id": "b",
+              "text": "ambos recusam qualquer universal"
+            },
+            {
+              "id": "c",
+              "text": "Armstrong admite; Russell recusa"
+            },
+            {
+              "id": "d",
+              "text": "Russell admite; Armstrong recusa"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "Imanente versus separado.",
+          "dimensions": [
+            "ARGUMENTATION"
+          ],
+          "competencyIds": [
+            "comp.c04"
+          ],
+          "neutralityChecked": false,
+          "sequence": 8,
+          "reviewStatus": "IN_REVIEW"
+        },
+        {
+          "id": "q.f09.m02.u03.009",
+          "type": "SINGLE_CHOICE",
+          "promptMarkdown": "A que Armstrong confia a lista dos universais?",
+          "options": [
+            {
+              "id": "a",
+              "text": "à teologia"
+            },
+            {
+              "id": "b",
+              "text": "à gramática"
+            },
+            {
+              "id": "c",
+              "text": "à intuição pura"
+            },
+            {
+              "id": "d",
+              "text": "à ciência"
+            }
+          ],
+          "answerKey": [
+            "d"
+          ],
+          "explanationMarkdown": "A lista não vem da língua.",
+          "dimensions": [
+            "CRITICAL_ANALYSIS"
+          ],
+          "competencyIds": [
+            "comp.c13"
+          ],
+          "neutralityChecked": false,
+          "sequence": 9,
+          "reviewStatus": "IN_REVIEW"
         }
       ]
     }
