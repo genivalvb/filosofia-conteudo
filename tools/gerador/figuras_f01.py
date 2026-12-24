@@ -7,6 +7,8 @@ from common import ROOT, dump
 FROM, TO = '1.0.0', '2.0.0'
 # Parecer e conferência da banca: reviews/FIGURAS_F01_philosophy-reviewer.md (2026-12-24).
 STATUS, NEUTRAL = 'APPROVED', True
+# Imagens de acervos: parecer em reviews/FIGURAS_F01_philosophy-reviewer.md.
+ACERVO_STATUS = 'APPROVED'
 
 def load(rel):
     with open(os.path.join(ROOT, rel), encoding='utf-8') as f:
@@ -39,6 +41,16 @@ FIGURES = [
         "Esquema com cinco povos (persas, caldeus, indianos, celtas, egípcios), a discordância de Diógenes e, embaixo, três outros nomes citados.",
         "Segundo o Prólogo (§§ 1–2), alguns autores atribuíam a origem da filosofia a povos não gregos:\n\n- os magos, entre os persas;\n- os caldeus, da Babilônia ou da Assíria;\n- os gimnosofistas, da Índia;\n- os druidas, entre celtas e gauleses;\n- os egípcios.\n\nO Prólogo cita ainda Mocos, fenício, Zálmoxis, trácio, e Atlas, líbio.\n\nDiógenes discorda (§§ 3–4): para ele, foram os gregos que começaram a filosofia, e o próprio nome «filosofia» recusaria tradução."),
 ]
+
+# ---------- imagens de museus e arquivos (registro de licença em reviews/licencas/)
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'figuras_f01_acervos.json'), encoding='utf-8') as f:
+    for x in json.load(f):
+        FIGURES.append((x['unit'], {"id": f"fig.f01.{x['unit'].replace('.', '')}.{x['slug']}", "sequence": 1,
+            "reviewStatus": ACERVO_STATUS, "kind": x['kind'], "file": f"media/F01/{x['file']}.webp",
+            "width": x['size'][0], "height": x['size'][1], "placement": {"section": "THEORY", "afterHeading": x['heading']},
+            "captionMarkdown": x['caption'], "altText": x['alt'], "contextNote": x['note'], "credit": x['credit'],
+            "source": {"page": x['page'], "checkedAt": "2026-12-24", "originalSha256": x['orig']},
+            "license": {"code": x['code'], "basis": x['basis'], "modifications": x['mods']}}))
 
 # ---------- narrativas
 def narrative(unit, slug, heading, kind, title, body, concepts, question, ref=None, note=None):

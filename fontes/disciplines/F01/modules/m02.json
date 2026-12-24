@@ -190,7 +190,41 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f01.m02u01.itcho",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "kind": "ARTWORK",
+            "file": "media/F01/itcho-cegos-e-elefante.webp",
+            "width": 816,
+            "height": 593,
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Por que um mapa"
+            },
+            "captionMarkdown": "Hanabusa Itchō (1652–1724), cegos examinando um elefante, em impressão japonesa de 1888.",
+            "altText": "Estampa colorida: várias pessoas cegas agarram partes diferentes de um elefante branco, como a tromba, as presas, a orelha, a cauda e o dorso.",
+            "contextNote": "A parábola é indiana e muito anterior; esta é uma versão japonesa, com traço humorístico. A cegueira funciona aqui como imagem do conhecimento parcial; isso não diz nada sobre a capacidade de pessoas cegas.",
+            "credit": {
+              "creator": "Hanabusa Itchō",
+              "title": "[Blind monks examining an elephant] (título atribuído pela biblioteca; em Itchō kyōgashū)",
+              "date": "impressão de 1888",
+              "institution": "Library of Congress",
+              "accession": "2004666374"
+            },
+            "source": {
+              "page": "https://www.loc.gov/item/2004666374/",
+              "checkedAt": "2026-12-24",
+              "originalSha256": "577f4fde349ffa5f84205a77086ad14287800920da56f366773359fdf651ebaf"
+            },
+            "license": {
+              "code": "PUBLIC_DOMAIN",
+              "basis": "Artista morto em 1724 e impressão de 1888, com o prazo da Lei 9.610/1998 encerrado; a Library of Congress informa não conhecer restrições à publicação nos Estados Unidos e ressalva que leis de outros países podem restringir o uso.",
+              "modifications": "Recorte das bordas e das escalas de cor da digitalização; conversão para WebP."
+            }
+          }
+        ],
         "narratives": [
           {
             "id": "narr.f01.m02u01.os-cegos-e-o-elefante",

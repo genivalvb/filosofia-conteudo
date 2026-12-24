@@ -26,3 +26,10 @@ Todos os itens resolvidos, sem defeito novo. Figuras e narrativas podem passar a
 Referências que passam a VERIFIED: `teeteto.174a`, `apologia.30e`, `politica.1259a`, `udana.6.4`,
 `lafontaine.fabulas.3-1`, `zhuangzi.cap17.ra`. `ref.upanisad.chandogya.6` continua PARTIAL: o trecho 6.14
 ("instruído e perspicaz" e o refrão) precisa ser conferido em texto aberto antes de VERIFIED.
+
+## Imagens de acervos (2026-12-24): APROVADO COM RESSALVAS
+
+Flammarion, David, Itchō e Zhou Dongqing. Correções obrigatórias aplicadas como o revisor redigiu (textos
+alternativos de Flammarion, David e Zhou; ressalvas de David e Itchō; justificativa da licença de Itchō); com elas,
+passam a APPROVED. Não aplicadas, por dependerem de fonte não aberta aqui: a legenda impressa sob a gravura de
+Flammarion (p. 163) e a tradução da caligrafia e a leitura do selo na pintura de Zhou.

@@ -425,7 +425,41 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f01.m04u02.zhou",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "kind": "ARTWORK",
+            "file": "media/F01/zhou-alegria-dos-peixes.webp",
+            "width": 1600,
+            "height": 872,
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Zhuangzi: perspectivas e a alegria dos peixes"
+            },
+            "captionMarkdown": "Zhou Dongqing, *A alegria dos peixes*, 1291 (trecho de um rolo). A pintura retoma o diálogo do *Zhuangzi* estudado nesta unidade.",
+            "altText": "Pintura a tinta sobre papel bege: um grande peixe, semelhante a uma carpa, curva o corpo entre plantas aquáticas; à direita há outro e o que parecem ser dois peixinhos quase invisíveis; à esquerda, caligrafia em preto e, no alto, um selo vermelho.",
+            "contextNote": "É uma leitura visual feita muitos séculos depois do texto, não uma ilustração da época de Zhuangzi.",
+            "credit": {
+              "creator": "Zhou Dongqing",
+              "title": "The Pleasures of Fishes",
+              "date": "1291",
+              "institution": "The Metropolitan Museum of Art",
+              "accession": "47.18.10"
+            },
+            "source": {
+              "page": "https://www.metmuseum.org/art/collection/search/40393",
+              "checkedAt": "2026-12-24",
+              "originalSha256": "01174628ec4232a53be5165311c60b79d17ee907ac8bb4fb4464ca44c48f2c53"
+            },
+            "license": {
+              "code": "CC0",
+              "basis": "The Met Open Access: obra marcada como de domínio público (isPublicDomain) na API do museu, com imagem liberada em CC0.",
+              "modifications": "Redução para 1600 px e conversão para WebP."
+            }
+          }
+        ],
         "narratives": [
           {
             "id": "narr.f01.m04u02.a-ra-do-poco",
