@@ -189,7 +189,32 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f01.m02u01.os-cegos-e-o-elefante",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Por que um mapa"
+            },
+            "kind": "PARABLE",
+            "title": "Os cegos e o elefante",
+            "bodyMarkdown": "Um rei mandou reunir pessoas cegas de nascença e apresentar-lhes um elefante, a cada uma por uma parte: a cabeça, a orelha, a presa, a tromba, o corpo, a pata, a cauda. Perguntadas sobre o que era um elefante, cada qual o comparou a uma coisa diferente, um pote, uma peneira, uma relha de arado, e todas passaram a brigar, certas de que só a sua resposta valia. No *Udāna*, o Buda conta a história para descrever andarilhos de outras escolas que disputavam sobre questões como se o mundo é eterno, cada um tomando um lado pelo todo.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f01.metafisica",
+              "concept.f01.epistemologia"
+            ],
+            "questionMarkdown": "Ao usar o mapa das áreas, o que se perderia se alguém tomasse uma área pelo todo?",
+            "neutralityChecked": true,
+            "referenceId": "ref.udana.6.4",
+            "attributionNote": "Recontado do Udāna 6.4. A cegueira é a imagem do texto antigo para um conhecimento parcial, não um juízo sobre pessoas cegas; no original, a parábola serve a uma polêmica contra outras escolas."
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m02.u02",
@@ -375,7 +400,56 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f01.m02u02.etapas-da-duvida",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F01/etapas-da-duvida.webp",
+            "width": 900,
+            "height": 750,
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um exemplo: a dúvida metódica de Descartes"
+            },
+            "captionMarkdown": "As etapas da dúvida na *Primeira Meditação*.",
+            "altText": "Três caixas em coluna, ligadas por setas para baixo: os sentidos enganam, o argumento do sonho e o Deus enganador ou gênio maligno.",
+            "longDescriptionMarkdown": "A dúvida avança em três etapas:\n\n1. Os sentidos às vezes enganam, por exemplo sobre coisas pequenas ou distantes.\n2. Argumento do sonho: não há sinais seguros que distingam vigília e sono.\n3. A hipótese de um Deus enganador e, por fim, a de um gênio maligno alcançam até verdades simples, como dois mais três são cinco.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "As etapas da dúvida na Primeira Meditação",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/gerar.js)."
+            }
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f01.m02u02.a-mensagem-de-voz",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um exemplo: a dúvida metódica de Descartes"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "A mensagem de voz",
+            "bodyMarkdown": "Chega ao seu telefone uma mensagem com a voz de um parente. Ele diz que está em apuros e pede dinheiro com urgência, de um número desconhecido. A voz é a dele, o jeito de falar também. Você sabe, porém, que hoje uma voz pode ser imitada. Antes de fazer qualquer coisa, pergunta a si mesmo: que parte do que ouvi ainda serve de prova? O que eu poderia verificar por outro caminho? E o que continua certo mesmo que tudo seja falso, por exemplo que estou ouvindo uma voz e me preocupando?",
+            "origin": "ORIGINAL",
+            "conceptIds": [
+              "concept.f01.duvida-metodica",
+              "concept.f01.experimento-mental"
+            ],
+            "questionMarkdown": "Em que essa dúvida se parece com a de Descartes e em que difere?",
+            "neutralityChecked": true
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m02.u03",
@@ -561,7 +635,32 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f01.m02u03.o-moleiro-o-filho-e-o-burro",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A pergunta de 1784"
+            },
+            "kind": "PARABLE",
+            "title": "O moleiro, o filho e o burro",
+            "bodyMarkdown": "Um moleiro e seu filho levam o burro para vender na feira. Para que chegue descansado, carregam-no suspenso, e riem deles. Põem o animal no chão e o filho monta: acham que o velho é que devia montar. O pai monta: censuram-no por deixar o menino a pé. Montam os dois: têm dó do burro. Descem ambos: zombam de quem gasta sapato para poupar o animal. Por fim o moleiro conclui que, digam o que disserem, fará o que lhe der na cabeça. E, diz o narrador, fez bem.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f01.menoridade",
+              "concept.f01.esclarecimento"
+            ],
+            "questionMarkdown": "Seguir todas as opiniões ou não ouvir nenhuma: alguma das duas é pensar por si mesmo, no sentido de Kant?",
+            "neutralityChecked": true,
+            "referenceId": "ref.lafontaine.fabulas.3-1",
+            "attributionNote": "Recontado de La Fontaine, Fábulas III, 1."
+          }
+        ],
+        "externalLinks": []
       }
     ]
   }

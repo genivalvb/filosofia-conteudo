@@ -205,7 +205,32 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f01.m01u01.tales-e-o-poco",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O espanto"
+            },
+            "kind": "ANECDOTE",
+            "title": "Tales e o poço",
+            "bodyMarkdown": "O Sócrates do *Teeteto* conta que, segundo se diz, Tales, andando com os olhos nos astros, caiu num poço. Uma serva da Trácia, espirituosa, zombou dele: queria saber tudo o que se passa no céu e não via o que estava diante dos próprios pés. Sócrates acrescenta que a mesma zombaria vale para todos os que passam a vida na filosofia: podem não saber o que o vizinho faz, mas perguntam o que é um ser humano.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f01.espanto",
+              "concept.f01.pergunta-conceitual"
+            ],
+            "questionMarkdown": "A serva tem alguma razão? O que se perde e o que se ganha ao olhar tão longe?",
+            "neutralityChecked": true,
+            "referenceId": "ref.platao.teeteto.174a",
+            "attributionNote": "Recontado de Platão, Teeteto 174a–b."
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m01.u02",
@@ -404,7 +429,32 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f01.m01u02.o-moscardo",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O exame"
+            },
+            "kind": "PARABLE",
+            "title": "O moscardo",
+            "bodyMarkdown": "No tribunal, Sócrates compara a cidade a um cavalo grande e de boa raça, mas lento por causa do próprio tamanho, que precisa de um moscardo para despertar. Diz que o deus o pôs em Atenas para esse papel: pousar o dia inteiro sobre cada um, despertando, instando e censurando. E avisa os juízes: quem é acordado de um cochilo pode se irritar e matar o inseto com um tapa; depois disso, a cidade passaria o resto da vida dormindo, a menos que o deus lhe enviasse outro.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f01.elenchos",
+              "concept.f01.vida-examinada"
+            ],
+            "questionMarkdown": "Quando ser interrogado incomoda, isso é sinal de que a pergunta é boa? Pode não ser?",
+            "neutralityChecked": true,
+            "referenceId": "ref.platao.apologia.30e",
+            "attributionNote": "Recontado de Platão, Apologia de Sócrates 30e–31a."
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m01.u03",
@@ -593,7 +643,31 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f01.m01u03.tales-e-os-lagares",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A objeção do «homem prático»"
+            },
+            "kind": "ANECDOTE",
+            "title": "Tales e os lagares",
+            "bodyMarkdown": "Zombavam de Tales por ser pobre, como prova de que a filosofia não serve para nada. Conta-se, relata Aristóteles, que, pelo estudo dos astros, ele previu ainda no inverno uma grande colheita de azeitonas. Juntou um pouco de dinheiro e pagou sinais para reservar todos os lagares de Mileto e de Quios, a preço baixo, pois ninguém disputava. Na época da colheita, todos os quiseram de uma vez, e ele os alugou como quis. Mostrou, assim, que aos filósofos é fácil enriquecer, se quiserem, mas que não é disso que se ocupam. Aristóteles observa que o expediente, atribuído a Tales por sua sabedoria, é na verdade um princípio geral dos negócios: o monopólio.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f01.valor-da-incerteza"
+            ],
+            "questionMarkdown": "Essa história responde ao «homem prático» ou aceita o critério dele? Compare com Russell.",
+            "neutralityChecked": true,
+            "referenceId": "ref.aristoteles.politica.1259a",
+            "attributionNote": "Recontado de Aristóteles, Política I, 1259a."
+          }
+        ],
+        "externalLinks": []
       }
     ]
   }
