@@ -447,7 +447,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f10.m05u02.quatro-brotos",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F10/quatro-brotos.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Brotos"
+            },
+            "captionMarkdown": "Os quatro brotos segundo Mêncio.",
+            "altText": "Quatro caixas: compaixão, vergonha, deferência e juízo, com a virtude que cada um pode tornar-se.",
+            "longDescriptionMarkdown": "- Compaixão: broto da humanidade (*ren*).\n- Vergonha: broto da justiça (*yi*).\n- Deferência: broto dos ritos (*li*).\n- Juízo de certo e errado: broto da sabedoria (*zhi*).\n\nCultivar é deixá-los crescer.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Brotos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 447
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -682,7 +708,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f10.m05u03.a-roda-e-a-sombra",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A mente vai à frente"
+            },
+            "kind": "PARABLE",
+            "title": "A roda e a sombra",
+            "bodyMarkdown": "Os estados de espírito têm a mente à frente, dizem os primeiros versos do *Dhammapada*. Se alguém fala ou age com a mente impura, o sofrimento o segue como a roda segue a pata do boi que puxa o carro. Se fala ou age com a mente pura, a felicidade o segue como a sombra que não o abandona.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f10.intencao-cetana"
+            ],
+            "questionMarkdown": "Que diferença há entre a imagem da roda e a da sombra?",
+            "neutralityChecked": true,
+            "referenceId": "ref.dhammapada.1-20",
+            "attributionNote": "Recontado do *Dhammapada*, versos 1–2.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -900,7 +947,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f10.m05u04.a-mao-e-o-pe",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Sem dono"
+            },
+            "kind": "PARABLE",
+            "title": "A mão e o pé",
+            "bodyMarkdown": "A mão e os outros membros são muitos, escreve Śāntideva, mas cuidamos deles como de um só corpo. Assim também os seres, diferentes entre si, são iguais no querer a felicidade e não querer sofrer. E se alguém disser que cada um deve cuidar só da própria dor? A dor do pé não é a dor da mão; por que então a mão o protege? Do mesmo modo, por que proteger apenas o que chamo de meu?",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f10.igualdade-si-outro"
+            ],
+            "questionMarkdown": "A comparação com um corpo vale para pessoas que não sentem a dor umas das outras?",
+            "neutralityChecked": true,
+            "referenceId": "ref.santideva.bodhi.8",
+            "attributionNote": "Recontado de Śāntideva, *Bodhicaryāvatāra*, cap. 8.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

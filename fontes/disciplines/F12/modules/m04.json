@@ -232,7 +232,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f12.m04u01.o-bicho-da-seda",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Teresa e Otto"
+            },
+            "kind": "PARABLE",
+            "title": "O bicho-da-seda",
+            "bodyMarkdown": "Teresa de Ávila compara a alma ao bicho-da-seda. Alimentado, ele começa a fiar e constrói com a seda uma casa apertada onde se fecha e morre; dali sai uma pequena borboleta branca, muito diferente do que entrou. Assim, escreve ela, a alma fia a sua casa e, na união com Deus, sai transformada, a ponto de não se reconhecer, inquieta e sem achar onde pousar.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f12.mistico"
+            ],
+            "questionMarkdown": "A transformação descrita é uma razão para quem não a viveu? Compare com James.",
+            "neutralityChecked": true,
+            "referenceId": "ref.teresa.castelo.moradas-5",
+            "attributionNote": "Recontado de Teresa de Ávila, *Castelo interior*, quintas moradas, cap. 2.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -481,8 +502,55 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f12.m04u02.univoco-equivoco-analogo",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F12/univoco-equivoco-analogo.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Analogia"
+            },
+            "captionMarkdown": "Três modos de um nome se dizer de Deus e das criaturas (Tomás, I, q. 13).",
+            "altText": "Três caixas: unívoco, equívoco e análogo.",
+            "longDescriptionMarkdown": "- Unívoco: no mesmo sentido.\n- Equívoco: em sentidos sem ligação.\n- Análogo: em sentido proporcional.\n\nTomás sustenta que os nomes são análogos.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Analogia",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 682
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f12.m04u02.o-jardineiro-invisivel",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Falseamento"
+            },
+            "kind": "PARABLE",
+            "title": "O jardineiro invisível",
+            "bodyMarkdown": "Dois exploradores acham na selva uma clareira com flores e ervas. Um diz que algum jardineiro cuida dali; o outro nega. Montam guarda: ninguém aparece. O primeiro diz que o jardineiro é invisível; cercam o lugar, soltam cães, e nada. Ele então sustenta que há um jardineiro invisível, intangível e que não deixa cheiro. O cético pergunta: o que sobra da afirmação inicial, e em que ela difere de não haver jardineiro algum?",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f12.falseamento"
+            ],
+            "questionMarkdown": "Uma crença que nada poderia contrariar ainda afirma alguma coisa?",
+            "neutralityChecked": true,
+            "referenceId": "ref.flew.theology.debate",
+            "attributionNote": "Parábola de Flew, em «Theology and Falsification», desenvolvida a partir de um relato de John Wisdom («Gods»).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -699,7 +767,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f12.m04u03.tres-posicoes",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F12/tres-posicoes.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "As três posições"
+            },
+            "captionMarkdown": "Exclusivismo, inclusivismo e pluralismo.",
+            "altText": "Três caixas com as posições diante da diversidade religiosa.",
+            "longDescriptionMarkdown": "- Exclusivismo: só uma tradição salva ou diz a verdade.\n- Inclusivismo: uma é a plena e outras participam dela.\n- Pluralismo: várias são respostas legítimas a uma realidade última.\n\nAs categorias são esquemáticas.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: As três posições",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 765
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       }

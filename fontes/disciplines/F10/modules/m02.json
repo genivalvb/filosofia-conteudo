@@ -222,7 +222,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f10.m02u01.o-comerciante",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Por dever"
+            },
+            "kind": "CASE",
+            "title": "O comerciante honesto",
+            "bodyMarkdown": "Um comerciante prudente não cobra mais caro de um comprador inexperiente. Mantém um preço fixo para todos, de modo que uma criança compra dele tão bem quanto qualquer outra pessoa. O cliente é servido honestamente. Isso, porém, diz Kant, não basta para crer que o comerciante agiu por dever e por princípios de honestidade: o seu interesse o exigia.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f10.por-dever"
+            ],
+            "questionMarkdown": "Como saberíamos, de fora, se ele agiria do mesmo modo quando a honestidade lhe desse prejuízo?",
+            "neutralityChecked": true,
+            "referenceId": "ref.kant.fundamentacao.1",
+            "attributionNote": "Recontado de Kant, *Fundamentação da metafísica dos costumes*, primeira seção.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -439,7 +460,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f10.m02u02.dois-imperativos",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F10/dois-imperativos.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Imperativos"
+            },
+            "captionMarkdown": "Os dois tipos de imperativo na *Fundamentação*.",
+            "altText": "Duas caixas: o imperativo hipotético e o categórico; abaixo, a primeira fórmula do categórico.",
+            "longDescriptionMarkdown": "- Hipotético: ordena um meio para um fim que se queira.\n- Categórico: ordena sem condição.\n\nPrimeira fórmula do categórico: age apenas segundo a máxima pela qual possas ao mesmo tempo querer que se torne lei universal.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Imperativos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 636
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -674,7 +721,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f10.m02u03.o-assassino-a-porta",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A mentira"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O assassino à porta",
+            "bodyMarkdown": "Um amigo nosso, perseguido por alguém que quer matá-lo, refugia-se em nossa casa. O perseguidor pergunta se ele está lá dentro. É lícito mentir? Benjamin Constant havia objetado que o dever de dizer a verdade, tomado sem condições, tornaria impossível qualquer sociedade. Kant responde que a veracidade nas declarações que não se podem evitar é um dever incondicional e que quem mente, mesmo com boa intenção, responde pelas consequências que a mentira vier a ter.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f10.fim-em-si"
+            ],
+            "questionMarkdown": "A resposta de Kant é a única que a fórmula da humanidade permite? Argumente.",
+            "neutralityChecked": true,
+            "referenceId": "ref.kant.mentir.integral",
+            "attributionNote": "Recontado de Kant, *Sobre um suposto direito de mentir* (1797).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -891,7 +959,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f10.m02u04.deveres-prima-facie",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F10/deveres-prima-facie.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Vários deveres"
+            },
+            "captionMarkdown": "Os deveres *prima facie* listados por Ross.",
+            "altText": "Sete caixas: fidelidade, reparação, gratidão, justiça, beneficência, aperfeiçoamento e não maleficência.",
+            "longDescriptionMarkdown": "Ross lista deveres *prima facie*: fidelidade, reparação, gratidão, justiça, beneficência, aperfeiçoamento e não maleficência. Cada um conta; o dever efetivo num caso depende de qual pesa mais ali. Não há ordem completa entre eles.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Vários deveres",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 720
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       }

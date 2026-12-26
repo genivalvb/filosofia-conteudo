@@ -222,7 +222,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f11.m01u01.as-letras-grandes",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A estratégia"
+            },
+            "kind": "PARABLE",
+            "title": "As letras grandes",
+            "bodyMarkdown": "Alguém de vista fraca, diz Sócrates, a quem mandassem ler de longe letras pequenas, ficaria contente se soubesse que as mesmas letras estão escritas em outro lugar, maiores e num fundo maior: leria primeiro as grandes e depois conferiria se as pequenas são iguais. A justiça está num indivíduo e também numa cidade, que é maior. Procuremos primeiro nela.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f11.dikaiosyne"
+            ],
+            "questionMarkdown": "O que garante que as letras pequenas digam o mesmo que as grandes?",
+            "neutralityChecked": true,
+            "referenceId": "ref.platao.republica.2-4",
+            "attributionNote": "Recontado de Platão, *República* II 368c–369a.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -447,7 +468,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f11.m01u02.regimes-em-aristoteles",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F11/regimes-em-aristoteles.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Cidadão e regimes"
+            },
+            "captionMarkdown": "Os regimes na *Política* III, por número de governantes e interesse visado.",
+            "altText": "Seis caixas em pares: realeza e tirania; aristocracia e oligarquia; politeia e democracia.",
+            "longDescriptionMarkdown": "Regimes que visam o interesse comum (corretos) e os seus desvios, que visam o de quem governa:\n\n- um governa: realeza / tirania;\n- poucos: aristocracia / oligarquia;\n- muitos: politeia / democracia, no sentido de Aristóteles.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Cidadão e regimes",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 662
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

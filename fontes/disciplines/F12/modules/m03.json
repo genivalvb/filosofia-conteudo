@@ -231,7 +231,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f12.m03u01.duas-formas-do-problema-do-mal",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F12/duas-formas-do-problema-do-mal.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A formulação"
+            },
+            "captionMarkdown": "Duas formulações do problema do mal.",
+            "altText": "Duas caixas: a formulação lógica e a evidencial.",
+            "longDescriptionMarkdown": "- Lógica: as teses «Deus é onipotente», «Deus é bom» e «o mal existe» seriam inconsistentes, dadas certas premissas sobre o que faria um ser bom e poderoso (Mackie).\n- Evidencial: não alega contradição; sustenta que o sofrimento pesa como evidência contra a existência de Deus (argumento presente em Filão, nos *Diálogos* de Hume).",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: A formulação",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 543
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

@@ -221,8 +221,54 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f11.m04u01.principios-de-rawls",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F11/principios-de-rawls.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Os princípios"
+            },
+            "captionMarkdown": "Os dois princípios de justiça de Rawls.",
+            "altText": "Três caixas em ordem: liberdades básicas iguais, igualdade equitativa de oportunidades e princípio da diferença.",
+            "longDescriptionMarkdown": "1. Iguais liberdades básicas.\n2. Desigualdades só se ligadas a posições abertas a todos em igualdade equitativa de oportunidades e\n3. se forem para o maior benefício dos menos favorecidos (princípio da diferença).",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Os princípios",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 709
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f11.m04u01.quem-corta-o-bolo",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Posição original"
+            },
+            "kind": "CASE",
+            "title": "Quem corta o bolo",
+            "bodyMarkdown": "Duas irmãs brigam por um bolo. A mãe propõe: uma corta e a outra escolhe primeiro. Lia, que vai cortar, mede com cuidado, porque sabe que ficará com o pedaço que Bia deixar. Bia reclama que o método só funciona porque há um bolo, duas pessoas e um corte; na vida, diz, ninguém chega à mesa sem saber se é forte ou fraco, rico ou pobre.",
+            "origin": "ORIGINAL",
+            "conceptIds": [
+              "concept.f11.veu-ignorancia"
+            ],
+            "questionMarkdown": "O que o véu de ignorância acrescenta à regra do bolo? A objeção de Bia o atinge?",
+            "neutralityChecked": true,
+            "attributionNote": "Caso criado para o curso a partir de um exemplo clássico de divisão justa, que Rawls também usa (*Uma teoria da justiça*, § 14) para ilustrar a justiça procedimental perfeita.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -446,7 +492,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f11.m04u02.o-jogador-famoso",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O exemplo"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O ingresso do jogador",
+            "bodyMarkdown": "Parta da distribuição que você julgar justa. Um jogador de basquete muito procurado assina um contrato: de cada ingresso, vinte e cinco centavos vão para ele. Ao longo da temporada, um milhão de pessoas depositam com gosto a moeda numa caixa com o nome dele, e ele termina com muito mais que os outros. Cada um dispôs do que era seu. Nozick pergunta: se a primeira distribuição era justa, o que há de injusto na segunda?",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f11.titularidade"
+            ],
+            "questionMarkdown": "Que resposta um defensor de um padrão de distribuição pode dar sem proibir as moedas?",
+            "neutralityChecked": true,
+            "referenceId": "ref.nozick.anarchy.7",
+            "attributionNote": "Recontado de Nozick, *Anarchy, State, and Utopia*, cap. 7.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
