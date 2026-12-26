@@ -215,7 +215,39 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f06.m04u01.sisifo-e-tantalo",
+            "reviewStatus": "APPROVED",
+            "kind": "ARTWORK",
+            "file": "media/F06/sisifo-e-tantalo.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A resposta"
+            },
+            "captionMarkdown": "*Sísifo e Tântalo*, desenho italiano anônimo do século XVI: à direita, Sísifo sob o peso da pedra.",
+            "altText": "Desenho a pena em tinta marrom sobre papel claro: à direita, um homem nu, agachado e visto de costas, leva uma grande pedra sobre os ombros; à frente, outro homem nu, barbado, está deitado de bruços, com o rosto entre os braços estendidos.",
+            "contextNote": "O desenho é muito anterior a Camus e não ilustra a sua leitura: mostra o peso do castigo, não o Sísifo feliz do ensaio. Aqui a pedra vai sobre os ombros, em vez de ser rolada montanha acima. Tântalo é outro condenado do mito grego.",
+            "credit": {
+              "creator": "Anônimo italiano",
+              "title": "Sísifo e Tântalo",
+              "date": "século XVI"
+            },
+            "source": {
+              "page": "https://www.metmuseum.org/art/collection/search/342147",
+              "checkedAt": "2026-12-26",
+              "originalSha256": "cfad475d4a8d2f167784666644a2f3a83cd8f24f71edd7a0c89f1a6278e91183"
+            },
+            "license": {
+              "code": "CC0",
+              "basis": "The Met Open Access, 80.3.288: marcado como domínio público (isPublicDomain) na API do museu, com imagem liberada em CC0.",
+              "modifications": "Redução e conversão para WebP."
+            },
+            "sequence": 1,
+            "width": 1259,
+            "height": 1300
+          }
+        ],
         "narratives": [
           {
             "id": "narr.f06.m04u01.sisifo",

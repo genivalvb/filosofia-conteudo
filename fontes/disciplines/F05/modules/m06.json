@@ -672,7 +672,39 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f05.m06u03.panoptico-reveley",
+            "reviewStatus": "APPROVED",
+            "kind": "PRINTED_PAGE",
+            "file": "media/F05/panoptico-reveley.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O modelo"
+            },
+            "captionMarkdown": "Elevação, corte e planta do panóptico de Bentham, em desenho atribuído a Willey Reveley (1791).",
+            "altText": "Desenho técnico em preto e branco: no alto, um edifício de vários andares, metade em fachada e metade em corte; embaixo, meia planta circular, com celas marcadas pela letra A em leque ao redor de anéis concêntricos.",
+            "contextNote": "É um projeto de prisão do século XVIII, que não chegou a ser construído por Bentham. Nele, as celas ficam na borda e a inspeção, no centro. Foucault o usa, quase dois séculos depois, como figura de um modo de exercer poder.",
+            "credit": {
+              "creator": "Atribuído a Willey Reveley",
+              "title": "Plano do panóptico, nas Obras de Jeremy Bentham, vol. IV",
+              "date": "1791 (publicado em 1843)"
+            },
+            "source": {
+              "page": "https://commons.wikimedia.org/wiki/File:Panopticon.jpg",
+              "checkedAt": "2026-12-26",
+              "originalSha256": "8b85ba709621da3802d815b0948a8897b93900b5d396296b9063b878ad0aa787"
+            },
+            "license": {
+              "code": "PUBLIC_DOMAIN",
+              "basis": "Desenho de 1791 publicado em 1843; autor morto há mais de dois séculos. A página do arquivo não pôde ser aberta nesta conferência (limite de acesso).",
+              "modifications": "Redução e conversão para WebP."
+            },
+            "sequence": 1,
+            "width": 1361,
+            "height": 1500
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
