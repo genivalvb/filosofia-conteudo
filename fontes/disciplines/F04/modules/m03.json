@@ -776,7 +776,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f04.m03u04.a-arvore-no-parque",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Objeções"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "As árvores no parque",
+            "bodyMarkdown": "Nada mais fácil, diz o interlocutor de Berkeley, do que imaginar árvores num parque ou livros num armário sem ninguém por perto para percebê-los. Berkeley concede que se pode imaginar isso, mas pergunta o que se fez: formaram-se na mente as ideias de árvores e livros, deixando de formar a ideia de alguém que os perceba. Quem imagina, porém, está o tempo todo pensando neles. Para vencer a objeção seria preciso concebê-los existindo sem serem concebidos, o que ele julga contraditório.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f04.esse-percipi"
+            ],
+            "questionMarkdown": "Há diferença entre pensar numa árvore não percebida e pensar que uma árvore não é percebida?",
+            "neutralityChecked": true,
+            "referenceId": "ref.berkeley.principios.1-33",
+            "attributionNote": "Recontado de Berkeley, *Princípios*, I § 23.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -969,8 +990,55 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f04.m03u05.origem-da-necessidade",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F04/origem-da-necessidade.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Conexão necessária"
+            },
+            "captionMarkdown": "De onde vem a ideia de conexão necessária, segundo Hume (seção VII).",
+            "altText": "Quatro caixas ligadas por setas: sucessão observada, repetição, hábito e a ideia de necessidade.",
+            "longDescriptionMarkdown": "1. Vemos um evento suceder outro.\n2. A sucessão se repete muitas vezes.\n3. A mente passa, por hábito, de um ao outro.\n4. A impressão dessa passagem é a origem da ideia de necessidade.\n\nNão vemos um poder que ligue os eventos.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Conexão necessária",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 816
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f04.m03u05.o-azul-que-falta",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Impressões e ideias"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O tom de azul que falta",
+            "bodyMarkdown": "Suponha, escreve Hume, alguém que enxergou por trinta anos e conhece todas as cores, menos um certo tom de azul. Põem-se diante dele todos os outros tons de azul, do mais escuro ao mais claro. Ele notará uma falha onde o tom falta. Poderia, pela imaginação, formar a ideia desse tom que os sentidos nunca lhe deram? Hume responde que sim, e que isso mostra um caso em que uma ideia simples não vem de uma impressão; mas acha o exemplo tão singular que não muda a regra geral.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f04.impressao-ideia"
+            ],
+            "questionMarkdown": "Uma exceção basta para derrubar um princípio? Hume tem o direito de deixá-la de lado?",
+            "neutralityChecked": true,
+            "referenceId": "ref.hume.investigacao.2-3",
+            "attributionNote": "Recontado de Hume, *Investigação sobre o entendimento humano*, seção II.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

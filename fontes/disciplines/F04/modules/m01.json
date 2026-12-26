@@ -184,8 +184,55 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f04.m01u01.idolos-de-bacon",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F04/idolos-de-bacon.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Os ídolos"
+            },
+            "captionMarkdown": "Os quatro ídolos do *Novum Organum* (I 38–68).",
+            "altText": "Quatro caixas: ídolos da tribo, da caverna, do foro e do teatro, cada um com a sua origem.",
+            "longDescriptionMarkdown": "- Tribo: tendências próprias da espécie humana.\n- Caverna: vieses de cada indivíduo, por temperamento e educação.\n- Foro: enganos que vêm das palavras e do convívio.\n- Teatro: sistemas filosóficos recebidos como peças encenadas.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Os ídolos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 517
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f04.m01u01.a-formiga-a-aranha-e-a-abelha",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O método"
+            },
+            "kind": "PARABLE",
+            "title": "A formiga, a aranha e a abelha",
+            "bodyMarkdown": "Os que trataram das ciências, escreve Bacon, foram empíricos ou dogmáticos. Os empíricos, como a formiga, só amontoam e usam o que recolhem. Os racionalistas, como a aranha, tiram de si mesmos as teias. A abelha faz o caminho do meio: colhe o material das flores do jardim e do campo, mas o transforma e digere por uma força própria. Assim deveria ser o trabalho da filosofia: unir a experiência e o entendimento.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f04.inducao-baconiana"
+            ],
+            "questionMarkdown": "Qual dos três insetos descreve melhor o seu modo de estudar? O que faltaria para chegar à abelha?",
+            "neutralityChecked": true,
+            "referenceId": "ref.bacon.novum.1-38",
+            "attributionNote": "Recontado de Bacon, *Novum Organum* I 95.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

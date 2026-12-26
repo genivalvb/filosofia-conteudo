@@ -221,7 +221,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f04.m02u01.o-quarto-aquecido",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O projeto"
+            },
+            "kind": "ANECDOTE",
+            "title": "O quarto aquecido",
+            "bodyMarkdown": "Descartes conta que estava na Alemanha quando o começo do inverno o reteve num alojamento onde, sem conversa que o distraísse e sem cuidados ou paixões que o perturbassem, passava o dia inteiro fechado num quarto aquecido, entregue aos próprios pensamentos. Um dos primeiros foi que muitas vezes não há tanta perfeição nas obras compostas por muitas mãos quanto nas que um só mestre levou a termo, como as construções de um único arquiteto.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f04.metodo"
+            ],
+            "questionMarkdown": "Pensar sozinho protege de erros ou também os favorece? Compare com a imagem da abelha de Bacon.",
+            "neutralityChecked": true,
+            "referenceId": "ref.descartes.discurso.2",
+            "attributionNote": "Recontado de Descartes, *Discurso do método*, parte II.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -631,7 +652,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f04.m02u03.substancia-atributos-modos",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F04/substancia-atributos-modos.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Substância, atributos, modos"
+            },
+            "captionMarkdown": "Substância, atributo e modo na *Ética* de Spinoza.",
+            "altText": "Três caixas: substância, atributo e modo, com a definição resumida de cada um.",
+            "longDescriptionMarkdown": "- Substância: o que existe em si e se concebe por si.\n- Atributo: o que o intelecto percebe como constituindo a essência da substância.\n- Modo: uma afecção da substância.\n\nPara Spinoza há uma só substância, Deus, e tudo o que existe é em Deus.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Substância, atributos, modos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 765
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -1000,7 +1047,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f04.m02u05.o-moinho",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Sem janelas"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O moinho",
+            "bodyMarkdown": "Imagine, propõe Leibniz, uma máquina cuja estrutura fizesse pensar, sentir e perceber. Pode-se concebê-la aumentada, conservando as proporções, de modo que se entre nela como num moinho. Visitando-a por dentro, só se achariam peças que empurram umas às outras, e nunca algo que explicasse uma percepção. Daí Leibniz conclui que a percepção deve ser procurada na substância simples, e não no composto ou na máquina.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f04.monada"
+            ],
+            "questionMarkdown": "O argumento vale para um cérebro? O que um defensor de uma explicação mecânica poderia responder?",
+            "neutralityChecked": true,
+            "referenceId": "ref.leibniz.monadologia.1-30",
+            "attributionNote": "Recontado de Leibniz, *Monadologia*, § 17.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

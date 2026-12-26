@@ -659,7 +659,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f06.m05u03.tres-campos",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F06/tres-campos.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três campos"
+            },
+            "captionMarkdown": "Os três campos distinguidos por Nishitani.",
+            "altText": "Três caixas em coluna ligadas por setas: campo da consciência, campo da niilidade e campo da vacuidade.",
+            "longDescriptionMarkdown": "1. Consciência: sujeito e objeto se opõem.\n2. Niilidade: a oposição se dissolve de modo negativo.\n3. Vacuidade (*śūnyatā*): as coisas se mostram em sua própria realidade.\n\nA passagem não é uma fuga para o nada.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Três campos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 698
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       }

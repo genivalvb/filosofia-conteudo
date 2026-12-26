@@ -221,7 +221,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f05.m04u01.sentido-e-referencia",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F05/sentido-e-referencia.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A solução"
+            },
+            "captionMarkdown": "Dois sentidos, uma só referência, no exemplo de Frege.",
+            "altText": "Duas caixas com os sentidos «estrela da manhã» e «estrela da tarde» e, abaixo, a referência comum: o mesmo planeta, Vênus.",
+            "longDescriptionMarkdown": "Os nomes «estrela da manhã» e «estrela da tarde» apresentam o objeto de modos diferentes (dois sentidos), mas designam o mesmo objeto (uma referência): o planeta Vênus. Por isso a identidade entre os dois informa.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: A solução",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 626
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -440,7 +466,29 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f05.m04u02.o-rei-e-o-autor",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A análise"
+            },
+            "kind": "CASE",
+            "title": "O rei queria saber",
+            "bodyMarkdown": "Russell propõe um quebra-cabeça. O rei George IV quis saber se Scott era o autor de *Waverley*; e Scott era, de fato, o autor de *Waverley*. Se coisas idênticas podem ser trocadas uma pela outra sem mudar a verdade da frase, troquemos «o autor de *Waverley*» por «Scott»: o rei teria querido saber se Scott era Scott. Ora, observa Russell, dificilmente se pode atribuir ao primeiro cavalheiro da Europa um interesse pela lei da identidade.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f05.descricao",
+              "concept.f05.escopo"
+            ],
+            "questionMarkdown": "Onde a troca falha? Tente responder antes e depois de analisar a descrição como Russell propõe.",
+            "neutralityChecked": true,
+            "referenceId": "ref.russell.denoting.integral",
+            "attributionNote": "Recontado de Russell, *Sobre a denotação* (1905).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -892,7 +940,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f05.m04u04.o-diamante-no-algodao",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Máxima"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O diamante no algodão",
+            "bodyMarkdown": "Suponha, escreve Peirce, que um diamante se cristalizasse no meio de uma almofada de algodão macio e ali ficasse até ser queimado. Seria falso dizer que era mole? A pergunta parece tola, mas, em lógica, ajuda a pôr em relevo os princípios: para Peirce, chamar algo de duro é dizer que não será riscado por muitas outras substâncias. Em 1878, ele responde que não haveria falsidade em dizer que os corpos duros permanecem moles até serem tocados; seria mudar o modo usual de falar e arranjar os fatos de maneira muito desajeitada, sem representar nenhum fato como diferente do que é.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f05.maxima-pragmatica"
+            ],
+            "questionMarkdown": "Um diamante nunca posto à prova é duro? A resposta de Peirce satisfaz você?",
+            "neutralityChecked": true,
+            "referenceId": "ref.peirce.clear.integral",
+            "attributionNote": "Recontado de Peirce, *Como tornar claras as nossas ideias* (1878).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

@@ -427,7 +427,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f06.m02u02.estrutura-do-cuidado",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F06/estrutura-do-cuidado.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O cuidado"
+            },
+            "captionMarkdown": "Os três momentos do cuidado (*Sorge*), em *Ser e tempo*.",
+            "altText": "Três caixas: adiante de si, já lançado num mundo e junto às coisas e aos outros.",
+            "longDescriptionMarkdown": "- Adiante de si: o projeto.\n- Já lançado num mundo: a facticidade.\n- Junto às coisas e aos outros: a decadência.\n\nO cuidado não é preocupação psicológica, mas o modo de ser do Dasein.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: O cuidado",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 626
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

@@ -192,8 +192,55 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f04.m06u01.juizos-em-kant",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F04/juizos-em-kant.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Juízos"
+            },
+            "captionMarkdown": "As duas distinções de Kant sobre os juízos.",
+            "altText": "Quatro caixas: analítico, sintético, a priori e a posteriori, e a pergunta da Crítica.",
+            "longDescriptionMarkdown": "- Analítico: o predicado está contido no conceito do sujeito.\n- Sintético: o predicado acrescenta algo.\n- A priori: independente da experiência.\n- A posteriori: depende da experiência.\n\nA pergunta da *Crítica*: como são possíveis juízos sintéticos a priori?",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Juízos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 612
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f04.m06u01.a-pomba-de-kant",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O problema"
+            },
+            "kind": "PARABLE",
+            "title": "A pomba leve",
+            "bodyMarkdown": "A pomba leve, que no voo livre corta o ar e sente a sua resistência, poderia imaginar que voaria muito melhor num espaço sem ar. Assim, diz Kant, Platão deixou o mundo dos sentidos, que põe limites estreitos ao entendimento, e se arriscou além dele, nas asas das ideias, no espaço vazio do entendimento puro. Não notou que, com todo o esforço, não avançava, pois nada lhe resistia em que pudesse apoiar-se.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f04.sintetico-priori"
+            ],
+            "questionMarkdown": "Os limites da experiência atrapalham o pensamento ou o sustentam? O que um platônico responderia?",
+            "neutralityChecked": true,
+            "referenceId": "ref.kant.crp.estetica",
+            "attributionNote": "Recontado de Kant, *Crítica da razão pura*, Introdução (B 8–9).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
