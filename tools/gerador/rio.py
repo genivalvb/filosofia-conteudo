@@ -4,7 +4,7 @@ from common import ROOT, dump
 
 REPO = os.path.dirname(ROOT)
 # Só vira APPROVED depois do parecer da banca (reviews/RIO_PILOTO_philosophy-reviewer.md).
-APPROVED = False
+APPROVED = True
 data = runpy.run_path(os.path.join(REPO, 'tools/lotes/rio_antiga_medieval.py'))
 
 refs = {}
@@ -21,9 +21,10 @@ thinkers = [
 ]
 relations = []
 for i, (slug, src, dst, kind, attestation, ref, units, note) in enumerate(data['RELATIONS'], 1):
-    assert f"ref.{ref}" in refs, ref
+    ids = [f"ref.{x}" for x in ref.split()]
+    assert all(x in refs for x in ids), ref
     r = {"id": f"rel.{slug}", "sequence": i, "reviewStatus": status, "fromId": f"thinker.{src}", "toId": f"thinker.{dst}", "type": kind,
-         "noteMarkdown": note, "referenceIds": [f"ref.{ref}"], "unitIds": [f"unit.{u}" for u in units], "neutralityChecked": APPROVED}
+         "noteMarkdown": note, "referenceIds": ids, "unitIds": [f"unit.{u}" for u in units], "neutralityChecked": APPROVED}
     if attestation: r["attestation"] = attestation
     relations.append(r)
 routes = [{"id": f"route.{slug}", "sequence": i, "reviewStatus": status, "title": title, "questionMarkdown": question,

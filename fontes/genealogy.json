@@ -4,7 +4,7 @@
     {
       "id": "thinker.upanisads",
       "sequence": 1,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "name": "Upaniṣads",
       "kind": "TEXT",
       "sortYear": -800,
@@ -20,12 +20,12 @@
         "book.upanisad.brhadaranyaka",
         "book.upanisad.chandogya"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.milesios",
       "sequence": 2,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "name": "Milésios (Tales, Anaximandro, Anaxímenes)",
       "kind": "SCHOOL",
       "sortYear": -600,
@@ -40,12 +40,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.confucio",
       "sequence": 3,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "name": "Confúcio",
       "kind": "PERSON",
       "sortYear": -551,
@@ -61,12 +61,12 @@
       "bookIds": [
         "book.confucio.analectos"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.xenofanes",
       "sequence": 4,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "name": "Xenófanes",
       "kind": "PERSON",
       "sortYear": -540,
@@ -81,12 +81,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.heraclito",
       "sequence": 5,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "name": "Heráclito",
       "kind": "PERSON",
       "sortYear": -510,
@@ -102,12 +102,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.buda",
       "sequence": 6,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "name": "Buda",
       "kind": "PERSON",
       "sortYear": -500,
@@ -124,15 +124,35 @@
         "book.sutta.anattalakkhana",
         "book.sutta.dhammacakka"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
+    },
+    {
+      "id": "thinker.samkhya",
+      "sequence": 7,
+      "reviewStatus": "APPROVED",
+      "name": "Sāṃkhya (Sāṃkhyakārikā)",
+      "kind": "TEXT",
+      "sortYear": -200,
+      "dateText": "escola antiga; a Sāṃkhyakārikā é geralmente datada dos séculos IV–V d.C.",
+      "dateCertainty": "DEBATED",
+      "region": "IND",
+      "tradition": "Sāṃkhya (darśana)",
+      "summaryMarkdown": "Uma das mais antigas escolas filosóficas da Índia. A Sāṃkhyakārikā, de Īśvarakṛṣṇa, distingue consciência e matéria e busca a saída do sofrimento.",
+      "unitIds": [
+        "unit.f02.m04.u04"
+      ],
+      "bookIds": [
+        "book.samkhyakarika"
+      ],
+      "neutralityChecked": true
     },
     {
       "id": "thinker.therigatha",
-      "sequence": 7,
-      "reviewStatus": "DRAFT",
+      "sequence": 8,
+      "reviewStatus": "APPROVED",
       "name": "Monjas do Therīgāthā",
       "kind": "TEXT",
-      "sortYear": -450,
+      "sortYear": -300,
       "dateText": "datação debatida (cânone páli)",
       "dateCertainty": "DEBATED",
       "region": "IND",
@@ -144,12 +164,12 @@
       "bookIds": [
         "book.therigatha"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.parmenides",
-      "sequence": 8,
-      "reviewStatus": "DRAFT",
+      "sequence": 9,
+      "reviewStatus": "APPROVED",
       "name": "Parmênides",
       "kind": "PERSON",
       "sortYear": -490,
@@ -165,12 +185,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.mozi",
-      "sequence": 9,
-      "reviewStatus": "DRAFT",
+      "sequence": 10,
+      "reviewStatus": "APPROVED",
       "name": "Mozi e os moístas",
       "kind": "SCHOOL",
       "sortYear": -450,
@@ -186,12 +206,12 @@
       "bookIds": [
         "book.mozi"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.zenao-eleia",
-      "sequence": 10,
-      "reviewStatus": "DRAFT",
+      "sequence": 11,
+      "reviewStatus": "APPROVED",
       "name": "Zenão de Eleia",
       "kind": "PERSON",
       "sortYear": -460,
@@ -206,12 +226,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.empedocles",
-      "sequence": 11,
-      "reviewStatus": "DRAFT",
+      "sequence": 12,
+      "reviewStatus": "APPROVED",
       "name": "Empédocles",
       "kind": "PERSON",
       "sortYear": -455,
@@ -226,12 +246,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.anaxagoras",
-      "sequence": 12,
-      "reviewStatus": "DRAFT",
+      "sequence": 13,
+      "reviewStatus": "APPROVED",
       "name": "Anaxágoras",
       "kind": "PERSON",
       "sortYear": -454,
@@ -246,12 +266,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.atomistas",
-      "sequence": 13,
-      "reviewStatus": "DRAFT",
+      "sequence": 14,
+      "reviewStatus": "APPROVED",
       "name": "Leucipo e Demócrito",
       "kind": "SCHOOL",
       "sortYear": -430,
@@ -266,12 +286,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.protagoras",
-      "sequence": 14,
-      "reviewStatus": "DRAFT",
+      "sequence": 15,
+      "reviewStatus": "APPROVED",
       "name": "Protágoras",
       "kind": "PERSON",
       "sortYear": -445,
@@ -287,12 +307,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.gorgias",
-      "sequence": 15,
-      "reviewStatus": "DRAFT",
+      "sequence": 16,
+      "reviewStatus": "APPROVED",
       "name": "Górgias",
       "kind": "PERSON",
       "sortYear": -440,
@@ -307,12 +327,12 @@
       "bookIds": [
         "book.dk.vorsokratiker"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.socrates",
-      "sequence": 16,
-      "reviewStatus": "DRAFT",
+      "sequence": 17,
+      "reviewStatus": "APPROVED",
       "name": "Sócrates",
       "kind": "PERSON",
       "sortYear": -430,
@@ -327,12 +347,12 @@
         "unit.f02.m05.u01"
       ],
       "bookIds": [],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.platao",
-      "sequence": 17,
-      "reviewStatus": "DRAFT",
+      "sequence": 18,
+      "reviewStatus": "APPROVED",
       "name": "Platão",
       "kind": "PERSON",
       "sortYear": -390,
@@ -348,22 +368,24 @@
         "unit.f02.m05.u04",
         "unit.f02.m05.u05",
         "unit.f02.m05.u06",
-        "unit.f02.m06.u06"
+        "unit.f02.m06.u06",
+        "unit.f02.m02.u02"
       ],
       "bookIds": [
         "book.platao.apologia",
         "book.platao.banquete",
         "book.platao.fedon",
+        "book.platao.laques",
         "book.platao.menon",
         "book.platao.republica",
         "book.platao.teeteto"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.mencio",
-      "sequence": 18,
-      "reviewStatus": "DRAFT",
+      "sequence": 19,
+      "reviewStatus": "APPROVED",
       "name": "Mêncio",
       "kind": "PERSON",
       "sortYear": -320,
@@ -379,12 +401,12 @@
       "bookIds": [
         "book.mengzi"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.zhuangzi",
-      "sequence": 19,
-      "reviewStatus": "DRAFT",
+      "sequence": 20,
+      "reviewStatus": "APPROVED",
       "name": "Zhuangzi",
       "kind": "PERSON",
       "sortYear": -310,
@@ -400,15 +422,15 @@
       "bookIds": [
         "book.zhuangzi"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.daodejing",
-      "sequence": 20,
-      "reviewStatus": "DRAFT",
+      "sequence": 21,
+      "reviewStatus": "APPROVED",
       "name": "Daodejing (atribuído a Laozi)",
       "kind": "TEXT",
-      "sortYear": -309,
+      "sortYear": -350,
       "dateText": "datação debatida (século IV a.C. ou antes)",
       "dateCertainty": "DEBATED",
       "region": "CHN",
@@ -420,12 +442,12 @@
       "bookIds": [
         "book.daodejing"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.aristoteles",
-      "sequence": 21,
-      "reviewStatus": "DRAFT",
+      "sequence": 22,
+      "reviewStatus": "APPROVED",
       "name": "Aristóteles",
       "kind": "PERSON",
       "sortYear": -355,
@@ -441,7 +463,8 @@
         "unit.f02.m06.u04",
         "unit.f02.m06.u05",
         "unit.f02.m06.u06",
-        "unit.f03.m06.u01"
+        "unit.f02.m01.u01",
+        "unit.f03.m02.u02"
       ],
       "bookIds": [
         "book.aristoteles.analiticos-anteriores",
@@ -453,12 +476,12 @@
         "book.aristoteles.metafisica",
         "book.aristoteles.politica"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.pirro",
-      "sequence": 22,
-      "reviewStatus": "DRAFT",
+      "sequence": 23,
+      "reviewStatus": "APPROVED",
       "name": "Pirro de Élis",
       "kind": "PERSON",
       "sortYear": -320,
@@ -471,12 +494,12 @@
         "unit.f02.m07.u04"
       ],
       "bookIds": [],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.epicuro",
-      "sequence": 23,
-      "reviewStatus": "DRAFT",
+      "sequence": 24,
+      "reviewStatus": "APPROVED",
       "name": "Epicuro",
       "kind": "PERSON",
       "sortYear": -307,
@@ -491,12 +514,12 @@
       "bookIds": [
         "book.epicuro.meneceu"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.estoicos",
-      "sequence": 24,
-      "reviewStatus": "DRAFT",
+      "sequence": 25,
+      "reviewStatus": "APPROVED",
       "name": "Estoicos (Zenão de Cítio, Crisipo)",
       "kind": "SCHOOL",
       "sortYear": -300,
@@ -510,12 +533,12 @@
         "unit.f02.m07.u03"
       ],
       "bookIds": [],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.xunzi",
-      "sequence": 25,
-      "reviewStatus": "DRAFT",
+      "sequence": 26,
+      "reviewStatus": "APPROVED",
       "name": "Xunzi",
       "kind": "PERSON",
       "sortYear": -270,
@@ -531,12 +554,12 @@
       "bookIds": [
         "book.xunzi"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.hanfei",
-      "sequence": 26,
-      "reviewStatus": "DRAFT",
+      "sequence": 27,
+      "reviewStatus": "APPROVED",
       "name": "Han Fei",
       "kind": "PERSON",
       "sortYear": -250,
@@ -551,12 +574,12 @@
       "bookIds": [
         "book.hanfeizi"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.milinda",
-      "sequence": 27,
-      "reviewStatus": "DRAFT",
+      "sequence": 28,
+      "reviewStatus": "APPROVED",
       "name": "As perguntas de Milinda (Nāgasena)",
       "kind": "TEXT",
       "sortYear": -50,
@@ -571,12 +594,12 @@
       "bookIds": [
         "book.milindapanha"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.epicteto",
-      "sequence": 28,
-      "reviewStatus": "DRAFT",
+      "sequence": 29,
+      "reviewStatus": "APPROVED",
       "name": "Epicteto",
       "kind": "PERSON",
       "sortYear": 90,
@@ -591,12 +614,12 @@
       "bookIds": [
         "book.epicteto.manual"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.sexto",
-      "sequence": 29,
-      "reviewStatus": "DRAFT",
+      "sequence": 30,
+      "reviewStatus": "APPROVED",
       "name": "Sexto Empírico",
       "kind": "PERSON",
       "sortYear": 200,
@@ -611,12 +634,12 @@
       "bookIds": [
         "book.sexto.hipotiposes"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.plotino",
-      "sequence": 30,
-      "reviewStatus": "DRAFT",
+      "sequence": 31,
+      "reviewStatus": "APPROVED",
       "name": "Plotino",
       "kind": "PERSON",
       "sortYear": 250,
@@ -632,16 +655,16 @@
       "bookIds": [
         "book.plotino.eneadas"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.porfirio",
-      "sequence": 31,
-      "reviewStatus": "DRAFT",
+      "sequence": 32,
+      "reviewStatus": "APPROVED",
       "name": "Porfírio",
       "kind": "PERSON",
       "sortYear": 280,
-      "dateText": "século III",
+      "dateText": "c. 234–c. 305",
       "dateCertainty": "APPROXIMATE",
       "region": "EUR",
       "tradition": "Neoplatonismo",
@@ -651,12 +674,12 @@
         "unit.f03.m06.u01"
       ],
       "bookIds": [],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.agostinho",
-      "sequence": 32,
-      "reviewStatus": "DRAFT",
+      "sequence": 33,
+      "reviewStatus": "APPROVED",
       "name": "Agostinho",
       "kind": "PERSON",
       "sortYear": 400,
@@ -674,12 +697,12 @@
         "book.agostinho.confissoes",
         "book.agostinho.livre-arbitrio"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.boecio",
-      "sequence": 33,
-      "reviewStatus": "DRAFT",
+      "sequence": 34,
+      "reviewStatus": "APPROVED",
       "name": "Boécio",
       "kind": "PERSON",
       "sortYear": 510,
@@ -696,12 +719,12 @@
         "book.boecio.consolacao",
         "book.boecio.isagoge"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.sankara",
-      "sequence": 34,
-      "reviewStatus": "DRAFT",
+      "sequence": 35,
+      "reviewStatus": "APPROVED",
       "name": "Śaṅkara",
       "kind": "PERSON",
       "sortYear": 800,
@@ -717,12 +740,12 @@
       "bookIds": [
         "book.sankara.bsbh"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.farabi",
-      "sequence": 35,
-      "reviewStatus": "DRAFT",
+      "sequence": 36,
+      "reviewStatus": "APPROVED",
       "name": "al-Fārābī",
       "kind": "PERSON",
       "sortYear": 910,
@@ -739,12 +762,12 @@
         "book.farabi.cidade",
         "book.farabi.ihsa"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.saadia",
-      "sequence": 36,
-      "reviewStatus": "DRAFT",
+      "sequence": 37,
+      "reviewStatus": "APPROVED",
       "name": "Saadia Gaon",
       "kind": "PERSON",
       "sortYear": 915,
@@ -759,12 +782,12 @@
       "bookIds": [
         "book.saadia.crencas"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.avicena",
-      "sequence": 37,
-      "reviewStatus": "DRAFT",
+      "sequence": 38,
+      "reviewStatus": "APPROVED",
       "name": "Ibn Sīnā (Avicena)",
       "kind": "PERSON",
       "sortYear": 1010,
@@ -781,12 +804,12 @@
         "book.avicena.ilahiyyat",
         "book.avicena.nafs"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.zhang-zai",
-      "sequence": 38,
-      "reviewStatus": "DRAFT",
+      "sequence": 39,
+      "reviewStatus": "APPROVED",
       "name": "Zhang Zai",
       "kind": "PERSON",
       "sortYear": 1060,
@@ -796,15 +819,18 @@
       "tradition": "Neoconfucionismo",
       "summaryMarkdown": "Sustenta que o qi é a realidade de tudo; a Inscrição do Ocidente fala de um parentesco entre todos os seres.",
       "unitIds": [
-        "unit.f03.m05.u04"
+        "unit.f03.m05.u04",
+        "unit.f03.m05.u03"
       ],
-      "bookIds": [],
-      "neutralityChecked": false
+      "bookIds": [
+        "book.jinsilu"
+      ],
+      "neutralityChecked": true
     },
     {
       "id": "thinker.ramanuja",
-      "sequence": 39,
-      "reviewStatus": "DRAFT",
+      "sequence": 40,
+      "reviewStatus": "APPROVED",
       "name": "Rāmānuja",
       "kind": "PERSON",
       "sortYear": 1061,
@@ -819,12 +845,12 @@
       "bookIds": [
         "book.ramanuja.sribhasya"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.anselmo",
-      "sequence": 40,
-      "reviewStatus": "DRAFT",
+      "sequence": 41,
+      "reviewStatus": "APPROVED",
       "name": "Anselmo",
       "kind": "PERSON",
       "sortYear": 1075,
@@ -839,12 +865,12 @@
       "bookIds": [
         "book.anselmo.proslogion"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.gaunilo",
-      "sequence": 41,
-      "reviewStatus": "DRAFT",
+      "sequence": 42,
+      "reviewStatus": "APPROVED",
       "name": "Gaunilo de Marmoutiers",
       "kind": "PERSON",
       "sortYear": 1079,
@@ -859,12 +885,12 @@
       "bookIds": [
         "book.gaunilo.insipiente"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.ghazali",
-      "sequence": 42,
-      "reviewStatus": "DRAFT",
+      "sequence": 43,
+      "reviewStatus": "APPROVED",
       "name": "al-Ghazālī",
       "kind": "PERSON",
       "sortYear": 1095,
@@ -881,32 +907,12 @@
         "book.ghazali.munqidh",
         "book.ghazali.tahafut"
       ],
-      "neutralityChecked": false
-    },
-    {
-      "id": "thinker.heloisa",
-      "sequence": 43,
-      "reviewStatus": "DRAFT",
-      "name": "Heloísa",
-      "kind": "PERSON",
-      "sortYear": 1130,
-      "dateText": "c. 1100–c. 1164",
-      "dateCertainty": "APPROXIMATE",
-      "region": "EUR",
-      "tradition": "Filosofia latina medieval",
-      "summaryMarkdown": "Abadessa do Paracleto. Em suas cartas, reflete sobre o amor desinteressado e a intenção.",
-      "unitIds": [
-        "unit.f03.m04.u02"
-      ],
-      "bookIds": [
-        "book.heloisa.cartas"
-      ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.abelardo",
       "sequence": 44,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "name": "Pedro Abelardo",
       "kind": "PERSON",
       "sortYear": 1125,
@@ -921,12 +927,32 @@
       "bookIds": [
         "book.abelardo.etica"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
+    },
+    {
+      "id": "thinker.heloisa",
+      "sequence": 45,
+      "reviewStatus": "APPROVED",
+      "name": "Heloísa",
+      "kind": "PERSON",
+      "sortYear": 1130,
+      "dateText": "c. 1100–c. 1164",
+      "dateCertainty": "APPROXIMATE",
+      "region": "EUR",
+      "tradition": "Filosofia latina medieval",
+      "summaryMarkdown": "Abadessa do Paracleto. As cartas, cuja autoria foi debatida, refletem sobre o amor desinteressado e a intenção.",
+      "unitIds": [
+        "unit.f03.m04.u02"
+      ],
+      "bookIds": [
+        "book.heloisa.cartas"
+      ],
+      "neutralityChecked": true
     },
     {
       "id": "thinker.hildegarda",
-      "sequence": 45,
-      "reviewStatus": "DRAFT",
+      "sequence": 46,
+      "reviewStatus": "APPROVED",
       "name": "Hildegarda de Bingen",
       "kind": "PERSON",
       "sortYear": 1145,
@@ -941,12 +967,12 @@
       "bookIds": [
         "book.hildegarda.scivias"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.averrois",
-      "sequence": 46,
-      "reviewStatus": "DRAFT",
+      "sequence": 47,
+      "reviewStatus": "APPROVED",
       "name": "Ibn Rushd (Averróis)",
       "kind": "PERSON",
       "sortYear": 1175,
@@ -963,12 +989,12 @@
         "book.averroes.fasl",
         "book.averroes.tahafut"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.suhrawardi",
-      "sequence": 47,
-      "reviewStatus": "DRAFT",
+      "sequence": 48,
+      "reviewStatus": "APPROVED",
       "name": "al-Suhrawardī",
       "kind": "PERSON",
       "sortYear": 1180,
@@ -983,12 +1009,12 @@
       "bookIds": [
         "book.suhrawardi.ishraq"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.zhu-xi",
-      "sequence": 48,
-      "reviewStatus": "DRAFT",
+      "sequence": 49,
+      "reviewStatus": "APPROVED",
       "name": "Zhu Xi",
       "kind": "PERSON",
       "sortYear": 1181,
@@ -1003,12 +1029,12 @@
       "bookIds": [
         "book.jinsilu"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.maimonides",
-      "sequence": 49,
-      "reviewStatus": "DRAFT",
+      "sequence": 50,
+      "reviewStatus": "APPROVED",
       "name": "Maimônides",
       "kind": "PERSON",
       "sortYear": 1185,
@@ -1024,12 +1050,12 @@
       "bookIds": [
         "book.maimonides.guia"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.tomas",
-      "sequence": 50,
-      "reviewStatus": "DRAFT",
+      "sequence": 51,
+      "reviewStatus": "APPROVED",
       "name": "Tomás de Aquino",
       "kind": "PERSON",
       "sortYear": 1265,
@@ -1047,12 +1073,12 @@
         "book.tomas.scg",
         "book.tomas.suma-teologica"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.escoto",
-      "sequence": 51,
-      "reviewStatus": "DRAFT",
+      "sequence": 52,
+      "reviewStatus": "APPROVED",
       "name": "João Duns Escoto",
       "kind": "PERSON",
       "sortYear": 1300,
@@ -1067,12 +1093,12 @@
       "bookIds": [
         "book.escoto.ordinatio"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.ockham",
-      "sequence": 52,
-      "reviewStatus": "DRAFT",
+      "sequence": 53,
+      "reviewStatus": "APPROVED",
       "name": "Guilherme de Ockham",
       "kind": "PERSON",
       "sortYear": 1320,
@@ -1088,12 +1114,12 @@
       "bookIds": [
         "book.ockham.summa"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.pizan",
-      "sequence": 53,
-      "reviewStatus": "DRAFT",
+      "sequence": 54,
+      "reviewStatus": "APPROVED",
       "name": "Christine de Pizan",
       "kind": "PERSON",
       "sortYear": 1405,
@@ -1108,12 +1134,12 @@
       "bookIds": [
         "book.pizan.cidade"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "thinker.descartes",
-      "sequence": 54,
-      "reviewStatus": "DRAFT",
+      "sequence": 55,
+      "reviewStatus": "APPROVED",
       "name": "René Descartes",
       "kind": "PERSON",
       "sortYear": 1641,
@@ -1130,14 +1156,14 @@
       "bookIds": [
         "book.descartes.meditacoes"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     }
   ],
   "relations": [
     {
       "id": "rel.parmenides-zenao",
       "sequence": 1,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.parmenides",
       "toId": "thinker.zenao-eleia",
       "type": "RESUMES",
@@ -1148,13 +1174,13 @@
       "unitIds": [
         "unit.f02.m01.u03"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.parmenides-empedocles",
       "sequence": 2,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.parmenides",
       "toId": "thinker.empedocles",
       "type": "RESPONDS",
@@ -1165,13 +1191,13 @@
       "unitIds": [
         "unit.f02.m01.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.parmenides-anaxagoras",
       "sequence": 3,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.parmenides",
       "toId": "thinker.anaxagoras",
       "type": "RESPONDS",
@@ -1182,13 +1208,13 @@
       "unitIds": [
         "unit.f02.m01.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.parmenides-atomistas",
       "sequence": 4,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.parmenides",
       "toId": "thinker.atomistas",
       "type": "RESPONDS",
@@ -1199,13 +1225,13 @@
       "unitIds": [
         "unit.f02.m01.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.anaxagoras-socrates",
       "sequence": 5,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.anaxagoras",
       "toId": "thinker.socrates",
       "type": "RESPONDS",
@@ -1216,13 +1242,13 @@
       "unitIds": [
         "unit.f02.m01.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "DEBATED"
     },
     {
       "id": "rel.milesios-aristoteles",
       "sequence": 6,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.milesios",
       "toId": "thinker.aristoteles",
       "type": "RESUMES",
@@ -1233,13 +1259,13 @@
       "unitIds": [
         "unit.f02.m01.u01"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.heraclito-aristoteles",
       "sequence": 7,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.heraclito",
       "toId": "thinker.aristoteles",
       "type": "RESPONDS",
@@ -1250,13 +1276,13 @@
       "unitIds": [
         "unit.f02.m06.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "DEBATED"
     },
     {
       "id": "rel.protagoras-platao",
       "sequence": 8,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.protagoras",
       "toId": "thinker.platao",
       "type": "RESPONDS",
@@ -1268,81 +1294,83 @@
         "unit.f02.m02.u01",
         "unit.f02.m05.u06"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.socrates-platao",
       "sequence": 9,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.socrates",
       "toId": "thinker.platao",
       "type": "RESUMES",
       "noteMarkdown": "Platão faz de Sócrates o condutor de muitos diálogos; quanto é o Sócrates histórico é discutido.",
       "referenceIds": [
-        "ref.platao.apologia.integral"
+        "ref.platao.apologia.integral",
+        "ref.platao.laques.190-199"
       ],
       "unitIds": [
         "unit.f02.m02.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.platao-aristoteles",
       "sequence": 10,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.platao",
       "toId": "thinker.aristoteles",
       "type": "RESPONDS",
       "noteMarkdown": "Aluno da Academia, Aristóteles critica a teoria das Formas e a Forma única do Bem.",
       "referenceIds": [
-        "ref.aristoteles.metafisica.a9"
+        "ref.aristoteles.metafisica.a9",
+        "ref.aristoteles.etica.1-6"
       ],
       "unitIds": [
         "unit.f02.m06.u06"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.confucio-mozi",
       "sequence": 11,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.confucio",
       "toId": "thinker.mozi",
       "type": "RESPONDS",
-      "noteMarkdown": "Os moístas rivalizam com os confucianos e criticam ritos fúnebres longos e a música cara.",
+      "noteMarkdown": "Os moístas rivalizam com os confucianos e opõem ao cuidado em graus o cuidado inclusivo.",
       "referenceIds": [
         "ref.mozi.14-16"
       ],
       "unitIds": [
         "unit.f02.m03.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.mozi-mencio",
       "sequence": 12,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.mozi",
       "toId": "thinker.mencio",
       "type": "RESPONDS",
-      "noteMarkdown": "Mêncio acusa os moístas: para os confucianos, o cuidado deve ter graus, começando pela família.",
+      "noteMarkdown": "Mêncio acusa os moístas de não reconhecer o pai e os compara a animais; para os confucianos, o cuidado tem graus, começando pela família.",
       "referenceIds": [
-        "ref.mengzi.2a6-6a"
+        "ref.graham.disputers.integral"
       ],
       "unitIds": [
         "unit.f02.m03.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.mencio-xunzi",
       "sequence": 13,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.mencio",
       "toId": "thinker.xunzi",
       "type": "RESPONDS",
@@ -1353,30 +1381,30 @@
       "unitIds": [
         "unit.f02.m03.u03"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.xunzi-hanfei",
       "sequence": 14,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.xunzi",
       "toId": "thinker.hanfei",
       "type": "TRANSMITS",
       "noteMarkdown": "Segundo a tradição, Han Fei foi aluno de Xunzi.",
       "referenceIds": [
-        "ref.hanfeizi.5-49"
+        "ref.graham.disputers.integral"
       ],
       "unitIds": [
         "unit.f02.m03.u05"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "DEBATED"
     },
     {
       "id": "rel.mozi-zhuangzi",
       "sequence": 15,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.mozi",
       "toId": "thinker.zhuangzi",
       "type": "RESPONDS",
@@ -1387,30 +1415,32 @@
       "unitIds": [
         "unit.f02.m07.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.upanisads-buda",
       "sequence": 16,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.upanisads",
       "toId": "thinker.buda",
       "type": "RESPONDS",
-      "noteMarkdown": "A doutrina do não-eu é muitas vezes lida como resposta às concepções do ātman das Upaniṣads.",
+      "noteMarkdown": "A doutrina do não-eu é muitas vezes lida como resposta às concepções do ātman presentes nas Upaniṣads mais antigas.",
       "referenceIds": [
-        "ref.sutta.sn22-59"
+        "ref.sutta.sn22-59",
+        "ref.siderits.budismo.integral",
+        "ref.brhadaranyaka.2-4-3"
       ],
       "unitIds": [
         "unit.f02.m04.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "DEBATED"
     },
     {
       "id": "rel.buda-milinda",
       "sequence": 17,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.buda",
       "toId": "thinker.milinda",
       "type": "RESUMES",
@@ -1421,16 +1451,16 @@
       "unitIds": [
         "unit.f02.m04.u05"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.pirro-sexto",
       "sequence": 18,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.pirro",
       "toId": "thinker.sexto",
-      "type": "TRANSMITS",
+      "type": "RESUMES",
       "noteMarkdown": "O ceticismo que Sexto expõe se reporta a Pirro.",
       "referenceIds": [
         "ref.sexto.hp.1"
@@ -1438,13 +1468,13 @@
       "unitIds": [
         "unit.f02.m07.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.aristoteles-sexto",
       "sequence": 19,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.aristoteles",
       "toId": "thinker.sexto",
       "type": "RESPONDS",
@@ -1455,13 +1485,13 @@
       "unitIds": [
         "unit.f02.m07.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.estoicos-sexto",
       "sequence": 20,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.estoicos",
       "toId": "thinker.sexto",
       "type": "RESPONDS",
@@ -1472,81 +1502,83 @@
       "unitIds": [
         "unit.f02.m07.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.estoicos-epicteto",
       "sequence": 21,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.estoicos",
       "toId": "thinker.epicteto",
       "type": "RESUMES",
-      "noteMarkdown": "Epicteto estudou com o estoico Musônio Rufo e ensinou a ética da escola.",
+      "noteMarkdown": "Epicteto ensinou a ética estoica; o Manual começa distinguindo o que depende de nós do que não depende.",
       "referenceIds": [
         "ref.epicteto.manual.1-8"
       ],
       "unitIds": [
         "unit.f02.m07.u03"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.platao-plotino",
       "sequence": 22,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.platao",
       "toId": "thinker.plotino",
       "type": "RESUMES",
       "noteMarkdown": "Plotino liga o Uno ao Bem da República e a subida ao Belo à escada de Diotima; quanto ele transforma Platão é debatido.",
       "referenceIds": [
-        "ref.plotino.1-6"
+        "ref.plotino.1-6",
+        "ref.plotino.5-1",
+        "ref.platao.republica.6-7"
       ],
       "unitIds": [
         "unit.f02.m07.u05"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.plotino-porfirio",
       "sequence": 23,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.plotino",
       "toId": "thinker.porfirio",
       "type": "TRANSMITS",
       "noteMarkdown": "Porfírio, seu aluno, organizou os tratados nas Enéadas.",
       "referenceIds": [
-        "ref.plotino.1-6"
+        "ref.hadot.filosofia-antiga.integral"
       ],
       "unitIds": [
         "unit.f02.m07.u05"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.plotino-agostinho",
       "sequence": 24,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.plotino",
       "toId": "thinker.agostinho",
       "type": "TRANSMITS",
-      "noteMarkdown": "Agostinho conta ter lido livros dos platônicos; a tese do mal como privação tem raízes em Plotino.",
+      "noteMarkdown": "Agostinho conta ter lido livros dos platônicos; a tese do mal como privação tem raízes em Plotino. Quais eram os livros (de Plotino, de Porfírio ou de ambos) é discutido.",
       "referenceIds": [
         "ref.agostinho.confissoes.7"
       ],
       "unitIds": [
         "unit.f03.m01.u01"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "DEBATED"
     },
     {
       "id": "rel.porfirio-boecio",
       "sequence": 25,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.porfirio",
       "toId": "thinker.boecio",
       "type": "RESUMES",
@@ -1557,30 +1589,30 @@
       "unitIds": [
         "unit.f03.m06.u01"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.aristoteles-boecio",
       "sequence": 26,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.aristoteles",
       "toId": "thinker.boecio",
       "type": "TRANSMITS",
       "noteMarkdown": "Boécio traduziu e comentou obras de lógica de Aristóteles, transmitindo-as ao Ocidente latino.",
       "referenceIds": [
-        "ref.aristoteles.interpretacao.7-9"
+        "ref.marenbon.medieval.integral"
       ],
       "unitIds": [
         "unit.f03.m01.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.platao-farabi",
       "sequence": 27,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.platao",
       "toId": "thinker.farabi",
       "type": "RESUMES",
@@ -1591,13 +1623,13 @@
       "unitIds": [
         "unit.f03.m02.u01"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.aristoteles-farabi",
       "sequence": 28,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.aristoteles",
       "toId": "thinker.farabi",
       "type": "RESUMES",
@@ -1606,66 +1638,69 @@
         "ref.farabi.ihsa.2"
       ],
       "unitIds": [
-        "unit.f03.m02.u01"
+        "unit.f03.m02.u01",
+        "unit.f03.m02.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.aristoteles-avicena",
       "sequence": 29,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.aristoteles",
       "toId": "thinker.avicena",
       "type": "RESUMES",
       "noteMarkdown": "Ibn Sīnā desenvolve a silogística modal e hipotética para além do que recebeu de Aristóteles.",
       "referenceIds": [
-        "ref.avicena.nafs.1-1"
+        "ref.adamson.islamico.integral"
       ],
       "unitIds": [
         "unit.f03.m02.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.farabi-ghazali",
       "sequence": 30,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.farabi",
       "toId": "thinker.ghazali",
       "type": "RESPONDS",
       "noteMarkdown": "A Incoerência dos filósofos examina teses de al-Fārābī e Ibn Sīnā.",
       "referenceIds": [
-        "ref.ghazali.tahafut.1"
+        "ref.ghazali.tahafut.1",
+        "ref.adamson.islamico.integral"
       ],
       "unitIds": [
         "unit.f03.m02.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.avicena-ghazali",
       "sequence": 31,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.avicena",
       "toId": "thinker.ghazali",
       "type": "RESPONDS",
       "noteMarkdown": "Al-Ghazālī examina vinte teses associadas a al-Fārābī e Ibn Sīnā.",
       "referenceIds": [
-        "ref.ghazali.tahafut.1"
+        "ref.ghazali.tahafut.1",
+        "ref.adamson.islamico.integral"
       ],
       "unitIds": [
         "unit.f03.m02.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.ghazali-averrois",
       "sequence": 32,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.ghazali",
       "toId": "thinker.averrois",
       "type": "RESPONDS",
@@ -1676,47 +1711,47 @@
       "unitIds": [
         "unit.f03.m02.u05"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.aristoteles-averrois",
       "sequence": 33,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.aristoteles",
       "toId": "thinker.averrois",
       "type": "RESUMES",
-      "noteMarkdown": "Seus comentários lhe valeram, entre os latinos, o nome de o Comentador.",
+      "noteMarkdown": "Ibn Rushd escreveu comentários a Aristóteles que lhe valeram, entre os latinos, o nome de «o Comentador».",
       "referenceIds": [
-        "ref.averroes.fasl.integral"
+        "ref.adamson.islamico.integral"
       ],
       "unitIds": [
         "unit.f03.m02.u05"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.avicena-suhrawardi",
       "sequence": 34,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.avicena",
       "toId": "thinker.suhrawardi",
       "type": "RESPONDS",
-      "noteMarkdown": "Contra a leitura de Ibn Sīnā, sustenta que a existência é uma consideração da mente.",
+      "noteMarkdown": "Contra uma leitura de Ibn Sīnā, al-Suhrawardī sustenta que a existência é uma consideração da mente.",
       "referenceIds": [
-        "ref.suhrawardi.ishraq.2-1"
+        "ref.suhrawardi.ishraq.1"
       ],
       "unitIds": [
         "unit.f03.m02.u06"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.aristoteles-maimonides",
       "sequence": 35,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.aristoteles",
       "toId": "thinker.maimonides",
       "type": "RESPONDS",
@@ -1727,13 +1762,13 @@
       "unitIds": [
         "unit.f03.m03.u03"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.anselmo-gaunilo",
       "sequence": 36,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.anselmo",
       "toId": "thinker.gaunilo",
       "type": "RESPONDS",
@@ -1744,17 +1779,17 @@
       "unitIds": [
         "unit.f03.m04.u01"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.anselmo-tomas",
       "sequence": 37,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.anselmo",
       "toId": "thinker.tomas",
       "type": "RESPONDS",
-      "noteMarkdown": "Tomás recusa a versão do argumento de Anselmo.",
+      "noteMarkdown": "Tomás recusa a versão do argumento associada a Anselmo.",
       "referenceIds": [
         "ref.tomas.st.1-2-3"
       ],
@@ -1762,13 +1797,13 @@
         "unit.f03.m04.u01",
         "unit.f03.m04.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.aristoteles-tomas",
       "sequence": 38,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.aristoteles",
       "toId": "thinker.tomas",
       "type": "RESUMES",
@@ -1779,30 +1814,31 @@
       "unitIds": [
         "unit.f03.m04.u04"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.avicena-tomas",
       "sequence": 39,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.avicena",
       "toId": "thinker.tomas",
       "type": "RESUMES",
-      "noteMarkdown": "As cinco vias retomam Ibn Sīnā, entre outros.",
+      "noteMarkdown": "Entre as fontes das cinco vias costuma-se indicar Ibn Sīnā, sobretudo na terceira; o alcance da dependência é discutido.",
       "referenceIds": [
-        "ref.tomas.st.1-2-3"
+        "ref.tomas.st.1-2-3",
+        "ref.marenbon.medieval.integral"
       ],
       "unitIds": [
         "unit.f03.m04.u04"
       ],
-      "neutralityChecked": false,
-      "attestation": "ATTESTED"
+      "neutralityChecked": true,
+      "attestation": "DEBATED"
     },
     {
       "id": "rel.maimonides-tomas",
       "sequence": 40,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.maimonides",
       "toId": "thinker.tomas",
       "type": "RESPONDS",
@@ -1813,30 +1849,30 @@
       "unitIds": [
         "unit.f03.m03.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.boecio-ockham",
       "sequence": 41,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.boecio",
       "toId": "thinker.ockham",
       "type": "TRANSMITS",
-      "noteMarkdown": "Os lógicos latinos herdaram a lógica de Aristóteles por Boécio e, depois, por novas traduções.",
+      "noteMarkdown": "Os lógicos latinos, entre eles Ockham, herdaram a lógica de Aristóteles por Boécio e, depois, por traduções dos séculos XII e XIII.",
       "referenceIds": [
-        "ref.ockham.summa.1-63"
+        "ref.marenbon.medieval.integral"
       ],
       "unitIds": [
         "unit.f03.m04.u07"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.upanisads-sankara",
       "sequence": 42,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.upanisads",
       "toId": "thinker.sankara",
       "type": "RESUMES",
@@ -1847,13 +1883,13 @@
       "unitIds": [
         "unit.f03.m05.u01"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.sankara-ramanuja",
       "sequence": 43,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.sankara",
       "toId": "thinker.ramanuja",
       "type": "RESPONDS",
@@ -1864,13 +1900,13 @@
       "unitIds": [
         "unit.f03.m05.u02"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.confucio-zhuxi",
       "sequence": 44,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.confucio",
       "toId": "thinker.zhu-xi",
       "type": "RESUMES",
@@ -1881,13 +1917,13 @@
       "unitIds": [
         "unit.f03.m05.u03"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.zhangzai-zhuxi",
       "sequence": 45,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.zhang-zai",
       "toId": "thinker.zhu-xi",
       "type": "TRANSMITS",
@@ -1898,79 +1934,83 @@
       "unitIds": [
         "unit.f03.m05.u03"
       ],
-      "neutralityChecked": false,
+      "neutralityChecked": true,
       "attestation": "ATTESTED"
     },
     {
       "id": "rel.cmp-confucio-aristoteles",
       "sequence": 46,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.confucio",
       "toId": "thinker.aristoteles",
       "type": "COMPARISON",
-      "noteMarkdown": "Família e cidade: onde começa a vida política para cada um.",
+      "noteMarkdown": "Sem contato histórico entre eles: família e cidade, e onde começa a vida política para cada um.",
       "referenceIds": [
-        "ref.aristoteles.politica.1"
+        "ref.aristoteles.politica.1",
+        "ref.confucio.analectos.f02"
       ],
       "unitIds": [
         "unit.f02.m06.u05"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "rel.cmp-zhuangzi-sexto",
       "sequence": 47,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.zhuangzi",
       "toId": "thinker.sexto",
       "type": "COMPARISON",
       "noteMarkdown": "Aproximam-se no uso do desacordo; se e em que sentido o Zhuangzi é cético é discutido.",
       "referenceIds": [
-        "ref.sexto.hp.1"
+        "ref.sexto.hp.1",
+        "ref.zhuangzi.1-2"
       ],
       "unitIds": [
         "unit.f02.m07.u04"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "rel.cmp-agostinho-descartes",
       "sequence": 48,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.agostinho",
       "toId": "thinker.descartes",
       "type": "COMPARISON",
-      "noteMarkdown": "A certeza de existir tem papéis diferentes: em Agostinho é o primeiro degrau de uma ascensão à verdade.",
+      "noteMarkdown": "A certeza de existir tem papéis diferentes: em Agostinho é o primeiro degrau de uma ascensão à verdade; em Descartes, o ponto de partida para reconstruir o conhecimento.",
       "referenceIds": [
-        "ref.descartes.meditacoes.m2"
+        "ref.descartes.meditacoes.m2",
+        "ref.agostinho.livre-arbitrio.1-2"
       ],
       "unitIds": [
         "unit.f03.m01.u03"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     },
     {
       "id": "rel.cmp-avicena-descartes",
       "sequence": 49,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "fromId": "thinker.avicena",
       "toId": "thinker.descartes",
       "type": "COMPARISON",
-      "noteMarkdown": "O homem suspenso é muitas vezes comparado ao penso, logo existo; a comparação é discutida.",
+      "noteMarkdown": "O homem suspenso é muitas vezes comparado ao penso, logo existo; a comparação é discutida e não implica influência demonstrada.",
       "referenceIds": [
-        "ref.avicena.nafs.1-1"
+        "ref.avicena.nafs.1-1",
+        "ref.descartes.meditacoes.m2"
       ],
       "unitIds": [
         "unit.f03.m02.u03"
       ],
-      "neutralityChecked": false
+      "neutralityChecked": true
     }
   ],
   "routes": [
     {
       "id": "route.mudanca",
       "sequence": 1,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "title": "O ser pode mudar?",
       "questionMarkdown": "Se nada nasce do nada, como explicar a mudança?",
       "relationIds": [
@@ -1983,9 +2023,9 @@
     {
       "id": "route.socratico",
       "sequence": 2,
-      "reviewStatus": "DRAFT",
-      "title": "De Sócrates a Agostinho",
-      "questionMarkdown": "Como um modo de perguntar atravessa séculos e línguas?",
+      "reviewStatus": "APPROVED",
+      "title": "De Sócrates ao platonismo cristão",
+      "questionMarkdown": "O que se conserva e o que se transforma quando uma filosofia passa de um autor a outro?",
       "relationIds": [
         "rel.socrates-platao",
         "rel.platao-aristoteles",
@@ -1996,8 +2036,8 @@
     {
       "id": "route.natureza-humana",
       "sequence": 3,
-      "reviewStatus": "DRAFT",
-      "title": "A natureza humana é boa?",
+      "reviewStatus": "APPROVED",
+      "title": "Como formar e governar pessoas?",
       "questionMarkdown": "Como se forma uma pessoa boa, e como se governa?",
       "relationIds": [
         "rel.confucio-mozi",
@@ -2009,7 +2049,7 @@
     {
       "id": "route.nao-eu",
       "sequence": 4,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "title": "Há um eu?",
       "questionMarkdown": "O que permanece em uma pessoa?",
       "relationIds": [
@@ -2020,7 +2060,7 @@
     {
       "id": "route.upanisads",
       "sequence": 5,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "title": "Um só real?",
       "questionMarkdown": "Como ler as Upaniṣads?",
       "relationIds": [
@@ -2031,7 +2071,7 @@
     {
       "id": "route.logica",
       "sequence": 6,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "title": "A lógica atravessa línguas",
       "questionMarkdown": "Como a lógica grega chega ao árabe e ao latim?",
       "relationIds": [
@@ -2045,7 +2085,7 @@
     {
       "id": "route.razao-revelacao",
       "sequence": 7,
-      "reviewStatus": "DRAFT",
+      "reviewStatus": "APPROVED",
       "title": "Os filósofos demonstraram?",
       "questionMarkdown": "Até onde vai a razão diante da lei religiosa?",
       "relationIds": [
@@ -2057,8 +2097,8 @@
     {
       "id": "route.deus",
       "sequence": 8,
-      "reviewStatus": "DRAFT",
-      "title": "Pode-se provar que Deus existe?",
+      "reviewStatus": "APPROVED",
+      "title": "O que se pode provar e dizer sobre Deus?",
       "questionMarkdown": "O que um argumento sobre Deus consegue mostrar?",
       "relationIds": [
         "rel.anselmo-gaunilo",
