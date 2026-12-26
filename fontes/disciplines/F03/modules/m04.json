@@ -732,7 +732,39 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f03.m04u03.hildegarda-scivias",
+            "reviewStatus": "APPROVED",
+            "kind": "ARTWORK",
+            "file": "media/F03/hildegarda-scivias.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A declaração inicial"
+            },
+            "captionMarkdown": "Miniatura do *Scivias*: Hildegarda recebe a visão e escreve, acompanhada por um monge.",
+            "altText": "Miniatura com fundo dourado: sob um arco, uma religiosa sentada escreve com um estilete numa tábua enquanto labaredas vermelhas descem sobre a sua cabeça; à direita, um monge espia por uma abertura, segurando um livro.",
+            "contextNote": "A composição é a de uma miniatura do códice de Rupertsberg, desaparecido em 1945. O que se vê é uma reprodução moderna, não o pergaminho medieval; o códice é conhecido por reproduções e por uma cópia feita à mão. O monge costuma ser identificado como Volmar, colaborador de Hildegarda.",
+            "credit": {
+              "creator": "Autoria desconhecida (oficina ligada a Hildegarda)",
+              "title": "Miniatura de abertura do Scivias",
+              "date": "século XII"
+            },
+            "source": {
+              "page": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+              "checkedAt": "2026-12-26",
+              "originalSha256": "21ce24ae86d11485e83de819f0d7f0959b2ff732c7ac7afcb15bc3963c0644a3"
+            },
+            "license": {
+              "code": "PUBLIC_DOMAIN",
+              "basis": "Composição de miniatura do século XII, vista em reprodução moderna (o códice original desapareceu em 1945). A página do arquivo a declara em domínio público; a origem exata da reprodução não foi conferida.",
+              "modifications": "Redução e conversão para WebP."
+            },
+            "sequence": 1,
+            "width": 752,
+            "height": 1100
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

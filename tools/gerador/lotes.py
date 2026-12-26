@@ -10,9 +10,10 @@ LOTS = [(1, '2.0.1', '2.1.0', '2026-12-26T03:00:00Z', 'Filosofia Antiga e Mediev
         (2, '2.1.0', '2.2.0', '2026-12-26T04:00:00Z', 'Filosofia Moderna, Filosofia Contemporânea e Existencialismo'),
         (3, '2.2.0', '2.3.0', '2026-12-26T05:00:00Z', 'Lógica, Epistemologia e Metafísica'),
         (4, '2.3.0', '2.4.0', '2026-12-26T06:00:00Z', 'Ética, Filosofia Política e Filosofia da Religião'),
-        (5, '2.4.0', '2.5.0', '2026-12-26T07:00:00Z', 'Filosofia da Ciência, Pensamento Crítico e Produção Filosófica')]
+        (5, '2.4.0', '2.5.0', '2026-12-26T07:00:00Z', 'Filosofia da Ciência, Pensamento Crítico e Produção Filosófica'),
+        (6, '2.5.0', '2.6.0', '2026-12-26T08:00:00Z', 'Filosofia Antiga e Medieval (imagens de acervo)')]
 # Situação definida pela banca de cada lote (reviews/LOTE<n>_philosophy-reviewer.md).
-STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True), 3: ('APPROVED', True), 4: ('APPROVED', True), 5: ('APPROVED', True)}
+STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True), 3: ('APPROVED', True), 4: ('APPROVED', True), 5: ('APPROVED', True), 6: ('APPROVED', True)}
 
 def load(rel):
     with open(os.path.join(ROOT, rel), encoding='utf-8') as f:
@@ -84,9 +85,15 @@ def enrich(number, src, dst, date, label, extra):
             for u in d['module']['units']:
                 key = u['id'].split('unit.')[-1]
                 used.add(key)
-                u['figures'] = [dict(f, sequence=i, width=webp_size(os.path.join(ROOT, f['file']))[0],
-                                     height=webp_size(os.path.join(ROOT, f['file']))[1]) for i, f in enumerate(figures.get(key, []), 1)]
-                u['narratives'] = [dict(n, sequence=i) for i, n in enumerate(narratives.get(key, []), 1)]
+                old_f, old_n = [], []
+                if data.get('MERGE'):
+                    new = {x['id'] for x in figures.get(key, []) + narratives.get(key, [])}
+                    old_f = [x for x in u.get('figures', []) if x['id'] not in new]
+                    old_n = [x for x in u.get('narratives', []) if x['id'] not in new]
+                u['figures'] = old_f + [dict(f, sequence=i, width=webp_size(os.path.join(ROOT, f['file']))[0],
+                                             height=webp_size(os.path.join(ROOT, f['file']))[1])
+                                        for i, f in enumerate(figures.get(key, []), len(old_f) + 1)]
+                u['narratives'] = old_n + [dict(n, sequence=i) for i, n in enumerate(narratives.get(key, []), len(old_n) + 1)]
                 u.setdefault('externalLinks', [])
             dump(rel, d)
     assert not (set(figures) | set(narratives)) - used, sorted((set(figures) | set(narratives)) - used)
