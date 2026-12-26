@@ -13,9 +13,10 @@ LOTS = [(1, '2.0.1', '2.1.0', '2026-12-26T03:00:00Z', 'Filosofia Antiga e Mediev
         (5, '2.4.0', '2.5.0', '2026-12-26T07:00:00Z', 'Filosofia da Ciência, Pensamento Crítico e Produção Filosófica'),
         (6, '2.5.0', '2.6.0', '2026-12-26T08:00:00Z', 'Filosofia Antiga e Medieval (imagens de acervo)'),
         (7, '2.6.0', '2.7.0', '2026-12-26T11:00:00Z', 'Filosofia Medieval, Contemporânea e Existencialismo (imagens de acervo)'),
-        (8, '2.7.0', '2.8.0', '2026-12-26T14:00:00Z', 'Filosofia Moderna (imagem de acervo) e correção de uma nota')]
+        (8, '2.7.0', '2.8.0', '2026-12-26T14:00:00Z', 'Filosofia Moderna (imagem de acervo) e correção de uma nota'),
+        (9, '2.8.0', '2.9.0', '2026-12-26T15:00:00Z', 'Filosofia Moderna (frontispício de Bacon em resolução maior, com a origem)')]
 # Situação definida pela banca de cada lote (reviews/LOTE<n>_philosophy-reviewer.md).
-STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True), 3: ('APPROVED', True), 4: ('APPROVED', True), 5: ('APPROVED', True), 6: ('APPROVED', True), 7: ('APPROVED', True), 8: ('APPROVED', True)}
+STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True), 3: ('APPROVED', True), 4: ('APPROVED', True), 5: ('APPROVED', True), 6: ('APPROVED', True), 7: ('APPROVED', True), 8: ('APPROVED', True), 9: ('APPROVED', True)}
 
 def load(rel):
     with open(os.path.join(ROOT, rel), encoding='utf-8') as f:
@@ -111,7 +112,7 @@ def enrich(number, src, dst, date, label, extra):
             changes += [{"entityId": x['id'], "entityType": etype, "changeType": "ADDED", "note": note} for x in items[unit]]
     changes += [{"entityId": r['id'], "entityType": "REFERENCE", "changeType": "ADDED", "note": "Referência nova."}
                 for refs in data.get('REFERENCES', {}).values() for r in refs]
-    changes += [{"entityId": i, "entityType": "FIGURE", "changeType": "MODIFIED_EDITORIAL", "note": "Correção de texto."}
+    changes += [{"entityId": i, "entityType": "FIGURE", "changeType": "MODIFIED_EDITORIAL", "note": data.get('FIX_NOTE', 'Correção de texto.')}
                 for i in fixes]
     changes += [{"entityId": i, "entityType": t, "changeType": "MODIFIED_EDITORIAL", "note": "Redação em linguagem comum."} for t, i in extra]
 
