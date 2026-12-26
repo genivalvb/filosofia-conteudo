@@ -231,8 +231,55 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f13.m03u01.o-ciclo-em-kuhn",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F13/o-ciclo-em-kuhn.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Anomalia e crise"
+            },
+            "captionMarkdown": "A sequência descrita por Kuhn, em esquema.",
+            "altText": "Quatro caixas ligadas por setas para baixo: ciência normal, anomalias, crise e revolução, esta com novo paradigma e nova ciência normal. Nota: nem toda anomalia gera crise, nem toda crise, revolução.",
+            "longDescriptionMarkdown": "1. Ciência normal: resolver enigmas dentro de um paradigma.\n2. Anomalias: o que não se encaixa.\n3. Crise: anomalias acumuladas ou centrais; disputa entre candidatos.\n4. Revolução: novo paradigma, e com ele nova ciência normal.\n\nÉ um esquema: nem toda anomalia leva a crise, e nem toda crise termina em revolução.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Anomalia e crise",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 1036
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f13.m03u01.as-cartas-trocadas",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Anomalia e crise"
+            },
+            "kind": "CASE",
+            "title": "As cartas trocadas",
+            "bodyMarkdown": "Kuhn relata uma experiência dos psicólogos Bruner e Postman. Cartas de baralho eram mostradas por instantes, e algumas estavam alteradas: um seis de espadas vermelho, um quatro de copas preto. No começo, as pessoas as identificavam sem hesitar como cartas normais. Com exposições mais longas, vinham a hesitação e o incômodo, até que, em geral, percebiam a troca e passavam a reconhecê-la. Algumas poucas não conseguiram e ficaram perturbadas.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f13.paradigma"
+            ],
+            "questionMarkdown": "Kuhn toma o caso como esquema do processo de descoberta. Onde a comparação com a ciência ajuda e onde ela pode falhar?",
+            "neutralityChecked": true,
+            "referenceId": "ref.kuhn.structure.normal",
+            "attributionNote": "Recontado de Kuhn, *A estrutura das revoluções científicas*, capítulo 6.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -457,7 +504,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f13.m03u02.programa-de-pesquisa",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F13/programa-de-pesquisa.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Lakatos"
+            },
+            "captionMarkdown": "As partes de um programa de pesquisa, segundo Lakatos.",
+            "altText": "Duas caixas, núcleo duro e cinturão protetor; no rodapé, a diferença entre programa progressivo e degenerativo.",
+            "longDescriptionMarkdown": "- Núcleo duro: protegido por decisão metodológica.\n- Cinturão protetor: hipóteses auxiliares que se ajustam.\n\nProgressivo: os ajustes preveem fatos novos que se confirmam. Degenerativo: apenas acomodam o já sabido.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Lakatos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 638
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

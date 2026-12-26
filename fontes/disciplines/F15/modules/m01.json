@@ -186,7 +186,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f15.m01u01.do-tema-ao-problema",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F15/do-tema-ao-problema.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Como afunilar"
+            },
+            "captionMarkdown": "Três movimentos para sair do tema e chegar ao problema.",
+            "altText": "Três caixas: delimitar, situar e declarar o que está em jogo.",
+            "longDescriptionMarkdown": "1. Delimitar os conceitos: em que sentido serão usados.\n2. Situar quem já respondeu, com localizador.\n3. Declarar o que está em jogo: o que muda se uma resposta for verdadeira.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Como afunilar",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 626
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

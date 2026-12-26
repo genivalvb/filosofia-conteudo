@@ -9,9 +9,10 @@ REPO = os.path.dirname(ROOT)
 LOTS = [(1, '2.0.1', '2.1.0', '2026-12-26T03:00:00Z', 'Filosofia Antiga e Medieval'),
         (2, '2.1.0', '2.2.0', '2026-12-26T04:00:00Z', 'Filosofia Moderna, Filosofia Contemporânea e Existencialismo'),
         (3, '2.2.0', '2.3.0', '2026-12-26T05:00:00Z', 'Lógica, Epistemologia e Metafísica'),
-        (4, '2.3.0', '2.4.0', '2026-12-26T06:00:00Z', 'Ética, Filosofia Política e Filosofia da Religião')]
+        (4, '2.3.0', '2.4.0', '2026-12-26T06:00:00Z', 'Ética, Filosofia Política e Filosofia da Religião'),
+        (5, '2.4.0', '2.5.0', '2026-12-26T07:00:00Z', 'Filosofia da Ciência, Pensamento Crítico e Produção Filosófica')]
 # Situação definida pela banca de cada lote (reviews/LOTE<n>_philosophy-reviewer.md).
-STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True), 3: ('APPROVED', True), 4: ('APPROVED', True)}
+STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True), 3: ('APPROVED', True), 4: ('APPROVED', True), 5: ('APPROVED', True)}
 
 def load(rel):
     with open(os.path.join(ROOT, rel), encoding='utf-8') as f:
@@ -68,6 +69,12 @@ def enrich(number, src, dst, date, label, extra):
         if note: n["attributionNote"] = note
         narratives.setdefault(unit, []).append(n)
 
+    for code, refs in data.get('REFERENCES', {}).items():
+        bib = load(f'bibliography/{code}.json')
+        have = {r['id'] for r in bib['references']}
+        bib['references'] += [r for r in refs if r['id'] not in have]
+        dump(f'bibliography/{code}.json', bib)
+
     changes, used = [], set()
     codes = sorted({u[:3].upper() for u in [*figures, *narratives]})
     for code in codes:
@@ -86,6 +93,8 @@ def enrich(number, src, dst, date, label, extra):
     for items, etype, note in ((figures, 'FIGURE', 'Figura nova.'), (narratives, 'NARRATIVE', 'Narrativa nova.')):
         for unit in sorted(items):
             changes += [{"entityId": x['id'], "entityType": etype, "changeType": "ADDED", "note": note} for x in items[unit]]
+    changes += [{"entityId": r['id'], "entityType": "REFERENCE", "changeType": "ADDED", "note": "Referência nova."}
+                for refs in data.get('REFERENCES', {}).values() for r in refs]
     changes += [{"entityId": i, "entityType": t, "changeType": "MODIFIED_EDITORIAL", "note": "Redação em linguagem comum."} for t, i in extra]
 
     m = load('manifest.json')

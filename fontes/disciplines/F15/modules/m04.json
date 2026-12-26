@@ -187,7 +187,27 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f15.m04u01.o-paragrafo-que-sobrava",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O esboço reverso"
+            },
+            "kind": "CASE",
+            "title": "O parágrafo que sobrava",
+            "bodyMarkdown": "Um estudante resume em uma frase cada parágrafo do seu ensaio sobre a responsabilidade. Lidas em sequência, as frases dizem: apresenta o problema; enuncia a tese; dá o argumento; conta a história do conceito de vontade; responde a uma objeção. A quarta frase não se liga às vizinhas. E a quinta responde a uma objeção que o texto nunca chegou a formular. O parágrafo da história, que lhe custou mais trabalho, era o que menos servia à tese.",
+            "origin": "ORIGINAL",
+            "conceptIds": [
+              "concept.f15.esboco-reverso"
+            ],
+            "questionMarkdown": "O que você faria com o parágrafo da história: cortar, mudar de lugar, mudar a tese ou outra coisa? Por quê?",
+            "neutralityChecked": true,
+            "attributionNote": "Caso criado para o curso.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -368,7 +388,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f15.m04u02.o-eclesiastes-reescrito",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Clareza"
+            },
+            "kind": "CASE",
+            "title": "A corrida não é dos ligeiros",
+            "bodyMarkdown": "Para mostrar o vício que critica, Orwell toma uma frase do *Eclesiastes*, que diz, em resumo, que a corrida não é dos ligeiros nem a batalha dos fortes, mas que o tempo e o acaso alcançam a todos. Depois escreve uma paródia dela no inglês moderno que critica: a consideração objetiva dos fenômenos contemporâneos obriga a concluir que o êxito ou o fracasso nas atividades competitivas não mostra tendência a ser proporcional à capacidade inata, e que um considerável elemento de imprevisibilidade deve invariavelmente ser levado em conta. As imagens desapareceram, e com elas quase tudo o que se via.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f15.clareza"
+            ],
+            "questionMarkdown": "Tome uma frase sua e reescreva-a dizendo quem faz o quê. O que sobra?",
+            "neutralityChecked": true,
+            "referenceId": "ref.orwell.politics.integral",
+            "attributionNote": "Recontado de Orwell, «A política e a língua inglesa» (1946).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]

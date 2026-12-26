@@ -224,7 +224,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f13.m02u01.os-cisnes-brancos",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Assimetria"
+            },
+            "kind": "CASE",
+            "title": "Os cisnes brancos",
+            "bodyMarkdown": "Por maior que seja o número de cisnes brancos observados, escreve Popper, isso não justifica concluir que todos os cisnes são brancos. O próximo pode não ser. Suponha agora que alguém registre um único cisne negro. Se aceitarmos esse registro, ele contradiz logicamente a frase «todos os cisnes são brancos». Mas Popper adverte que ocorrências isoladas e não reproduzíveis pouco significam para a ciência: uma teoria só se considera falseada quando se descobre um efeito reprodutível que a refuta.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f13.falseabilidade"
+            ],
+            "questionMarkdown": "O que precisaria acontecer, além de um único registro, para que você abandonasse a frase? Por quê?",
+            "neutralityChecked": true,
+            "referenceId": "ref.popper.logic.1-4",
+            "attributionNote": "Recontado de Popper, *A lógica da pesquisa científica*, capítulos 1 e 4; o cisne negro é uma ilustração acrescentada pelo curso.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

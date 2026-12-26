@@ -368,7 +368,27 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f15.m02u02.a-troca-de-palavras",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Plágio"
+            },
+            "kind": "CASE",
+            "title": "Só troquei as palavras",
+            "bodyMarkdown": "Uma estudante lê num comentário uma explicação muito boa de um argumento. Reescreve o parágrafo frase por frase, trocando «demonstra» por «mostra» e «portanto» por «assim», e o entrega sem indicar a fonte. «Não copiei nada», diz. As palavras mudaram; a ordem das ideias, os exemplos e a solução continuam sendo de outra pessoa.",
+            "origin": "ORIGINAL",
+            "conceptIds": [
+              "concept.f15.plagio"
+            ],
+            "questionMarkdown": "O que ela precisaria fazer para que um leitor distinguisse o que é dela do que é do comentário?",
+            "neutralityChecked": true,
+            "attributionNote": "Caso criado para o curso.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]

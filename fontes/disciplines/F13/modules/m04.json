@@ -215,7 +215,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f13.m04u01.explanans-e-explanandum",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F13/explanans-e-explanandum.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O modelo"
+            },
+            "captionMarkdown": "O modelo de explicação de Hempel e Oppenheim.",
+            "altText": "Duas caixas ligadas por uma seta para baixo: o explanans (leis gerais mais condições iniciais) e o explanandum (o fato a explicar).",
+            "longDescriptionMarkdown": "O *explanans* reúne leis gerais e condições iniciais; dele se deduz o *explanandum*, o fato a explicar. O argumento deve ser válido, conter pelo menos uma lei, ter conteúdo empírico e premissas verdadeiras.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: O modelo",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 538
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

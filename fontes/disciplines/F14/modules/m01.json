@@ -221,8 +221,55 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f14.m01u01.esquema-de-toulmin",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F14/esquema-de-toulmin.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O esquema de Toulmin"
+            },
+            "captionMarkdown": "Os elementos do esquema de Toulmin.",
+            "altText": "Seis caixas: dados, conclusão, garantia, apoio, qualificador e refutação.",
+            "longDescriptionMarkdown": "- Dados: de onde se parte.\n- Conclusão: o que se afirma.\n- Garantia: o que autoriza passar dos dados à conclusão.\n- Apoio: o que sustenta a garantia.\n- Qualificador: com que força se conclui.\n- Refutação: em que condições a conclusão não vale.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: O esquema de Toulmin",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 606
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f14.m01u01.nascido-nas-bermudas",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O esquema de Toulmin"
+            },
+            "kind": "CASE",
+            "title": "Nascido nas Bermudas",
+            "bodyMarkdown": "Harry nasceu nas Bermudas. Logo, presumivelmente, é súdito britânico. O que autoriza o passo? Quem nasce nas Bermudas geralmente é súdito britânico. E o que sustenta essa regra? Certas leis. O «presumivelmente» não é enfeite: a conclusão pode não valer, por exemplo, se os pais de Harry fossem estrangeiros ou se ele tivesse se naturalizado norte-americano. O exemplo é de Toulmin e reflete a lei da época em que foi escrito.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f14.garantia-toulmin"
+            ],
+            "questionMarkdown": "Mude um elemento do caso (o dado, a garantia ou o apoio): o «presumivelmente» deveria ficar mais forte, mais fraco ou igual? Justifique.",
+            "neutralityChecked": true,
+            "referenceId": "ref.toulmin.uses.3",
+            "attributionNote": "Recontado de Toulmin, *Os usos do argumento*, capítulo 3.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -440,7 +487,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f14.m01u02.tres-de-manha",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Na prática"
+            },
+            "kind": "PARABLE",
+            "title": "Três de manhã, quatro à tarde",
+            "bodyMarkdown": "No *Zhuangzi*, um tratador de macacos anuncia a ração de bolotas: três de manhã e quatro à tarde. Os macacos se enfurecem. Está bem, diz ele: quatro de manhã e três à tarde. Os macacos ficam todos contentes. No total, nada mudou, mas a alegria e a raiva se puseram em movimento. O texto conta a história para explicar o que chama de «três de manhã»: esgotar o espírito para fazer das coisas uma só, sem saber que elas já são o mesmo.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f14.caridade-interpretativa"
+            ],
+            "questionMarkdown": "Como distinguir um desacordo real de duas maneiras de dizer o mesmo?",
+            "neutralityChecked": true,
+            "referenceId": "ref.zhuangzi.1-2",
+            "attributionNote": "Recontado do *Zhuangzi*, capítulo 2. A aplicação à leitura caridosa é do curso, não do texto.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

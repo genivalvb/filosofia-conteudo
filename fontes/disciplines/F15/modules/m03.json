@@ -192,8 +192,55 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f15.m03u01.esquema-do-ensaio",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F15/esquema-do-ensaio.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um esquema útil"
+            },
+            "captionMarkdown": "Um esquema de ensaio, entre outros possíveis.",
+            "altText": "Três caixas em sequência: introdução, desenvolvimento e conclusão, com o que cada uma faz.",
+            "longDescriptionMarkdown": "- Introdução: problema, tese e plano.\n- Desenvolvimento: conceitos, argumento, objeção e resposta.\n- Conclusão: o que se ganhou e o que fica aberto.\n\nNão é a única forma; importa que cada parte tenha função.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Um esquema útil",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 781
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f15.m03u01.o-epitafio-de-midas",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um corpo organizado"
+            },
+            "kind": "ANECDOTE",
+            "title": "O epitáfio de Midas",
+            "bodyMarkdown": "Para mostrar o que falta a um discurso sem ordem, Sócrates cita no *Fedro* um epitáfio que se dizia estar no túmulo de Midas. Nele, uma donzela de bronze declara que jaz sobre o túmulo e que, enquanto a água correr e as árvores crescerem, ficará ali anunciando aos passantes que Midas está enterrado. Note, diz Sócrates, que não faz diferença qual verso se diga primeiro ou por último.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f15.funcao"
+            ],
+            "questionMarkdown": "Faça o teste num texto seu: que parágrafos poderiam trocar de lugar sem que nada se perdesse?",
+            "neutralityChecked": true,
+            "referenceId": "ref.platao.fedro.264c",
+            "attributionNote": "Recontado de Platão, *Fedro* 264c–e.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -381,7 +428,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f15.m03u02.onde-a-objecao-atinge",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F15/onde-a-objecao-atinge.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três tipos"
+            },
+            "captionMarkdown": "Os três alvos de uma objeção.",
+            "altText": "Três caixas: a premissa (falsa ou não justificada), a inferência (não se segue) e a conclusão (contraexemplo ou consequência inaceitável).",
+            "longDescriptionMarkdown": "- Premissa: é falsa ou não justificada.\n- Inferência: a conclusão não se segue.\n- Conclusão: há contraexemplo ou consequência inaceitável.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Três tipos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 709
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       }

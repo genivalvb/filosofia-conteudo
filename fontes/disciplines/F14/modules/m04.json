@@ -192,7 +192,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f14.m04u01.tres-tipos-de-disputa",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F14/tres-tipos-de-disputa.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três tipos"
+            },
+            "captionMarkdown": "Os três tipos de discussão na tradição do Nyāya.",
+            "altText": "Três caixas: vāda, jalpa e vitaṇḍā, cada uma com o seu fim.",
+            "longDescriptionMarkdown": "- *Vāda*: discussão que busca a verdade.\n- *Jalpa*: busca vencer defendendo uma tese.\n- *Vitaṇḍā*: busca vencer só atacando, sem estabelecer tese própria.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Três tipos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 709
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

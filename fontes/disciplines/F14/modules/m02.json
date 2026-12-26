@@ -221,7 +221,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f14.m02u01.mil-pessoas",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F14/mil-pessoas.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um exemplo"
+            },
+            "captionMarkdown": "O exemplo das 1.000 pessoas, em frequências.",
+            "altText": "Exemplo com números hipotéticos: de 1.000 pessoas, 10 têm a condição, e 9 delas dão positivo; 990 não têm, e cerca de 50 delas dão positivo. Só 9 dos cerca de 59 positivos têm a condição, cerca de 15%.",
+            "longDescriptionMarkdown": "- Em 1.000 pessoas, 10 têm a condição e 990 não.\n- Das 10, o teste acerta 9.\n- Das 990, erra 5%: cerca de 50.\n\nEntre cerca de 59 positivos, só 9 têm a condição: cerca de 15%.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Um exemplo",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 679
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -440,7 +466,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f14.m02u02.bibliotecario-ou-agricultor",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três atalhos"
+            },
+            "kind": "CASE",
+            "title": "Bibliotecário ou agricultor?",
+            "bodyMarkdown": "Steve é descrito como muito tímido e retraído, sempre prestativo, mas com pouco interesse pelas pessoas; dócil e arrumado, precisa de ordem e estrutura e tem paixão por detalhes. O artigo pergunta como se avalia a probabilidade de ele ter cada uma de várias ocupações, entre elas agricultor e bibliotecário. Fique só com essas duas. Quem se guia pela semelhança tende a escolher «bibliotecário», porque o retrato se parece com a imagem que se faz de um. Tversky e Kahneman lembram o que essa resposta deixa de lado: há muito mais agricultores do que bibliotecários na população.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f14.heuristica"
+            ],
+            "questionMarkdown": "Em que condições o retrato deveria pesar mais do que a proporção entre as ocupações? Explique.",
+            "neutralityChecked": true,
+            "referenceId": "ref.tversky.judgment.integral",
+            "attributionNote": "Recontado de Tversky e Kahneman, «Julgamento sob incerteza» (1974).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
