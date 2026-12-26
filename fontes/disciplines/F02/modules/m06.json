@@ -212,7 +212,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f02.m06u01.quatro-causas",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F02/quatro-causas.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "As quatro causas"
+            },
+            "captionMarkdown": "Quatro respostas à pergunta «por quê?» (*Física* II 3).",
+            "altText": "Quatro caixas: causa material, formal, eficiente e final, cada uma com sua pergunta e um exemplo.",
+            "longDescriptionMarkdown": "- Material: de que é feito? O bronze da estátua.\n- Formal: o que é? A forma, expressa na definição.\n- Eficiente: de onde vem a mudança? O pai em relação ao filho; quem deliberou.\n- Final: para quê? A saúde, em vista da qual se caminha.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: As quatro causas",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 588
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

@@ -408,7 +408,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f02.m07u02.o-animal-o-ovo-e-o-campo",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três partes"
+            },
+            "kind": "PARABLE",
+            "title": "O animal, o ovo e o campo",
+            "bodyMarkdown": "Para mostrar como as partes da filosofia se ligam, os estoicos, conta Diógenes Laércio, usavam imagens. A filosofia seria como um animal: a lógica são os ossos e os nervos; a ética, a carne; a física, a alma. Ou como um ovo: a casca é a lógica, a clara é a ética, a gema é a física. Ou como um campo fértil: a lógica é a cerca, a ética é o fruto, a física é a terra ou as árvores. Havia quem dissesse que nenhuma parte está separada das outras: elas se misturam.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f02.tres-partes"
+            ],
+            "questionMarkdown": "Cada imagem sugere a mesma relação entre as três partes? Qual delas dá à lógica o papel mais importante?",
+            "neutralityChecked": true,
+            "referenceId": "ref.diogenes.vidas.7-39",
+            "attributionNote": "Recontado de Diógenes Laércio VII 39–40.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -839,8 +860,56 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f02.m07u04.modos-de-agripa",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F02/modos-de-agripa.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Os cinco modos de Agripa"
+            },
+            "captionMarkdown": "Os cinco modos que Sexto atribui aos céticos mais recentes (I 164–177); Diógenes Laércio (IX 88) os liga a Agripa.",
+            "altText": "Cinco caixas: desacordo, regresso ao infinito, relatividade, hipótese e círculo.",
+            "longDescriptionMarkdown": "- Desacordo: há divergência sem solução.\n- Regresso ao infinito: toda prova exige outra.\n- Relatividade: algo aparece assim em relação a quem julga e ao que o acompanha.\n- Hipótese: parte-se de algo sem prova.\n- Círculo: a prova precisa daquilo que se quer provar.\n\nPara justificar uma tese, o dogmático cai em regresso, em hipótese ou em círculo.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Os cinco modos de Agripa",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 807
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f02.m07u04.a-esponja-de-apeles",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Equipolência e suspensão"
+            },
+            "kind": "ANECDOTE",
+            "title": "A esponja de Apeles",
+            "bodyMarkdown": "Sexto conta que o pintor Apeles queria representar a espuma na boca de um cavalo. Tentou muitas vezes sem conseguir, desistiu e atirou contra o quadro a esponja em que limpava as tintas do pincel. A marca da esponja produziu a imagem da espuma. Assim, diz Sexto, os céticos esperavam alcançar a tranquilidade decidindo o que é verdadeiro; não conseguindo, suspenderam o juízo, e a tranquilidade veio em seguida, como que por acaso.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f02.epoche",
+              "concept.f02.isostheneia"
+            ],
+            "questionMarkdown": "Dá para buscar de propósito algo que, segundo a história, só vem quando se desiste?",
+            "neutralityChecked": true,
+            "referenceId": "ref.sexto.hp.1",
+            "attributionNote": "Recontado de Sexto Empírico, *Hipotiposes pirrônicas* I 28–29.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -1053,7 +1122,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f02.m07u05.a-estatua-interior",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Sobre o belo (I.6)"
+            },
+            "kind": "PARABLE",
+            "title": "Esculpir a própria estátua",
+            "bodyMarkdown": "Volta-te para ti mesmo e olha, aconselha Plotino. Se ainda não te vês belo, faz como o escultor de uma estátua que precisa tornar-se bela: ele tira aqui, alisa ali, torna uma linha mais leve e outra mais pura, até que apareça na estátua um belo rosto. Faz o mesmo: retira o supérfluo, endireita o torto, clareia o que está escuro, e não pares de trabalhar a tua estátua até que brilhe nela a virtude.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f02.uno"
+            ],
+            "questionMarkdown": "Nessa imagem, a beleza é algo que se acrescenta ou que já está lá? Que diferença isso faz para a ética?",
+            "neutralityChecked": true,
+            "referenceId": "ref.plotino.1-6",
+            "attributionNote": "Recontado de Plotino, *Enéadas* I.6.9.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]

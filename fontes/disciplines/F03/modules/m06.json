@@ -228,7 +228,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f03.m06u01.respostas-sobre-universais",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F03/respostas-sobre-universais.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um mapa de respostas"
+            },
+            "captionMarkdown": "Algumas respostas ao problema dos universais. Os rótulos simplificam.",
+            "altText": "Cinco caixas: a resposta que Boécio expõe, realismo forte, realismo moderado, a posição de Escoto e conceitualismo ou nominalismo.",
+            "longDescriptionMarkdown": "- Boécio expõe (e atribui a Alexandre de Afrodísia): a mente, pela abstração, considera à parte o que só existe nos sensíveis; ele avisa que não decide por isso contra Platão.\n- Realismo forte: há naturezas universais independentes da mente.\n- Realismo moderado: a natureza existe nas coisas individualizada e, como universal, só no intelecto.\n- Escoto: natureza comum com unidade menor que a numérica.\n- Conceitualismo ou nominalismo: universal é o que se predica, palavra ou conceito.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Um mapa de respostas",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 1221
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },

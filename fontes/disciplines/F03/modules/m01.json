@@ -535,8 +535,56 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
-        "narratives": [],
+        "figures": [
+          {
+            "id": "fig.f03.m01u02.tres-presentes",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F03/tres-presentes.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três presentes"
+            },
+            "captionMarkdown": "Os três presentes na alma (*Confissões* XI 20).",
+            "altText": "Três caixas em coluna: memória, atenção e expectativa.",
+            "longDescriptionMarkdown": "- Presente do passado: a memória.\n- Presente do presente: a visão direta, ligada à atenção.\n- Presente do futuro: a expectativa.\n\nOs três estão na alma.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Três presentes",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 626
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f03.m01u02.o-salmo-recitado",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Distensão da alma"
+            },
+            "kind": "CASE",
+            "title": "O salmo que se recita",
+            "bodyMarkdown": "Vou recitar um salmo que sei de cor, propõe Agostinho. Antes de começar, a minha expectativa se estende ao salmo inteiro. Quando começo, o que vou dizendo passa da expectativa para a memória, e a minha ação se divide entre lembrar o que já disse e esperar o que ainda direi. A atenção, porém, está presente, e por ela o que era futuro atravessa para se tornar passado. O que vale para o salmo, acrescenta, vale para cada parte e cada sílaba, para uma vida inteira e para a história dos seres humanos.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f03.distentio",
+              "concept.f03.tres-presentes"
+            ],
+            "questionMarkdown": "Ouvindo uma música conhecida, onde estão as notas que já soaram e as que ainda vêm?",
+            "neutralityChecked": true,
+            "referenceId": "ref.agostinho.confissoes.11",
+            "attributionNote": "Recontado de Agostinho, *Confissões* XI 28.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

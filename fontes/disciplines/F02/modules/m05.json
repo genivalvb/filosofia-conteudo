@@ -655,7 +655,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f02.m05u03.o-nascimento-de-eros",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Eros intermediário"
+            },
+            "kind": "PARABLE",
+            "title": "O nascimento de Eros",
+            "bodyMarkdown": "Diotima conta que, quando nasceu Afrodite, os deuses fizeram um banquete, e entre eles estava Poros, o Recurso. Depois da ceia chegou Penia, a Pobreza, para mendigar, e ficou à porta. Poros, embriagado de néctar, pois ainda não havia vinho, foi ao jardim de Zeus e adormeceu. Penia, pensando na própria falta de recursos, quis ter um filho dele, deitou-se ao seu lado e concebeu Eros. Por isso Eros é pobre como a mãe, sem casa, e como o pai está sempre a tramar um meio de alcançar o que é belo e bom: nem sábio nem ignorante, mas amante do saber.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f02.eros"
+            ],
+            "questionMarkdown": "Por que nem quem já é sábio nem quem não percebe a própria ignorância procuraria o saber? Você concorda?",
+            "neutralityChecked": true,
+            "referenceId": "ref.platao.banquete.201-212",
+            "attributionNote": "Mito contado por Diotima, recontado de Platão, *Banquete* 203b–204b.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -893,7 +914,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f02.m05u04.cidade-e-alma",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F02/cidade-e-alma.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três exemplos"
+            },
+            "captionMarkdown": "O paralelo entre cidade e alma no livro IV da *República*.",
+            "altText": "Três pares de caixas: governantes e parte racional; auxiliares e parte irascível; produtores e parte apetitiva.",
+            "longDescriptionMarkdown": "A cada classe da cidade corresponde uma parte da alma:\n\n- governantes: a parte racional, que calcula e delibera;\n- auxiliares: a parte irascível, da indignação e do ímpeto;\n- produtores: a parte apetitiva, da fome, da sede e de outros desejos.\n\nNa cidade e na alma, a justiça consiste em cada parte cumprir a sua função.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Três exemplos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 662
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -1144,7 +1191,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f02.m05u05.linha-dividida",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F02/linha-dividida.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A Linha"
+            },
+            "captionMarkdown": "A linha dividida de *República* 509d–511e, da imagem à inteligência.",
+            "altText": "Quatro caixas em coluna, de cima para baixo: inteligência, pensamento, crença e imaginação.",
+            "longDescriptionMarkdown": "De cima para baixo:\n\n1. Inteligência (*nóēsis*): as Formas, pela dialética.\n2. Pensamento (*diánoia*): objetos matemáticos, a partir de hipóteses.\n3. Crença (*pístis*): animais, plantas, artefatos.\n4. Imaginação (*eikasía*): sombras e reflexos.\n\nAs duas primeiras seções pertencem ao inteligível; as duas últimas, ao visível. O desenho não representa as proporções da linha.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: A Linha",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 886
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -1360,7 +1433,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f02.m05u06.socrates-parteiro",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Primeira definição"
+            },
+            "kind": "ANECDOTE",
+            "title": "O filho da parteira",
+            "bodyMarkdown": "Sócrates lembra a Teeteto que é filho de uma parteira, Fenarete, e diz exercer a mesma arte, com uma diferença: assiste homens, não mulheres, e cuida do parto das almas, não dos corpos. Assim como as parteiras, que já passaram da idade de dar à luz, ele se diz estéril: não gera sabedoria; o que faz é ajudar o outro a trazer à luz o que carrega e depois examinar se nasceu algo verdadeiro ou apenas uma imagem vã. As dores de Teeteto, diz, são sinal de que ele não está vazio.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f02.maieutica"
+            ],
+            "questionMarkdown": "O que Sócrates pode fazer pelo interlocutor se não lhe transmite a resposta?",
+            "neutralityChecked": true,
+            "referenceId": "ref.platao.teeteto.148-151",
+            "attributionNote": "Recontado de Platão, *Teeteto* 148e–151d.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]
