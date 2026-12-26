@@ -7,9 +7,10 @@ import linguagem
 
 REPO = os.path.dirname(ROOT)
 LOTS = [(1, '2.0.1', '2.1.0', '2026-12-26T03:00:00Z', 'Filosofia Antiga e Medieval'),
-        (2, '2.1.0', '2.2.0', '2026-12-26T04:00:00Z', 'Filosofia Moderna, Filosofia Contemporânea e Existencialismo')]
+        (2, '2.1.0', '2.2.0', '2026-12-26T04:00:00Z', 'Filosofia Moderna, Filosofia Contemporânea e Existencialismo'),
+        (3, '2.2.0', '2.3.0', '2026-12-26T05:00:00Z', 'Lógica, Epistemologia e Metafísica')]
 # Situação definida pela banca de cada lote (reviews/LOTE<n>_philosophy-reviewer.md).
-STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True)}
+STATUS = {1: ('APPROVED', True), 2: ('APPROVED', True), 3: ('APPROVED', True)}
 
 def load(rel):
     with open(os.path.join(ROOT, rel), encoding='utf-8') as f:

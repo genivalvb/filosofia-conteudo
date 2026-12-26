@@ -202,7 +202,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f07.m06u01.cinco-membros",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F07/cinco-membros.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Os cinco membros"
+            },
+            "captionMarkdown": "Os cinco membros da inferência (*Nyāya-sūtra* 1.1.32–39), ilustrados com o fogo na montanha, em formulação posterior ao sūtra.",
+            "altText": "Cinco caixas em coluna ligadas por setas: tese, razão, exemplo, aplicação e conclusão.",
+            "longDescriptionMarkdown": "1. Tese: há fogo na montanha.\n2. Razão: porque há fumaça.\n3. Exemplo: onde há fumaça há fogo, como na cozinha.\n4. Aplicação: a montanha é assim.\n5. Conclusão: portanto, há fogo na montanha.\n\nO exemplo do fogo e a regra geral no terceiro membro («onde há fumaça há fogo») são da formulação posterior; no *Nyāya-sūtra*, o terceiro membro é um caso familiar.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Os cinco membros",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 1018
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -989,7 +1015,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f07.m06u05.matar-ladroes",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Quando o paralelo falha"
+            },
+            "kind": "CASE",
+            "title": "Matar ladrões",
+            "bodyMarkdown": "A Seleção Menor observa que frases paralelas nem sempre andam juntas. Um cavalo branco é um cavalo, e montar um cavalo branco é montar um cavalo. Mas, afirmam os moístas, um ladrão é uma pessoa, e matar ladrões não é matar pessoas. A forma das frases é a mesma dos cavalos; a conclusão, dizem eles, não segue.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f07.mou"
+            ],
+            "questionMarkdown": "Onde está a diferença entre o caso do cavalo e o do ladrão? A resposta moísta convence você?",
+            "neutralityChecked": true,
+            "referenceId": "ref.mozi.xiaoqu",
+            "attributionNote": "Recontado da Seleção Menor (*Mozi*, livro 45).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

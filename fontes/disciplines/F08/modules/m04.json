@@ -221,7 +221,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f08.m04u01.analise-tripartite",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F08/analise-tripartite.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A análise"
+            },
+            "captionMarkdown": "A análise tripartite do conhecimento e o problema de Gettier.",
+            "altText": "Três caixas com as condições: verdade, crença e justificação; abaixo, a observação de Gettier.",
+            "longDescriptionMarkdown": "S sabe que p, segundo a análise, se: p é verdadeira; S crê que p; S está justificado em crer que p.\n\nGettier argumenta que as três juntas não bastam: a verdade pode chegar por sorte.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: A análise",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 596
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -448,7 +474,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f08.m04u02.os-celeiros-falsos",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Celeiros falsos"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "Os celeiros de fachada",
+            "bodyMarkdown": "Henrique passeia de carro e aponta um celeiro: «Ali está um celeiro.» Vê bem, à luz do dia, e o que vê é de fato um celeiro. Só que, sem que ele saiba, a região está cheia de fachadas de papel machê que, da estrada, parecem celeiros, e ele teria dito o mesmo diante de qualquer uma. A percepção causou a crença do modo certo, e a crença é verdadeira. Mesmo assim, hesitamos em dizer que ele sabe.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f08.alternativas-relevantes"
+            ],
+            "questionMarkdown": "A vizinhança das fachadas muda o que Henrique sabe, se ele nunca olhou para elas?",
+            "neutralityChecked": true,
+            "referenceId": "ref.goldman.discrimination.integral",
+            "attributionNote": "Caso atribuído a Carl Ginet, recontado de Goldman (1976).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

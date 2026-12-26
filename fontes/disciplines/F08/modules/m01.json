@@ -224,7 +224,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f08.m01u01.o-caminho-de-larissa",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A pergunta"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O caminho de Larissa",
+            "bodyMarkdown": "Alguém que conhece o caminho para Larissa e vai até lá guiará bem os outros. Mas suponha, diz Sócrates, um homem que nunca foi nem conhece o caminho, e tem uma opinião correta sobre qual é. Também guiará bem. Para agir, a opinião verdadeira não é guia pior que o saber. A diferença é que as opiniões verdadeiras, como as estátuas de Dédalo, fogem se não forem amarradas, e é o raciocínio sobre a causa que as amarra.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f08.opiniao-verdadeira"
+            ],
+            "questionMarkdown": "Se os dois chegam a Larissa, o que o saber acrescenta?",
+            "neutralityChecked": true,
+            "referenceId": "ref.platao.menon.97-98",
+            "attributionNote": "Recontado de Platão, *Mênon* 97a–98a.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -456,7 +477,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f08.m01u02.tres-respostas-sobre-a-verdade",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F08/tres-respostas-sobre-a-verdade.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Três respostas"
+            },
+            "captionMarkdown": "Três famílias de respostas sobre a verdade.",
+            "altText": "Três caixas: correspondência, coerência e pragmatismo, com a ideia central de cada uma.",
+            "longDescriptionMarkdown": "- Correspondência: verdadeiro é o juízo que diz o que é.\n- Coerência: a verdade se liga ao acordo com um sistema de juízos.\n- Pragmatismo: a verdade se liga ao que se confirma na investigação ou na experiência.\n\nDizer o que é a verdade é diferente de dizer como a reconhecemos.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Três respostas",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 804
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -677,7 +724,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f08.m01u03.o-armador",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O armador"
+            },
+            "kind": "CASE",
+            "title": "O armador",
+            "bodyMarkdown": "Um armador ia mandar ao mar um navio de emigrantes. Sabia que era velho, não muito bem construído desde o começo e que muitas vezes precisara de consertos, e tinham-lhe levantado dúvidas sobre se estava em condições de navegar. Antes da partida, venceu-as: o navio fizera tantas viagens, a Providência não abandonaria aquelas famílias, a suspeita contra os construtores era mesquinha. Acreditou sinceramente e viu o navio partir de coração leve. O navio afundou no meio do oceano. Que dizer do armador? Clifford responde que ele era de fato culpado pela morte daquelas pessoas: a sinceridade não o absolve, porque não tinha o direito de crer com a evidência que tinha diante de si. E não seria menos culpado se o navio tivesse chegado.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f08.evidencialismo"
+            ],
+            "questionMarkdown": "Ele seria mesmo culpado se o navio tivesse chegado? Culpado de quê?",
+            "neutralityChecked": true,
+            "referenceId": "ref.clifford.ethics.1",
+            "attributionNote": "Recontado de Clifford, *A ética da crença* (1877).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]

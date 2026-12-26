@@ -676,7 +676,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f09.m04u03.onde-fica-a-universidade",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Ryle"
+            },
+            "kind": "CASE",
+            "title": "Onde fica a universidade?",
+            "bodyMarkdown": "Um visitante vai conhecer Oxford ou Cambridge. Mostram-lhe colégios, bibliotecas, campos de esporte, museus, departamentos e escritórios. No fim, ele pergunta onde fica a universidade: viu onde moram os membros dos colégios e onde os cientistas fazem experiências, mas a universidade não viu. A universidade não é mais uma instituição ao lado das outras, e sim o modo como tudo o que ele viu está organizado. Ryle chama esse engano de erro categorial.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f09.erro-categorial"
+            ],
+            "questionMarkdown": "Procurar a mente no cérebro é o mesmo engano do visitante? O que se poderia dizer contra Ryle?",
+            "neutralityChecked": true,
+            "referenceId": "ref.ryle.concept.1",
+            "attributionNote": "Recontado de Ryle, *The Concept of Mind*, cap. 1.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -902,7 +923,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f09.m04u04.o-quarto-de-mary",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Jackson"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "Mary no quarto sem cores",
+            "bodyMarkdown": "Mary é uma cientista brilhante que, por algum motivo, estuda o mundo de um quarto preto e branco, por um monitor também preto e branco. Ela aprende tudo o que há de informação física sobre a visão das cores: comprimentos de onda, retina, sistema nervoso, o uso das palavras «vermelho» e «azul». Que acontece quando sai do quarto ou ganha um monitor colorido? Para o Jackson de 1982, ela aprende algo sobre o mundo e a experiência, e então nem toda informação era física.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f09.qualia"
+            ],
+            "questionMarkdown": "Mary aprende um fato novo, ganha uma habilidade ou conhece de outro modo o que já sabia?",
+            "neutralityChecked": true,
+            "referenceId": "ref.jackson.qualia.integral",
+            "attributionNote": "Recontado de Jackson, *Epiphenomenal Qualia* (1982).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]

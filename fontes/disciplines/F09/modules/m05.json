@@ -221,7 +221,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f09.m05u01.posicoes-sobre-liberdade",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F09/posicoes-sobre-liberdade.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Posições"
+            },
+            "captionMarkdown": "Posições sobre liberdade e determinismo.",
+            "altText": "Três caixas: compatibilismo, libertarismo e determinismo duro.",
+            "longDescriptionMarkdown": "- Compatibilismo: a liberdade requerida para a responsabilidade pode existir com o determinismo.\n- Libertarismo: não pode, e há liberdade; logo, o determinismo é falso.\n- Determinismo duro: não pode, e o determinismo é verdadeiro; logo, falta essa liberdade.\n\nHá ainda quem negue essa liberdade com ou sem determinismo.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Posições",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 846
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -448,7 +474,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f09.m05u02.o-vigia-que-nao-age",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O contraexemplo"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O vigia que não precisa agir",
+            "bodyMarkdown": "Black quer que Jones faça certa coisa. Para não se expor, espera: se perceber que Jones vai decidir de outro modo, intervirá com meios infalíveis para que Jones faça o que ele quer. Mas Jones, por razões próprias, decide fazer exatamente aquilo, e Black nunca precisa mexer um dedo. Jones não podia ter agido de outro modo, e no entanto parece tão responsável quanto se Black não existisse.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f09.possibilidades-alternativas"
+            ],
+            "questionMarkdown": "Não havia mesmo nenhuma alternativa? Jones não podia ao menos ter começado a decidir de outro modo?",
+            "neutralityChecked": true,
+            "referenceId": "ref.frankfurt.alternate.integral",
+            "attributionNote": "Recontado de Frankfurt (1969).",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {

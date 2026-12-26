@@ -803,7 +803,26 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f07.m04u04.a-sexta-jogada",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Erros frequentes"
+            },
+            "kind": "CASE",
+            "title": "A sexta jogada",
+            "bodyMarkdown": "Numa feira, Davi aposta em cara ou coroa com uma moeda honesta. Saíram cinco caras seguidas. «Agora tem de dar coroa», diz ele, e dobra a aposta. A amiga, Bia, pergunta se a moeda se lembra das jogadas anteriores. Davi responde que, no longo prazo, as coisas se equilibram. Bia concorda que a proporção tende à metade, mas diz que isso não obriga a próxima jogada a compensar coisa alguma.",
+            "origin": "ORIGINAL",
+            "conceptIds": [
+              "concept.f07.falacia-apostador"
+            ],
+            "questionMarkdown": "Explique a Davi a diferença entre a proporção no longo prazo e a chance da próxima jogada.",
+            "neutralityChecked": true,
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]

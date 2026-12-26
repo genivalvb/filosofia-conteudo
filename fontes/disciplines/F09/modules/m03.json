@@ -447,7 +447,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f09.m03u02.series-a-e-b",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F09/series-a-e-b.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Duas maneiras de ordenar"
+            },
+            "captionMarkdown": "As séries A e B de McTaggart.",
+            "altText": "Duas caixas: a série A (passado, presente, futuro) e a série B (antes de, depois de).",
+            "longDescriptionMarkdown": "- Série A: passado, presente, futuro. Um evento muda de posição: é futuro, depois presente, depois passado.\n- Série B: antes de, depois de. As relações não mudam.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Duas maneiras de ordenar",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 543
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
@@ -668,7 +694,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f09.m03u03.o-principe-e-o-sapateiro",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Locke"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O príncipe e o sapateiro",
+            "bodyMarkdown": "Suponha, escreve Locke, que a alma de um príncipe, levando consigo a consciência da vida passada do príncipe, entre no corpo de um sapateiro, assim que a alma deste o abandone. Todos veem que seria a mesma pessoa que o príncipe, responsável só pelos atos do príncipe. Mas quem diria que é o mesmo homem? O corpo também entra na ideia de homem, e para quem olhasse de fora ali continuaria o sapateiro.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f09.criterio-memoria"
+            ],
+            "questionMarkdown": "Quem deve responder pelas dívidas do sapateiro? Por quê?",
+            "neutralityChecked": true,
+            "referenceId": "ref.locke.ensaio.2-27",
+            "attributionNote": "Recontado de Locke, *Ensaio*, II.27.15.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       },
       {
@@ -886,7 +933,28 @@
           }
         ],
         "figures": [],
-        "narratives": [],
+        "narratives": [
+          {
+            "id": "narr.f09.m03u04.o-teletransporte",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Casos"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O teletransporte",
+            "bodyMarkdown": "Você entra numa cabine. Um aparelho registra o estado exato de cada célula, destrói o seu corpo e envia os dados a Marte, onde outra máquina faz um corpo igual. Quem acorda lá lembra de ter entrado na cabine e tem os seus planos e afetos. Numa segunda versão, o aparelho faz duas pessoas assim. Parfit pergunta, em cada caso, se você sobreviveu e, mais ainda, se era isso que importava.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f09.continuidade-psicologica"
+            ],
+            "questionMarkdown": "Você entraria na cabine? O que a sua resposta supõe que você é?",
+            "neutralityChecked": true,
+            "referenceId": "ref.parfit.reasons.3-12",
+            "attributionNote": "Caso adaptado de Parfit, *Reasons and Persons*, parte III.",
+            "sequence": 1
+          }
+        ],
         "externalLinks": []
       }
     ]

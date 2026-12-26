@@ -202,7 +202,33 @@
             "reviewStatus": "APPROVED"
           }
         ],
-        "figures": [],
+        "figures": [
+          {
+            "id": "fig.f07.m03u01.quadrado-das-oposicoes",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F07/quadrado-das-oposicoes.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O quadrado"
+            },
+            "captionMarkdown": "As quatro formas e as relações do quadrado das oposições.",
+            "altText": "Quatro caixas: A e E em cima, I e O embaixo, com as relações escritas abaixo.",
+            "longDescriptionMarkdown": "- A: todo S é P. E: nenhum S é P.\n- I: algum S é P. O: algum S não é P.\n\nContraditórias: A e O; E e I. Supondo que existem S, como na lógica tradicional, valem também: contrárias, A e E; subcontrárias, I e O; subalternação, de A para I e de E para O.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: O quadrado",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 659
+          }
+        ],
         "narratives": [],
         "externalLinks": []
       },
