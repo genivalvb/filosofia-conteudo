@@ -10,5 +10,6 @@ python3 banco.py
 python3 banca_p11.py
 python3 apply_verification.py
 python3 figuras_f01.py
+python3 acabamento_f01.py
 python3 plain.py
 echo "fontes regeneradas"
