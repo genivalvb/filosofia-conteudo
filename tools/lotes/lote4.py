@@ -76,7 +76,7 @@ NARRATIVES = [
    "principio-prevencao", "A distância e o número de possíveis ajudantes mudam o dever? Por quê?",
    "ref.singer.famine.integral", "Recontado de Singer, *Famine, Affluence, and Morality* (1972)."),
  N("f10.m06.u02", "o-violinista", "O violinista", "THOUGHT_EXPERIMENT", "O violinista",
-   "Você acorda numa cama ao lado de um violinista famoso e inconsciente. Uma sociedade de amantes da música o sequestrou e ligou o sistema circulatório dele aos seus rins, porque só o seu sangue serve. O diretor do hospital lamenta, mas explica: desligar agora o mataria; em nove meses ele estará curado. Você é obrigado a ficar? Thomson pergunta o que o direito dele à vida dá, de fato, direito de exigir.",
+   "Você acorda numa cama, de costas coladas às de um violinista famoso e inconsciente. Uma sociedade de amantes da música o sequestrou e ligou o sistema circulatório dele aos seus rins, porque só o seu sangue serve. O diretor do hospital lamenta, mas explica: desligar agora o mataria; em nove meses ele estará curado. Você é obrigado a ficar? Thomson pergunta o que o direito dele à vida dá, de fato, direito de exigir.",
    "direito-vida", "Onde o caso se parece com uma gravidez e onde não se parece? Isso importa para o argumento?",
    "ref.thomson.abortion.integral", "Recontado de Thomson, *A Defense of Abortion* (1971)."),
  N("f11.m01.u01", "as-letras-grandes", "A estratégia", "PARABLE", "As letras grandes",

@@ -68,7 +68,7 @@ NARRATIVES = [
    "criterio-memoria", "Quem deve responder pelas dívidas do sapateiro? Por quê?",
    "ref.locke.ensaio.2-27", "Recontado de Locke, *Ensaio*, II.27.15."),
  N("f09.m03.u04", "o-teletransporte", "Casos", "THOUGHT_EXPERIMENT", "O teletransporte",
-   "Você entra numa cabine. Um aparelho registra o estado exato de cada célula, destrói o seu corpo e envia os dados a Marte, onde outra máquina faz um corpo igual. Quem acorda lá lembra de ter entrado na cabine e tem os seus planos e afetos. Numa segunda versão, o aparelho faz duas pessoas assim. Parfit pergunta, em cada caso, se você sobreviveu e, mais ainda, se era isso que importava.",
+   "Você entra numa cabine. Um aparelho registra o estado exato de cada célula, destrói o seu corpo e envia os dados a Marte, onde outra máquina faz um corpo igual. Quem acorda lá lembra de ter entrado na cabine e tem os seus planos e afetos. Numa segunda versão, um novo aparelho registra o seu estado sem destruir o seu corpo, mas lesa o seu coração: você continua na Terra, com poucos dias de vida, e em Marte acorda alguém igual a você. Parfit pergunta, em cada caso, o que acontece com você e, mais ainda, se a sobrevivência era o que importava.",
    "continuidade-psicologica", "Você entraria na cabine? O que a sua resposta supõe que você é?",
    "ref.parfit.reasons.3-12", "Caso adaptado de Parfit, *Reasons and Persons*, parte III."),
  N("f09.m04.u03", "onde-fica-a-universidade", "Ryle", "CASE", "Onde fica a universidade?",

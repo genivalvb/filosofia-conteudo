@@ -92,7 +92,7 @@ NARRATIVES = [
    "esboco-reverso", "O que você faria com o parágrafo da história: cortar, mudar de lugar, mudar a tese ou outra coisa? Por quê?",
    note="Caso criado para o curso."),
  N("f15.m04.u02", "o-eclesiastes-reescrito", "Clareza", "CASE", "A corrida não é dos ligeiros",
-   "Para mostrar o vício que critica, Orwell toma uma frase do *Eclesiastes*, que diz, em resumo, que a corrida não é dos ligeiros nem a batalha dos fortes, mas que o tempo e o acaso alcançam a todos. Depois escreve uma paródia dela no inglês moderno que critica: a consideração objetiva dos fenômenos contemporâneos obriga a concluir que o êxito ou o fracasso nas atividades competitivas não mostra tendência a ser proporcional à capacidade inata, e que um considerável elemento de imprevisibilidade deve invariavelmente ser levado em conta. As imagens desapareceram, e com elas quase tudo o que se via.",
+   "Para mostrar o vício que critica, Orwell toma uma frase do *Eclesiastes*, que diz, em resumo, que a corrida não é dos ligeiros nem a batalha dos fortes, mas que o tempo e o acaso alcançam a todos. Depois escreve uma paródia dela no inglês moderno que critica: a consideração objetiva dos fenômenos contemporâneos obriga a concluir que o êxito ou o fracasso nas atividades competitivas não mostra tendência a ser proporcional à capacidade inata, mas que um considerável elemento de imprevisibilidade deve invariavelmente ser levado em conta. As imagens desapareceram, e com elas quase tudo o que se via.",
    "clareza", "Tome uma frase sua e reescreva-a dizendo quem faz o quê. O que sobra?",
    "ref.orwell.politics.integral", "Recontado de Orwell, «A política e a língua inglesa» (1946)."),
 ]

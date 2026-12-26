@@ -1,9 +1,10 @@
 # Campos exibidos como texto puro pelo app não podem levar marcação: tira *itálico* e **negrito** deles.
+# attributionNote não entra: o app o mostra com MarkdownText (UnitEnrichment.kt).
 import json,glob,re
 def walk(o,k):
     if isinstance(o,dict): return {a:walk(b,a) for a,b in o.items()}
     if isinstance(o,list): return [walk(b,k) for b in o]
-    if isinstance(o,str) and not k.endswith('Markdown'):
+    if isinstance(o,str) and not (k.endswith('Markdown') or k == 'attributionNote'):
         return re.sub(r'(\*{1,2})(?=[^*\s])([^*]*?[^*\s])\1',r'\2',o)
     return o
 n=0
