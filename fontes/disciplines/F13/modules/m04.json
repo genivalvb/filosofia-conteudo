@@ -17,7 +17,7 @@
           "Aplicá-lo a um caso.",
           "Discutir contraexemplos."
         ],
-        "theoryMarkdown": "### O modelo\n\nEm *Estudos sobre a lógica da explicação* (1948), Hempel e Oppenheim propõem que explicar um fato é deduzi-lo de **leis gerais** e de **condições iniciais**. O que se explica é o *explanandum*; o que explica, o *explanans*. O argumento deve ser válido, conter pelo menos uma lei, ter conteúdo empírico e premissas verdadeiras.\n\n### Explicar e prever\n\nUma consequência é a tese da simetria: um argumento que explica depois do fato poderia ter previsto antes dele.\n\n### Contraexemplos\n\nUm caso muito discutido é o do mastro e da sombra: a altura do mastro e a posição do sol permitem deduzir o comprimento da sombra, mas também o comprimento da sombra permite deduzir a altura do mastro. A segunda dedução não parece explicar. O exemplo, associado a críticas de Bromberger, sugere que a forma lógica não basta: a explicação tem uma **direção**, talvez causal.\n\n### Estatística\n\nMuitas explicações usam leis probabilísticas. Hempel tratou delas em escritos posteriores, em que o explanans confere alta probabilidade ao explanandum, o que também gerou objeções.",
+        "theoryMarkdown": "### Antes de ler: a vidraça\n\n*Caso criado para este curso.* Perguntam por que a vidraça quebrou. Um responde «a bola bateu»; outro, «vidro assim se parte com tal força, e a bola tinha essa força».\n\n**Pergunta da unidade:** O que uma explicação precisa ter para explicar?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### O modelo\n\nEm *Estudos sobre a lógica da explicação* (1948), Hempel e Oppenheim propõem que explicar um fato é deduzi-lo de **leis gerais** e de **condições iniciais**. O que se explica é o *explanandum*; o que explica, o *explanans*. O argumento deve ser válido, conter pelo menos uma lei, ter conteúdo empírico e premissas verdadeiras.\n\n### Explicar e prever\n\nUma consequência é a tese da simetria: um argumento que explica depois do fato poderia ter previsto antes dele.\n\n### Contraexemplos\n\nUm caso muito discutido é o do mastro e da sombra: a altura do mastro e a posição do sol permitem deduzir o comprimento da sombra, mas também o comprimento da sombra permite deduzir a altura do mastro. A segunda dedução não parece explicar. O exemplo, associado a críticas de Bromberger, sugere que a forma lógica não basta: a explicação tem uma **direção**, talvez causal.\n\n### Estatística\n\nMuitas explicações usam leis probabilísticas. Hempel tratou delas em escritos posteriores, em que o explanans confere alta probabilidade ao explanandum, o que também gerou objeções.\n\n### Exemplo resolvido: pôr as peças à vista\n\n*Exemplo criado para este curso.* Por que o gelo boiou.\n\n1. **Lei:** corpo menos denso que o líquido flutua.\n2. **Condição:** este gelo é menos denso que esta água.\n3. **Conclusão:** ele flutua.\n4. **Conferir** validade, verdade das premissas e a presença de lei.\n5. **Perguntar** se isso basta em todo caso.\n\n### De volta à vidraça\n\nReleia a sua hipótese. A segunda resposta explicita uma lei. Para Hempel e Oppenheim, é o que faltava à primeira; há quem conteste que falte. Veja o modelo de Hempel e Oppenheim e o caso do mastro. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f13.dn",
@@ -57,6 +57,16 @@
             "id": "rp.f13.m04.u01.02",
             "promptMarkdown": "O que o mastro e a sombra mostram?",
             "answerHintMarkdown": "Que a dedução não garante direção explicativa."
+          },
+          {
+            "id": "rp.f13.m04.u01.03",
+            "promptMarkdown": "Como se chamam o que se explica e o que explica?",
+            "answerHintMarkdown": "*Explanandum* e *explanans*."
+          },
+          {
+            "id": "rp.f13.m04.u01.04",
+            "promptMarkdown": "A que autor se associa o caso do mastro e da sombra?",
+            "answerHintMarkdown": "A Bromberger."
           }
         ],
         "assessmentIds": [
@@ -255,7 +265,7 @@
           "Distinguir o problema de Goodman do de Hume.",
           "Avaliar o entrincheiramento como resposta."
         ],
-        "theoryMarkdown": "### O predicado verdul\n\nGoodman, em *Fato, ficção e previsão* (1955), inventa o predicado **«grue»** (em português, costuma-se dizer «verdul»): aplica-se às coisas observadas antes de um certo instante t e verdes, e às demais, se azuis. Toda esmeralda observada até t é verde e também verdul. A mesma evidência apoia, então, duas generalizações que divergem quanto ao futuro.\n\n### O que muda em relação a Hume\n\nHume perguntava por que confiar em qualquer generalização. Goodman pergunta **quais** generalizações a evidência confirma. A forma lógica das duas hipóteses é igual; o critério não pode ser apenas formal.\n\n### Entrincheiramento\n\nA resposta de Goodman é que predicados como «verde» estão **entrincheirados**: foram projetados com êxito no passado. A escolha depende da história dos usos, não de uma propriedade intrínseca.\n\n### Objeções\n\nPergunta-se se o entrincheiramento não apenas descreve o hábito, sem justificá-lo, e se um predicado novo nunca poderá ser projetado legitimamente. Outros apostam na noção de **espécies naturais**. Essa resposta precisa dizer como reconhecê-las sem já supor a indução.",
+        "theoryMarkdown": "### Antes de ler: a regra do vendedor\n\n*Caso criado para este curso.* Um vendedor mostra cem lâmpadas que acenderam e conclui que as dele acendem sempre. Um comprador diz que as mesmas cem cabem em outra regra.\n\n**Pergunta da unidade:** Os mesmos casos podem apoiar previsões opostas?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### O predicado verdul\n\nGoodman, em *Fato, ficção e previsão* (1955), inventa o predicado **«grue»** (em português, costuma-se dizer «verdul»): aplica-se às coisas observadas antes de um certo instante t e verdes, e às demais, se azuis. Toda esmeralda observada até t é verde e também verdul. A mesma evidência apoia, então, duas generalizações que divergem quanto ao futuro.\n\n### O que muda em relação a Hume\n\nHume perguntava por que confiar em qualquer generalização. Goodman pergunta **quais** generalizações a evidência confirma. A forma lógica das duas hipóteses é igual; o critério não pode ser apenas formal.\n\n### Entrincheiramento\n\nA resposta de Goodman é que predicados como «verde» estão **entrincheirados**: foram projetados com êxito no passado. A escolha depende da história dos usos, não de uma propriedade intrínseca.\n\n### Objeções\n\nPergunta-se se o entrincheiramento não apenas descreve o hábito, sem justificá-lo, e se um predicado novo nunca poderá ser projetado legitimamente. Outros apostam na noção de **espécies naturais**. Essa resposta precisa dizer como reconhecê-las sem já supor a indução.\n\n### Exemplo resolvido: duas regras para uma sequência\n\n*Adaptado para este curso: a sequência 2, 4, 6 é a da tarefa de Peter Wason (1960), que estudava outra coisa; a regra que muda de passo lembra Wittgenstein, _Investigações filosóficas_, §185.* A sequência 2, 4, 6.\n\n1. **Regra A:** somar dois.\n2. **Regra B:** somar dois até 6 e depois somar dez.\n3. **Ambas** acertam os três termos.\n4. **Divergem** no quarto: 8 ou 16.\n5. **Perguntar** o que faz preferir uma antes de ver o quarto.\n\n### De volta ao vendedor\n\nReleia a sua hipótese. O comprador não nega os cem casos. Veja o predicado «verdul» e a resposta do entrincheiramento. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f13.verdul",
@@ -300,6 +310,16 @@
             "id": "rp.f13.m04.u02.02",
             "promptMarkdown": "Qual é a resposta de Goodman?",
             "answerHintMarkdown": "O entrincheiramento."
+          },
+          {
+            "id": "rp.f13.m04.u02.03",
+            "promptMarkdown": "Em que obra e ano Goodman apresenta o predicado?",
+            "answerHintMarkdown": "Em *Fato, ficção e previsão*, de 1955."
+          },
+          {
+            "id": "rp.f13.m04.u02.04",
+            "promptMarkdown": "Na discussão sobre o verdul, como se chamam os agrupamentos da natureza a que alguns autores recorrem?",
+            "answerHintMarkdown": "Espécies naturais."
           }
         ],
         "assessmentIds": [
@@ -473,7 +493,7 @@
           "Explicar a causalidade por intervenção.",
           "Comparar com a tradição humeana."
         ],
-        "theoryMarkdown": "### Regularidade e lei\n\nQue distingue uma **lei** de uma coincidência geral? «Todos os objetos de ouro têm massa menor que mil toneladas» pode ser verdadeiro por acaso; «nenhuma esfera de urânio tem essa massa» tem outra razão: a massa crítica. Diz-se que a lei sustenta contrafactuais (se houvesse tal esfera, ela não se manteria), e a coincidência não. A tradição inspirada em Hume descreve leis como regularidades (com refinamentos); outras atribuem a elas uma necessidade.\n\n### Causalidade\n\nHume sustentou que só observamos conjunção constante e que a ideia de conexão necessária vem do hábito. Woodward, em *Fazendo as coisas acontecerem* (2003), propõe uma abordagem **intervencionista**: X é causa de Y se uma intervenção possível e adequada sobre X, que não atue sobre Y por outra via, mudaria o valor de Y.\n\n### Ganhos e limites\n\nA abordagem distingue correlação de causa: o barômetro cai antes da tempestade, mas mexer no ponteiro não a produz. Sua definição usa a noção de intervenção, que é causal; o autor responde que não pretende uma redução, mas uma elucidação. A circularidade, assim, é assumida e não é necessariamente viciosa.",
+        "theoryMarkdown": "### Antes de ler: o galo de latão\n\n*Caso criado para este curso.* No alto da igreja, o galo de latão vira antes de cada chuva. Um menino sobe e o vira à mão, esperando molhar a praça.\n\n**Pergunta da unidade:** Como separar o que causa do que apenas anuncia?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Regularidade e lei\n\nQue distingue uma **lei** de uma coincidência geral? «Todos os objetos de ouro têm massa menor que mil toneladas» pode ser verdadeiro por acaso; «nenhuma esfera de urânio tem essa massa» tem outra razão: a massa crítica. Diz-se que a lei sustenta contrafactuais (se houvesse tal esfera, ela não se manteria), e a coincidência não. A tradição inspirada em Hume descreve leis como regularidades (com refinamentos); outras atribuem a elas uma necessidade.\n\n### Causalidade\n\nHume sustentou que só observamos conjunção constante e que a ideia de conexão necessária vem do hábito. Woodward, em *Fazendo as coisas acontecerem* (2003), propõe uma abordagem **intervencionista**: X é causa de Y se uma intervenção possível e adequada sobre X, que não atue sobre Y por outra via, mudaria o valor de Y.\n\n### Ganhos e limites\n\nA abordagem distingue correlação de causa: o barômetro cai antes da tempestade, mas mexer no ponteiro não a produz. Sua definição usa a noção de intervenção, que é causal; o autor responde que não pretende uma redução, mas uma elucidação. A circularidade, assim, é assumida e não é necessariamente viciosa.\n\n### Exemplo resolvido: mexer e observar\n\n*Exemplo criado para este curso.* Luz do corredor e interruptor.\n\n1. **Observado:** andam juntos.\n2. **Intervenção:** tapar a lâmpada não move o interruptor.\n3. **Mover** o interruptor muda a luz.\n4. **Direção:** do interruptor para a lâmpada.\n5. **Cuidar** que a mão não aja sobre o efeito por outro caminho.\n\n### De volta ao galo\n\nReleia a sua hipótese. O menino mexeu no anúncio e a chuva não veio. Veja o que distingue lei de coincidência e a proposta de Woodward. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f13.lei",
@@ -518,6 +538,16 @@
             "id": "rp.f13.m04.u03.02",
             "promptMarkdown": "Que caso separa causa de correlação?",
             "answerHintMarkdown": "O barômetro e a tempestade."
+          },
+          {
+            "id": "rp.f13.m04.u03.03",
+            "promptMarkdown": "Em que obra e ano Woodward expõe sua teoria da causalidade?",
+            "answerHintMarkdown": "Em *Fazendo as coisas acontecerem*, de 2003."
+          },
+          {
+            "id": "rp.f13.m04.u03.04",
+            "promptMarkdown": "Que marca distingue uma lei de uma coincidência geral?",
+            "answerHintMarkdown": "Sustentar contrafactuais."
           }
         ],
         "assessmentIds": [

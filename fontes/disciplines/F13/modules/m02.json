@@ -17,7 +17,7 @@
           "Distinguir falseabilidade e verdade.",
           "Avaliar objeções ao critério."
         ],
-        "theoryMarkdown": "### O problema da demarcação\n\nComo distinguir teorias científicas de afirmações que não o são? Popper, em *A lógica da pesquisa científica* (1934), rejeita que a indução seja o método da ciência e propõe como critério a **falseabilidade**: uma teoria é científica se proíbe algum acontecimento observável, de modo que se possa conceber uma observação que a contradiga.\n\n### Assimetria\n\nEnunciados universais não são verificáveis por número finito de casos, mas uma única ocorrência contrária os contradiz dedutivamente (*modus tollens*). A ciência progride por conjecturas ousadas e tentativas severas de refutá-las. Uma teoria que sobrevive não fica provada; fica **corroborada** até aqui.\n\n### O que o critério não é\n\nFalseável não quer dizer falsa, nem refutada, nem importante. Uma afirmação não falseável pode ter sentido e interesse; Popper não a considera, por isso, sem significado. Ele recusava o rótulo de positivista nesse ponto.\n\n### Objeções\n\nNa prática, uma observação contrária atinge um conjunto de hipóteses (a teoria, as auxiliares, os instrumentos), não uma afirmação isolada: é a questão que se liga aos nomes de Duhem e Quine. Popper responde com regras metodológicas que proíbem salvar a teoria por ajustes feitos só para isso. A suficiência dessas regras é discutida.",
+        "theoryMarkdown": "### Antes de ler: o curandeiro infalível\n\n*Caso criado para este curso.* Um curandeiro diz que o seu chá cura: se o doente melhora, foi o chá; se piora, é o chá expulsando o mal.\n\n**Pergunta da unidade:** Uma afirmação que nada pode contrariar está mais segura ou diz menos?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### O problema da demarcação\n\nComo distinguir teorias científicas de afirmações que não o são? Popper, em *A lógica da pesquisa científica* (1934), rejeita que a indução seja o método da ciência e propõe como critério a **falseabilidade**: uma teoria é científica se proíbe algum acontecimento observável, de modo que se possa conceber uma observação que a contradiga.\n\n### Assimetria\n\nEnunciados universais não são verificáveis por número finito de casos, mas uma única ocorrência contrária os contradiz dedutivamente (*modus tollens*). A ciência progride por conjecturas ousadas e tentativas severas de refutá-las. Uma teoria que sobrevive não fica provada; fica **corroborada** até aqui.\n\n### O que o critério não é\n\nFalseável não quer dizer falsa, nem refutada, nem importante. Uma afirmação não falseável pode ter sentido e interesse; Popper não a considera, por isso, sem significado. Ele recusava o rótulo de positivista nesse ponto.\n\n### Objeções\n\nNa prática, uma observação contrária atinge um conjunto de hipóteses (a teoria, as auxiliares, os instrumentos), não uma afirmação isolada: é a questão que se liga aos nomes de Duhem e Quine. Popper responde com regras metodológicas que proíbem salvar a teoria por ajustes feitos só para isso. A suficiência dessas regras é discutida.\n\n### Exemplo resolvido: perguntar o que seria contrário\n\n*Exemplo criado para este curso.* «Pelos cálculos, esta ponte aguenta dez toneladas.»\n\n1. **Proíbe:** que ela caia com oito.\n2. **Teste severo:** carregar perto do limite.\n3. **Se aguenta,** não fica provado para sempre.\n4. **Se cai,** algo no conjunto está errado: o cálculo, o material ou a medida.\n5. **Escrever** antes do teste o que contaria contra.\n\n### De volta ao chá\n\nReleia a sua hipótese. Nenhum resultado conta contra o curandeiro. Veja o critério de Popper e a dificuldade das hipóteses em conjunto. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f13.falseabilidade",
@@ -62,6 +62,16 @@
             "id": "rp.f13.m02.u01.02",
             "promptMarkdown": "Sobreviver a testes prova a teoria?",
             "answerHintMarkdown": "Não; apenas a corrobora."
+          },
+          {
+            "id": "rp.f13.m02.u01.03",
+            "promptMarkdown": "Em que obra e ano Popper propõe o critério?",
+            "answerHintMarkdown": "Em *A lógica da pesquisa científica*, de 1934."
+          },
+          {
+            "id": "rp.f13.m02.u01.04",
+            "promptMarkdown": "Que forma lógica permite que um caso contrário contradiga um enunciado universal?",
+            "answerHintMarkdown": "O *modus tollens*."
           }
         ],
         "assessmentIds": [
@@ -258,7 +268,7 @@
           "Comparar verificação, confirmação e falseamento.",
           "Avaliar se a demarcação é um problema legítimo."
         ],
-        "theoryMarkdown": "### O empirismo lógico\n\nMembros do Círculo de Viena buscaram separar os enunciados com conteúdo empírico dos que não o têm. Uma versão forte exigia **verificação** conclusiva, o que excluiria as próprias leis científicas, universais demais para serem verificadas por casos.\n\n### Carnap\n\nEm *Testabilidade e significado* (1936–1937), Carnap substitui a verificação pela **confirmação**: um enunciado pode ser mais ou menos apoiado pela observação, mesmo sem prova. Distingue testabilidade de confirmabilidade e trata a escolha da linguagem como proposta, sujeita a avaliação por sua utilidade.\n\n### Contraste com Popper\n\nPara Popper, o problema é demarcar a ciência, não definir significado; e o que importa não é o grau de confirmação, mas a severidade dos testes. Para Carnap, a pergunta era sobretudo sobre linguagem e conhecimento empírico.\n\n### A demarcação hoje\n\nAlguns autores, como Laudan em escritos dos anos 1980, duvidaram de que exista um critério único e sugeriram avaliar teorias caso a caso. Outros mantêm que distinguir ciência de pseudociência continua tendo relevância pública. A questão é aberta: a dificuldade de um critério necessário e suficiente não implica que tudo seja igualmente confiável.",
+        "theoryMarkdown": "### Antes de ler: duas bancas\n\n*Caso criado para este curso.* Numa feira, uma banca vende mapas astrais e outra, análise do solo. As duas usam números, gráficos e palavras difíceis.\n\n**Pergunta da unidade:** Se não há uma regra única que separe ciência do resto, tudo vale o mesmo?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### O empirismo lógico\n\nMembros do Círculo de Viena buscaram separar os enunciados com conteúdo empírico dos que não o têm. Uma versão forte exigia **verificação** conclusiva, o que excluiria as próprias leis científicas, universais demais para serem verificadas por casos.\n\n### Carnap\n\nEm *Testabilidade e significado* (1936–1937), Carnap substitui a verificação pela **confirmação**: um enunciado pode ser mais ou menos apoiado pela observação, mesmo sem prova. Distingue testabilidade de confirmabilidade e trata a escolha da linguagem como proposta, sujeita a avaliação por sua utilidade.\n\n### Contraste com Popper\n\nPara Popper, o problema é demarcar a ciência, não definir significado; e o que importa não é o grau de confirmação, mas a severidade dos testes. Para Carnap, a pergunta era sobretudo sobre linguagem e conhecimento empírico.\n\n### A demarcação hoje\n\nAlguns autores, como Laudan em escritos dos anos 1980, duvidaram de que exista um critério único e sugeriram avaliar teorias caso a caso. Outros mantêm que distinguir ciência de pseudociência continua tendo relevância pública. A questão é aberta: a dificuldade de um critério necessário e suficiente não implica que tudo seja igualmente confiável.\n\n### Exemplo resolvido: casos claros e casos de fronteira\n\n*Imagem clássica, usada por Edmund Burke, adaptada para este curso.* «Dia» e «noite».\n\n1. **Meio-dia:** é dia.\n2. **Meia-noite:** é noite.\n3. **Crepúsculo:** hesita-se.\n4. **A hesitação** no 3 não apaga o 1 e o 2.\n5. **Perguntar** se com «ciência» é igual e o que se faria nos casos do meio.\n\n### De volta à feira\n\nReleia a sua hipótese. A aparência das duas bancas é parecida. Veja o que Carnap propõe, o que Popper demarca e a dúvida de Laudan. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f13.confirmacao",
@@ -303,6 +313,16 @@
             "id": "rp.f13.m02.u02.02",
             "promptMarkdown": "A dificuldade da demarcação implica relativismo?",
             "answerHintMarkdown": "Não necessariamente."
+          },
+          {
+            "id": "rp.f13.m02.u02.03",
+            "promptMarkdown": "Em que anos saiu *Testabilidade e significado*?",
+            "answerHintMarkdown": "Entre 1936 e 1937."
+          },
+          {
+            "id": "rp.f13.m02.u02.04",
+            "promptMarkdown": "Por que a verificação conclusiva excluiria as leis científicas?",
+            "answerHintMarkdown": "Porque são universais demais para serem verificadas por casos."
           }
         ],
         "assessmentIds": [

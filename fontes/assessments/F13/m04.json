@@ -44,7 +44,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Condição de adequação.",
+          "explanationMarkdown": "Sem lei, o argumento não é uma explicação nesse modelo.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -80,7 +80,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Explicação e previsão.",
+          "explanationMarkdown": "Dito antes, o mesmo argumento serviria de previsão.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -96,7 +96,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "No caso do mastro, deduzir a altura do mastro a partir do comprimento da sombra explica tão bem quanto a dedução inversa.",
           "answerKey": false,
-          "explanationMarkdown": "A segunda direção não explica.",
+          "explanationMarkdown": "Falso. A altura explica a sombra, e não o inverso.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -112,7 +112,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "O explanandum é o que se quer explicar.",
           "answerKey": true,
-          "explanationMarkdown": "Definição.",
+          "explanationMarkdown": "Verdadeiro. *Explanans* é o que explica.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -148,7 +148,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Assimetria explicativa.",
+          "explanationMarkdown": "As duas deduções valem, e só uma explica.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -207,7 +207,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Nomológico-dedutivo.",
+          "explanationMarkdown": "O fato decorre de leis gerais e condições iniciais.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -243,7 +243,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Direção explicativa.",
+          "explanationMarkdown": "Invertendo a dedução, perde-se a explicação.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -279,7 +279,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Estatística.",
+          "explanationMarkdown": "Há objeções à ideia de que baste a alta probabilidade.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -334,7 +334,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Verdul e verde.",
+          "explanationMarkdown": "Os mesmos casos cabem em «verde» e em «verdul».",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -370,7 +370,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Novo enigma.",
+          "explanationMarkdown": "A questão é quais predicados se podem estender ao futuro.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -386,7 +386,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Entrincheiramento remete ao histórico de projeções de um predicado.",
           "answerKey": true,
-          "explanationMarkdown": "Resposta de Goodman.",
+          "explanationMarkdown": "Verdadeiro. Conta o uso bem-sucedido no passado.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -402,7 +402,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "A forma lógica das hipóteses basta para escolher entre verde e verdul.",
           "answerKey": false,
-          "explanationMarkdown": "As duas têm a mesma forma.",
+          "explanationMarkdown": "Falso. É preciso algo além da forma.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -438,7 +438,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Descritivo × normativo.",
+          "explanationMarkdown": "Dizer que costumamos projetar não diz que devemos.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -497,7 +497,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Novo enigma.",
+          "explanationMarkdown": "Uma mesma observação apoia previsões que se chocam.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -533,7 +533,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Descrição × justificação.",
+          "explanationMarkdown": "A história do uso relata, e falta mostrar que autoriza.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -569,7 +569,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Forma × conteúdo.",
+          "explanationMarkdown": "Duas hipóteses iguais na forma diferem no que se confirma.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -624,7 +624,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Definição de Woodward.",
+          "explanationMarkdown": "A causa é aquilo cuja manipulação adequada mudaria o efeito.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -660,7 +660,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Mexer no ponteiro não produz chuva.",
+          "explanationMarkdown": "O ponteiro acompanha a chuva sem produzi-la.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -676,7 +676,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Woodward pretende reduzir a causa a termos inteiramente não causais.",
           "answerKey": false,
-          "explanationMarkdown": "Não pretende redução.",
+          "explanationMarkdown": "Falso. Ele quer elucidar, e usa a noção causal de intervenção.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -692,7 +692,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Hume liga a ideia de conexão necessária ao hábito.",
           "answerKey": true,
-          "explanationMarkdown": "Seção 7.",
+          "explanationMarkdown": "Verdadeiro. Da repetição nasce a expectativa (seção 7).",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -728,7 +728,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Posição do autor.",
+          "explanationMarkdown": "Um círculo assim não é necessariamente vicioso.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -787,7 +787,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Barômetro.",
+          "explanationMarkdown": "Na mera correlação, mexer num não muda o outro.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -823,7 +823,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Causa comum.",
+          "explanationMarkdown": "A mudança da pressão produz a queda e o mau tempo.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -859,7 +859,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Circularidade.",
+          "explanationMarkdown": "Para definir intervenção já se fala em causar.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
