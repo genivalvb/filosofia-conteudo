@@ -17,7 +17,7 @@
           "Resolver o enigma da identidade.",
           "Avaliar os limites."
         ],
-        "theoryMarkdown": "### O enigma\n\n«A estrela da manhã é a estrela da manhã» é trivial; «A estrela da manhã é a estrela da tarde» informa. Se os nomes só tivessem referência, não haveria diferença.\n\n### A solução\n\nFrege distingue **referência** (o objeto) e **sentido** (o modo de apresentação). A frase verdadeira tem como referência o verdadeiro; seu sentido é o **pensamento**.\n\n### Alcance\n\nNomes sem referência (como num romance) têm sentido. A teoria foi discutida por Russell e, mais tarde, por Kripke, que negou que o sentido de um nome próprio equivalha a uma descrição e ligou a referência a uma cadeia histórica de usos.",
+        "theoryMarkdown": "### Antes de ler: o médico e o vizinho\n\n*Caso criado para este curso.* Uma senhora sabe que o vizinho do terceiro andar toca flauta. Um dia lhe dizem que o novo médico do posto é o vizinho do terceiro andar. «Então o médico toca flauta!», diz, surpresa.\n\n**Pergunta da unidade:** Como uma frase que liga duas expressões para o mesmo indivíduo pode ensinar alguma coisa?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### O enigma\n\n«A estrela da manhã é a estrela da manhã» é trivial; «A estrela da manhã é a estrela da tarde» informa. Se os nomes só tivessem referência, não haveria diferença.\n\n### A solução\n\nFrege distingue **referência** (o objeto) e **sentido** (o modo de apresentação). A frase verdadeira tem como referência o verdadeiro; seu sentido é o **pensamento**.\n\n### Alcance\n\nNomes sem referência (como num romance) têm sentido. A teoria foi discutida por Russell e, mais tarde, por Kripke, que negou que o sentido de um nome próprio equivalha a uma descrição e ligou a referência a uma cadeia histórica de usos.\n\n### Exemplo resolvido: mesmo objeto, caminhos diferentes\n\n*Exemplo criado para este curso.* «O único número primo par» e «a metade de quatro».\n\n1. **Objeto.** As duas expressões levam ao número 2.\n2. **Caminho.** Uma passa por ser primo e par; a outra, por dividir.\n3. **Teste.** Alguém pode saber o que a segunda indica e não ter pensado na primeira.\n4. **Perguntar.** O objeto é o mesmo; o que, então, difere?\n\n### De volta à senhora\n\nReleia a sua hipótese. A surpresa mostra que a frase informou. Veja que duas noções Frege separa para explicar isso. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f05.sentido",
@@ -62,6 +62,16 @@
             "id": "rp.f05.m04.u01.02",
             "promptMarkdown": "Referência de uma frase?",
             "answerHintMarkdown": "Seu valor de verdade."
+          },
+          {
+            "id": "rp.f05.m04.u01.03",
+            "promptMarkdown": "Que acontece com o sentido de um nome de romance que não designa ninguém?",
+            "answerHintMarkdown": "Permanece: há sentido sem referência."
+          },
+          {
+            "id": "rp.f05.m04.u01.04",
+            "promptMarkdown": "Quem discutiu a teoria depois, e o que Kripke nega?",
+            "answerHintMarkdown": "Russell e Kripke; Kripke nega que o sentido de um nome próprio equivalha a uma descrição."
           }
         ],
         "assessmentIds": [
@@ -261,7 +271,7 @@
           "Resolver o caso do rei da França.",
           "Comparar com Frege."
         ],
-        "theoryMarkdown": "### O caso\n\n«O atual rei da França é careca.» Não há rei: a frase é falsa, ou sem valor?\n\n### A análise\n\nEm *Sobre a denotação* (1905), Russell mostra que descrições definidas não são nomes: a frase diz que **existe** um, **só um**, atual rei da França, **e** ele é careca. Como a primeira parte é falsa, a frase é falsa.\n\n### Alcance\n\nA distinção de escopos explica negações ambíguas. Strawson (1950) contestou, defendendo que a frase pode carecer de valor por falta de pressuposição.",
+        "theoryMarkdown": "### Antes de ler: o cofre do bisavô\n\n*Caso criado para este curso.* Um primo anuncia: «O cofre do bisavô está cheio.» Nunca houve cofre. A tia responde que é falso; o tio diz que não é verdadeiro nem falso, porque não há cofre de que falar.\n\n**Pergunta da unidade:** Uma frase sobre o que não existe é falsa ou não chega a ter valor de verdade?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### O caso\n\n«O atual rei da França é careca.» Não há rei: a frase é falsa, ou sem valor?\n\n### A análise\n\nEm *Sobre a denotação* (1905), Russell mostra que descrições definidas não são nomes: a frase diz que **existe** um, **só um**, atual rei da França, **e** ele é careca. Como a primeira parte é falsa, a frase é falsa.\n\n### Alcance\n\nA distinção de escopos explica negações ambíguas. Strawson (1950) contestou, defendendo que a frase pode carecer de valor por falta de pressuposição.\n\n### Exemplo resolvido: desdobrar uma frase\n\n*Exemplo criado para este curso.* «O capitão do time defendeu o pênalti.»\n\n1. **Há** um capitão do time.\n2. **Há só um.**\n3. **Ele** defendeu o pênalti.\n4. **Condição.** A frase desdobrada cai se qualquer das três falhar.\n5. **Perguntar.** As três partes são ditas, ou as duas primeiras são supostas por quem fala? Os autores divergem aqui.\n\n### De volta ao cofre\n\nReleia a sua hipótese. A tia e o tio dão as duas respostas em disputa. Veja quem corresponde a Russell e quem a Strawson, e por quê. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f05.descricao",
@@ -306,6 +316,16 @@
             "id": "rp.f05.m04.u02.02",
             "promptMarkdown": "Crítico célebre?",
             "answerHintMarkdown": "Strawson."
+          },
+          {
+            "id": "rp.f05.m04.u02.03",
+            "promptMarkdown": "Em que artigo e ano Russell apresenta a análise?",
+            "answerHintMarkdown": "Em *Sobre a denotação*, de 1905."
+          },
+          {
+            "id": "rp.f05.m04.u02.04",
+            "promptMarkdown": "Que ambiguidade a distinção de escopos ajuda a explicar?",
+            "answerHintMarkdown": "A das negações: o que exatamente está sendo negado."
           }
         ],
         "assessmentIds": [
@@ -501,7 +521,7 @@
           "Reconstruir o argumento da linguagem privada.",
           "Avaliar interpretações."
         ],
-        "theoryMarkdown": "### Contra o quadro\n\nAs *Investigações filosóficas* (1953) criticam a ideia de que toda palavra nomeia um objeto. O significado, para muitos casos, é o **uso** na linguagem (§ 43), em **jogos de linguagem** ligados a formas de vida.\n\n### Linguagem privada\n\nNos §§ 243 e seguintes, pergunta se poderia haver linguagem compreensível só para quem sente. Sem critério de correção, não haveria diferença entre acertar e parecer acertar.\n\n### Debate\n\nHá divergência sobre o que o argumento prova, desde a leitura de Kripke sobre seguir regras até leituras que a recusam.\n\n### Ferramentas e semelhanças\n\nO § 11 compara as palavras a ferramentas de uma caixa: a aparência uniforme esconde funções diferentes. O texto também fala em **semelhanças de família** para conceitos sem uma essência comum, como «jogo», nos parágrafos seguintes aos indicados para leitura sobre o uso.",
+        "theoryMarkdown": "### Antes de ler: o diário do sintoma\n\n*Caso adaptado de Wittgenstein, Investigações filosóficas, § 258.* Alguém decide marcar num caderno a letra E sempre que sentir uma certa coisa que não sabe descrever. Um mês depois, pergunta-se: «Isto de hoje é mesmo o E?» Não tem a quem perguntar.\n\n**Pergunta da unidade:** Que é preciso para que o uso de uma palavra possa estar certo ou errado?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Contra o quadro\n\nAs *Investigações filosóficas* (1953) criticam a ideia de que toda palavra nomeia um objeto. O significado, para muitos casos, é o **uso** na linguagem (§ 43), em **jogos de linguagem** ligados a formas de vida.\n\n### Linguagem privada\n\nNos §§ 243 e seguintes, pergunta se poderia haver linguagem compreensível só para quem sente. Sem critério de correção, não haveria diferença entre acertar e parecer acertar.\n\n### Debate\n\nHá divergência sobre o que o argumento prova, desde a leitura de Kripke sobre seguir regras até leituras que a recusam.\n\n### Ferramentas e semelhanças\n\nO § 11 compara as palavras a ferramentas de uma caixa: a aparência uniforme esconde funções diferentes. O texto também fala em **semelhanças de família** para conceitos sem uma essência comum, como «jogo», nos parágrafos seguintes aos indicados para leitura sobre o uso.\n\n### Exemplo resolvido: onde está o critério\n\n*Exemplo criado para este curso.* Três usos de «acertei».\n\n1. **No tiro ao alvo.** O furo mostra, e outros podem olhar.\n2. **Na conta.** Refaz-se pela regra.\n3. **No palpite sobre uma moeda, mesmo calado.** O lançamento mostra.\n4. **Lição.** Não é o silêncio que retira o critério. Antes de discutir se alguém acertou, pergunte o que contaria como erro.\n\n### De volta ao caderno\n\nReleia a sua hipótese. O diarista quer saber se acertou. Veja o que o argumento das *Investigações* diz sobre isso e o que se disputa. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f05.jogo-linguagem",
@@ -551,6 +571,16 @@
             "id": "rp.f05.m04.u03.02",
             "promptMarkdown": "Linguagem privada?",
             "answerHintMarkdown": "Sem critério de correção."
+          },
+          {
+            "id": "rp.f05.m04.u03.03",
+            "promptMarkdown": "Que ordem de uma só palavra serve de exemplo na unidade, e o que mostra?",
+            "answerHintMarkdown": "«Tijolo!»: está completa na prática em que é dita."
+          },
+          {
+            "id": "rp.f05.m04.u03.04",
+            "promptMarkdown": "Que leitura conhecida liga o argumento ao problema de seguir regras?",
+            "answerHintMarkdown": "A de Kripke, que outros recusam."
           }
         ],
         "assessmentIds": [
@@ -727,7 +757,7 @@
           "Ligar democracia e educação.",
           "Comparar com o empirismo."
         ],
-        "theoryMarkdown": "### Máxima\n\nEm *Como tornar claras as nossas ideias* (1878), Peirce propõe que o sentido de um conceito está nos **efeitos práticos** concebíveis que lhe atribuímos ao seu objeto.\n\n### Dewey\n\nEm *Democracia e educação* (1916), cap. 7, a democracia é mais que governo: é um **modo de vida associada**, de experiência comunicada e partilhada.\n\n### Debate\n\nO pragmatismo foi acusado de confundir verdade com utilidade; Peirce não reduz a verdade à conveniência de cada um.",
+        "theoryMarkdown": "### Antes de ler: a palavra «frágil» na caixa\n\n*Caso criado para este curso.* Um carregador pergunta o que quer dizer «frágil». O colega faz um discurso sobre a essência da fragilidade. O carregador interrompe: «Se eu soltar, o que acontece?»\n\n**Pergunta da unidade:** Para esclarecer o que queremos dizer, basta perguntar o que se seguiria na prática?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Máxima\n\nEm *Como tornar claras as nossas ideias* (1878), Peirce propõe que o sentido de um conceito está nos **efeitos práticos** concebíveis que atribuímos ao seu objeto. No mesmo texto, Peirce chama de verdade a opinião fadada a ser por fim aceita por todos os que investigam.\n\n### Dewey\n\nEm *Democracia e educação* (1916), cap. 7, a democracia é mais que governo: é um **modo de vida associada**, de experiência comunicada e partilhada.\n\n### Debate\n\nO pragmatismo foi acusado de confundir verdade com utilidade; Peirce não reduz a verdade à conveniência de cada um.\n\n### Exemplo resolvido: traduzir em consequências\n\n*Exemplo criado para este curso.* «Este remédio é forte.»\n\n1. **Perguntar** o que se esperaria observar se fosse.\n2. **Listar.** Efeito com dose menor; mais cuidado no uso.\n3. **Comparar** com «fraco»: as listas diferem?\n4. **Se não diferirem,** pela máxima de Peirce, «forte» e «fraco» não marcam aqui concepções diferentes. Se esse teste basta é o que se discute.\n5. **Cuidado.** «Na prática» inclui o que se observaria, e não só o que me convém.\n\n### De volta à caixa\n\nReleia a sua hipótese. O carregador troca a definição por um teste. Veja como a máxima de 1878 formula essa troca. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f05.maxima-pragmatica",
@@ -777,6 +807,16 @@
             "id": "rp.f05.m04.u04.02",
             "promptMarkdown": "Democracia para Dewey?",
             "answerHintMarkdown": "Modo de vida associada."
+          },
+          {
+            "id": "rp.f05.m04.u04.03",
+            "promptMarkdown": "Em que texto e ano Peirce formula a máxima?",
+            "answerHintMarkdown": "Em *Como tornar claras as nossas ideias*, de 1878."
+          },
+          {
+            "id": "rp.f05.m04.u04.04",
+            "promptMarkdown": "Em que obra e capítulo Dewey trata da democracia como forma de vida?",
+            "answerHintMarkdown": "Em *Democracia e educação*, de 1916, cap. 7."
           }
         ],
         "assessmentIds": [
@@ -974,7 +1014,7 @@
           "Descrever o holismo.",
           "Avaliar as respostas."
         ],
-        "theoryMarkdown": "### Os dogmas\n\nEm *Dois dogmas do empirismo* (1951), Quine ataca a distinção nítida entre verdades **analíticas** e **sintéticas** e o **reducionismo**, a ideia de que cada enunciado significativo se traduz em termos de experiência.\n\n### Holismo\n\nNossos enunciados sobre o mundo enfrentam a experiência **como um corpo** e não um a um. Nenhum é imune à revisão.\n\n### Debate\n\nGrice e Strawson responderam que a distinção continua a ter uso, mesmo sem definição estrita.",
+        "theoryMarkdown": "### Antes de ler: a balança que discorda\n\n*Caso criado para este curso.* A balança marca dois quilos a mais do que ontem. Pode ser o peso, a balança, o piso torto ou a lembrança. A dona da casa diz: «Uma leitura só não me diz quem errou.»\n\n**Pergunta da unidade:** Quando a experiência contraria o que esperávamos, o que exatamente fica refutado?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Os dogmas\n\nEm *Dois dogmas do empirismo* (1951), Quine ataca a distinção nítida entre verdades **analíticas** e **sintéticas** e o **reducionismo**, a ideia de que cada enunciado significativo se traduz em termos de experiência.\n\n### Holismo\n\nNossos enunciados sobre o mundo enfrentam a experiência **como um corpo** e não um a um. Nenhum é imune à revisão.\n\n### Debate\n\nGrice e Strawson responderam que a distinção continua a ter uso, mesmo sem definição estrita.\n\n### Exemplo resolvido: quantas suposições há num teste\n\n*Exemplo criado para este curso.* «Se a lâmpada é boa, acenderá.» Não acendeu.\n\n1. **Suposições.** Lâmpada boa; há energia; o interruptor funciona; o soquete faz contato.\n2. **Resultado.** Alguma coisa nesse pacote falha.\n3. **Escolha.** Revê-se primeiro o que custa menos ou o que já era suspeito.\n4. **Notar.** A lógica do teste não aponta sozinha o culpado.\n\nO caso ilustra a ideia; a tese de Quine é mais ampla.\n\n### De volta à balança\n\nReleia a sua hipótese. A dona da casa recusa culpar uma parte por uma só leitura. Veja o que Quine diz sobre como os enunciados enfrentam a experiência. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f05.holismo",
@@ -1019,6 +1059,16 @@
             "id": "rp.f05.m04.u05.02",
             "promptMarkdown": "Holismo?",
             "answerHintMarkdown": "Enunciados são testados em conjunto."
+          },
+          {
+            "id": "rp.f05.m04.u05.03",
+            "promptMarkdown": "Em que artigo e ano Quine ataca os dois dogmas?",
+            "answerHintMarkdown": "Em *Dois dogmas do empirismo*, de 1951."
+          },
+          {
+            "id": "rp.f05.m04.u05.04",
+            "promptMarkdown": "Quem respondeu em defesa da distinção analítico-sintético?",
+            "answerHintMarkdown": "Grice e Strawson."
           }
         ],
         "assessmentIds": [
