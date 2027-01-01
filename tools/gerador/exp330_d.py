@@ -1,0 +1,128 @@
+from exp330_base import unit, x
+
+unit('m07.u01', 'a noite sem sono',
+     'Às três da manhã, alguém pensa na própria morte e não consegue dormir. A companheira diz que não adianta pensar nisso. Ele responde que não é o pensar que incomoda, é deixar de existir. Ela pergunta: «E vai incomodar quem, quando você não existir?»',
+     'Pode ser um mal para alguém algo que essa pessoa nunca sentirá?',
+     'pesar um prazer',
+     'Vale ficar acordado até tarde vendo mais um episódio?\n\n1. **Não perguntar só se é prazeroso.** É, e isso não decide.\n2. **Comparar o que se segue.** Uma noite mal dormida traz desconforto no corpo e irritação.\n3. **Perguntar pelo desejo.** Descansar responde a uma necessidade do corpo; o episódio pode ser adiado.\n4. **Decidir pelo conjunto.** Neste caso, dormir. Em outro, como uma rara noite com amigos, a conta pode sair diferente.\n\nÉ o tipo de cálculo que a carta entrega à prudência.',
+     'à noite sem sono',
+     'A companheira usa a ideia de 125: quando a morte é, nós não somos. Quem discorda precisa dizer qual premissa recusa, e por quê.',
+     [('Por que a filosofia é comparada, nas escolas helenísticas, a um remédio?',
+       'Porque visa curar as perturbações da alma; é um modo de viver, não só um saber.'),
+      ('Por que nunca é cedo nem tarde para filosofar?',
+       'Porque nunca é cedo nem tarde para cuidar da saúde da alma (122).')])
+
+unit('m07.u02', 'o alarme e a fumaça',
+     'Um zelador raciocina: «Se há fogo, o alarme toca. O alarme tocou. Então há fogo.» Chama os bombeiros. Era o vapor de um chuveiro. «Mas o raciocínio era lógico», ele diz.',
+     'O que torna válido um raciocínio feito de frases ligadas por «se», «e», «ou»?',
+     'conferir um esquema',
+     'O zelador usou: se o primeiro, o segundo; o segundo; logo, o primeiro.\n\n1. **Comparar com os cinco.** Não é nenhum deles: o primeiro indemonstrável afirma o antecedente, não o consequente.\n2. **Procurar o contraexemplo.** Premissas verdadeiras e conclusão falsa: há vapor, o alarme toca, não há fogo.\n3. **Concluir.** O esquema é inválido, o que não quer dizer que a conclusão seja sempre falsa.\n4. **Consertar.** Com «só se há fogo o alarme toca», o argumento seria válido, mas essa premissa é falsa.\n\nValidade e verdade das premissas são exames separados.',
+     'ao zelador',
+     'A forma que ele usou não garante a conclusão. Já «se há fogo, o alarme toca; o alarme não tocou; logo, não há fogo» teria a forma do segundo indemonstrável.',
+     [('Por que, no terceiro indemonstrável, saber que o primeiro é falso não permite concluir o segundo?',
+       'Porque «não ambos» admite que os dois sejam falsos.'),
+      ('Que função a imagem do campo atribui à lógica e à ética?',
+       'A lógica é a cerca, que protege; a ética, o fruto.')])
+
+unit('m07.u03', 'a entrevista',
+     'Antes de uma entrevista de emprego, uma moça não para de imaginar a recusa. A irmã diz: «Não depende de você.» Ela responde: «Então por que me preparei?»',
+     'Se o resultado não depende de nós, o que sobra para fazer e para sentir?',
+     'dividir uma situação',
+     'Um jogador vai cobrar um pênalti decisivo.\n\n1. **Listar.** O treino, a concentração, a escolha do canto; o goleiro, o vento, o resultado, a torcida.\n2. **Separar.** São dele o juízo, a decisão e o empenho. Não são o goleiro nem a reação dos outros.\n3. **Notar o misto.** O chute passa pelo corpo, que o *Manual* põe fora do que depende de nós; dele é o querer chutar bem.\n4. **Concluir.** Ele pode cuidar inteiramente da própria ação sem tratar o gol como coisa sua.\n\nA divisão orienta o cuidado; não manda deixar de treinar.',
+     'à entrevista',
+     'Preparar-se é ação dela. A irmã acerta sobre a decisão do empregador e erra se quiser dizer que nada depende da moça.',
+     [('Por que a recomendação do capítulo 8 depende da física estoica?',
+       'Porque querer o que acontece supõe um curso do mundo ordenado pela razão.'),
+      ('Como conhecemos o ensino de Epicteto, se ele não escreveu?',
+       'Pelo registro do seu aluno Arriano, no *Manual* e nas *Diatribes*.')])
+
+unit('m07.u04', 'dois médicos',
+     'Um paciente ouve um especialista recomendar cirurgia e outro, igualmente reconhecido, recomendar repouso, cada um com estudos. Ele diz: «Não sei qual está certo.» O cunhado pergunta: «E vai ficar parado para sempre?»',
+     'É possível suspender o juízo e continuar vivendo?',
+     'suspender não é sortear',
+     'Diante de duas receitas contraditórias para a mesma planta:\n\n1. **Opor as razões.** Uma diz regar todo dia; outra, uma vez por semana, ambas com motivos.\n2. **Perguntar se pesam o mesmo.** Se uma tem razões melhores para você, não há equipolência.\n3. **Se pesam o mesmo, não afirmar.** Nem «é diária», nem «é semanal», nem «não se pode saber».\n4. **Agir sem afirmar.** Regar quando a terra parece seca, como fazem os vizinhos.\n\nA suspensão é sobre o que a coisa é; a ação segue o que aparece.',
+     'aos dois médicos',
+     'O cunhado supõe que sem certeza não se age. Sexto responde que o cético segue aparências, necessidades, costumes e artes, e continua investigando.',
+     [('Que diferença há entre suspender o juízo e afirmar que nada se pode saber?',
+       'A segunda é uma tese; o cético que suspende continua investigando.'),
+      ('Por que o modo da relatividade dificulta dizer como a coisa é em si?',
+       'Porque o que aparece, aparece de certo modo em relação a quem julga e ao que o acompanha.')])
+
+unit('m07.u05', 'a pedra lisa',
+     'Na praia, um menino guarda uma pedra branca e lisa, sem desenho nenhum, e diz que é a mais bonita. O irmão, que estuda desenho, diz que bonito é o que tem proporção, e a pedra não tem partes para proporcionar.',
+     'O que faz algo simples poder ser belo?',
+     'usar um contraexemplo contra uma definição',
+     'Definição: «Uma boa explicação é uma explicação longa.»\n\n1. **Achar o que a definição exige.** Extensão.\n2. **Procurar um caso bom sem a exigência.** «O gelo boia porque é menos denso que a água»: curta e esclarecedora para quem conhece densidade.\n3. **Concluir.** A extensão não é necessária.\n4. **Procurar o caso inverso.** Um texto longo e confuso mostra que tampouco é suficiente.\n5. **Propor outra coisa.** O contraexemplo derruba; não diz ainda o que pôr no lugar.\n\nPlotino faz os dois movimentos: recusa uma condição e oferece uma alternativa.',
+     'à praia',
+     'A brancura lisa, sem desenho, é um caso como a cor de I.6.1: simples e bela. Para salvar a proporção, o irmão teria de mostrar proporção nela ou negar que seja bela.',
+     [('O que Plotino acrescenta ao mostrar belezas de ações, ciências e virtudes?',
+       'Que a beleza não se limita ao sensível, e que há belezas mais altas a serem vistas por uma alma purificada.'),
+      ('Por que a palavra «neoplatonismo» pede uma ressalva?',
+       'Porque é uma classificação moderna; Plotino se via como intérprete de Platão.')])
+
+x('m07.u01', [
+    ('001', 'A carta diz que o prazer que é fim não é o dos devassos, e sim não sofrer no corpo nem ser perturbado na alma.'),
+    ('002', 'Beber água com sede é natural e necessário; um prato refinado é natural, mas dispensável; a fama sem limite é um desejo vazio, que não tem medida que o satisfaça.'),
+    ('003', 'Falso. A fórmula resume temas da carta, mas é posterior; citá-la como frase de Epicuro atribuiria a ele palavras que não estão ali.'),
+    ('004', 'Se todo bem e todo mal estão na sensação e a morte é a sua privação, a morte não é um mal para quem morre. Para contestar, pode-se recusar essa premissa ou a de que a morte suprime a sensação.'),
+    ('006', 'O argumento é que aquilo que não perturba quando está presente não dá razão para sofrer por antecipação.'),
+])
+x('m07.u02', [
+    ('001', 'Na comparação relatada, a lógica é a casca, que protege; a ética, a clara; a física, a gema. Os estoicos também usavam o animal e o campo.'),
+    ('002', 'A forma é: se o primeiro, o segundo; não o segundo; logo, não o primeiro. É o segundo indemonstrável, o modus tollens.'),
+    ('003', 'Parte de «não ao mesmo tempo dia e noite», afirma um lado e nega o outro: é o terceiro indemonstrável.'),
+    ('005', 'Os estoicos ligam proposições inteiras por conectivos; Aristóteles relaciona termos em frases como «todo A é B».'),
+    ('007', 'Parte de uma disjunção, nega um dos lados e afirma o outro: o quinto indemonstrável, válido com «ou» exclusivo ou inclusivo.'),
+    ('008', 'Diógenes Laércio escreve no século III d.C., muito depois de Zenão e Crisipo. É fonte preciosa e indireta.'),
+])
+x('m07.u03', [
+    ('001', 'O *Manual* 1 lista juízo, impulso, desejo e aversão, isto é, o que é ação nossa. Corpo, bens, reputação e cargos ficam de fora.'),
+    ('002', 'No capítulo 5, o que perturba não são as coisas, mas os juízos sobre elas; o exemplo é a morte, que não pareceu terrível a Sócrates.'),
+    ('003', 'Verdadeiro. Epicteto não escreveu; o *Manual* vem do registro de Arriano, o que se deve lembrar ao citar palavras dele.'),
+    ('004', 'Na doutrina estoica, querer o que acontece apoia-se na ideia de que o mundo é ordenado pela razão, com a qual se pode concordar.'),
+    ('007', 'Bens e reputação podem ser impedidos, tirados ou concedidos por outros; por isso o *Manual* os chama de alheios.'),
+])
+x('m07.u04', [
+    ('001', 'Para Sexto, os acadêmicos afirmam que não se pode apreender a verdade; os céticos nem afirmam isso, e continuam investigando.'),
+    ('002', 'Primeiro se opõem aparências e pensamentos; a força igual dos argumentos leva à suspensão, e a tranquilidade a acompanha.'),
+    ('003', 'Cada prova depende da outra, e nenhuma se sustenta por fora: é o modo do círculo.'),
+    ('004', 'Falso. O cético vive segundo as aparências: a natureza, a necessidade das afecções, os costumes e as artes, sem afirmar que o que aparece é verdade em si.'),
+    ('005', 'Dizer como as coisas lhe aparecem não é afirmar como são. Se essa resposta basta contra a objeção continua discutível.'),
+    ('007', 'Parar numa afirmação sem prova é o modo da hipótese; outro poderia pôr a afirmação contrária do mesmo jeito.'),
+])
+x('m07.u05', [
+    ('001', 'Porfírio, aluno de Plotino, organizou os tratados em seis grupos de nove, daí o nome *Enéadas*. A ordem é do editor, não a da composição.'),
+    ('002', 'Se a beleza fosse só proporção de partes, o que não tem partes não seria belo; mas uma cor, a luz ou o ouro são.'),
+    ('003', 'O Uno vem primeiro, além do ser e do pensamento; depois o Intelecto, que contém as Formas; depois a Alma, que anima o mundo sensível.'),
+    ('006', 'A coisa é bela por participar de uma forma, o que vale tanto para o composto quanto para o simples.'),
+])
+x('final', [
+    ('001', 'Aristóteles relata que Tales punha a água como princípio e apresenta como conjectura o motivo: a umidade do alimento e das sementes.'),
+    ('003', 'Em B8, nascer ou perecer exigiria passar pelo que não é, que não se pode pensar; por isso o que é não nasce nem perece.'),
+    ('004', 'A frase de Protágoras sobre o homem como medida é examinada no *Teeteto* junto com a definição de conhecimento como percepção.'),
+    ('005', 'As definições de Laques e de Nícias não resistem ao exame, e o diálogo termina sem uma definição aceita.'),
+    ('006', 'Mêncio põe a fonte do bem em brotos naturais; Xunzi, no esforço deliberado sobre uma natureza que leva à disputa. Ambos defendem a educação.'),
+    ('007', 'O diagnóstico é que a desordem vem da parcialidade: cada um ama o que é seu e prejudica o que é dos outros.'),
+    ('008', 'Han Fei confia em leis públicas, em técnicas de controle e em recompensas e castigos, e não na virtude de quem governa ou é governado.'),
+    ('009', 'O sutta diz que os agregados não obedecem a quem quereria que fossem de outro modo e que são impermanentes; por isso não convém chamá-los de eu.'),
+    ('010', 'A tese é que o efeito já existe na causa material; a produção o torna manifesto.'),
+    ('011', 'Quem sabe não precisa procurar, e quem não sabe não saberia o que procurar. A anamnese é a resposta que o diálogo apresenta.'),
+    ('012', 'As coisas iguais podem parecer desiguais, o Igual mesmo não; percebemos que elas ficam aquém dele.'),
+    ('013', 'A seção inferior do inteligível é a do pensamento: parte de hipóteses e usa figuras. A inteligência é a seção superior.'),
+    ('014', 'Tudo o mais é dito das substâncias primeiras ou está nelas; sem elas, nada haveria de que dizer ou em que estar.'),
+    ('015', 'Como figura e cera, forma e matéria não são duas coisas lado a lado: a alma é a forma do corpo vivo.'),
+    ('016', 'Do argumento da função, Aristóteles conclui que o bem humano é atividade da alma segundo a virtude, e numa vida completa, não num dia só.'),
+    ('017', 'O *Fédon* aproxima a alma do que é invisível e separável; o *De anima* a define como forma do corpo, sem encerrar a questão do intelecto.'),
+    ('018', 'Se bem e mal estão na sensação e a morte a suprime, ela não é um bem nem um mal para quem morre.'),
+    ('019', 'Disjunção, negação de um lado e afirmação do outro formam o quinto indemonstrável.'),
+    ('020', 'O capítulo 5 manda atribuir a perturbação aos nossos juízos, e não aos outros.'),
+    ('021', 'Quando argumentos opostos têm igual força, não há como preferir um: segue-se a suspensão do juízo.'),
+    ('022', 'Yājñavalkya descreve o imperecível recusando as medidas das coisas: nem grosso nem fino, nem curto nem longo.'),
+    ('023', 'O homem insiste em elogiar os olhos; ao entregar um deles, a monja mostra o objeto do desejo separado do conjunto, e o desejo se desfaz.'),
+    ('025', 'Depois das almas vem a beleza das práticas e das leis, antes da beleza dos conhecimentos.'),
+    ('026', 'Leôncio quer olhar e se indigna por querer: a raiva se opõe ao apetite, e por isso Sócrates os distingue.'),
+    ('027', 'A fala permite partilhar o útil e o nocivo, o justo e o injusto; a voz só indica prazer e dor.'),
+    ('028', 'A objeção é que Formas separadas não produzem mudança nem geração, e por isso não explicam o que se queria explicar.'),
+    ('029', 'O contraexemplo são as coisas simples: não têm partes proporcionadas e, no entanto, são belas.'),
+    ('030', 'V.1 apresenta o Uno, o Intelecto e a Alma, nessa ordem de prioridade.'),
+])
