@@ -43,7 +43,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Cerca de 50 falsos positivos superam 9 verdadeiros.",
+          "explanationMarkdown": "Há muito mais gente sem a condição, e 5% dela é muita gente.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -79,7 +79,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "É a comparação entre as duas condições.",
+          "explanationMarkdown": "O que conta é ele ser mais provável com a hipótese que sem ela.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -131,7 +131,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "É o caso clássico da representatividade.",
+          "explanationMarkdown": "Esquece-se quantos há de cada ofício.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -167,7 +167,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Taxa de base.",
+          "explanationMarkdown": "Quando a condição é rara, os falsos podem ser a maioria.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -203,7 +203,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Verossimilhança.",
+          "explanationMarkdown": "Comparam-se as chances do dado nos dois casos.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -257,7 +257,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "A lembrança fácil substitui a contagem.",
+          "explanationMarkdown": "O que se lembra fácil parece mais frequente.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -309,7 +309,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Conhecer a existência de um viés garante que não se cairá nele.",
           "answerKey": false,
-          "explanationMarkdown": "O conhecimento ajuda pouco sem procedimentos de checagem.",
+          "explanationMarkdown": "Falso. É preciso algum procedimento de conferência.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -381,7 +381,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Heurística.",
+          "explanationMarkdown": "Julga quanto algo ocorre pelo que vem à mente.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -417,7 +417,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "O formato pesa.",
+          "explanationMarkdown": "Discute-se quando a resposta é de fato um erro e quando decorre do formato do problema ou da adaptação do atalho ao ambiente.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -471,7 +471,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Importa o que ela proíbe.",
+          "explanationMarkdown": "Conta o que a teoria proíbe que se observe.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -523,7 +523,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Para Popper, o que não é científico é sem sentido.",
           "answerKey": false,
-          "explanationMarkdown": "O critério é de demarcação, não de significado.",
+          "explanationMarkdown": "Falso. Pode ter sentido sem ser científico.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -559,7 +559,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Sem proibir nada, não pode ser testada.",
+          "explanationMarkdown": "Se nenhum resultado a contraria, nenhum a põe à prova.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -595,7 +595,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Falseabilidade.",
+          "explanationMarkdown": "Há um resultado possível que a desmentiria.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -631,7 +631,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Duhem–Quine.",
+          "explanationMarkdown": "O resultado contrário pode vir de uma suposição auxiliar.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -686,7 +686,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A confiança acompanha a evidência.",
+          "explanationMarkdown": "Diz quanto se confia e por quê.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -722,7 +722,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Nem toda negação é controvérsia.",
+          "explanationMarkdown": "A divergência vem de quem conhece o assunto e dá razões.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -738,7 +738,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Apresentar como aberta uma questão bem estabelecida pode enganar tanto quanto a falsa certeza.",
           "answerKey": true,
-          "explanationMarkdown": "A dúvida fabricada distorce o estado das razões.",
+          "explanationMarkdown": "Verdadeiro. As duas distorcem o que as razões permitem.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -798,7 +798,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Calibrar.",
+          "explanationMarkdown": "Quanta confiança e com que base.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -834,7 +834,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Simétricos.",
+          "explanationMarkdown": "Um cria dúvida onde há apoio; o outro, certeza onde falta.",
           "dimensions": [
             "ARGUMENTATION"
           ],

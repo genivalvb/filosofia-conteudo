@@ -17,7 +17,7 @@
           "Distinguir premissas explícitas e implícitas.",
           "Verificar se a reconstrução é fiel."
         ],
-        "theoryMarkdown": "### Três passos\n\nPrimeiro, **o que se quer sustentar** (a conclusão). Segundo, **o que se oferece em apoio** (premissas). Terceiro, **o que falta** para que o apoio chegue à conclusão (premissas implícitas).\n\n### Fidelidade e força\n\nUma premissa acrescentada deve ser a mais plausível que o autor aceitaria e que baste para a ligação. Não se deve pôr na boca dele uma premissa menos plausível só para derrubá-lo.\n\n### O esquema de Toulmin\n\nToulmin propõe olhar para **dados**, **conclusão**, **garantia** (o que autoriza passar de uns a outra), **apoio** da garantia, **qualificador** («provavelmente») e condições de **refutação**. O esquema é especialmente útil para argumentos que não são dedutivos.",
+        "theoryMarkdown": "### Antes de ler: o cartaz do elevador\n\n*Caso criado para este curso.* Um cartaz no prédio diz: «Feche a porta. Há crianças no bloco.» Um morador responde que não tem filhos.\n\n**Pergunta da unidade:** Que premissa o cartaz usa sem dizer, e a resposta a atinge?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Três passos\n\nPrimeiro, **o que se quer sustentar** (a conclusão). Segundo, **o que se oferece em apoio** (premissas). Terceiro, **o que falta** para que o apoio chegue à conclusão (premissas implícitas).\n\n### Fidelidade e força\n\nUma premissa acrescentada deve ser a mais plausível que o autor aceitaria e que baste para a ligação. Não se deve pôr na boca dele uma premissa menos plausível só para derrubá-lo.\n\n### O esquema de Toulmin\n\nToulmin propõe olhar para **dados**, **conclusão**, **garantia** (o que autoriza passar de uns a outra), **apoio** da garantia, **qualificador** («provavelmente») e condições de **refutação**. O esquema é especialmente útil para argumentos que não são dedutivos.\n\n### Exemplo resolvido: escrever o que falta\n\n*Exemplo criado para este curso.* «Vai chover; leve o guarda-chuva.»\n\n1. **Conclusão:** leve o guarda-chuva.\n2. **Dado:** vai chover.\n3. **Falta:** convém não se molhar, e o guarda-chuva protege da chuva.\n4. **Qualificador:** «provavelmente», se a previsão é incerta.\n5. **Exceção:** quem vai de carro de uma garagem a outra.\n\n### De volta ao cartaz\n\nReleia a sua hipótese. O morador respondeu falando de si. Escreva a premissa que o cartaz usa e compare-a com a que ele parece contestar. Veja a regra para a premissa implícita e o esquema de Toulmin. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f14.premissa-implicita",
@@ -62,6 +62,16 @@
             "id": "rp.f14.m01.u01.02",
             "promptMarkdown": "Como escolher a premissa implícita?",
             "answerHintMarkdown": "A mais plausível que baste e que o autor aceitaria."
+          },
+          {
+            "id": "rp.f14.m01.u01.03",
+            "promptMarkdown": "Quais são os três passos da reconstrução?",
+            "answerHintMarkdown": "Achar a conclusão, as premissas e o que falta para o apoio chegar à conclusão."
+          },
+          {
+            "id": "rp.f14.m01.u01.04",
+            "promptMarkdown": "Para que tipo de argumento o esquema de Toulmin é especialmente útil?",
+            "answerHintMarkdown": "Para os que não são dedutivos."
           }
         ],
         "assessmentIds": [
@@ -282,7 +292,7 @@
           "Aplicá-la a um texto difícil.",
           "Distinguir caridade de concordância."
         ],
-        "theoryMarkdown": "### Interpretar maximizando o sentido\n\nDavidson argumenta que só se pode reconhecer um desacordo **contra um fundo de acordo**: se quase tudo o que o outro diz nos parece absurdo, o mais provável é que o estejamos traduzindo mal.\n\n### Na prática\n\nDavidson trata das condições para interpretar falantes. A regra a seguir é uma extensão didática dessa ideia à leitura de textos.\n\nEntre leituras possíveis, prefira a que torna o texto mais coerente e mais plausível, **sem** ultrapassar o que ele diz. Depois critique essa versão.\n\n### Limite\n\nCaridade não é concordar nem corrigir o autor em silêncio; há textos incoerentes, e a leitura deve poder mostrá-lo.",
+        "theoryMarkdown": "### Antes de ler: o recado torto\n\n*Caso criado para este curso.* Um bilhete deixado na cozinha diz: «O leite acabou, está cheio na geladeira.» Um leitor ri do absurdo; outro pergunta do que está cheio.\n\n**Pergunta da unidade:** Diante de uma frase que parece absurda, quem errou: o autor ou a leitura?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Interpretar maximizando o sentido\n\nDavidson argumenta que só se pode reconhecer um desacordo **contra um fundo de acordo**: se quase tudo o que o outro diz nos parece absurdo, o mais provável é que o estejamos traduzindo mal.\n\n### Na prática\n\nDavidson trata das condições para interpretar falantes. A regra a seguir é uma extensão didática dessa ideia à leitura de textos.\n\nEntre leituras possíveis, prefira a que torna o texto mais coerente e mais plausível, **sem** ultrapassar o que ele diz. Depois critique essa versão.\n\n### Limite\n\nCaridade não é concordar nem corrigir o autor em silêncio; há textos incoerentes, e a leitura deve poder mostrá-lo.\n\n### Exemplo resolvido: duas leituras antes do veredito\n\n*Exemplo criado para este curso.* «Hoje não é hoje.»\n\n1. **Leitura literal:** contradição.\n2. **Contexto:** dito numa festa adiada.\n3. **Leitura 2:** este dia não é o que esperávamos.\n4. **Conferir** se o texto em volta a sustenta.\n5. **Se não sustenta,** admitir que a frase não fecha.\n\n### De volta ao bilhete\n\nReleia a sua hipótese. O segundo leitor supõe que havia algo a dizer. Veja o argumento de Davidson e o limite da caridade. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f14.caridade-interpretativa",
@@ -327,6 +337,16 @@
             "id": "rp.f14.m01.u02.02",
             "promptMarkdown": "Caridade é concordar?",
             "answerHintMarkdown": "Não."
+          },
+          {
+            "id": "rp.f14.m01.u02.03",
+            "promptMarkdown": "Quando o texto é de fato incoerente, o que a leitura caridosa deve poder fazer?",
+            "answerHintMarkdown": "Mostrá-lo."
+          },
+          {
+            "id": "rp.f14.m01.u02.04",
+            "promptMarkdown": "Sobre o que Davidson formulou as condições que a unidade estende à leitura de textos?",
+            "answerHintMarkdown": "Sobre a interpretação de falantes."
           }
         ],
         "assessmentIds": [
@@ -521,7 +541,7 @@
           "Identificar ambiguidades.",
           "Separar erro formal e erro de conteúdo."
         ],
-        "theoryMarkdown": "### Parecer refutar\n\nAristóteles abre as *Refutações sofísticas* distinguindo os raciocínios que são conclusivos dos que só **parecem**. Entre as fontes da aparência estão as ligadas à **linguagem** (ambiguidade) e as fora dela (como tratar o acidental como essencial).\n\n### Diagnóstico\n\nDiante de um argumento suspeito, pergunte: as palavras têm o mesmo sentido em todas as premissas? A forma autoriza a conclusão? As premissas são aceitáveis?\n\n### Não basta o nome\n\nDar a uma falha um nome de falácia não substitui mostrar **onde** o passo falha (F07).",
+        "theoryMarkdown": "### Antes de ler: o pão e o nada\n\n*Variação de um exemplo tradicional dos manuais de lógica.* Um menino argumenta: «Nada é melhor que chocolate; pão é melhor que nada; logo, pão é melhor que chocolate.»\n\n**Pergunta da unidade:** Como um argumento pode parecer concluir sem concluir?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Parecer refutar\n\nAristóteles abre as *Refutações sofísticas* distinguindo os raciocínios que são conclusivos dos que só **parecem**. Entre as fontes da aparência estão as ligadas à **linguagem** (ambiguidade) e as fora dela (como tratar o acidental como essencial).\n\n### Diagnóstico\n\nDiante de um argumento suspeito, pergunte: as palavras têm o mesmo sentido em todas as premissas? A forma autoriza a conclusão? As premissas são aceitáveis?\n\n### Não basta o nome\n\nDar a uma falha um nome de falácia não substitui mostrar **onde** o passo falha (F07).\n\n### Exemplo resolvido: trocar a palavra pelo sentido\n\n*Exemplo criado para este curso.* «Todo banco é de madeira; guardo dinheiro no banco; logo, guardo dinheiro num móvel de madeira.»\n\n1. **Suspeita:** «banco».\n2. **Premissa 1:** assento.\n3. **Premissa 2:** instituição.\n4. **Reescrever** com as duas expressões.\n5. **Notar** que o termo que ligava sumiu.\n\n### De volta ao chocolate\n\nReleia a sua hipótese. O menino chega a uma conclusão estranha por passos que soam bem. Veja a distinção de Aristóteles e as três perguntas do diagnóstico. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f14.refutacao-aparente",
@@ -566,6 +586,16 @@
             "id": "rp.f14.m01.u03.02",
             "promptMarkdown": "Qual o teste do equívoco?",
             "answerHintMarkdown": "Ver se o termo mantém o sentido."
+          },
+          {
+            "id": "rp.f14.m01.u03.03",
+            "promptMarkdown": "Em que obra Aristóteles distingue os raciocínios conclusivos dos aparentes?",
+            "answerHintMarkdown": "Nas *Refutações sofísticas*."
+          },
+          {
+            "id": "rp.f14.m01.u03.04",
+            "promptMarkdown": "Dê um exemplo de falha fora da linguagem citado na unidade.",
+            "answerHintMarkdown": "Tratar o acidental como essencial."
           }
         ],
         "assessmentIds": [

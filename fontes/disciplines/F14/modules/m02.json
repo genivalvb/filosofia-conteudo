@@ -17,7 +17,7 @@
           "Considerar a taxa de base.",
           "Aplicar em casos simples."
         ],
-        "theoryMarkdown": "### Inverter não vale\n\nA chance de um teste dar positivo **se** há doença não é a chance de haver doença **se** o teste deu positivo. Depende também de quão comum é a doença (**taxa de base**) e de quantos positivos são falsos.\n\n### Um exemplo\n\nEm 1.000 pessoas, 10 têm a condição. O teste acerta 9 delas e erra 5% das 990 sem a condição (cerca de 50). Entre 59 positivos, só 9 têm a condição: cerca de 15%.\n\n### Evidência\n\nUm dado apoia uma hipótese quando é mais esperado se ela for verdadeira do que se for falsa.",
+        "theoryMarkdown": "### Antes de ler: o detector da loja\n\n*Caso criado para este curso.* O alarme da porta da loja toca quando um cliente sai. O segurança diz: «O aparelho é ótimo, então ele levou algo.»\n\n**Pergunta da unidade:** Um bom detector que dispara basta para acusar?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Inverter não vale\n\nA chance de um teste dar positivo **se** há doença não é a chance de haver doença **se** o teste deu positivo. Depende também de quão comum é a doença (**taxa de base**) e de quantos positivos são falsos.\n\n### Um exemplo\n\nEm 1.000 pessoas, 10 têm a condição. O teste acerta 9 delas e erra 5% das 990 sem a condição (cerca de 50). Entre 59 positivos, só 9 têm a condição: cerca de 15%.\n\n### Evidência\n\nUm dado apoia uma hipótese quando é mais esperado se ela for verdadeira do que se for falsa.\n\n### Exemplo resolvido: contar em gente\n\n*Exemplo criado para este curso.* Cem e-mails.\n\n1. **Indesejados:** 20.\n2. **Filtro** marca 18 deles.\n3. **Dos 80 bons,** marca 8.\n4. **Marcados:** 26, dos quais 18 indesejados.\n5. **Perguntar** o que mudaria se os indesejados fossem só 2.\n\n### De volta ao alarme\n\nReleia a sua hipótese. O segurança tira a conclusão da qualidade do aparelho. Confira se isso basta, revendo o exemplo dos 1.000 e o que faz de um dado uma evidência. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f14.taxa-de-base",
@@ -62,6 +62,16 @@
             "id": "rp.f14.m02.u01.02",
             "promptMarkdown": "Quando um dado apoia uma hipótese?",
             "answerHintMarkdown": "Quando é mais esperado se ela for verdadeira."
+          },
+          {
+            "id": "rp.f14.m02.u01.03",
+            "promptMarkdown": "De 1.000 pessoas, 10 têm a condição; o teste detecta 9 delas e dá positivo em 5% das demais. Quantos positivos há, e quantos têm a condição?",
+            "answerHintMarkdown": "Cerca de 59 positivos, dos quais 9 têm a condição."
+          },
+          {
+            "id": "rp.f14.m02.u01.04",
+            "promptMarkdown": "Que duas probabilidades não se devem inverter?",
+            "answerHintMarkdown": "A do positivo dado a doença e a da doença dado o positivo."
           }
         ],
         "assessmentIds": [
@@ -261,7 +271,7 @@
           "Reconhecer os vieses associados.",
           "Discutir o alcance filosófico."
         ],
-        "theoryMarkdown": "### Três atalhos\n\nTversky e Kahneman descrevem a **representatividade** (julgar pela semelhança), a **disponibilidade** (pela facilidade de lembrar) e a **ancoragem** (ajustar pouco a partir de um número inicial).\n\n### Úteis e falhos\n\nOs atalhos costumam funcionar, mas produzem **erros sistemáticos**. Saber disso não nos imuniza.\n\nHá debate (por exemplo, em Gerd Gigerenzer e colaboradores) sobre quando esses resultados revelam erro e quando refletem o formato do problema ou a adaptação do atalho ao ambiente.\n\n### Cuidado\n\nChamar de «viés» a posição do adversário, sem examinar os argumentos, é também um atalho.",
+        "theoryMarkdown": "### Antes de ler: o preço riscado\n\n*Caso criado para este curso.* Uma vitrine mostra «de 900 por 450». A cliente acha barato e não pergunta quanto custa o mesmo artigo ao lado.\n\n**Pergunta da unidade:** De onde vem a sensação de que um número é alto ou baixo?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Três atalhos\n\nTversky e Kahneman descrevem a **representatividade** (julgar pela semelhança), a **disponibilidade** (pela facilidade de lembrar) e a **ancoragem** (ajustar pouco a partir de um número inicial).\n\n### Úteis e falhos\n\nOs atalhos costumam funcionar, mas produzem **erros sistemáticos**. Saber disso não nos imuniza.\n\nHá debate (por exemplo, em Gerd Gigerenzer e colaboradores) sobre quando esses resultados revelam erro e quando refletem o formato do problema ou a adaptação do atalho ao ambiente.\n\n### Cuidado\n\nChamar de «viés» a posição do adversário, sem examinar os argumentos, é também um atalho.\n\n### Exemplo resolvido: um procedimento contra o atalho\n\n*Exemplo criado para este curso.* Estimar o tempo de uma obra.\n\n1. **Antes de ouvir** qualquer prazo, anotar o seu.\n2. **Buscar** quanto levaram obras parecidas.\n3. **Perguntar** o que faria demorar o dobro.\n4. **Comparar** com o prazo anunciado.\n5. **Limite:** o passo 1 diminui o risco de o prazo anunciado puxar a sua estimativa, mas não o elimina.\n\n### De volta à vitrine\n\nReleia a sua hipótese. A cliente julgou o preço sem perguntar pelo do artigo ao lado. Veja as três heurísticas e o debate sobre quando são erro. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f14.heuristica",
@@ -306,6 +316,16 @@
             "id": "rp.f14.m02.u02.02",
             "promptMarkdown": "Viés refuta um argumento?",
             "answerHintMarkdown": "Não por si."
+          },
+          {
+            "id": "rp.f14.m02.u02.03",
+            "promptMarkdown": "A quem se devem as três heurísticas?",
+            "answerHintMarkdown": "A Tversky e Kahneman."
+          },
+          {
+            "id": "rp.f14.m02.u02.04",
+            "promptMarkdown": "No debate sobre heurísticas, quem a unidade cita ao discutir quando os resultados revelam erro de fato?",
+            "answerHintMarkdown": "Gerd Gigerenzer e colaboradores."
           }
         ],
         "assessmentIds": [
@@ -500,7 +520,7 @@
           "Aplicá-lo a afirmações.",
           "Examinar objeções."
         ],
-        "theoryMarkdown": "### Refutabilidade\n\nPopper propõe que o que distingue uma teoria científica é que ela **proíbe** algo: há observações possíveis que a contradiriam. Uma teoria que acomoda qualquer resultado não arrisca nada.\n\n### Não é verdade nem sentido\n\nO critério separa científico de não científico, não verdadeiro de falso, nem com sentido de sem sentido.\n\n### Objeções\n\nTestes envolvem **hipóteses auxiliares** (ponto associado a Duhem e Quine): diante de um resultado contrário, pode-se rever uma delas. Discute-se se há um critério único.",
+        "theoryMarkdown": "### Antes de ler: o adivinho prudente\n\n*Caso criado para este curso.* Um adivinho anuncia: «Este mês trará mudanças para quem estiver aberto a elas.» Um ouvinte jura que acertou.\n\n**Pergunta da unidade:** Uma previsão que não pode falhar informa alguma coisa?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Refutabilidade\n\nPopper propõe que o que distingue uma teoria científica é que ela **proíbe** algo: há observações possíveis que a contradiriam. Uma teoria que acomoda qualquer resultado não arrisca nada.\n\n### Não é verdade nem sentido\n\nO critério separa científico de não científico, não verdadeiro de falso, nem com sentido de sem sentido.\n\n### Objeções\n\nTestes envolvem **hipóteses auxiliares** (ponto associado a Duhem e Quine): diante de um resultado contrário, pode-se rever uma delas. Discute-se se há um critério único.\n\n### Exemplo resolvido: escrever o que a desmentiria\n\n*Exemplo criado para este curso.* «A planta cresce mais com este adubo.»\n\n1. **Desmentiria:** em vasos iguais, os adubados não crescerem mais que os outros.\n2. **Auxiliares:** mesma luz e mesma água.\n3. **Se não crescerem mais,** conferir se as auxiliares valeram.\n4. **Decidir antes** quantas repetições bastam.\n\n### De volta ao adivinho\n\nReleia a sua hipótese. Quase qualquer mês serve à frase dele. Veja o que o critério de Popper pede e o papel das hipóteses auxiliares. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f14.refutabilidade",
@@ -545,6 +565,16 @@
             "id": "rp.f14.m02.u03.02",
             "promptMarkdown": "Que objeção há?",
             "answerHintMarkdown": "Hipóteses auxiliares."
+          },
+          {
+            "id": "rp.f14.m02.u03.03",
+            "promptMarkdown": "Que separação o critério de Popper faz, e qual não faz?",
+            "answerHintMarkdown": "Separa científico de não científico; não separa verdadeiro de falso."
+          },
+          {
+            "id": "rp.f14.m02.u03.04",
+            "promptMarkdown": "A unidade dá como resolvida a existência de um critério único de demarcação?",
+            "answerHintMarkdown": "Não; registra que se discute."
           }
         ],
         "assessmentIds": [
@@ -718,7 +748,7 @@
           "Distinguir ignorância, risco e controvérsia.",
           "Comunicar limites sem omitir o que se sabe."
         ],
-        "theoryMarkdown": "### Graus\n\nEntre «certo» e «não sei nada» há graus. Uma boa afirmação diz **quão** confiante está e **por quê**.\n\n### Três situações\n\n**Risco**: conhecemos probabilidades. **Ignorância**: não as temos. **Controvérsia**: especialistas divergem, e é preciso saber sobre o quê.\n\nA distinção entre risco e incerteza é costumeiramente associada a Frank Knight; o que aqui se chama ignorância corresponde à falta de probabilidades conhecidas.\n\n### Clifford\n\nClifford conta o caso de um armador que abafa as próprias dúvidas sobre um navio e passa a crer que ele é seguro. Para Clifford, ele seria culpado mesmo que o navio chegasse ao destino, porque não tinha direito de crer com a evidência que tinha. A tese é debatida (William James a contesta em *A vontade de crer*).\n\n### Honestidade\n\nFabricar dúvida sobre o que está bem estabelecido e afirmar com certeza o que é aberto são erros opostos.",
+        "theoryMarkdown": "### Antes de ler: a ponte interditada\n\n*Caso criado para este curso.* Perguntado se a ponte aguenta, um engenheiro diz: «Não sei.» Outro diz: «Pela vistoria parcial, duvido; falta examinar dois pilares.»\n\n**Pergunta da unidade:** Que se deve dizer quando não se tem certeza?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Graus\n\nEntre «certo» e «não sei nada» há graus. Uma boa afirmação diz **quão** confiante está e **por quê**.\n\n### Três situações\n\n**Risco**: conhecemos probabilidades. **Ignorância**: não as temos. **Controvérsia**: especialistas divergem, e é preciso saber sobre o quê.\n\nA distinção entre risco e incerteza é costumeiramente associada a Frank Knight; o que aqui se chama ignorância corresponde à falta de probabilidades conhecidas.\n\n### Clifford\n\nClifford conta o caso de um armador que abafa as próprias dúvidas sobre um navio e passa a crer que ele é seguro. Para Clifford, ele seria culpado mesmo que o navio chegasse ao destino, porque não tinha direito de crer com a evidência que tinha. A tese é debatida (William James a contesta em *A vontade de crer*).\n\n### Honestidade\n\nFabricar dúvida sobre o que está bem estabelecido e afirmar com certeza o que é aberto são erros opostos.\n\n### Exemplo resolvido: grau e razão\n\n*Exemplo criado para este curso.* «O pacote chega sexta.»\n\n1. **Base:** o rastreio mostra que saiu ontem.\n2. **Histórico:** costuma levar três dias.\n3. **Reescrita:** «é provável que chegue sexta; costuma levar três dias».\n4. **O que mudaria:** um aviso de atraso.\n\n### De volta à ponte\n\nReleia a sua hipótese. Os dois engenheiros admitem não ter certeza e respondem de modos diferentes. Compare o que cada um informa e veja as três situações e o caso do armador de Clifford. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f14.calibracao",
@@ -758,6 +788,16 @@
             "id": "rp.f14.m02.u04.02",
             "promptMarkdown": "Que erros opostos há?",
             "answerHintMarkdown": "Falsa dúvida e falsa certeza."
+          },
+          {
+            "id": "rp.f14.m02.u04.03",
+            "promptMarkdown": "A quem se costuma associar a distinção entre risco e incerteza?",
+            "answerHintMarkdown": "A Frank Knight."
+          },
+          {
+            "id": "rp.f14.m02.u04.04",
+            "promptMarkdown": "Quem contesta a tese de Clifford, e em que texto?",
+            "answerHintMarkdown": "William James, em *A vontade de crer*."
           }
         ],
         "assessmentIds": [
