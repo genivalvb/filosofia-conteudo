@@ -17,7 +17,7 @@
           "Explicar a rejeição razoável.",
           "Contrastar com a soma utilitarista."
         ],
-        "theoryMarkdown": "### A fórmula\n\nUm ato é errado se sua realização seria proibida por qualquer conjunto de princípios para a regulação geral da conduta que ninguém poderia **rejeitar razoavelmente** como base de acordo informado e não forçado.\n\n### Razões individuais\n\nAs objeções a um princípio são as de **cada pessoa**: não se somam os pequenos incômodos de muitos contra o dano grave de um. Isso não torna o número sempre irrelevante: entre danos de gravidade comparável, Scanlon argumenta que se deve salvar o grupo maior.\n\n### Questão\n\nO que torna uma rejeição razoável sem pressupor já o que é certo? E os que não podem participar do acordo?",
+        "theoryMarkdown": "### Antes de ler: a regra do condomínio\n\n*Caso criado para este curso.* Uma assembleia aprova por larga maioria proibir o uso do elevador por entregadores. Uma moradora que não pode usar as escadas e depende de entregas à porta pergunta: «E a minha razão contra?»\n\n**Pergunta da unidade:** Uma regra boa para a maioria pode ser recusada com razão por um só?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### A fórmula\n\nUm ato é errado se sua realização seria proibida por qualquer conjunto de princípios para a regulação geral da conduta que ninguém poderia **rejeitar razoavelmente** como base de acordo informado e não forçado.\n\n### Razões individuais\n\nAs objeções a um princípio são as de **cada pessoa**: não se somam os pequenos incômodos de muitos contra o dano grave de um. Isso não torna o número sempre irrelevante: entre danos de gravidade comparável, Scanlon argumenta que se deve salvar o grupo maior.\n\n### Questão\n\nO que torna uma rejeição razoável sem pressupor já o que é certo? E os que não podem participar do acordo?\n\n### Exemplo resolvido: perguntar quem rejeitaria\n\n*Exemplo criado para este curso.* Regra proposta: «quem chegar primeiro fica com a sala».\n\n1. **Listar** quem vive sob a regra.\n2. **Para cada um,** que objeção própria teria.\n3. **Comparar** objeção com objeção, de pessoa a pessoa.\n4. **Testar** a regra alternativa do mesmo modo.\n5. **Perguntar** o que faz uma objeção ser razoável.\n\n### De volta à assembleia\n\nReleia a sua hipótese. A maioria não respondeu à razão dela. Veja a fórmula de Scanlon e o papel das razões individuais. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f10.rejeicao-razoavel",
@@ -62,6 +62,16 @@
             "id": "rp.f10.m04.u01.02",
             "promptMarkdown": "As queixas se somam?",
             "answerHintMarkdown": "Queixas menores não se somam contra uma grave; entre queixas comparáveis, o número pode desempatar."
+          },
+          {
+            "id": "rp.f10.m04.u01.03",
+            "promptMarkdown": "Que duas qualidades tem o acordo a que a fórmula se refere?",
+            "answerHintMarkdown": "É informado e não forçado."
+          },
+          {
+            "id": "rp.f10.m04.u01.04",
+            "promptMarkdown": "Que pergunta a unidade deixa sobre o alcance do acordo?",
+            "answerHintMarkdown": "O que dizer dos que não podem participar dele."
           }
         ],
         "assessmentIds": [
@@ -235,7 +245,7 @@
           "Expor a teoria do erro.",
           "Distinguir metaética de ética normativa."
         ],
-        "theoryMarkdown": "### Outra pergunta\n\nA **metaética** pergunta o que são os juízos morais: descrevem algo? Podem ser verdadeiros?\n\n### Moore\n\n«Bom» seria simples e indefinível. A quem o define como «prazeroso», pode-se perguntar com sentido: «isto é prazeroso, mas é bom?». Definir o bom por uma propriedade natural seria a **falácia naturalista**.\n\n### Uma réplica\n\nPode-se responder que a questão aberta mostra, no máximo, que «bom» e «prazeroso» não são sinônimos. Como em identidades descobertas pela experiência (água e H₂O, exemplo ligado a Kripke), dois termos poderiam designar a mesma propriedade sem que isso fosse evidente a priori. Discute-se se a analogia vale para a ética.\n\n### Mackie\n\nOs juízos morais pretendem afirmar valores **objetivos**; não há tais valores; logo são todos falsos (**teoria do erro**). Apoia-se na **relatividade** dos costumes e na **estranheza** de propriedades que, por si, obrigariam.",
+        "theoryMarkdown": "### Antes de ler: o elogio do juiz de feira\n\n*Caso criado para este curso.* Num concurso, um jurado diz: «Bom é o doce mais vendido.» Outro pergunta: «Este é o mais vendido. É bom?»\n\n**Pergunta da unidade:** Definir «bom» por uma propriedade que se observa resolve a questão?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Outra pergunta\n\nA **metaética** pergunta o que são os juízos morais: descrevem algo? Podem ser verdadeiros?\n\n### Moore\n\n«Bom» seria simples e indefinível. A quem o define como «prazeroso», pode-se perguntar com sentido: «isto é prazeroso, mas é bom?». Definir o bom por uma propriedade natural seria a **falácia naturalista**.\n\n### Uma réplica\n\nPode-se responder que a questão aberta mostra, no máximo, que «bom» e «prazeroso» não são sinônimos. Como em identidades descobertas pela experiência (água e H₂O, exemplo ligado a Kripke), dois termos poderiam designar a mesma propriedade sem que isso fosse evidente a priori. Discute-se se a analogia vale para a ética.\n\n### Mackie\n\nOs juízos morais pretendem afirmar valores **objetivos**; não há tais valores; logo são todos falsos (**teoria do erro**). Apoia-se na **relatividade** dos costumes e na **estranheza** de propriedades que, por si, obrigariam.\n\n### Exemplo resolvido: fazer a pergunta ficar aberta ou fechada\n\n*Exemplo criado para este curso.* Dois pares.\n\n1. **«É solteiro, mas é não casado?»** Quem entende as palavras vê a resposta: questão fechada.\n2. **«É popular, mas é justo?»** Pede exame: parece aberta.\n3. **Perguntar** o que essa abertura mostra: sobre as palavras ou também sobre as coisas?\n4. **Aí** começa a disputa.\n\n### De volta ao concurso\n\nReleia a sua hipótese. A pergunta do segundo jurado faz sentido. Veja o que Moore tira disso e a teoria de Mackie, que vai por outro lado. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f10.questao-aberta",
@@ -285,6 +295,16 @@
             "id": "rp.f10.m04.u02.02",
             "promptMarkdown": "Quais argumentos de Mackie?",
             "answerHintMarkdown": "Relatividade e estranheza."
+          },
+          {
+            "id": "rp.f10.m04.u02.03",
+            "promptMarkdown": "De que pergunta a metaética se ocupa?",
+            "answerHintMarkdown": "Do que são os juízos morais: se descrevem algo e podem ser verdadeiros."
+          },
+          {
+            "id": "rp.f10.m04.u02.04",
+            "promptMarkdown": "Que nome Moore dá ao erro de definir o bom por uma propriedade natural?",
+            "answerHintMarkdown": "Falácia naturalista."
           }
         ],
         "assessmentIds": [
@@ -461,7 +481,7 @@
           "Explicar a noção de rosto.",
           "Avaliar o contraste com éticas de princípios."
         ],
-        "theoryMarkdown": "### Totalidade\n\nLevinas critica um modo de pensar que reduz o outro ao que o mesmo já compreende: uma **totalidade**.\n\n### O rosto\n\nO **rosto** é a presença do outro que excede a ideia que faço dele e que interpela: nele, a resistência ética ao assassinato. A responsabilidade não nasce de um contrato e é **assimétrica**: não espera reciprocidade.\n\n### Questões\n\nSe há vários outros, é preciso comparar, e entra a justiça (o «terceiro»). A linguagem da obra é difícil, e as leituras divergem.",
+        "theoryMarkdown": "### Antes de ler: o formulário\n\n*Caso criado para este curso.* Um atendente preenche fichas sem levantar os olhos. Num momento levanta, vê quem está do outro lado, e não consegue mais responder «volte amanhã».\n\n**Pergunta da unidade:** Que faz a presença de alguém que uma descrição dele não faz?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Totalidade\n\nLevinas critica um modo de pensar que reduz o outro ao que o mesmo já compreende: uma **totalidade**.\n\n### O rosto\n\nO **rosto** é a presença do outro que excede a ideia que faço dele e que interpela: nele, a resistência ética ao assassinato. A responsabilidade não nasce de um contrato e é **assimétrica**: não espera reciprocidade.\n\n### Questões\n\nSe há vários outros, é preciso comparar, e entra a justiça (o «terceiro»). A linguagem da obra é difícil, e as leituras divergem.\n\n### Exemplo resolvido: o que cabe e o que excede\n\n*Exemplo criado para este curso.* A ficha de uma pessoa.\n\n1. **Campos:** nome, idade, pedido.\n2. **Preencher** todos.\n3. **Perguntar** se a pessoa se esgota neles.\n4. **O que excede** a ficha não é um campo que faltou.\n5. **Daí** a pergunta sobre o que esse excesso pede de quem atende.\n\nEm Levinas, o rosto não se reduz ao que os olhos veem.\n\n### De volta ao guichê\n\nReleia a sua hipótese. O olhar mudou o que o atendente podia dizer. Veja o que Levinas chama de totalidade e de rosto. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f10.rosto",
@@ -506,6 +526,16 @@
             "id": "rp.f10.m04.u03.02",
             "promptMarkdown": "Que é assimetria?",
             "answerHintMarkdown": "Responsabilidade sem exigir retorno."
+          },
+          {
+            "id": "rp.f10.m04.u03.03",
+            "promptMarkdown": "O que Levinas critica sob o nome de totalidade?",
+            "answerHintMarkdown": "Um pensar que reduz o outro ao que o mesmo já compreende."
+          },
+          {
+            "id": "rp.f10.m04.u03.04",
+            "promptMarkdown": "Que acontece quando há vários outros?",
+            "answerHintMarkdown": "É preciso comparar, e entra a justiça, com o terceiro."
           }
         ],
         "assessmentIds": [
