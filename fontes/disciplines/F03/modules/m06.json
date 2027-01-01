@@ -227,7 +227,36 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f03.m06u01.respostas-sobre-universais",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F03/respostas-sobre-universais.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um mapa de respostas"
+            },
+            "captionMarkdown": "Algumas respostas ao problema dos universais. Os rótulos simplificam.",
+            "altText": "Cinco caixas: a resposta que Boécio expõe, realismo forte, realismo moderado, a posição de Escoto e conceitualismo ou nominalismo.",
+            "longDescriptionMarkdown": "- Boécio expõe (e atribui a Alexandre de Afrodísia): a mente, pela abstração, considera à parte o que só existe nos sensíveis; ele avisa que não decide por isso contra Platão.\n- Realismo forte: há naturezas universais independentes da mente.\n- Realismo moderado: a natureza existe nas coisas individualizada e, como universal, só no intelecto.\n- Escoto: natureza comum com unidade menor que a numérica.\n- Conceitualismo ou nominalismo: universal é o que se predica, palavra ou conceito.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Um mapa de respostas",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 1221
+          }
+        ],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f03.m06.u02",
@@ -462,7 +491,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f03.m06.u03",
@@ -683,7 +715,42 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f03.m06u03.cidade-das-damas",
+            "reviewStatus": "APPROVED",
+            "kind": "ARTWORK",
+            "file": "media/F03/cidade-das-damas.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A cena inicial"
+            },
+            "captionMarkdown": "Miniatura do Mestre da Cidade das Damas (início do século XV): as três damas diante de Christine e a construção da cidade.",
+            "altText": "Miniatura em cores: à esquerda, sob arcos, uma mulher junto a uma mesa com livros diante de três damas coroadas, com um espelho, uma régua e um vaso; à direita, junto a um muro curvo, ela passa argamassa com uma colher de pedreiro e uma dama coroada segura um bloco.",
+            "contextNote": "É uma iluminura de manuscrito da obra, não um retrato fiel de Christine. Os objetos identificam as damas: o espelho, Razão; a régua, Retidão; o vaso de medida, Justiça.",
+            "credit": {
+              "creator": "Mestre da Cidade das Damas",
+              "title": "Cena de abertura do Livro da cidade das damas",
+              "date": "c. 1405"
+            },
+            "source": {
+              "page": "https://commons.wikimedia.org/wiki/File:Meister_der_%27Cit%C3%A9_des_Dames%27_002.jpg",
+              "checkedAt": "2026-12-26",
+              "originalSha256": "a4b06f100178d429d8493c4e1fc6338521258258ac7e120ba49a8d3e36e79154"
+            },
+            "license": {
+              "code": "PUBLIC_DOMAIN",
+              "basis": "Miniatura do início do século XV. A página do arquivo a declara em domínio público.",
+              "modifications": "Redução e conversão para WebP."
+            },
+            "sequence": 1,
+            "width": 1400,
+            "height": 920
+          }
+        ],
+        "narratives": [],
+        "externalLinks": []
       }
     ]
   }

@@ -220,7 +220,31 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f05.m06u01.ulisses-e-as-sereias",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "A tese"
+            },
+            "kind": "PARABLE",
+            "title": "Ulisses amarrado ao mastro",
+            "bodyMarkdown": "Na *Odisseia*, Ulisses quer ouvir o canto das sereias sem se perder. Manda os remadores taparem os ouvidos com cera e se faz amarrar ao mastro; quando o canto o arrasta e ele pede que o soltem, os companheiros, que nada ouvem, apertam as cordas. Horkheimer e Adorno leem a cena como imagem do esclarecimento: quem comanda ouve a beleza, mas preso; quem trabalha segue adiante sem ouvi-la. O domínio sobre a natureza cobra o domínio sobre si e sobre outros.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f05.esclarecimento"
+            ],
+            "questionMarkdown": "A leitura de Horkheimer e Adorno é a única possível? O que se ganha e o que se perde nas cordas?",
+            "neutralityChecked": true,
+            "referenceId": "ref.horkheimer.dialetica.cultural",
+            "attributionNote": "Episódio de Homero, *Odisseia* XII, na leitura de *Dialética do esclarecimento*.",
+            "sequence": 1
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f05.m06.u02",
@@ -435,7 +459,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f05.m06.u03",
@@ -644,7 +671,42 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f05.m06u03.panoptico-reveley",
+            "reviewStatus": "APPROVED",
+            "kind": "PRINTED_PAGE",
+            "file": "media/F05/panoptico-reveley.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O modelo"
+            },
+            "captionMarkdown": "Elevação, corte e planta do panóptico de Bentham, em desenho atribuído a Willey Reveley (1791).",
+            "altText": "Desenho técnico em preto e branco: no alto, um edifício de vários andares, metade em fachada e metade em corte; embaixo, meia planta circular, com celas marcadas pela letra A em leque ao redor de anéis concêntricos.",
+            "contextNote": "É um projeto de prisão do século XVIII, que não chegou a ser construído por Bentham. Nele, as celas ficam na borda e a inspeção, no centro. Foucault o usa, quase dois séculos depois, como figura de um modo de exercer poder.",
+            "credit": {
+              "creator": "Atribuído a Willey Reveley",
+              "title": "Plano do panóptico, nas Obras de Jeremy Bentham, vol. IV",
+              "date": "1791 (publicado em 1843)"
+            },
+            "source": {
+              "page": "https://commons.wikimedia.org/wiki/File:Panopticon.jpg",
+              "checkedAt": "2026-12-26",
+              "originalSha256": "8b85ba709621da3802d815b0948a8897b93900b5d396296b9063b878ad0aa787"
+            },
+            "license": {
+              "code": "PUBLIC_DOMAIN",
+              "basis": "Desenho de 1791 publicado em 1843; autor morto há mais de dois séculos. A página do arquivo não pôde ser aberta nesta conferência (limite de acesso).",
+              "modifications": "Redução e conversão para WebP."
+            },
+            "sequence": 1,
+            "width": 1361,
+            "height": 1500
+          }
+        ],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f05.m06.u04",
@@ -859,7 +921,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       }
     ]
   }

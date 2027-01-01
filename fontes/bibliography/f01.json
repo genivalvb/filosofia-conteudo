@@ -308,6 +308,36 @@
       "region": "EUR",
       "period": "Século XXI",
       "notes": "Columbia University Press, 2017."
+    },
+    {
+      "id": "book.tripitaka.udana",
+      "authors": [
+        "Anônimo (cânone budista em páli)"
+      ],
+      "titlePt": "Udāna",
+      "titleOriginal": "Udāna",
+      "originalLanguage": "páli",
+      "originalDate": "tradição oral antiga, fixada por escrito séculos depois (datação debatida)",
+      "workType": "OBRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Budismo antigo",
+      "region": "IND",
+      "period": "Índia antiga"
+    },
+    {
+      "id": "book.lafontaine.fabulas",
+      "authors": [
+        "Jean de La Fontaine"
+      ],
+      "titlePt": "Fábulas",
+      "titleOriginal": "Fables",
+      "originalLanguage": "francês",
+      "originalDate": "1668 (livros I a VI)",
+      "workType": "OBRA",
+      "sourceType": "PRIMARY",
+      "tradition": "Literatura moralista francesa",
+      "region": "EUR",
+      "period": "Modernidade"
     }
   ],
   "editions": [],
@@ -609,6 +639,84 @@
         "source": "Resenha na LSE Review of Books (2018) e Project MUSE",
         "checkedAt": "2026-12-21",
         "checkedBy": "autor do lote F01 (philosophy-curriculum-designer); localizador e dados conferidos pelo philosophy-reviewer no parecer F01 R1 (2026-12-21), só com os arquivos do lote, sem edição nem catálogo: promovível a VERIFIED após conferência em fonte autorizada"
+      }
+    },
+    {
+      "id": "ref.platao.teeteto.174a",
+      "bookId": "book.platao.teeteto",
+      "locator": "174a–b (paginação Stephanus)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "VERIFIED",
+        "method": "outro",
+        "checkedAt": "2026-12-24",
+        "source": "Texto aberto (tradução inglesa, Theaetetus): https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg006/tlg0059.tlg006.perseus-eng2.xml. Confere obra, autor e localizador; não confere edição brasileira.",
+        "checkedBy": "autor do lote (extração do trecho) e philosophy-reviewer (confirmação), ver reviews/FIGURAS_F01_philosophy-reviewer.md"
+      }
+    },
+    {
+      "id": "ref.platao.apologia.30e",
+      "bookId": "book.platao.apologia",
+      "locator": "30e–31a (paginação Stephanus)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "VERIFIED",
+        "method": "outro",
+        "checkedAt": "2026-12-24",
+        "source": "Texto aberto (tradução inglesa, Apology): https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg002/tlg0059.tlg002.perseus-eng2.xml. Confere obra, autor e localizador; não confere edição brasileira.",
+        "checkedBy": "autor do lote (extração do trecho) e philosophy-reviewer (confirmação), ver reviews/FIGURAS_F01_philosophy-reviewer.md"
+      }
+    },
+    {
+      "id": "ref.aristoteles.politica.1259a",
+      "bookId": "book.aristoteles.politica",
+      "locator": "Livro I, 1259a (paginação Bekker)",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "VERIFIED",
+        "method": "outro",
+        "checkedAt": "2026-12-24",
+        "source": "Texto aberto (tradução inglesa, Politics): https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-eng1.xml. Confere obra, autor e localizador; não confere edição brasileira.",
+        "checkedBy": "autor do lote (extração do trecho) e philosophy-reviewer (confirmação), ver reviews/FIGURAS_F01_philosophy-reviewer.md"
+      }
+    },
+    {
+      "id": "ref.udana.6.4",
+      "bookId": "book.tripitaka.udana",
+      "locator": "6.4",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "VERIFIED",
+        "method": "outro",
+        "checkedAt": "2026-12-24",
+        "source": "Texto aberto (tradução inglesa de Sujato, SuttaCentral): https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/ud/vagga6/ud6.4_translation-en-sujato.json. Confere obra, autor e localizador; não confere edição brasileira.",
+        "checkedBy": "autor do lote (extração do trecho) e philosophy-reviewer (confirmação), ver reviews/FIGURAS_F01_philosophy-reviewer.md"
+      }
+    },
+    {
+      "id": "ref.lafontaine.fabulas.3-1",
+      "bookId": "book.lafontaine.fabulas",
+      "locator": "Livro III, fábula 1",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "VERIFIED",
+        "method": "outro",
+        "checkedAt": "2026-12-24",
+        "source": "Texto aberto (original francês, Projeto Gutenberg): https://www.gutenberg.org/cache/epub/56327/pg56327.txt. Confere obra, autor e localizador; não confere edição brasileira.",
+        "checkedBy": "autor do lote (extração do trecho) e philosophy-reviewer (confirmação), ver reviews/FIGURAS_F01_philosophy-reviewer.md"
+      }
+    },
+    {
+      "id": "ref.zhuangzi.cap17.ra",
+      "bookId": "book.zhuangzi",
+      "locator": "cap. 17, «Qiushui», a rã do poço e a tartaruga do mar do Leste",
+      "sourceType": "PRIMARY",
+      "verification": {
+        "status": "VERIFIED",
+        "method": "outro",
+        "checkedAt": "2026-12-24",
+        "source": "Texto aberto (tradução inglesa de Herbert Giles, Projeto Gutenberg): https://www.gutenberg.org/cache/epub/59709/pg59709.txt. Confere obra, autor e localizador; não confere edição brasileira.",
+        "checkedBy": "autor do lote (extração do trecho) e philosophy-reviewer (confirmação), ver reviews/FIGURAS_F01_philosophy-reviewer.md"
       }
     }
   ]

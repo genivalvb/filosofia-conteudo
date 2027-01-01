@@ -220,7 +220,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f05.m02.u02",
@@ -435,7 +438,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f05.m02.u03",
@@ -650,7 +656,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f05.m02.u04",
@@ -875,7 +884,31 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f05.m02u04.o-louco-e-a-lanterna",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O anúncio"
+            },
+            "kind": "PARABLE",
+            "title": "O louco e a lanterna",
+            "bodyMarkdown": "Um louco acende uma lanterna em plena manhã e corre ao mercado gritando que procura Deus. Muitos ali não acreditavam em Deus e riem. O louco responde que Deus está morto, que «nós o matamos», e pergunta como foi possível beber o mar, apagar o horizonte, soltar a terra do seu sol, e quem nos consolará. Os ouvintes se calam, espantados. Ele atira a lanterna ao chão e diz que chegou cedo demais: o acontecimento ainda está a caminho e não alcançou os ouvidos das pessoas.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f05.morte-de-deus"
+            ],
+            "questionMarkdown": "Por que o anúncio se dirige justamente a quem já não acreditava?",
+            "neutralityChecked": true,
+            "referenceId": "ref.nietzsche.gaia.125-341",
+            "attributionNote": "Recontado de Nietzsche, *A gaia ciência*, § 125.",
+            "sequence": 1
+          }
+        ],
+        "externalLinks": []
       }
     ]
   }

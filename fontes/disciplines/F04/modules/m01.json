@@ -183,7 +183,88 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f04.m01u01.idolos-de-bacon",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F04/idolos-de-bacon.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Os ídolos"
+            },
+            "captionMarkdown": "Os quatro ídolos do *Novum Organum* (I 38–68).",
+            "altText": "Quatro caixas: ídolos da tribo, da caverna, do foro e do teatro, cada um com a sua origem.",
+            "longDescriptionMarkdown": "- Tribo: tendências próprias da espécie humana.\n- Caverna: vieses de cada indivíduo, por temperamento e educação.\n- Foro: enganos que vêm das palavras e do convívio.\n- Teatro: sistemas filosóficos recebidos como peças encenadas.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: Os ídolos",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 517
+          },
+          {
+            "id": "fig.f04.m01u01.instauratio-magna",
+            "reviewStatus": "APPROVED",
+            "kind": "PRINTED_PAGE",
+            "file": "media/F04/instauratio-magna.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O programa"
+            },
+            "captionMarkdown": "Folha de rosto da *Instauratio magna* de Francis Bacon (Londres, 1620), obra em que saiu o *Novum Organum*.",
+            "altText": "Página de rosto gravada: entre duas colunas, um navio de velas cheias navega num mar agitado, e outro aparece ao longe. No alto, o nome do autor e o título em latim; embaixo, uma faixa com uma frase latina e a indicação de Londres, 1620.",
+            "contextNote": "As colunas lembram as de Hércules, que a tradição antiga tinha como limite do mundo navegável; o navio entre elas figura a busca de conhecimentos além dos herdados. A frase em latim na faixa retoma o livro de Daniel (12,4): muitos irão além, e o saber aumentará.",
+            "credit": {
+              "creator": "Gravura assinada por Simon van de Passe",
+              "title": "Folha de rosto da Instauratio magna",
+              "date": "1620"
+            },
+            "source": {
+              "page": "https://commons.wikimedia.org/wiki/File:Bacon_Great_Instauration_frontispiece.jpg",
+              "checkedAt": "2026-12-26",
+              "originalSha256": "12740006d55448736d282dfd06bcf96cbf5473356fd52a8c4e6e19309ef0e15e"
+            },
+            "license": {
+              "code": "PUBLIC_DOMAIN",
+              "basis": "Gravura de 1620, com prazo de proteção encerrado. A página do arquivo no Wikimedia Commons a declara em domínio público.",
+              "modifications": "Conversão para WebP."
+            },
+            "sequence": 2,
+            "width": 660,
+            "height": 1000
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f04.m01u01.a-formiga-a-aranha-e-a-abelha",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O método"
+            },
+            "kind": "PARABLE",
+            "title": "A formiga, a aranha e a abelha",
+            "bodyMarkdown": "Os que trataram das ciências, escreve Bacon, foram empíricos ou dogmáticos. Os empíricos, como a formiga, só amontoam e usam o que recolhem. Os racionalistas, como a aranha, tiram de si mesmos as teias. A abelha faz o caminho do meio: colhe o material das flores do jardim e do campo, mas o transforma e digere por uma força própria. Assim deveria ser o trabalho da filosofia: unir a experiência e o entendimento.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f04.inducao-baconiana"
+            ],
+            "questionMarkdown": "Qual dos três insetos descreve melhor o seu modo de estudar? O que faltaria para chegar à abelha?",
+            "neutralityChecked": true,
+            "referenceId": "ref.bacon.novum.1-38",
+            "attributionNote": "Recontado de Bacon, *Novum Organum* I 95.",
+            "sequence": 1
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f04.m01.u02",
@@ -361,7 +442,10 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f04.m01.u03",
@@ -576,7 +660,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f04.m01.u04",
@@ -754,7 +841,10 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f04.m01.u05",
@@ -934,7 +1024,10 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       }
     ]
   }

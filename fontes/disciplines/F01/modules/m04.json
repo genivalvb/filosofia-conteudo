@@ -192,7 +192,36 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f01.m04u01.origens-segundo-diogenes",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F01/origens-segundo-diogenes.webp",
+            "width": 900,
+            "height": 950,
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Um debate que já era antigo"
+            },
+            "captionMarkdown": "Alguns dos povos a quem se atribuía a origem da filosofia, segundo o Prólogo de Diógenes Laércio. É um esquema, não um mapa.",
+            "altText": "Esquema com cinco povos (persas, caldeus, indianos, celtas, egípcios), a discordância de Diógenes e, embaixo, três outros nomes citados.",
+            "longDescriptionMarkdown": "Segundo o Prólogo (§§ 1–2), alguns autores atribuíam a origem da filosofia a povos não gregos:\n\n- os magos, entre os persas;\n- os caldeus, da Babilônia ou da Assíria;\n- os gimnosofistas, da Índia;\n- os druidas, entre celtas e gauleses;\n- os egípcios.\n\nO Prólogo cita ainda Mocos, fenício, Zálmoxis, trácio, e Atlas, líbio.\n\nDiógenes discorda (§§ 3–4): para ele, foram os gregos que começaram a filosofia, e o próprio nome «filosofia» recusaria tradução.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Alguns dos povos a quem se atribuía a origem da filosofia, segundo o Prólogo de Diógenes Laércio. É um esquema, não um mapa",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/gerar.js)."
+            }
+          }
+        ],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m04.u02",
@@ -395,7 +424,65 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f01.m04u02.zhou",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "kind": "ARTWORK",
+            "file": "media/F01/zhou-alegria-dos-peixes.webp",
+            "width": 1600,
+            "height": 872,
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Zhuangzi: perspectivas e a alegria dos peixes"
+            },
+            "captionMarkdown": "Zhou Dongqing, *A alegria dos peixes*, 1291 (trecho de um rolo). A pintura retoma o diálogo do *Zhuangzi* estudado nesta unidade.",
+            "altText": "Pintura a tinta sobre papel bege: um grande peixe, semelhante a uma carpa, curva o corpo entre plantas aquáticas; à direita há outro e o que parecem ser dois peixinhos quase invisíveis; à esquerda, caligrafia em preto e, no alto, um selo vermelho.",
+            "contextNote": "É uma leitura visual feita muitos séculos depois do texto, não uma ilustração da época de Zhuangzi.",
+            "credit": {
+              "creator": "Zhou Dongqing",
+              "title": "The Pleasures of Fishes",
+              "date": "1291",
+              "institution": "The Metropolitan Museum of Art",
+              "accession": "47.18.10"
+            },
+            "source": {
+              "page": "https://www.metmuseum.org/art/collection/search/40393",
+              "checkedAt": "2026-12-24",
+              "originalSha256": "01174628ec4232a53be5165311c60b79d17ee907ac8bb4fb4464ca44c48f2c53"
+            },
+            "license": {
+              "code": "CC0",
+              "basis": "The Met Open Access: obra marcada como de domínio público (isPublicDomain) na API do museu, com imagem liberada em CC0.",
+              "modifications": "Redução para 1600 px e conversão para WebP."
+            }
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f01.m04u02.a-ra-do-poco",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Zhuangzi: perspectivas e a alegria dos peixes"
+            },
+            "kind": "PARABLE",
+            "title": "A rã do poço",
+            "bodyMarkdown": "Uma rã de um poço velho gabava-se à tartaruga do mar do Leste: saltava na borda, descansava num tijolo quebrado, afundava os pés na lama, e nenhum bicho dali se comparava a ela. Convidou a tartaruga a entrar. A tartaruga mal pôs a pata esquerda, e a direita já ficou presa. Recuou e falou do mar: mil *li* não dão a sua largura; nem nove anos de enchente em dez o aumentam, nem sete de seca em oito o diminuem. Ouvindo isso, a rã ficou sem saber o que dizer.",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f01.shi-fei"
+            ],
+            "questionMarkdown": "A tartaruga também fala de um lugar. O que a faria descobrir os limites do seu mar?",
+            "neutralityChecked": true,
+            "referenceId": "ref.zhuangzi.cap17.ra",
+            "attributionNote": "Recontado do Zhuangzi, cap. 17 (fora dos capítulos internos)."
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m04.u03",
@@ -588,7 +675,31 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f01.m04u03.o-homem-de-gandhara",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Chāndogya Upaniṣad 6: aquilo que, conhecido, faz conhecer tudo"
+            },
+            "kind": "PARABLE",
+            "title": "O homem de Gandhāra",
+            "bodyMarkdown": "Uddālaka pede ao filho que imagine um homem levado de Gandhāra com os olhos vendados e abandonado num lugar ermo. Sem ver, ele grita para todos os lados. Alguém lhe tira a venda e diz: «Gandhāra fica naquela direção; vá por ali.» Instruído e perspicaz, perguntando de aldeia em aldeia, o homem chega à sua terra. Assim também, diz o pai, quem tem um mestre alcança o conhecimento. E o trecho termina com o refrão do diálogo, «tat tvam asi», «tu és aquilo».",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f01.tat-tvam-asi"
+            ],
+            "questionMarkdown": "O que o guia faz pelo viajante e o que o viajante precisa fazer sozinho?",
+            "neutralityChecked": true,
+            "referenceId": "ref.upanisad.chandogya.6",
+            "attributionNote": "Recontado da Chāndogya Upaniṣad 6.14."
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m04.u04",
@@ -782,7 +893,10 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       }
     ]
   }

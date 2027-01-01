@@ -220,7 +220,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f08.m03.u02",
@@ -435,7 +438,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f08.m03.u03",
@@ -650,7 +656,31 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [
+          {
+            "id": "narr.f08.m03u03.o-clarividente",
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Problemas"
+            },
+            "kind": "THOUGHT_EXPERIMENT",
+            "title": "O clarividente",
+            "bodyMarkdown": "Imagine, na linha de um caso de BonJour, um homem que, sem saber, tem um poder de clarividência que nunca falha. Não tem razão alguma a favor nem contra a existência desse poder, nem da sua posse. Um dia passa a crer que o presidente está em outra cidade, e é verdade: foi a clarividência. O processo é confiável, mas, do ponto de vista dele, a crença surgiu do nada. Estará justificada?",
+            "origin": "SOURCED",
+            "conceptIds": [
+              "concept.f08.confiabilismo"
+            ],
+            "questionMarkdown": "O que responde um confiabilista? E um internalista?",
+            "neutralityChecked": true,
+            "referenceId": "ref.bonjour.structure.regresso",
+            "attributionNote": "Caso adaptado de BonJour, *The Structure of Empirical Knowledge*, cap. 3.",
+            "sequence": 1
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f08.m03.u04",
@@ -865,7 +895,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       }
     ]
   }

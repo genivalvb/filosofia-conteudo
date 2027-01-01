@@ -241,7 +241,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f03.m02.u02",
@@ -525,7 +528,10 @@
             "sequence": 6,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f03.m02.u03",
@@ -795,7 +801,36 @@
             "sequence": 6,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f03.m02u03.necessario-e-possivel",
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F03/necessario-e-possivel.webp",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O necessário e o possível"
+            },
+            "captionMarkdown": "Do possível ao necessário em Ibn Sīnā, em resumo reconstruído.",
+            "altText": "Três caixas ligadas por setas: o possível por si; uma cadeia de possíveis não se explica; há um necessário por si.",
+            "longDescriptionMarkdown": "1. O possível por si pode existir ou não; se existe, existe por outro.\n2. Uma cadeia de possíveis não se explica a si mesma.\n3. Logo, há um necessário por si, que não tem causa.\n\nÉ um resumo: a prova completa não está toda na leitura indicada.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "Diagrama: O necessário e o possível",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/lotes.js)."
+            },
+            "sequence": 1,
+            "width": 900,
+            "height": 754
+          }
+        ],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f03.m02.u04",
@@ -1033,7 +1068,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f03.m02.u05",
@@ -1272,7 +1310,10 @@
             "sequence": 5,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f03.m02.u06",
@@ -1547,7 +1588,10 @@
             "sequence": 6,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       }
     ]
   }

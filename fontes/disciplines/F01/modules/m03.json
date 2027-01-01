@@ -190,7 +190,10 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m03.u02",
@@ -375,7 +378,56 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [
+          {
+            "id": "fig.f01.m03u02.dilema-de-eutifron",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "kind": "DIAGRAM",
+            "file": "media/F01/dilema-de-eutifron.webp",
+            "width": 900,
+            "height": 910,
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "O dilema de Eutífron"
+            },
+            "captionMarkdown": "As duas direções da explicação em *Eutífron* 10a.",
+            "altText": "Duas caixas, «X é piedoso» em cima e «X é amado pelos deuses» embaixo, ligadas por duas setas de sentidos opostos.",
+            "longDescriptionMarkdown": "A caixa de cima diz «X é piedoso»; a de baixo, «X é amado pelos deuses». Cada seta vai da razão ao que ela explica.\n\n- A seta que desce é a explicação (1): o piedoso é amado porque é piedoso.\n- A seta que sobe é a explicação (2): o piedoso é piedoso porque é amado.\n\nJuntas, as duas seriam circulares. Eutífron aceita (1); logo, ser amado pelos deuses não é o que torna algo piedoso.",
+            "credit": {
+              "creator": "Curso Filosofia — Jornada do Pensamento",
+              "title": "As duas direções da explicação em Eutífron 10a",
+              "date": "2026"
+            },
+            "license": {
+              "code": "COURSE_ORIGINAL",
+              "basis": "Diagrama desenhado para o curso (tools/diagramas/gerar.js)."
+            }
+          }
+        ],
+        "narratives": [
+          {
+            "id": "narr.f01.m03u02.a-versao-fraca",
+            "sequence": 1,
+            "reviewStatus": "APPROVED",
+            "placement": {
+              "section": "THEORY",
+              "afterHeading": "Reconstruir antes de avaliar"
+            },
+            "kind": "CASE",
+            "title": "A versão fraca",
+            "bodyMarkdown": "Numa reunião de bairro, Rui propõe que a rua da escola seja fechada aos carros nos quinze minutos de entrada e saída das aulas. Lia responde: «Então o Rui quer proibir carro no bairro. Como vão trabalhar os que moram aqui?» Várias pessoas concordam com ela. Carla pede a palavra e repete a proposta com as palavras de Rui, pergunta se é isso mesmo e só depois aponta o que considera o seu ponto mais fraco: os pais que vêm de longe não teriam onde parar.",
+            "origin": "ORIGINAL",
+            "conceptIds": [
+              "concept.f01.principio-caridade",
+              "concept.f01.espantalho"
+            ],
+            "questionMarkdown": "O que mudou entre a resposta de Lia e a de Carla? Qual das duas pode convencer Rui?",
+            "neutralityChecked": true
+          }
+        ],
+        "externalLinks": []
       },
       {
         "id": "unit.f01.m03.u03",
@@ -557,7 +609,10 @@
             "sequence": 4,
             "reviewStatus": "APPROVED"
           }
-        ]
+        ],
+        "figures": [],
+        "narratives": [],
+        "externalLinks": []
       }
     ]
   }
