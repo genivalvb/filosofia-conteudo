@@ -17,7 +17,7 @@
           "Mapear as principais respostas medievais.",
           "Construir um argumento a favor de uma posição e enfrentar uma objeção."
         ],
-        "theoryMarkdown": "### As perguntas\n\nNa *Isagoge*, Porfírio menciona e deixa de lado três questões sobre gêneros e espécies, que Boécio comenta: (1) eles subsistem na realidade ou só nos conceitos? (2) se subsistem, são corpóreos ou incorpóreos? (3) estão separados das coisas sensíveis ou nelas?\n\n### Um mapa de respostas\n\n- **a resposta que Boécio expõe** no comentário (e que atribui a Alexandre de Afrodísia): pela abstração, a mente considera à parte o que só existe nos sensíveis; gêneros e espécies subsistem nos sensíveis e são entendidos separadamente, e Boécio avisa que não decide por isso contra Platão;\n- **realismo forte**: há naturezas universais independentes da mente;\n- **realismo moderado** (associado a Tomás, seguindo Ibn Sīnā): a natureza existe nas coisas individualizada e, universalmente, só no intelecto;\n- **posição de Escoto**: natureza comum com unidade menor que a numérica, contraída por uma diferença individual (m04);\n- **conceitualismo ou nominalismo** (Abelardo, Ockham): universal é o que se predica, palavra ou conceito.\n\nOs rótulos são posteriores ou simplificadores e não dão conta de cada autor. Há debates paralelos em outras tradições, como a disputa entre a escola Nyāya, que admite universais reais, e os lógicos budistas, que os recusam (a tratar na F08).\n\n### Como avaliar\n\nCada posição paga um preço: o realista deve dizer onde e como existe o universal; o nominalista, por que coisas distintas recebem com razão o mesmo nome.",
+        "theoryMarkdown": "### Antes de ler: o cardápio\n\n*Caso criado para este curso.* Um freguês pede «o vermelho». O garçom pergunta qual: o molho, o vinho, a sobremesa? «O vermelho mesmo», insiste o freguês, brincando. A cozinheira grita que vermelho sozinho ela não sabe preparar.\n\n**Pergunta da unidade:** Quando várias coisas recebem o mesmo nome, há algo a mais que elas compartilham?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### As perguntas\n\nNa *Isagoge*, Porfírio menciona e deixa de lado três questões sobre gêneros e espécies, que Boécio comenta: (1) eles subsistem na realidade ou só nos conceitos? (2) se subsistem, são corpóreos ou incorpóreos? (3) estão separados das coisas sensíveis ou nelas?\n\n### Um mapa de respostas\n\n- **a resposta que Boécio expõe** no comentário (e que atribui a Alexandre de Afrodísia): pela abstração, a mente considera à parte o que só existe nos sensíveis; gêneros e espécies subsistem nos sensíveis e são entendidos separadamente, e Boécio avisa que não decide por isso contra Platão;\n- **realismo forte**: há naturezas universais independentes da mente;\n- **realismo moderado** (associado a Tomás, seguindo Ibn Sīnā): a natureza existe nas coisas individualizada e, universalmente, só no intelecto;\n- **posição de Escoto**: natureza comum com unidade menor que a numérica, contraída por uma diferença individual (m04);\n- **conceitualismo ou nominalismo** (Abelardo, Ockham): universal é o que se predica, palavra ou conceito.\n\nOs rótulos são posteriores ou simplificadores e não dão conta de cada autor. Há debates paralelos em outras tradições, como a disputa entre a escola Nyāya, que admite universais reais, e os lógicos budistas, que os recusam (a tratar na F08).\n\n### Como avaliar\n\nCada posição paga um preço: o realista deve dizer onde e como existe o universal; o nominalista, por que coisas distintas recebem com razão o mesmo nome.\n\n### Exemplo resolvido: ver o que uma resposta precisa explicar\n\n*Exemplo criado para este curso.* Proposta: «Chamamos de jogo o que combinamos chamar de jogo.»\n\n1. **O que explica bem.** Palavras dependem de convenção.\n2. **O que deixa sem explicar.** Por que a um caso novo todos aplicam a palavra sem novo acordo.\n3. **Pedir o complemento.** Semelhanças, usos, algo comum?\n4. **Ver o custo do complemento.** Cada um traz uma nova pergunta.\n\nVale fazer a mesma conta com qualquer posição, inclusive a que lhe parecer óbvia.\n\n### De volta ao cardápio\n\nReleia a sua hipótese. A cozinheira só encontra vermelhos em coisas. Veja quais respostas do mapa aceitariam isso e o que diriam sobre o nome comum. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f03.universal",
@@ -67,6 +67,16 @@
             "id": "rp.f03.m06.u01.03",
             "promptMarkdown": "Que preço paga o nominalista?",
             "answerHintMarkdown": "Explicar por que o mesmo nome vale para coisas distintas."
+          },
+          {
+            "id": "rp.f03.m06.u01.04",
+            "promptMarkdown": "Em que obra Porfírio deixa as três perguntas, e quem as comenta?",
+            "answerHintMarkdown": "Na *Isagoge*; Boécio as comenta."
+          },
+          {
+            "id": "rp.f03.m06.u01.05",
+            "promptMarkdown": "A quem Boécio atribui a resposta que expõe, e que ressalva faz?",
+            "answerHintMarkdown": "A Alexandre de Afrodísia; avisa que expô-la não é decidir contra Platão."
           }
         ],
         "assessmentIds": [
@@ -268,7 +278,7 @@
           "Distinguir o que cada autor atribui à razão.",
           "Escrever um ensaio com tese própria sobre o problema."
         ],
-        "theoryMarkdown": "### Um problema partilhado\n\nJudeus, cristãos e muçulmanos herdaram a filosofia grega e textos tidos por revelados. Perguntaram o que fazer quando parecem divergir.\n\n- **Ibn Rushd** (*Discurso decisivo*): a lei manda estudar os seres pela razão; a verdade não contradiz a verdade; onde o sentido aparente contraria uma demonstração, interpreta-se o texto, e há modos de ensinar diferentes para públicos diferentes.\n- **al-Ghazālī** (*Incoerência*): os filósofos não demonstraram várias teses que dizem demonstrar; a crítica usa a própria lógica.\n- **Tomás de Aquino** (*Suma contra os gentios* I, 3–8): há verdades sobre Deus acessíveis à razão e verdades que a excedem; como ambas vêm de Deus, não podem opor-se, e o argumento racional contrário à fé falha em algum ponto.\n\n### Cuidados\n\nNão reduzir a uma fila «racionalista → fideísta»: al-Ghazālī argumenta com rigor, e para Tomás, a fé funciona como norma negativa externa: uma conclusão contrária a ela é falsa e o argumento não é demonstrativo, mas o erro deve ser mostrado com razões; discute-se quanto isso preserva a autonomia da filosofia. A tese de uma «dupla verdade», atribuída a leitores latinos de Averróis, não é a posição do *Discurso decisivo*.\n\nA questão pode ser posta sem pressupor crença: que autoridade, se alguma, pode limitar uma conclusão bem argumentada?",
+        "theoryMarkdown": "### Antes de ler: o vídeo e a certeza\n\n*Caso criado para este curso.* Um pai garante que o filho nunca mentiria. A escola mostra um vídeo. O pai diz que o vídeo deve estar errado. A diretora pergunta: «O que, no vídeo, lhe parece errado?»\n\n**Pergunta da unidade:** Uma convicção pode decidir que um argumento está errado antes de achar o erro?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Um problema partilhado\n\nJudeus, cristãos e muçulmanos herdaram a filosofia grega e textos tidos por revelados. Perguntaram o que fazer quando parecem divergir.\n\n- **Ibn Rushd** (*Discurso decisivo*): a lei manda estudar os seres pela razão; a verdade não contradiz a verdade; onde o sentido aparente contraria uma demonstração, interpreta-se o texto, e há modos de ensinar diferentes para públicos diferentes.\n- **al-Ghazālī** (*Incoerência*): os filósofos não demonstraram várias teses que dizem demonstrar; a crítica usa a própria lógica.\n- **Tomás de Aquino** (*Suma contra os gentios* I, 3–8): há verdades sobre Deus acessíveis à razão e verdades que a excedem; como ambas vêm de Deus, não podem opor-se, e o argumento racional contrário à fé falha em algum ponto.\n\n### Cuidados\n\nNão reduzir a uma fila «racionalista → fideísta»: al-Ghazālī argumenta com rigor, e para Tomás, a fé funciona como norma negativa externa: uma conclusão contrária a ela é falsa e o argumento não é demonstrativo, mas o erro deve ser mostrado com razões; discute-se quanto isso preserva a autonomia da filosofia. A tese de uma «dupla verdade», atribuída a leitores latinos de Averróis, não é a posição do *Discurso decisivo*.\n\nA questão pode ser posta sem pressupor crença: que autoridade, se alguma, pode limitar uma conclusão bem argumentada?\n\n### Exemplo resolvido: o que se sabe quando se sabe que há erro\n\n*Exemplo criado para este curso.* Uma conta de mercado dá total negativo.\n\n1. **Há razão para desconfiar.** Preços não são negativos.\n2. **O que se sabe.** Algum passo falhou.\n3. **O que não se sabe.** Qual.\n4. **O que fazer.** Refazer passo a passo até achar.\n5. **Diferença a pesar.** Aqui o critério contra o total é aceito por todos; quando o critério é disputado, é preciso defendê-lo também.\n\n### De volta ao vídeo\n\nReleia a sua hipótese. A diretora pede que o erro seja mostrado. Compare com o que os três autores dizem sobre quem deve mostrar o quê. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f03.acordo-razao-fe",
@@ -329,6 +339,16 @@
             "id": "rp.f03.m06.u02.03",
             "promptMarkdown": "O Discurso decisivo defende a dupla verdade?",
             "answerHintMarkdown": "Não."
+          },
+          {
+            "id": "rp.f03.m06.u02.04",
+            "promptMarkdown": "Em que obra e capítulos Tomás distingue as verdades sobre Deus estudadas aqui?",
+            "answerHintMarkdown": "Na *Suma contra os gentios* I, 3–8."
+          },
+          {
+            "id": "rp.f03.m06.u02.05",
+            "promptMarkdown": "Por que al-Ghazālī não deve ser posto, sem mais, na ponta «fideísta»?",
+            "answerHintMarkdown": "Porque argumenta com rigor e usa a própria lógica contra as teses que critica."
           }
         ],
         "assessmentIds": [
@@ -506,7 +526,7 @@
           "Reconstruir a refutação do argumento pela autoridade contra as mulheres.",
           "Construir um argumento contra uma generalização."
         ],
-        "theoryMarkdown": "### A autora\n\n**Christine de Pizan** (c. 1364–c. 1430), nascida em Veneza e criada na corte francesa, ficou viúva jovem e sustentou a família escrevendo. *O livro da cidade das damas* (c. 1404–1405) é escrito em francês.\n\n### A cena inicial\n\nA narradora lê um autor que fala mal das mulheres e, diante de tantos sábios que dizem o mesmo, passa a duvidar da própria experiência. Aparecem três damas, **Razão**, **Retidão** e **Justiça**, que a ajudam a construir uma cidade para as mulheres virtuosas.\n\n### O método\n\nRazão propõe que a autoridade não dispensa o exame: os filósofos se contradizem e podem errar; o que os textos afirmam deve ser confrontado com o que se sabe e observa. A obra responde a generalizações com **contraexemplos** e com a distinção entre a natureza e a falta de instrução: se as meninas fossem ensinadas como os meninos, argumenta-se, aprenderiam as ciências (I, 27).\n\n### Leituras\n\nMuitos veem na obra um texto fundador do pensamento sobre a igualdade; outros advertem que chamá-lo de «feminista» projeta categorias posteriores, já que a autora mantém papéis sociais da sua época. As duas observações podem ser verdadeiras.",
+        "theoryMarkdown": "### Antes de ler: o que todos dizem\n\n*Caso criado para este curso.* Uma aprendiz de eletricista ouve tantas vezes que mulher não leva jeito que começa a duvidar do painel que ela mesma montou e que funciona.\n\n**Pergunta da unidade:** Quanto a opinião de muitos deve pesar contra o que se vê com os próprios olhos?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### A autora\n\n**Christine de Pizan** (c. 1364–c. 1430), nascida em Veneza e criada na corte francesa, ficou viúva jovem e sustentou a família escrevendo. *O livro da cidade das damas* (c. 1404–1405) é escrito em francês.\n\n### A cena inicial\n\nA narradora lê um autor que fala mal das mulheres e, diante de tantos sábios que dizem o mesmo, passa a duvidar da própria experiência. Aparecem três damas, **Razão**, **Retidão** e **Justiça**, que a ajudam a construir uma cidade para as mulheres virtuosas.\n\n### O método\n\nRazão propõe que a autoridade não dispensa o exame: os filósofos se contradizem e podem errar; o que os textos afirmam deve ser confrontado com o que se sabe e observa. A obra responde a generalizações com **contraexemplos** e com a distinção entre a natureza e a falta de instrução: se as meninas fossem ensinadas como os meninos, argumenta-se, aprenderiam as ciências (I, 27).\n\n### Leituras\n\nMuitos veem na obra um texto fundador do pensamento sobre a igualdade; outros advertem que chamá-lo de «feminista» projeta categorias posteriores, já que a autora mantém papéis sociais da sua época. As duas observações podem ser verdadeiras.\n\n### Exemplo resolvido: quando concordar não soma\n\n*Exemplo criado para este curso.* Três relógios marcam nove horas.\n\n1. **Perguntar de onde veio a hora de cada um.**\n2. **Descobrir.** Dois foram acertados pelo primeiro.\n3. **Concluir.** Há uma medição, não três.\n4. **Conferir.** Buscar uma fonte independente.\n5. **Não tirar demais.** Isso não mostra que a hora está errada, só que a concordância vale menos do que parecia.\n\n### De volta ao painel\n\nReleia a sua hipótese. O painel que funciona é um dado diante da aprendiz. Veja o que Razão pede que se faça com a autoridade e com a experiência. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f03.contraexemplo",
@@ -557,6 +577,16 @@
             "id": "rp.f03.m06.u03.03",
             "promptMarkdown": "Que distinção responde à suposta inferioridade?",
             "answerHintMarkdown": "A entre natureza e falta de instrução."
+          },
+          {
+            "id": "rp.f03.m06.u03.04",
+            "promptMarkdown": "Em que língua e por volta de quando foi escrito *O livro da cidade das damas*?",
+            "answerHintMarkdown": "Em francês, por volta de 1404–1405."
+          },
+          {
+            "id": "rp.f03.m06.u03.05",
+            "promptMarkdown": "O que as três damas ajudam a narradora a fazer?",
+            "answerHintMarkdown": "Construir uma cidade para as mulheres virtuosas."
           }
         ],
         "assessmentIds": [
