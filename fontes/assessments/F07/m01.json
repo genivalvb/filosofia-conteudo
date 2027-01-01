@@ -113,7 +113,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É a definição de 24b18–20.",
+          "explanationMarkdown": "A definição de Aristóteles pede que algo diferente se siga necessariamente do que foi posto.",
           "dimensions": [
             "KNOWLEDGE",
             "INTERPRETATION"
@@ -203,7 +203,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "A forma mostra a estrutura, não a verdade.",
+          "explanationMarkdown": "A forma padrão numera as premissas e separa a conclusão; não decide se são verdadeiras.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -239,7 +239,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Reconstrói-se o que o autor precisa.",
+          "explanationMarkdown": "Acrescenta-se o que falta para a conclusão seguir-se e que o autor aceitaria.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -275,7 +275,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Explicar não é o mesmo que provar.",
+          "explanationMarkdown": "Se o que está em dúvida é o fato, é argumento; se o fato é dado, é explicação.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -498,7 +498,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Solidez soma verdade à validade.",
+          "explanationMarkdown": "Sólido soma duas coisas: forma válida e premissas todas verdadeiras.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -534,7 +534,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A regressão não termina.",
+          "explanationMarkdown": "Acrescentar a regra como premissa pede outra regra, sem fim; o passo precisa ser dado.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -570,7 +570,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "A ausência não demonstra.",
+          "explanationMarkdown": "A falta de contraexemplo pode ser só falta de imaginação; provar validade pede outro método.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -624,7 +624,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É a forma chamada modus ponens.",
+          "explanationMarkdown": "Nos dois há um condicional, a afirmação do antecedente e a conclusão do consequente.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -713,7 +713,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Em lógica, «P ∨ Q» é verdadeira também quando P e Q são ambas verdadeiras.",
           "answerKey": true,
-          "explanationMarkdown": "A disjunção da lógica é inclusiva.",
+          "explanationMarkdown": "Verdadeiro. O ∨ é inclusivo: só é falso quando P e Q são falsas.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -786,7 +786,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Ambiguidade estrutural.",
+          "explanationMarkdown": "A negação pode alcançar cada aluno ou a frase inteira, e daí as duas leituras.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -822,7 +822,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A lógica do ∧ não guarda a ordem.",
+          "explanationMarkdown": "O «e» comum pode sugerir sequência; o ∧ só diz que as duas frases são verdadeiras.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -858,7 +858,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "É a falácia do equívoco.",
+          "explanationMarkdown": "Parece haver um termo médio, mas são dois sentidos sob a mesma palavra.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -912,7 +912,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Cada uma é uma razão independente.",
+          "explanationMarkdown": "Preço e proximidade são razões independentes: cada uma apoia sem a outra.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -948,7 +948,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Só apoiam a conclusão juntas.",
+          "explanationMarkdown": "Nenhuma das duas, sozinha, leva a dizer que o cobre conduz.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -1037,7 +1037,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Caridade dentro da fidelidade ao texto.",
+          "explanationMarkdown": "Entre leituras fiéis, fica a que torna o argumento mais forte.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -1074,7 +1074,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Só juntas apoiam.",
+          "explanationMarkdown": "Se, retirada uma, a outra deixa de apoiar, elas trabalham juntas.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -1110,7 +1110,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "O mapa ganha níveis.",
+          "explanationMarkdown": "Ela é apoiada por baixo e apoia algo acima.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -1146,7 +1146,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Princípio de caridade.",
+          "explanationMarkdown": "Derrubar uma versão fraca deixa de pé o que o autor podia sustentar.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],

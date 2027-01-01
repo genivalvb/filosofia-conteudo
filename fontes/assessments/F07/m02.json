@@ -43,7 +43,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É o único caso excluído pelo condicional material.",
+          "explanationMarkdown": "Só há um caso excluído: antecedente verdadeiro com consequente falso.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -131,7 +131,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Quatro letras: 2⁴ = 16.",
+          "explanationMarkdown": "Há quatro letras, P, Q, R e S, e 2 elevado a 4 dá 16.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -203,7 +203,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Inclusiva admite ambas.",
+          "explanationMarkdown": "Na disjunção inclusiva basta uma verdadeira; é falsa só com as duas falsas.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -239,7 +239,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Duas elevado a três.",
+          "explanationMarkdown": "Cada letra dobra as combinações: 2, 4, 8.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -275,7 +275,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "O antecedente falso basta.",
+          "explanationMarkdown": "Com antecedente falso, o caso excluído não pode ocorrer.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -329,7 +329,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É verdadeira em todas as linhas.",
+          "explanationMarkdown": "Seja P verdadeira ou falsa, um dos lados da disjunção é verdadeiro.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -365,7 +365,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Lei de De Morgan.",
+          "explanationMarkdown": "Negar a disjunção é negar cada parte: ¬P ∧ ¬Q.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -456,7 +456,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Segundo o *Tractatus*, a tautologia é verdadeira em qualquer situação e por isso não diz nada sobre como o mundo é.",
           "answerKey": true,
-          "explanationMarkdown": "É a tese de 4.461–4.462, interpretada na unidade.",
+          "explanationMarkdown": "Verdadeiro. Para o *Tractatus*, ela não distingue uma situação de outra.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -492,7 +492,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Não exclui nenhuma possibilidade.",
+          "explanationMarkdown": "Uma fórmula verdadeira de qualquer modo não exclui nenhum estado de coisas.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -528,7 +528,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "Basta uma.",
+          "explanationMarkdown": "Uma só linha com premissas verdadeiras e conclusão falsa já é contraexemplo.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -564,7 +564,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Recíproca não equivale.",
+          "explanationMarkdown": "Inverter antecedente e consequente dá a recíproca, que pode ser falsa.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -618,7 +618,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Eliminação da conjunção.",
+          "explanationMarkdown": "De uma conjunção pode-se tirar cada um dos componentes: é ∧E.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -709,7 +709,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Uma linha obtida dentro de uma subprova pode ser usada depois que a subprova é fechada.",
           "answerKey": false,
-          "explanationMarkdown": "Ela dependia da suposição descartada.",
+          "explanationMarkdown": "Falso. A linha dependia de uma suposição já descartada.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -781,7 +781,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "A suposição é depois descartada.",
+          "explanationMarkdown": "Supõe-se A, chega-se a B e só então se afirma A → B.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -817,7 +817,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Cada caso deve levar a C.",
+          "explanationMarkdown": "Como não se sabe qual lado vale, C tem de sair dos dois.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -853,7 +853,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Mostra o porquê.",
+          "explanationMarkdown": "A tabela diz se é válido; a prova exibe o caminho, regra por regra.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -908,7 +908,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "É a regra ¬I.",
+          "explanationMarkdown": "Supõe-se o contrário do que se quer e busca-se uma contradição.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -944,7 +944,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A forma principal é um condicional: →I.",
+          "explanationMarkdown": "O conectivo principal é o condicional, e ele indica →I.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -960,7 +960,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "A lógica intuicionista aceita, como regra geral, concluir A a partir de ¬¬A.",
           "answerKey": false,
-          "explanationMarkdown": "É justamente a regra que ela recusa.",
+          "explanationMarkdown": "Falso. A lógica intuicionista exige uma construção de A.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -1058,7 +1058,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Redução ao absurdo.",
+          "explanationMarkdown": "Se A leva a contradição, descarta-se A e afirma-se ¬A.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -1094,7 +1094,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Planejar a partir da conclusão.",
+          "explanationMarkdown": "A forma da conclusão sugere supor o antecedente.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -1130,7 +1130,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Falta a relevância.",
+          "explanationMarkdown": "Basta o antecedente ser falso, mesmo que Q nada tenha a ver com P.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],

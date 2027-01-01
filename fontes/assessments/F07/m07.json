@@ -43,7 +43,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "O sistema não prova demais.",
+          "explanationMarkdown": "Correção: o que se prova é consequência semântica.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -79,7 +79,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "O sistema não prova de menos.",
+          "explanationMarkdown": "Completude: toda consequência semântica pode ser provada.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -132,7 +132,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Prova conclusões que não se seguem.",
+          "explanationMarkdown": "A regra leva de uma verdade a qualquer frase, mesmo falsa.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -169,7 +169,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Com ¬ e ∧ definem-se os demais.",
+          "explanationMarkdown": "Com ¬ e ∧ definem-se os outros conectivos.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -205,7 +205,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "Não prova demais.",
+          "explanationMarkdown": "Correto é o sistema que não prova demais.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -241,7 +241,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Falta a negação.",
+          "explanationMarkdown": "Com tudo verdadeiro, ∧ e ∨ dão sempre verdadeiro, e a negação daria falso.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -332,7 +332,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Dualidade.",
+          "explanationMarkdown": "Possível é o que não é necessariamente falso.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -385,7 +385,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Esta é a resposta do capítulo.",
+          "explanationMarkdown": "A necessidade recai sobre a disjunção, não sobre um dos lados.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -421,7 +421,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "O debate continua.",
+          "explanationMarkdown": "Há defensores sérios das duas leituras.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -483,7 +483,7 @@
           "answerKey": [
             "d"
           ],
-          "explanationMarkdown": "O escopo do operador muda tudo.",
+          "explanationMarkdown": "Na primeira, o necessário é a alternativa; na segunda, um dos lados.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -519,7 +519,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "É o problema da bivalência.",
+          "explanationMarkdown": "Se já fosse verdade hoje, deliberar pareceria inútil.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -555,7 +555,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "Há leituras rivais.",
+          "explanationMarkdown": "Discute-se se ele suspende a bivalência ou só desfaz uma confusão de escopo.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
@@ -609,7 +609,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Verdades de fato são contingentes.",
+          "explanationMarkdown": "A verdade de fato poderia não ser: seu oposto é possível.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -645,7 +645,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "§ 32.",
+          "explanationMarkdown": "Para cada fato há razão de ser assim e não de outro modo.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -661,7 +661,7 @@
           "type": "TRUE_FALSE",
           "promptMarkdown": "Segundo Barcan Marcus (1961), se «a = b» é verdadeira com dois nomes próprios genuínos, ela é necessariamente verdadeira.",
           "answerKey": true,
-          "explanationMarkdown": "É a tese da necessidade da identidade.",
+          "explanationMarkdown": "Verdadeiro. É a necessidade da identidade entre nomes genuínos.",
           "dimensions": [
             "KNOWLEDGE"
           ],
@@ -698,7 +698,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "Nomes como etiquetas.",
+          "explanationMarkdown": "O nome etiqueta o objeto sem descrevê-lo.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -772,7 +772,7 @@
           "answerKey": [
             "c"
           ],
-          "explanationMarkdown": "É uma retomada com outro fim.",
+          "explanationMarkdown": "A semântica moderna retoma a imagem sem o quadro teológico.",
           "dimensions": [
             "INTERPRETATION"
           ],
@@ -808,7 +808,7 @@
           "answerKey": [
             "a"
           ],
-          "explanationMarkdown": "É o ponto de Barcan Marcus.",
+          "explanationMarkdown": "Se os dois nomes são etiquetas de um só objeto, a identidade não poderia falhar.",
           "dimensions": [
             "ARGUMENTATION"
           ],
@@ -844,7 +844,7 @@
           "answerKey": [
             "b"
           ],
-          "explanationMarkdown": "A prioridade é objeto de discussão.",
+          "explanationMarkdown": "Discute-se a quem cabe a prioridade, e convém não decidir por um nome só.",
           "dimensions": [
             "CRITICAL_ANALYSIS"
           ],
