@@ -17,7 +17,7 @@
           "Reconstruir um caso de Gettier.",
           "Identificar o papel da sorte."
         ],
-        "theoryMarkdown": "### A análise\n\nS sabe que p se: p é verdadeira, S crê que p, e S está justificado em crer. Gettier (1963) argumenta que as três condições **não bastam**.\n\n### Os casos\n\nSmith tem boas razões para crer que Jones conseguirá o emprego e que Jones tem dez moedas no bolso; infere que **quem conseguirá o emprego tem dez moedas no bolso**. Na verdade, quem consegue é Smith, que, sem saber, também tem dez moedas. A conclusão é verdadeira e justificada, mas não parece conhecida.\n\n### O que o caso supõe\n\nQue se pode ter justificação para uma falsidade e que a justificação se transmite pela dedução. A verdade chega por **sorte**.",
+        "theoryMarkdown": "### Antes de ler: o chute certeiro\n\n*Caso criado para este curso.* Perguntado pela capital de um país distante, um aluno diz um nome ao acaso, convence-se dele e acerta.\n\n**Pergunta da unidade:** Que falta a uma crença verdadeira para contar como conhecimento?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### A análise\n\nS sabe que p se: p é verdadeira, S crê que p, e S está justificado em crer. Gettier (1963) argumenta que as três condições **não bastam**.\n\n### Os casos\n\nSmith tem boas razões para crer que Jones conseguirá o emprego e que Jones tem dez moedas no bolso; infere que **quem conseguirá o emprego tem dez moedas no bolso**. Na verdade, quem consegue é Smith, que, sem saber, também tem dez moedas. A conclusão é verdadeira e justificada, mas não parece conhecida.\n\n### O que o caso supõe\n\nQue se pode ter justificação para uma falsidade e que a justificação se transmite pela dedução. A verdade chega por **sorte**.\n\n### Exemplo resolvido: passar a lista\n\n*Exemplo criado para este curso.* Um palpite sobre quem ligou.\n\n1. **É verdade?** Sim.\n2. **Crê?** Sim.\n3. **Está justificado?** Não: foi palpite.\n4. **Resultado:** falha a terceira condição.\n5. **Deixar aberta** a pergunta seguinte: cumpridas as três, o conhecimento estaria garantido?\n\n### De volta à capital\n\nReleia a sua hipótese. O aluno mostra por que não bastam verdade e crença. Veja o que Gettier argumenta contra a suficiência das três condições. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f08.analise-tripartite",
@@ -62,6 +62,16 @@
             "id": "rp.f08.m04.u01.02",
             "promptMarkdown": "O que os casos mostram?",
             "answerHintMarkdown": "Que não são suficientes."
+          },
+          {
+            "id": "rp.f08.m04.u01.03",
+            "promptMarkdown": "Em que ano Gettier publicou o argumento?",
+            "answerHintMarkdown": "Em 1963."
+          },
+          {
+            "id": "rp.f08.m04.u01.04",
+            "promptMarkdown": "Que duas coisas os casos supõem sobre a justificação?",
+            "answerHintMarkdown": "Que se pode estar justificado numa falsidade e que a dedução transmite a justificação."
           }
         ],
         "assessmentIds": [
@@ -261,7 +271,7 @@
           "Aplicá-la a percepção e memória.",
           "Examinar os celeiros falsos."
         ],
-        "theoryMarkdown": "### A proposta\n\nGoldman (1967) sugere que, para saber empiricamente que p, o **fato** de p deve estar ligado à crença por uma cadeia causal apropriada: percepção, memória ou inferência que reconstrói a cadeia.\n\n### Alcance\n\nIsso explica vários casos em que a verdade não tem relação com a crença. Não se aplica de modo óbvio à matemática.\n\n### Celeiros falsos\n\nNuma região cheia de fachadas de celeiro, alguém vê o único celeiro real. A causa é a certa, mas parece sorte. O caso, atribuído a Carl Ginet e discutido por Goldman em 1976, sugere exigir capacidade de **discriminar** alternativas relevantes.",
+        "theoryMarkdown": "### Antes de ler: a campainha\n\n*Caso criado para este curso.* Alguém ouve a campainha e conclui que há visita. Havia visita, mas o som veio da televisão.\n\n**Pergunta da unidade:** Basta que o fato exista, se não foi ele que produziu a crença?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### A proposta\n\nGoldman (1967) sugere que, para saber empiricamente que p, o **fato** de p deve estar ligado à crença por uma cadeia causal apropriada: percepção, memória ou inferência que reconstrói a cadeia.\n\n### Alcance\n\nIsso explica vários casos em que a verdade não tem relação com a crença. Não se aplica de modo óbvio à matemática.\n\n### Celeiros falsos\n\nNuma região cheia de fachadas de celeiro, alguém vê o único celeiro real. A causa é a certa, mas parece sorte. O caso, atribuído a Carl Ginet e discutido por Goldman em 1976, sugere exigir capacidade de **discriminar** alternativas relevantes.\n\n### Exemplo resolvido: seguir a cadeia\n\n*Exemplo criado para este curso.* «Há café pronto», pelo cheiro.\n\n1. **Fato:** há café no bule.\n2. **Causa:** o aroma sai dele e chega ao nariz.\n3. **Crença:** formada por esse aroma.\n4. **Conferir** cada elo.\n5. **Se o cheiro viesse** do vizinho, o fato e a crença ficariam sem ligação.\n\n### De volta à campainha\n\nReleia a sua hipótese. A visita estava lá sem ter causado a crença. Veja a condição que Goldman propõe e o desafio que resta. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f08.condicao-causal",
@@ -311,6 +321,16 @@
             "id": "rp.f08.m04.u02.02",
             "promptMarkdown": "Que desafio trazem os celeiros?",
             "answerHintMarkdown": "Causa certa e acerto por sorte."
+          },
+          {
+            "id": "rp.f08.m04.u02.03",
+            "promptMarkdown": "Para que tipo de saber Goldman propõe a condição causal?",
+            "answerHintMarkdown": "Para o saber empírico."
+          },
+          {
+            "id": "rp.f08.m04.u02.04",
+            "promptMarkdown": "A quem é atribuído o caso dos celeiros e quem o discutiu em 1976?",
+            "answerHintMarkdown": "A Carl Ginet; Goldman o discutiu."
           }
         ],
         "assessmentIds": [
@@ -508,7 +528,7 @@
           "Aplicá-las a casos.",
           "Entender o preço: a negação do fechamento."
         ],
-        "theoryMarkdown": "### Condições\n\nAlém de crença verdadeira, Nozick pede: se p fosse falsa, S **não** creria que p (**sensibilidade**); e, se p continuasse verdadeira em circunstâncias próximas, S continuaria a crer (**aderência**). O método de formação da crença também conta.\n\n### Contra o cético\n\nSei que tenho mãos: se não tivesse (por um acidente comum), não creria que tenho. Mas não sei que não sou um cérebro numa cuba: se fosse, continuaria crendo que não sou.\n\n### Preço\n\nLogo, o conhecimento **não é fechado** sob implicação conhecida. Muitos tomam isso como razão para recusar a análise.",
+        "theoryMarkdown": "### Antes de ler: o apito da chaleira\n\n*Caso criado para este curso.* Da sala, um homem crê que a água ferveu porque ouve o apito. A chaleira nunca apitou sem ferver.\n\n**Pergunta da unidade:** Quem crê sabe algo quando sua crença muda junto com os fatos?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Condições\n\nAlém de crença verdadeira, Nozick pede: se p fosse falsa, S **não** creria que p (**sensibilidade**); e, se p continuasse verdadeira em circunstâncias próximas, S continuaria a crer (**aderência**). O método de formação da crença também conta.\n\n### Contra o cético\n\nSei que tenho mãos: se não tivesse (por um acidente comum), não creria que tenho. Mas não sei que não sou um cérebro numa cuba: se fosse, continuaria crendo que não sou.\n\n### Preço\n\nLogo, o conhecimento **não é fechado** sob implicação conhecida. Muitos tomam isso como razão para recusar a análise.\n\n### Exemplo resolvido: perguntar «e se?»\n\n*Exemplo criado para este curso.* O apito.\n\n1. **Crença:** a água ferveu, formada de ouvido.\n2. **Se não tivesse fervido,** haveria apito? Não: ele não creria.\n3. **Se fervesse** em circunstâncias um pouco diferentes, com a janela aberta, ele creria? Se sim, há aderência.\n4. **Manter fixo** o método: ouvir.\n\n### De volta à chaleira\n\nReleia a sua hipótese. A crença acompanha o que acontece na cozinha. Veja como Nozick formula as duas condições e o que isso custa. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f08.sensibilidade",
@@ -553,6 +573,16 @@
             "id": "rp.f08.m04.u03.02",
             "promptMarkdown": "Que princípio Nozick recusa?",
             "answerHintMarkdown": "O fechamento."
+          },
+          {
+            "id": "rp.f08.m04.u03.03",
+            "promptMarkdown": "Além das duas condições, o que mais conta para Nozick?",
+            "answerHintMarkdown": "O método de formação da crença."
+          },
+          {
+            "id": "rp.f08.m04.u03.04",
+            "promptMarkdown": "Por que, para Nozick, não sei que não sou um cérebro numa cuba?",
+            "answerHintMarkdown": "Porque, se fosse, continuaria crendo que não sou."
           }
         ],
         "assessmentIds": [
@@ -726,7 +756,7 @@
           "Avaliar respostas ao problema.",
           "Escrever um ensaio sobre o ceticismo e a possibilidade do conhecimento."
         ],
-        "theoryMarkdown": "### A receita\n\nZagzebski (1994) argumenta que, enquanto a condição acrescentada à crença verdadeira **não garantir** a verdade, é possível montar um contraexemplo: tome-se uma crença que a satisfaça e seja falsa por má sorte; depois, acrescente-se boa sorte que a torne verdadeira.\n\n### Saídas\n\nExigir garantia (e arriscar o ceticismo); admitir que algum acerto com sorte é conhecimento; ou desistir de definir e tratar o conhecimento como noção primitiva (via defendida por Williamson, não estudada aqui).\n\n### O ensaio\n\nEntre 1.000 e 1.500 palavras, sobre o ceticismo e a possibilidade do conhecimento. Qualquer posição é aceita; avaliam-se a reconstrução dos argumentos e a resposta a objeções.",
+        "theoryMarkdown": "### Antes de ler: o selo de qualidade\n\n*Caso criado para este curso.* Um consumidor diz que sabe que o produto é puro porque tem um selo respeitado. O selo quase nunca falha.\n\n**Pergunta da unidade:** Quase nunca falhar é o bastante?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### A receita\n\nZagzebski (1994) argumenta que, enquanto a condição acrescentada à crença verdadeira **não garantir** a verdade, é possível montar um contraexemplo: tome-se uma crença que a satisfaça e seja falsa por má sorte; depois, acrescente-se boa sorte que a torne verdadeira.\n\n### Saídas\n\nExigir garantia (e arriscar o ceticismo); admitir que algum acerto com sorte é conhecimento; ou desistir de definir e tratar o conhecimento como noção primitiva (via defendida por Williamson, não estudada aqui).\n\n### O ensaio\n\nEntre 1.000 e 1.500 palavras, sobre o ceticismo e a possibilidade do conhecimento. Qualquer posição é aceita; avaliam-se a reconstrução dos argumentos e a resposta a objeções.\n\n### Exemplo resolvido: a condição garante?\n\n*Exemplo criado para este curso.* Condição proposta: «a crença vem de fonte respeitada».\n\n1. **Perguntar:** é possível cumpri-la e crer no falso? Sim, fontes respeitadas erram.\n2. **Logo,** ela não garante a verdade.\n3. **Pela receita,** há espaço para um erro por azar corrigido por sorte.\n4. **O passo seguinte** é montar o caso concreto.\n\n### De volta ao selo\n\nReleia a sua hipótese. O «quase» é a brecha de que Zagzebski se serve. Veja a receita e o que custa fechar a brecha. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f08.dupla-sorte",
@@ -781,6 +811,16 @@
             "id": "rp.f08.m04.u04.02",
             "promptMarkdown": "Que custo tem exigir garantia?",
             "answerHintMarkdown": "Aproximar-se do ceticismo."
+          },
+          {
+            "id": "rp.f08.m04.u04.03",
+            "promptMarkdown": "Quais são as três saídas que a unidade lista?",
+            "answerHintMarkdown": "Exigir garantia, admitir algum acerto com sorte como conhecimento ou tratar o conhecimento como primitivo."
+          },
+          {
+            "id": "rp.f08.m04.u04.04",
+            "promptMarkdown": "Em que ano Zagzebski publicou o argumento?",
+            "answerHintMarkdown": "Em 1994."
           }
         ],
         "assessmentIds": [
