@@ -1,0 +1,268 @@
+from exp350_base import unit, x
+
+unit('m05.u01', 'o manual de natação',
+     'Um homem leu três livros sobre natação e explica cada braçada. À beira da piscina, recusa entrar. A filha pergunta: «O senhor sabe nadar?» Ele diz que sabe, só não nada.',
+     'Pode alguém saber de verdade o que é bom e não agir de acordo?',
+     'testar o que a palavra «saber» inclui',
+     'Três frases com «sei».\n\n1. **«Sei que Paris é na França.»** Basta lembrar e afirmar.\n2. **«Sei andar de bicicleta.»** Pede que se ande.\n3. **«Sei que é feio humilhar.»** De que tipo é?\n4. **Critério.** Pergunte o que faria alguém retirar o «sei» em cada caso.\n5. **Concluir.** A resposta à terceira é uma tese a defender, e não sai só da gramática.',
+     'à piscina',
+     'A filha cobra a prática para conceder o saber. Veja que exemplos Wang usa para aproximar conhecer e agir no caso moral, que pode não ser igual ao da natação.',
+     [('Em que dinastia viveu Wang Yangming e que funções exerceu?',
+       'Na dinastia Ming; foi funcionário e general.'),
+      ('Que episódio a tradição conta sobre os bambus do pátio?',
+       'Que tentou investigar o princípio deles até adoecer e concluiu que o caminho não era esse.')])
+
+unit('m05.u02', 'o unicórnio e o cavalo',
+     'Uma criança descreve com detalhe um unicórnio e depois um cavalo. «Das duas coisas sei o que são», diz. A tia pergunta o que o cavalo tem a mais.',
+     'O que uma coisa é e o fato de ela existir: qual dos dois é o fundamental?',
+     'separar na mente o que não se separa fora',
+     'Olhe uma bola vermelha.\n\n1. **Na mente.** Posso pensar a cor sem pensar a forma.\n2. **Na coisa.** Não há ali uma cor solta ao lado de uma forma solta.\n3. **Lição.** Distinguir no pensamento não mostra, sozinho, que há duas realidades.\n4. **Passo seguinte.** Se de duas noções só uma corresponde primariamente ao real, é preciso argumentar qual.\n\nO exemplo treina a pergunta; não é argumento de Ṣadrā.',
+     'ao unicórnio',
+     'A tia pergunta pelo que a descrição não dá. Veja o que Ṣadrā responde sobre o que é real e sobre o papel das essências.',
+     [('De que país e período é Mullā Ṣadrā e que grande obra reúne sua síntese?',
+       'Do Irã safávida; as *Quatro viagens*.'),
+      ('Quem foi o mestre de Ṣadrā e que primazia sustentava?',
+       'Mīr Dāmād; a primazia da essência.')])
+
+unit('m05.u03', 'dois testamentos',
+     'Aparecem dois testamentos, cada um dizendo ser a última vontade do mesmo homem, e eles se contradizem. Um herdeiro escolhe o que está na gaveta da sua casa. A irmã pergunta com que critério.',
+     'Como julgar entre testemunhos rivais que se apresentam como autoridade?',
+     'como pesar um indício',
+     '«Esta carta é antiga: o papel está amarelado.»\n\n1. **O indício.** A cor do papel.\n2. **Outras causas.** Sol, umidade, fumaça.\n3. **Indício independente.** Tinta, selo, menção a um fato datável.\n4. **Contrários.** Procurá-los também.\n5. **Concluir em grau.** Dizer quão provável e o que mudaria a resposta.',
+     'aos testamentos',
+     'O herdeiro escolheu pelo que lhe estava perto. Veja que instância o narrador da *Hatata* propõe diante de revelações rivais e o que ele conclui com ela.',
+     [('Em que língua está a *Hatata* e que significa o título?',
+       'Em ge\'ez; «investigação».'),
+      ('Quem apontou, em 1920 e 1934, indícios contra a origem etíope?',
+       'Carlo Conti Rossini e Eugen Mittwoch.')])
+
+unit('m05.u04', 'o curso noturno',
+     'Uma enfermeira quer estudar história da medicina. O chefe diz que seu trabalho é cuidar, não ler. Ela responde que quem não entende de onde vêm os cuidados cuida pior.',
+     'Como defender o estudo diante de quem diz que ele não cabe à sua função?',
+     'argumentar a partir do que o outro aceita',
+     'Um pai acha que música é perda de tempo, mas quer que o filho vá bem em matemática.\n\n1. **O que o outro valoriza.** A matemática.\n2. **Ligação proposta.** O ritmo exercita frações.\n3. **Pedido.** Então a música não atrapalha o que ele quer.\n4. **Conferir.** A ligação precisa ser verdadeira, não só conveniente.\n5. **Notar.** Conceder o fim do outro não obriga a achar que o estudo só valha por ele.',
+     'ao curso',
+     'A enfermeira responde dentro do que o chefe quer. Veja que fim Sor Juana invoca para as ciências profanas e o que mais o texto faz além disso.',
+     [('Em que ano foi escrita a *Resposta* e onde viveu a autora?',
+       'Em 1691; na Nova Espanha, como religiosa.'),
+      ('O que Sor Juana fez com a biblioteca poucos anos depois, e o que se discute?',
+       'Desfez-se dela; os estudiosos debatem as razões.')])
+
+unit('m05.u05', 'o vidro quebrado',
+     'Alguém passa por um ponto de ônibus depredado que nunca usou e sente um aperto. O amigo diz que o prejuízo não é dele. «Eu sei», responde. «Então por que me incomoda?»',
+     'O que o incômodo com o dano ao que não é nosso revela sobre nós?',
+     'separar o que se sentiu do nome que se dá',
+     '«Vi quebrado o prato de que eu gostava e suspirei.»\n\n1. **O que aconteceu.** Um prato quebrou.\n2. **O que fiz.** Suspirei.\n3. **Que nome dar.** Susto, pesar ou cálculo do prejuízo.\n4. **Notar.** O nome escolhido já interpreta o suspiro.\n5. **Olhar de novo.** Antes de explicar, descrever o que se sentiu.',
+     'ao ponto de ônibus',
+     'O amigo mede o vínculo pela propriedade. Veja o que Wang diz que o incômodo mostra e por que nem todos o sentem.',
+     [('Sobre que clássico são as perguntas do *Daxue wen*?',
+       'Sobre a abertura do *Grande Aprendizado*.'),
+      ('De que autor antigo vem o exemplo da criança à beira do poço?',
+       'De Mêncio.')])
+
+unit('m05.u06', 'o violino',
+     'Depois de dez anos de violino, uma mulher diz que não «sabe mais coisas»: ouve de outro jeito. O irmão responde que ela é a mesma pessoa com mais informação.',
+     'Aprender acrescenta algo a quem somos ou transforma quem somos?',
+     'duas imagens de uma mudança',
+     'Uma sala recebe livros; uma semente vira árvore.\n\n1. **Na sala.** Entra mais coisa e a sala continua como era.\n2. **Na árvore.** Não há um recipiente pronto: o que há se torna outra coisa.\n3. **O que a primeira imagem explica bem.** Como algo continua o mesmo.\n4. **O que a segunda explica bem.** Como há mudança no próprio ser.\n5. **O que cada uma deve.** A primeira, o que se transforma; a segunda, o que permanece.\n\nAs imagens são nossas e têm limites.',
+     'ao violino',
+     'O irmão pensa na primeira imagem. Veja qual delas está mais perto do que Ṣadrā diz sobre o conhecer.',
+     [('Que obra condensada trata de Deus, da alma e do retorno, e quem a traduziu para o inglês?',
+       '*A sabedoria do trono*; James Winston Morris.'),
+      ('Segundo a unidade, quando a alma racional é imaterial para Ibn Sīnā?',
+       'Desde que começa a existir.')])
+
+unit('m05.u07', 'o voto de não trabalhar',
+     'Um rapaz anuncia que, para se dedicar só à meditação, deixará de cozinhar, limpar e ganhar o próprio sustento. A mãe pergunta quem fará essas coisas.',
+     'Um ideal de vida pode ser julgado pelo que exige dos outros?',
+     'abrir um preceito',
+     '«Cuide do que lhe foi confiado.»\n\n1. **A quem** se fala.\n2. **O que** conta como confiado: um animal, um segredo, uma ferramenta.\n3. **Que ações** a palavra «cuidar» inclui.\n4. **Que razão** se dá, ou falta dar.\n5. **Só então** aplicar a um caso.',
+     'ao voto',
+     'A mãe pergunta pelo trabalho alheio. Veja o que a segunda *Hatata* valoriza e com que critério julga uma santidade que o despreze.',
+     [('Como Walda Heywat é apresentado em relação a Zera Yacob?',
+       'Como seu discípulo.'),
+      ('Que temas de conduta a segunda obra aborda?',
+       'Como viver, trabalhar, casar, educar e tratar os outros.')])
+
+unit('m05.u08', 'o mapa impossível',
+     'Um menino quer desenhar a cidade inteira numa folha, com cada porta e cada pessoa. A folha vira um borrão. Ele começa outra, só com as ruas, e pergunta se aquilo ainda é a cidade.',
+     'Querer compreender tudo é um erro, ou é o que move o conhecimento?',
+     'o que se perde ao ordenar',
+     'Organizar uma estante por assunto.\n\n1. **Ganho.** Acha-se o livro e veem-se vizinhanças.\n2. **Perda.** Um livro de dois assuntos fica num só lugar.\n3. **Resto.** A ordem não diz o que há dentro de cada um.\n4. **Decidir.** A ordem serve a um fim, e não esgota as coisas ordenadas.',
+     'ao mapa',
+     'O menino trocou o tudo de uma vez por um recorte. Compare com o que a alma tenta no poema depois de ofuscada.',
+     [('Em que forma poética foi escrito o *Primeiro sonho* e em que ano saiu?',
+       'Em silva; 1692.'),
+      ('Como termina o poema em relação à pergunta que o move?',
+       'O dia chega e o corpo desperta sem que a pergunta se feche.')])
+
+unit('m06.u01', 'a conta que vale para sempre',
+     'Uma criança soma sete pedras e cinco pedras e acha doze. Pergunta se amanhã, com estrelas, também dará doze. O pai diz que sim. «Como o senhor sabe, se não contou as estrelas?»',
+     'Como se pode saber, antes de olhar, algo que vale para tudo o que se vier a olhar?',
+     'duas perguntas independentes',
+     'Tome «Este gato é preto» e «Todo solteiro é não casado».\n\n1. **O predicado está no conceito do sujeito?** No primeiro, não; no segundo, sim.\n2. **Precisa de experiência para ser justificado?** No primeiro, sim; no segundo, não, dados os conceitos.\n3. **Classificar.** Sintético a posteriori; analítico a priori.\n4. **Notar.** São duas perguntas diferentes, e há mais combinações a considerar além destas.',
+     'às pedras',
+     'A criança percebeu que o pai afirma mais do que viu. Veja que nome Kant dá a juízos que ampliam e não vêm da experiência, e como pretende explicá-los.',
+     [('Em que obra Kant conta ter sido despertado do sono dogmático e por quem?',
+       'Nos *Prolegômenos*; pela lembrança de Hume.'),
+      ('Que ciências a unidade contrapõe à metafísica quanto ao caminho seguro?',
+       'A matemática e a física.')])
+
+unit('m06.u02', 'o mundo do morcego',
+     'Uma menina pergunta como o morcego «vê» a parede. O irmão diz que de outro jeito, pelo som. Ela quer saber então como a parede é quando ninguém a percebe de jeito nenhum.',
+     'Podemos saber como as coisas são independentemente do nosso modo de recebê-las?',
+     'condição de aparecer e propriedade do que aparece',
+     'Num mapa, toda cidade aparece como ponto.\n\n1. **O que vale de todas.** Terão posição no mapa.\n2. **Por quê.** O mapa só mostra o que tiver posição.\n3. **O que não se segue.** Que a cidade seja um ponto.\n4. **Limite da imagem.** Pode-se largar o mapa e visitar a cidade; para Kant, não há como largar as formas da sensibilidade.',
+     'ao morcego',
+     'A menina pede a parede sem modo algum de percepção. Veja o que Kant permite pensar e o que nega que se possa conhecer. O morcego é nosso; Kant fala das formas da sensibilidade humana.',
+     [('Como Kant chama sua posição e a que realismo a une?',
+       'Idealismo transcendental, unido a um realismo empírico.'),
+      ('Que estatuto Kant nega a espaço e tempo?',
+       'O de coisas ou de relações entre coisas em si.')])
+
+unit('m06.u03', 'o filme embaralhado',
+     'Alguém vê fotos soltas de uma vela: inteira, pela metade, no toco. Depois vê a vela queimar. «Nas fotos eu escolhia a ordem», diz. «Agora não escolho.»',
+     'O que distingue uma sucessão que está nas coisas de uma que só está no nosso olhar?',
+     'quem manda na ordem',
+     'Dois relatos.\n\n1. **Olhar um quadro.** Primeiro o canto, depois o centro; podia ser o inverso.\n2. **Ouvir um copo cair.** Primeiro a queda, depois o estilhaço.\n3. **Perguntar.** Posso trocar a ordem sem mudar o que aconteceu?\n4. **No quadro,** sim; **na queda,** não.\n5. **Deixar aberto.** O que garante essa ordem que não escolho é a pergunta filosófica; o relato não a responde.',
+     'à vela',
+     'Quem fala notou que numa das experiências a ordem não depende dele. Veja o que Kant diz que precisa ser pensado para que essa diferença exista.',
+     [('Que analogia da *Crítica* contém o argumento estudado?',
+       'A segunda analogia, em B 232–256.'),
+      ('A que o princípio causal não se aplica, segundo o alcance do argumento?',
+       'Às coisas em si.')])
+
+unit('m06.u04', 'a borda do universo',
+     'Dois irmãos discutem antes de dormir. Um diz que o universo acaba em algum lugar; então o outro pergunta o que há depois. O outro diz que não acaba; o primeiro pergunta como pode estar tudo dado e não ter fim.',
+     'O que fazer quando dois lados opostos parecem provar cada um o seu?',
+     'quando duas respostas podem ser falsas',
+     '«O número sete é verde ou é de outra cor?»\n\n1. **As opções parecem esgotar.** Verde ou de outra cor.\n2. **Pressuposto.** Que o sete tem cor.\n3. **Recusar o pressuposto.** «O sete é verde» e «o sete é de outra cor» são ambas falsas.\n4. **Lição.** Duas respostas opostas só esgotam o campo se aquilo de que falam for do tipo que elas supõem.\n\nO exemplo é nosso e mais simples que o das antinomias.',
+     'aos irmãos',
+     'Cada irmão ataca o outro e não sustenta a própria posição sem dificuldade. Veja que pressuposto comum a crítica aponta na primeira antinomia.',
+     [('Que nome Kant dá ao que a razão busca quando cai em antinomias?',
+       'O incondicionado.'),
+      ('Em que campo a liberdade pensada na terceira antinomia é retomada?',
+       'Na moral.')])
+
+x('m05.u01', [
+    ('001', 'Wang sustenta que o coração-mente é o princípio, de modo que não há princípio a buscar fora dele.'),
+    ('002', 'Para Wang, saber de verdade já é agir; quem não pratica ainda não conhece plenamente.'),
+    ('003', 'Verdadeiro. Ele parte de Zhu Xi e o contesta, sem deixar a tradição confuciana.'),
+    ('004', 'Críticos e discípulos perguntaram como separar o conhecimento inato do bem das inclinações de cada um.'),
+    ('006', 'O relato, tradicional, marca a passagem de uma busca do princípio nas coisas, uma a uma, para o coração-mente.'),
+    ('007', 'Na unidade de conhecer e agir, quem só declara a piedade filial ainda não a conhece.'),
+    ('008', 'Se não há critério, alguém pode chamar de conhecimento inato aquilo que apenas deseja.'),
+])
+x('m05.u02', [
+    ('001', 'Pela primazia da existência, o real é o existir; as essências são abstraídas pela mente.'),
+    ('002', 'Tashkīk é a gradação: uma só existência, mais e menos intensa.'),
+    ('003', 'Ṣadrā contesta a tese, associada a Suhrawardī, de que a existência é apenas consideração da mente.'),
+    ('004', 'Falso. O problema dele é outro, o da relação entre essência e existência na tradição islâmica; o rótulo é anacrônico.'),
+    ('005', 'Os seres não diferem por terem coisas alheias à existência somadas a ela, mas por graus de intensidade, como a luz.'),
+    ('006', 'O que há fora da mente são modos de ser; deles a mente abstrai as essências.'),
+])
+x('m05.u03', [
+    ('001', 'Parte dos estudiosos atribui o texto a Giusto d\'Urbino, de quem vêm os manuscritos; outros defendem a origem etíope.'),
+    ('002', 'O narrador propõe examinar as pretensões rivais com a razão que o Criador deu a cada um.'),
+    ('003', 'Falso. A questão não está resolvida.'),
+    ('004', 'O raciocínio pode ser examinado agora, e a questão de quem o escreveu e quando fica aberta.'),
+    ('005', 'Os argumentos valem ou não por si; já o lugar na história da filosofia africana depende de quem escreveu.'),
+    ('006', 'Preceitos que contrariem a ordem da criação, como alguns jejuns, são recusados pelo exame da razão.'),
+])
+x('m05.u04', [
+    ('001', 'A carta vinha sob nome feminino, atrás do qual estava o bispo de Puebla.'),
+    ('002', 'Ela argumenta que as ciências profanas são caminho para entender a teologia e a Escritura.'),
+    ('003', 'Verdadeiro. A linguagem de obediência acompanha uma defesa firme do estudo.'),
+    ('005', 'Sem lógica, história, música ou física, argumenta ela, muitas passagens da Escritura não se compreendem.'),
+    ('006', 'As fórmulas humildes vêm junto de argumentos pelo direito de saber, o que sugere que também protegem quem os faz.'),
+])
+x('m05.u05', [
+    ('001', 'A série de casos vai do mais próximo ao mais distante para mostrar que o pesar alcança todas as coisas.'),
+    ('002', 'O vínculo não falta: está encoberto pelos desejos egoístas.'),
+    ('003', 'Verdadeiro. Cultivar-se é retirar o obstáculo a uma ligação já presente.'),
+    ('004', 'Mesmo concedida a reação, resta dizer quanto se deve a cada ser e por que cuidar mais de uns.'),
+    ('005', 'Para Wang, o alarme diante da criança mostra que a dor de outro já nos toca antes de qualquer cálculo.'),
+])
+x('m05.u06', [
+    ('001', 'A alma não chega pronta: forma-se no processo da matéria e se eleva a um modo espiritual de existir.'),
+    ('002', 'Conhecer, nessa tese, é passar a existir de modo mais intenso, não só guardar uma figura.'),
+    ('003', 'Falso. Ṣadrā afirma essa união, e Ibn Sīnā a recusava no caso da alma humana.'),
+    ('004', 'O movimento substancial permite que a própria substância se transforme, inclusive a da alma.'),
+    ('005', 'Para Ibn Sīnā ela é imaterial desde o começo; para Ṣadrā, torna-se tal a partir do corpo.'),
+    ('006', 'Se conhecer muda o próprio ser, é preciso dizer o que assegura a identidade de quem conhece.'),
+])
+x('m05.u07', [
+    ('001', 'A segunda obra dá lugar maior ao ensino sobre a conduta, retomando o critério da razão.'),
+    ('002', 'Para o texto, a razão, ao considerar a ordem da criação, recomenda trabalhar e ajudar, não desprezar essas necessidades.'),
+    ('003', 'Falso. Quem atribui a primeira a Giusto d\'Urbino põe em causa também a segunda.'),
+    ('004', 'Um critério pode afastar alguns preceitos e deixar muitas escolhas ao costume e às circunstâncias.'),
+    ('005', 'As duas usam o critério da razão; a segunda o leva ao trabalho, ao casamento, à educação e ao trato com os outros.'),
+    ('006', 'É preciso ver o que o critério de fato decide e o que ele apenas deixa como estava.'),
+])
+x('m05.u08', [
+    ('001', 'A alma tenta primeiro abarcar tudo numa intuição e fica ofuscada pela multidão das coisas.'),
+    ('002', 'Ela recua e sobe por degraus, ordenando os seres por categorias, do mineral ao humano.'),
+    ('003', 'Verdadeiro. Há quem leia fracasso e quem leia afirmação do desejo de saber apesar do limite.'),
+    ('005', 'A intuição de tudo falha pelo excesso; a ordem por categorias é a tentativa seguinte.'),
+    ('006', 'Faetonte caiu, o que adverte; ousou, o que atrai.'),
+])
+x('m06.u01', [
+    ('001', 'No juízo sintético o predicado não está contido no conceito do sujeito e lhe acrescenta algo.'),
+    ('002', 'Kant propõe supor que os objetos, como podem ser conhecidos, se regulem pelo nosso modo de conhecer.'),
+    ('003', 'Falso. A questão central da *Crítica* supõe juízos sintéticos a priori.'),
+    ('004', 'Ao contrário da matemática e da física, ela não havia entrado no caminho seguro de uma ciência.'),
+    ('006', 'Esses juízos ampliam o conhecimento e valem sem depender de experiência, o que pede explicação.'),
+    ('007', 'Se os objetos se regulam pelo nosso conhecimento, entende-se que saibamos a priori algo sobre eles.'),
+    ('008', 'Se o que sabemos a priori é posto por nós, o crítico pode perguntar o que isso diz das coisas em si.'),
+])
+x('m06.u02', [
+    ('001', 'Na Estética, espaço e tempo são as formas sob as quais a sensibilidade recebe o que lhe é dado.'),
+    ('002', 'A coisa em si pode ser pensada, mas não conhecida, porque só conhecemos o que aparece sob nossas formas.'),
+    ('003', 'Falso. A leitura dos dois aspectos disputa com a dos dois mundos.'),
+    ('004', 'Geometria e aritmética tratam das formas em que tudo nos aparece; por isso valem para a experiência.'),
+    ('005', 'Uma leitura conta dois conjuntos de objetos; a outra, um só, considerado de dois modos.'),
+    ('006', 'O espaço é a forma do sentido externo: o que vale dele a priori vale de tudo o que aparecer aos sentidos externos.'),
+])
+x('m06.u03', [
+    ('001', 'Vejo o barco primeiro rio acima e depois rio abaixo, e não posso inverter a ordem das percepções.'),
+    ('002', 'Sem uma regra que determine a sucessão, não se separaria o que muda no objeto do que muda no olhar.'),
+    ('003', 'Verdadeiro. O princípio vale para a experiência possível, não para coisas em si.'),
+    ('004', 'Um cético pode pedir que se prove, antes, que há a experiência objetiva de que o argumento parte.'),
+    ('006', 'Na casa posso começar por onde quiser; no barco, a ordem é imposta pelo acontecimento.'),
+    ('007', 'Se o argumento parte de uma sucessão objetiva, parece assumir o que um cético poderia negar.'),
+    ('008', 'Procura mostrar uma condição: sem o princípio causal, não haveria experiência de sucessão nos objetos.'),
+])
+x('m06.u04', [
+    ('001', 'Nas matemáticas os dois lados supõem o mundo como um todo dado; recusado isso, ambos são falsos.'),
+    ('002', 'A tese admite uma causalidade por liberdade além da natural; a antítese, só a natural.'),
+    ('003', 'Verdadeiro. A distinção deixa pensar a liberdade, sem dar dela conhecimento teórico.'),
+    ('004', 'A razão trata a série das condições como totalidade dada, quando só há o progresso na experiência.'),
+    ('005', 'Tese e antítese falam de um todo que não é dado como objeto; por isso nenhuma é verdadeira.'),
+    ('006', 'Fica aberta a possibilidade de pensar uma causa livre; que a haja, a solução não mostra.'),
+])
+x('final', [
+    ('001', 'São os sistemas recebidos, que Bacon compara a peças encenadas.'),
+    ('002', 'O universo é um livro escrito em língua matemática, com figuras por caracteres.'),
+    ('003', 'Para Cavendish a matéria é ativa: move-se por si e tem percepção em graus.'),
+    ('004', 'Las Casas responde que a fé se propõe por persuasão, não pela força das armas.'),
+    ('005', 'O raciocínio estabelece a existência de quem pensa; o que ele é quanto ao corpo exige outro argumento.'),
+    ('006', 'Das premissas segue que uma alma sem extensão não moveria o corpo; Descartes precisa recusar ou limitar alguma.'),
+    ('007', 'Há uma só substância, Deus ou Natureza; o restante são modos.'),
+    ('008', 'Como as mônadas não se influenciam, o acordo entre elas vem de uma ordem disposta de antemão.'),
+    ('009', 'Se há princípios inatos, todos os reconhecem; nem todos reconhecem; logo, não há. Nega-se o consequente.'),
+    ('010', 'Para Astell a causa principal é a educação que se dá às mulheres.'),
+    ('011', 'Ele nega uma substância material que não percebe, e não a realidade das coisas sensíveis.'),
+    ('012', 'Que a bola não se mova é concebível sem contradição; a repetição gera expectativa, não demonstração.'),
+    ('013', 'Hume observa a passagem em III, 1, 1 e pede que a nova relação seja explicada.'),
+    ('014', 'A hipótese contrariada pela observação deve ser abandonada ou revista.'),
+    ('015', 'A vontade geral visa o bem comum, o que a distingue da soma de interesses.'),
+    ('016', 'Como depende da razão, comum a homens e mulheres, o padrão é um só.'),
+    ('017', 'Conhecer e agir são um: o saber pleno já se mostra na prática.'),
+    ('018', 'É tese de Mullā Ṣadrā: o real é a existência, e as essências são abstrações.'),
+    ('019', 'A atribuição é disputada entre uma origem etíope e Giusto d\'Urbino.'),
+    ('020', 'Ela apresenta o estudo profano como preparação para entender a teologia.'),
+    ('021', 'São formas da intuição sensível, e não coisas nem relações entre coisas em si.'),
+    ('022', 'O alcance é a experiência possível; às coisas em si o princípio não se aplica.'),
+    ('023', 'A ordem que não posso inverter é pensada como determinada por uma regra: a causalidade.'),
+    ('024', 'Uma boa resposta reconstrói a passagem escolhida, situa-a na obra, apresenta uma leitura debatida e marca o que é interpretação própria.'),
+])
