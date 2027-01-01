@@ -17,7 +17,7 @@
           "Explicar a objeção de Gaunilo.",
           "Avaliar a crítica de Kant."
         ],
-        "theoryMarkdown": "### Anselmo\n\nNo *Proslogion* (caps. 2–4), Anselmo parte da ideia de algo **maior do que o qual nada pode ser pensado**. Quem nega que Deus exista compreende a expressão; logo, ela está no entendimento. Se existisse só no entendimento, poder-se-ia pensá-lo existindo também na realidade, o que é maior. Haveria então algo maior do que aquilo de que nada maior pode ser pensado, o que é contraditório.\n\n### Gaunilo\n\nUm monge, Gaunilo, objeta em nome do «insensato»: pelo mesmo raciocínio poder-se-ia provar a existência de uma ilha perfeita. A objeção visa a forma do argumento. Anselmo responde que a expressão que usa não se aplica a ilhas, mas a um ser cujo não existir não pode ser pensado.\n\n### Kant\n\nNa *Crítica da razão pura* (B 620–630), Kant sustenta que **existir não é um predicado real**: cem táleres reais não contêm mais que cem táleres possíveis, quanto ao conceito. Se a existência não acrescenta ao conceito, o argumento não pode extraí-la dele.\n\n### Discussão\n\nHá versões modais contemporâneas que dizem escapar da crítica de Kant; sua força depende de aceitar que a existência necessária é possível, o que o cético pode recusar. Avaliar o argumento é examinar premissas, não votar pela conclusão.",
+        "theoryMarkdown": "### Antes de ler: o amigo perfeito\n\n*Caso criado para este curso.* Um menino diz que o seu amigo imaginário é perfeito e que, sendo perfeito, não pode deixar de existir. A irmã não sabe responder, mas desconfia.\n\n**Pergunta da unidade:** Pode uma definição obrigar alguma coisa a existir?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Anselmo\n\nNo *Proslogion* (caps. 2–4), Anselmo parte da ideia de algo **maior do que o qual nada pode ser pensado**. Quem nega que Deus exista compreende a expressão; logo, ela está no entendimento. Se existisse só no entendimento, poder-se-ia pensá-lo existindo também na realidade, o que é maior. Haveria então algo maior do que aquilo de que nada maior pode ser pensado, o que é contraditório.\n\n### Gaunilo\n\nUm monge, Gaunilo, objeta em nome do «insensato»: pelo mesmo raciocínio poder-se-ia provar a existência de uma ilha perfeita. A objeção visa a forma do argumento. Anselmo responde que a expressão que usa não se aplica a ilhas, mas a um ser cujo não existir não pode ser pensado.\n\n### Kant\n\nNa *Crítica da razão pura* (B 620–630), Kant sustenta que **existir não é um predicado real**: cem táleres reais não contêm mais que cem táleres possíveis, quanto ao conceito. Se a existência não acrescenta ao conceito, o argumento não pode extraí-la dele.\n\n### Discussão\n\nHá versões modais contemporâneas que dizem escapar da crítica de Kant; sua força depende de aceitar que a existência necessária é possível, o que o cético pode recusar. Avaliar o argumento é examinar premissas, não votar pela conclusão.\n\n### Exemplo resolvido: como funciona uma redução ao absurdo\n\n*Exemplo de apoio, da aritmética elementar.* «Não há um maior número natural.»\n\n1. **Supor** o contrário: há um número N maior que todos os outros.\n2. **Somar** um: N + 1 é natural e maior que N.\n3. **Contradição** com a suposição.\n4. **Rejeitar** a suposição, mantidas as demais premissas.\n5. **Num argumento filosófico por absurdo,** listar essas premissas e perguntar qual um crítico recusaria.\n\n### De volta à desconfiança da irmã\n\nReleia a sua hipótese. A irmã suspeita de um salto. Veja a expressão de Anselmo, a paródia de Gaunilo e a objeção de Kant e examine se o salto existe e onde estaria. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f12.ontologico",
@@ -67,6 +67,16 @@
             "id": "rp.f12.m02.u01.02",
             "promptMarkdown": "O que Kant nega?",
             "answerHintMarkdown": "Que existir seja um predicado real."
+          },
+          {
+            "id": "rp.f12.m02.u01.03",
+            "promptMarkdown": "Em que capítulos do *Proslogion* está o argumento ontológico?",
+            "answerHintMarkdown": "Nos capítulos 2 a 4."
+          },
+          {
+            "id": "rp.f12.m02.u01.04",
+            "promptMarkdown": "Que exemplo com dinheiro Kant usa na crítica ao argumento ontológico?",
+            "answerHintMarkdown": "O dos cem táleres."
           }
         ],
         "assessmentIds": [
@@ -245,7 +255,7 @@
           "Expor o argumento do desígnio e a crítica de Hume.",
           "Avaliar a força das inferências."
         ],
-        "theoryMarkdown": "### Cosmológicos\n\nNas **cinco vias** (*Suma teológica* I, q. 2, a. 3), Tomás parte de traços do mundo (movimento, causa, contingência, graus, ordem) para um primeiro princípio. A segunda via nega um regresso infinito de causas **subordinadas** em ato, não necessariamente uma série temporal infinita. Essa leitura se apoia na distinção que Tomás explicita em outro lugar (*Suma teológica* I, q. 46, a. 2, ad 7).\n\nNo **kalām**, o argumento é temporal: o que começa a existir tem causa; o mundo começou; logo, tem causa. Al-Ghazālī defende o começo do mundo contra os filósofos na primeira questão da *Incoerência dos filósofos*. Ali o trabalho é principalmente refutar os argumentos dos filósofos pela eternidade do mundo; o silogismo acima resume a forma do argumento do kalām, que o próprio Al-Ghazālī expõe em outra obra, fora da leitura desta unidade.\n\n### Desígnio\n\nNos *Diálogos* de Hume, Cleantes compara o mundo a uma máquina e infere um autor inteligente. Filão responde que a analogia é fraca, que a ordem poderia ter outras causas e que, mesmo concedida, a inferência não entrega um ser único, perfeito ou bom.\n\n### Avaliar\n\nCada argumento tem uma premissa em disputa: a impossibilidade do regresso, o começo do mundo, a semelhança entre mundo e artefato. Na parte IX, Dêmea propõe um argumento a priori, que Cleantes (com apoio de Filão) rejeita. Na parte XII, Filão concede uma analogia remota entre a causa da ordem e a inteligência humana; o alcance dessa concessão e quem fala por Hume são debatidos. Teorias científicas sobre a origem do universo não resolvem por si sós as questões metafísicas.",
+        "theoryMarkdown": "### Antes de ler: as fileiras no quintal\n\n*Caso criado para este curso.* Num quintal, brotam mudas em fileiras regulares. Uma pessoa diz que alguém as plantou; outra, que a enxurrada pode ter juntado as sementes assim.\n\n**Pergunta da unidade:** Quando a ordem observada autoriza inferir um autor?\n\nAntes de seguir, escreva uma hipótese em uma ou duas frases. Ela não vale nota e pode mudar. No fim do texto você volta a ela.\n\n### Cosmológicos\n\nNas **cinco vias** (*Suma teológica* I, q. 2, a. 3), Tomás parte de traços do mundo (movimento, causa, contingência, graus, ordem) para um primeiro princípio. A segunda via nega um regresso infinito de causas **subordinadas** em ato, não necessariamente uma série temporal infinita. Essa leitura se apoia na distinção que Tomás explicita em outro lugar (*Suma teológica* I, q. 46, a. 2, ad 7).\n\nNo **kalām**, o argumento é temporal: o que começa a existir tem causa; o mundo começou; logo, tem causa. Al-Ghazālī defende o começo do mundo contra os filósofos na primeira questão da *Incoerência dos filósofos*. Ali o trabalho é principalmente refutar os argumentos dos filósofos pela eternidade do mundo; o silogismo acima resume a forma do argumento do kalām, que o próprio Al-Ghazālī expõe em outra obra, fora da leitura desta unidade.\n\n### Desígnio\n\nNos *Diálogos* de Hume, Cleantes compara o mundo a uma máquina e infere um autor inteligente. Filão responde que a analogia é fraca, que a ordem poderia ter outras causas e que, mesmo concedida, a inferência não entrega um ser único, perfeito ou bom.\n\n### Avaliar\n\nCada argumento tem uma premissa em disputa: a impossibilidade do regresso, o começo do mundo, a semelhança entre mundo e artefato. Na parte IX, Dêmea propõe um argumento a priori, que Cleantes (com apoio de Filão) rejeita. Na parte XII, Filão concede uma analogia remota entre a causa da ordem e a inteligência humana; o alcance dessa concessão e quem fala por Hume são debatidos. Teorias científicas sobre a origem do universo não resolvem por si sós as questões metafísicas.\n\n### Exemplo resolvido: procurar outra causa\n\n*Exemplo criado para este curso.* Um quarto arrumado.\n\n1. **Observação:** livros por tamanho.\n2. **Hipótese:** alguém os arrumou.\n3. **Apoio:** já vimos pessoas fazerem isso.\n4. **Perguntar** que observação contaria contra a hipótese.\n5. **Escrever** a conclusão sem passar do que o apoio sustenta.\n\n### De volta ao quintal\n\nReleia a sua hipótese. As duas discordam sobre causas possíveis. Veja as premissas das vias, do kalām e do desígnio, e o que Filão responde. Diga o que você manteria e o que mudaria, e por quê.",
         "concepts": [
           {
             "id": "concept.f12.cosmologico",
@@ -300,6 +310,16 @@
             "id": "rp.f12.m02.u02.02",
             "promptMarkdown": "Que objeção Filão faz à analogia?",
             "answerHintMarkdown": "É fraca e não entrega um autor único e perfeito."
+          },
+          {
+            "id": "rp.f12.m02.u02.03",
+            "promptMarkdown": "Em que lugar da *Suma teológica* estão as cinco vias?",
+            "answerHintMarkdown": "Na parte I, questão 2, artigo 3."
+          },
+          {
+            "id": "rp.f12.m02.u02.04",
+            "promptMarkdown": "Nos *Diálogos* de Hume, quem compara o mundo a uma máquina?",
+            "answerHintMarkdown": "Cleantes."
           }
         ],
         "assessmentIds": [
